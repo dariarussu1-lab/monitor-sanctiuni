@@ -156,7 +156,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;paddin
 @media (max-width:560px){h1{font-size:22px}.av.big{width:88px;height:88px}}
 """
 
-NAV = [("/", "Persoane"), ("/stiri.html", "Știri"), ("/rapoarte/", "Sumare lunare"),
+NAV = [("/", "Persoane"), ("/conexiuni/", "Conexiuni"), ("/stiri.html", "Știri"), ("/rapoarte/", "Sumare lunare"),
        ("/registru/raport.html", "Raport"), ("/registru/acte.html", "Acte normative"),
        ("/registru/evenimente.html", "Evenimente"), ("/registru/surse.html", "Surse")]
 
@@ -440,6 +440,25 @@ def build_registru():
           '<h1>Indexul surselor</h1><p class="muted">%d surse citate în fișe%s.</p><ul class="plain">%s</ul>' % (len(surse), extra, rows)))
 
 
+def build_conexiuni():
+    import sys
+    sys.path.insert(0, SITE)
+    import conexiuni
+    import conexiuni_pagini as cp
+    persons = {p["id"]: p for p in load(os.path.join(ROOT, "persons.json"), []) or []}
+    for pid, p in PERS.items():  # variantele de nume din data/persons completează persons.json
+        persons.setdefault(pid, {"id": pid, "name": p.get("name"), "variants": p.get("variants", [])})
+    date = conexiuni.build(CATALOG, persons, os.path.join(CONT, "fise"), PORTRETE)
+    write("conexiuni/date.json", json.dumps(date, ensure_ascii=False, separators=(",", ":")))
+    os.makedirs(os.path.join(OUT, "js"), exist_ok=True)
+    shutil.copy(os.path.join(SITE, "vendor", "cytoscape.min.js"), os.path.join(OUT, "js", "cytoscape.min.js"))
+    write("conexiuni/index.html", page("Conexiuni", "<style>%s</style>%s<script>%s</script>"
+                                       % (cp.SELECTIE_CSS, cp.SELECTIE_BODY, cp.SELECTIE_JS),
+                                       "Generează schema conexiunilor dintre persoanele din registru"))
+    write("conexiuni/graf.html", cp.GRAF_HTML % {"titlu": E(TITLU)})
+    return len(date["legaturi"])
+
+
 def main():
     if not CATALOG:
         raise SystemExit("Lipsește site/continut/meta.json: rulați întâi site/extrage_registru.py")
@@ -464,6 +483,8 @@ def main():
     build_news()
     build_reports()
     build_registru()
+    nl = build_conexiuni()
+    print("Conexiuni: %d legături găsite în fișe." % nl)
     n = sum(len(fs) for _, _, fs in os.walk(OUT))
     print("Site construit în public/: %d fișiere, portrete %s." % (n, "afișate" if PORTRETE else "ascunse"))
 

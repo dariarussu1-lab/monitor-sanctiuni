@@ -106,3 +106,14 @@ Verificare pe calculator: `python3 site/build.py`, apoi `cd public && python3 -m
    - Policy: Action **Allow**, Include → **Emails** → adresa dvs. (și ale celor pe care îi aprobați)
    - Login method: **One-time PIN** (codul vine pe email).
 5. Deschideți adresa: Cloudflare cere emailul, trimite un cod, apoi arată site-ul. Cine nu e pe listă nu vede nimic. Pentru a adăuga pe cineva: Access → Applications → aplicația → Policies → adăugați emailul.
+
+### Meniul „Conexiuni” (din 01.12.2026)
+
+Pagina `/conexiuni/`: bifezi persoanele din registru, apoi conexiunile găsite în fișele lor (alte persoane, firme și media, partide și organizații, țări, cine a impus sancțiuni), iar butonul **Generează conexiunea grafică** deschide schema interactivă (nod central, trei aranjări, clic pe o linie = frazele din fișă care o susțin, **Descarcă imagine 4K** = PNG 3840×2160).
+
+| Fișier | Rol |
+|---|---|
+| `site/entitati.json` | Lista entităților căutate în fișe (nume, tip, model de căutare). Adăugați aici o entitate nouă. |
+| `site/conexiuni.py` | Găsește legăturile în textul fișelor. |
+| `site/conexiuni_pagini.py` | Paginile de selecție și schema. |
+| `site/vendor/cytoscape.min.js` | Biblioteca de grafuri Cytoscape.js 3.30.4 (licență MIT). |
