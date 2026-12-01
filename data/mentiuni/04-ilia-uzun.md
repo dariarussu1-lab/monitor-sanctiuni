@@ -1,10 +1,10 @@
 # Mențiuni monitorizate: Ilia Uzun
 
-Actualizat automat: 01.12.2026 15:50. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.12.2026 21:48. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
-| 2026-11-05 | stire | [Илья Узун призвал бойкотировать выборы башкана Гагаузии](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMWdvWXk5TldhOWVXSWNiTjYtZ1lzWVVybXNaM0xzblRMSTZuSno2cll1ZURxcGV2MUw3eXJ4S3BxcDd1UjJMLXVjWUNLN0kxNWxRRkNMNEJDSmh2WFhyVVVyM05aeElSeENFRnNQTUxPS2RiMi1USmZsWGhyVmt4RHhLcS1XZ2s2TzBDSDFKUnNlNXVFUEg4czg2T29zSllvYkVQNjdSakdYc0otV1NSVjJvYnRPRElCTWhiYS1JRmJaajZlbnF3?oc=5) | Nokta.md | — |
-| 2026-11-05 | stire | [Илья Узун призвал бойкотировать выборы башкана Гагаузии](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMWdvWXk5TldhOWVXSWNiTjYtZ1lzWVVybXNaM0xzblRMSTZuSno2cll1ZURxcGV2MUw3eXJ4S3BxcDd1UjJMLXVjWUNLN0kxNWxRRkNMNEJDSmh2WFhyVVVyM05aeElSeENFRnNQTUxPS2RiMi1USmZsWGhyVmt4RHhLcS1XZ2s2TzBDSDFKUnNlNXVFUEg4czg2T29zSllvYkVQNjdSakdYc0otV1NSVjJvYnRPRElCTWhiYS1JRmJaajZlbnF3?oc=5) | Nokta.md | — |
-| 2026-11-05 | stire | [Илья Узун призвал бойкотировать выборы башкана Гагаузии](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMWdvWXk5TldhOWVXSWNiTjYtZ1lzWVVybXNaM0xzblRMSTZuSno2cll1ZURxcGV2MUw3eXJ4S3BxcDd1UjJMLXVjWUNLN0kxNWxRRkNMNEJDSmh2WFhyVVVyM05aeElSeENFRnNQTUxPS2RiMi1USmZsWGhyVmt4RHhLcS1XZ2s2TzBDSDFKUnNlNXVFUEg4czg2T29zSllvYkVQNjdSakdYc0otV1NSVjJvYnRPRElCTWhiYS1JRmJaajZlbnF3?oc=5) | Nokta.md | — |
-| 2026-11-05 | stire | [Илья Узун призвал бойкотировать выборы башкана Гагаузии](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMWdvWXk5TldhOWVXSWNiTjYtZ1lzWVVybXNaM0xzblRMSTZuSno2cll1ZURxcGV2MUw3eXJ4S3BxcDd1UjJMLXVjWUNLN0kxNWxRRkNMNEJDSmh2WFhyVVVyM05aeElSeENFRnNQTUxPS2RiMi1USmZsWGhyVmt4RHhLcS1XZ2s2TzBDSDFKUnNlNXVFUEg4czg2T29zSllvYkVQNjdSakdYc0otV1NSVjJvYnRPRElCTWhiYS1JRmJaajZlbnF3?oc=5) | Nokta.md | — |
+| 2026-11-05 | stire | [Илья Узун призвал бойкотировать выборы башкана Гагаузии](https://nokta.md/ilya-uzun-prizval-bojkotirovat-vybory-bashkana-gagauzii-eto-pozvolit-emu-ostavatsya-na-postu-do-leta-2027-goda/) | Nokta.md | — |
+| 2026-11-05 | stire | [Илья Узун призвал бойкотировать выборы башкана Гагаузии](https://nokta.md/ilya-uzun-prizval-bojkotirovat-vybory-bashkana-gagauzii-eto-pozvolit-emu-ostavatsya-na-postu-do-leta-2027-goda/) | Nokta.md | — |
+| 2026-11-05 | stire | [Илья Узун призвал бойкотировать выборы башкана Гагаузии](https://nokta.md/ilya-uzun-prizval-bojkotirovat-vybory-bashkana-gagauzii-eto-pozvolit-emu-ostavatsya-na-postu-do-leta-2027-goda/) | Nokta.md | — |
+| 2026-11-05 | stire | [Илья Узун призвал бойкотировать выборы башкана Гагаузии](https://nokta.md/ilya-uzun-prizval-bojkotirovat-vybory-bashkana-gagauzii-eto-pozvolit-emu-ostavatsya-na-postu-do-leta-2027-goda/) | Nokta.md | — |

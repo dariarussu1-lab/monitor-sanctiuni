@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 01.12.2026 15:50. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.12.2026 21:47. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-01 | stire | [Rothenburg ob der Tauber, orașul bavarez cu o casă strâmbă între două turnuri, în topul Travel + Leisure](https://ziarulromanesc.de/rothenburg-ob-der-tauber-casa-stramba-dintre-doua-turnuri-orasul-medieval-din-bavaria-in-topul-european/) | ziarulromanesc.de | — |
 | 2026-11-25 | stire | [Tauber critică premiul NATO acordat Maiei Sandu, dar închide ochii la dronele rusești peste Moldova](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcTVscVgtbV9FeXl0alRkdElwdW93STVKUjNPdzZZT252RmVCS196X1lVRGlweU5MVkRlWi1ZQlJMZkRLZGV0ckVWNk1NWEFCLWRsMTJJRFFiNlB3OTRaTmg5R1ZSeEtrU2RtUlBNSW1ES2NnUWVBOWdCY1FfQVVQMnI5T0ZVTno0WkxSczAyQ21pWmhhOVBhZWJXQ0NmQy1Gc0FKMnFzby1UMGVMVUZVeDl4ZmItNnBkLVBIQjNmME5yQk14N3NyUUZ2NHVsNmI4QmlGLTR6czdsM3o1dnlXbTB1Vm8?oc=5) | TVR MOLDOVA | — |
 | 2026-11-24 | stire | [Judecătoarea din dosarul Tauber mai câștigă timp. CSM a amânat examinarea raportului de evaluare](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWWczdnRvM2c0X0ltV2pVTnBKX3hkU2JPdVBYRGhvQkpCRHFlMzE1dUJKaXdyeW5wSTk3V3h0VWpTSjNYZks1TUw5ckh5U1pRRGdMWjV5QTRxSmw1ZmFwLS1wYlk2YTA3aEdnR3pOSU5QZ2cyMlRqRVM3UzRQRkNIT0lnQ3kxQmxjYmJsc205T2QxTEVmR3ozdnR1YjE3eWZ2LUgtZFZFUDVjMkF4Ui1SNVhoYkVEa2RCWmJVS0M0V3l1aGxsOUtza19CSVZSNTV2RWVkWWhLd3BuenpmQUFoVQ?oc=5) | TVR MOLDOVA | — |
 | 2026-11-22 | stire | [Таубер: власти Молдавии устроили гонения на друзей России](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEdfN0RaT0tuMUl2Zk1FS1lZcF9TTnJMb1dTX1lrSlMwZGE2V216ZjVqMnRfb0t2aUgyT213YnBvbXVxUFhIbVAyLXZ3djFYRXpXYUlBNk9veWNKa1BzNWtQelgtb0FjbGZwaV83aHRvVDMzbXpfd3lBbjlCck1NLXpkSzRpdHVReTZsRDMwQW5uUQ?oc=5) | Общественная служба новостей | — |
