@@ -115,12 +115,12 @@
     },
     {
       "key": "monitorul",
-      "label": "Monitorul Oficial (DE CONFIRMAT adresa)",
+      "label": "Monitorul Oficial",
       "type": "page",
-      "enabled": false,
       "url": "https://monitorul.gov.md/",
-      "only_matching": false,
-      "_nota": "Pune aici pagina exactă de căutare/ultimul număr pe care o folosești; activează cu enabled:true."
+      "only_matching": true,
+      "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"],
+      "_nota": "Adresă confirmată de utilizator la 01.12.2026. Pagina principală se schimbă des, de aceea se publică doar rândurile noi care conțin numele unei persoane urmărite (only_matching)."
     },
     {
       "key": "lista-nationala",
