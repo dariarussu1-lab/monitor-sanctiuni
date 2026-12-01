@@ -200,12 +200,15 @@ def parse_canada_xml(data, cfg):
     root = strip_ns(ET.fromstring(data))
     out = []
     for rec in root.iter("record"):
-        f = {c.tag: (c.text or "").strip() for c in rec}
+        # Etichetele sunt bilingve, ex. „Country-Pays”, „LastName-NomDeFamille”: păstrăm partea engleză.
+        f = {c.tag.split("-")[0]: (c.text or "").strip() for c in rec}
         name = " ".join(x for x in [f.get("GivenName", ""), f.get("LastName", "")] if x) or f.get("EntityOrShip", "")
         names = [name] + [a.strip() for a in re.split(r"[;,]", f.get("Aliases", "")) if a.strip()]
         rid = "CA-" + "-".join(x for x in [f.get("Country", ""), f.get("Schedule", ""), f.get("Item", "")] if x)
+        if f.get("DateOfBirthOrShipBuildDate"):
+            f["_dob"] = f["DateOfBirthOrShipBuildDate"]
         out.append({"id": rid if rid != "CA-" else "CA-" + digest(f), "names": names,
-                    "programme": f.get("Country", ""), "date": f.get("DateOfListing", ""),
+                    "programme": f.get("Country", ""), "date": f.get("DateOfListing", ""),  # noqa
                     "details": {"anexă": f.get("Schedule", ""), "poziție": f.get("Item", "")},
                     "url": cfg.get("record_url", "")})
     return out
