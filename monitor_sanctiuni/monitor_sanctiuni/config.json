@@ -1,5 +1,16 @@
 {
   "telegram_chat_id": "-1004449657286",
+  "timezone": "Europe/Chisinau",
+  "primary_lookups_per_run": 25,
+  "rav_model": "claude-opus-5-5",
+  "auto_monitor": {
+    "enabled": true,
+    "min_articles": 3,
+    "min_outlets": 2,
+    "window_days": 30,
+    "max_per_month": 5,
+    "_nota": "O persoană nouă intră automat în monitorizare dacă apare în cel puțin 3 articole diferite, din cel puțin 2 publicații, în 30 de zile, de fiecare dată alături de o persoană sancționată și de un cuvânt-cheie (sancțiuni, dosar, acuzat, finanțare, Șor etc.). Maximum 5 persoane noi pe lună."
+  },
   "mode": "digest",
   "report_errors": true,
   "footer": "Mențiunea într-o sursă nu înseamnă confirmare. Persoanele fără condamnare definitivă sunt prezumate nevinovate.",
