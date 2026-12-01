@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+
+<html lang="ro">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Fișa OSINT nr. 22 — Alexandru Beșchieru</title>
+<style>
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:#eef3f9;color:#24364c;font:15px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:#1458a4;text-decoration:none} a:hover{text-decoration:underline}
+.top{background:#142f50;color:#fff;padding:18px 4vw;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.top .brand{font-size:13px;font-weight:800;letter-spacing:1.4px}
+.top small{display:block;color:#bdd0e5}
+main{max-width:1120px;margin:auto;padding:28px}
+.card{background:#fff;border-radius:18px;box-shadow:0 4px 22px rgba(24,58,96,.08);padding:24px;margin:0 0 20px}
+.hero{display:grid;grid-template-columns:190px 1fr;gap:24px;align-items:start}
+.hero img{width:100%;border-radius:16px;display:block;border:1px solid #dbe6f1;background:#f5f8fb}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;background:#ecf4ff;color:#1857a0;margin:6px 0 10px}
+.ok{background:#eaf8ef;color:#1c6c38}
+.warn{background:#fff4e5;color:#8b5b00}
+h1{font-size:31px;line-height:1.15;margin:0 0 8px}
+h2{font-size:22px;margin:0 0 12px} h3{font-size:18px;margin:0 0 10px}
+p{margin:8px 0 14px} ul{margin:10px 0 14px 20px;padding:0} li{margin:6px 0}
+.kv{display:grid;grid-template-columns:240px 1fr;gap:10px 18px}
+.kv div{padding:9px 0;border-bottom:1px solid #e6edf5} .kv b{color:#47617d}
+.note{border-left:4px solid #7ea2c8;background:#f4f8fc;border-radius:12px;padding:14px 16px;margin:16px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+footer{color:#5e7388;font-size:13px;padding:10px 4px 40px}
+@media (max-width:800px){main{padding:14px} .hero,.grid2,.kv{grid-template-columns:1fr} .card{padding:18px} }
+@media print{body{background:#fff} .top{background:#fff;color:#142f50;border-bottom:1px solid #cfd9e4} .card{box-shadow:none;border:1px solid #dce6f0}}
+</style>
+<style>body{background:#f3f6fb!important;color:#192d45!important;font-family:system-ui,-apple-system,Segoe UI,sans-serif!important} .panel,.card{border:1px solid #dce5ef!important;box-shadow:0 3px 14px #183b5b07!important;border-radius:15px!important} a{color:#1657a6!important;overflow-wrap:anywhere} a:focus-visible,button:focus-visible{outline:3px solid #77acf4;outline-offset:3px} table{font-variant-numeric:tabular-nums} img{max-width:100%} .top a,header a{color:inherit!important} @media print{body{background:white!important}}</style><style id="document-modern-css">
+/* Shared modern document styling — all embedded views */
+:root{--document-ink:#172e46;--document-blue:#155fae;--document-line:#d7e1ec;--document-bg:#edf3f9;color-scheme:light}
+html{scroll-padding-top:18px}body{background:var(--document-bg)!important;color:var(--document-ink)!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;line-height:1.67;-webkit-font-smoothing:antialiased}
+.panel,.card{border:1px solid var(--document-line)!important;border-radius:16px!important;box-shadow:0 5px 20px #163c5e0b!important}.panel h2,.card h2{color:#193d61;font-weight:740;letter-spacing:-.3px}.panel h2{border-bottom-color:#dce6ef}.panel h3,.card h3{color:#244b71}.panel p,.card p{overflow-wrap:break-word}.panel a,.card a{color:#155fae!important;text-underline-offset:3px}.source-link{background:#e9f2fd!important;border-radius:6px;padding:3px 7px!important;color:#155fae!important;font-weight:650;text-decoration:none}.source-link:hover{background:#d9eafd!important;text-decoration:underline}.table-wrap,.tablewrap{overflow-x:auto;border-radius:10px;max-width:100%}table{font-variant-numeric:tabular-nums;overflow-wrap:break-word}th{background:#e9f1fa;color:#294d71}th,td{border-color:#dce6f0;line-height:1.55}td a{overflow-wrap:anywhere}tbody tr:hover td{background:#edf5fd!important}details{border-radius:10px}summary{cursor:pointer;padding:8px 0;font-weight:650;color:#214b76}summary:hover{color:#155fae}.note,.notice{line-height:1.65}.case,.event{border-radius:9px}.facts,.metrics{gap:12px}.fact{border:1px solid #dbe6f1;border-radius:12px;background:#f4f8fc}.fact strong{font-variant-numeric:tabular-nums}.capture img,.annex img{max-width:100%;height:auto}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #347ed1;outline-offset:3px}button{font-family:inherit}img{max-width:100%}
+@media(max-width:600px){.panel,.card{padding:16px!important;border-radius:13px!important}.panel h2,.card h2{font-size:18px}.panel th,.panel td{padding:8px!important;font-size:12px;overflow-wrap:anywhere}.table-wrap,.tablewrap{overflow:auto}.panel svg,.card svg{max-width:100%;height:auto}.panel p,.card p{font-size:14px}.profile{flex-wrap:wrap}.profile-box{flex-wrap:wrap}.profile-details{min-width:0}h1{overflow-wrap:anywhere}.barrow{grid-template-columns:minmax(85px,1fr) 1fr 32px!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+@media print{body{background:#fff!important;color:#172e46!important}.panel,.card{box-shadow:none!important;border:1px solid #c9d5e0!important}.source-link{background:none!important;color:#155fae!important}.panel h2{break-after:avoid}tbody tr:hover td{background:inherit!important}}
+
+@media screen{.top{background:#102d4b!important}.card.hero{border-top:4px solid #2465a0!important}.kv{gap:6px 18px}}</style><style>.portal-link{color:#155fae!important;text-decoration:underline;text-underline-offset:3px;font-weight:650}.portal-link:hover{color:#0d3e77!important}#registru-initial-completari summary,#referinte-cronologice summary{cursor:pointer;color:#215a91}</style><style>.ssot-link{color:#145da5!important;font-weight:600;text-decoration:underline;text-underline-offset:3px;font-size:.92em}.ssot-link:hover{color:#09386a!important}.ssot-toolbar{background:#eef5fc;border:1px solid #cfdfef;border-radius:12px;padding:12px;margin:12px 0;display:flex;gap:14px;flex-wrap:wrap}</style><style id="portrait-display">/* Corecție de afișare a portretelor, fără alterarea imaginilor originale. */
+.profile > img, .profile-photo-wrap > img, .hero img[alt*="Fotografie aprobată"] {filter:contrast(1.12) saturate(1.10);opacity:1;image-rendering:auto;}
+@media print{.profile > img,.profile-photo-wrap > img,.hero img[alt*="Fotografie aprobată"]{filter:none!important}}
+</style></head>
+<body>
+<div class="top">
+<div>
+<div class="brand">REGISTRU DOCUMENTAR / OSINT</div>
+<small>Republica Moldova · Fișa 22 / 31</small>
+</div>
+<div><small>Data actualizării: 01.12.2026</small></div>
+</div>
+<main><div class="ssot-toolbar"><a class="ssot-link" href="/">← Catalog</a><a class="ssot-link" href="/registru/acte.html">Biblioteca actelor</a><a class="ssot-link" href="/registru/evenimente.html">Evenimente comune</a><a class="ssot-link" href="/registru/surse.html">Indexul surselor</a></div>
+<section class="card hero">
+<div><img data-portret alt="Fotografie aprobată pentru Alexandru Beșchieru" src="/portrete/22-alexandru-beschieru.png"/></div>
+<div>
+<h1>FIȘA OSINT NR. 22 — ALEXANDRU BEȘCHIERU</h1>
+<div class="badge ok">Sancțiuni UE și Republica Moldova</div>
+<p><b>Calitate documentată:</b> președinte al Partidului „Forța de Alternativă și de Salvare a Moldovei” (FASM).</p>
+<p><b>Perioada analizată:</b> 01.01–27.11.2026.</p>
+<p><b>Statut penal:</b> nu este documentată o condamnare penală individuală.</p>
+</div>
+</section>
+<section class="card">
+<h2>22.1. Date de identificare</h2>
+<div class="kv">
+<b>Nume și prenume</b><div>Alexandru Beșchieru</div>
+<b>Funcție</b><div>Președintele FASM, partid dizolvat judiciar la 22.07.2026.</div>
+<b>Data nașterii, cetățenie</b><div>Nepreluate în registru; datele de identificare se află în anexa <a href="https://eur-lex.europa.eu/eli/reg_impl/2025/1434/oj/ron" rel="noopener noreferrer" target="_blank">Regulamentul de punere în aplicare (UE) 2025/1434</a>.</div>
+<b>Fotografie</b><div>Imagine aprobată pentru registru; identitatea vizuală nu a fost verificată independent.</div>
+</div>
+</section>
+<section class="card">
+<h2>22.2. Instituirea sancțiunilor</h2>
+<table><thead><tr><th>Data</th><th>Autoritate</th><th>Act</th></tr></thead><tbody>
+<tr><td>15.07.2025</td><td>Consiliul Uniunii Europene</td><td><a href="https://eur-lex.europa.eu/eli/dec/2025/1435/oj/ron" rel="noopener noreferrer" target="_blank">Decizia (PESC) 2025/1435</a>; <a href="https://eur-lex.europa.eu/eli/reg_impl/2025/1434/oj/ron" rel="noopener noreferrer" target="_blank">Regulamentul de punere în aplicare (UE) 2025/1434</a></td></tr>
+<tr><td>25.07.2025</td><td>Republica Moldova</td><td>Decizia CIS nr. 27, aplicarea măsurilor restrictive pe plan național</td></tr>
+</tbody></table>
+<p>Regimul UE aplicabil: Regulamentul (UE) 2023/888 și Decizia (PESC) 2023/891, prelungite până la 29.04.2027.</p>
+</section>
+<section class="card">
+<h2>22.3. Motivarea sancțiunilor</h2>
+<p>Potrivit Consiliului UE, Alexandru Beșchieru este sancționat pentru conducerea FASM, partid considerat succesor al Partidului „Șor”, și pentru rolul său în cadrul blocului „Victorie/Pobeda”, asociat cu <a class="portal-link" href="/fise/01-ilan-sor.html">Ilan Șor</a>. Motivarea aparține autorității sancționatoare și nu echivalează cu o constatare judiciară a vinovăției.</p>
+</section>
+<section class="card">
+<h2>22.4. Dizolvarea FASM: cronologie</h2>
+<table><thead><tr><th>Data</th><th>Eveniment</th></tr></thead><tbody>
+<tr><td>11.08.2025</td><td>Ministerul Justiției solicită constatarea calității FASM de partid succesor al Partidului „Șor” și dizolvarea acestuia.</td></tr>
+<tr><td>19.08.2025</td><td>Limitarea provizorie a activității partidului (dosarul 2-13/2025).</td></tr>
+<tr><td>30.06.2026</td><td>Curtea Constituțională, Hotărârea nr. 7/2026: respinge excepția de neconstituționalitate privind regimul partidelor succesoare.</td></tr>
+<tr><td>22.07.2026</td><td>Curtea de Apel Centru constată calitatea de partid succesor și dispune dizolvarea FASM; în dosarul distinct 2-11/2025, limitează activitatea pentru șase luni.</td></tr>
+</tbody></table>
+<p class="note">Exercitarea recursului la Curtea Supremă de Justiție și radierea din registrul Agenției Servicii Publice nu erau confirmate la 27.11.2026.</p>
+</section>
+<section class="card grid2">
+<div>
+<h2>22.5. Activitatea în 2026</h2>
+<p>Documentarea din 2026 consemnează participarea la procedurile judiciare privind regimul partidelor succesoare. Nu sunt confirmate fapte individuale noi după dizolvarea FASM.</p>
+</div>
+<div>
+<h2>22.6. Disocierea de Ilan Șor</h2>
+<p>Neidentificată. Nu există o declarație publică de distanțare de <a class="portal-link" href="/fise/01-ilan-sor.html">Ilan Șor</a> sau de blocul „Victorie/Pobeda”. Dizolvarea judiciară a partidului nu echivalează cu o disociere voluntară.</p>
+</div>
+</section>
+<section class="card">
+<h2>22.7. Concluzie</h2>
+<p>Alexandru Beșchieru rămâne inclus în regimul sancțiunilor UE (15.07.2025) și în măsurile restrictive aplicate în Republica Moldova (25.07.2025). Procedurile privind dizolvarea FASM și limitarea activității sunt distincte și nu stabilesc răspunderea penală personală. Prezumția de nevinovăție se aplică.</p>
+</section>
+<section class="card">
+<h2>Indexul surselor</h2>
+<ul>
+<li><a href="https://eur-lex.europa.eu/eli/dec/2025/1435/oj/ron" rel="noopener noreferrer" target="_blank">Decizia (PESC) 2025/1435</a></li>
+<li><a href="https://eur-lex.europa.eu/eli/reg_impl/2025/1434/oj/ron" rel="noopener noreferrer" target="_blank">Regulamentul de punere în aplicare (UE) 2025/1434</a></li>
+<li>Decizia CIS nr. 27 din 25.07.2025 (fără URL verificat)</li>
+<li>Curtea Constituțională — Hotărârea nr. 7/2026 (30.06.2026)</li>
+<li>Ministerul Justiției — comunicat din 22.07.2026; Curtea de Apel Centru — încheierea din 19.08.2025</li>
+</ul>
+</section>
+</main>
+<script>window.addEventListener('message',e=>{if(e.source===parent&&e.data==='osint-print')window.print()})</script><script>document.addEventListener('click',function(e){const a=e.target.closest&&e.target.closest('a[data-portal-route]');if(!a||parent===window)return;e.preventDefault();e.stopImmediatePropagation();parent.postMessage({type:'osint-route',route:a.dataset.portalRoute,anchor:a.dataset.portalAnchor||''},'*')},true);window.addEventListener('message',function(e){if(e.source!==parent||!e.data||e.data.type!=='osint-anchor')return;const el=document.getElementById(e.data.anchor);if(el){for(let p=el.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;el.scrollIntoView({block:'start'})}});</script><script>document.addEventListener('click',function(e){const a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;const id=decodeURIComponent(a.getAttribute('href').slice(1));const el=document.getElementById(id);if(!el)return;e.preventDefault();for(let p=el.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;el.scrollIntoView({block:'start',behavior:'smooth'})},true);</script></body>
+</html>

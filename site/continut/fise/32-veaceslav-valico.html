@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+
+<html lang="ro">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FIȘA OSINT NR. 31 – VEACESLAV VALICO</title>
+<style>
+    :root {
+      --bg-page: #f4f6f9;
+      --bg-card: #ffffff;
+      --bg-subtle: #f8fafc;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --accent: #0f172a;
+      --accent-blue: #1d4ed8;
+      --border: #e2e8f0;
+      --badge-bg: #fef2f2;
+      --badge-text: #991b1b;
+      --badge-border: #fecaca;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+      color: var(--text-main);
+      background-color: var(--bg-page);
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 32px 36px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+    }
+
+    header.doc-header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 22px;
+      margin-bottom: 28px;
+    }
+
+    header.doc-header h1 {
+      margin: 0 0 8px 0;
+      font-size: 1.65rem;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+    }
+
+    .meta-line {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .profile-box {
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+      margin-top: 14px;
+    }
+
+    .profile-photo-wrap {
+      flex: 0 0 156px;
+      text-align: center;
+    }
+
+    .profile-photo-wrap img {
+      width: 156px;
+      height: 156px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    .status-badge {
+      display: inline-block;
+      margin-top: 4px;
+      margin-bottom: 10px;
+      padding: 3px 10px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--badge-text);
+      background: var(--badge-bg);
+      border: 1px solid var(--badge-border);
+      border-radius: 999px;
+    }
+
+    .profile-details p {
+      margin: 6px 0;
+    }
+
+    .profile-details ul {
+      margin: 8px 0 0 0;
+      padding-left: 20px;
+    }
+
+    .profile-details li {
+      margin-bottom: 6px;
+    }
+
+    section {
+      margin-top: 30px;
+    }
+
+    section h2 {
+      font-size: 1.2rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin: 0 0 14px 0;
+    }
+
+    section h3 {
+      font-size: 1rem;
+      color: var(--text-main);
+      margin: 18px 0 10px 0;
+    }
+
+    p {
+      margin: 10px 0;
+    }
+
+    ul {
+      margin: 8px 0 14px 0;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 16px 0;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background-color: var(--bg-subtle);
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    tr:nth-child(even) td {
+      background-color: #fcfcfd;
+    }
+
+    .note-box {
+      background: var(--bg-subtle);
+      border-left: 4px solid var(--accent-blue);
+      padding: 12px 16px;
+      border-radius: 0 6px 6px 0;
+      margin: 14px 0;
+      font-size: 0.94rem;
+    }
+
+    .status-footer {
+      margin-top: 20px;
+      padding: 14px 16px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-weight: 500;
+    }
+
+    a {
+      color: var(--accent-blue);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 680px) {
+      .container {
+        padding: 20px 16px;
+      }
+
+      .profile-box {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      table {
+        display: block;
+        overflow-x: auto;
+      }
+    }
+  </style>
+<style>body{background:#f3f6fb!important;color:#192d45!important;font-family:system-ui,-apple-system,Segoe UI,sans-serif!important} .panel,.card{border:1px solid #dce5ef!important;box-shadow:0 3px 14px #183b5b07!important;border-radius:15px!important} a{color:#1657a6!important;overflow-wrap:anywhere} a:focus-visible,button:focus-visible{outline:3px solid #77acf4;outline-offset:3px} table{font-variant-numeric:tabular-nums} img{max-width:100%} .top a,header a{color:inherit!important} @media print{body{background:white!important}}</style><style id="document-modern-css">
+/* Shared modern document styling — all embedded views */
+:root{--document-ink:#172e46;--document-blue:#155fae;--document-line:#d7e1ec;--document-bg:#edf3f9;color-scheme:light}
+html{scroll-padding-top:18px}body{background:var(--document-bg)!important;color:var(--document-ink)!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;line-height:1.67;-webkit-font-smoothing:antialiased}
+.panel,.card{border:1px solid var(--document-line)!important;border-radius:16px!important;box-shadow:0 5px 20px #163c5e0b!important}.panel h2,.card h2{color:#193d61;font-weight:740;letter-spacing:-.3px}.panel h2{border-bottom-color:#dce6ef}.panel h3,.card h3{color:#244b71}.panel p,.card p{overflow-wrap:break-word}.panel a,.card a{color:#155fae!important;text-underline-offset:3px}.source-link{background:#e9f2fd!important;border-radius:6px;padding:3px 7px!important;color:#155fae!important;font-weight:650;text-decoration:none}.source-link:hover{background:#d9eafd!important;text-decoration:underline}.table-wrap,.tablewrap{overflow-x:auto;border-radius:10px;max-width:100%}table{font-variant-numeric:tabular-nums;overflow-wrap:break-word}th{background:#e9f1fa;color:#294d71}th,td{border-color:#dce6f0;line-height:1.55}td a{overflow-wrap:anywhere}tbody tr:hover td{background:#edf5fd!important}details{border-radius:10px}summary{cursor:pointer;padding:8px 0;font-weight:650;color:#214b76}summary:hover{color:#155fae}.note,.notice{line-height:1.65}.case,.event{border-radius:9px}.facts,.metrics{gap:12px}.fact{border:1px solid #dbe6f1;border-radius:12px;background:#f4f8fc}.fact strong{font-variant-numeric:tabular-nums}.capture img,.annex img{max-width:100%;height:auto}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #347ed1;outline-offset:3px}button{font-family:inherit}img{max-width:100%}
+@media(max-width:600px){.panel,.card{padding:16px!important;border-radius:13px!important}.panel h2,.card h2{font-size:18px}.panel th,.panel td{padding:8px!important;font-size:12px;overflow-wrap:anywhere}.table-wrap,.tablewrap{overflow:auto}.panel svg,.card svg{max-width:100%;height:auto}.panel p,.card p{font-size:14px}.profile{flex-wrap:wrap}.profile-box{flex-wrap:wrap}.profile-details{min-width:0}h1{overflow-wrap:anywhere}.barrow{grid-template-columns:minmax(85px,1fr) 1fr 32px!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+@media print{body{background:#fff!important;color:#172e46!important}.panel,.card{box-shadow:none!important;border:1px solid #c9d5e0!important}.source-link{background:none!important;color:#155fae!important}.panel h2{break-after:avoid}tbody tr:hover td{background:inherit!important}}
+
+@media screen{.container{border-radius:16px;box-shadow:0 5px 22px #193b5b0d}.doc-header{border-color:#2665a1!important}.profile-box{border-radius:12px!important}}</style><style>.portal-link{color:#155fae!important;text-decoration:underline;text-underline-offset:3px;font-weight:650}.portal-link:hover{color:#0d3e77!important}#registru-initial-completari summary,#referinte-cronologice summary{cursor:pointer;color:#215a91}</style><style>.ssot-link{color:#145da5!important;font-weight:600;text-decoration:underline;text-underline-offset:3px;font-size:.92em}.ssot-link:hover{color:#09386a!important}.ssot-toolbar{background:#eef5fc;border:1px solid #cfdfef;border-radius:12px;padding:12px;margin:12px 0;display:flex;gap:14px;flex-wrap:wrap}</style><style id="portrait-display">/* Corecție de afișare a portretelor, fără alterarea imaginilor originale. */
+.profile > img, .profile-photo-wrap > img, .hero img[alt*="Fotografie aprobată"] {filter:contrast(1.12) saturate(1.10);opacity:1;image-rendering:auto;}
+@media print{.profile > img,.profile-photo-wrap > img,.hero img[alt*="Fotografie aprobată"]{filter:none!important}}
+</style></head>
+<body><div style="margin:12px auto;padding:10px 16px;max-width:980px;background:#eef5fc;border:1px solid #cbddec;border-radius:8px;color:#24456a;font:14px system-ui,sans-serif">Poziția în catalog: 31 din 31 · Identificatorul istoric al fișei: 32 (păstrat pentru trasabilitate).</div><div class="ssot-toolbar"><a class="ssot-link" href="/">← Catalog</a><a class="ssot-link" href="/registru/acte.html">Biblioteca actelor</a><a class="ssot-link" href="/registru/evenimente.html">Evenimente comune</a><a class="ssot-link" href="/registru/surse.html">Indexul surselor</a></div>
+<div class="container">
+<header class="doc-header">
+<h1>FIȘA OSINT NR. 31 – VEACESLAV VALICO</h1>
+<div class="meta-line">
+<strong>Data de referință:</strong> 27.11.2026 <em>(actualizare imagine profil: 30.11.2026)</em>
+</div>
+<div class="profile-box">
+<div class="profile-photo-wrap">
+<img data-portret alt="Veaceslav Valico – fotografie de profil" src="/portrete/32-veaceslav-valico.jpg" style="width:156px;height:156px;object-fit:cover;border-radius:8px;border:1px solid #e2e8f0;display:block;"/>
+</div>
+<div class="profile-details">
+<p><strong>Subiect:</strong> Veaceslav VALICO — Activist civic și fost candidat la alegerile parlamentare din Republica Moldova.</p>
+<div><span class="status-badge">Inclus în listele de sancțiuni</span></div>
+<p><strong>Prima sancționare europeană:</strong> 15.07.2025.</p>
+<p><strong>Sursa imaginii:</strong> <a href="https://moldova.mom-gmr.org/ro/media/socialmedia/outlet/veaceslav-valico-98194/" rel="noopener noreferrer" target="_blank">Media Ownership Monitor Moldova (MOM-GMR) – Profil Veaceslav Valico</a> <em>(imagine aprobată)</em>.</p>
+<p class="src"><strong>Atribuirea imaginii:</strong> pagina MOM are textul alternativ „Picture of Veaceslav Valico”, fără autor sau licență. Atribuirea persoanei se bazează pe această pagină și pe indicația utilizatorului și nu a fost verificată independent. Analiza sursei: profilul MOM din 2024 nu are dată de actualizare, iar afirmațiile despre persoană sunt ale paginii, nu constatări verificate. Trimiterea la Myrotvorets nu este inclusă ca temei.</p>
+</div>
+</div>
+</header>
+<section id="sec-1">
+<h2>1. Identificare</h2>
+<table>
+<thead>
+<tr>
+<th>Rubrica</th>
+<th>Date documentate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nume și prenume conform EUR-Lex</td>
+<td>Veaceslav VALICO</td>
+</tr>
+<tr>
+<td>Variante nominale</td>
+<td>Vaceslav Valico, Вячеслав Валико, Вячеслав Валько</td>
+</tr>
+<tr>
+<td>Cetățenie</td>
+<td>Republica Moldova</td>
+</tr>
+<tr>
+<td>Activitate publică</td>
+<td>Activist civic, fost candidat la funcția de deputat</td>
+</tr>
+<tr>
+<td>Identificator european (OpenSanctions)</td>
+<td><strong>EU.13455.68</strong></td>
+</tr>
+<tr>
+<td>Identificator profil MOM Moldova</td>
+<td><code>veaceslav-valico-98194</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Surse:</strong> Decizia (PESC) 2025/1443; Stop Fals – profilul publicat la 19.07.2024; OpenSanctions; Media Ownership Monitor Moldova.</p>
+</section>
+<section id="sec-2">
+<h2>2. Cronologia sancțiunilor internaționale</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Jurisdicția</th>
+<th>Sursa / Actul</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>15.07.2025</td>
+<td>Uniunea Europeană</td>
+<td>Decizia (PESC) 2025/1443</td>
+</tr>
+<tr>
+<td>15.07.2025</td>
+<td>Uniunea Europeană</td>
+<td>Regulamentul (UE) 2025/1444</td>
+</tr>
+<tr>
+<td>Iulie 2025</td>
+<td>Monaco</td>
+<td>Înregistrare secundară în OpenSanctions</td>
+</tr>
+<tr>
+<td>August 2025</td>
+<td>Canada</td>
+<td>Global Affairs Canada</td>
+</tr>
+<tr>
+<td>05.09.2025</td>
+<td>Republica Moldova</td>
+<td>Decizia CIS nr. 32 privind aplicarea sancțiunilor internaționale</td>
+</tr>
+<tr>
+<td>13.07.2026</td>
+<td>Uniunea Europeană</td>
+<td>Menținerea nominală în regulamentul consolidat</td>
+</tr>
+</tbody>
+</table>
+<div class="note-box">
+<strong>Precizare cronologică:</strong> Valico a fost sancționat înaintea persoanelor incluse în lista europeană în iunie 2026. La consolidarea raportului, fișele trebuie sortate după data primei desemnări, păstrând numerele de identificare deja aprobate.
+      </div>
+</section>
+<section id="sec-3">
+<h2>3. Motivarea oficială a sancțiunilor</h2>
+<p>Potrivit Consiliului UE, desemnarea lui Veaceslav Valico are la bază trei circumstanțe principale:</p>
+<ul>
+<li>Presupusa participare, împreună cu <a class="portal-link" href="/fise/21-anatoli-prizenko.html">Anatoli Prizenko</a>, la operațiunea de ingerință desfășurată în Franța în octombrie 2023, privind inscripționarea unor stele ale lui David în spațiul public.</li>
+<li>Implicarea în diseminarea sistematică a dezinformării în Republica Moldova și Ucraina.</li>
+<li>Asocierea cu <a class="portal-link" href="/fise/21-anatoli-prizenko.html">Anatoli Prizenko</a>, despre care Consiliul UE afirmă că precedă evenimentele din Franța.</li>
+</ul>
+<p><strong>Surse primare:</strong></p>
+<ul>
+<li>Decizia (PESC) 2025/1443 din 15.07.2025 – motivarea oficială în limba română (EUR-Lex – documentul original).</li>
+<li>Regulamentul de punere în aplicare (UE) 2025/1444 – documentul original în limba română, poziția 42, pagina 5.</li>
+<li>Documentul Consiliului UE ST-10785-2025-INIT <em>(notat și ST-10787-2025-INIT în versiunea inițială)</em> – documentul original în limba română.</li>
+<li>Regulamentul consolidat la 13.07.2026 – EUR-Lex, versiunea consolidată.</li>
+</ul>
+<p>Motivarea individuală este concordantă în aceste documente. Acestea sunt constatările autorității sancționatoare, nu constatările unei instanțe penale.</p>
+</section>
+<section id="sec-4">
+<h2>4. Cadrul normativ aplicabil</h2>
+<table>
+<thead>
+<tr>
+<th>Actul normativ</th>
+<th>Obiectul reglementării</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Decizia (PESC) 2024/2643 · <a class="ssot-link" href="/registru/acte.html#act-2024-2643">Fișa actului ↗</a></td>
+<td><a class="ssot-link" href="/registru/acte.html#act-2024-2643">Cadrul comun →</a></td>
+</tr>
+<tr>
+<td>Regulamentul (UE) 2024/2642 · <a class="ssot-link" href="/registru/acte.html#act-2024-2642">Fișa actului ↗</a></td>
+<td><a class="ssot-link" href="/registru/acte.html#act-2024-2642">Cadrul comun →</a></td>
+</tr>
+<tr>
+<td>Decizia (PESC) 2025/1443 · <a class="ssot-link" href="/registru/acte.html#act-2025-1443">Fișa actului ↗</a></td>
+<td>Includerea nominală a lui Valico</td>
+</tr>
+<tr>
+<td>Regulamentul (UE) 2025/1444 · <a class="ssot-link" href="/registru/acte.html#act-2025-1444">Fișa actului ↗</a></td>
+<td>Implementarea măsurilor restrictive individuale</td>
+</tr>
+<tr>
+<td>Regulamentul canadian SOR/2023-109</td>
+<td>Măsurile economice restrictive privind Republica Moldova</td>
+</tr>
+</tbody>
+</table>
+<p>La <strong>08.10.2026</strong>, Consiliul UE a prelungit regimul măsurilor restrictive privind activitățile destabilizatoare ale Federației Ruse până la <strong>09.10.2027</strong>.</p>
+<p><strong>Sursa:</strong> Consiliul UE – comunicatul oficial din 08.10.2026.</p>
+</section>
+<section id="sec-5">
+<h2>5. Activitate politică și investigații jurnalistice</h2>
+<ul>
+<li><strong>Stop Fals – 19.07.2024:</strong> Investigația examinează activitatea politică anterioară a lui Valico, candidaturile parlamentare și declarațiile publice referitoare la securitatea Republicii Moldova, războiul din Ucraina și integrarea europeană. Articolul a fost actualizat în iulie 2025, după instituirea sancțiunilor europene, fără a documenta distinct activități noi desfășurate după sancționare.</li>
+<li><strong>Moldova 1 – aplicarea sancțiunilor naționale:</strong> Materialul documentează blocarea fondurilor prin deciziile SFS și participarea anterioară a lui Valico la alegerile parlamentare anticipate din 11.07.2021, în calitate de candidat independent.</li>
+<li><strong>Ziarul de Gardă – octombrie 2026:</strong> Publicația examinează prelungirea sancțiunilor europene privind activitățile destabilizatoare ale Rusiei, inclusiv măsurile aplicabile lui Veaceslav Valico.</li>
+<li><strong>Media Ownership Monitor (MOM) Moldova:</strong> Documentează profilul actorului în ecosistemul <em>social media</em> și de influență informațională din Republica Moldova (<code>veaceslav-valico-98194</code>).</li>
+</ul>
+</section>
+<section id="sec-6">
+<h2>6. Investigații penale și litigii judiciare</h2>
+<p>Căutările nominale efectuate în sursele publice nu au furnizat rezultate relevante privind contestarea sancțiunilor individuale aplicabile lui Veaceslav Valico.</p>
+<table>
+<thead>
+<tr>
+<th>Element verificat / Procedura</th>
+<th>Rezultatul verificării</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Implicarea în incidentele din Franța, octombrie 2023</td>
+<td>Invocată oficial în motivarea sancțiunilor UE</td>
+</tr>
+<tr>
+<td>Dosar penal individual în Franța</td>
+<td>Neconfirmat</td>
+</tr>
+<tr>
+<td>Dosar penal individual în Republica Moldova</td>
+<td>Neconfirmat</td>
+</tr>
+<tr>
+<td>Condamnare penală individuală</td>
+<td>Neconfirmată</td>
+</tr>
+<tr>
+<td>Acțiune în anulare la Tribunalul UE</td>
+<td>Neidentificată în rezultatele căutării nominale</td>
+</tr>
+<tr>
+<td>Contestarea măsurilor restrictive naționale / deciziei SFS</td>
+<td>Neconfirmată</td>
+</tr>
+<tr>
+<td>Hotărâre privind anularea sancțiunilor</td>
+<td>Neidentificată</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Precizări și limite metodologice:</strong></p>
+<ul>
+<li>Nu trebuie transferat automat asupra lui Veaceslav Valico statutul procesual atribuit lui <a class="portal-link" href="/fise/21-anatoli-prizenko.html">Anatoli Prizenko</a> în fișa nr. 21.</li>
+<li>Căutarea în rezultatele publice indexate nu echivalează cu verificarea exhaustivă a tuturor dosarelor judiciare.</li>
+</ul>
+<p><strong>Sursa juridică:</strong> Regulamentul (UE) 2025/1444.</p>
+</section>
+<section id="sec-7">
+<h2>7. Republica Moldova – aplicarea măsurilor restrictive și deciziile individuale SFS</h2>
+<p>În baza deciziei Consiliului Interinstituțional de Supervizare (CIS) din <strong>05.09.2025</strong>, privind punerea în aplicare a sancțiunilor internaționale ale Canadei, Serviciul Fiscal de Stat (SFS) a dispus blocarea fondurilor și resurselor economice deținute de Veaceslav Valico.</p>
+<h3>A. Datele implementării și ale actului CIS</h3>
+<table>
+<thead>
+<tr>
+<th>Rubrica</th>
+<th>Date documentate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Autoritatea emitentă / de implementare</td>
+<td>Serviciul Fiscal de Stat (SFS)</td>
+</tr>
+<tr>
+<td>Semnatar</td>
+<td>Olga Golban, directoarea SFS</td>
+</tr>
+<tr>
+<td>Data deciziei CIS</td>
+<td>05.09.2025</td>
+</tr>
+<tr>
+<td>Actul național de aliniere</td>
+<td>Decizia CIS nr. 31 din 05.09.2025 (Alinierea la măsurile restrictive internaționale ale Canadei)</td>
+</tr>
+<tr>
+<td>Actul național de punere în aplicare</td>
+<td>Decizia CIS nr. 32 din 05.09.2025 (Anexa, poziția nominală <strong>nr. 12</strong>)</td>
+</tr>
+<tr>
+<td>Temeiul legal</td>
+<td>Art. 11 alin. (7) și art. 29 din Legea nr. 25/2016</td>
+</tr>
+<tr>
+<td>Măsura restrictivă</td>
+<td>Blocarea fondurilor și resurselor economice</td>
+</tr>
+<tr>
+<td>Includerea în actul național consolidat</td>
+<td>Confirmată (Decizia CIS nr. 22, versiunea consolidată din aprilie 2026)</td>
+</tr>
+</tbody>
+</table>
+<h3>B. Publicarea în Monitorul Oficial și deciziile individuale SFS</h3>
+<table>
+<thead>
+<tr>
+<th>Rubrica</th>
+<th>Date confirmate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monitorul Oficial</td>
+<td>Nr. 486–489</td>
+</tr>
+<tr>
+<td>Data publicării</td>
+<td>16.09.2025</td>
+</tr>
+<tr>
+<td>Secțiunea</td>
+<td>Partea III – Acte ale Serviciului Fiscal de Stat</td>
+</tr>
+<tr>
+<td>Pozițiile din cuprins</td>
+<td>820–831</td>
+</tr>
+<tr>
+<td>Numerele deciziilor SFS</td>
+<td>176–187 (12 decizii de blocare)</td>
+</tr>
+<tr>
+<td>Data adoptării deciziilor SFS</td>
+<td>09.09.2025</td>
+</tr>
+<tr>
+<td>Numărul exact al deciziei individuale SFS</td>
+<td>Neconfirmat</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Surse:</strong></p>
+<ul>
+<li>Decizia CIS nr. 32 din 05.09.2025 – documentul original (consultat textual; poziția nominală nr. 12 confirmată).</li>
+<li>Monitorul Oficial nr. 486–489 din 16.09.2025 (cuprinsul integral consultat).</li>
+<li>Guvernul RM – Decizia CIS nr. 22, versiunea consolidată din aprilie 2026.</li>
+<li>Moldpres – articolele care reproduc prevederi din decizia individuală SFS și relatarea suplimentară privind publicarea altor decizii SFS care îl vizează nominal pe Valico.</li>
+<li>Moldova 1, Radio Moldova, UNIMEDIA.</li>
+</ul>
+<div class="note-box">
+<strong>Limita verificării:</strong> Cuprinsul oficial al <em>Monitorului Oficial</em> confirmă numerele celor 12 decizii de blocare (176–187), însă nu individualizează destinatarii acestora, iar accesul la textele integrale este condiționat de abonament. Articolele Moldpres au fost consultate integral (inclusiv pasajele reproduse din decizie), însă textul original SFS și numărul exact al actului individual aplicabil lui Valico rămân neconfirmate.
+      </div>
+</section>
+<section id="sec-8">
+<h2>8. Activitate ulterioară sancționării</h2>
+<table>
+<thead>
+<tr>
+<th>Perioada</th>
+<th>Evenimentul documentat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>August 2025</td>
+<td>Includerea în regimul sancțiunilor canadiene</td>
+</tr>
+<tr>
+<td>Septembrie 2025</td>
+<td>Aplicarea măsurilor restrictive în Republica Moldova (Decizia CIS nr. 32 și deciziile SFS)</td>
+</tr>
+<tr>
+<td>Aprilie 2026</td>
+<td>Menținerea nominală în actul național consolidat</td>
+</tr>
+<tr>
+<td>Iulie 2026</td>
+<td>Menținerea în regulamentul consolidat al UE</td>
+</tr>
+<tr>
+<td>Octombrie 2026</td>
+<td>Prelungirea regimului european de sancțiuni</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Surse:</strong> Canada, Guvernul RM, EUR-Lex, Consiliul UE.</p>
+<p>Aceste evoluții confirmă aplicarea și menținerea măsurilor restrictive, nu demonstrează independent continuarea activităților incriminate după 15.07.2025.</p>
+</section>
+<section id="sec-9">
+<h2>9. Încetarea activităților și disocierea publică</h2>
+<p>Nu au fost identificate declarații publice verificate prin care Veaceslav Valico să anunțe explicit disocierea de activitățile menționate în motivarea sancțiunilor.</p>
+<table>
+<thead>
+<tr>
+<th>Indicator</th>
+<th>Rezultatul documentării</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Continuarea activităților după 15.07.2025</td>
+<td>Neconfirmată independent</td>
+</tr>
+<tr>
+<td>Încetarea efectivă a activităților</td>
+<td>Neconfirmată</td>
+</tr>
+<tr>
+<td>Declarație publică de disociere</td>
+<td>Neidentificată</td>
+</tr>
+<tr>
+<td>Retragerea din activitatea publică</td>
+<td>Neconfirmată</td>
+</tr>
+<tr>
+<td>Ridicarea sancțiunilor europene</td>
+<td>Neconfirmată</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sursa:</strong> Stop Fals – investigația originală din 19.07.2024 și actualizările ulterioare.</p>
+<p><strong>Statut documentar:</strong> încetarea activităților și disocierea publică rămân neconfirmate.</p>
+</section>
+<section id="sec-10">
+<h2>10. Narative documentate în investigațiile de fact-checking</h2>
+<table>
+<thead>
+<tr>
+<th>Tematica</th>
+<th>Constatările atribuite publicației Stop Fals</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Implicarea Republicii Moldova într-un război</td>
+<td>Mesaje alarmiste privind presupusa pregătire a unui conflict militar</td>
+</tr>
+<tr>
+<td>Repetarea scenariului ucrainean</td>
+<td>Afirmații privind presupusa reproducere a situației din Ucraina</td>
+</tr>
+<tr>
+<td>Referendumul constituțional privind UE</td>
+<td>Asocierea integrării europene cu implicarea într-un conflict militar</td>
+</tr>
+<tr>
+<td>Politica occidentală</td>
+<td>Atribuirea responsabilității pentru prelungirea războiului din Ucraina statelor occidentale</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sursa:</strong> Stop Fals – analiza declarațiilor publice din 2023–2024.</p>
+<p>Materialul documentează activitatea anterioară sancționării. Nu permite stabilirea intensității actuale a activității informaționale în noiembrie 2026.</p>
+</section>
+<section id="sec-11">
+<h2>11. RAV – contextul documentat în surse publice</h2>
+<table>
+<thead>
+<tr>
+<th>Dimensiunea</th>
+<th>Aspectele reflectate în documentele publice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riscuri informaționale</td>
+<td>Manipularea informațiilor și amplificarea temerilor colective</td>
+</tr>
+<tr>
+<td>Amenințări hibride</td>
+<td>Operațiuni de ingerință atribuite Federației Ruse</td>
+</tr>
+<tr>
+<td>Vulnerabilități societale</td>
+<td>Exploatarea tensiunilor politice și a preocupărilor privind securitatea regională</td>
+</tr>
+<tr>
+<td>Dimensiunea transfrontalieră</td>
+<td>Incidentele din Franța menționate în motivarea sancțiunilor europene</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Surse:</strong> Consiliul UE – motivarea oficială, Stop Fals.</p>
+<p>Rubrica sintetizează constatările publice ale instituțiilor și organizațiilor citate, fără a constitui o evaluare operativă individuală.</p>
+</section>
+<section id="sec-12">
+<h2>12. Statutul sancțiunilor internaționale (consolidat)</h2>
+<table>
+<thead>
+<tr>
+<th>Jurisdicția</th>
+<th>Statut documentar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🇪🇺 Uniunea Europeană</td>
+<td>Includere și menținere confirmate (ID: EU.13455.68)</td>
+</tr>
+<tr>
+<td>🇨🇦 Canada</td>
+<td>Includere confirmată în legislația consolidată, poziția 28</td>
+</tr>
+<tr>
+<td>🇲🇩 Republica Moldova</td>
+<td>Includere în actul național confirmată (Decizia CIS nr. 32, poz. 12)</td>
+</tr>
+<tr>
+<td>🇫🇷 Franța</td>
+<td>Evidența implementării sancțiunilor UE</td>
+</tr>
+<tr>
+<td>🇧🇪 Belgia</td>
+<td>Evidența implementării sancțiunilor UE</td>
+</tr>
+<tr>
+<td>🇲🇨 Monaco</td>
+<td>Înregistrare în registru secundar (OpenSanctions)</td>
+</tr>
+<tr>
+<td>🇨🇭 Elveția</td>
+<td>Sancționare autonomă neconfirmată (Portalul SECO accesat; lista XML nu a putut fi procesată; SSID neidentificat; OpenSanctions nu indică o desemnare elvețiană)</td>
+</tr>
+<tr>
+<td>🇺🇦 Ucraina</td>
+<td>Sancționare autonomă neconfirmată</td>
+</tr>
+<tr>
+<td>🇬🇧 Regatul Unit</td>
+<td>Neconfirmat</td>
+</tr>
+<tr>
+<td>🇺🇸 SUA</td>
+<td>Neconfirmat</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Precizare metodologică (Elveția):</strong> Absența unei înregistrări elvețiene în OpenSanctions nu este suficientă pentru excluderea categorică a unei asemenea sancțiuni.</p>
+<p><strong>Surse:</strong> EUR-Lex, Canada – legislația consolidată, Guvernul RM, OpenSanctions, SECO – registrul oficial al persoanelor sancționate.</p>
+</section>
+<section id="sec-13">
+<h2>13. Concluzie actualizată</h2>
+<p>Veaceslav VALICO a fost inclus în lista sancțiunilor Uniunii Europene la 15.07.2025, prin Decizia (PESC) 2025/1443 și Regulamentul de punere în aplicare (UE) 2025/1444.</p>
+<p>În Republica Moldova, acesta figurează la poziția nr. 12 din anexa Deciziei CIS nr. 32 din 05.09.2025, privind punerea în aplicare a măsurilor restrictive internaționale ale Canadei.</p>
+<p>La 16.09.2025, în <em>Monitorul Oficial</em> nr. 486–489, au fost publicate deciziile SFS nr. 176–187 din 09.09.2025 privind blocarea fondurilor și resurselor economice. Aplicarea măsurilor în privința lui Valico este documentată jurnalistic, însă numărul exact al deciziei individuale nu a fost confirmat.</p>
+<p>La 27.11.2026, existența unei acțiuni în anularea sancțiunilor, desemnarea individuală în Elveția, încetarea efectivă a activităților incriminate și disocierea publică de acestea rămân neconfirmate.</p>
+<p><strong>Surse:</strong></p>
+<ul>
+<li>Decizia (PESC) 2025/1443</li>
+<li>Regulamentul (UE) 2025/1444</li>
+<li>Decizia CIS nr. 32</li>
+<li>Monitorul Oficial nr. 486–489</li>
+<li>Moldpres – aplicarea deciziilor SFS</li>
+<li>SECO – registrul oficial</li>
+</ul>
+</section>
+<section id="sec-14">
+<h2>14. Autoverificarea surselor și a documentelor accesate efectiv</h2>
+<table>
+<thead>
+<tr>
+<th>Document / Sursă</th>
+<th>Rezultatul accesării / verificării</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Documentul Consiliului UE ST-10785-2025-INIT</td>
+<td>PDF consultat textual; prima pagină verificată vizual</td>
+</tr>
+<tr>
+<td>Decizia CIS nr. 32</td>
+<td>Text consultat și poziția nominală confirmată</td>
+</tr>
+<tr>
+<td>Decizia CIS nr. 31</td>
+<td>Accesarea a eșuat – timeout</td>
+</tr>
+<tr>
+<td>Verificarea vizuală a Deciziei CIS nr. 32</td>
+<td>Eroare HTTP 403</td>
+</tr>
+<tr>
+<td>Monitorul Oficial nr. 486–489</td>
+<td>Cuprinsul integral consultat</td>
+</tr>
+<tr>
+<td>Moldpres</td>
+<td>Articolele consultate</td>
+</tr>
+<tr>
+<td>Stop Fals</td>
+<td>Investigația consultată integral</td>
+</tr>
+<tr>
+<td>Media Ownership Monitor (MOM) Moldova</td>
+<td>Profil integrat în fișă (<code>veaceslav-valico-98194</code>); identitatea persoanei din imagine nu a fost verificată</td>
+</tr>
+<tr>
+<td>OpenSanctions</td>
+<td>Înregistrarea nominală consultată</td>
+</tr>
+<tr>
+<td>Portalul SECO</td>
+<td>Accesat</td>
+</tr>
+<tr>
+<td>Lista generală SECO</td>
+<td>Formatul XML nu a putut fi procesat</td>
+</tr>
+<tr>
+<td>Decizia individuală SFS</td>
+<td>Textul integral neconsultat</td>
+</tr>
+</tbody>
+</table>
+<div class="status-footer">
+        Statutul fișei nr. 31: completată cu rezultate documentare noi, imagine de profil aprobată (MOM Moldova) și limitele verificării consemnate explicit.
+      </div>
+</section>
+<section class="card"><h2>Surse recuperate din registrul consolidat</h2><p>Adrese preluate din sinteza furnizată, fără verificare externă nouă. Referințele fără adresă exactă rămân indicate textual.</p><ul><li><a href="https://eur-lex.europa.eu/eli/reg/2024/2642/2026-07-13/ron" rel="noopener noreferrer" target="_blank">EUR-Lex consolidat 13.07.2026</a></li><li><a href="https://moldova.mom-gmr.org/ro/media/socialmedia/outlet/veaceslav-valico-98194/" rel="noopener noreferrer" target="_blank">MOM Moldova</a></li></ul></section><section class="panel card" id="registru-initial-completari"><h2>Completări din registrul documentar inițial</h2><p class="note">Extras din sinteza anterioară, păstrat numai pentru elementele care nu au fost identificate integral în fișă. În caz de diferențe, versiunea individuală actualizată prevalează; aceste informații nu au fost reverificate.</p><details><summary>Consultă completările și referințele istorice</summary><h3>01 — Motivul desemnării, atribuit autorităților UE</h3><p>Activist civic și fost candidat la alegerile parlamentare; inclus în lista UE la 15.07.2025. Motivarea individuală este în fișa 31.</p><h3>02 — Temei normativ (încadrare provizorie din Excel)</h3><p>Reg. (UE) 2024/2642, consolidat la 13.07.2026. <a class="source-link" href="https://eur-lex.europa.eu/eli/reg/2024/2642/2026-07-13/ron" rel="noopener noreferrer" target="_blank">EUR-Lex — consolidat 13.07.2026</a></p><h3>03 — Informații din registrul inițial</h3><p><b>13.07.2026:</b> menținere nominală în regulamentul consolidat UE. <b>Aprilie 2026:</b> menținere în Decizia CIS nr. 22 (versiunea consolidată). <b>08.10.2026:</b> Consiliul UE prelungește regimul până la 09.10.2027.</p><h3>04 — Completări documentare și cronologie</h3><p>Desemnare individuală în Elveția: neconfirmată independent, registrul SECO nu a putut fi procesat în fișă. Există o acțiune în anularea sancțiunilor.</p><div class="note">Materialul documentează activitatea anterioară sancționării; nu permite stabilirea intensității activității din noiembrie 2026. <b>Încetarea activităților</b> și <b>disocierea publică</b> rămân neconfirmate.</div></details><details id="referinte-cronologice"><summary>Referințe cronologice din registrul inițial</summary><p>13.07.2026 · Regulamentul consolidat — <a href="https://eur-lex.europa.eu/eli/reg/2024/2642/2026-07-13/ron" rel="noopener noreferrer" target="_blank">https://eur-lex.europa.eu/eli/reg/2024/2642/2026-07-13/ron</a></p></details></section></div>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^='#']");if(!a)return;e.preventDefault();var id=decodeURIComponent(a.getAttribute("href").slice(1));var el=document.getElementById(id)||document.querySelector('[name="'+id+'"]');if(el)el.scrollIntoView({behavior:"smooth",block:"start"});},true);</script><script>let osintPrintState=[];window.addEventListener('beforeprint',()=>{osintPrintState=Array.from(document.querySelectorAll('details')).map(e=>[e,e.open]);osintPrintState.forEach(([e])=>e.open=true)});window.addEventListener('afterprint',()=>osintPrintState.forEach(([e,o])=>e.open=o));window.addEventListener('message',e=>{if(e.source===parent&&e.data==='osint-print')window.print()});</script><script>document.addEventListener('click',function(e){const a=e.target.closest&&e.target.closest('a[data-portal-route]');if(!a||parent===window)return;e.preventDefault();e.stopImmediatePropagation();parent.postMessage({type:'osint-route',route:a.dataset.portalRoute,anchor:a.dataset.portalAnchor||''},'*')},true);window.addEventListener('message',function(e){if(e.source!==parent||!e.data||e.data.type!=='osint-anchor')return;const el=document.getElementById(e.data.anchor);if(el){for(let p=el.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;el.scrollIntoView({block:'start'})}});</script><script>document.addEventListener('click',function(e){const a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;const id=decodeURIComponent(a.getAttribute('href').slice(1));const el=document.getElementById(id);if(!el)return;e.preventDefault();for(let p=el.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;el.scrollIntoView({block:'start',behavior:'smooth'})},true);</script></body>
+</html>
