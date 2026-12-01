@@ -270,24 +270,22 @@ def fmt_list_event(ev, matcher):
     kind, src, r, old = ev
     icon = {"ADĂUGARE": "🆕", "MODIFICARE": "✏️", "ELIMINARE": "❌"}[kind]
     who = ", ".join(matcher.name_of(n) for n in r.get("persons", []))
-    lines = [f"{icon} <b>{esc(src['label'])}: {kind.lower()}</b>",
-             f"Persoana: <b>{esc(who)}</b>" if who else
-             f"Persoană din regim, <b>neinclusă încă în registru</b>: {esc(r['names'][0] if r['names'] else r['id'])}",
-             f"Nume în listă: {esc('; '.join(r['names'][:4]))}"]
-    if r.get("programme"):
-        lines.append(f"Program/regim: {esc(r['programme'])}")
-    if r.get("date"):
-        lines.append(f"Data: {esc(r['date'])}")
+    title = f"{icon} <b>{esc(src['label'])}: {kind.lower()}" + (f" · {esc(who)}</b>" if who else "</b>")
+    sent = ("Persoană din regim, <b>neinclusă încă în registru</b>. " if not who else "")
+    sent += f"În listă: {esc('; '.join(r['names'][:3]))}"
+    extra = [x for x in (f"regim {esc(r['programme'])}" if r.get("programme") else "",
+                         f"desemnare {esc(r['date'])}" if r.get("date") else "") if x]
+    sent += f" ({', '.join(extra)})." if extra else "."
+    lines = [title, sent]
     if old:
         changed = [k for k in ("names", "programme", "date", "details") if old.get(k) != r.get(k)]
-        lines.append("Câmpuri schimbate: " + esc(", ".join(changed)))
-        for k in ("details",):
-            if k in changed:
-                for dk, dv in (r.get(k) or {}).items():
-                    if (old.get(k) or {}).get(dk) != dv:
-                        lines.append(f"• {esc(dk)}: {esc(str(dv))[:500]}")
+        diff = []
+        if "details" in changed:
+            diff = [f"{esc(dk)}: {esc(str(dv))[:400]}" for dk, dv in (r.get("details") or {}).items()
+                    if (old.get("details") or {}).get(dk) != dv]
+        lines.append(("S-a schimbat " + ("; ".join(diff) if diff else esc(", ".join(changed)))).rstrip(".") + ".")
     if r.get("url"):
-        lines.append(f'<a href="{esc(r["url"])}">Sursa oficială</a>')
+        lines[-1] += f' <a href="{esc(r["url"])}">Sursa oficială</a>.'
     return {"type": "list", "persons": r.get("persons", []), "text": "\n".join(lines),
             "item": {"title": f"{src['label']}: {kind.lower()} ({'; '.join(r['names'][:1])})",
                      "link": r.get("url", ""), "outlet": src["label"], "names": r["names"][:3],
@@ -379,18 +377,17 @@ def run_rss(src, matcher, state):
 
 
 def fmt_news(ev, matcher):
+    """O știre = un bloc scurt: titlu bold, apoi o frază cu hyperlinkul pe numele publicației."""
     it, hits = ev["item"], ev["persons"]
     who = ", ".join(matcher.name_of(n) for n in hits)
-    outlet = it.get("outlet") or source_outlet(it["title"])
-    lines = [f"📰 <b>{esc(ev['src'])}</b>" + (f" · {esc(outlet)}" if outlet else "")]
-    if who:
-        lines.append(f"Menționează: <b>{esc(who)}</b>")
-    lines.append(f'<a href="{esc(it.get("article") or it["link"])}">{esc(clean_title(it["title"]))}</a>')
+    outlet = it.get("outlet") or source_outlet(it["title"]) or domain(it.get("article") or it["link"])
+    url = it.get("article") or it["link"]
+    when = local(dt.datetime.fromisoformat(it["pub"])).strftime("%d.%m, ora %H:%M") if it.get("pub") else ""
+    sent = (f"Despre <b>{esc(who)}</b>, relatează " if who else "Relatează ") + f'<a href="{esc(url)}">{esc(outlet)}</a>'
+    sent += f", {when}." if when else "."
     if it.get("primary"):
-        lines.append("Sursa primară: " + ", ".join(f'<a href="{esc(u)}">{esc(domain(u))}</a>' for u in it["primary"][:3]))
-    if it.get("pub"):
-        lines.append(local(dt.datetime.fromisoformat(it["pub"])).strftime("%d.%m.%Y %H:%M"))
-    return "\n".join(lines)
+        sent += " Sursa primară: " + ", ".join(f'<a href="{esc(u)}">{esc(domain(u))}</a>' for u in it["primary"][:3]) + "."
+    return f"📰 <b>{esc(clean_title(it['title']))}</b>\n{sent}"
 
 
 def page_text(data, cfg):
@@ -721,29 +718,41 @@ def promote_candidates(state, matcher, cfg):
 
 
 def fmt_promoted(p):
-    lines = [f"🆕 <b>Monitorizare extinsă automat: {esc(p['name'])}</b>",
-             f"Apare în mai multe articole alături de: {esc(', '.join(p['linked_to']))}.", "Exemple:"]
-    lines += [f"• {esc(t)}" for t in p["motiv"]]
-    lines.append("<i>Persoana nu este sancționată; este doar urmărită în presă. Pentru a o scoate, adaug-o la „excluse” "
-                 "în data/persoane_auto.json.</i>")
-    return "\n".join(lines)
+    ex = "; ".join(f"„{esc(t)}”" for t in p["motiv"][:2])
+    return (f"🆕 <b>Monitorizare extinsă automat: {esc(p['name'])}</b>\n"
+            f"Apare în mai multe articole alături de {esc(', '.join(p['linked_to']))}, de exemplu {ex}. "
+            "<i>Persoana nu este sancționată, este doar urmărită în presă. Se scoate din monitorizare scriindu-i numele "
+            "la „excluse” în data/persoane_auto.json.</i>")
 
 
 # ───────────────────────── sumarul lunar și evaluarea RAV ─────────────────────────
 
-RAV_SYSTEM = """Ești analist OSINT care redactează în limba română un buletin lunar despre persoanele sancționate în legătură cu Republica Moldova.
-Lucrezi exclusiv cu materialele furnizate (mențiuni de presă, modificări în listele de sancțiuni, rezumatele fișelor). Nu adăuga fapte din afara lor.
-Reguli de formulare: descrii ce „a declarat”, „a anunțat”, „a decis” fiecare actor, cu trimitere la sursă ca [n]. Pentru fapte nedovedite printr-o hotărâre definitivă folosești „este acuzat” sau „potrivit [sursei]”. Nu califica persoanele; desemnarea într-o listă de sancțiuni nu este o condamnare.
-Structura răspunsului, text simplu fără Markdown (fără #, *, tabele):
-1. SINTEZA PERIOADEI: 3-5 propoziții cu principalele evoluții.
-2. EVOLUȚII PE PERSOANE: doar persoanele cu activitate în perioada analizată, câte 1-3 propoziții, cu trimiteri [n].
-3. EVALUARE RAV:
-   Riscuri: ... (nivel: scăzut / mediu / ridicat, cu motivarea)
-   Amenințări: ... (nivel și motivare)
-   Vulnerabilități: ... (nivel și motivare)
-4. INDICATORI DE URMĂRIT LUNA VIITOARE: 3-5 puncte.
-Dacă materialele sunt puține, spune explicit că evaluarea are încredere scăzută.
-Dacă nu există mențiuni noi în perioadă, scrie la punctul 1 că monitorizarea nu a identificat evoluții noi, omite punctul 2 și fă evaluarea RAV de fond pe baza rezumatelor fișelor, marcată ca „evaluare de fond, fără evenimente noi”."""
+RAV_SYSTEM = """Ești analist OSINT și redactezi în limba română un buletin lunar pentru un canal Telegram, citit pe telefon, despre persoanele sancționate în legătură cu Republica Moldova.
+Lucrezi exclusiv cu materialele furnizate (știri numerotate, modificări în listele de sancțiuni, rezumatele fișelor). Nu adăuga fapte din afara lor.
+Reguli de formulare: descrii ce „a declarat”, „a anunțat”, „a decis” fiecare actor. Pentru fapte nedovedite printr-o hotărâre definitivă folosești „este acuzat” sau „potrivit sursei”. Nu califica persoanele; desemnarea într-o listă de sancțiuni nu este o condamnare.
+Trimiterile la surse: scrii numărul știrii între acolade, {n}, exact în locul unde ar sta numele publicației; el va fi înlocuit automat cu numele publicației, ca hyperlink. Exemple: „relatează {12}”, „potrivit {3}”, „scrie {7}, iar {9} precizează că...”. Nu scrie separat numele publicației lângă {n} și nu face liste de surse.
+Răspunsul este DOAR un obiect JSON, fără alt text:
+{"sinteza": "1-2 propoziții despre tendința perioadei",
+ "teme": [{"emoji": "un singur emoji potrivit temei", "titlu": "titlu scurt, max 7 cuvinte", "text": "2-3 propoziții narative cu trimiteri {n}"}],
+ "rav": {"riscuri": "1-2 propoziții, cu nivelul (scăzut/mediu/ridicat)", "amenintari": "1-2 propoziții, cu nivelul", "vulnerabilitati": "1-2 propoziții, cu nivelul"},
+ "de_urmarit": ["max 3 indicatori scurți pentru luna viitoare"]}
+Folosește doar știrile care privesc perioada analizată și persoanele monitorizate; ignoră reluările unor evenimente mai vechi și știrile în care persoana e doar pomenită în treacăt. Grupează știrile pe teme (o temă = un subiect sau o persoană), maximum 6 teme, cele mai importante primele. Fiecare temă citează 1-3 surse, cele mai relevante. Textul total să fie concis: sub 2500 de caractere.
+Dacă nu există știri noi în perioadă, „teme” este o listă goală, „sinteza” spune că monitorizarea nu a identificat evoluții noi, iar evaluarea RAV se face de fond, pe baza fișelor.
+Dacă materialele sunt puține, spune în „sinteza” că evaluarea are încredere scăzută."""
+
+RAV_SCHEMA = {
+    "type": "object", "additionalProperties": False, "required": ["sinteza", "teme", "rav", "de_urmarit"],
+    "properties": {
+        "sinteza": {"type": "string"},
+        "teme": {"type": "array", "items": {"type": "object", "additionalProperties": False,
+                                            "required": ["emoji", "titlu", "text"],
+                                            "properties": {"emoji": {"type": "string"}, "titlu": {"type": "string"},
+                                                           "text": {"type": "string"}}}},
+        "rav": {"type": "object", "additionalProperties": False, "required": ["riscuri", "amenintari", "vulnerabilitati"],
+                "properties": {"riscuri": {"type": "string"}, "amenintari": {"type": "string"},
+                               "vulnerabilitati": {"type": "string"}}},
+        "de_urmarit": {"type": "array", "items": {"type": "string"}}}}
+
 
 MONTHS_RO = ["ianuarie", "februarie", "martie", "aprilie", "mai", "iunie", "iulie", "august", "septembrie",
              "octombrie", "noiembrie", "decembrie"]
@@ -800,7 +809,7 @@ def backfill_period(start, end, matcher, cfg):
                 kept.append(toks)
                 events.append({"type": "news", "persons": hits, "src": src["label"],
                                "item": {**it, "pub": pub.isoformat()}})
-    enrich_primary(events, cfg.get("primary_lookups_per_run", 25))
+    enrich_primary(events, cfg.get("primary_lookups_backfill", 60))  # linkul real al articolului + sursa primară
     record_mentions(events, matcher)
     print(f"Completare dosare {start}…{end}: {len(events)} știri găsite" + (f", {errors} căutări eșuate" if errors else ""))
     return len(events)
@@ -832,9 +841,77 @@ def period_mentions(start, end):
     return uniq
 
 
+def image_page(urls):
+    """Primul link de articol real (nu Google News, nu document oficial): Telegram afișează imaginea articolului."""
+    for u in urls:
+        d = domain(u or "")
+        if u and u.startswith("http") and "google." not in d and not any(d.endswith(o) for o in OFFICIAL_DOMAINS):
+            return u
+    return None
+
+
+def link_refs(text, uniq):
+    """Înlocuiește {n} (sau {n, m}) cu numele publicației, ca hyperlink. Textul e deja curățat de HTML."""
+    def one(i):
+        if 1 <= i <= len(uniq):
+            x = uniq[i - 1]
+            name = x.get("publicatie") or domain(x["link"]) or "sursa"
+            return f'<a href="{esc(x["link"])}">{esc(name)}</a>'
+        return ""
+
+    def rep(m):
+        refs = [one(int(n)) for n in re.findall(r"\d+", m.group(0))]
+        refs = [r for r in refs if r]
+        return " și ".join(refs) if refs else ""
+    out = re.sub(r"[{\[]\s*\d+(?:\s*[,;]\s*\d+)*\s*[}\]]", rep, text)
+    return re.sub(r"\s+([,.;:])", r"\1", out).strip()
+
+
+def render_report(label, uniq, per, sanctions, new_auto, rav):
+    """Construiește mesajul Telegram (HTML) în stilul canalului: blocuri scurte cu emoji și titlu, hyperlinkuri în text."""
+    top = sorted(per.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:3]
+    lines = [f"🗓 <b>Sumar lunar: {esc(label)}</b>"]
+    if uniq:
+        stat = f"{len(uniq)} {'știre' if len(uniq) == 1 else 'știri'}, {len(per)} {'persoană' if len(per) == 1 else 'persoane'} în atenția presei"
+        if top:
+            stat += "; cele mai menționate: " + ", ".join(f"{esc(n)} ({len(v)})" for n, v in top)
+        lines.append(f"<i>{stat}.</i>")
+    if isinstance(rav, dict) and rav.get("sinteza"):
+        lines.append(link_refs(esc(rav["sinteza"]), uniq))
+    elif not uniq:
+        lines.append("Monitorizarea nu a identificat știri sau modificări noi în această perioadă.")
+
+    if sanctions:
+        txt = "; ".join(f'<a href="{esc(x["link"])}">{esc(x["titlu"])}</a> ({esc(x["data"][8:10])}.{esc(x["data"][5:7])})'
+                        for x in sanctions[:5])
+        lines += ["", "🏛 <b>Modificări în listele de sancțiuni</b>", txt + "."]
+    if isinstance(rav, dict):
+        for t in rav.get("teme", [])[:6]:
+            lines += ["", f"{esc(t.get('emoji', '📌'))} <b>{esc(t.get('titlu', ''))}</b>", link_refs(esc(t.get("text", "")), uniq)]
+    elif uniq:  # fără analiza Claude: cele mai recente știri, câte un rând, cu linkul pe publicație
+        lines += ["", "📰 <b>Știri principale</b>"]
+        for x in sorted([x for x in uniq if x["tip"] != "sanctiune"], key=lambda x: x["data"], reverse=True)[:8]:
+            lines.append(f'• {esc(clean_title(x["titlu"]))}, relatează <a href="{esc(x["link"])}">'
+                         f'{esc(x.get("publicatie") or domain(x["link"]))}</a>.')
+    if new_auto:
+        lines += ["", "🆕 <b>Persoane noi în monitorizare</b>",
+                  "; ".join(f"{esc(p['name'])} (apare alături de {esc(', '.join(p['linked_to']))})" for p in new_auto) + "."]
+    if isinstance(rav, dict) and rav.get("rav"):
+        r = rav["rav"]
+        lines += ["", "📊 <b>Evaluare RAV</b>" + ("" if uniq else " <i>(de fond, pe baza fișelor)</i>"),
+                  f"<b>Riscuri:</b> {link_refs(esc(r.get('riscuri', '')), uniq)}",
+                  f"<b>Amenințări:</b> {link_refs(esc(r.get('amenintari', '')), uniq)}",
+                  f"<b>Vulnerabilități:</b> {link_refs(esc(r.get('vulnerabilitati', '')), uniq)}"]
+        if rav.get("de_urmarit"):
+            lines += ["", "🔭 <b>De urmărit</b>"] + [f"• {link_refs(esc(x), uniq)}" for x in rav["de_urmarit"][:3]]
+    elif isinstance(rav, str) and rav:
+        lines += ["", f"<i>{esc(rav)}</i>"]
+    return "\n".join(lines)
+
+
 def monthly_report(period_arg, matcher, state, cfg, tg, backfill=True):
-    """Sumarul perioadei: statistici din dosarele de mențiuni + evaluare RAV cu Claude (dacă există ANTHROPIC_API_KEY).
-    Trimite un singur mesaj; îl împarte doar dacă depășește limita Telegram. Secțiunile goale nu apar."""
+    """Sumarul perioadei, în stilul canalului: blocuri scurte, hyperlinkuri pe numele publicațiilor, evaluare RAV.
+    Un singur mesaj; se împarte (între blocuri) doar dacă depășește limita Telegram."""
     start, end, label, fname = report_period(period_arg)
     if backfill:
         try:
@@ -850,55 +927,51 @@ def monthly_report(period_arg, matcher, state, cfg, tg, backfill=True):
     new_auto = [p for p in auto if start.isoformat() <= p.get("since", "")[:10] <= end.isoformat()]
     sanctions = [x for x in uniq if x["tip"] == "sanctiune"]
 
-    head = [f"📊 <b>Sumar: {esc(label)}</b>"]
-    if uniq:
-        pl = lambda n, one, many: f"{n} {one if n == 1 else many}"  # noqa: E731
-        head.append(pl(len(uniq), "știre unică", "știri unice") + " · " + pl(len(per), "persoană cu activitate", "persoane cu activitate")
-                    + (" · " + pl(len(sanctions), "modificare în listele de sancțiuni", "modificări în listele de sancțiuni") if sanctions else "")
-                    + (" · " + pl(len(new_auto), "persoană nouă monitorizată", "persoane noi monitorizate") if new_auto else ""))
-        top = sorted(per.items(), key=lambda kv: (-len(kv[1]), kv[0]))
-        head += ["", "<b>Persoane menționate</b>"] + [f"• {esc(name)}: {len(v)}" for name, v in top[:12]]
-    else:
-        head.append("Monitorizarea nu a identificat știri sau modificări noi în această perioadă.")
-    if sanctions:
-        head += ["", "<b>Modificări în liste de sancțiuni</b>"] + [f"• {esc(x['data'])} {esc(x['titlu'])}" for x in sanctions]
-    if new_auto:
-        head += ["", "<b>Persoane adăugate automat în monitorizare</b>"] + [f"• {esc(p['name'])} (legat de {esc(', '.join(p['linked_to']))})" for p in new_auto]
-
-    analysis = None
     if os.environ.get("ANTHROPIC_API_KEY"):
-        analysis = rav_analysis(uniq, per, label, cfg)
+        rav = rav_analysis(uniq, per, label, cfg)
     elif uniq:
-        analysis = ("Evaluarea RAV automată nu a rulat: lipsește secretul ANTHROPIC_API_KEY în GitHub "
-                    "(Settings → Secrets and variables → Actions).")
-
-    body = list(head)
-    if analysis:
-        title = "Analiză și evaluare RAV" + ("" if uniq else " (evaluare de fond, pe baza fișelor)")
-        body += ["", f"<b>{title}</b>", "", esc(analysis)]
-    if uniq:
-        body += ["", "<b>Surse</b>"]
-        for i, x in enumerate(uniq, 1):
-            more = f" (+{', '.join(x['alte_publicatii'][:3])})" if x.get("alte_publicatii") else ""
-            body.append(f'[{i}] {esc(x["data"][8:10])}.{esc(x["data"][5:7])} <a href="{esc(x["link"])}">'
-                        f'{esc(x["titlu"][:120])}</a> · {esc(x.get("publicatie", ""))}{esc(more)}')
+        rav = "Evaluarea RAV nu a rulat: lipsește secretul ANTHROPIC_API_KEY în GitHub."
+    else:
+        rav = None
+    text = render_report(label, uniq, per, sanctions, new_auto, rav)
     footer = "\n\n<i>" + esc(cfg.get("footer", "")) + "</i>" if cfg.get("footer") else ""
 
     os.makedirs(os.path.join(DATA, "rapoarte"), exist_ok=True)
-    md = [f"# Sumar: {label}", "", re.sub(r"<[^>]+>", "", "\n".join(head[1:]))]
-    if analysis:
-        md += ["", "## Analiză și evaluare RAV", "", analysis]
-    if uniq:
-        md += ["", "## Surse", ""] + [f"- [{i}] {x['data']} {x['titlu']} ({x.get('publicatie', '')}) {x['link']}"
-                                       for i, x in enumerate(uniq, 1)]
+    plain = re.sub(r'<a href="([^"]+)">([^<]+)</a>', r"[\2](\1)", text)
+    plain = html.unescape(re.sub(r"</?[bi]>", "", plain))
     with open(os.path.join(DATA, "rapoarte", f"{fname}.md"), "w", encoding="utf-8") as f:
-        f.write("\n".join(md) + "\n")
+        f.write(plain + "\n\n## Toate știrile din perioadă\n\n"
+                + "\n".join(f"- {x['data']} [{x['titlu']}]({x['link']}) · {x.get('publicatie', '')}" for x in uniq) + "\n")
 
-    parts = split_text("\n".join(body), TG_LIMIT - len(footer) - 20)
+    # imaginea de deasupra: din știrea principală (prima trimitere din prima temă), altfel din cea mai recentă știre
+    order = []
+    if isinstance(rav, dict):
+        for t in rav.get("teme", []):
+            order += [int(n) for n in re.findall(r"[{\[]\s*(\d+)", t.get("text", ""))]
+    links = [uniq[i - 1]["link"] for i in order if 1 <= i <= len(uniq)]
+    links += [x["link"] for x in sorted(uniq, key=lambda x: x["data"], reverse=True) if x["tip"] != "sanctiune"]
+    img = image_page(links)
+    parts = split_blocks(text, TG_LIMIT - len(footer) - 20)
     ok = True
     for i, part in enumerate(parts):
-        ok &= tg.send(part.rstrip() + (footer if i == len(parts) - 1 else ""))
+        ok &= tg.send(part.rstrip() + (footer if i == len(parts) - 1 else ""), image_url=img if i == 0 else None)
     return ok
+
+
+def split_blocks(text, size):
+    """Împarte la liniile goale dintre blocuri, ca să nu se rupă un bloc în două mesaje."""
+    parts, cur = [], ""
+    for block in text.split("\n\n"):
+        if len(cur) + len(block) + 2 > size and cur:
+            parts.append(cur)
+            cur = ""
+        if len(block) > size:
+            parts += split_text(block, size)
+            continue
+        cur += ("\n\n" if cur else "") + block
+    if cur.strip():
+        parts.append(cur)
+    return parts
 
 
 def split_text(text, size):
@@ -921,6 +994,7 @@ def split_text(text, size):
 
 
 def rav_analysis(uniq, per, label, cfg):
+    """Cere lui Claude sinteza pe teme și evaluarea RAV, ca JSON. Întoarce dict, sau un text scurt la eroare."""
     import anthropic  # instalat în workflow doar pentru pasul lunar
 
     fise = {}
@@ -931,28 +1005,41 @@ def rav_analysis(uniq, per, label, cfg):
             fise[d["name"]] = f"[{d.get('category', '')}] {d.get('summary', '')}"
     material = [f"Perioada analizată: {label}.", "", "REZUMATELE FIȘELOR (registrul OSINT 2026):"]
     material += [f"- {k}: {v}" for k, v in fise.items()]
-    material += ["", "MENȚIUNI ȘI MODIFICĂRI ÎN PERIOADĂ (numerotate pentru trimiteri):"]
+    material += ["", "ȘTIRI ȘI MODIFICĂRI ÎN PERIOADĂ (numărul {n} se folosește pentru trimiteri):"]
     if uniq:
-        material += [f"[{i}] {x['data']} · {x['tip']} · {', '.join(x['persoane'])} · {x['titlu']} · {x.get('publicatie', '')}"
-                     + (f" · sursa primară: {', '.join(x['sursa_primara'])}" if x.get("sursa_primara") else "")
+        material += [f"{{{i}}} {x['data']} · {x['tip']} · {', '.join(x['persoane'])} · {x['titlu']} · {x.get('publicatie', '')}"
+                     + (f" (preluată și de {', '.join(x['alte_publicatii'])})" if x.get("alte_publicatii") else "")
+                     + (" · are sursă primară oficială" if x.get("sursa_primara") else "")
                      for i, x in enumerate(uniq, 1)]
     else:
         material.append("Niciuna. Fă evaluarea de fond pe baza fișelor, conform instrucțiunilor.")
     client = anthropic.Anthropic()
-    req = dict(model=cfg.get("rav_model", "claude-opus-5-5"), max_tokens=16000, output_config={"effort": "high"},
-               system=RAV_SYSTEM, messages=[{"role": "user", "content": "\n".join(material)}])
-    try:
+    base = dict(model=cfg.get("rav_model", "claude-opus-5-5"), max_tokens=16000, system=RAV_SYSTEM,
+                messages=[{"role": "user", "content": "\n".join(material)}])
+
+    def call(output_config):
+        req = dict(base, output_config=output_config)
         try:  # cu rezervă automată pe alt model dacă cererea e refuzată
-            resp = client.beta.messages.create(betas=["server-side-fallback-2026-07-01"], fallbacks="default", **req)
+            return client.beta.messages.create(betas=["server-side-fallback-2026-07-01"], fallbacks="default", **req)
         except (TypeError, anthropic.BadRequestError):
-            resp = client.messages.create(**req)
+            return client.messages.create(**req)
+
+    try:
+        try:
+            resp = call({"effort": "high", "format": {"type": "json_schema", "schema": RAV_SCHEMA}})
+        except anthropic.BadRequestError:
+            resp = call({"effort": "high"})
     except anthropic.APIStatusError as e:
         return f"Evaluarea RAV nu a putut fi generată (eroare API {e.status_code})."
     except anthropic.APIConnectionError:
         return "Evaluarea RAV nu a putut fi generată (eroare de conexiune)."
     if resp.stop_reason == "refusal":
         return "Evaluarea RAV nu a putut fi generată pentru această perioadă."
-    return "\n".join(b.text for b in resp.content if b.type == "text").strip()
+    raw = "\n".join(b.text for b in resp.content if b.type == "text").strip()
+    try:
+        return json.loads(raw[raw.index("{"):raw.rindex("}") + 1])
+    except ValueError:
+        return {"sinteza": raw[:1500], "teme": [], "rav": {}, "de_urmarit": []}
 
 
 def save_json(path, obj):
@@ -975,8 +1062,11 @@ class Telegram:
         self.dry = dry_run or not (token and chat_id)
         self.outbox = outbox
 
-    def send(self, text):
+    def send(self, text, image_url=None):
+        """image_url: pagina (articolul) a cărei imagine apare mare, deasupra textului, prin previzualizarea linkului."""
         if self.dry:
+            if image_url:
+                text = f"[imagine deasupra textului, din: {image_url}]\n" + text
             os.makedirs(self.outbox, exist_ok=True)
             fn = os.path.join(self.outbox, dt.datetime.now().strftime("%Y%m%d") + ".txt")
             with open(fn, "a", encoding="utf-8") as f:
@@ -984,8 +1074,10 @@ class Telegram:
             print("[dry-run]\n" + text + "\n")
             return True
         url = f"https://api.telegram.org/bot{self.token}/sendMessage"
+        preview = ({"url": image_url, "prefer_large_media": True, "show_above_text": True} if image_url
+                   else {"is_disabled": True})
         payload = urllib.parse.urlencode({"chat_id": self.chat_id, "text": text, "parse_mode": "HTML",
-                                          "disable_web_page_preview": "true"}).encode()
+                                          "link_preview_options": json.dumps(preview)}).encode()
         for attempt in range(5):
             try:
                 req = urllib.request.Request(url, data=payload)
@@ -999,6 +1091,8 @@ class Telegram:
                     wait = json.loads(body).get("parameters", {}).get("retry_after", 5)
                     time.sleep(wait + 1)
                     continue
+                if image_url and e.code == 400:  # previzualizarea nu a mers: trimitem fără imagine
+                    return self.send(text)
                 print(f"Telegram {e.code}: {body}", file=sys.stderr)
                 return False
             except Exception as e:  # noqa: BLE001
@@ -1102,11 +1196,14 @@ def main():
     if all_events:
         if cfg.get("mode", "digest") == "individual":
             for e in all_events:
-                sent_ok &= tg.send(e["text"] + footer)
+                it = e.get("item") or {}
+                sent_ok &= tg.send(e["text"] + footer, image_url=image_page([it.get("article") or it.get("link")])
+                                   if e["type"] == "news" else None)
         else:
-            header = f"<b>Sancțiuni RM: {len(all_events)} noutăți</b> · {stamp}"
-            for msg in chunk([e["text"] for e in all_events], header, footer):
-                sent_ok &= tg.send(msg)
+            header = f"🔔 <b>Sancțiuni RM: {len(all_events)} {'noutate' if len(all_events) == 1 else 'noutăți'}</b> · {stamp}"
+            img = image_page([e["item"].get("article") or e["item"].get("link") for e in all_events if e["type"] == "news"])
+            for i, msg in enumerate(chunk([e["text"] for e in all_events], header, footer)):
+                sent_ok &= tg.send(msg, image_url=img if i == 0 else None)
     errors = [r for r in report if r.startswith("⚠")]
     if errors and cfg.get("report_errors", True):
         tg.send("⚠ <b>Monitorizare: surse cu probleme</b>\n" + "\n".join(esc(x) for x in errors))
