@@ -66,19 +66,46 @@ def norm(s):
     return re.sub(r"[^\w]+", " ", s).strip()
 
 
+def _forms(tok):
+    """Formele declinate ale unui cuvânt din nume: Irina → Irinei, Șor → Шора/Шору, Плахотнюк → Плахотнюка."""
+    out = {tok}
+    if re.search(r"[а-я]", tok):
+        if tok.endswith(("а", "я")):
+            out |= {tok[:-1] + e for e in ("ы", "и", "е", "у", "ю", "ой", "ей")}
+        elif tok.endswith("ий"):
+            out |= {tok[:-2] + e for e in ("ого", "ому", "им", "ом")}
+        elif tok.endswith("ая"):
+            out |= {tok[:-2] + e for e in ("ой", "ую")}
+        elif re.search(r"[бвгджзклмнпрстфхцчшщ]$", tok):
+            out |= {tok + e for e in ("а", "у", "ом", "е", "ым")}
+    else:
+        if tok.endswith("a"):
+            out |= {tok[:-1] + "ei", tok + "i"}
+        elif re.search(r"[bcdfghjklmnprstvz]$", tok):
+            out.add(tok + "ului")
+        elif tok.endswith("u"):
+            out.add(tok + "lui")
+    return frozenset(out)
+
+
 class Matcher:
     """Potrivește o persoană dacă toate cuvintele unei variante apar ca un grup de cuvinte
-    consecutive (în orice ordine) în text. Pentru numele din liste (câmp „nume”) e suficient
-    ca toate cuvintele să fie prezente."""
+    consecutive (în orice ordine, și în forme declinate: „Irinei Vlah”, „Плахотнюка”) în text.
+    Variantele dintr-un singur cuvânt (nume de familie rare, ex. „Plahotniuc”) sunt folosite doar
+    pentru știri, nu pentru listele de sancțiuni. Pentru numele din liste e suficient ca toate
+    cuvintele variantei să fie prezente."""
 
     def __init__(self, persons):
         self.persons = persons
-        self.variants = []
+        self.variants = []   # (persoană, cuvinte) – minimum 2 cuvinte, pentru liste
+        self.text_variants = []  # (persoană, [forme per cuvânt]) – și nume de familie singure, pentru știri
         for p in persons:
-            for v in p["variants"]:
+            for v in p["variants"] + p.get("surnames", []):
                 toks = norm(v).split()
-                if len(toks) >= 2:
+                if len(toks) >= 2 and v in p["variants"]:
                     self.variants.append((p, toks))
+                if toks:
+                    self.text_variants.append((p, [_forms(t) for t in toks]))
         self.ctx = {p["n"]: [norm(c) for c in p.get("context_required", [])] for p in persons}
 
     def in_name(self, name):
@@ -86,16 +113,27 @@ class Matcher:
         toks = set(norm(name).split())
         return sorted({p["n"] for p, v in self.variants if set(v) <= toks})
 
+    @staticmethod
+    def _window_match(window, forms):
+        left = list(window)
+        for f in forms:
+            i = next((j for j, t in enumerate(left) if t in f), None)
+            if i is None:
+                return False
+            left.pop(i)
+        return True
+
     def in_text(self, text):
-        """Pentru titluri și rezumate de știri: cuvinte vecine, în orice ordine."""
+        """Pentru titluri și rezumate de știri: cuvinte vecine, în orice ordine, și în forme declinate."""
         toks = norm(text).split()
         nt = " " + " ".join(toks) + " "
         hits = set()
-        for p, v in self.variants:
-            k = len(v)
-            target = sorted(v)
+        for p, forms in self.text_variants:
+            if p["n"] in hits:
+                continue
+            k = len(forms)
             for i in range(len(toks) - k + 1):
-                if sorted(toks[i:i + k]) == target:
+                if self._window_match(toks[i:i + k], forms):
                     ctx = self.ctx.get(p["n"])
                     if not ctx or any(" " + c in nt for c in ctx):
                         hits.add(p["n"])
@@ -316,7 +354,7 @@ def parse_feed(data):
 def feed_urls(src, persons):
     if src.get("per_person"):
         for p in persons:
-            q = " OR ".join(f'"{v}"' for v in p["variants"][:3])
+            q = " OR ".join(f'"{v}"' for v in p["variants"][:3] + p.get("surnames", [])[:3])
             yield p["n"], src["url"].format(q=urllib.parse.quote(q))
     else:
         yield None, src["url"]
@@ -641,12 +679,32 @@ CONTEXT_WORDS = [norm(w) for w in ("sancț", "sanct", "dosar", "acuz", "condamn"
                                    "санкц", "обвин", "осужд", "задерж", "обыск", "финансир", "Шор", "Евразия", "Победа")]
 
 
+ROLE_WORDS = tuple(norm(w) for w in (
+    "procuror", "judecăt", "judecat", "magistrat", "avocat", "jurnalist", "reporter", "redactor", "președint", "presedint",
+    "premier", "ministr", "secretar", "ambasador", "comisar", "purtăto", "purtato", "expert", "analist", "politolog",
+    "director", "șeful", "sefa", "seful", "ofițer", "ofiter", "polițist", "politist", "anchetator", "executor",
+    "прокурор", "судья", "судьи", "адвокат", "журналист", "президент", "премьер", "министр", "посол", "эксперт", "аналитик"))
+_WORD_RE = re.compile(r"[A-Za-zА-Яа-яЁёȘșȚțĂăÂâÎîŞşŢţ-]+")
+_CAP_LAT = re.compile(r"^(?:[A-ZȘȚĂÂÎ][a-zșțăâîşţ]{2,}(?:-[A-ZȘȚ][a-zșțăâî]+)?|[A-ZȘȚĂÂÎ]{3,})$")
+_CAP_CYR = re.compile(r"^[А-ЯЁ][а-яё]{2,}$")
+
+
 def extract_names(text):
+    """Perechi „Prenume Nume” dintr-un titlu. Sunt sărite perechile precedate de o funcție
+    (procurorul, judecătoarea, avocatul, jurnalistul, ministrul...), ca să nu fie propuși
+    pentru monitorizare oamenii care doar instrumentează sau comentează un caz."""
+    words = _WORD_RE.findall(text or "")
     out = []
-    for m in NAME_RE.finditer(text or ""):
-        a, b = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+    for i in range(len(words) - 1):
+        a, b = words[i], words[i + 1]
+        if not ((_CAP_LAT.match(a) and _CAP_LAT.match(b)) or (_CAP_CYR.match(a) and _CAP_CYR.match(b))):
+            continue
+        if a.isupper() and not b.isupper():
+            continue
         na, nb = norm(a), norm(b)
-        if na in NOT_NAMES or nb in NOT_NAMES:
+        if na in NOT_NAMES or nb in NOT_NAMES or na.startswith(ROLE_WORDS):
+            continue
+        if i > 0 and norm(words[i - 1]).startswith(ROLE_WORDS):
             continue
         out.append(f"{a} {b.title() if b.isupper() else b}")
     return out
@@ -679,36 +737,65 @@ def observe_candidates(state, it, hits, matcher, pub):
                 c["linked"].append(n)
 
 
+def load_auto():
+    auto = load_json(os.path.join(DATA, "persoane_auto.json"), {})
+    for k in ("persoane", "propuse", "aprobate", "excluse"):
+        auto.setdefault(k, [])
+    return auto
+
+
+def apply_approvals(auto):
+    """Mută în monitorizare persoanele propuse al căror nume a fost scris la „aprobate”.
+    Întoarce persoanele activate acum."""
+    approved = {norm(x) for x in auto["aprobate"]}
+    excluded = {norm(x) for x in auto["excluse"]}
+    moved = []
+    for p in list(auto["propuse"]):
+        key = norm(p["name"])
+        if key in excluded:
+            auto["propuse"].remove(p)
+        elif key in approved:
+            auto["propuse"].remove(p)
+            pid = "A" + str(len(auto["persoane"]) + 1).zfill(2)
+            p.update({"n": pid, "id": f"{pid}-{re.sub(r'[^a-z0-9]+', '-', key).strip('-')}",
+                      "auto": True, "since": local().strftime("%Y-%m-%d"), "aprobat": True})
+            auto["persoane"].append(p)
+            moved.append(p)
+    auto["aprobate"] = [x for x in auto["aprobate"] if norm(x) not in {norm(p["name"]) for p in moved}]
+    return moved
+
+
 def promote_candidates(state, matcher, cfg):
-    """Regula de includere automată (configurabilă în config.json → auto_monitor):
-    numele apare în cel puțin `min_articles` articole diferite, din cel puțin `min_outlets` publicații,
-    în ultimele `window_days` zile, de fiecare dată alături de o persoană sancționată și de un cuvânt
-    de context (sancțiuni, dosar, acuzat, finanțare, Șor etc.). Maximum `max_per_month` persoane noi pe lună."""
+    """Regula de propunere (config.json → auto_monitor): numele apare în cel puțin `min_articles` articole
+    diferite, din cel puțin `min_outlets` publicații, în ultimele `window_days` zile, de fiecare dată alături
+    de o persoană sancționată și de un cuvânt de context. Persoana NU intră singură în monitorizare:
+    este doar PROPUSĂ (data/persoane_auto.json → „propuse”) și intră numai după ce numele ei e scris la
+    „aprobate”. Maximum `max_per_month` propuneri pe lună. Întoarce lista propunerilor noi."""
     rule = {"min_articles": 3, "min_outlets": 2, "window_days": 30, "max_per_month": 5, **cfg.get("auto_monitor", {})}
     if not rule.get("enabled", True):
         return []
     path = os.path.join(DATA, "persoane_auto.json")
-    auto = load_json(path, {"persoane": [], "excluse": []})
-    excluded = {norm(x) for x in auto.get("excluse", [])}
+    auto = load_auto()
+    excluded = {norm(x) for x in auto["excluse"]}
+    known = {norm(p["name"]) for p in auto["persoane"] + auto["propuse"]}
     month = local().strftime("%Y-%m")
-    added_this_month = sum(1 for p in auto["persoane"] if p.get("since", "").startswith(month))
+    proposed_this_month = sum(1 for p in auto["propuse"] + auto["persoane"] if p.get("propus", "").startswith(month))
     limit = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=rule["window_days"])).isoformat()
     new = []
     for key, c in list(state.get("candidates", {}).items()):
         recent = [d for d in c.get("dates", []) if d >= limit]
-        if key in excluded or any(norm(p["name"]) == key for p in auto["persoane"]):
+        if key in excluded or key in known or matcher.in_text(c["name"]):
+            state["candidates"].pop(key, None)
             continue
         if len(recent) >= rule["min_articles"] and len(c["outlets"]) >= rule["min_outlets"]:
-            if added_this_month >= rule["max_per_month"]:
+            if proposed_this_month >= rule["max_per_month"]:
                 break
-            pid = "A" + str(len(auto["persoane"]) + 1).zfill(2)
-            p = {"n": pid, "id": f"{pid}-{re.sub(r'[^a-z0-9]+', '-', norm(c['name'])).strip('-')}", "name": c["name"],
-                 "variants": [c["name"]], "auto": True, "since": local().strftime("%Y-%m-%d"),
+            p = {"name": c["name"], "variants": [c["name"]], "propus": local().strftime("%Y-%m-%d"),
                  "linked_to": [matcher.name_of(n) for n in c["linked"]], "motiv": c.get("titles", [])[-3:],
-                 "context_required": []}
-            auto["persoane"].append(p)
+                 "articole": c.get("articles", [])[-3:], "context_required": []}
+            auto["propuse"].append(p)
             new.append(p)
-            added_this_month += 1
+            proposed_this_month += 1
             del state["candidates"][key]
     # curățăm candidații vechi
     for key in [k for k, c in state.get("candidates", {}).items() if max(c.get("dates", [""])) < limit]:
@@ -718,12 +805,18 @@ def promote_candidates(state, matcher, cfg):
     return new
 
 
-def fmt_promoted(p):
+def fmt_proposed(p):
     ex = "; ".join(f"„{esc(t)}”" for t in p["motiv"][:2])
-    return (f"🆕 <b>Monitorizare extinsă automat: {esc(p['name'])}</b>\n"
-            f"Apare în mai multe articole alături de {esc(', '.join(p['linked_to']))}, de exemplu {ex}. "
-            "<i>Persoana nu este sancționată, este doar urmărită în presă. Se scoate din monitorizare scriindu-i numele "
-            "la „excluse” în data/persoane_auto.json.</i>")
+    return (f"🔍 <b>Propunere de monitorizare: {esc(p['name'])}</b>\n"
+            f"Apare în mai multe articole alături de {esc(', '.join(p['linked_to']))}, de exemplu {ex}.\n"
+            "<i>Nu este adăugată automat. Pentru a o urmări, scrieți numele la „aprobate” în data/persoane_auto.json; "
+            "pentru a nu mai fi propusă, la „excluse”.</i>")
+
+
+def fmt_activated(p):
+    return (f"🆕 <b>Monitorizare extinsă: {esc(p['name'])}</b>\n"
+            f"Adăugată după aprobare; apare în presă alături de {esc(', '.join(p.get('linked_to', [])))}. "
+            "<i>Persoana nu este sancționată, este doar urmărită în presă.</i>")
 
 
 # ───────────────────────── sumarul lunar și evaluarea RAV ─────────────────────────
@@ -922,9 +1015,11 @@ def render_report(label, uniq, per, sanctions, new_auto, rav, max_themes=6, max_
     return "\n".join(lines)
 
 
-def monthly_report(period_arg, matcher, state, cfg, tg, backfill=True):
+def monthly_report(period_arg, matcher, state, cfg, tg, backfill=True, admin=None):
     """Sumarul perioadei, în stilul canalului: blocuri scurte, hyperlinkuri pe numele publicațiilor, evaluare RAV.
-    Un singur mesaj; se împarte (între blocuri) doar dacă depășește limita Telegram."""
+    Un singur mesaj; se împarte (între blocuri) doar dacă depășește limita Telegram.
+    Dacă există un chat de administrare (admin_chat_id), sumarul e trimis acolo ca CIORNĂ și salvat;
+    ajunge în canal abia după comanda --publish (în GitHub: acțiunea „publica-sumar”)."""
     start, end, label, fname = report_period(period_arg)
     if backfill:
         try:
@@ -936,7 +1031,7 @@ def monthly_report(period_arg, matcher, state, cfg, tg, backfill=True):
     for x in uniq:
         for name in x["persoane"]:
             per.setdefault(name, []).append(x)
-    auto = load_json(os.path.join(DATA, "persoane_auto.json"), {"persoane": []})["persoane"]
+    auto = load_auto()["persoane"]
     new_auto = [p for p in auto if start.isoformat() <= p.get("since", "")[:10] <= end.isoformat()]
     sanctions = [x for x in uniq if x["tip"] == "sanctiune"]
 
@@ -969,10 +1064,43 @@ def monthly_report(period_arg, matcher, state, cfg, tg, backfill=True):
     links += [x["link"] for x in sorted(uniq, key=lambda x: x["data"], reverse=True) if x["tip"] != "sanctiune"]
     img = image_page(links)
     parts = [text] if visible_len(text + footer) <= TG_VISIBLE_LIMIT else split_blocks(text, TG_LIMIT - len(footer) - 20)
+    if admin is not None:
+        save_json(os.path.join(DATA, "rapoarte", f"{fname}.ciorna.json"),
+                  {"perioada": label, "parts": parts, "footer": footer, "img": img, "publicat": False,
+                   "creat": local().isoformat(timespec="minutes")})
+        ok = admin.send(f"📝 <b>CIORNĂ, nepublicată: sumarul pentru {esc(label)}</b>\n"
+                        "Citiți textul de mai jos. Dacă e corect, publicați-l în canal din GitHub: Actions → "
+                        "monitor-sanctiuni → Run workflow → „publica-sumar”. Dacă nu, nu faceți nimic.")
+        for i, part in enumerate(parts):
+            ok &= admin.send(part.rstrip() + (footer if i == len(parts) - 1 else ""), image_url=img if i == 0 else None)
+        return ok
+    return send_parts(tg, parts, footer, img)
+
+
+def send_parts(tg, parts, footer, img):
     ok = True
     for i, part in enumerate(parts):
         ok &= tg.send(part.rstrip() + (footer if i == len(parts) - 1 else ""), image_url=img if i == 0 else None)
     return ok
+
+
+def publish_draft(tg):
+    """Trimite în canal cea mai recentă ciornă de sumar nepublicată, exact cum a fost aprobată."""
+    folder = os.path.join(DATA, "rapoarte")
+    drafts = sorted((os.path.join(folder, f) for f in os.listdir(folder) if f.endswith(".ciorna.json")),
+                    key=os.path.getmtime) if os.path.isdir(folder) else []
+    for path in reversed(drafts):
+        d = load_json(path, {})
+        if d.get("publicat"):
+            continue
+        ok = send_parts(tg, d["parts"], d.get("footer", ""), d.get("img"))
+        if ok:
+            d["publicat"] = local().isoformat(timespec="minutes")
+            save_json(path, d)
+        print(f"Ciorna {d.get('perioada')}: {'publicată' if ok else 'eroare la trimitere'}")
+        return ok
+    print("Nu există nicio ciornă nepublicată.")
+    return True
 
 
 def split_blocks(text, size):
@@ -1134,6 +1262,13 @@ def chunk(messages, header, footer):
 
 # ───────────────────────── program principal ─────────────────────────
 
+def fix_chat_id(v):
+    v = str(v or "").strip()
+    if v.isdigit() and v.startswith("100") and len(v) >= 13:
+        v = "-" + v  # ID-urile de canal au forma -100…; minusul se pierde ușor la copiere
+    return v
+
+
 def load_json(path, default):
     try:
         with open(path, encoding="utf-8") as f:
@@ -1151,6 +1286,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="nu trimite în Telegram, doar afișează")
     ap.add_argument("--test-telegram", action="store_true", help="trimite un mesaj de test și iese")
     ap.add_argument("--monthly", nargs="?", const="auto", help="sumarul lunar: implicit luna precedentă; AAAA-LL = o lună anume; 30z = ultimele 30 de zile")
+    ap.add_argument("--publish", action="store_true", help="publică în canal ultima ciornă de sumar nepublicată")
     ap.add_argument("--no-backfill", action="store_true", help="sumarul nu mai caută știrile lipsă din perioadă")
     a = ap.parse_args()
 
@@ -1158,23 +1294,29 @@ def main():
     global TZ
     TZ = ZoneInfo(cfg.get("timezone", "Europe/Chisinau"))
     persons = load_json(a.persons, [])
-    auto = load_json(os.path.join(DATA, "persoane_auto.json"), {"persoane": []})
-    excluded = {norm(x) for x in auto.get("excluse", [])}
-    persons += [p for p in auto.get("persoane", []) if norm(p["name"]) not in excluded]
+    auto = load_auto()
+    activated = apply_approvals(auto)
+    if activated:
+        save_json(os.path.join(DATA, "persoane_auto.json"), auto)
+    excluded = {norm(x) for x in auto["excluse"]}
+    persons += [p for p in auto["persoane"] if norm(p["name"]) not in excluded]
     matcher = Matcher(persons)
     state = load_json(a.state, {})
-    chat_id = str(os.environ.get("TELEGRAM_CHAT_ID") or cfg.get("telegram_chat_id") or "").strip()
-    if chat_id.isdigit() and chat_id.startswith("100") and len(chat_id) >= 13:
-        chat_id = "-" + chat_id  # ID-urile de canal au forma -100…; minusul se pierde ușor la copiere
-    tg = Telegram(os.environ.get("TELEGRAM_BOT_TOKEN"), chat_id,
-                  a.dry_run, os.path.join(HERE, "outbox"))
+    chat_id = fix_chat_id(os.environ.get("TELEGRAM_CHAT_ID") or cfg.get("telegram_chat_id"))
+    outbox = os.environ.get("MONITOR_OUTBOX") or os.path.join(HERE, "outbox")
+    tg = Telegram(os.environ.get("TELEGRAM_BOT_TOKEN"), chat_id, a.dry_run, outbox)
+    admin_id = fix_chat_id(os.environ.get("TELEGRAM_ADMIN_CHAT_ID") or cfg.get("admin_chat_id"))
+    admin = Telegram(os.environ.get("TELEGRAM_BOT_TOKEN"), admin_id, a.dry_run, outbox) if admin_id else None
 
     if a.test_telegram:
         ok = tg.send("✅ Monitorizare sancțiuni RM: conexiune la canal verificată.")
         sys.exit(0 if ok else 1)
 
+    if a.publish:
+        sys.exit(0 if publish_draft(tg) else 1)
+
     if a.monthly:
-        ok = monthly_report(a.monthly, matcher, state, cfg, tg, backfill=not a.no_backfill)
+        ok = monthly_report(a.monthly, matcher, state, cfg, tg, backfill=not a.no_backfill, admin=admin)
         print(f"Sumar {a.monthly}: {'trimis' if ok else 'eroare la trimitere'}")
         sys.exit(0 if ok else 1)
 
@@ -1200,8 +1342,16 @@ def main():
     except Exception as e:  # noqa: BLE001
         report.append(f"⚠ Dosarele de mențiuni: {e}"[:300])
     try:
-        for p in promote_candidates(state, matcher, cfg):
-            all_events.append({"type": "auto", "persons": [], "text": fmt_promoted(p)})
+        for p in activated:
+            all_events.append({"type": "auto", "persons": [], "text": fmt_activated(p)})
+        proposed = promote_candidates(state, matcher, cfg)
+        if proposed and admin:
+            for p in proposed:
+                admin.send(fmt_proposed(p))
+        elif proposed:  # fără chat de administrare: în canal nu apar numele, doar un semnal
+            all_events.append({"type": "auto", "persons": [], "text":
+                               f"🔍 <b>{len(proposed)} {'propunere nouă' if len(proposed) == 1 else 'propuneri noi'} de monitorizare</b>\n"
+                               "Numele sunt în data/persoane_auto.json → „propuse”. Nimeni nu e adăugat fără aprobare."})
     except Exception as e:  # noqa: BLE001
         report.append(f"⚠ Extinderea automată: {e}"[:300])
 

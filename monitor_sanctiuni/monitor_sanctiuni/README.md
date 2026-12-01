@@ -43,12 +43,24 @@ Tokenul nu se scrie niciodată în fișiere, doar în variabile de mediu sau în
 python3 monitor.py --dry-run          # afișează ce ar publica, nu trimite nimic
 python3 monitor.py                    # rulare normală
 python3 monitor.py --only eu,ofac     # doar anumite surse
-sh tests/run_tests.sh                 # test offline
+sh tests/run_tests.sh                 # test offline (lucrează într-un folder temporar, nu atinge data/)
 ```
 
 **Programare automată**, oricare dintre variante:
-- **GitHub Actions** (recomandat, gratuit pentru un repository privat în limitele planului): pune folderul într-un repository privat, adaugă secretele `TELEGRAM_BOT_TOKEN` și `TELEGRAM_CHAT_ID`. Rulează la 07:15, 12:15, 17:15 și 22:15, ora Chișinăului.
+- **GitHub Actions** (recomandat, gratuit pentru un repository privat în limitele planului): pune folderul într-un repository privat, adaugă secretele `TELEGRAM_BOT_TOKEN` și `ANTHROPIC_API_KEY` (ID-ul canalului e în `config.json`). Rulează la 07:15, 12:15, 17:15 și 22:15, ora Chișinăului.
 - **cron** pe un server sau calculator: `15 7,12,17,22 * * * cd /cale/monitor_sanctiuni && python3 monitor.py >> monitor.log 2>&1`
+
+## Verificare umană (din 01.12.2026)
+
+**Chat de administrare.** Creați un canal sau grup privat doar pentru dvs., adăugați botul ca administrator și scrieți ID-ul lui în `config.json` → `admin_chat_id` (la fel ca la canalul principal). Acolo ajung:
+- **ciorna sumarului lunar**. O citiți, iar dacă e corectă: GitHub → Actions → monitor-sanctiuni → Run workflow → `publica-sumar`. Abia atunci apare în canal. Dacă nu e corectă, nu faceți nimic.
+- **propunerile de persoane noi**.
+
+Cât timp `admin_chat_id` e gol, sumarul pleacă direct în canal (ca înainte), iar propunerile apar în canal fără nume.
+
+**Persoane noi.** Scriptul nu mai adaugă singur pe nimeni. Persoanele găsite apar în `data/persoane_auto.json` → `propuse`. Ca să urmăriți una, copiați-i numele exact în `aprobate`; ca să nu mai fie propusă, în `excluse`. Cei menționați cu funcția (procurorul, judecătoarea, avocatul, jurnalistul, ministrul...) nu sunt propuși.
+
+**Nume de familie.** Pentru numele rare, în `persons.json` → `surnames` (de ex. „Plahotniuc”, „Шор”), știrile sunt recunoscute și după numele de familie singur, și în forme declinate („Irinei Vlah”, „Плахотнюка”). Nu adăugați aici nume comune (Petrov, Lungu, Vlah, Furtună): ar aduce știri despre alți oameni.
 
 ## Formatul mesajelor
 

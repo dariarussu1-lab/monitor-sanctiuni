@@ -1,0 +1,7 @@
+{
+ "_cum_functioneaza": "propuse = persoane găsite automat, NEurmărite încă. Ca să urmăriți una, copiați-i numele exact în lista aprobate. Ca să nu mai fie propusă, scrieți-l în excluse. persoane = cele deja urmărite după aprobare.",
+ "persoane": [],
+ "propuse": [],
+ "aprobate": [],
+ "excluse": []
+}

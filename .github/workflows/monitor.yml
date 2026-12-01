@@ -2,6 +2,7 @@
 # - de 4 ori pe zi: liste de sancțiuni, acte UE, presă (07:15, 12:15, 17:15, 22:15 ora Chișinăului, iarna)
 # - pe 1 ale lunii, 08:00: sumar lunar cu evaluare RAV (completează singur știrile lipsă din lună)
 # - manual: sumar-lunar (luna trecută) sau sumar-30-zile (ultimele 30 de zile, inclusiv azi)
+# - manual: publica-sumar = trimite în canal ciorna de sumar verificată (dacă admin_chat_id e completat în config.json)
 # Secrete (Settings → Secrets and variables → Actions):
 #   TELEGRAM_BOT_TOKEN  (obligatoriu)
 #   ANTHROPIC_API_KEY   (pentru analiza RAV din sumarul lunar)
@@ -15,7 +16,7 @@ on:
       actiune:
         description: "Ce rulează"
         type: choice
-        options: [monitorizare, test-telegram, sumar-lunar, sumar-30-zile]
+        options: [monitorizare, test-telegram, sumar-lunar, sumar-30-zile, publica-sumar]
         default: monitorizare
 permissions:
   contents: write
@@ -30,6 +31,9 @@ jobs:
         with: { python-version: "3.12" }
       - name: Găsește folderul scriptului
         run: echo "APP=$(dirname "$(find . -name monitor.py -not -path '*/.git/*' -not -path '*/tests/*' | head -1)")" >> "$GITHUB_ENV"
+      - name: Test offline (dacă pică, nu se publică nimic)
+        if: ${{ inputs.actiune != 'test-telegram' }}
+        run: sh "$APP/tests/run_tests.sh" > /tmp/teste.log 2>&1 || { tail -40 /tmp/teste.log; exit 1; }
       - name: Test Telegram
         if: ${{ inputs.actiune == 'test-telegram' }}
         env:
@@ -51,6 +55,11 @@ jobs:
         run: |
           pip install --quiet anthropic
           cd "$APP" && python3 -I monitor.py --monthly 30z
+      - name: Publică ciorna sumarului
+        if: ${{ inputs.actiune == 'publica-sumar' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: cd "$APP" && python3 -I monitor.py --publish
       - name: Monitorizare
         if: ${{ github.event.schedule == '15 5,10,15,20 * * *' || inputs.actiune == 'monitorizare' }}
         env:
@@ -63,4 +72,9 @@ jobs:
           git config user.email "monitor-bot@users.noreply.github.com"
           git add -A "$APP/state" "$APP/data"
           git diff --cached --quiet || git commit -m "monitorizare $(date -u +%F_%H%M)"
-          git push
+          # dacă între timp ați salvat ceva din editorul GitHub, îl aducem întâi, apoi trimitem
+          for i in 1 2 3; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
