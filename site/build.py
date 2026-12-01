@@ -135,7 +135,7 @@ input[type=search]{flex:1;min-width:220px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;gap:12px;color:inherit}
 .card:hover{text-decoration:none;border-color:var(--accent)}
-.av{width:56px;height:56px;border-radius:12px;flex:none;object-fit:cover;background:var(--chip);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--muted)}
+.av{width:56px;height:56px;border-radius:12px;flex:none;object-fit:cover;object-position:50% 25%;background:var(--chip);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--muted)}
 .av.big{width:120px;height:120px;font-size:30px}
 .card h3{margin:0;font-size:16px}.card p{margin:4px 0 0;font-size:13px;color:var(--muted)}
 .chip{display:inline-block;background:var(--chip);border-radius:20px;padding:1px 9px;font-size:12px;margin:4px 4px 0 0}
@@ -184,7 +184,9 @@ def page(title, body, desc=""):
 def avatar(c, big=False):
     cls = "av big" if big else "av"
     if PORTRETE and c.get("portret"):
-        return '<img class="%s" src="/portrete/%s" alt="%s" loading="lazy">' % (cls, E(c["portret"]), E(c["nume"]))
+        poz = (SET.get("incadrare") or {}).get(c["id"])
+        style = ' style="object-position:%s"' % E(poz) if poz else ""
+        return '<img class="%s" src="/portrete/%s" alt="%s" loading="lazy"%s>' % (cls, E(c["portret"]), E(c["nume"]), style)
     return '<span class="%s" aria-hidden="true">%s</span>' % (cls, E(initials(c["nume"])))
 
 
