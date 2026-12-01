@@ -96,5 +96,28 @@ fixed, tried = m.repair_links(10)
 lst = m.load_json(os.path.join(m.DATA, "mentiuni", "99-test.json"), [])
 check("linkul Google e înlocuit cu articolul", (fixed, lst[0]["link"]), (1, "https://www.zdg.md/articol-real"))
 
+# 8. același eveniment din surse diferite și în altă limbă apare o singură dată
+import datetime as dt  # noqa: E402
+m.set_name_tokens(persons)
+titluri = [
+    "Lozovan, Nesterovschi și Pînzari s-ar afla în continuare în regiunea transnistreană, afirmă ministra Afacerilor Interne - Realitatea.md",
+    "Lozovan, Nesterovschi și Pînzari, în stînga Nistrului: Precizările ministrei de Interne - noi.md",
+    "Лозован, Нестеровский и Пынзарь находятся на левом берегу Днестра: разъяснения министра внутренних дел - noi.md",
+    "Conferință de presă | Irina Vlah - ipn.md",
+    "Пресс-конференция | Ирина Влах - ipn.md",
+    "Fostul premier moldovean Iurie Leancă a fost condamnat la 6 ani de închisoare în beneficiul lui Şor şi Plahotniuc - News.ro",
+    "Iurie Leancă, de la parteneriatul cu Victor Ponta la relația cu Plahotniuc. Fostul premier moldovean, condamnat la șase ani de închisoare - PRESShub",
+    "Alegerile din UTA Găgăuzia: Hai, Alexandre, lasă-te de Șor, de Dodon, de Kremlin - Observatorul de Nord",
+]
+st, pastrate = {}, 0
+for i, t in enumerate(titluri):
+    it = {"title": t, "link": f"https://ex.md/e{i}", "outlet": m.source_outlet(t)}
+    pub = dt.datetime(2026, 12, 1, 10, tzinfo=dt.timezone.utc)
+    hits = mt.in_text(t)
+    if m.find_duplicate(st, it, pub, hits=hits) is None:
+        m.remember_news(st, it, hits, pub)
+        pastrate += 1
+check("8 titluri despre 4 evenimente → 4 știri", pastrate, 4)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

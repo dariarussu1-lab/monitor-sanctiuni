@@ -142,6 +142,8 @@
     },
     {
       "key": "rss-ipn",
+      "enabled": false,
+      "_oprit": "01.12.2026: adresa fluxului nu răspunde (eroare la prima rulare). Publicația rămâne acoperită prin Google News.",
       "label": "RSS direct · IPN",
       "outlet": "IPN",
       "type": "rss",
@@ -160,6 +162,8 @@
     },
     {
       "key": "rss-anticoruptie",
+      "enabled": false,
+      "_oprit": "01.12.2026: adresa fluxului nu răspunde (eroare la prima rulare). Publicația rămâne acoperită prin Google News.",
       "label": "RSS direct · Anticorupție.md",
       "outlet": "Anticorupție.md",
       "type": "rss",
