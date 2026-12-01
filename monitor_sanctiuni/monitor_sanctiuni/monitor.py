@@ -559,9 +559,19 @@ def google_news_url(link, timeout=15):
     except Exception:  # noqa: BLE001
         pass
     try:  # format nou: semnătură din pagină + apel batchexecute
-        page = fetch(f"https://news.google.com/articles/{gid}", timeout=timeout, retries=1).decode("utf-8", "replace")
-        sg = re.search(r'data-n-a-sg="([^"]+)"', page).group(1)
-        ts = re.search(r'data-n-a-ts="([^"]+)"', page).group(1)
+        sg = ts = None
+        for page_url in (f"https://news.google.com/rss/articles/{gid}", f"https://news.google.com/articles/{gid}"):
+            try:
+                page = fetch(page_url, timeout=timeout, retries=1).decode("utf-8", "replace")
+            except Exception:  # noqa: BLE001
+                continue
+            m_sg = re.search(r'data-n-a-sg="([^"]+)"', page)
+            m_ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+            if m_sg and m_ts:
+                sg, ts = m_sg.group(1), m_ts.group(1)
+                break
+        if not sg:
+            return link
         inner = json.dumps(["garturlreq", [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None,
                                             None, None, 0, 1], "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0],
                             gid, int(ts), sg])
@@ -576,6 +586,8 @@ def google_news_url(link, timeout=15):
             return u.group(1).encode().decode("unicode_escape")
     except Exception:  # noqa: BLE001
         pass
+    finally:
+        time.sleep(0.7)  # fără grabă, ca Google să nu blocheze cererile
     return link
 
 
@@ -644,6 +656,48 @@ def record_mentions(events, matcher):
             touched.add((pid, n))
     for pid, n in touched:
         write_mentions_md(pid, matcher.name_of(n), load_json(os.path.join(DATA, "mentiuni", pid + ".json"), []))
+
+
+def repair_links(limit=40):
+    """Înlocuiește treptat, în dosarele de mențiuni, linkurile news.google.com cu adresa reală a articolului
+    și caută sursa primară. Fiecare link e încercat de cel mult 3 ori (la rulări diferite).
+    Întoarce (reparate, încercate)."""
+    folder = os.path.join(DATA, "mentiuni")
+    if not os.path.isdir(folder) or limit <= 0:
+        return 0, 0
+    fixed = tried = 0
+    for f in sorted(os.listdir(folder)):
+        if not f.endswith(".json") or tried >= limit:
+            continue
+        path = os.path.join(folder, f)
+        lst = load_json(path, [])
+        changed = False
+        for x in lst:
+            if tried >= limit:
+                break
+            if "news.google." not in (x.get("link") or "") or x.get("incercari", 0) >= 3:
+                continue
+            tried += 1
+            real = google_news_url(x["link"])
+            if "news.google." in real:
+                x["incercari"] = x.get("incercari", 0) + 1
+            else:
+                x["link_google"], x["link"] = x["link"], real
+                x.pop("incercari", None)
+                if not x.get("sursa_primara"):
+                    x["sursa_primara"] = find_primary(real)
+                fixed += 1
+            changed = True
+        if changed:
+            save_json(path, lst)
+            name = next((n for y in lst for n in y.get("persoane", [])[:1]), f[:-5])
+            write_mentions_md(f[:-5], mention_owner(f[:-5]) or name, lst)
+    return fixed, tried
+
+
+def mention_owner(pid):
+    """Numele persoanei după identificatorul dosarului (din data/persons/<id>.json)."""
+    return load_json(os.path.join(DATA, "persons", pid + ".json"), {}).get("name")
 
 
 def write_mentions_md(pid, name, lst):
@@ -1026,6 +1080,11 @@ def monthly_report(period_arg, matcher, state, cfg, tg, backfill=True, admin=Non
             backfill_period(start, end, matcher, cfg)
         except Exception as e:  # noqa: BLE001
             print("Completarea dosarelor a eșuat:", e)
+    try:
+        fixed, tried = repair_links(cfg.get("link_repairs_monthly", 150))
+        print(f"Linkuri Google reparate înainte de sumar: {fixed} din {tried}")
+    except Exception as e:  # noqa: BLE001
+        print("Repararea linkurilor a eșuat:", e)
     uniq = period_mentions(start, end)
     per = {}
     for x in uniq:
@@ -1065,12 +1124,17 @@ def monthly_report(period_arg, matcher, state, cfg, tg, backfill=True, admin=Non
     img = image_page(links)
     parts = [text] if visible_len(text + footer) <= TG_VISIBLE_LIMIT else split_blocks(text, TG_LIMIT - len(footer) - 20)
     if admin is not None:
-        save_json(os.path.join(DATA, "rapoarte", f"{fname}.ciorna.json"),
-                  {"perioada": label, "parts": parts, "footer": footer, "img": img, "publicat": False,
-                   "creat": local().isoformat(timespec="minutes")})
-        ok = admin.send(f"📝 <b>CIORNĂ, nepublicată: sumarul pentru {esc(label)}</b>\n"
-                        "Citiți textul de mai jos. Dacă e corect, publicați-l în canal din GitHub: Actions → "
-                        "monitor-sanctiuni → Run workflow → „publica-sumar”. Dacă nu, nu faceți nimic.")
+        dpath = os.path.join(DATA, "rapoarte", f"{fname}.ciorna.json")
+        before = load_json(dpath, {}).get("publicat") or load_json(dpath, {}).get("publicat_anterior")
+        save_json(dpath, {"perioada": label, "parts": parts, "footer": footer, "img": img, "publicat": False,
+                          "publicat_anterior": before or False, "creat": local().isoformat(timespec="minutes")})
+        note = ("Citiți textul de mai jos. Dacă e corect, publicați-l în canal din GitHub: Actions → "
+                "monitor-sanctiuni → Run workflow → „publica-sumar”. Dacă nu, nu faceți nimic.")
+        if before:
+            note = (f"⚠ Sumarul pentru această perioadă a fost deja publicat în canal ({esc(before)}). "
+                    "Ciorna nouă NU va fi publicată, ca să nu apară de două ori. Dacă totuși vreți o versiune corectată, "
+                    "rulați „publica-sumar-din-nou”.")
+        ok = admin.send(f"📝 <b>CIORNĂ, nepublicată: sumarul pentru {esc(label)}</b>\n" + note)
         for i, part in enumerate(parts):
             ok &= admin.send(part.rstrip() + (footer if i == len(parts) - 1 else ""), image_url=img if i == 0 else None)
         return ok
@@ -1084,8 +1148,9 @@ def send_parts(tg, parts, footer, img):
     return ok
 
 
-def publish_draft(tg):
-    """Trimite în canal cea mai recentă ciornă de sumar nepublicată, exact cum a fost aprobată."""
+def publish_draft(tg, force=False):
+    """Trimite în canal cea mai recentă ciornă de sumar nepublicată, exact cum a fost aprobată.
+    O perioadă deja publicată nu se republică decât cu force=True."""
     folder = os.path.join(DATA, "rapoarte")
     drafts = sorted((os.path.join(folder, f) for f in os.listdir(folder) if f.endswith(".ciorna.json")),
                     key=os.path.getmtime) if os.path.isdir(folder) else []
@@ -1093,6 +1158,9 @@ def publish_draft(tg):
         d = load_json(path, {})
         if d.get("publicat"):
             continue
+        if d.get("publicat_anterior") and not force:
+            print(f"Ciorna {d.get('perioada')}: perioada a fost deja publicată ({d['publicat_anterior']}); nu o retrimit.")
+            return True
         ok = send_parts(tg, d["parts"], d.get("footer", ""), d.get("img"))
         if ok:
             d["publicat"] = local().isoformat(timespec="minutes")
@@ -1262,6 +1330,33 @@ def chunk(messages, header, footer):
 
 # ───────────────────────── program principal ─────────────────────────
 
+def error_alerts(state, report, repeat_hours=24):
+    """O sursă care cade e semnalată o singură dată (și reamintită o dată pe zi cât timp rămâne căzută);
+    când își revine, se trimite „și-a revenit”. Întoarce textul alertei sau ""."""
+    now = dt.datetime.now(dt.timezone.utc)
+    known = state.setdefault("source_errors", {})
+    lines_new, lines_ok = [], []
+    current = {}
+    for r in report:
+        label = r[2:].split(":", 1)[0]
+        if r.startswith("⚠"):
+            current[label] = r
+        elif r.startswith("✓") and label in known:
+            lines_ok.append(f"✅ {esc(label)}: funcționează din nou.")
+            del known[label]
+    for label, r in current.items():
+        last = known.get(label)
+        if not last or now - dt.datetime.fromisoformat(last) >= dt.timedelta(hours=repeat_hours):
+            lines_new.append(esc(r) + (" <i>(problema continuă)</i>" if last else ""))
+            known[label] = now.isoformat()
+    parts = []
+    if lines_new:
+        parts.append("⚠ <b>Monitorizare: surse cu probleme</b>\n" + "\n".join(lines_new))
+    if lines_ok:
+        parts.append("\n".join(lines_ok))
+    return "\n\n".join(parts)
+
+
 def fix_chat_id(v):
     v = str(v or "").strip()
     if v.isdigit() and v.startswith("100") and len(v) >= 13:
@@ -1287,6 +1382,7 @@ def main():
     ap.add_argument("--test-telegram", action="store_true", help="trimite un mesaj de test și iese")
     ap.add_argument("--monthly", nargs="?", const="auto", help="sumarul lunar: implicit luna precedentă; AAAA-LL = o lună anume; 30z = ultimele 30 de zile")
     ap.add_argument("--publish", action="store_true", help="publică în canal ultima ciornă de sumar nepublicată")
+    ap.add_argument("--force", action="store_true", help="cu --publish: publică și dacă perioada a mai fost publicată")
     ap.add_argument("--no-backfill", action="store_true", help="sumarul nu mai caută știrile lipsă din perioadă")
     a = ap.parse_args()
 
@@ -1313,7 +1409,7 @@ def main():
         sys.exit(0 if ok else 1)
 
     if a.publish:
-        sys.exit(0 if publish_draft(tg) else 1)
+        sys.exit(0 if publish_draft(tg, force=a.force) else 1)
 
     if a.monthly:
         ok = monthly_report(a.monthly, matcher, state, cfg, tg, backfill=not a.no_backfill, admin=admin)
@@ -1339,6 +1435,9 @@ def main():
         e["text"] = fmt_news(e, matcher)
     try:
         record_mentions(all_events, matcher)
+        fixed, tried = repair_links(cfg.get("link_repairs_per_run", 40))
+        if tried:
+            print(f"Linkuri Google reparate în dosare: {fixed} din {tried} încercate")
     except Exception as e:  # noqa: BLE001
         report.append(f"⚠ Dosarele de mențiuni: {e}"[:300])
     try:
@@ -1372,8 +1471,10 @@ def main():
             for i, msg in enumerate(chunk([e["text"] for e in all_events], header, footer)):
                 sent_ok &= tg.send(msg, image_url=img if i == 0 else None)
     errors = [r for r in report if r.startswith("⚠")]
-    if errors and cfg.get("report_errors", True):
-        tg.send("⚠ <b>Monitorizare: surse cu probleme</b>\n" + "\n".join(esc(x) for x in errors))
+    if cfg.get("report_errors", True):
+        alerts = error_alerts(state, report)
+        if alerts:
+            (admin or tg).send(alerts)
 
     if sent_ok:  # dacă trimiterea a eșuat, nu salvăm starea, ca să reîncercăm data viitoare
         os.makedirs(os.path.dirname(a.state), exist_ok=True)

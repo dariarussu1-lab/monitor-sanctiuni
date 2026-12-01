@@ -67,5 +67,34 @@ n = len(chan.sent)
 m.publish_draft(chan)
 check("a doua publicare nu o mai retrimite", len(chan.sent), n)
 
+# 5. sumarul unei perioade nu se publică de două ori
+admin2 = FakeTG()
+m.monthly_report("2026-11", mt, {}, {"footer": "test"}, chan, backfill=False, admin=admin2)
+check("ciorna nouă avertizează că perioada e deja publicată", "deja publicat" in admin2.sent[0], True)
+n = len(chan.sent)
+m.publish_draft(chan)
+check("perioada deja publicată nu se retrimite", len(chan.sent), n)
+m.publish_draft(chan, force=True)
+check("cu „din nou” se retrimite", len(chan.sent) > n, True)
+
+# 6. alerta de eroare: o dată, apoi „și-a revenit”
+st = {}
+a1 = m.error_alerts(st, ["⚠ UE · Lista: eroare", "✓ OFAC: ok"])
+a2 = m.error_alerts(st, ["⚠ UE · Lista: eroare", "✓ OFAC: ok"])
+a3 = m.error_alerts(st, ["✓ UE · Lista: 33 relevante"])
+check("alerta apare o singură dată", (bool(a1), a2), (True, ""))
+check("se anunță revenirea", "din nou" in a3, True)
+
+# 7. linkurile Google din dosare sunt reparate
+os.makedirs(os.path.join(m.DATA, "mentiuni"), exist_ok=True)
+m.save_json(os.path.join(m.DATA, "mentiuni", "99-test.json"),
+            [{"data": "2026-11-05", "tip": "stire", "titlu": "T", "link": "https://news.google.com/rss/articles/ABC",
+              "publicatie": "ZdG", "sursa_primara": [], "persoane": ["Test"]}])
+m.google_news_url = lambda u, timeout=15: "https://www.zdg.md/articol-real"
+m.find_primary = lambda u, timeout=20: []
+fixed, tried = m.repair_links(10)
+lst = m.load_json(os.path.join(m.DATA, "mentiuni", "99-test.json"), [])
+check("linkul Google e înlocuit cu articolul", (fixed, lst[0]["link"]), (1, "https://www.zdg.md/articol-real"))
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
