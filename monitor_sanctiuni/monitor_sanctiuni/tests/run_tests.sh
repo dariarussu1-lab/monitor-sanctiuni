@@ -2,6 +2,9 @@
 # Test offline: două rulări pe fișiere locale (v1 = instantaneu, v2 = schimbări).
 set -e
 D=$(cd "$(dirname "$0")" && pwd); F=$D/fixtures; T=$(mktemp -d)
+# testul lucrează doar în folderul temporar: nu atinge dosarele reale (data/) și nici outbox/
+export MONITOR_DATA=$T/data MONITOR_OUTBOX=$T/outbox
+
 mk() { sed "s#@V@#$1#g" > $T/config.json <<JSON
 {"mode":"digest","footer":"test","sources":[
  {"key":"eu","label":"UE","type":"sanctions_list","parser":"eu_fsf_xml","url":"file://$F/eu_@V@.xml","programme_filter":["MDA"],"expect_min":2},
@@ -14,4 +17,6 @@ JSON
 mk v1; python3 -I $D/../monitor.py --config $T/config.json --state $T/state.json --dry-run
 echo "=== a doua rulare ==="
 mk v2; python3 -I $D/../monitor.py --config $T/config.json --state $T/state.json --dry-run
+echo "=== reguli: nume, propuneri, ciornă ==="
+python3 -I $D/test_reguli.py
 rm -rf $T

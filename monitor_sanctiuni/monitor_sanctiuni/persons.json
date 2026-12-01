@@ -9,7 +9,11 @@
       "Илан Шор",
       "Ilan Mironovich Shor"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Șor",
+      "Шор"
+    ]
   },
   {
     "n": 2,
@@ -21,7 +25,11 @@
       "Арина Коршикова",
       "Arina Korshikova"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Corșicova",
+      "Коршикова"
+    ]
   },
   {
     "n": 3,
@@ -56,7 +64,11 @@
       "Yevgenia Gutsul",
       "Евгения Гуцул"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Guțul",
+      "Гуцул"
+    ]
   },
   {
     "n": 6,
@@ -68,7 +80,11 @@
       "Marina Tauberová",
       "Марина Таубер"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Tauber",
+      "Таубер"
+    ]
   },
   {
     "n": 7,
@@ -116,7 +132,11 @@
       "Nelli Parutenko",
       "Нелли Парутенко"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Parutenco",
+      "Парутенко"
+    ]
   },
   {
     "n": 11,
@@ -127,7 +147,11 @@
       "Dmitry Buimistru",
       "Дмитрий Буймистру"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Buimistru",
+      "Буймистру"
+    ]
   },
   {
     "n": 12,
@@ -139,7 +163,10 @@
       "Dmitri Kitoroage",
       "Дмитрий Китороагэ"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Chitoroagă"
+    ]
   },
   {
     "n": 13,
@@ -181,7 +208,11 @@
       "Georgi Kavkaliuk",
       "Георгий Кавкалюк"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Cavcaliuc",
+      "Кавкалюк"
+    ]
   },
   {
     "n": 16,
@@ -192,7 +223,11 @@
       "Aleksandr Nesterovsky",
       "Александр Нестеровский"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Nesterovschi",
+      "Нестеровский"
+    ]
   },
   {
     "n": 17,
@@ -203,7 +238,11 @@
       "Vladimir Plakhotniuk",
       "Владимир Плахотнюк"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Plahotniuc",
+      "Плахотнюк"
+    ]
   },
   {
     "n": 18,
@@ -247,7 +286,11 @@
       "Grigorii Karamalak",
       "Григорий Карамалак"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Caramalac",
+      "Карамалак"
+    ]
   },
   {
     "n": 21,
@@ -258,7 +301,11 @@
       "Anatoly Prizenko",
       "Анатолий Призенко"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Prizenko",
+      "Призенко"
+    ]
   },
   {
     "n": 22,
@@ -270,7 +317,10 @@
       "Aleksandr Beskieru",
       "Александр Бескиеру"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Beșchieru"
+    ]
   },
   {
     "n": 23,
@@ -348,7 +398,11 @@
       "Yuri Vitnyansky",
       "Юрий Витнянский"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Vitneanski",
+      "Витнянский"
+    ]
   },
   {
     "n": 31,
@@ -360,7 +414,11 @@
       "Ruslan Garbaly",
       "Руслан Гарбалы"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Garbalî",
+      "Гарбалы"
+    ]
   },
   {
     "n": 32,
@@ -373,6 +431,9 @@
       "Вячеслав Валько",
       "Vyacheslav Valiko"
     ],
-    "context_required": []
+    "context_required": [],
+    "surnames": [
+      "Valico"
+    ]
   }
 ]
