@@ -109,7 +109,7 @@ Verificare pe calculator: `python3 site/build.py`, apoi `cd public && python3 -m
 
 ### Meniul „Conexiuni” (din 01.12.2026)
 
-Pagina `/conexiuni/`: bifezi persoanele din registru, apoi conexiunile găsite în fișele lor (alte persoane, firme și media, partide și organizații, țări, cine a impus sancțiuni), iar butonul **Generează conexiunea grafică** deschide schema interactivă (nod central, dispunere „păpădie” sau rețea liberă, clic pe o linie = frazele din fișă care o susțin, **Descarcă imagine 4K** = PNG 3840×2160).
+Pagina `/conexiuni/`: bifezi persoanele din registru, apoi conexiunile găsite în fișele lor (alte persoane, firme și media, partide și organizații, țări, cine a impus sancțiuni), iar butonul **Generează conexiunea grafică** deschide schema interactivă (nod central; dispuneri: „păpădie”, graf CTI pe categorii, rețea ego concentrică, fascicule de muchii, analiză de legături cu căutare, filtre și dublu-clic pentru extindere, arbore ierarhic, rețea liberă; clic pe o linie = frazele din fișă care o susțin, **Descarcă imagine 4K** = PNG 3840×2160).
 
 Pe fiecare linie apare rolul găsit în fișă (administrare, redactor-șef, fondatoare, sancțiuni, cetățenie…). Ierarhiile dintre entități stau în `site/entitati.json`, la `relatii` (ex. Telesistem TV administrează Accent TV și Primul în Moldova): un rol de administrare/conducere la entitatea de sus face legătura cu cea de jos **indirectă**, iar un rol editorial (redactor-șef, prezentator) la entitatea de jos face legătura cu cea de sus indirectă. În schema „păpădie”, entitatea indirectă iese ca o sămânță din entitatea-părinte, pe o ramură punctată.
 
