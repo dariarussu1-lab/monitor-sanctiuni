@@ -1,4 +1,3 @@
-# Rulează monitorizarea de 4 ori pe zi și salvează memoria scriptului în repository.
 name: monitor-sanctiuni
 on:
   schedule:
@@ -18,7 +17,7 @@ jobs:
     timeout-minutes: 30
     defaults:
       run:
-         working-directory: monitor_sanctiuni/monitor_sanctiuni
+        working-directory: monitor_sanctiuni/monitor_sanctiuni
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
