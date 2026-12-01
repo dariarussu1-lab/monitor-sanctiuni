@@ -461,7 +461,7 @@ def build_conexiuni():
     write("conexiuni/index.html", page("Conexiuni", "<style>%s</style>%s<script>%s</script>"
                                        % (cp.SELECTIE_CSS, cp.SELECTIE_BODY, cp.SELECTIE_JS),
                                        "Generează schema conexiunilor dintre persoanele din registru"))
-    write("conexiuni/graf.html", cp.GRAF_HTML % {"titlu": E(TITLU)})
+    write("conexiuni/graf.html", cp.GRAF_HTML.replace("%(titlu)s", E(TITLU)))
     return len(date["legaturi"])
 
 
