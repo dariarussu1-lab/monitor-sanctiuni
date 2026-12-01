@@ -447,6 +447,10 @@ def page_text(data, cfg):
 
 def run_page(src, matcher, state):
     lines = page_text(fetch(src["url"]), src)
+    if len(lines) < src.get("min_lines", 0):
+        # pagina e aproape goală: probabil se încarcă prin JavaScript sau adresa s-a schimbat
+        raise RuntimeError(f"doar {len(lines)} rânduri de text (minim {src['min_lines']}); "
+                           "pagina pare să nu se poată citi automat; instantaneul anterior a fost păstrat")
     key = "page:" + src["key"]
     prev = state.get(key)
     h = digest(lines)

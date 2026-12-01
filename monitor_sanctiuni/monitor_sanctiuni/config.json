@@ -124,11 +124,12 @@
     },
     {
       "key": "lista-nationala",
-      "label": "Lista națională a persoanelor sancționate (DE CONFIRMAT adresa)",
+      "label": "Lista națională a subiecților sancționați (date.gov.md)",
       "type": "page",
-      "enabled": false,
-      "url": "https://exemplu.gov.md/lista-sanctiuni",
-      "_nota": "Lista publicată de autoritatea națională (SPCSB / Consiliul Securității). Completează URL-ul exact."
+      "url": "https://date.gov.md/open/sanctioned-subjects",
+      "min_lines": 20,
+      "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie", "[Vv]izualiz", "[Dd]escărc"],
+      "_nota": "Adresă confirmată de utilizator la 01.12.2026. Orice rând nou e semnalat (lista privește Moldova). Dacă pagina are sub 20 de rânduri de text (se încarcă prin JavaScript), apare o alertă în canalul privat; atunci trebuie folosit linkul direct de descărcare (CSV/JSON) al setului de date."
     }
   ]
 }
