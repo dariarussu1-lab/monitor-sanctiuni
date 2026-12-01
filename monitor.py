@@ -396,15 +396,16 @@ def run_rss(src, matcher, state):
             observe_candidates(state, it, hits, matcher, pub)
             if not hits and not kw_hit and not src.get("publish_all"):
                 continue
-            dup = find_duplicate(state, it, pub)
-            if dup is not None:  # aceeași știre deja publicată (din altă sursă): nu se repetă
+            dup = find_duplicate(state, it, pub, hits=hits)
+            if dup is not None:  # același eveniment deja reținut (altă publicație sau altă limbă): nu se repetă
                 outlet = it["outlet"] or source_outlet(it["title"])
                 if outlet and outlet not in dup.setdefault("also", []) and outlet != dup.get("outlet"):
                     dup["also"].append(outlet)
+                    dup.setdefault("also_links", []).append({"outlet": outlet, "link": it.get("link", "")})
                 dups += 1
                 continue
-            remember_news(state, it, hits, pub)
-            events.append({"type": "news", "persons": hits, "src": src["label"],
+            rec = remember_news(state, it, hits, pub)
+            events.append({"type": "news", "persons": hits, "src": src["label"], "rec": rec,
                            "item": {**it, "pub": pub.isoformat() if pub else ""}})
     first = not seen["init"]
     seen["ids"] = (seen["ids"] + new_ids)[-src.get("keep_ids", 20000):]
@@ -426,6 +427,9 @@ def fmt_news(ev, matcher):
     when = local(dt.datetime.fromisoformat(it["pub"])).strftime("%d.%m, ora %H:%M") if it.get("pub") else ""
     sent = (f"Despre <b>{esc(who)}</b>, relatează " if who else "Relatează ") + f'<a href="{esc(url)}">{esc(outlet)}</a>'
     sent += f", {when}." if when else "."
+    also = [x for x in (ev.get("rec") or {}).get("also_links", []) if x.get("link")][:3]
+    if also:
+        sent += " Scriu și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"])}</a>' for x in also) + "."
     if it.get("primary"):
         sent += " Sursa primară: " + ", ".join(f'<a href="{esc(u)}">{esc(domain(u))}</a>' for u in it["primary"][:3]) + "."
     return f"📰 <b>{esc(clean_title(it['title']))}</b>\n{sent}"
@@ -511,17 +515,76 @@ def similar(a, b):
     return max(inter / len(a | b), inter / min(len(a), len(b)) * 0.85)
 
 
-def find_duplicate(state, it, pub, days=14, threshold=0.55):
-    """Aceeași știre preluată de mai multe publicații sau reapărută în zilele următoare."""
+_CYR = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюя",
+                ["a", "b", "v", "g", "d", "e", "e", "j", "z", "i", "i", "k", "l", "m", "n", "o", "p", "r", "s", "t", "u",
+                 "f", "h", "t", "ch", "s", "s", "", "i", "", "e", "iu", "ia"]))
+EVENT_STOP = {"video", "foto", "live", "update", "breaking", "exclusiv", "declara", "spune", "afirma", "anunta"}
+EVENT_STOP = {w[:5] for w in EVENT_STOP} | {w[:5] for w in STOP_TOKENS}
+PERSON_TOKENS = {}  # persoană (număr sau nume) → cuvintele din numele ei; completat în main()
+
+
+def set_name_tokens(persons):
+    """Numele persoanei comune nu contează la compararea evenimentelor (persoana se compară separat);
+    numele altor persoane din titlu contează (ex. „Lozovan” în ambele titluri)."""
+    PERSON_TOKENS.clear()
+    for p in persons:
+        toks = set()
+        for v in p.get("variants", []) + p.get("surnames", []):
+            toks |= event_tokens(v)
+        PERSON_TOKENS[p["n"]] = PERSON_TOKENS[p["name"]] = toks
+
+
+def event_tokens(title):
+    """Amprenta unei știri, comparabilă între limbi: transliterare din chirilică, scriere fonetică simplificată
+    (c→k, kh→h, y→i), primele 5 litere ale fiecărui cuvânt, fără cuvinte de legătură."""
+    t = norm(clean_title(title))
+    t = "".join(_CYR.get(ch, ch) for ch in t)
+    t = t.replace("kh", "h").replace("c", "k").replace("y", "i").replace("w", "v").replace("q", "k").replace("x", "ks")
+    out = set()
+    for w in t.split():
+        if len(w) <= 3 or w.isdigit():
+            continue
+        k = w[:5]
+        if k in EVENT_STOP:
+            continue
+        out.add(k)
+    return out
+
+
+def same_event(a_tokens, b_tokens, a_persons, b_persons):
+    """Același eveniment: cel puțin o persoană urmărită comună și titluri care spun același lucru
+    (cel puțin 3 cuvinte-cheie comune sau jumătate din cuvintele titlului mai scurt), în orice limbă."""
+    shared = set(a_persons) & set(b_persons)
+    if not shared:
+        return False
+    names = set().union(*(PERSON_TOKENS.get(n, set()) for n in shared))
+    a, b = set(a_tokens) - names, set(b_tokens) - names
+    if not a or not b:
+        return False
+    common = len(a & b)
+    return common >= 3 or (common >= 1 and common / min(len(a), len(b)) >= 0.5)
+
+
+def find_duplicate(state, it, pub, days=14, threshold=0.55, hits=(), event_hours=48):
+    """Aceeași știre preluată de mai multe publicații (și în altă limbă) sau reapărută în zilele următoare."""
     toks = title_tokens(it["title"])
+    ev = event_tokens(it["title"])
     link = it.get("link")
-    limit = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).isoformat()
+    now = dt.datetime.now(dt.timezone.utc)
+    limit = (now - dt.timedelta(days=days)).isoformat()
+    when = pub or now
     for r in state.get("recent_news", []):
         if r.get("ts", "") < limit:
             continue
         if link and link == r.get("link"):
             return r
         if similar(toks, set(r.get("tokens", []))) >= threshold:
+            return r
+        try:
+            close = abs(when - dt.datetime.fromisoformat(r["ts"])) <= dt.timedelta(hours=event_hours)
+        except (KeyError, ValueError, TypeError):
+            close = False
+        if close and same_event(ev, event_tokens(r.get("title", "")), hits, r.get("persons", [])):
             return r
     return None
 
@@ -980,7 +1043,10 @@ def period_mentions(start, end):
     uniq = []
     for x in sorted(items, key=lambda x: (x["data"], x["titlu"])):
         toks = title_tokens(x["titlu"])
-        same = next((u for u in uniq if (u["link"] == x["link"]) or similar(toks, u["_t"]) >= 0.55), None)
+        ev = event_tokens(x["titlu"])
+        same = next((u for u in uniq if (u["link"] == x["link"]) or similar(toks, u["_t"]) >= 0.55
+                     or (abs((dt.date.fromisoformat(u["data"]) - dt.date.fromisoformat(x["data"])).days) <= 2
+                         and same_event(ev, event_tokens(u["titlu"]), x["persoane"], u["persoane"]))), None)
         if same:
             for n in x["persoane"]:
                 if n not in same["persoane"]:
@@ -1403,6 +1469,7 @@ def main():
     excluded = {norm(x) for x in auto["excluse"]}
     persons += [p for p in auto["persoane"] if norm(p["name"]) not in excluded]
     matcher = Matcher(persons)
+    set_name_tokens(persons)
     state = load_json(a.state, {})
     chat_id = fix_chat_id(os.environ.get("TELEGRAM_CHAT_ID") or cfg.get("telegram_chat_id"))
     outbox = os.environ.get("MONITOR_OUTBOX") or os.path.join(HERE, "outbox")
