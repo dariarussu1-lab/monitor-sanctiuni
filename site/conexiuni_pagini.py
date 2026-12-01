@@ -140,16 +140,21 @@ body{background:radial-gradient(ellipse 58% 62% at 50% 54%,#1E293B 0%,#152039 42
 #panel blockquote{margin:8px 0;padding:7px 11px;border-left:3px solid var(--orange);background:rgba(30,41,59,.85);border-radius:8px;color:#E2E8F0}
 #panel a{color:#93C5FD}
 #head .hint{color:#64748B;font-size:12px}
+#la{position:absolute;left:20px;top:128px;padding:10px 12px;width:330px;font-size:12px}
+#la input{width:100%;font:inherit;font-size:13px;border-radius:10px;border:1px solid var(--bd);background:#0B1220;color:var(--ink);padding:7px 10px}
+#chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}#chips button{font:inherit;font-size:11.5px;border-radius:99px;border:1.5px solid;background:#1E293B;color:#E2E8F0;padding:3px 10px;cursor:pointer}
+#chips button.off{opacity:.35;text-decoration:line-through}#la p{margin:4px 0 0;color:var(--muted)}
 #panel{top:16px;max-height:calc(100% - 440px)}
 @media (max-width:1100px){#tb{bottom:12px;right:12px;left:12px;max-width:none;justify-content:center}#legend{bottom:auto;top:16px}#head .hint{display:none}#panel{top:auto;bottom:76px;max-height:55%}}
-@media (max-width:640px){#head h1{font-size:16px}#head p{font-size:11.5px}#legend{width:auto;left:12px;right:12px;bottom:auto;top:84px;padding:9px 14px}#tb select{max-width:150px}#tb .opt{display:none}}
+@media (max-width:640px){#head h1{font-size:16px}#head p{font-size:11.5px}#legend{width:auto;left:12px;right:12px;bottom:auto;top:84px;padding:9px 14px}#tb select{max-width:150px}#tb .opt{display:none}#la{top:auto;bottom:130px;left:12px;right:12px;width:auto}}
 </style></head><body>
 <div id="cy" role="img" aria-label="Schema conexiunilor"></div>
 <div id="head"><a href="/conexiuni/">← Înapoi la selecție</a><h1>Schema conexiunilor — %(titlu)s</h1><p id="sub"></p><p class="hint" id="hint">Trage nodurile · rotița = zoom · clic pe un nod sau pe o linie pentru detalii</p></div>
 <div id="tb" class="glass"><label>Nod central <select id="center"></select></label>
-<label class="opt">Dispunere <select id="layout"><option value="radial">Păpădie (recomandat)</option><option value="cose">Rețea liberă</option></select></label>
+<label>Dispunere <select id="layout"><option value="radial">Păpădie (recomandat)</option><option value="cti">Graf CTI (grupuri pe categorii)</option><option value="ego">Rețea ego concentrică</option><option value="bundle">Fascicule de muchii</option><option value="la">Analiză de legături (interactiv)</option><option value="tree">Arbore ierarhic</option><option value="cose">Rețea liberă</option></select></label>
 <label><input type="checkbox" id="roles" checked> Roluri pe linii</label>
 <button id="fit" class="opt">Încadrează</button><button id="png" class="main">Descarcă imagine 4K</button></div>
+<div id="la" class="glass" hidden><input id="q" type="search" placeholder="Caută în schemă…" aria-label="Caută în schemă"><div id="chips"></div><p>Dublu-clic pe un nod = adaugă vecinii lui din registru</p></div>
 <details id="legend" class="glass" open><summary>Legendă</summary><div id="legbody"></div></details>
 <div id="panel" class="glass"></div>
 <script src="/js/cytoscape.min.js"></script>
@@ -205,12 +210,24 @@ function run(D){
    // păpădie: legătura indirectă nod central → sămânță se citește pe ramura părinte → sămânță (punctată, cu rolul părintelui)
    {selector:'edge.seed',style:{display:'none'}},
    {selector:'edge.branch',style:{'line-style':'dashed','line-dash-pattern':[6,5],width:1.8,'curve-style':'unbundled-bezier','control-point-distances':[18],'control-point-weights':[.5]}},
+   // elemente de fundal: inele de ghidaj, grupuri CTI, etichete de categorie
+   {selector:'node.aux',style:{events:'no','underlay-opacity':0,'text-outline-width':0}},
+   {selector:'node.guide',style:{width:'data(size)',height:'data(size)','background-opacity':0,'border-width':1.5,'border-style':'dashed','border-color':'#334155',label:''}},
+   {selector:'node.hull',style:{width:'data(size)',height:'data(size)','background-color':'data(col)','background-opacity':.06,'border-width':1.5,'border-style':'dashed','border-color':'data(col)','border-opacity':.55,label:''}},
+   {selector:'node.clab',style:{shape:'round-rectangle',width:'data(size)',height:28,'background-color':'#0B1220','background-opacity':.92,'border-width':1.5,'border-color':'data(col)',label:'data(label)',color:'data(col)','font-size':12.5,'font-weight':800,'text-wrap':'none','text-valign':'center','text-halign':'center','text-margin-y':0,'text-transform':'uppercase'}},
+   {selector:'node.lb',style:{'text-valign':'bottom'}},
+   {selector:'edge.taxi',style:{'curve-style':'taxi','taxi-direction':'horizontal','taxi-turn':-70,'taxi-turn-min-distance':5}},
+   {selector:'edge.bund',style:{'curve-style':'unbundled-bezier','control-point-distances':'data(cpd)','control-point-weights':[.5],'line-opacity':.55}},
+   {selector:'edge.bund[pp=1]',style:{'line-opacity':.9}},
+   {selector:'node.hid',style:{display:'none'}},
+   {selector:'node.hit',style:{'underlay-color':'#FBBF24','underlay-opacity':.55,'underlay-padding':14}},
+   {selector:'node.exp',style:{'border-style':'double','border-width':6}},
    {selector:'edge.nolab',style:{label:'','source-label':'','target-label':''}},
    {selector:'.faded',style:{opacity:.1}},
    {selector:'node:selected',style:{'border-color':'#FBBF24','border-width':6}},
    {selector:'edge:selected',style:{'line-color':'#FBBF24','target-arrow-color':'#FBBF24','source-arrow-color':'#FBBF24','line-opacity':1}}]});
  var badge=cy.add({group:'nodes',data:{id:'__badge',label:'NOD CENTRAL',img:'',col:ORANGE,size:26},classes:'badge',grabbable:false,selectable:false});
- var real=function(){return cy.nodes().not('.badge')};
+ var real=function(){return cy.nodes().not('.badge,.aux')};
  var sel=document.getElementById('center');
  var ordered=real().sort(function(a,b){return (b.data('tip')==='sanctionat')-(a.data('tip')==='sanctionat')||b.data('deg')-a.data('deg')});
  ordered.forEach(function(n){var o=document.createElement('option');o.value=n.id();o.textContent=n.data('label');sel.appendChild(o)});
@@ -270,17 +287,100 @@ function run(D){
   cy.edges('[ee=0]').forEach(function(e){var ds=dist[e.source().id()],dt=dist[e.target().id()];ds=ds==null?99:ds;dt=dt==null?99:dt;
    var out=ds<=dt?e.target():e.source();e.removeClass('fwd rev').addClass(ds<=dt?'fwd':'rev');e.data('off',out.data('size')/2+30)});
   var kind=document.getElementById('layout').value;
-  if(kind==='radial'){var pos=radial(c,dist);
-   real().forEach(function(n){if(n.same(c))return;var p=pos[n.id()],a=Math.atan2(p.y,p.x),cs=Math.cos(a);n.addClass(cs>.42?'lr':cs<-.42?'ll':Math.sin(a)<0?'lt':'')});
+  cy.remove('.aux');real().removeClass('lb');cy.edges().removeClass('bund taxi');
+  document.getElementById('la').hidden=kind!=='la';
+  if(kind!=='la'){real().removeClass('hid hit');cy.elements().removeClass('faded')}
+  if(kind!=='radial')cy.edges('.seed,.branch').removeClass('seed branch');
+  var pos=null;
+  if(kind==='radial')pos=radial(c,dist);
+  else if(kind==='cti')pos=cti(c);
+  else if(kind==='ego')pos=ego(c);
+  else if(kind==='bundle')pos=bundle(c);
+  else if(kind==='tree')pos=tree(c);
+  if(pos){
+   if(kind!=='cti'&&kind!=='tree')real().forEach(function(n){if(n.same(c))return;var p=pos[n.id()],a=Math.atan2(p.y,p.x),cs=Math.cos(a);n.addClass(cs>.42?'lr':cs<-.42?'ll':Math.sin(a)<0?'lt':'lb')});
    var L=real().layout({name:'preset',positions:function(n){return pos[n.id()]},animate:true,animationDuration:450,fit:false});
-   L.one('layoutstop',function(){placeBadge();fit()});L.run();
+   L.one('layoutstop',function(){placeBadge();if(kind==='bundle')bend();fit()});L.run();
   }else{
-   cy.edges('.seed,.branch').removeClass('seed branch');real().layout({name:'cose',idealEdgeLength:function(e){return e.data('pp')?170:140},nodeRepulsion:function(){return 260000},nodeOverlap:40,gravity:.25,numIter:2500,randomize:false,nodeDimensionsIncludeLabels:true,animate:false,fit:false}).run();
+   var rn=real(),N=rn.length;rn.forEach(function(n,i){n.position(n.same(c)?{x:0,y:0}:{x:420*Math.cos(i*2*Math.PI/N),y:420*Math.sin(i*2*Math.PI/N)})});
+   rn.union(cy.edges()).layout({name:'cose',randomize:false,initialTemp:1000,coolingFactor:.97,idealEdgeLength:function(e){return e.data('pp')?170:140},nodeRepulsion:function(){return 260000},nodeOverlap:40,gravity:.25,numIter:2500,nodeDimensionsIncludeLabels:true,animate:false,fit:false}).run();
    placeBadge();fit()}
  }
+ // Arbore ierarhic: nodul central sus, câte o coloană pe categorie, ramuri în unghi drept (organigramă)
+ function tree(c){var pos={},G=groups(c),cols=[];pos[c.id()]={x:0,y:0};
+  G.forEach(function(g){for(var i=0;i<g.ns.length;i+=7)cols.push({t:g.t,ns:g.ns.slice(i,i+7),first:i===0})});
+  var W=400,n=cols.length;
+  cols.forEach(function(col,k){var x=(k-(n-1)/2)*W,left=x<0;
+   if(col.first)aux('th'+k,'clab',x+(left?-40:40),c.data('size')/2+120,{label:D.tipuri[col.t].nume,col:COL[col.t],size:tagw(col.t)});
+   col.ns.forEach(function(nd,i){pos[nd.id()]={x:x,y:c.data('size')/2+230+i*125};nd.addClass(left?'ll':'lr')})});
+  c.connectedEdges('[ee=0]').addClass('taxi');
+  return pos}
+ function aux(id,cls,x,y,data){var d={id:'__'+id,label:'',img:'',col:'#334155',size:10};for(var k in data)d[k]=data[k];
+  cy.add({group:'nodes',data:d,classes:'aux '+cls,position:{x:x,y:y},grabbable:false,selectable:false})}
+ function groups(c){var g={};real().forEach(function(n){if(n.same(c))return;(g[n.data('tip')]=g[n.data('tip')]||[]).push(n)});
+  return ORD.filter(function(t){return g[t]}).map(function(t){return {t:t,ns:g[t].sort(function(a,b){return b.data('deg')-a.data('deg')||(a.data('label')<b.data('label')?-1:1)})}})}
+ function tagw(t){return Math.min(320,D.tipuri[t].nume.length*8.6+34)}
+
+ // Graf CTI: fiecare categorie e un grup (ca într-un graf de amenințări), grupurile în jurul nodului central
+ function cti(c){var pos={},G=groups(c);pos[c.id()]={x:0,y:0};
+  // în grup: primul nod în mijloc, restul pe inele de 6, 12, 18...
+  G.forEach(function(g){var n=g.ns.length,k=0,left=n-1;while(left>0){k++;left-=6*k}g.r=n===1?90:k*150+95});
+  var tot=G.reduce(function(a,g){return a+2*g.r+90},0),R=Math.max(c.data('size')/2+260,tot/(2*Math.PI)),acc=0;
+  if(G.length===1)R=0;
+  G.forEach(function(g,k){var a=-Math.PI/2+(acc+g.r+45)/tot*2*Math.PI;acc+=2*g.r+90;
+   var R2=R+g.r*.35,gx=R2*Math.cos(a),gy=R2*Math.sin(a);
+   if(G.length===1){gx=0;gy=c.data('size')/2+g.r+120}
+   var ring=1;pos[g.ns[0].id()]={x:gx,y:gy};
+   for(var i=1;i<g.ns.length;){var m=Math.min(6*ring,g.ns.length-i);
+    for(var j=0;j<m;j++){var th=a+Math.PI+j*2*Math.PI/m+(ring%2?0:Math.PI/m);pos[g.ns[i+j].id()]={x:gx+ring*150*Math.cos(th),y:gy+ring*150*Math.sin(th)}}
+    i+=m;ring++}
+   aux('hull'+k,'hull',gx,gy,{size:2*g.r,col:COL[g.t]});
+   aux('cl'+k,'clab',gx,gy-g.r-4,{label:D.tipuri[g.t].nume,col:COL[g.t],size:tagw(g.t)})});
+  return pos}
+
+ // Rețea ego concentrică: un cerc pentru fiecare categorie, de la persoane spre sancțiuni
+ function ego(c){var pos={},G=groups(c),r=c.data('size')/2+40;pos[c.id()]={x:0,y:0};
+  G.sort(function(a,b){return a.ns.length-b.ns.length||ORD.indexOf(a.t)-ORD.indexOf(b.t)}); // inelele mici în interior, cele mari în afară
+  G.forEach(function(g,k){var tot=g.ns.reduce(function(a,n){return a+slot(n)},0);
+   r=Math.max(r+(k?150:170),tot/(2*Math.PI));var st=2*Math.PI/g.ns.length,off=-Math.PI/2+st/2+k*.55;
+   g.ns.forEach(function(n,i){var a=off+i*st;pos[n.id()]={x:r*Math.cos(a),y:r*Math.sin(a)}});
+   aux('ring'+k,'guide',0,0,{size:2*r});
+   var al=off-st/2;aux('rl'+k,'clab',r*Math.cos(al),r*Math.sin(al),{label:D.tipuri[g.t].nume,col:COL[g.t],size:tagw(g.t)})});
+  return pos}
+
+ // Fascicule de muchii: toate nodurile pe un cerc, grupate pe categorii; liniile se curbează spre centru și se adună în fascicule
+ function bundle(c){var pos={},G=groups(c);G.forEach(function(g){if(g.t==='sanctionat')g.ns.unshift(c)});
+  if(!G.some(function(g){return g.t==='sanctionat'}))G.unshift({t:'sanctionat',ns:[c]});
+  var GAP=120,tot=0;G.forEach(function(g){g.w=g.ns.reduce(function(a,n){return a+n.data('size')+46},0);tot+=g.w+GAP});
+  var R=Math.max(340,tot/(2*Math.PI)),acc=0;
+  G.forEach(function(g,k){var a0=acc;g.ns.forEach(function(n){var w=n.data('size')+46,a=-Math.PI/2+(acc+w/2)/tot*2*Math.PI;acc+=w;pos[n.id()]={x:R*Math.cos(a),y:R*Math.sin(a)}});
+   var am=-Math.PI/2+((a0+acc)/2)/tot*2*Math.PI;acc+=GAP;
+   aux('bl'+k,'clab',(R-110)*Math.cos(am),(R-110)*Math.sin(am),{label:D.tipuri[g.t].nume,col:COL[g.t],size:tagw(g.t)})});
+  return pos}
+ function bend(){cy.edges().forEach(function(e){var p=e.source().position(),q=e.target().position();
+   var mx=(p.x+q.x)/2,my=(p.y+q.y)/2,dx=q.x-p.x,dy=q.y-p.y,L=Math.hypot(dx,dy)||1,nx=-dy/L,ny=dx/L;
+   e.data('cpd',-(mx*nx+my*ny)*.82)});cy.edges().addClass('bund')}
+
+ // Analiză de legături: căutare, filtre pe categorii, dublu-clic = extinde vecinii
+ var hidden={};
+ document.getElementById('chips').innerHTML=ORD.filter(function(t){return D.tipuri[t]}).map(function(t){return '<button data-t="'+t+'" style="border-color:'+COL[t]+'">'+esc(D.tipuri[t].nume)+'</button>'}).join('');
+ document.getElementById('chips').onclick=function(ev){var b=ev.target.closest('button');if(!b)return;var t=b.dataset.t;hidden[t]=!hidden[t];b.classList.toggle('off',hidden[t]);
+  real().filter(function(n){return n.data('tip')===t&&!n.hasClass('center')}).toggleClass('hid',!!hidden[t])};
+ document.getElementById('q').oninput=function(){var v=this.value.trim().toLowerCase();real().removeClass('hit');cy.elements().removeClass('faded');if(!v)return;
+  var m=real().filter(function(n){return n.data('label').toLowerCase().indexOf(v)>=0});if(!m.length)return;
+  cy.elements().addClass('faded');m.addClass('hit').closedNeighborhood().removeClass('faded');badge.removeClass('faded')};
+ document.getElementById('q').onkeydown=function(ev){if(ev.key==='Enter'){var m=cy.nodes('.hit');if(m.length)cy.animate({center:{eles:m[0]},zoom:Math.max(cy.zoom(),1)},{duration:300})}};
+ cy.on('dbltap','node',function(ev){if(document.getElementById('layout').value!=='la')return;var n=ev.target;if(n.hasClass('aux')||n.hasClass('badge'))return;
+  var id=n.id(),p=n.position(),add=[],k=0;
+  D.legaturi.forEach(function(l,i){if(l.s!==id&&l.t!==id)return;var o=l.s===id?l.t:l.s;if(cy.getElementById('e'+i).length)return;
+   if(!cy.getElementById(o).length){var b=byId[o];k++;add.push({group:'nodes',data:{id:o,label:b.nume,tip:b.tip,col:COL[b.tip]||'#94A3B8',img:b.img||'',deg:1,size:b.tip==='sanctionat'?66:54},position:{x:p.x+Math.cos(k)*160,y:p.y+Math.sin(k)*160}})}
+   add.push({group:'edges',data:{id:'e'+i,source:l.s,target:l.t,li:i,d:l.d?1:0,pp:byId[l.s].tip==='sanctionat'&&byId[l.t].tip==='sanctionat'?1:0,ee:0,r:l.r||'',off:40,cpd:0},classes:'fwd'})});
+  n.addClass('exp');if(!add.length)return;cy.add(add);
+  real().union(cy.edges()).layout({name:'cose',idealEdgeLength:function(e){return e.data('pp')?170:140},nodeRepulsion:function(){return 260000},nodeOverlap:40,gravity:.25,numIter:1500,randomize:false,nodeDimensionsIncludeLabels:true,animate:true,animationDuration:500,fit:false}).one('layoutstop',function(){placeBadge();fit(true)}).run()});
  // încadrare în zona liberă: sub titlu, la stânga legendei (pe ecran lat)
  function view(){var w=cy.width(),h=cy.height(),wide=w>=1100,mob=w<640;
-  var x0=mob?12:24,x1=wide?w-380:w-24,y0=mob?150:(wide?118:100),y1=h-(mob?130:84);return {x0:x0,x1:x1,y0:y0,y1:y1}}
+  var la=!document.getElementById('la').hidden&&wide;
+  var x0=mob?12:(la?370:24),x1=wide?w-380:w-24,y0=mob?150:(wide?118:100),y1=h-(mob?130:84);return {x0:x0,x1:x1,y0:y0,y1:y1}}
  function fit(anim){var v=view(),bb=cy.elements().boundingBox();
   var z=Math.max(cy.minZoom(),Math.min(2,(v.x1-v.x0)/bb.w,(v.y1-v.y0)/bb.h));
   var pan={x:(v.x0+v.x1)/2-z*(bb.x1+bb.w/2),y:(v.y0+v.y1)/2-z*(bb.y1+bb.h/2)};
