@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 01.12.2026 15:50. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.12.2026 17:36. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-01 | stire | [Conferință de presă / Irina Vlah](https://ipn.md/conferinta-de-presa-irina-vlah-2/) | ipn.md | — |
+| 2026-12-01 | stire | [Пресс-конференция / Ирина Влах](https://ipn.md/ru/press-konferencziya-irina-vlah/) | ipn.md | — |
 | 2026-11-30 | stire | [(video) Irina Vlah: Începe o nouă etapă pentru Autonomia Găgăuză](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYm1BSlF0elpEa0o1dnlZaDFuQ1E1dC1EdXdKdF9FTVp4N2prNjdIUVRjaUEwZnp6TDR2ZW1RUWt1QkI1OTY4b3B6ekVHbWNBQndvTUJtblRmQ2FpR1RUdjdJZEd4aEEwZWRhSDlQaW5WZmtBQzZPY3B3cU1sUHNsOHEtUzJRbFprQTl6dWNFNkN0UkNXQnUzWHFOY092bE8zXzZRdGRxVlZZNU5LNkdyVzl3SQ?oc=5) | Unimedia | — |
 | 2026-11-30 | stire | [Ирина Влах: «Дружба и сотрудничество между Молдовой и Венгрией будут укрепляться»](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOC1OdlF5NzlYOF9GUDlaYmZKc1J6UnREYjJDVmZNTTZoN1Z2bGJ6Xy1sNmR0dGFIS1BGZzRtVVQ5dnZnbzJDZWtQWGdtU0k1M2FQdUN4eU5oT01xX3RsMEtGSi1wdkIxVzZ5MVQ1dDBZUm5aSERjYXdVTXdmdU11c0FCZmllSlN1ZzI1S2VNdjh1X0lpbzI5azQtXzUxc0dQbFQ4b2RtM1BLQjFmWHlFaWZjUnJwbXJsTWNRbnVMREo3c2FsajZXdUV6V3ExNVI4TEg1Ukh2cmRMTWh1UDREdmx2WlA2WGlTeGp2ellEYm05YVBYa2JhZnRuNmlTdUE?oc=5) | noi.md | — |
 | 2026-11-30 | stire | [(video) Irina Vlah: Începe o nouă etapă pentru Autonomia Găgăuză](https://unimedia.info/ro/news/4ecfc1723e0a1973/video-irina-vlah-incepe-o-noua-etapa-pentru-autonomia-gagauza.html) | Unimedia | — |
