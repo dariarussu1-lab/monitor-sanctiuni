@@ -88,6 +88,25 @@ def _forms(tok):
     return frozenset(out)
 
 
+# Cuvinte care leagă o știre de Republica Moldova. Se cer când persoana e găsită doar după numele de familie
+# („Tauber” apare și în „Rothenburg ob der Tauber”) sau când numele complet e frecvent și în alte țări
+# („Alina Juc”, „Alexei Lungu”): fără unul dintre ele, potrivirea nu contează.
+MD_CONTEXT = [norm(w) for w in (
+    "moldov", "moldav", "молдов", "молдав", "md", "шора", "шору", "шором", "sorului", "popsoi", "попшо", "румын", "chisin", "кишин", "gagauz", "găgăuz", "гагауз", "comrat", "комрат", "transnistr",
+    "приднестр", "tiraspol", "тирасп", "balti", "бельц", "orhei", "орхе", "taraclia", "тараклия", "ceadir", "чадыр",
+    "sanct", "санкц", "dosar", "procur", "прокур", "instant", "judecat", "condamn", "осужд", "приговор", "arest", "арест",
+    "retinut", "reținut", "задерж", "perchez", "обыск", "cna", "anticorup", "антикорр", "spcsb", "pcco",
+    "partid", "партии", "партия", "deputat", "депутат", "bascan", "башкан", "alegeri", "выбор", "evrazia", "евразия",
+    "victorie", "pobeda", "renaste", "возрожд", "sor", "шор", "plahotniuc", "плахотн", "dodon", "додон", "sandu", "санду",
+    "frauda bancar", "miliard", "миллиард", "fugar", "беглый", "cetatenie", "гражданств", "extrad", "экстрад",
+    "finantare ilegal", "незаконн", "corup", "коррупц", "spalare", "отмыв", "interpol", "интерпол",
+    "curtea", "apel", "audiat", "inchisoare", "detentie", "penitenc", "заключ", "колони", "gratier", "помилов", "суд", "суда", "суде", "суду", "lei", "pas", "psrm", "pcrm",
+    # publicații din Moldova (numele lor apare în rezumatul Google News)
+    "unimedia", "tv8", "zdg", "ziarul de garda", "newsmaker", "moldpres", "agora", "deschide", "diez", "point",
+    "stopfals", "cu sens", "rise", "europa libera", "radio chisinau", "nokta", "ziarul national", "timpul", "jurnal",
+    "infotag", "noi", "realitatea", "ipn", "kp", "sputnik", "bani", "mold street", "tvr moldova", "pro tv")]
+
+
 class Matcher:
     """Potrivește o persoană dacă toate cuvintele unei variante apar ca un grup de cuvinte
     consecutive (în orice ordine, și în forme declinate: „Irinei Vlah”, „Плахотнюка”) în text.
@@ -105,7 +124,8 @@ class Matcher:
                 if len(toks) >= 2 and v in p["variants"]:
                     self.variants.append((p, toks))
                 if toks:
-                    self.text_variants.append((p, [_forms(t) for t in toks]))
+                    need_md = len(toks) == 1 or bool(p.get("context_moldova"))
+                    self.text_variants.append((p, [_forms(t) for t in toks], need_md))
         self.ctx = {p["n"]: [norm(c) for c in p.get("context_required", [])] for p in persons}
 
     def in_name(self, name):
@@ -128,8 +148,9 @@ class Matcher:
         toks = norm(text).split()
         nt = " " + " ".join(toks) + " "
         hits = set()
-        for p, forms in self.text_variants:
-            if p["n"] in hits:
+        md = any((" " + c + " " if len(c) <= 4 else " " + c) in nt for c in MD_CONTEXT)
+        for p, forms, need_md in self.text_variants:
+            if p["n"] in hits or (need_md and not md):
                 continue
             k = len(forms)
             for i in range(len(toks) - k + 1):
@@ -713,7 +734,9 @@ def record_mentions(events, matcher):
             pid = person_id(matcher, n)
             path = os.path.join(DATA, "mentiuni", pid + ".json")
             lst = load_json(path, [])
-            if any(x.get("link") == it.get("link") and x.get("title") == clean_title(it["title"]) for x in lst):
+            day = it.get("pub", "")[:10]
+            if any(x.get("link") in (it.get("link"), it.get("article")) or
+                   (x.get("titlu") == clean_title(it["title"]) and x.get("data") == day) for x in lst):
                 continue
             lst.append({"data": it.get("pub", "")[:10], "tip": "sanctiune" if e["type"] == "list" else "stire",
                         "titlu": clean_title(it["title"]), "link": it.get("article") or it.get("link"),
@@ -762,6 +785,40 @@ def repair_links(limit=40):
             name = next((n for y in lst for n in y.get("persoane", [])[:1]), f[:-5])
             write_mentions_md(f[:-5], mention_owner(f[:-5]) or name, lst)
     return fixed, tried
+
+
+def clean_mentions(matcher):
+    """Curăță dosarele de mențiuni: scoate știrile care nu mai trec de regulile de potrivire (ex. „Rothenburg ob der
+    Tauber”, o altă „Alina Juc” din Belarus) și dublurile (aceeași știre, aceeași zi). Întoarce numărul de rânduri scoase."""
+    folder = os.path.join(DATA, "mentiuni")
+    if not os.path.isdir(folder):
+        return 0
+    by_id = {p.get("id"): p["n"] for p in matcher.persons}
+    removed = 0
+    for f in sorted(os.listdir(folder)):
+        if not f.endswith(".json"):
+            continue
+        pid = f[:-5]
+        n = by_id.get(pid)
+        if n is None:
+            continue
+        path = os.path.join(folder, f)
+        lst = load_json(path, [])
+        keep, seen = [], set()
+        for x in lst:
+            key = (x.get("titlu"), x.get("data"))
+            if key in seen:
+                continue
+            if x.get("tip") == "stire" and n not in matcher.in_text((x.get("title") or x.get("titlu", "")) + " "
+                                                                     + (x.get("publicatie") or "")):
+                continue
+            seen.add(key)
+            keep.append(x)
+        if len(keep) != len(lst):
+            removed += len(lst) - len(keep)
+            save_json(path, keep)
+            write_mentions_md(pid, matcher.name_of(n), keep)
+    return removed
 
 
 def mention_owner(pid):
@@ -1508,6 +1565,9 @@ def main():
         e["text"] = fmt_news(e, matcher)
     try:
         record_mentions(all_events, matcher)
+        removed = clean_mentions(matcher)
+        if removed:
+            print(f"Dosare curățate: {removed} rânduri scoase (dubluri sau potriviri greșite)")
         fixed, tried = repair_links(cfg.get("link_repairs_per_run", 40))
         if tried:
             print(f"Linkuri Google reparate în dosare: {fixed} din {tried} încercate")
