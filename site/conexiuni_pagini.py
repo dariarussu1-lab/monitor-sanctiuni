@@ -99,126 +99,266 @@ document.getElementById('gen').onclick=function(){var ix={};D.noduri.forEach(fun
 })();
 """
 
-GRAF_HTML = """<!doctype html><html lang="ro"><head><meta charset="utf-8">
+
+# Pagina schemei (graf). „%(titlu)s” se înlocuiește în build.py.
+# Design: fundal bleumarin #0F172A cu strălucire radială, noduri circulare cu inel colorat după tip,
+# nod central cu inel portocaliu și insignă „NOD CENTRAL”, săgeți dinspre nodul central spre exterior,
+# rolul pe fiecare linie, legendă „glass” jos-dreapta, export 4K 16:9 în același stil.
+GRAF_HTML = r"""<!doctype html><html lang="ro"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="dark">
 <title>Schema conexiunilor · %(titlu)s</title>
 <style>
-:root{--bg:#f4f7fb;--card:#fff;--ink:#1d2f45;--muted:#5b6f86;--line:#d6e1ee;--brand:#142f50;--accent:#1458a4;--chip:#e3ecf7}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1824;--card:#16233a;--ink:#e3ebf5;--muted:#9db0c8;--line:#26395a;--brand:#0b1a2d;--accent:#7fb3f5;--chip:#1f3150}}
-*{box-sizing:border-box}html,body{margin:0;height:100%%;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
-header{background:var(--brand);color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
-header a{color:#cfe0f3;text-decoration:none}header b{font-size:15px}
-.tb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-left:auto}
-.tb label{font-size:13px;color:#cfe0f3}
-.tb select,.tb button{font:inherit;font-size:13px;border-radius:8px;border:1px solid #ffffff44;background:#ffffff14;color:#fff;padding:6px 10px;max-width:240px}
-.tb select option{color:#000}.tb button{cursor:pointer}.tb button.main{background:#fff;color:var(--brand);font-weight:700}
-#wrap{position:relative;height:calc(100%% - 56px)}
+:root{--bg:#0F172A;--glass:rgba(15,23,42,.74);--bd:rgba(148,163,184,.24);--ink:#F1F5F9;--muted:#94A3B8;--orange:#F97316;--blue:#2563EB}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;color:var(--ink);font:14px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{background:radial-gradient(ellipse 58% 62% at 50% 54%,#1E293B 0%,#152039 42%,#0F172A 78%),#0F172A}
 #cy{position:absolute;inset:0}
-#legend{position:absolute;right:12px;bottom:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:12.5px;max-width:280px}
-#legend div{display:flex;align-items:center;gap:8px;margin:3px 0}#legend i{width:14px;height:14px;border-radius:50%%;display:inline-block;flex:none}#legend b{display:block;margin-bottom:2px}#legend svg{flex:none}
-#panel{position:absolute;right:12px;top:12px;width:min(380px,calc(100%% - 24px));max-height:calc(100%% - 290px);min-height:120px;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 8px 30px #0000002a;display:none}
-#panel h3{margin:0 0 6px;font-size:16px}#panel .x{float:right;border:0;background:none;font-size:20px;cursor:pointer;color:var(--muted)}
-#panel blockquote{margin:8px 0;padding:6px 10px;border-left:3px solid var(--accent);background:var(--chip);border-radius:6px}
-#panel a{color:var(--accent)}
-#hint{position:absolute;left:50%%;top:10px;transform:translateX(-50%%);background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:12.5px;color:var(--muted)}
-@media (max-width:640px){#legend{display:none}header{padding:8px 12px}}
+.glass{background:var(--glass);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border:1px solid var(--bd);border-radius:16px;box-shadow:0 12px 40px rgba(2,6,23,.55)}
+#head{position:absolute;left:20px;top:14px;max-width:min(620px,calc(100% - 40px));pointer-events:none;padding-left:14px;border-left:4px solid var(--orange)}
+#head h1{margin:0;font-size:21px;font-weight:800;letter-spacing:-.01em;color:#fff}
+#head p{margin:3px 0 0;color:var(--muted);font-size:13px}
+#head a{pointer-events:auto;color:#93C5FD;text-decoration:none;font-size:12.5px;font-weight:600}
+#tb{position:absolute;left:16px;bottom:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 10px;max-width:calc(100% - 390px)}
+#tb .grp{display:flex;gap:8px;align-items:center}
+#tb label{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px;white-space:nowrap}
+#tb select,#tb button{font:inherit;font-size:13px;border-radius:10px;border:1px solid var(--bd);background:#1E293B;color:var(--ink);padding:7px 11px;max-width:220px;cursor:pointer}
+#tb button:hover,#tb select:hover{border-color:#64748B}
+#tb button.main{background:var(--orange);border-color:var(--orange);color:#fff;font-weight:700}
+#tb input{accent-color:var(--orange);width:16px;height:16px}
+#legend{position:absolute;right:16px;bottom:16px;padding:14px 18px 12px;font-size:12.5px;width:340px;max-height:calc(100% - 120px);overflow:auto}
+#legend summary{font-weight:800;font-size:14px;cursor:pointer;color:#fff}
+#legend .r{display:flex;align-items:center;gap:10px;margin:6px 0;color:#CBD5E1}
+#legend .dot{width:14px;height:14px;border-radius:50%;flex:none;border:3px solid;background:#1E293B}
+#legend svg{flex:none}
+#legend .pill{font-size:10.5px;font-weight:600;padding:1px 7px;border-radius:6px;background:#0B1220;border:1px solid #475569;color:#E2E8F0;flex:none}
+#legend h4{margin:10px 0 2px;font-size:10.5px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted)}
+#panel{position:absolute;right:16px;top:80px;width:min(390px,calc(100% - 32px));max-height:calc(100% - 470px);min-height:150px;overflow:auto;padding:16px 18px;display:none}
+#panel h3{margin:0 0 6px;font-size:16px;color:#fff}#panel .x{float:right;border:0;background:none;font-size:22px;line-height:1;cursor:pointer;color:var(--muted)}
+#panel .muted{color:var(--muted);margin:0 0 8px}
+#panel .role{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:7px;background:#0B1220;border:1px solid #475569;margin:0 6px 6px 0}
+#panel blockquote{margin:8px 0;padding:7px 11px;border-left:3px solid var(--orange);background:rgba(30,41,59,.85);border-radius:8px;color:#E2E8F0}
+#panel a{color:#93C5FD}
+#head .hint{color:#64748B;font-size:12px}
+#panel{top:16px;max-height:calc(100% - 440px)}
+@media (max-width:1100px){#tb{bottom:12px;right:12px;left:12px;max-width:none;justify-content:center}#legend{bottom:auto;top:16px}#head .hint{display:none}#panel{top:auto;bottom:76px;max-height:55%}}
+@media (max-width:640px){#head h1{font-size:16px}#head p{font-size:11.5px}#legend{width:auto;left:12px;right:12px;bottom:auto;top:84px;padding:9px 14px}#tb select{max-width:150px}#tb .opt{display:none}}
 </style></head><body>
-<header><a href="/conexiuni/">← Selecția</a><b>Schema conexiunilor</b>
-<div class="tb"><label for="center">Nod central</label><select id="center"></select>
-<select id="layout"><option value="cose">Rețea (recomandat)</option><option value="concentric">Cercuri în jurul nodului central</option><option value="breadthfirst">Arbore de la nodul central</option></select>
-<button id="fit">Încadrează</button><button id="png" class="main">Descarcă imagine 4K</button></div></header>
-<div id="wrap"><div id="cy"></div><div id="hint">Trage nodurile, rotița = zoom. Clic pe un nod sau pe o linie pentru detalii.</div>
-<div id="legend"></div><div id="panel"></div></div>
+<div id="cy" role="img" aria-label="Schema conexiunilor"></div>
+<div id="head"><a href="/conexiuni/">← Înapoi la selecție</a><h1>Schema conexiunilor — %(titlu)s</h1><p id="sub"></p><p class="hint" id="hint">Trage nodurile · rotița = zoom · clic pe un nod sau pe o linie pentru detalii</p></div>
+<div id="tb" class="glass"><label>Nod central <select id="center"></select></label>
+<label class="opt">Dispunere <select id="layout"><option value="radial">Păpădie (recomandat)</option><option value="cose">Rețea liberă</option></select></label>
+<label><input type="checkbox" id="roles" checked> Roluri pe linii</label>
+<button id="fit" class="opt">Încadrează</button><button id="png" class="main">Descarcă imagine 4K</button></div>
+<details id="legend" class="glass" open><summary>Legendă</summary><div id="legbody"></div></details>
+<div id="panel" class="glass"></div>
 <script src="/js/cytoscape.min.js"></script>
 <script>
 (function(){
-var DARK=matchMedia('(prefers-color-scheme: dark)').matches;
+var COL={sanctionat:'#3B82F6',persoana:'#A78BFA',juridica:'#F59E0B',organizatie:'#F43F5E',tara:'#10B981',sanctiuni:'#94A3B8'};
+var ORD=['sanctionat','persoana','juridica','organizatie','tara','sanctiuni'];
+var FONT='Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
+var ORANGE='#F97316',BLUE='#2563EB',DIRECT='#CBD5E1',INDIRECT='#64748B',HIER='#F59E0B';
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 var q={};location.hash.slice(1).split('&').forEach(function(kv){var p=kv.split('=');q[p[0]]=(p[1]||'').split('.').filter(Boolean).map(Number)});
+if(matchMedia('(max-width:640px)').matches)document.getElementById('legend').open=false;
 fetch('/conexiuni/date.json').then(function(r){return r.json()}).then(run);
 function run(D){
- var pick=new Set([].concat(q.p||[],q.e||[]).map(function(i){return D.noduri[i]&&D.noduri[i].id}).filter(Boolean));
- var persons=new Set((q.p||[]).map(function(i){return D.noduri[i]&&D.noduri[i].id}).filter(Boolean));
+ var byId={};D.noduri.forEach(function(n){byId[n.id]=n});
+ function ids(a){return (a||[]).map(function(i){return D.noduri[i]&&D.noduri[i].id}).filter(Boolean)}
+ var pick=new Set(ids(q.p).concat(ids(q.e))),persons=new Set(ids(q.p));
  if(!persons.size){document.getElementById('hint').textContent='Nicio persoană selectată. Întoarce-te la selecție.';return}
- var els=[],deg={},byId={};
- D.noduri.forEach(function(n){byId[n.id]=n});
- D.legaturi.forEach(function(l,i){if(!pick.has(l.s)||!pick.has(l.t))return;
-  if(!persons.has(l.s)&&!persons.has(l.t))return;
-  deg[l.s]=(deg[l.s]||0)+1;deg[l.t]=(deg[l.t]||0)+1;
-  els.push({group:'edges',data:{id:'e'+i,source:l.s,target:l.t,n:l.n,w:Math.min(9,1.4+Math.log2(l.n+1)*1.3),pp:byId[l.s].tip==='sanctionat'&&byId[l.t].tip==='sanctionat'?1:0,li:i,d:l.d?1:0}})});
- pick.forEach(function(id){var n=byId[id];var c=D.tipuri[n.tip].culoare;
-  els.push({group:'nodes',data:{id:id,label:n.nume,tip:n.tip,col:c,img:n.img||'',deg:deg[id]||0,
-   size:n.tip==='sanctionat'?Math.min(110,64+(deg[id]||0)*3):Math.min(92,54+(deg[id]||0)*6)}})});
- var ink=DARK?'#e3ebf5':'#1d2f45',halo=DARK?'#0f1824':'#ffffff';
- var cy=cytoscape({container:document.getElementById('cy'),elements:els,wheelSensitivity:.25,minZoom:.1,maxZoom:4,
+ var els=[],deg={};
+ function bump(a,b){deg[a]=(deg[a]||0)+1;deg[b]=(deg[b]||0)+1}
+ D.legaturi.forEach(function(l,i){if(!pick.has(l.s)||!pick.has(l.t))return;if(!persons.has(l.s)&&!persons.has(l.t))return;bump(l.s,l.t);
+  els.push({group:'edges',data:{id:'e'+i,source:l.s,target:l.t,li:i,d:l.d?1:0,pp:byId[l.s].tip==='sanctionat'&&byId[l.t].tip==='sanctionat'?1:0,ee:0,r:l.r||'',off:40,cpd:0}})});
+ (D.ierarhie||[]).forEach(function(h,i){if(!pick.has(h.s)||!pick.has(h.t))return;bump(h.s,h.t);
+  els.push({group:'edges',data:{id:'h'+i,source:h.s,target:h.t,hi:i,d:1,pp:0,ee:1,r:h.r,off:40}})});
+ pick.forEach(function(id){var n=byId[id],dg=deg[id]||0;
+  els.push({group:'nodes',data:{id:id,label:n.nume,tip:n.tip,col:COL[n.tip]||'#94A3B8',img:n.img||'',deg:dg,
+   size:n.tip==='sanctionat'?Math.min(100,64+dg*2.5):Math.min(76,52+dg*4)}})});
+ var cy=cytoscape({container:document.getElementById('cy'),elements:els,wheelSensitivity:.25,minZoom:.08,maxZoom:4,
   style:[
-   {selector:'node',style:{'background-color':'data(col)',width:'data(size)',height:'data(size)',label:'data(label)','font-size':15,'font-weight':600,color:ink,
-     'text-valign':'bottom','text-margin-y':6,'text-wrap':'wrap','text-max-width':150,'text-outline-color':halo,'text-outline-width':3,'border-width':2,'border-color':halo}},
-   {selector:'node[tip!="sanctionat"]',style:{shape:'round-rectangle','font-size':14,'font-weight':600}},
-   {selector:'node[tip="tara"]',style:{shape:'ellipse'}},
-   {selector:'node[tip="sanctiuni"]',style:{shape:'round-hexagon'}},
-   {selector:'node[tip="persoana"]',style:{shape:'ellipse'}},
-   {selector:'node[tip="sanctionat"]',style:{'border-width':4,'border-color':'data(col)','font-size':16,'font-weight':700}},
-   {selector:'node[img!=""]',style:{'background-image':'data(img)','background-fit':'contain','background-width':'80%%','background-height':'80%%','background-color':'#ffffff','border-width':3,'border-color':'data(col)'}},
-   {selector:'node[tip="sanctionat"][img!=""]',style:{'background-fit':'cover','background-width':'100%%','background-height':'100%%','background-position-y':'25%%','background-color':'#dfe8f3','border-width':4}},
-   {selector:'node.center',style:{'border-width':7,'border-color':'#f59e0b','font-size':16}},
-   {selector:'edge',style:{width:'data(w)','line-color':DARK?'#5b7194':'#9fb3cc','curve-style':'bezier',opacity:.85}},
-   {selector:'edge[pp=1]',style:{'line-color':'#1d4ed8',opacity:.9}},
-   {selector:'edge[d=0]',style:{'line-style':'dashed','line-dash-pattern':[9,7],width:2,opacity:.75}},
-   {selector:'.faded',style:{opacity:.12}},
-   {selector:'node:selected',style:{'border-color':'#f59e0b','border-width':6}},
-   {selector:'edge:selected',style:{'line-color':'#f59e0b',opacity:1}}]});
+   {selector:'node',style:{shape:'ellipse',width:'data(size)',height:'data(size)','background-color':'#1E293B','border-width':3,'border-color':'data(col)',
+     label:'data(label)',color:'#F1F5F9','font-family':FONT,'font-size':14,'font-weight':600,'text-wrap':'wrap','text-max-width':170,
+     'text-valign':'bottom','text-halign':'center','text-margin-y':9,'text-outline-color':'#0F172A','text-outline-width':3,'text-outline-opacity':.95,
+     'underlay-color':'data(col)','underlay-opacity':.12,'underlay-padding':7,'underlay-shape':'ellipse','min-zoomed-font-size':5}},
+   {selector:'node[img!=""]',style:{'background-image':'data(img)','background-fit':'contain','background-width':'60%','background-height':'60%','background-clip':'node','background-image-smoothing':'yes'}},
+   {selector:'node[tip="tara"][img!=""],node[tip="sanctiuni"][img!=""]',style:{'background-width':'68%','background-height':'68%'}},
+   {selector:'node[tip="sanctionat"]',style:{'border-width':4,'font-size':15,'font-weight':700,'underlay-opacity':.2,'underlay-padding':9}},
+   {selector:'node[tip="sanctionat"][img!=""]',style:{'background-fit':'cover','background-width':'100%','background-height':'100%','background-position-y':'22%','background-color':'#334155'}},
+   {selector:'node.lr',style:{'text-valign':'center','text-halign':'right','text-margin-x':11,'text-margin-y':0,'text-justification':'left'}},
+   {selector:'node.ll',style:{'text-valign':'center','text-halign':'left','text-margin-x':-11,'text-margin-y':0,'text-justification':'right'}},
+   {selector:'node.lt',style:{'text-valign':'top','text-margin-y':-9}},
+   {selector:'node.center',style:{'border-width':7,'border-color':ORANGE,'underlay-color':ORANGE,'underlay-opacity':.3,'underlay-padding':18,'font-size':19,'font-weight':800,'text-margin-y':14,'text-valign':'bottom','text-halign':'center','text-margin-x':0}},
+   {selector:'node.badge',style:{shape:'round-rectangle',width:116,height:26,'background-color':ORANGE,'border-width':0,label:'NOD CENTRAL','font-size':11.5,'font-weight':800,color:'#fff','text-valign':'center','text-halign':'center','text-margin-y':0,'text-outline-width':0,'underlay-color':ORANGE,'underlay-opacity':.25,'underlay-padding':5,'underlay-shape':'round-rectangle',events:'no'}},
+   {selector:'edge',style:{'curve-style':'straight',width:2.2,'line-color':DIRECT,'line-opacity':.72,'target-arrow-shape':'triangle','target-arrow-color':DIRECT,'arrow-scale':1.1,
+     'source-distance-from-node':4,'target-distance-from-node':4,'font-family':FONT,'font-size':11,'font-weight':600,color:'#E2E8F0',
+     'text-background-color':'#0B1220','text-background-opacity':.94,'text-background-shape':'roundrectangle','text-background-padding':3,
+     'text-border-width':1,'text-border-color':'#475569','text-border-opacity':1,'min-zoomed-font-size':6}},
+   {selector:'edge.fwd',style:{'target-label':'data(r)','target-text-offset':'data(off)'}},
+   {selector:'edge.rev',style:{'target-arrow-shape':'none','source-arrow-shape':'triangle','source-arrow-color':DIRECT,'source-label':'data(r)','source-text-offset':'data(off)'}},
+   {selector:'edge[d=0]',style:{'line-style':'dashed','line-dash-pattern':[7,6],width:1.6,'line-color':INDIRECT,'target-arrow-color':INDIRECT,'source-arrow-color':INDIRECT,'line-opacity':.95,color:'#A3B1C6','text-border-color':'#334155'}},
+   {selector:'edge[pp=1]',style:{width:4.5,'line-color':BLUE,'target-arrow-color':'#3B82F6','source-arrow-color':'#3B82F6','line-opacity':1,'underlay-color':BLUE,'underlay-opacity':.28,'underlay-padding':6,'text-border-color':BLUE}},
+   {selector:'edge[pp=1][d=0]',style:{width:2.4,'line-style':'dashed','underlay-opacity':.12}},
+   {selector:'edge[ee=1]',style:{width:2.2,'line-color':HIER,'target-arrow-color':HIER,'line-opacity':.9,label:'data(r)',color:'#FDE68A','text-border-color':'#B45309'}},
+   // păpădie: legătura indirectă nod central → sămânță se citește pe ramura părinte → sămânță (punctată, cu rolul părintelui)
+   {selector:'edge.seed',style:{display:'none'}},
+   {selector:'edge.branch',style:{'line-style':'dashed','line-dash-pattern':[6,5],width:1.8,'curve-style':'unbundled-bezier','control-point-distances':[18],'control-point-weights':[.5]}},
+   {selector:'edge.nolab',style:{label:'','source-label':'','target-label':''}},
+   {selector:'.faded',style:{opacity:.1}},
+   {selector:'node:selected',style:{'border-color':'#FBBF24','border-width':6}},
+   {selector:'edge:selected',style:{'line-color':'#FBBF24','target-arrow-color':'#FBBF24','source-arrow-color':'#FBBF24','line-opacity':1}}]});
+ var badge=cy.add({group:'nodes',data:{id:'__badge',label:'NOD CENTRAL',img:'',col:ORANGE,size:26},classes:'badge',grabbable:false,selectable:false});
+ var real=function(){return cy.nodes().not('.badge')};
  var sel=document.getElementById('center');
- var ordered=cy.nodes().sort(function(a,b){return (b.data('tip')==='sanctionat')-(a.data('tip')==='sanctionat')||b.data('deg')-a.data('deg')});
+ var ordered=real().sort(function(a,b){return (b.data('tip')==='sanctionat')-(a.data('tip')==='sanctionat')||b.data('deg')-a.data('deg')});
  ordered.forEach(function(n){var o=document.createElement('option');o.value=n.id();o.textContent=n.data('label');sel.appendChild(o)});
- var center=ordered[0];sel.value=center.id();
- function lay(){var c=cy.getElementById(sel.value);cy.nodes().removeClass('center');c.addClass('center');
-  var dist={};cy.elements().bfs({roots:c,visit:function(v,e,u,i,depth){dist[v.id()]=depth}});
-  var kind=document.getElementById('layout').value,opt;
-  if(kind==='concentric')opt={name:'concentric',concentric:function(n){if(n.same(c))return 100;var d=dist[n.id()];if(d==null)return 10;return n.data('tip')==='sanctionat'?(d<=1?80:50):(d<=1?60:30)},levelWidth:function(){return 1},minNodeSpacing:28,spacingFactor:1.05,startAngle:-Math.PI/2};
-  else if(kind==='breadthfirst')opt={name:'breadthfirst',roots:c,spacingFactor:1.15,directed:false};
-  else opt={name:'cose',idealEdgeLength:function(e){return e.data('pp')?150:120},nodeRepulsion:function(){return 220000},nodeOverlap:40,gravity:.25,numIter:2500,randomize:false,nodeDimensionsIncludeLabels:true};
-  opt.animate=cy.nodes().length<150;opt.animationDuration=500;opt.padding=40;cy.layout(opt).run()}
- setTimeout(function(){var h=document.getElementById('hint');if(h)h.style.display='none'},8000);sel.onchange=lay;document.getElementById('layout').onchange=lay;lay();
- document.getElementById('fit').onclick=function(){cy.animate({fit:{padding:40}},{duration:300})};
- var types={};cy.nodes().forEach(function(n){types[n.data('tip')]=1});
- var LINES=[['solid','#9fb3cc','legătură directă: fișa descrie o relație'],['dashed','#9fb3cc','legătură indirectă: entitatea e doar menționată în fișă'],['solid','#1d4ed8','legătură între două persoane din registru']];
- function lineSvg(st,col){return '<svg width="34" height="10"><line x1="1" y1="5" x2="33" y2="5" stroke="'+col+'" stroke-width="3"'+(st==='dashed'?' stroke-dasharray="7 5"':'')+'/></svg>'}
- var shownTypes=Object.keys(D.tipuri).filter(function(t){return types[t]});
- document.getElementById('legend').innerHTML='<b>Legendă</b>'+shownTypes.map(function(t){return '<div><i style="background:'+D.tipuri[t].culoare+'"></i>'+esc(D.tipuri[t].nume)+'</div>'}).join('')+
-  LINES.map(function(l){return '<div>'+lineSvg(l[0],l[1])+esc(l[2])+'</div>'}).join('')+'<div><i style="background:#fff;border:3px solid #f59e0b"></i>nod central</div>';
+ sel.value=ordered[0].id();
+ var today=new Date().toLocaleDateString('ro-RO');
+ function sub(){return 'Nod central: '+cy.getElementById(sel.value).data('label')+' · generat '+today+' · sursa: fișele OSINT 2026'}
+ function placeBadge(){var c=cy.getElementById(sel.value),p=c.position();badge.position({x:p.x,y:p.y-c.data('size')/2-30})}
+ cy.on('position','node.center',placeBadge);
+ function lw(n){return Math.min(170,n.data('label').length*7.4)}
+ function slot(n){return n.data('size')+50+lw(n)*.42}
+
+ // dispunere radială: nodul central în mijloc, vecinii direcți pe primul inel (grupați pe tipuri),
+ // vecinii vecinilor pe inelul următor, lângă nodul prin care sunt legați
+ function radial(c,dist){
+  var parent={};(D.ierarhie||[]).forEach(function(h){parent[h.t]=h.s});
+  var rings={};real().forEach(function(n){if(n.same(c))return;var d=dist[n.id()];if(d==null)d=99;(rings[d]=rings[d]||[]).push(n)});
+  var pos={},ang={};pos[c.id()]={x:0,y:0};
+  var levels=Object.keys(rings).map(Number).sort(function(a,b){return a-b}),R=0,prevR=0;
+  levels.forEach(function(lv,k){
+   var ns=rings[lv],tot=0;ns.forEach(function(n){tot+=slot(n)});
+   var stag=ns.length>14,minR=k===0?Math.max(290,c.data('size')/2+200):prevR+250;
+   R=Math.max(minR,tot/(2*Math.PI)/(stag?1.12:1));
+   if(k===0){
+    ns.sort(function(a,b){var fa=parent[a.id()]||a.id(),fb=parent[b.id()]||b.id();
+     return ORD.indexOf(a.data('tip'))-ORD.indexOf(b.data('tip'))||(fa<fb?-1:fa>fb?1:0)||((parent[a.id()]?1:0)-(parent[b.id()]?1:0))||(a.data('label')<b.data('label')?-1:1)});
+    // părintele între copiii săi (Primul în Moldova · Telesistem TV · Accent TV), ca liniile de ierarhie să nu treacă peste noduri
+    ns.slice().forEach(function(p){var kids=ns.filter(function(n){return parent[n.id()]===p.id()});if(kids.length<2)return;
+     var k=kids[0];ns.splice(ns.indexOf(k),1);ns.splice(ns.indexOf(p),0,k)});
+    var cum=0;ns.forEach(function(n,i){var s=slot(n);ang[n.id()]=-Math.PI/2+(cum+s/2)/tot*2*Math.PI;cum+=s;
+     var r=R+(stag&&i%2?150:0);pos[n.id()]={x:r*Math.cos(ang[n.id()]),y:r*Math.sin(ang[n.id()])}});
+   }else{
+    ns.forEach(function(n){var sx=0,sy=0;n.neighborhood('node').forEach(function(m){if(ang[m.id()]!=null&&dist[m.id()]<lv){sx+=Math.cos(ang[m.id()]);sy+=Math.sin(ang[m.id()])}});
+     ang[n.id()]=(sx||sy)?Math.atan2(sy,sx):0});
+    ns.sort(function(a,b){return ang[a.id()]-ang[b.id()]});
+    var need=ns.map(function(n){return slot(n)/R}),sum=need.reduce(function(a,b){return a+b},0);
+    if(sum>2*Math.PI){R*=sum/(2*Math.PI)*1.02;need=ns.map(function(n){return slot(n)/R})}
+    for(var it=0;it<80;it++){var moved=false;
+     for(var i=0;i<ns.length&&ns.length>1;i++){var j=(i+1)%ns.length,a=ang[ns[i].id()],b=ang[ns[j].id()];if(j===0)b+=2*Math.PI;
+      var gap=b-a,want=(need[i]+need[j])/2;if(gap<want-1e-6){var d=(want-gap)/2;ang[ns[i].id()]-=d;ang[ns[j].id()]+=d;moved=true}}
+     if(!moved)break}
+    ns.forEach(function(n,i){var r=R+(stag&&i%2?150:0);pos[n.id()]={x:r*Math.cos(ang[n.id()]),y:r*Math.sin(ang[n.id()])}});
+   }
+   prevR=R+(stag?150:0)});
+  return pos}
+
+ function lay(){
+  var c=cy.getElementById(sel.value);real().removeClass('center lr ll lt');c.addClass('center');
+  document.getElementById('sub').textContent=sub();
+  var dist={};real().union(cy.edges()).bfs({roots:c,visit:function(v,e,u,i,depth){dist[v.id()]=depth}});
+  // „păpădie”: entitatea legată indirect prin alta (Accent TV prin Telesistem TV) iese ca „sămânță” din părintele ei, pe cercul următor
+  var seedOf={};cy.edges('.seed,.branch').removeClass('seed branch');
+  cy.edges('[ee=1]').forEach(function(h){var a=h.source(),b=h.target();
+   var ea=c.edgesWith(a).filter('[ee=0]'),eb=c.edgesWith(b).filter('[ee=0]');if(!ea.length||!eb.length)return;
+   var da=ea[0].data('d'),db=eb[0].data('d');
+   if(da&&!db&&dist[b.id()]===1){dist[b.id()]=2;seedOf[b.id()]=a.id();eb.addClass('seed');h.addClass('branch')}
+   else if(db&&!da&&dist[a.id()]===1){dist[a.id()]=2;seedOf[a.id()]=b.id();ea.addClass('seed');h.addClass('branch')}});
+  cy.edges('[ee=0]').forEach(function(e){var ds=dist[e.source().id()],dt=dist[e.target().id()];ds=ds==null?99:ds;dt=dt==null?99:dt;
+   var out=ds<=dt?e.target():e.source();e.removeClass('fwd rev').addClass(ds<=dt?'fwd':'rev');e.data('off',out.data('size')/2+30)});
+  var kind=document.getElementById('layout').value;
+  if(kind==='radial'){var pos=radial(c,dist);
+   real().forEach(function(n){if(n.same(c))return;var p=pos[n.id()],a=Math.atan2(p.y,p.x),cs=Math.cos(a);n.addClass(cs>.42?'lr':cs<-.42?'ll':Math.sin(a)<0?'lt':'')});
+   var L=real().layout({name:'preset',positions:function(n){return pos[n.id()]},animate:true,animationDuration:450,fit:false});
+   L.one('layoutstop',function(){placeBadge();fit()});L.run();
+  }else{
+   cy.edges('.seed,.branch').removeClass('seed branch');real().layout({name:'cose',idealEdgeLength:function(e){return e.data('pp')?170:140},nodeRepulsion:function(){return 260000},nodeOverlap:40,gravity:.25,numIter:2500,randomize:false,nodeDimensionsIncludeLabels:true,animate:false,fit:false}).run();
+   placeBadge();fit()}
+ }
+ // încadrare în zona liberă: sub titlu, la stânga legendei (pe ecran lat)
+ function view(){var w=cy.width(),h=cy.height(),wide=w>=1100,mob=w<640;
+  var x0=mob?12:24,x1=wide?w-380:w-24,y0=mob?150:(wide?118:100),y1=h-(mob?130:84);return {x0:x0,x1:x1,y0:y0,y1:y1}}
+ function fit(anim){var v=view(),bb=cy.elements().boundingBox();
+  var z=Math.max(cy.minZoom(),Math.min(2,(v.x1-v.x0)/bb.w,(v.y1-v.y0)/bb.h));
+  var pan={x:(v.x0+v.x1)/2-z*(bb.x1+bb.w/2),y:(v.y0+v.y1)/2-z*(bb.y1+bb.h/2)};
+  if(anim)cy.animate({zoom:z,pan:pan},{duration:300});else cy.viewport({zoom:z,pan:pan})}
+ sel.onchange=lay;document.getElementById('layout').onchange=lay;
+ document.getElementById('fit').onclick=function(){fit(true)};window.addEventListener('resize',function(){fit()});
+ document.getElementById('roles').onchange=function(){cy.edges().toggleClass('nolab',!this.checked)};
+ lay();
+
+ // legenda (aceeași în pagină și în imaginea 4K)
+ var types={},has={d:0,i:0,pp:0,ee:0};
+ real().forEach(function(n){types[n.data('tip')]=1});
+ cy.edges().forEach(function(e){if(e.data('ee'))has.ee=1;else if(e.data('pp'))has.pp=1;else if(e.data('d'))has.d=1;else has.i=1});
+ var LEG=[['h','Noduri']].concat(ORD.filter(function(t){return types[t]}).map(function(t){return ['dot',COL[t],D.tipuri[t].nume]}));
+ LEG.push(['ring',ORANGE,'nod central']);LEG.push(['h','Legături']);
+ if(has.d)LEG.push(['line',DIRECT,'legătură directă: fișa descrie o relație',0,2.4]);
+ if(has.i)LEG.push(['line',INDIRECT,'legătură indirectă: prin altă entitate sau doar menționată',1,2]);
+ if(has.pp)LEG.push(['line',BLUE,'legătură între două persoane din registru',0,4.5]);
+ if(has.ee)LEG.push(['line',HIER,'ramură păpădie: legătură indirectă prin altă entitate',0,2.4]);
+ LEG.push(['pill','rol','rolul din fișă (ex. administrare, redactor-șef, sancțiuni)']);
+ LEG.push(['arrow',DIRECT,'săgeata pleacă de la nodul central spre exterior']);
+ function lsvg(col,dash,w,arrow){return '<svg width="38" height="12"><line x1="1" y1="6" x2="'+(arrow?29:37)+'" y2="6" stroke="'+col+'" stroke-width="'+w+'"'+(dash?' stroke-dasharray="6 5"':'')+'/>'+(arrow?'<path d="M28 1 37 6 28 11z" fill="'+col+'"/>':'')+'</svg>'}
+ document.getElementById('legbody').innerHTML=LEG.map(function(l){
+  if(l[0]==='h')return '<h4>'+l[1]+'</h4>';
+  if(l[0]==='dot')return '<div class="r"><i class="dot" style="border-color:'+l[1]+'"></i>'+esc(l[2])+'</div>';
+  if(l[0]==='ring')return '<div class="r"><i class="dot" style="border-color:'+l[1]+';box-shadow:0 0 8px '+l[1]+'"></i>'+esc(l[2])+'</div>';
+  if(l[0]==='line')return '<div class="r">'+lsvg(l[1],l[3],Math.min(l[4],4))+esc(l[2])+'</div>';
+  if(l[0]==='pill')return '<div class="r"><span class="pill">'+l[1]+'</span>'+esc(l[2])+'</div>';
+  return '<div class="r">'+lsvg(l[1],0,2.4,1)+esc(l[2])+'</div>'}).join('');
+
  var panel=document.getElementById('panel');
  function show(h){panel.innerHTML='<button class="x" aria-label="Închide">×</button>'+h;panel.style.display='block';panel.querySelector('.x').onclick=function(){panel.style.display='none';cy.elements().removeClass('faded')}}
- cy.on('tap','node',function(ev){var n=ev.target,d=byId[n.id()];cy.elements().addClass('faded');n.closedNeighborhood().removeClass('faded');
+ cy.on('tap','node',function(ev){var n=ev.target;if(n.hasClass('badge'))return;var d=byId[n.id()];cy.elements().addClass('faded');n.closedNeighborhood().removeClass('faded');badge.removeClass('faded');
   var h='<h3>'+esc(d.nume)+'</h3><p class="muted">'+esc(D.tipuri[d.tip].nume)+' · '+n.degree()+' legături în schemă</p>';
   if(d.tip==='sanctionat')h+='<p>'+esc(d.info||'')+'</p><p><a href="/persoane/'+d.id+'/" target="_blank">Pagina persoanei</a> · <a href="/fise/'+d.id+'.html" target="_blank">Fișa completă</a></p>';
-  h+='<p><b>Legat de:</b> '+n.neighborhood('node').map(function(m){return esc(m.data('label'))}).join(', ')+'</p>';show(h)});
- cy.on('tap','edge',function(ev){var e=ev.target,l=D.legaturi[e.data('li')];cy.elements().addClass('faded');e.removeClass('faded');e.connectedNodes().removeClass('faded');
-  var a=byId[l.s],b=byId[l.t],src=a.tip==='sanctionat'?a:b;
-  var h='<h3>'+esc(a.nume)+' — '+esc(b.nume)+'</h3><p class="muted">'+(l.d?'Legătură directă: fișa descrie o relație':'Legătură indirectă: doar menționat în fișă')+' · apare de '+l.n+' ori</p>'+(l.ev||[]).map(function(s){return '<blockquote>'+esc(s)+'</blockquote>'}).join('')+
-   '<p><a href="/fise/'+src.id+'.html" target="_blank">Deschide fișa: '+esc(src.nume)+'</a></p>';show(h)});
+  h+='<p><b>Legat de:</b> '+n.connectedEdges().map(function(e){var m=e.source().same(n)?e.target():e.source();return esc(m.data('label'))+(e.data('r')?' <span class="muted">('+esc(e.data('r'))+')</span>':'')}).join(', ')+'</p>';show(h)});
+ cy.on('tap','edge',function(ev){var e=ev.target;cy.elements().addClass('faded');e.removeClass('faded');e.connectedNodes().removeClass('faded');badge.removeClass('faded');
+  if(e.data('ee')){var hh=D.ierarhie[e.data('hi')];
+   show('<h3>'+esc(byId[hh.s].nume)+' → '+esc(byId[hh.t].nume)+'</h3><span class="role">'+esc(hh.r)+'</span><p class="muted">Relație între entități, folosită pentru direct/indirect: un rol de administrare la '+esc(byId[hh.s].nume)+' face legătura cu '+esc(byId[hh.t].nume)+' indirectă; un rol editorial la '+esc(byId[hh.t].nume)+' face legătura cu '+esc(byId[hh.s].nume)+' indirectă.</p>'+(hh.sursa?'<blockquote>'+esc(hh.sursa)+'</blockquote>':''));return}
+  var l=D.legaturi[e.data('li')],a=byId[l.s],b=byId[l.t],src=a.tip==='sanctionat'?a:b;
+  var h='<h3>'+esc(a.nume)+' — '+esc(b.nume)+'</h3>'+(l.r?'<span class="role">'+esc(l.r)+'</span>':'')+'<p class="muted">'+(l.d?'Legătură directă: fișa descrie o relație':l.via?'Legătură indirectă, prin '+esc(byId[l.via]?byId[l.via].nume:l.via):'Legătură indirectă: doar menționat în fișă')+(l.n?' · apare de '+l.n+' ori':'')+'</p>'+
+   (l.ev||[]).map(function(s){return '<blockquote>'+esc(s)+'</blockquote>'}).join('')+'<p><a href="/fise/'+src.id+'.html" target="_blank">Deschide fișa: '+esc(src.nume)+'</a></p>';show(h)});
  cy.on('tap',function(ev){if(ev.target===cy){panel.style.display='none';cy.elements().removeClass('faded')}});
+
+ // export 4K (3840×2160, 16:9)
  document.getElementById('png').onclick=function(){var btn=this;btn.disabled=true;btn.textContent='Se pregătește…';
-  cy.elements().removeClass('faded');cy.elements().unselect();
-  var W=3840,H=2160,pad=90,top=150;
-  var GW=W-2*pad-1040;var bb=cy.elements().boundingBox();var scale=Math.min(GW/bb.w,(H-top-pad)/bb.h,12);
-  var blob=cy.png({output:'blob',full:true,scale:scale,bg:DARK?'#0f1824':'#ffffff',maxWidth:GW,maxHeight:H-top-pad});
-  var img=new Image();img.onload=function(){var c=document.createElement('canvas');c.width=W;c.height=H;var g=c.getContext('2d');
-   g.fillStyle=DARK?'#0f1824':'#ffffff';g.fillRect(0,0,W,H);
-   g.drawImage(img,pad+(GW-img.width)/2,top+(H-top-pad-img.height)/2);
-   g.fillStyle=DARK?'#e3ebf5':'#142f50';g.font='700 54px system-ui,sans-serif';g.fillText('Schema conexiunilor — %(titlu)s',pad,90);
-   g.font='32px system-ui,sans-serif';g.fillStyle=DARK?'#9db0c8':'#5b6f86';
-   g.fillText('Nod central: '+cy.getElementById(sel.value).data('label')+' · generat '+new Date().toLocaleDateString('ro-RO')+' · sursa: fișele OSINT 2026',pad,134);
-   var rows=shownTypes.length+LINES.length+1,lh=44,bw=1000,bh=rows*lh+80,bx=W-pad-bw,by=H-pad-bh+40;
-   g.fillStyle=DARK?'#16233a':'#f4f7fb';g.strokeStyle=DARK?'#26395a':'#d6e1ee';g.lineWidth=3;g.beginPath();g.roundRect(bx,by,bw,bh,24);g.fill();g.stroke();
-   g.textAlign='left';g.fillStyle=DARK?'#e3ebf5':'#142f50';g.font='700 34px system-ui,sans-serif';g.fillText('Legendă',bx+32,by+52);
-   g.font='30px system-ui,sans-serif';var yy=by+52+lh;
-   shownTypes.forEach(function(t){g.fillStyle=D.tipuri[t].culoare;g.beginPath();g.arc(bx+50,yy-10,13,0,7);g.fill();g.fillStyle=DARK?'#e3ebf5':'#1d2f45';g.fillText(D.tipuri[t].nume,bx+90,yy);yy+=lh});
-   LINES.forEach(function(l){g.strokeStyle=l[1];g.lineWidth=6;g.setLineDash(l[0]==='dashed'?[16,12]:[]);g.beginPath();g.moveTo(bx+28,yy-10);g.lineTo(bx+74,yy-10);g.stroke();g.setLineDash([]);g.fillStyle=DARK?'#e3ebf5':'#1d2f45';g.fillText(l[2],bx+90,yy);yy+=lh});
-   g.strokeStyle='#f59e0b';g.lineWidth=6;g.beginPath();g.arc(bx+50,yy-10,12,0,7);g.stroke();g.fillStyle=DARK?'#e3ebf5':'#1d2f45';g.fillText('nod central',bx+90,yy);
-   g.fillStyle=DARK?'#9db0c8':'#5b6f86';g.font='26px system-ui,sans-serif';g.textAlign='left';
-   g.fillText('O conexiune înseamnă că fișa menționează entitatea; nu este, prin ea însăși, dovadă de vinovăție.',pad,H-40);
-   c.toBlob(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='conexiuni_'+sel.value+'_4K.png';document.body.appendChild(a);a.click();
+  cy.elements().removeClass('faded');cy.elements().unselect();panel.style.display='none';
+  var W=3840,H=2160,pad=120,top=250,LW=1180,lh=58;
+  var rows=LEG.length,LH=rows*lh+150-LEG.filter(function(l){return l[0]==='h'}).length*8;
+  var GW=W-2*pad-LW-80,GH=H-top-pad-40;
+  var bb=cy.elements().boundingBox(),scale=Math.min(GW/bb.w,GH/bb.h,6);
+  var blob=cy.png({output:'blob',full:true,scale:scale,maxWidth:GW,maxHeight:GH});
+  var img=new Image();img.onload=function(){var cv=document.createElement('canvas');cv.width=W;cv.height=H;var g=cv.getContext('2d');
+   g.fillStyle='#0F172A';g.fillRect(0,0,W,H);
+   var gx=pad+GW/2,gy=top+GH/2,rg=g.createRadialGradient(gx,gy,0,gx,gy,1500);rg.addColorStop(0,'rgba(51,65,85,.55)');rg.addColorStop(.45,'rgba(30,41,59,.35)');rg.addColorStop(1,'rgba(15,23,42,0)');
+   g.fillStyle=rg;g.fillRect(0,0,W,H);
+   var og=g.createRadialGradient(gx,gy,0,gx,gy,700);og.addColorStop(0,'rgba(249,115,22,.07)');og.addColorStop(1,'rgba(249,115,22,0)');g.fillStyle=og;g.fillRect(0,0,W,H);
+   g.drawImage(img,pad+(GW-img.width)/2,top+(GH-img.height)/2);
+   g.fillStyle=ORANGE;g.beginPath();g.roundRect(pad,92,12,118,6);g.fill();
+   g.textBaseline='alphabetic';g.textAlign='left';g.fillStyle='#FFFFFF';g.font='800 76px '+FONT;g.fillText('Schema conexiunilor — %(titlu)s',pad+44,160);
+   g.fillStyle='#94A3B8';g.font='500 38px '+FONT;g.fillText(sub(),pad+44,212);
+   var bx=W-pad-LW,by=H-pad-LH;
+   g.save();g.shadowColor='rgba(2,6,23,.7)';g.shadowBlur=80;g.shadowOffsetY=20;g.fillStyle='rgba(30,41,59,.78)';g.beginPath();g.roundRect(bx,by,LW,LH,36);g.fill();g.restore();
+   g.strokeStyle='rgba(148,163,184,.28)';g.lineWidth=2.5;g.beginPath();g.roundRect(bx,by,LW,LH,36);g.stroke();
+   g.fillStyle='#FFFFFF';g.font='800 46px '+FONT;g.fillText('Legendă',bx+48,by+78);
+   var y=by+78+lh,x0=bx+48,tx=bx+150;
+   LEG.forEach(function(l){var cy_=y-12;
+    if(l[0]==='h'){g.fillStyle='#94A3B8';g.font='700 26px '+FONT;g.fillText(l[1].toUpperCase(),x0,y);y+=lh-8;return}
+    g.font='500 32px '+FONT;
+    if(l[0]==='dot'||l[0]==='ring'){g.fillStyle='#1E293B';g.strokeStyle=l[1];g.lineWidth=l[0]==='ring'?8:6;if(l[0]==='ring'){g.save();g.shadowColor=l[1];g.shadowBlur=24}
+     g.beginPath();g.arc(x0+40,cy_,17,0,7);g.fill();g.stroke();if(l[0]==='ring')g.restore()}
+    else if(l[0]==='line'||l[0]==='arrow'){g.strokeStyle=l[1];g.lineWidth=Math.max(4,(l[4]||2.4)*2);g.setLineDash(l[3]?[16,12]:[]);g.beginPath();g.moveTo(x0,cy_);g.lineTo(x0+(l[0]==='arrow'?64:84),cy_);g.stroke();g.setLineDash([]);
+     if(l[0]==='arrow'){g.fillStyle=l[1];g.beginPath();g.moveTo(x0+60,cy_-14);g.lineTo(x0+86,cy_);g.lineTo(x0+60,cy_+14);g.fill()}}
+    else if(l[0]==='pill'){g.fillStyle='#0B1220';g.strokeStyle='#475569';g.lineWidth=2.5;g.beginPath();g.roundRect(x0,cy_-22,84,42,10);g.fill();g.stroke();g.fillStyle='#E2E8F0';g.font='700 26px '+FONT;g.textAlign='center';g.fillText(l[1],x0+42,cy_+9);g.textAlign='left';g.font='500 32px '+FONT}
+    g.fillStyle='#CBD5E1';g.fillText(l[2],tx,y);y+=lh});
+   g.fillStyle='#64748B';g.font='500 27px '+FONT;
+   g.fillText('O conexiune înseamnă că fișa menționează entitatea; nu este, prin ea însăși, dovadă de vinovăție. Se aplică prezumția de nevinovăție.',pad,H-56);
+   cv.toBlob(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='conexiuni_'+sel.value+'_4K.png';document.body.appendChild(a);a.click();
     setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},2000);btn.disabled=false;btn.textContent='Descarcă imagine 4K'},'image/png')};
   img.src=URL.createObjectURL(blob)};
 }})();

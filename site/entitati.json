@@ -161,6 +161,13 @@
    "imagine": "icon:server"
   },
   {
+   "id": "pq-hosting",
+   "nume": "PQ Hosting",
+   "tip": "juridica",
+   "model": "PQ Hosting",
+   "imagine": "icon:server"
+  },
+  {
    "id": "primul",
    "nume": "Primul în Moldova",
    "tip": "juridica",
@@ -180,6 +187,13 @@
    "tip": "juridica",
    "model": "Telesistem",
    "imagine": "icon:tv"
+  },
+  {
+   "id": "media-contact",
+   "nume": "Media Contact SRL",
+   "tip": "juridica",
+   "model": "Media Contact",
+   "imagine": "icon:company"
   },
   {
    "id": "kp",
@@ -225,9 +239,16 @@
   },
   {
    "id": "sputnik",
-   "nume": "Sputnik / Rossiya Segodnya",
+   "nume": "Sputnik Moldova",
    "tip": "juridica",
-   "model": "\\bSputnik\\b|Rossiya Segodnya",
+   "model": "\\bSputnik\\b",
+   "imagine": "icon:news"
+  },
+  {
+   "id": "rossiya-segodnya",
+   "nume": "Rossiya Segodnya (grup media de stat rus)",
+   "tip": "juridica",
+   "model": "Ross(?:i|iy)a Segodnya|Росси[яи] [Сс]егодня",
    "imagine": "icon:news"
   },
   {
@@ -552,5 +573,64 @@
    "model": "Decizi(?:a|ei) CIS|lista națională",
    "imagine": "coat:MD"
   }
- ]
+ ],
+ "relatii": [
+  {
+   "sus": "telesistem",
+   "jos": "accent",
+   "rol": "administrează",
+   "propaga": true,
+   "sursa": "utilizator: Telesistem TV SRL administrează posturile Accent TV și Primul în Moldova"
+  },
+  {
+   "sus": "telesistem",
+   "jos": "primul",
+   "rol": "administrează",
+   "propaga": true,
+   "sursa": "utilizator: Telesistem TV SRL administrează posturile Accent TV și Primul în Moldova"
+  },
+  {
+   "sus": "media-contact",
+   "jos": "kp",
+   "rol": "asociere",
+   "propaga": true,
+   "sursa": "fișa 02: Komsomolskaya Pravda în Moldova — asociere prin Media Contact SRL"
+  },
+  {
+   "sus": "rossiya-segodnya",
+   "jos": "sputnik",
+   "rol": "deține",
+   "propaga": true,
+   "sursa": "fișa 12: Sputnik Moldova, parte a grupului Rossia Segodnya"
+  },
+  {
+   "sus": "partid-sor",
+   "jos": "victorie",
+   "rol": "succesor",
+   "propaga": false,
+   "sursa": "fișa 09: Blocul Victorie/Pobeda, succesor al fostului Partid „Șor”"
+  },
+  {
+   "sus": "partid-sor",
+   "jos": "sansa",
+   "rol": "succesor",
+   "propaga": false,
+   "sursa": "fișa 14: Partidul „Șansă”, succesor al fostului Partid „Șor”"
+  },
+  {
+   "sus": "partid-sor",
+   "jos": "fasm",
+   "rol": "succesor",
+   "propaga": false,
+   "sursa": "fișa 22: FASM, partid succesor al Partidului „Șor”"
+  },
+  {
+   "sus": "upg",
+   "jos": "renastere",
+   "rol": "fuziune",
+   "propaga": false,
+   "sursa": "fișa 19: Uniunea Populară a Găgăuziei a fuzionat cu Partidul „Renaștere”"
+  }
+ ],
+ "_relatii": "Relații între entități (sus → jos). propaga=true: un rol de conducere/administrare la entitatea de sus face legătura cu cea de jos indirectă (prin entitatea de sus); un rol editorial (redactor-șef, prezentator) la entitatea de jos face legătura cu cea de sus indirectă (prin entitatea de jos)."
 }

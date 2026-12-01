@@ -16,6 +16,8 @@ def fisa_text(path):
     with open(path, encoding="utf-8") as fh:
         doc = fh.read()
     doc = re.sub(r"<(style|script|nav|button)\b.*?</\1>", " ", doc, flags=re.S | re.I)
+    # celulele unui rând de tabel rămân pe aceeași linie („Telesistem TV SRL | Activitate de administrare”)
+    doc = re.sub(r"</t[dh]>\s*(?=<t[dh]\b)", " | ", doc, flags=re.I)
     doc = re.sub(r"<(br|/p|/li|/tr|/h[1-6]|/div|/td|/th|/figcaption|/dd|/dt)\b[^>]*>", "\n", doc, flags=re.I)
     doc = html.unescape(re.sub(r"<[^>]+>", " ", doc))
     return [re.sub(r"\s+", " ", l).strip() for l in doc.split("\n") if l.strip()]
@@ -72,6 +74,104 @@ RELATIE = re.compile(
     r"bașcan|interviu|emisiun|refugi|extrăd|condamn|acuzat", re.I)
 
 
+# ROLURI: ce face persoana în raport cu entitatea, citit din fraza (sau rândul de tabel) care o menționează.
+# Fiecare regulă: (model, eticheta — None = cuvântul găsit în fișă, fel). Ordinea = prioritatea.
+# fel: "conducere" (administrare, fondare, proprietate, conducere), "editorial" (redacție, prezentare),
+#      "membru", "sanctiune", "tara", "relatie".
+ROLURI = [
+    (r"redactor[- ]?(?:ș|s)ef\w*", "redactor-șef", "editorial"),
+    (r"prezentat(?:or|oare)\w*", None, "editorial"),
+    (r"moderat(?:or|oare)\w*", None, "editorial"),
+    (r"jurnalist(?:ă|ul|a|e)?\b|corespondent\w*", None, "editorial"),
+    (r"cofondat(?:or|oare)\w*|fondat(?:or|oare)\w*", None, "conducere"),
+    (r"proprietar\w*", None, "conducere"),
+    (r"acționar\w*", None, "conducere"),
+    (r"beneficiar\w* (?:efectiv|final)\w*", None, "conducere"),
+    (r"administrat(?:or|oare|orul|oarea)\b", None, "conducere"),
+    (r"\badministr(?:are|area|ează|a|at|ată)\b", "administrare", "conducere"),
+    (r"vicepreședint(?:e|ele|ă|a)\b", None, "conducere"),
+    (r"președint(?:e|ele|ă|a)\b", None, "conducere"),
+    (r"bașcan(?:ă|a|ul)?\b", None, "conducere"),
+    (r"director(?:ul|oare|oarea)?\b(?: general)?", None, "conducere"),
+    (r"lider\w*|conduc(?:e|ere|ător|ătoare|ătorul|ea|ând)\b\w*", "conducere", "conducere"),
+    (r"trezorier\w*|contabil(?:ă|a|ul)?\b", None, "membru"),
+    (r"deputat\w*", None, "membru"),
+    (r"consilier\w*", None, "membru"),
+    (r"candida\w+", "candidatură", "membru"),
+    (r"membr[uăie]\w*", None, "membru"),
+    (r"angaj\w+|activitat\w+ (?:la|în cadrul)", "activitate profesională", "membru"),
+    (r"implementa\w+|implica\w+|organiz\w+|apartenen\w+", "implicare", "relatie"),
+    (r"delapid\w+|fraud\w+|spălar\w+", "dosar de fraudă", "relatie"),
+    (r"finanț\w+", "finanțare", "relatie"),
+    (r"coordon\w+", "coordonare", "relatie"),
+    (r"la indicația|în numele", "la indicația", "relatie"),
+    (r"apropiat\w*", "apropiat", "relatie"),
+    (r"colabor\w+", "colaborare", "relatie"),
+    (r"asocia\w+|asocier\w*", "asociere", "relatie"),
+    (r"sprijin\w*|susțin\w+", "sprijin", "relatie"),
+    (r"întâlni\w+|vizit\w+|deplasa\w+", "vizite", "relatie"),
+    (r"interviu\w*|emisiun\w+", "apariții media", "relatie"),
+]
+ROLURI_TARA = [
+    (r"cetățen\w+|pașaport\w*", "cetățenie", "tara"),
+    (r"născut\w*|naștere", "loc de naștere", "tara"),
+    (r"refugi\w+|fugit\w*|ascun\w+|se află în|aflat în", "refugiu", "tara"),
+    (r"extrăd\w+", "extrădare", "tara"),
+    (r"reședinț\w+|stabilit\w*|domicil\w+|locuie\w+", "reședință", "tara"),
+    (r"sancțion\w+|desemn\w+|măsuri restrictive|interdicți\w+", "sancțiuni", "sanctiune"),
+    (r"finanț\w+", "finanțare", "relatie"),
+    (r"întâlni\w+|vizit\w+|deplasa\w+|instruit\w*|instruire", "vizite", "relatie"),
+    (r"colabor\w+|coordon\w+|în interesul|în numele", "colaborare", "relatie"),
+]
+ROLURI_SANCT = [
+    (r"sancțiun\w*|regim\w*|sancțion\w+|desemn\w+|măsuri restrictive|inclus\w*|interdicți\w+|înghețar\w+|list\w+", "sancțiuni", "sanctiune"),
+]
+# între două persoane: doar tipul relației, nu funcțiile (acelea țin de organizații)
+ROLURI_PERS = [r for r in ROLURI if r[2] == "relatie"] + [(r"împreună cu|alături de", "acțiuni comune", "relatie")]
+REGIUNI = ("gagauzia", "transnistria")  # funcții publice într-o regiune: bașcan, consilier...
+_R = {k: [(re.compile(m, re.I), e, f) for m, e, f in v] for k, v in
+      {"general": ROLURI, "tara": ROLURI_TARA, "regiune": ROLURI_TARA + ROLURI, "sanctiuni": ROLURI_SANCT,
+       "persoana": ROLURI_PERS}.items()}
+IMPLICIT = {"sanctiuni": "sancțiuni"}
+
+
+def norm(w):
+    """Forma de dicționar a rolului, păstrând genul din fișă: președintele→președinte, fondatoarea→fondatoare."""
+    w = w.lower().strip()
+    if re.fullmatch(r"membr\w*", w):
+        return "membră" if w.startswith("membră") else "membru"
+    for suf, rep in (("ele", "e"), ("ul", ""), ("ea", "e"), ("ei", "ă"), ("a", "ă")):
+        if w.endswith(suf) and len(w) > 6:
+            return w[: -len(suf)] + rep
+    return w
+
+
+def role(sents, rx, tip):
+    """Rolul cel mai specific găsit lângă mențiunea entității: (eticheta, fel) sau ("", "")."""
+    rules = _R[tip if tip in _R else "general"]
+    best = None
+    for s in sents:
+        for m in rx.finditer(s):
+            a = s.rfind(";", 0, m.start()) + 1  # doar propoziția (clauza) cu mențiunea
+            b = s.find(";", m.end())
+            b = len(s) if b < 0 else b
+            lo, hi = max(a, m.start() - 90), min(b, m.end() + 70)
+            near = None  # rolul cel mai apropiat de mențiune („trezorieră a Partidului Șor”)
+            for i, (r, et, fel) in enumerate(rules):
+                for g in r.finditer(s, lo, hi):
+                    if g.end() <= m.start():
+                        dist = m.start() - g.end()
+                    elif g.start() >= m.end():
+                        dist = (g.start() - m.end()) * 2  # în română rolul stă de obicei înaintea entității
+                    else:
+                        continue
+                    if near is None or (dist, i) < near[:2]:
+                        near = (dist, i, et or norm(g.group(0)), fel)
+            if near and (best is None or near[1] < best[0]):
+                best = near[1:]
+    return (best[1], best[2]) if best else ("", "")
+
+
 def is_direct(sents, rx):
     return any(RELATIE.search(s) for s in sents if rx.search(s))
 
@@ -121,7 +221,11 @@ def build(catalog, persons_by_id, fise_dir, portrete):
         for e in ents:
             n = len(ent_rx[e["id"]].findall(text))
             if n:
-                links.append({"s": c["id"], "t": e["id"], "n": n, "d": 1 if is_direct(sents, ent_rx[e["id"]]) else 0,
+                tip = "regiune" if e["id"] in REGIUNI else e["tip"]
+                r, fel = role(sents, ent_rx[e["id"]], tip)
+                d = 1 if (fel or is_direct(sents, ent_rx[e["id"]])) else 0
+                r = (r or IMPLICIT.get(tip, "legătură")) if d else "mențiune"
+                links.append({"s": c["id"], "t": e["id"], "n": n, "d": d, "r": r, "f": fel,
                               "ev": evidence(sents, ent_rx[e["id"]])})
         for other in order:
             if other["id"] == c["id"]:
@@ -131,17 +235,61 @@ def build(catalog, persons_by_id, fise_dir, portrete):
                 continue
             key = tuple(sorted((c["id"], other["id"])))
             ev = [("Din fișa %s: " % c["nume"]) + s for s in evidence(sents, prx[other["id"]], 1)]
-            direct = 1 if is_direct(sents, prx[other["id"]]) else 0
+            r, fel = role(sents, prx[other["id"]], "persoana")
+            direct = 1 if (fel or is_direct(sents, prx[other["id"]])) else 0
+            r = r or "legătură"
             if key in seen_pp:
                 l = seen_pp[key]
                 l["n"] += n
+                if direct and (not l["d"] or (fel == "conducere" and l["f"] != "conducere")):
+                    l["r"], l["f"] = r, fel
                 l["d"] = max(l["d"], direct)
                 l["ev"] = (l["ev"] + ev)[:3]
             else:
-                l = {"s": key[0], "t": key[1], "n": n, "d": direct, "ev": ev}
+                l = {"s": key[0], "t": key[1], "n": n, "d": direct, "r": r if direct else "mențiune", "f": fel, "ev": ev}
                 seen_pp[key] = l
                 links.append(l)
 
+    rel = [r for r in cfg.get("relatii", []) if r["sus"] in ent_rx and r["jos"] in ent_rx]
+    links = apply_hierarchy(links, rel, {e["id"]: e["nume"] for e in ents})
     used = {l["t"] for l in links} | {l["s"] for l in links}
     nodes = [n for n in nodes if n["tip"] == "sanctionat" or n["id"] in used]
-    return {"tipuri": cfg["tipuri"], "noduri": nodes, "legaturi": links}
+    ierarhie = [{"s": r["sus"], "t": r["jos"], "r": r["rol"], "sursa": re.sub(r"^utilizator: ", "", r.get("sursa", ""))}
+                for r in rel if r["sus"] in used and r["jos"] in used]
+    return {"tipuri": cfg["tipuri"], "noduri": nodes, "legaturi": links, "ierarhie": ierarhie}
+
+
+def apply_hierarchy(links, rel, names):
+    """Direct/indirect după rol, pe ierarhia dintre entități (ex. Telesistem TV administrează Accent TV).
+
+    - rol de conducere/administrare la entitatea de SUS => legătura cu entitatea de JOS e indirectă, „prin <sus>”;
+    - rol editorial (redactor-șef, prezentator) la entitatea de JOS => legătura cu cea de SUS e indirectă, „prin <jos>”.
+    Dacă persoana are un rol propriu de același fel la ambele entități, ambele rămân directe.
+    Legătura lipsă din fișă se adaugă ca indirectă (n=0), cu explicația ierarhiei.
+    """
+    by = {(l["s"], l["t"]): l for l in links}
+    persons = sorted({l["s"] for l in links if l["t"] in names})
+    for r in rel:
+        if not r.get("propaga"):
+            continue
+        sus, jos = r["sus"], r["jos"]
+        for p in persons:
+            a, b = by.get((p, sus)), by.get((p, jos))
+            # rolul găsit la ambele entități din aceeași frază („prezentator la Sputnik, parte a Rossiya Segodnya”)
+            # aparține doar uneia dintre ele
+            def own(x, y):
+                return x and x["f"] in ("conducere", "editorial") and not (y and y["r"] == x["r"])
+            if a and a["f"] == "conducere" and not own(b, a):
+                via, tinta, expl = sus, jos, "%s %s %s" % (names[sus], r["rol"], names[jos])
+            elif b and b["f"] == "editorial" and not own(a, b):
+                via, tinta, expl = jos, sus, "%s %s %s" % (names[sus], r["rol"], names[jos])
+            else:
+                continue
+            l = by.get((p, tinta))
+            if not l:
+                l = {"s": p, "t": tinta, "n": 0, "ev": []}
+                links.append(l)
+                by[(p, tinta)] = l
+            l.update(d=0, r="prin " + names[via], f="", via=via)
+            l["ev"] = ["Legătură indirectă: rolul persoanei este la %s; %s." % (names[via], expl)] + l["ev"][:2]
+    return links
