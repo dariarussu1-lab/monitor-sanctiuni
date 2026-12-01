@@ -1,0 +1,17 @@
+#!/bin/sh
+# Test offline: două rulări pe fișiere locale (v1 = instantaneu, v2 = schimbări).
+set -e
+D=$(cd "$(dirname "$0")" && pwd); F=$D/fixtures; T=$(mktemp -d)
+mk() { sed "s#@V@#$1#g" > $T/config.json <<JSON
+{"mode":"digest","footer":"test","sources":[
+ {"key":"eu","label":"UE","type":"sanctions_list","parser":"eu_fsf_xml","url":"file://$F/eu_@V@.xml","programme_filter":["MDA"],"expect_min":2},
+ {"key":"ofac","label":"OFAC","type":"sanctions_list","parser":"ofac_csv","url":"file://$F/ofac.csv","expect_min":2},
+ {"key":"ca","label":"Canada","type":"sanctions_list","parser":"canada_xml","url":"file://$F/canada.xml","programme_filter":["Moldova"]},
+ {"key":"news","label":"Știri","type":"rss","url":"file://$F/feed_@V@.xml"},
+ {"key":"page","label":"EUR-Lex","type":"page","url":"file://$F/page_@V@.html"}]}
+JSON
+}
+mk v1; python3 -I $D/../monitor.py --config $T/config.json --state $T/state.json --dry-run
+echo "=== a doua rulare ==="
+mk v2; python3 -I $D/../monitor.py --config $T/config.json --state $T/state.json --dry-run
+rm -rf $T

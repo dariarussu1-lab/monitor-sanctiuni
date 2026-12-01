@@ -1,0 +1,41 @@
+{
+  "n": 1,
+  "id": "01-ilan-sor",
+  "name": "Ilan Șor",
+  "variants": [
+    "Ilan Șor",
+    "Ilan Shor",
+    "Илан Шор",
+    "Ilan Mironovich Shor"
+  ],
+  "category": "Documente internaționale",
+  "summary": "Motivarea actualizată (21.04.2026). Continuarea activității comerciale A7 în 2026, confirmată public. Disociere neidentificată.",
+  "birth_date": "06.03.1987",
+  "citizenship": "Republica Moldova, Israel, potrivit anexei UE",
+  "stats": {
+    "links": 49,
+    "sections": 12,
+    "images": 1
+  },
+  "sources": [
+    "https://eur-lex.europa.eu/eli/dec/2023/891/oj/ron",
+    "https://eur-lex.europa.eu/eli/dec/2026/897/oj/eng",
+    "https://eur-lex.europa.eu/eli/reg/2023/888",
+    "https://eur-lex.europa.eu/eli/reg/2023/888/oj/ron",
+    "https://eur-lex.europa.eu/eli/reg_impl/2023/1045/oj",
+    "https://eur-lex.europa.eu/eli/reg_impl/2026/898/oj/ron",
+    "https://home.treasury.gov/news/press-releases/sb0644",
+    "https://point.md/ro/noutati/social/rossiia-otkazalas-uvedomit-shora-ob-obvinenii-po-delu-alde-ego-budut-sudit-zaochno/",
+    "https://procuratura.md/anticoruptie/comunicate/comunicate-de-presa/ilan-sor-trimis-din-nou-judecata-este-acuzat-de-organizarea",
+    "https://procuratura.md/anticoruptie/en/comunicate/comunicate-de-presa/mandat-de-arest-emis-pe-numele-lui-ilan-sor-dosarul-alde",
+    "https://procuratura.md/anticoruptie/en/comunicate/comunicate-de-presa/precizari-privind-cauza-penala-lui-ilan-sor-cadrul-dosarul-frauda",
+    "https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf",
+    "https://www.gov.je/gazette/Pages/NCAFlashAlertA7SanctionsEvasionMechanism.aspx",
+    "https://www.govinfo.gov/content/pkg/FR-2026-10-05/html/2026-20371.htm",
+    "https://www.procuratura.md/anticoruptie/comunicate/comunicate-de-presa/decizie-irevocabila-dosarul-de-condamnare-lui-ilan-sor",
+    "https://www.procuratura.md/anticoruptie/comunicate/comunicate-de-presa/instanta-dispus-arestarea-lui-ilan-sor-cauza-privind-delapidarea-100",
+    "https://www.reuters.com/business/finance/rouble-backed-a7a5-stablecoin-turnover-nears-140-billion-launch-says-psb-head-2026-08-10/",
+    "https://www.reuters.com/business/finance/russias-a7-transborder-payments-company-plans-global-expansion-2026-06-04/"
+  ],
+  "registry_edition": "30.11.2026"
+}

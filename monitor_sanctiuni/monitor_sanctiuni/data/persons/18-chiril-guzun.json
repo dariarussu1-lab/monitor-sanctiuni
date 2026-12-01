@@ -1,0 +1,36 @@
+{
+  "n": 18,
+  "id": "18-chiril-guzun",
+  "name": "Chiril Guzun",
+  "variants": [
+    "Chiril Guzun",
+    "Kirill Guzun",
+    "Кирилл Гузун"
+  ],
+  "category": "Alte cazuri din registru",
+  "summary": "Desemnare UE (22.02.2024) și Canada (26.08.2025). Recurs privind demiterea inadmisibil (februarie 2026). Continuare și disociere neconfirmate.",
+  "birth_date": null,
+  "citizenship": "Republica Moldova și România, conform listei actualizate",
+  "stats": {
+    "links": 75,
+    "sections": 16,
+    "images": 8
+  },
+  "sources": [
+    "https://anticoruptie.md/ro/post_show/dosare/doc-fostul-politist-de-frontiera-chiril-guzun-se-declara-linsat-mediatic-si-vine-cu-precizari",
+    "https://anticoruptie.md/ro/post_show/dosare/doc-paznicul-protestelor-din-2023-chiril-guzun-fara-drum-de-intoarcere-in-politia-de-frontiera-decizie-irevocabila",
+    "https://anticoruptie.md/ro/post_show/dosare/docscandalul-demisiilor-de-la-frontiera-coordonatorul-scutului-poporului-cu-cererea-de-apel-neadmisa",
+    "https://eur-lex.europa.eu/eli/reg/2023/888",
+    "https://eur-lex.europa.eu/eli/reg_impl/2024/1243",
+    "https://eur-lex.europa.eu/eli/reg_impl/2024/739/oj/eng",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023D0891-20260615",
+    "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32024D0740",
+    "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32024D1242",
+    "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html",
+    "https://moldova1.md/p/49922",
+    "https://www.canada.ca/en/global-affairs/news/2025/08/backgrounder-sanctions-against-individuals-and-entities-in-moldova.html",
+    "https://www.consilium.europa.eu/ro/press/press-releases/2026/04/21/republic-of-moldova-eu-restrictive-measures-extended-until-april-2027/",
+    "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/moldova.aspx?lang=eng"
+  ],
+  "registry_edition": "30.11.2026"
+}

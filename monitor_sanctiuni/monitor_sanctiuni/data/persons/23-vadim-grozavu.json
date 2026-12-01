@@ -1,0 +1,35 @@
+{
+  "n": 23,
+  "id": "23-vadim-grozavu",
+  "name": "Vadim Grozavu",
+  "variants": [
+    "Vadim Grozavu",
+    "Вадим Грозаву"
+  ],
+  "category": "Alte cazuri din registru",
+  "summary": "Desemnare UE (15.07.2025) și Elveția (12.08.2025). Dizolvarea partidului (22.07.2026). Recurs și continuare neconfirmate.",
+  "birth_date": null,
+  "citizenship": "Republica Moldova",
+  "stats": {
+    "links": 64,
+    "sections": 15,
+    "images": 12
+  },
+  "sources": [
+    "https://constcourt.md/ccdocview.php?docid=894&l=ro&tip=hotariri",
+    "https://eur-lex.europa.eu/eli/dec/2023/891/oj",
+    "https://eur-lex.europa.eu/eli/dec/2025/1435/oj",
+    "https://eur-lex.europa.eu/eli/reg/2023/888/oj",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R1434",
+    "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A02023D0891-20260615",
+    "https://jurisprudenta.csj.md/search_col_civil.php?id=79309",
+    "https://justice.gov.md/ro/content/curtea-de-apel-centru-decis-limitarea-activitatii-patru-partide-politice-pana-la-pronuntarea",
+    "https://justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni",
+    "https://newsmaker.md/ro/decizie-irevocabila-cele-patru-partide-afiliate-lui-sor-raman-cu-activitatea-limitata",
+    "https://precedentia.md/search/case/272493/2r-31525-dizolvarea-partidelor-politice/",
+    "https://www.asp.gov.md/ro/date-deschise/lista-partidelor-politice-din-republica-moldova/79",
+    "https://www.seco.admin.ch/dam/fr/sd-web/vIjsvH9yehob/Moldova_2025-08-12.pdf",
+    "https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf"
+  ],
+  "registry_edition": "30.11.2026"
+}

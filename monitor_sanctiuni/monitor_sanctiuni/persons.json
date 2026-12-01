@@ -1,0 +1,378 @@
+[
+  {
+    "n": 1,
+    "id": "01-ilan-sor",
+    "name": "Ilan Șor",
+    "variants": [
+      "Ilan Șor",
+      "Ilan Shor",
+      "Илан Шор",
+      "Ilan Mironovich Shor"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 2,
+    "id": "02-arina-corsicova",
+    "name": "Arina Corșicova",
+    "variants": [
+      "Arina Corșicova",
+      "Arina Corsicova",
+      "Арина Коршикова",
+      "Arina Korshikova"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 3,
+    "id": "03-maria-albot",
+    "name": "Maria Albot",
+    "variants": [
+      "Maria Albot",
+      "Мария Албот"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 4,
+    "id": "04-ilia-uzun",
+    "name": "Ilia Uzun",
+    "variants": [
+      "Ilia Uzun",
+      "Ilya Uzun",
+      "Илья Узун"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 5,
+    "id": "05-evghenia-gutul",
+    "name": "Evghenia Guțul",
+    "variants": [
+      "Evghenia Guțul",
+      "Evghenia Gutul",
+      "Evgenia Gutul",
+      "Evgenia Gutsul",
+      "Yevgenia Gutsul",
+      "Евгения Гуцул"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 6,
+    "id": "06-marina-tauber",
+    "name": "Marina Tauber",
+    "variants": [
+      "Marina Tauber",
+      "Marina Tauberova",
+      "Marina Tauberová",
+      "Марина Таубер"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 7,
+    "id": "07-irina-vlah",
+    "name": "Irina Vlah",
+    "variants": [
+      "Irina Vlah",
+      "Irina Vlakh",
+      "Ирина Влах"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 8,
+    "id": "08-mihail-vlah",
+    "name": "Mihail Vlah",
+    "variants": [
+      "Mihail Vlah",
+      "Mikhail Vlakh",
+      "Михаил Влах"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 9,
+    "id": "09-victoria-furtuna",
+    "name": "Victoria Furtună",
+    "variants": [
+      "Victoria Furtună",
+      "Victoria Furtuna",
+      "Viktoria Furtuna",
+      "Виктория Фуртунэ",
+      "Виктория Фуртуна"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 10,
+    "id": "10-nelli-parutenco",
+    "name": "Nelli Parutenco",
+    "variants": [
+      "Nelli Parutenco",
+      "Nelli Jardan",
+      "Neli Parutenco",
+      "Nelli Parutenko",
+      "Нелли Парутенко"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 11,
+    "id": "11-dmitri-buimistru",
+    "name": "Dmitri Buimistru",
+    "variants": [
+      "Dmitri Buimistru",
+      "Dmitry Buimistru",
+      "Дмитрий Буймистру"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 12,
+    "id": "12-dumitru-chitoroaga",
+    "name": "Dumitru Chitoroagă",
+    "variants": [
+      "Dumitru Chitoroagă",
+      "Dumitru Chitoroaga",
+      "Dmitri Kitoroage",
+      "Дмитрий Китороагэ"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 13,
+    "id": "13-iurii-cuznetov",
+    "name": "Iurii Cuznețov",
+    "variants": [
+      "Iurii Cuznețov",
+      "Iurii Cuznetov",
+      "Юрий Кузнецов",
+      "Yuri Kuznetsov"
+    ],
+    "context_required": [
+      "gagauz",
+      "găgăuz",
+      "гагауз",
+      "sanc",
+      "санкц",
+      "șor",
+      "шор"
+    ]
+  },
+  {
+    "n": 14,
+    "id": "14-alexei-lungu",
+    "name": "Alexei Lungu",
+    "variants": [
+      "Alexei Lungu",
+      "Alexey Lungu",
+      "Алексей Лунгу"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 15,
+    "id": "15-gheorghe-cavcaliuc",
+    "name": "Gheorghe Cavcaliuc",
+    "variants": [
+      "Gheorghe Cavcaliuc",
+      "Georgi Kavkaliuk",
+      "Георгий Кавкалюк"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 16,
+    "id": "16-alexandr-nesterovschi",
+    "name": "Alexandr Nesterovschi",
+    "variants": [
+      "Alexandr Nesterovschi",
+      "Aleksandr Nesterovsky",
+      "Александр Нестеровский"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 17,
+    "id": "17-vladimir-plahotniuc",
+    "name": "Vladimir Plahotniuc",
+    "variants": [
+      "Vladimir Plahotniuc",
+      "Vladimir Plakhotniuk",
+      "Владимир Плахотнюк"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 18,
+    "id": "18-chiril-guzun",
+    "name": "Chiril Guzun",
+    "variants": [
+      "Chiril Guzun",
+      "Kirill Guzun",
+      "Кирилл Гузун"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 19,
+    "id": "19-victor-petrov",
+    "name": "Victor Petrov",
+    "variants": [
+      "Victor Petrov",
+      "Viktor Petrov",
+      "Виктор Петров"
+    ],
+    "context_required": [
+      "gagauz",
+      "găgăuz",
+      "гагауз",
+      "renaștere",
+      "renastere",
+      "возрождение",
+      "comrat",
+      "комрат"
+    ]
+  },
+  {
+    "n": 20,
+    "id": "20-grigore-caramalac",
+    "name": "Grigore Caramalac",
+    "variants": [
+      "Grigore Caramalac",
+      "Grigory Ivanovich Karamalak",
+      "Григорий Иванович Карамалак",
+      "Grigorii Karamalak",
+      "Григорий Карамалак"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 21,
+    "id": "21-anatoli-prizenko",
+    "name": "Anatoli Prizenko",
+    "variants": [
+      "Anatoli Prizenko",
+      "Anatoly Prizenko",
+      "Анатолий Призенко"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 22,
+    "id": "22-alexandru-beschieru",
+    "name": "Alexandru Beșchieru",
+    "variants": [
+      "Alexandru Beșchieru",
+      "Alexandru Beschieru",
+      "Aleksandr Beskieru",
+      "Александр Бескиеру"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 23,
+    "id": "23-vadim-grozavu",
+    "name": "Vadim Grozavu",
+    "variants": [
+      "Vadim Grozavu",
+      "Вадим Грозаву"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 24,
+    "id": "24-irina-lozovan",
+    "name": "Irina Lozovan",
+    "variants": [
+      "Irina Lozovan",
+      "Ирина Лозован"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 25,
+    "id": "25-natalia-parasca",
+    "name": "Natalia Parasca",
+    "variants": [
+      "Natalia Parasca",
+      "Natalya Parasca",
+      "Наталья Параска",
+      "Natalya Paraska"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 26,
+    "id": "26-iurie-neculiti",
+    "name": "Iurie Neculițî",
+    "variants": [
+      "Iurie Neculițî",
+      "Iurie Neculiti",
+      "Yuri Nekulitsa",
+      "Юрий Некулицэ"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 27,
+    "id": "27-ivan-neculiti",
+    "name": "Ivan Neculițî",
+    "variants": [
+      "Ivan Neculițî",
+      "Ivan Neculiti",
+      "Ivan Nekulitsa",
+      "Иван Некулицэ"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 28,
+    "id": "28-alina-juc",
+    "name": "Alina Juc",
+    "variants": [
+      "Alina Juc",
+      "Alina Zhuk",
+      "Алина Жук"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 30,
+    "id": "30-iuri-vitneanski",
+    "name": "Iuri Vitneanski",
+    "variants": [
+      "Iuri Vitneanski",
+      "Yuri Vitnyansky",
+      "Юрий Витнянский"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 31,
+    "id": "31-ruslan-garbali",
+    "name": "Ruslan Garbalî",
+    "variants": [
+      "Ruslan Garbalî",
+      "Ruslan Garbali",
+      "Ruslan Garbaly",
+      "Руслан Гарбалы"
+    ],
+    "context_required": []
+  },
+  {
+    "n": 32,
+    "id": "32-veaceslav-valico",
+    "name": "Veaceslav Valico",
+    "variants": [
+      "Veaceslav Valico",
+      "Vaceslav Valico",
+      "Вячеслав Валико",
+      "Вячеслав Валько",
+      "Vyacheslav Valiko"
+    ],
+    "context_required": []
+  }
+]

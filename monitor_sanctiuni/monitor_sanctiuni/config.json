@@ -1,0 +1,120 @@
+{
+  "telegram_chat_id": "-1004449657286",
+  "mode": "digest",
+  "report_errors": true,
+  "footer": "Mențiunea într-o sursă nu înseamnă confirmare. Persoanele fără condamnare definitivă sunt prezumate nevinovate.",
+  "sources": [
+    {
+      "key": "eu",
+      "label": "UE · Lista consolidată (FSF)",
+      "type": "sanctions_list",
+      "parser": "eu_fsf_xml",
+      "url": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+      "programme_filter": ["MDA"],
+      "expect_min": 20,
+      "timeout": 240
+    },
+    {
+      "key": "ofac",
+      "label": "SUA · OFAC SDN",
+      "type": "sanctions_list",
+      "parser": "ofac_csv",
+      "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+      "expect_min": 3
+    },
+    {
+      "key": "uk",
+      "label": "Regatul Unit · UK Sanctions List",
+      "type": "sanctions_list",
+      "parser": "csv",
+      "url": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.csv",
+      "skip_rows": 1,
+      "id_column": "Unique ID",
+      "name_columns": ["Name 1", "Name 2", "Name 3", "Name 6"],
+      "programme_column": "Regime Name",
+      "date_column": "Date Designated",
+      "detail_columns": ["UK Statement of Reasons", "Last Updated"],
+      "record_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "expect_min": 3,
+      "_nota": "Coloanele trebuie verificate la prima rulare: dacă apare eroarea „minim așteptat”, ajustează name_columns după antetul CSV."
+    },
+    {
+      "key": "canada",
+      "label": "Canada · SEMA",
+      "type": "sanctions_list",
+      "parser": "canada_xml",
+      "url": "https://www.international.gc.ca/world-monde/assets/office_docs/international_relations-relations_internationales/sanctions/sema-lmes.xml",
+      "programme_filter": ["Moldova"],
+      "record_url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/moldova.aspx",
+      "expect_min": 10
+    },
+    {
+      "key": "eurlex-888",
+      "label": "EUR-Lex · Regulamentul (UE) 2023/888 (modificări)",
+      "type": "page",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX:32023R0888",
+      "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"]
+    },
+    {
+      "key": "eurlex-891",
+      "label": "EUR-Lex · Decizia (PESC) 2023/891 (modificări)",
+      "type": "page",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX:32023D0891",
+      "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"]
+    },
+    {
+      "key": "consilium",
+      "label": "Consiliul UE · comunicate",
+      "type": "rss",
+      "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
+      "keywords": ["Moldova", "Republic of Moldova"]
+    },
+    {
+      "key": "gnews-ro",
+      "label": "Știri (RO)",
+      "type": "rss",
+      "per_person": true,
+      "url": "https://news.google.com/rss/search?q={q}+when:2d&hl=ro&gl=MD&ceid=MD:ro",
+      "max_age_days": 3
+    },
+    {
+      "key": "gnews-ru",
+      "label": "Știri (RU)",
+      "type": "rss",
+      "per_person": true,
+      "url": "https://news.google.com/rss/search?q={q}+when:2d&hl=ru&gl=MD&ceid=MD:ru",
+      "max_age_days": 3
+    },
+    {
+      "key": "factcheck",
+      "label": "Verificări factuale (StopFals, Cu Sens)",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=site:stopfals.md+OR+site:cusens.md+when:7d&hl=ro&gl=MD&ceid=MD:ro",
+      "max_age_days": 10
+    },
+    {
+      "key": "investigatii",
+      "label": "Investigații (RISE, ZdG, Anticorupție)",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=site:rise.md+OR+site:zdg.md+OR+site:anticoruptie.md+when:7d&hl=ro&gl=MD&ceid=MD:ro",
+      "max_age_days": 10
+    },
+    {
+      "key": "monitorul",
+      "label": "Monitorul Oficial (DE CONFIRMAT adresa)",
+      "type": "page",
+      "enabled": false,
+      "url": "https://monitorul.gov.md/",
+      "only_matching": false,
+      "_nota": "Pune aici pagina exactă de căutare/ultimul număr pe care o folosești; activează cu enabled:true."
+    },
+    {
+      "key": "lista-nationala",
+      "label": "Lista națională a persoanelor sancționate (DE CONFIRMAT adresa)",
+      "type": "page",
+      "enabled": false,
+      "url": "https://exemplu.gov.md/lista-sanctiuni",
+      "_nota": "Lista publicată de autoritatea națională (SPCSB / Consiliul Securității). Completează URL-ul exact."
+    }
+  ]
+}

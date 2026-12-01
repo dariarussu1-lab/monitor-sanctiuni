@@ -1,0 +1,42 @@
+{
+  "n": 28,
+  "id": "28-alina-juc",
+  "name": "Alina Juc",
+  "variants": [
+    "Alina Juc",
+    "Alina Zhuk",
+    "Алина Жук"
+  ],
+  "category": "Alte cazuri din registru",
+  "summary": "Desemnare UE (15.06.2026) și Elveția (11.08.2026). Măsură individuală de blocare a fondurilor (SFS nr. 247). Disociere neconfirmată.",
+  "birth_date": null,
+  "citizenship": "Republica Moldova",
+  "stats": {
+    "links": 76,
+    "sections": 15,
+    "images": 13
+  },
+  "sources": [
+    "https://agenceurope.eu/en/bulletin/article/13888/5/eu-council-sanctions-six-individuals-for-acts-destabilising-country",
+    "https://data.consilium.europa.eu/doc/document/ST-7665-2026-INIT/ro/pdf",
+    "https://eur-lex.europa.eu/eli/dec/2023/891/oj",
+    "https://eur-lex.europa.eu/eli/reg/2023/888/oj",
+    "https://eur-lex.europa.eu/eli/reg_impl/2026/1358/oj/ron",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02023D0891-20260615",
+    "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32026D1357",
+    "https://legix.md/decizie/2026/247-sfs",
+    "https://legix.md/decizie/2026/48-cis",
+    "https://radiochisinau.md/serviciul-fiscal-de-stat-a-dispus-blocarea-fondurilor-a-trei-persoane-vizate-de-sanctiuni-internationale---226055.html",
+    "https://skribi.consilium.europa.eu/ro/press/press-releases/2026/06/15/republic-of-moldova-council-lists-six-individuals-for-actions-destabilising-the-country/",
+    "https://www.bbc.co.uk/news/articles/c4g5kl0n5d2o",
+    "https://www.consilium.europa.eu/ro/press/press-releases/2026/06/24/statement-by-the-high-representative-on-behalf-of-the-european-union-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-actions-destabilising-the-republic-of-moldova-20261357/",
+    "https://www.legis.md/cautare/getResults?doc_id=155162",
+    "https://www.opensanctions.org/entities/NK-a6mKDUoc5McUunnNF8hkRD/",
+    "https://www.seco.admin.ch/dam/fr/sd-web/R4S1u7UlYYgo/Moldova_2026-08-11.pdf#page=1",
+    "https://www.seco.admin.ch/dam/fr/sd-web/tBxURf7KcYUV/Moldova_Delta_2026-08-10.pdf#page=1",
+    "https://www.seco.admin.ch/en/newnsb/WSngt0WR4scGuCwv19NST",
+    "https://www.seco.admin.ch/fr/mesures-concernant-moldava",
+    "https://www.zdg.md/stiri/investigatie-bbc-cum-isi-propune-o-retea-de-stiri-false-finantata-de-rusia-sa-influenteze-alegerile-parlamentare-din-moldova/"
+  ],
+  "registry_edition": "30.11.2026"
+}

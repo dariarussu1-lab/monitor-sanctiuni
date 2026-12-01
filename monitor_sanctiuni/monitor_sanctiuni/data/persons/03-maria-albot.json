@@ -1,0 +1,37 @@
+{
+  "n": 3,
+  "id": "03-maria-albot",
+  "name": "Maria Albot",
+  "variants": [
+    "Maria Albot",
+    "Мария Албот"
+  ],
+  "category": "Actualizare UE",
+  "summary": "Asociere cu Șor și continuare în fundație (declarație din 2019). Disociere neidentificată; contestarea sancțiunilor nu este disociere.",
+  "birth_date": "21.01.1986",
+  "citizenship": "Republica Moldova",
+  "stats": {
+    "links": 75,
+    "sections": 15,
+    "images": 1
+  },
+  "sources": [
+    "https://eur-lex.europa.eu/eli/dec/2023/891/oj/ron",
+    "https://eur-lex.europa.eu/eli/dec/2026/897/oj/ron",
+    "https://eur-lex.europa.eu/eli/reg/2023/888/oj/ron",
+    "https://eur-lex.europa.eu/eli/reg_impl/2024/1243/oj/ron",
+    "https://eur-lex.europa.eu/eli/reg_impl/2024/739/oj",
+    "https://eur-lex.europa.eu/eli/reg_impl/2025/825/oj/ron",
+    "https://eur-lex.europa.eu/eli/reg_impl/2026/898/oj/ron",
+    "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=oj%3AC_202600783",
+    "https://eur-lex.europa.eu/legal-content/EN/CASE/?uri=CELEX%3A62024TJ0343",
+    "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32026R0898",
+    "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=OJ%3AC_202604423",
+    "https://newsmaker.md/ro/fosta-deputata-din-echipa-lui-sor-ramane-pe-lista-de-sanctiuni-a-ue-decizie",
+    "https://oficial.md/politica/maria-albot-despre-renuntarea-la-mandatul-de-deputat-si-legatura-cu-liderul-formatiunii-sor",
+    "https://www.moldova1.md/p/62253/tribunalul-ue-mentine-sanctiunile-impuse-mariei-albot-persoana-afiliata-condamnatului-ilan-sor",
+    "https://www.opensanctions.org/entities/Q97981588/",
+    "https://www.zdg.md/stiri/politic/o-deputata-din-cadrul-fractiunii-partidului-sor-renunta-la-fotoliul-din-parlament/"
+  ],
+  "registry_edition": "30.11.2026"
+}

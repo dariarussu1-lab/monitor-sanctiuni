@@ -1,0 +1,65 @@
+# Monitorizare sancțiuni RM 2026 → Telegram
+
+Script care verifică periodic listele oficiale de sancțiuni, presa și paginile de acte normative pentru cele 31 de persoane din registrul OSINT 2026 și publică noutățile într-un canal Telegram închis.
+
+## Fișiere
+
+| Fișier | Rol |
+|---|---|
+| `monitor.py` | Scriptul principal (doar biblioteca standard Python 3.9+, fără instalări). |
+| `config.json` | Sursele urmărite. Fiecare sursă se poate opri cu `"enabled": false`. |
+| `persons.json` | Persoanele urmărite și variantele de nume (RO/EN/RU). Generat din registru, editabil manual. |
+| `extract_registry.py` | Regenerează `persons.json` și `data/` din `Registru_OSINT_2026_SSOT_final.html`. |
+| `data/persons/*.json` | Câte o fișă de date per persoană, structura propusă pentru site. |
+| `state/state.json` | Ce s-a văzut deja (se creează la prima rulare). |
+| `tests/run_tests.sh` | Test fără internet, pe fișiere-model. |
+| `.github/workflows/monitor.yml` | Rulare automată pe GitHub Actions, de 4 ori pe zi. |
+
+## Ce urmărește
+
+1. **Liste de sancțiuni**: UE (lista consolidată FSF, regimul `MDA` + persoanele din registru), SUA (OFAC SDN), Regatul Unit, Canada (SEMA, Moldova). Semnalează **adăugări, modificări** (de ex. motivare actualizată, act nou) și **eliminări**. Persoanele noi apărute în regimul UE pentru Moldova sunt semnalate chiar dacă nu sunt încă în registru.
+2. **Acte UE**: paginile EUR-Lex ale Regulamentului 2023/888 și Deciziei PESC 2023/891 (apariția unei noi modificări).
+3. **Știri**: Google News în română și rusă, căutare pe fiecare persoană; verificări factuale (StopFals, Cu Sens); investigații (RISE, ZdG, Anticorupție.md); comunicatele Consiliului UE despre Moldova.
+4. **Pagini naționale** (Monitorul Oficial, lista națională): pregătite în `config.json`, dar **oprite** până confirmi adresele exacte.
+
+Prima rulare doar memorează situația curentă și nu publică nimic. De la a doua rulare se trimit numai noutățile.
+
+## Configurare Telegram (5 minute)
+
+1. În Telegram, scrie lui **@BotFather** → `/newbot` → primești un **token**.
+2. Adaugă botul ca **administrator** în canalul închis (drept: „Post messages”).
+3. ID-ul canalului este deja trecut în `config.json` (`telegram_chat_id`: `-1004449657286`). Variabila `TELEGRAM_CHAT_ID`, dacă o setezi, are prioritate.
+4. Setează variabilele:
+   ```sh
+   export TELEGRAM_BOT_TOKEN="123456:ABC..."
+   python3 monitor.py --test-telegram   # trimite un mesaj de verificare
+   ```
+
+Tokenul nu se scrie niciodată în fișiere, doar în variabile de mediu sau în Secretele GitHub.
+
+## Rulare
+
+```sh
+python3 monitor.py --dry-run          # afișează ce ar publica, nu trimite nimic
+python3 monitor.py                    # rulare normală
+python3 monitor.py --only eu,ofac     # doar anumite surse
+sh tests/run_tests.sh                 # test offline
+```
+
+**Programare automată**, oricare dintre variante:
+- **GitHub Actions** (recomandat, gratuit pentru un repository privat în limitele planului): pune folderul într-un repository privat, adaugă secretele `TELEGRAM_BOT_TOKEN` și `TELEGRAM_CHAT_ID`. Rulează la 07:15, 12:15, 17:15 și 22:15, ora Chișinăului.
+- **cron** pe un server sau calculator: `15 7,12,17,22 * * * cd /cale/monitor_sanctiuni && python3 monitor.py >> monitor.log 2>&1`
+
+## Formatul mesajelor
+
+Un singur mesaj-sinteză per rulare (`"mode": "digest"`), sau câte un mesaj per noutate (`"mode": "individual"`). Ordinea: liste de sancțiuni, acte, apoi știri. Fiecare mesaj are subsolul: „Mențiunea într-o sursă nu înseamnă confirmare. Persoanele fără condamnare definitivă sunt prezumate nevinovate.”
+
+## Protecții
+
+- Dacă o listă oficială își schimbă formatul și întoarce prea puține potriviri (`expect_min`), sursa e marcată cu eroare în canal, iar instantaneul vechi se păstrează (nu se trimit „eliminări” false).
+- Dacă trimiterea în Telegram eșuează, starea nu se salvează, deci noutățile se retrimit la rularea următoare.
+- Pentru nume frecvente (Victor Petrov, Iurii Cuznețov) știrile trebuie să conțină și un cuvânt de context (Găgăuzia, Comrat, „Renaștere” etc.), configurabil în `persons.json` → `context_required`.
+
+## De verificat la prima rulare cu internet
+
+Scriptul a fost testat pe fișiere-model, nu pe sursele reale (mediul în care l-am scris nu are acces la internet). La prima rulare reală, verifică în raportul afișat că fiecare sursă are `✓`. Cel mai probabil de ajustat: coloanele listei UK (`name_columns`) și adresele surselor naționale.
