@@ -39,7 +39,8 @@
       "Maria Albot",
       "Мария Албот"
     ],
-    "context_required": []
+    "context_required": [],
+    "context_moldova": true
   },
   {
     "n": 4,
@@ -50,7 +51,8 @@
       "Ilya Uzun",
       "Илья Узун"
     ],
-    "context_required": []
+    "context_required": [],
+    "context_moldova": true
   },
   {
     "n": 5,
@@ -106,7 +108,8 @@
       "Mikhail Vlakh",
       "Михаил Влах"
     ],
-    "context_required": []
+    "context_required": [],
+    "context_moldova": true
   },
   {
     "n": 9,
@@ -197,7 +200,8 @@
       "Alexey Lungu",
       "Алексей Лунгу"
     ],
-    "context_required": []
+    "context_required": [],
+    "context_moldova": true
   },
   {
     "n": 15,
@@ -330,7 +334,8 @@
       "Vadim Grozavu",
       "Вадим Грозаву"
     ],
-    "context_required": []
+    "context_required": [],
+    "context_moldova": true
   },
   {
     "n": 24,
@@ -340,7 +345,8 @@
       "Irina Lozovan",
       "Ирина Лозован"
     ],
-    "context_required": []
+    "context_required": [],
+    "context_moldova": true
   },
   {
     "n": 25,
@@ -352,7 +358,8 @@
       "Наталья Параска",
       "Natalya Paraska"
     ],
-    "context_required": []
+    "context_required": [],
+    "context_moldova": true
   },
   {
     "n": 26,
@@ -387,7 +394,8 @@
       "Alina Zhuk",
       "Алина Жук"
     ],
-    "context_required": []
+    "context_required": [],
+    "context_moldova": true
   },
   {
     "n": 30,
@@ -418,7 +426,8 @@
     "surnames": [
       "Garbalî",
       "Гарбалы"
-    ]
+    ],
+    "context_moldova": true
   },
   {
     "n": 32,

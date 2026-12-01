@@ -27,6 +27,13 @@ for title, want in [("Plahotniuc, condamnat la 25 de ani", [17]), ("Guțul cere 
                     ("Victor Petrov la Comrat", [19]), ("Furtună puternică la Chișinău", []),
                     ("Vlah a vorbit despre economie", [])]:
     check(f"știre „{title}”", mt.in_text(title), want)
+for title, want in [("Rothenburg ob der Tauber, orașul bavarez cu o casă strâmbă, în topul Travel + Leisure", []),
+                    ("Алина Жук возглавила отдел образования Октябрьского района Гродно", []),
+                    ("Alexei Lungu a câștigat maratonul de la Iași", []),
+                    ("Гуцульская свадьба: гуцул из Карпат", []),
+                    ("Tauber, audiată la Curtea de Apel", [6]),
+                    ("Alexei Lungu, reținut de CNA la Chișinău", [14])]:
+    check(f"context Moldova „{title[:45]}”", mt.in_text(title), want)
 check("lista de sancțiuni nu folosește numele de familie singur", mt.in_name("SHOR, David"), [])
 check("lista de sancțiuni: Ilan Shor", mt.in_name("SHOR, Ilan"), [1])
 
