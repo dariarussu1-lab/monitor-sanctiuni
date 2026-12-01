@@ -1,5 +1,11 @@
 {
   "_ce_inseamna": "portrete: true = fotografiile de portret apar pe site; false = în locul lor apar inițialele. titlu = numele din bara de sus.",
   "portrete": true,
-  "titlu": "Registrul sancțiunilor RM 2026"
+  "titlu": "Registrul sancțiunilor RM 2026",
+  "_incadrare": "poziția feței în miniatură (orizontal vertical), doar unde centrul pozei nu e pe față",
+  "incadrare": {
+    "03-maria-albot": "78% 30%",
+    "07-irina-vlah": "50% 20%",
+    "11-dmitri-buimistru": "50% 20%"
+  }
 }
