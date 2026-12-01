@@ -1,4 +1,4 @@
-# Monitorizare sancțiuni RM → Telegram
+# Monitorizare sancțiuni RM → Telegram 
 # - de 4 ori pe zi: liste de sancțiuni, acte UE, presă (07:15, 12:15, 17:15, 22:15 ora Chișinăului, iarna și vara)
 #   GitHub programează în ora UTC; pornim la ambele ore posibile și rulăm doar pe cea care e corectă la Chișinău.
 # - pe 1 ale lunii, 08:00: sumar lunar cu evaluare RAV (completează singur știrile lipsă din lună)
