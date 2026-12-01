@@ -735,84 +735,182 @@ RAV_SYSTEM = """Ești analist OSINT care redactează în limba română un bulet
 Lucrezi exclusiv cu materialele furnizate (mențiuni de presă, modificări în listele de sancțiuni, rezumatele fișelor). Nu adăuga fapte din afara lor.
 Reguli de formulare: descrii ce „a declarat”, „a anunțat”, „a decis” fiecare actor, cu trimitere la sursă ca [n]. Pentru fapte nedovedite printr-o hotărâre definitivă folosești „este acuzat” sau „potrivit [sursei]”. Nu califica persoanele; desemnarea într-o listă de sancțiuni nu este o condamnare.
 Structura răspunsului, text simplu fără Markdown (fără #, *, tabele):
-1. SINTEZA LUNII: 3-5 propoziții cu principalele evoluții.
-2. EVOLUȚII PE PERSOANE: doar persoanele cu activitate în luna analizată, câte 1-3 propoziții, cu trimiteri [n].
+1. SINTEZA PERIOADEI: 3-5 propoziții cu principalele evoluții.
+2. EVOLUȚII PE PERSOANE: doar persoanele cu activitate în perioada analizată, câte 1-3 propoziții, cu trimiteri [n].
 3. EVALUARE RAV:
    Riscuri: ... (nivel: scăzut / mediu / ridicat, cu motivarea)
    Amenințări: ... (nivel și motivare)
    Vulnerabilități: ... (nivel și motivare)
 4. INDICATORI DE URMĂRIT LUNA VIITOARE: 3-5 puncte.
-Dacă materialele sunt puține, spune explicit că evaluarea are încredere scăzută."""
+Dacă materialele sunt puține, spune explicit că evaluarea are încredere scăzută.
+Dacă nu există mențiuni noi în perioadă, scrie la punctul 1 că monitorizarea nu a identificat evoluții noi, omite punctul 2 și fă evaluarea RAV de fond pe baza rezumatelor fișelor, marcată ca „evaluare de fond, fără evenimente noi”."""
+
+MONTHS_RO = ["ianuarie", "februarie", "martie", "aprilie", "mai", "iunie", "iulie", "august", "septembrie",
+             "octombrie", "noiembrie", "decembrie"]
 
 
-def monthly_report(month, matcher, state, cfg, tg):
-    """Sumarul lunar: statistici din dosarele de mențiuni + evaluare RAV cu Claude (dacă există ANTHROPIC_API_KEY)."""
-    y, m = map(int, month.split("-"))
+def report_period(arg):
+    """Perioada sumarului: 'auto' = luna precedentă; '30z' = ultimele 30 de zile; 'AAAA-LL' = luna dată.
+    Întoarce (început, sfârșit inclusiv, eticheta, numele fișierului)."""
+    today = local().date()
+    if arg in (None, "auto"):
+        end = today.replace(day=1) - dt.timedelta(days=1)
+        arg = end.strftime("%Y-%m")
+    if arg.endswith("z") and arg[:-1].isdigit():
+        start = today - dt.timedelta(days=int(arg[:-1]) - 1)
+        return start, today, f"{start.strftime('%d.%m')}–{today.strftime('%d.%m.%Y')}", f"{today.isoformat()}_{arg}"
+    y, m = map(int, arg.split("-"))
+    start = dt.date(y, m, 1)
+    end = (start.replace(day=28) + dt.timedelta(days=4)).replace(day=1) - dt.timedelta(days=1)
+    return start, end, f"{MONTHS_RO[m - 1]} {y}", arg
+
+
+def backfill_period(start, end, matcher, cfg):
+    """Completează dosarele de mențiuni cu știrile din perioadă care nu au fost înregistrate
+    (de exemplu, publicate înainte ca dosarele să existe). Caută în Google News pe fiecare persoană."""
+    srcs = [s for s in cfg.get("sources", []) if s.get("type") == "rss" and s.get("per_person") and s.get("enabled", True)]
+    after, before = (start - dt.timedelta(days=1)).isoformat(), (end + dt.timedelta(days=1)).isoformat()
+    events, kept, errors = [], [], 0
+    for src in srcs:
+        tmpl = re.sub(r"when:\d+[dhmy]", f"after:{after}+before:{before}", src["url"])
+        if "after:" not in tmpl:
+            continue
+        for _, url in feed_urls({**src, "url": tmpl}, matcher.persons):
+            try:
+                items = parse_feed(fetch(url, timeout=30, retries=2))
+            except Exception:  # noqa: BLE001
+                errors += 1
+                continue
+            time.sleep(0.4)
+            for it in items:
+                try:
+                    pub = email.utils.parsedate_to_datetime(it["date"]) if it["date"] else None
+                    if pub and pub.tzinfo is None:
+                        pub = pub.replace(tzinfo=dt.timezone.utc)
+                except Exception:  # noqa: BLE001
+                    pub = None
+                if not pub or not (start <= local(pub).date() <= end):
+                    continue
+                hits = matcher.in_text(it["title"] + " " + it["summary"])
+                if not hits:
+                    continue
+                toks = title_tokens(it["title"])
+                if any(similar(toks, k) >= 0.55 for k in kept):
+                    continue  # aceeași știre de la altă publicație
+                kept.append(toks)
+                events.append({"type": "news", "persons": hits, "src": src["label"],
+                               "item": {**it, "pub": pub.isoformat()}})
+    enrich_primary(events, cfg.get("primary_lookups_per_run", 25))
+    record_mentions(events, matcher)
+    print(f"Completare dosare {start}…{end}: {len(events)} știri găsite" + (f", {errors} căutări eșuate" if errors else ""))
+    return len(events)
+
+
+def period_mentions(start, end):
+    """Mențiunile din dosare pentru perioadă, fără repetări (aceeași știre din mai multe publicații = una)."""
+    folder = os.path.join(DATA, "mentiuni")
     items = []
-    for f in sorted(os.listdir(os.path.join(DATA, "mentiuni"))) if os.path.isdir(os.path.join(DATA, "mentiuni")) else []:
+    for f in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
         if f.endswith(".json"):
-            for x in load_json(os.path.join(DATA, "mentiuni", f), []):
-                if x.get("data", "").startswith(month) and x not in items:
-                    items.append(x)
-    seen, uniq = set(), []
-    for x in sorted(items, key=lambda x: x["data"]):
-        k = (x["titlu"], x["link"])
-        if k not in seen:
-            seen.add(k)
-            uniq.append(x)
+            items += [x for x in load_json(os.path.join(folder, f), [])
+                      if start.isoformat() <= x.get("data", "") <= end.isoformat()]
+    uniq = []
+    for x in sorted(items, key=lambda x: (x["data"], x["titlu"])):
+        toks = title_tokens(x["titlu"])
+        same = next((u for u in uniq if (u["link"] == x["link"]) or similar(toks, u["_t"]) >= 0.55), None)
+        if same:
+            for n in x["persoane"]:
+                if n not in same["persoane"]:
+                    same["persoane"].append(n)
+            pub = x.get("publicatie")
+            if pub and pub != same.get("publicatie") and pub not in same["alte_publicatii"]:
+                same["alte_publicatii"].append(pub)
+            continue
+        uniq.append({**x, "persoane": list(x["persoane"]), "alte_publicatii": list(x.get("alte_publicatii", [])), "_t": toks})
+    for u in uniq:
+        u.pop("_t", None)
+    return uniq
+
+
+def monthly_report(period_arg, matcher, state, cfg, tg, backfill=True):
+    """Sumarul perioadei: statistici din dosarele de mențiuni + evaluare RAV cu Claude (dacă există ANTHROPIC_API_KEY).
+    Trimite un singur mesaj; îl împarte doar dacă depășește limita Telegram. Secțiunile goale nu apar."""
+    start, end, label, fname = report_period(period_arg)
+    if backfill:
+        try:
+            backfill_period(start, end, matcher, cfg)
+        except Exception as e:  # noqa: BLE001
+            print("Completarea dosarelor a eșuat:", e)
+    uniq = period_mentions(start, end)
     per = {}
     for x in uniq:
         for name in x["persoane"]:
             per.setdefault(name, []).append(x)
-    month_name = ["ianuarie", "februarie", "martie", "aprilie", "mai", "iunie", "iulie", "august", "septembrie",
-                  "octombrie", "noiembrie", "decembrie"][m - 1]
     auto = load_json(os.path.join(DATA, "persoane_auto.json"), {"persoane": []})["persoane"]
-    new_auto = [p for p in auto if p.get("since", "").startswith(month)]
+    new_auto = [p for p in auto if start.isoformat() <= p.get("since", "")[:10] <= end.isoformat()]
     sanctions = [x for x in uniq if x["tip"] == "sanctiune"]
 
-    head = [f"📊 <b>Sumar lunar: {month_name} {y}</b>",
-            f"{len(uniq)} mențiuni unice · {len(per)} persoane cu activitate · {len(sanctions)} modificări în liste de sancțiuni"
-            + (f" · {len(new_auto)} persoane noi monitorizate" if new_auto else "")]
-    top = sorted(per.items(), key=lambda kv: -len(kv[1]))
-    head.append("")
-    head.append("<b>Cele mai menționate persoane</b>")
-    head += [f"• {esc(name)}: {len(v)}" for name, v in top[:12]]
+    head = [f"📊 <b>Sumar: {esc(label)}</b>"]
+    if uniq:
+        pl = lambda n, one, many: f"{n} {one if n == 1 else many}"  # noqa: E731
+        head.append(pl(len(uniq), "știre unică", "știri unice") + " · " + pl(len(per), "persoană cu activitate", "persoane cu activitate")
+                    + (" · " + pl(len(sanctions), "modificare în listele de sancțiuni", "modificări în listele de sancțiuni") if sanctions else "")
+                    + (" · " + pl(len(new_auto), "persoană nouă monitorizată", "persoane noi monitorizate") if new_auto else ""))
+        top = sorted(per.items(), key=lambda kv: (-len(kv[1]), kv[0]))
+        head += ["", "<b>Persoane menționate</b>"] + [f"• {esc(name)}: {len(v)}" for name, v in top[:12]]
+    else:
+        head.append("Monitorizarea nu a identificat știri sau modificări noi în această perioadă.")
     if sanctions:
         head += ["", "<b>Modificări în liste de sancțiuni</b>"] + [f"• {esc(x['data'])} {esc(x['titlu'])}" for x in sanctions]
     if new_auto:
         head += ["", "<b>Persoane adăugate automat în monitorizare</b>"] + [f"• {esc(p['name'])} (legat de {esc(', '.join(p['linked_to']))})" for p in new_auto]
 
     analysis = None
-    if not uniq:
-        analysis = "Nu au fost înregistrate mențiuni noi în această lună; evaluarea RAV nu a fost actualizată."
-    elif os.environ.get("ANTHROPIC_API_KEY"):
-        analysis = rav_analysis(uniq, per, month_name, y, cfg)
-    else:
+    if os.environ.get("ANTHROPIC_API_KEY"):
+        analysis = rav_analysis(uniq, per, label, cfg)
+    elif uniq:
         analysis = ("Evaluarea RAV automată nu a rulat: lipsește secretul ANTHROPIC_API_KEY în GitHub "
                     "(Settings → Secrets and variables → Actions).")
 
-    refs = [f"[{i}] {x['data']} {x['titlu']} ({x.get('publicatie', '')}) {x['link']}" for i, x in enumerate(uniq, 1)]
+    body = list(head)
+    if analysis:
+        title = "Analiză și evaluare RAV" + ("" if uniq else " (evaluare de fond, pe baza fișelor)")
+        body += ["", f"<b>{title}</b>", "", esc(analysis)]
+    if uniq:
+        body += ["", "<b>Surse</b>"]
+        for i, x in enumerate(uniq, 1):
+            more = f" (+{', '.join(x['alte_publicatii'][:3])})" if x.get("alte_publicatii") else ""
+            body.append(f'[{i}] {esc(x["data"][8:10])}.{esc(x["data"][5:7])} <a href="{esc(x["link"])}">'
+                        f'{esc(x["titlu"][:120])}</a> · {esc(x.get("publicatie", ""))}{esc(more)}')
+    footer = "\n\n<i>" + esc(cfg.get("footer", "")) + "</i>" if cfg.get("footer") else ""
+
     os.makedirs(os.path.join(DATA, "rapoarte"), exist_ok=True)
-    md = [f"# Sumar lunar: {month_name} {y}", "", re.sub(r"<[^>]+>", "", "\n".join(head[1:])), "", "## Analiză și evaluare RAV",
-          "", analysis, "", "## Surse", ""] + [f"- {r}" for r in refs]
-    with open(os.path.join(DATA, "rapoarte", f"{month}.md"), "w", encoding="utf-8") as f:
+    md = [f"# Sumar: {label}", "", re.sub(r"<[^>]+>", "", "\n".join(head[1:]))]
+    if analysis:
+        md += ["", "## Analiză și evaluare RAV", "", analysis]
+    if uniq:
+        md += ["", "## Surse", ""] + [f"- [{i}] {x['data']} {x['titlu']} ({x.get('publicatie', '')}) {x['link']}"
+                                       for i, x in enumerate(uniq, 1)]
+    with open(os.path.join(DATA, "rapoarte", f"{fname}.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(md) + "\n")
 
-    footer = "\n\n<i>" + esc(cfg.get("footer", "")) + "</i>" if cfg.get("footer") else ""
-    ok = tg.send("\n".join(head))
-    body = "<b>Analiză și evaluare RAV</b>\n\n" + esc(analysis)
-    for part in split_text(body, TG_LIMIT - len(footer) - 20):
-        ok &= tg.send(part + footer)
-    src_msgs = split_text("<b>Surse</b>\n" + "\n".join(f'[{i}] <a href="{esc(x["link"])}">{esc(x["titlu"][:120])}</a>'
-                                                       for i, x in enumerate(uniq, 1)), TG_LIMIT)
-    for part in src_msgs[:5]:
-        ok &= tg.send(part)
+    parts = split_text("\n".join(body), TG_LIMIT - len(footer) - 20)
+    ok = True
+    for i, part in enumerate(parts):
+        ok &= tg.send(part.rstrip() + (footer if i == len(parts) - 1 else ""))
     return ok
 
 
 def split_text(text, size):
     parts, cur = [], ""
     for line in text.split("\n"):
+        while len(line) > size:  # paragraf foarte lung: se taie la spațiu
+            cut = line.rfind(" ", 0, size) if " " in line[:size] else size
+            if cur:
+                parts.append(cur)
+                cur = ""
+            parts.append(line[:cut] + "\n")
+            line = line[cut:].lstrip()
         if len(cur) + len(line) + 1 > size and cur:
             parts.append(cur)
             cur = ""
@@ -822,20 +920,24 @@ def split_text(text, size):
     return parts
 
 
-def rav_analysis(uniq, per, month_name, y, cfg):
+def rav_analysis(uniq, per, label, cfg):
     import anthropic  # instalat în workflow doar pentru pasul lunar
 
     fise = {}
-    for f in os.listdir(os.path.join(DATA, "persons")) if os.path.isdir(os.path.join(DATA, "persons")) else []:
-        d = load_json(os.path.join(DATA, "persons", f), {})
-        if d.get("name") in per:
-            fise[d["name"]] = d.get("summary", "")
-    material = [f"Luna analizată: {month_name} {y}.", "", "REZUMATELE FIȘELOR (registrul OSINT 2026):"]
+    folder = os.path.join(DATA, "persons")
+    for f in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+        d = load_json(os.path.join(folder, f), {})
+        if d.get("name") and (not per or d["name"] in per):
+            fise[d["name"]] = f"[{d.get('category', '')}] {d.get('summary', '')}"
+    material = [f"Perioada analizată: {label}.", "", "REZUMATELE FIȘELOR (registrul OSINT 2026):"]
     material += [f"- {k}: {v}" for k, v in fise.items()]
-    material += ["", "MENȚIUNI ȘI MODIFICĂRI (numerotate pentru trimiteri):"]
-    material += [f"[{i}] {x['data']} · {x['tip']} · {', '.join(x['persoane'])} · {x['titlu']} · {x.get('publicatie', '')}"
-                 + (f" · sursa primară: {', '.join(x['sursa_primara'])}" if x.get("sursa_primara") else "")
-                 for i, x in enumerate(uniq, 1)]
+    material += ["", "MENȚIUNI ȘI MODIFICĂRI ÎN PERIOADĂ (numerotate pentru trimiteri):"]
+    if uniq:
+        material += [f"[{i}] {x['data']} · {x['tip']} · {', '.join(x['persoane'])} · {x['titlu']} · {x.get('publicatie', '')}"
+                     + (f" · sursa primară: {', '.join(x['sursa_primara'])}" if x.get("sursa_primara") else "")
+                     for i, x in enumerate(uniq, 1)]
+    else:
+        material.append("Niciuna. Fă evaluarea de fond pe baza fișelor, conform instrucțiunilor.")
     client = anthropic.Anthropic()
     req = dict(model=cfg.get("rav_model", "claude-opus-5-5"), max_tokens=16000, output_config={"effort": "high"},
                system=RAV_SYSTEM, messages=[{"role": "user", "content": "\n".join(material)}])
@@ -849,7 +951,7 @@ def rav_analysis(uniq, per, month_name, y, cfg):
     except anthropic.APIConnectionError:
         return "Evaluarea RAV nu a putut fi generată (eroare de conexiune)."
     if resp.stop_reason == "refusal":
-        return "Evaluarea RAV nu a putut fi generată pentru această lună."
+        return "Evaluarea RAV nu a putut fi generată pentru această perioadă."
     return "\n".join(b.text for b in resp.content if b.type == "text").strip()
 
 
@@ -937,7 +1039,8 @@ def main():
     ap.add_argument("--only", help="rulează doar sursele cu aceste chei (separate prin virgulă)")
     ap.add_argument("--dry-run", action="store_true", help="nu trimite în Telegram, doar afișează")
     ap.add_argument("--test-telegram", action="store_true", help="trimite un mesaj de test și iese")
-    ap.add_argument("--monthly", nargs="?", const="auto", help="sumarul lunar (implicit luna precedentă) sau AAAA-LL")
+    ap.add_argument("--monthly", nargs="?", const="auto", help="sumarul lunar: implicit luna precedentă; AAAA-LL = o lună anume; 30z = ultimele 30 de zile")
+    ap.add_argument("--no-backfill", action="store_true", help="sumarul nu mai caută știrile lipsă din perioadă")
     a = ap.parse_args()
 
     cfg = load_json(a.config, {})
@@ -960,10 +1063,8 @@ def main():
         sys.exit(0 if ok else 1)
 
     if a.monthly:
-        first = local().replace(day=1)
-        month = a.monthly if a.monthly != "auto" else (first - dt.timedelta(days=1)).strftime("%Y-%m")
-        ok = monthly_report(month, matcher, state, cfg, tg)
-        print(f"Sumar lunar {month}: {'trimis' if ok else 'eroare la trimitere'}")
+        ok = monthly_report(a.monthly, matcher, state, cfg, tg, backfill=not a.no_backfill)
+        print(f"Sumar {a.monthly}: {'trimis' if ok else 'eroare la trimitere'}")
         sys.exit(0 if ok else 1)
 
     only = set(a.only.split(",")) if a.only else None
