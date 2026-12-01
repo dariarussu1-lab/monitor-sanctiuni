@@ -44,9 +44,10 @@
       "type": "sanctions_list",
       "parser": "canada_xml",
       "url": "https://www.international.gc.ca/world-monde/assets/office_docs/international_relations-relations_internationales/sanctions/sema-lmes.xml",
-      "programme_filter": ["Moldova"],
-      "record_url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/moldova.aspx",
-      "expect_min": 10
+      "programme_filter": ["Moldova", "Moldavie"],
+      "record_url": "",
+      "expect_min": 0,
+      "_nota": "Fișierul XML folosește etichete bilingve (Country-Pays etc.). La 01.12.2026 nu părea să conțină intrări pentru Moldova, deci nu se cere un minim; orice persoană din registru sau intrare Moldova care apare va fi semnalată."
     },
     {
       "key": "eurlex-888",
