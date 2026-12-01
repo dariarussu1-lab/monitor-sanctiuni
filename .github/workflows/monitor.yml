@@ -3,6 +3,7 @@
 # - pe 1 ale lunii, 08:00: sumar lunar cu evaluare RAV (completează singur știrile lipsă din lună)
 # - manual: sumar-lunar (luna trecută) sau sumar-30-zile (ultimele 30 de zile, inclusiv azi)
 # - manual: publica-sumar = trimite în canal ciorna de sumar verificată (dacă admin_chat_id e completat în config.json)
+# - manual: publica-sumar-din-nou = doar pentru o versiune corectată a unui sumar deja publicat
 # Secrete (Settings → Secrets and variables → Actions):
 #   TELEGRAM_BOT_TOKEN  (obligatoriu)
 #   ANTHROPIC_API_KEY   (pentru analiza RAV din sumarul lunar)
@@ -16,7 +17,7 @@ on:
       actiune:
         description: "Ce rulează"
         type: choice
-        options: [monitorizare, test-telegram, sumar-lunar, sumar-30-zile, publica-sumar]
+        options: [monitorizare, test-telegram, sumar-lunar, sumar-30-zile, publica-sumar, publica-sumar-din-nou]
         default: monitorizare
 permissions:
   contents: write
@@ -45,7 +46,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          pip install --quiet anthropic
+          pip install --quiet "anthropic>=2.15,<3"
           cd "$APP" && python3 -I monitor.py --monthly
       - name: Sumar pe ultimele 30 de zile
         if: ${{ inputs.actiune == 'sumar-30-zile' }}
@@ -53,13 +54,18 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          pip install --quiet anthropic
+          pip install --quiet "anthropic>=2.15,<3"
           cd "$APP" && python3 -I monitor.py --monthly 30z
       - name: Publică ciorna sumarului
         if: ${{ inputs.actiune == 'publica-sumar' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: cd "$APP" && python3 -I monitor.py --publish
+      - name: Publică din nou sumarul (versiune corectată)
+        if: ${{ inputs.actiune == 'publica-sumar-din-nou' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: cd "$APP" && python3 -I monitor.py --publish --force
       - name: Monitorizare
         if: ${{ github.event.schedule == '15 5,10,15,20 * * *' || inputs.actiune == 'monitorizare' }}
         env:
