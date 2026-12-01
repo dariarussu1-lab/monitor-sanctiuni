@@ -78,3 +78,31 @@ Un singur mesaj-sinteză per rulare (`"mode": "digest"`), sau câte un mesaj per
 ## De verificat la prima rulare cu internet
 
 Scriptul a fost testat pe fișiere-model, nu pe sursele reale (mediul în care l-am scris nu are acces la internet). La prima rulare reală, verifică în raportul afișat că fiecare sursă are `✓`. Cel mai probabil de ajustat: coloanele listei UK (`name_columns`) și adresele surselor naționale.
+
+## Site-ul privat al registrului (din 01.12.2026)
+
+Site static generat din registru și din datele monitorizării: o pagină pe persoană (date, rezumat, portret, știrile găsite de monitor), fișa completă, știrile din ultimele 90 de zile, sumarele lunare, raportul, actele normative, evenimentele comune și indexul surselor. Se actualizează singur: la fiecare salvare făcută de monitorizare în `data/`, Cloudflare Pages reconstruiește site-ul.
+
+| Fișier | Rol |
+|---|---|
+| `site/build.py` | Construiește site-ul în `public/` (doar biblioteca standard Python). |
+| `site/setari.json` | `portrete`: `true` le afișează, `false` pune inițialele în loc. |
+| `site/continut/` | Fișele, portretele și paginile extrase din registru. |
+| `site/extrage_registru.py` | Reface `site/continut/` când apare o ediție nouă a registrului: `python3 site/extrage_registru.py Registru_OSINT_2026.html` |
+
+Verificare pe calculator: `python3 site/build.py`, apoi `cd public && python3 -m http.server` și deschideți http://localhost:8000.
+
+### Găzduire privată: Cloudflare Pages + Cloudflare Access (gratuit)
+
+1. **Cont**: creați un cont gratuit pe https://dash.cloudflare.com/sign-up.
+2. **Site-ul**: Workers & Pages → Create → Pages → *Connect to Git* → autorizați GitHub doar pentru repository-ul `monitor-sanctiuni` → alegeți-l. Setări:
+   - Production branch: `main`
+   - Build command: `python3 site/build.py`
+   - Build output directory: `public`
+   - Save and Deploy. Adresa va fi de forma `https://NUME.pages.dev`.
+3. **Fără copii de previzualizare** (altfel fiecare ramură ar avea o adresă proprie, neprotejată): proiect → Settings → Builds & deployments → Branch control → Preview branches: **None**.
+4. **Login prin email**: Zero Trust (meniul din stânga) → alegeți planul **Free** (până la 50 de utilizatori) → Access → Applications → Add an application → **Self-hosted**:
+   - Application domain: `NUME.pages.dev` (adresa de la pasul 2)
+   - Policy: Action **Allow**, Include → **Emails** → adresa dvs. (și ale celor pe care îi aprobați)
+   - Login method: **One-time PIN** (codul vine pe email).
+5. Deschideți adresa: Cloudflare cere emailul, trimite un cod, apoi arată site-ul. Cine nu e pe listă nu vede nimic. Pentru a adăuga pe cineva: Access → Applications → aplicația → Policies → adăugați emailul.

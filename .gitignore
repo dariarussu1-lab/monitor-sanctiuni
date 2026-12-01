@@ -2,3 +2,4 @@ outbox/
 __pycache__/
 *.pyc
 *.tmp
+public/
