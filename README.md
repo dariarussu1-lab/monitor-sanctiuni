@@ -6,21 +6,24 @@ Script care verifică periodic listele oficiale de sancțiuni, presa și paginil
 
 | Fișier | Rol |
 |---|---|
-| `monitor.py` | Scriptul principal (doar biblioteca standard Python 3.9+, fără instalări). |
+| `monitor.py` | Scriptul principal (biblioteca standard Python 3.9+; doar sumarul lunar instalează biblioteca `anthropic`). |
 | `config.json` | Sursele urmărite. Fiecare sursă se poate opri cu `"enabled": false`. |
 | `persons.json` | Persoanele urmărite și variantele de nume (RO/EN/RU). Generat din registru, editabil manual. |
 | `extract_registry.py` | Regenerează `persons.json` și `data/` din `Registru_OSINT_2026_SSOT_final.html`. |
 | `data/persons/*.json` | Câte o fișă de date per persoană, structura propusă pentru site. |
 | `state/state.json` | Ce s-a văzut deja (se creează la prima rulare). |
 | `tests/run_tests.sh` | Test fără internet, pe fișiere-model. |
-| `.github/workflows/monitor.yml` | Rulare automată pe GitHub Actions, de 4 ori pe zi. |
+| `.github/workflows/monitor.yml` | Rulare automată pe GitHub Actions, de 4 ori pe zi (ora Chișinăului, iarna și vara). |
+| `data/persoane_auto.json` | Persoane propuse / aprobate / excluse pentru monitorizare. |
+| `data/mentiuni/` | Dosarul de mențiuni al fiecărei persoane (.json și .md). |
+| `data/rapoarte/` | Sumarele lunare și ciornele lor. |
 
 ## Ce urmărește
 
 1. **Liste de sancțiuni**: UE (lista consolidată FSF, regimul `MDA` + persoanele din registru), SUA (OFAC SDN), Regatul Unit, Canada (SEMA, Moldova). Semnalează **adăugări, modificări** (de ex. motivare actualizată, act nou) și **eliminări**. Persoanele noi apărute în regimul UE pentru Moldova sunt semnalate chiar dacă nu sunt încă în registru.
 2. **Acte UE**: paginile EUR-Lex ale Regulamentului 2023/888 și Deciziei PESC 2023/891 (apariția unei noi modificări).
-3. **Știri**: Google News în română și rusă, căutare pe fiecare persoană; verificări factuale (StopFals, Cu Sens); investigații (RISE, ZdG, Anticorupție.md); comunicatele Consiliului UE despre Moldova.
-4. **Pagini naționale** (Monitorul Oficial, lista națională): pregătite în `config.json`, dar **oprite** până confirmi adresele exacte.
+3. **Știri**: Google News în română și rusă, căutare pe fiecare persoană; fluxuri RSS directe (ZdG, RISE, NewsMaker, IPN, TV8, Anticorupție.md); verificări factuale (StopFals, Cu Sens); investigații (RISE, ZdG, Anticorupție.md); comunicatele Consiliului UE despre Moldova.
+4. **Pagini naționale**: Monitorul Oficial (doar rândurile noi cu persoane urmărite) și lista națională a subiecților sancționați (date.gov.md).
 
 Prima rulare doar memorează situația curentă și nu publică nimic. De la a doua rulare se trimit numai noutățile.
 

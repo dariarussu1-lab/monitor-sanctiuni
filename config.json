@@ -114,6 +114,60 @@
       "max_age_days": 10
     },
     {
+      "key": "rss-zdg",
+      "label": "RSS direct · Ziarul de Gardă",
+      "outlet": "Ziarul de Gardă",
+      "type": "rss",
+      "url": "https://www.zdg.md/feed/",
+      "max_age_days": 3,
+      "_nota": "Flux direct al publicației, pe lângă Google News. Se publică doar articolele care pomenesc o persoană urmărită; repetările cu Google News sunt eliminate. Adresa e de confirmat la prima rulare: dacă dă eroare, se oprește cu enabled:false."
+    },
+    {
+      "key": "rss-rise",
+      "label": "RSS direct · RISE Moldova",
+      "outlet": "RISE Moldova",
+      "type": "rss",
+      "url": "https://www.rise.md/feed/",
+      "max_age_days": 3,
+      "_nota": "Flux direct al publicației, pe lângă Google News. Se publică doar articolele care pomenesc o persoană urmărită; repetările cu Google News sunt eliminate. Adresa e de confirmat la prima rulare: dacă dă eroare, se oprește cu enabled:false."
+    },
+    {
+      "key": "rss-newsmaker",
+      "label": "RSS direct · NewsMaker",
+      "outlet": "NewsMaker",
+      "type": "rss",
+      "url": "https://newsmaker.md/ro/feed/",
+      "max_age_days": 3,
+      "_nota": "Flux direct al publicației, pe lângă Google News. Se publică doar articolele care pomenesc o persoană urmărită; repetările cu Google News sunt eliminate. Adresa e de confirmat la prima rulare: dacă dă eroare, se oprește cu enabled:false."
+    },
+    {
+      "key": "rss-ipn",
+      "label": "RSS direct · IPN",
+      "outlet": "IPN",
+      "type": "rss",
+      "url": "https://www.ipn.md/ro/rss",
+      "max_age_days": 3,
+      "_nota": "Flux direct al publicației, pe lângă Google News. Se publică doar articolele care pomenesc o persoană urmărită; repetările cu Google News sunt eliminate. Adresa e de confirmat la prima rulare: dacă dă eroare, se oprește cu enabled:false."
+    },
+    {
+      "key": "rss-tv8",
+      "label": "RSS direct · TV8",
+      "outlet": "TV8",
+      "type": "rss",
+      "url": "https://tv8.md/feed",
+      "max_age_days": 3,
+      "_nota": "Flux direct al publicației, pe lângă Google News. Se publică doar articolele care pomenesc o persoană urmărită; repetările cu Google News sunt eliminate. Adresa e de confirmat la prima rulare: dacă dă eroare, se oprește cu enabled:false."
+    },
+    {
+      "key": "rss-anticoruptie",
+      "label": "RSS direct · Anticorupție.md",
+      "outlet": "Anticorupție.md",
+      "type": "rss",
+      "url": "https://anticoruptie.md/ro/rss",
+      "max_age_days": 3,
+      "_nota": "Flux direct al publicației, pe lângă Google News. Se publică doar articolele care pomenesc o persoană urmărită; repetările cu Google News sunt eliminate. Adresa e de confirmat la prima rulare: dacă dă eroare, se oprește cu enabled:false."
+    },
+    {
       "key": "monitorul",
       "label": "Monitorul Oficial",
       "type": "page",

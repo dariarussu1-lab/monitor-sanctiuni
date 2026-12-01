@@ -1,5 +1,6 @@
 # Monitorizare sancțiuni RM → Telegram
-# - de 4 ori pe zi: liste de sancțiuni, acte UE, presă (07:15, 12:15, 17:15, 22:15 ora Chișinăului, iarna)
+# - de 4 ori pe zi: liste de sancțiuni, acte UE, presă (07:15, 12:15, 17:15, 22:15 ora Chișinăului, iarna și vara)
+#   GitHub programează în ora UTC; pornim la ambele ore posibile și rulăm doar pe cea care e corectă la Chișinău.
 # - pe 1 ale lunii, 08:00: sumar lunar cu evaluare RAV (completează singur știrile lipsă din lună)
 # - manual: sumar-lunar (luna trecută) sau sumar-30-zile (ultimele 30 de zile, inclusiv azi)
 # - manual: publica-sumar = trimite în canal ciorna de sumar verificată (dacă admin_chat_id e completat în config.json)
@@ -10,8 +11,8 @@
 name: monitor-sanctiuni
 on:
   schedule:
-    - cron: "15 5,10,15,20 * * *"
-    - cron: "0 6 1 * *"
+    - cron: "15 4,5,9,10,14,15,19,20 * * *"
+    - cron: "0 5,6 1 * *"
   workflow_dispatch:
     inputs:
       actiune:
@@ -30,18 +31,32 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Găsește folderul scriptului
-        run: echo "APP=$(dirname "$(find . -name monitor.py -not -path '*/.git/*' -not -path '*/tests/*' | head -1)")" >> "$GITHUB_ENV"
+      - name: Ora Chișinăului (iarna/vara)
+        run: |
+          echo "APP=." >> "$GITHUB_ENV"
+          # ora programată (GitHub poate porni cu până la ~1 oră întârziere): ora de acum, minus minutele din cron
+          HM=$(TZ=Europe/Chisinau date -d '-15 min' +%H)
+          HS=$(TZ=Europe/Chisinau date +%H)
+          # rularea programată merge doar la 07, 12, 17, 22 (monitorizare) sau 08 (sumar), ora Chișinăului
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            case "${{ github.event.schedule }}:$HM:$HS" in
+              "15 4,5,9,10,14,15,19,20 * * *:07:"*|"15 4,5,9,10,14,15,19,20 * * *:12:"*|"15 4,5,9,10,14,15,19,20 * * *:17:"*|"15 4,5,9,10,14,15,19,20 * * *:22:"*) echo "RUN=monitorizare" >> "$GITHUB_ENV" ;;
+              "0 5,6 1 * *:"*":08") echo "RUN=sumar" >> "$GITHUB_ENV" ;;
+              *) echo "RUN=nimic" >> "$GITHUB_ENV"; echo "Nu e ora potrivită la Chișinău ($HM), nu rulez." ;;
+            esac
+          else
+            echo "RUN=${{ inputs.actiune }}" >> "$GITHUB_ENV"
+          fi
       - name: Test offline (dacă pică, nu se publică nimic)
-        if: ${{ inputs.actiune != 'test-telegram' }}
+        if: ${{ env.RUN != 'test-telegram' && env.RUN != 'nimic' }}
         run: sh "$APP/tests/run_tests.sh" > /tmp/teste.log 2>&1 || { tail -40 /tmp/teste.log; exit 1; }
       - name: Test Telegram
-        if: ${{ inputs.actiune == 'test-telegram' }}
+        if: ${{ env.RUN == 'test-telegram' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: cd "$APP" && python3 -I monitor.py --test-telegram
       - name: Sumar lunar
-        if: ${{ github.event.schedule == '0 6 1 * *' || inputs.actiune == 'sumar-lunar' }}
+        if: ${{ env.RUN == 'sumar' || env.RUN == 'sumar-lunar' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -49,7 +64,7 @@ jobs:
           pip install --quiet "anthropic>=2.15,<3"
           cd "$APP" && python3 -I monitor.py --monthly
       - name: Sumar pe ultimele 30 de zile
-        if: ${{ inputs.actiune == 'sumar-30-zile' }}
+        if: ${{ env.RUN == 'sumar-30-zile' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -57,22 +72,22 @@ jobs:
           pip install --quiet "anthropic>=2.15,<3"
           cd "$APP" && python3 -I monitor.py --monthly 30z
       - name: Publică ciorna sumarului
-        if: ${{ inputs.actiune == 'publica-sumar' }}
+        if: ${{ env.RUN == 'publica-sumar' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: cd "$APP" && python3 -I monitor.py --publish
       - name: Publică din nou sumarul (versiune corectată)
-        if: ${{ inputs.actiune == 'publica-sumar-din-nou' }}
+        if: ${{ env.RUN == 'publica-sumar-din-nou' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: cd "$APP" && python3 -I monitor.py --publish --force
       - name: Monitorizare
-        if: ${{ github.event.schedule == '15 5,10,15,20 * * *' || inputs.actiune == 'monitorizare' }}
+        if: ${{ env.RUN == 'monitorizare' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: cd "$APP" && python3 -I monitor.py
       - name: Salvează memoria și dosarele de mențiuni
-        if: ${{ inputs.actiune != 'test-telegram' }}
+        if: ${{ env.RUN != 'test-telegram' && env.RUN != 'nimic' }}
         run: |
           git config user.name "monitor-bot"
           git config user.email "monitor-bot@users.noreply.github.com"

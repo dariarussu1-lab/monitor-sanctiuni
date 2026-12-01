@@ -374,6 +374,8 @@ def run_rss(src, matcher, state):
             errors.append(str(e)[:120])
             continue
         for it in items:
+            if not it["outlet"] and src.get("outlet"):
+                it["outlet"] = src["outlet"]  # flux direct al unei publicații: numele ei, pentru „relatează X”
             iid = hashlib.sha1((it["guid"] or it["title"]).encode()).hexdigest()[:16]
             if iid in seen_set or iid in new_ids:
                 continue
