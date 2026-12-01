@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 30
     defaults:
       run:
-        working-directory: monitor_sanctiuni
+         working-directory: monitor_sanctiuni/monitor_sanctiuni
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
