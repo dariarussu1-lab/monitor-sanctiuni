@@ -452,6 +452,12 @@ def build_conexiuni():
     write("conexiuni/date.json", json.dumps(date, ensure_ascii=False, separators=(",", ":")))
     os.makedirs(os.path.join(OUT, "js"), exist_ok=True)
     shutil.copy(os.path.join(SITE, "vendor", "cytoscape.min.js"), os.path.join(OUT, "js", "cytoscape.min.js"))
+    shutil.copytree(os.path.join(CONT, "entitati"), os.path.join(OUT, "entitati"))
+    proprii = os.path.join(SITE, "imagini_entitati")  # imaginile puse de utilizator au prioritate
+    if os.path.isdir(proprii):
+        for f in os.listdir(proprii):
+            if f.lower().endswith((".png", ".jpg", ".jpeg", ".webp")):
+                shutil.copy(os.path.join(proprii, f), os.path.join(OUT, "entitati", f))
     write("conexiuni/index.html", page("Conexiuni", "<style>%s</style>%s<script>%s</script>"
                                        % (cp.SELECTIE_CSS, cp.SELECTIE_BODY, cp.SELECTIE_JS),
                                        "Generează schema conexiunilor dintre persoanele din registru"))

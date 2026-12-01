@@ -60,9 +60,26 @@ def person_patterns(persons):
     return pats
 
 
+# Legătură DIRECTĂ = fișa descrie o relație (asociere, rol, finanțare, sancționare, cetățenie...).
+# Legătură INDIRECTĂ = entitatea e doar menționată în fișă, fără o relație descrisă cu persoana.
+RELATIE = re.compile(
+    r"asocia|colabor|coordon|finanț|sprijin|susțin|membr|fondat|președint|lider|conduc|director|"
+    r"administr|angaj|consilier|apropiat|controla|deține|deținut|proprietar|partener|împreună cu|"
+    r"în numele|la indicația|afilia|candida|\bales\b|funcți|acționar|beneficiar|implica|organiz|"
+    r"desemn|sancțion|inclus|interdicți|cetățen|născut|reședinț|stabilit|fugit|operat|transfer|"
+    r"recrut|lucrat|prezentator|redactor|deputat|angajat|trezorier|contabil|mandat|întâlni|vizit|"
+    r"deplasa|instruit|propus|numit|delegat|reprezent|patron|trust|asociere|legătur|rețea|sancțiun|"
+    r"bașcan|interviu|emisiun|refugi|extrăd|condamn|acuzat", re.I)
+
+
+def is_direct(sents, rx):
+    return any(RELATIE.search(s) for s in sents if rx.search(s))
+
+
 def evidence(sents, rx, limit=2):
     found = []
-    for s in sents:
+    ordered = [s for s in sents if RELATIE.search(s)] + [s for s in sents if not RELATIE.search(s)]
+    for s in ordered:
         if rx.search(s):
             s = s if len(s) <= 320 else s[:317].rsplit(" ", 1)[0] + "…"
             if s not in found:
@@ -85,7 +102,14 @@ def build(catalog, persons_by_id, fise_dir, portrete):
         nodes.append({"id": c["id"], "nume": c["nume"], "tip": "sanctionat", "nr": i,
                       "info": c["rezumat"], "img": ("/portrete/" + c["portret"]) if portrete and c.get("portret") else ""})
     for e in ents:
-        nodes.append({"id": e["id"], "nume": e["nume"], "tip": e["tip"]})
+        img = ""
+        for ext in ("png", "jpg", "jpeg", "webp"):  # imagine proprie pusă de utilizator
+            if os.path.exists(os.path.join(SITE, "imagini_entitati", "%s.%s" % (e["id"], ext))):
+                img = "/entitati/%s.%s" % (e["id"], ext)
+                break
+        if not img and os.path.exists(os.path.join(SITE, "continut", "entitati", e["id"] + ".png")):
+            img = "/entitati/%s.png" % e["id"]
+        nodes.append({"id": e["id"], "nume": e["nume"], "tip": e["tip"], "img": img})
 
     seen_pp = {}
     for c in order:
@@ -97,7 +121,8 @@ def build(catalog, persons_by_id, fise_dir, portrete):
         for e in ents:
             n = len(ent_rx[e["id"]].findall(text))
             if n:
-                links.append({"s": c["id"], "t": e["id"], "n": n, "ev": evidence(sents, ent_rx[e["id"]])})
+                links.append({"s": c["id"], "t": e["id"], "n": n, "d": 1 if is_direct(sents, ent_rx[e["id"]]) else 0,
+                              "ev": evidence(sents, ent_rx[e["id"]])})
         for other in order:
             if other["id"] == c["id"]:
                 continue
@@ -106,12 +131,14 @@ def build(catalog, persons_by_id, fise_dir, portrete):
                 continue
             key = tuple(sorted((c["id"], other["id"])))
             ev = [("Din fișa %s: " % c["nume"]) + s for s in evidence(sents, prx[other["id"]], 1)]
+            direct = 1 if is_direct(sents, prx[other["id"]]) else 0
             if key in seen_pp:
                 l = seen_pp[key]
                 l["n"] += n
+                l["d"] = max(l["d"], direct)
                 l["ev"] = (l["ev"] + ev)[:3]
             else:
-                l = {"s": key[0], "t": key[1], "n": n, "ev": ev}
+                l = {"s": key[0], "t": key[1], "n": n, "d": direct, "ev": ev}
                 seen_pp[key] = l
                 links.append(l)
 
