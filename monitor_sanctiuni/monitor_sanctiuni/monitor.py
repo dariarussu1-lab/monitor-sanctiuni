@@ -36,10 +36,21 @@ import unicodedata
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UA = "sanctions-monitor/1.0 (+research; contact via config)"
 TG_LIMIT = 4000
+TZ = ZoneInfo("Europe/Chisinau")  # ora afișată în mesaje (se poate schimba din config: "timezone")
+DATA = os.environ.get("MONITOR_DATA") or os.path.join(HERE, "data")
+
+
+def local(t=None):
+    """Ora Chișinăului (sau fusul din config) pentru un moment dat; implicit acum."""
+    t = t or dt.datetime.now(dt.timezone.utc)
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=dt.timezone.utc)
+    return t.astimezone(TZ)
 
 # ───────────────────────── normalizare și potrivirea numelor ─────────────────────────
 
@@ -277,7 +288,10 @@ def fmt_list_event(ev, matcher):
                         lines.append(f"• {esc(dk)}: {esc(str(dv))[:500]}")
     if r.get("url"):
         lines.append(f'<a href="{esc(r["url"])}">Sursa oficială</a>')
-    return {"type": "list", "persons": r.get("persons", []), "text": "\n".join(lines)}
+    return {"type": "list", "persons": r.get("persons", []), "text": "\n".join(lines),
+            "item": {"title": f"{src['label']}: {kind.lower()} ({'; '.join(r['names'][:1])})",
+                     "link": r.get("url", ""), "outlet": src["label"], "names": r["names"][:3],
+                     "pub": dt.datetime.now(dt.timezone.utc).isoformat(), "primary": [r["url"]] if r.get("url") else []}}
 
 
 def parse_feed(data):
@@ -315,7 +329,7 @@ def run_rss(src, matcher, state):
     seen_set = set(seen["ids"])
     max_age = dt.timedelta(days=src.get("max_age_days", 7))
     now = dt.datetime.now(dt.timezone.utc)
-    events, new_ids, errors = [], [], []
+    events, new_ids, errors, dups = [], [], [], 0
     for pn, url in feed_urls(src, matcher.persons):
         try:
             items = parse_feed(fetch(url))
@@ -340,13 +354,23 @@ def run_rss(src, matcher, state):
             blob = it["title"] + " " + it["summary"]
             hits = matcher.in_text(blob)
             kw_hit = any(norm(k) in norm(blob) for k in src.get("keywords", []))
+            observe_candidates(state, it, hits, matcher, pub)
             if not hits and not kw_hit and not src.get("publish_all"):
                 continue
-            events.append({"type": "news", "persons": hits, "text": fmt_news(src, it, hits, matcher, pub)})
+            dup = find_duplicate(state, it, pub)
+            if dup is not None:  # aceeași știre deja publicată (din altă sursă): nu se repetă
+                outlet = it["outlet"] or source_outlet(it["title"])
+                if outlet and outlet not in dup.setdefault("also", []) and outlet != dup.get("outlet"):
+                    dup["also"].append(outlet)
+                dups += 1
+                continue
+            remember_news(state, it, hits, pub)
+            events.append({"type": "news", "persons": hits, "src": src["label"],
+                           "item": {**it, "pub": pub.isoformat() if pub else ""}})
     first = not seen["init"]
     seen["ids"] = (seen["ids"] + new_ids)[-src.get("keep_ids", 20000):]
     seen["init"] = True
-    note = f"{len(new_ids)} articole noi văzute, {len(events)} relevante"
+    note = f"{len(new_ids)} articole noi văzute, {len(events)} relevante, {dups} repetate omise"
     if first:
         note += " (instantaneu inițial, nimic publicat)"
     if errors:
@@ -354,14 +378,18 @@ def run_rss(src, matcher, state):
     return events, note
 
 
-def fmt_news(src, it, hits, matcher, pub):
+def fmt_news(ev, matcher):
+    it, hits = ev["item"], ev["persons"]
     who = ", ".join(matcher.name_of(n) for n in hits)
-    lines = [f"📰 <b>{esc(src['label'])}</b>" + (f" · {esc(it['outlet'])}" if it["outlet"] else "")]
+    outlet = it.get("outlet") or source_outlet(it["title"])
+    lines = [f"📰 <b>{esc(ev['src'])}</b>" + (f" · {esc(outlet)}" if outlet else "")]
     if who:
         lines.append(f"Menționează: <b>{esc(who)}</b>")
-    lines.append(f'<a href="{esc(it["link"])}">{esc(it["title"])}</a>')
-    if pub:
-        lines.append(pub.strftime("%d.%m.%Y %H:%M UTC"))
+    lines.append(f'<a href="{esc(it.get("article") or it["link"])}">{esc(clean_title(it["title"]))}</a>')
+    if it.get("primary"):
+        lines.append("Sursa primară: " + ", ".join(f'<a href="{esc(u)}">{esc(domain(u))}</a>' for u in it["primary"][:3]))
+    if it.get("pub"):
+        lines.append(local(dt.datetime.fromisoformat(it["pub"])).strftime("%d.%m.%Y %H:%M"))
     return "\n".join(lines)
 
 
@@ -408,6 +436,429 @@ def run_page(src, matcher, state):
 
 
 RUNNERS = {"sanctions_list": run_sanctions_list, "rss": run_rss, "page": run_page}
+
+
+# ───────────────────────── știri: titluri, dubluri ─────────────────────────
+
+def source_outlet(title):
+    """Google News adaugă „ - Publicația” la finalul titlului."""
+    m = re.search(r"\s[-–—]\s([^-–—]{2,60})$", title or "")
+    return m.group(1).strip() if m else ""
+
+
+def clean_title(title):
+    return re.sub(r"\s[-–—]\s[^-–—]{2,60}$", "", title or "").strip()
+
+
+def domain(u):
+    return urllib.parse.urlparse(u).netloc.replace("www.", "")
+
+
+STOP_TOKENS = set("""a al ale am ar au ca ce cu de din dupa după e el ea este fi fost in în la le lui mai nu o pe pentru prin sa să se si și sub un una care sunt
+va vor despre peste fara fără catre către iar sau ori ii îi isi își a fost the of and to in for on at и в на с по за не что как от до из к о об""".split())
+
+
+def title_tokens(title):
+    return {t for t in norm(clean_title(title)).split() if len(t) > 2 and t not in STOP_TOKENS}
+
+
+def similar(a, b):
+    if not a or not b:
+        return 0.0
+    inter = len(a & b)
+    return max(inter / len(a | b), inter / min(len(a), len(b)) * 0.85)
+
+
+def find_duplicate(state, it, pub, days=14, threshold=0.55):
+    """Aceeași știre preluată de mai multe publicații sau reapărută în zilele următoare."""
+    toks = title_tokens(it["title"])
+    link = it.get("link")
+    limit = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).isoformat()
+    for r in state.get("recent_news", []):
+        if r.get("ts", "") < limit:
+            continue
+        if link and link == r.get("link"):
+            return r
+        if similar(toks, set(r.get("tokens", []))) >= threshold:
+            return r
+    return None
+
+
+def remember_news(state, it, hits, pub):
+    rec = {"tokens": sorted(title_tokens(it["title"])), "link": it.get("link"), "title": clean_title(it["title"]),
+           "outlet": it.get("outlet") or source_outlet(it["title"]), "persons": hits,
+           "ts": (pub or dt.datetime.now(dt.timezone.utc)).isoformat()}
+    lst = state.setdefault("recent_news", [])
+    lst.append(rec)
+    state["recent_news"] = lst[-3000:]
+    return rec
+
+
+# ───────────────────────── sursa primară ─────────────────────────
+
+PRIMARY_DOMAINS = [
+    "eur-lex.europa.eu", "consilium.europa.eu", "europa.eu", "curia.europa.eu", "ofac.treasury.gov", "treasury.gov",
+    "home.treasury.gov", "gov.uk", "canada.ca", "international.gc.ca", "gazette.gc.ca", "admin.ch", "seco.admin.ch",
+    "gov.md", "legis.md", "monitorul.gov.md", "procuratura.md", "pa.md", "csj.md", "instante.justice.md",
+    "constcourt.md", "cec.md", "sis.md", "mai.gov.md", "cna.md", "spcsb.cna.md", "sfs.md", "bnm.md", "justice.gov.md",
+    "parlament.md", "presedinte.md", "stopfals.md", "cusens.md", "rise.md", "zdg.md", "anticoruptie.md",
+]
+
+
+OFFICIAL_DOMAINS = PRIMARY_DOMAINS[:PRIMARY_DOMAINS.index("stopfals.md")]
+
+
+def google_news_url(link, timeout=15):
+    """Transformă linkul de redirecționare Google News în adresa reală a articolului."""
+    m = re.search(r"news\.google\.com/(?:rss/)?articles/([^?/#]+)", link or "")
+    if not m:
+        return link
+    gid = m.group(1)
+    try:  # format vechi: adresa e codificată direct în identificator
+        import base64
+        raw = base64.urlsafe_b64decode(gid + "=" * (-len(gid) % 4))
+        u = re.search(rb"https?://[\x21-\x7e]+", raw)
+        if u and b"news.google" not in u.group(0):
+            return u.group(0).decode("ascii", "ignore")
+    except Exception:  # noqa: BLE001
+        pass
+    try:  # format nou: semnătură din pagină + apel batchexecute
+        page = fetch(f"https://news.google.com/articles/{gid}", timeout=timeout, retries=1).decode("utf-8", "replace")
+        sg = re.search(r'data-n-a-sg="([^"]+)"', page).group(1)
+        ts = re.search(r'data-n-a-ts="([^"]+)"', page).group(1)
+        inner = json.dumps(["garturlreq", [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None,
+                                            None, None, 0, 1], "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0],
+                            gid, int(ts), sg])
+        body = urllib.parse.urlencode({"f.req": json.dumps([[["Fbv4je", inner, None, "generic"]]])}).encode()
+        req = urllib.request.Request("https://news.google.com/_/DotsSplashUi/data/batchexecute", data=body,
+                                     headers={"User-Agent": UA,
+                                              "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            txt = r.read().decode("utf-8", "replace")
+        u = re.search(r'\\"garturlres\\",\\"(https?://[^\\"]+)', txt)
+        if u:
+            return u.group(1).encode().decode("unicode_escape")
+    except Exception:  # noqa: BLE001
+        pass
+    return link
+
+
+def find_primary(article_url, timeout=20):
+    """Caută în textul articolului trimiterile către documente oficiale (sursa primară)."""
+    if not article_url or "news.google.com" in article_url:
+        return []
+    if any(domain(article_url).endswith(d) for d in OFFICIAL_DOMAINS):
+        return [article_url]  # articolul însuși e o sursă oficială
+    try:
+        page = fetch(article_url, timeout=timeout, retries=1)[:3_000_000].decode("utf-8", "replace")
+    except Exception:  # noqa: BLE001
+        return []
+    found = []
+    for u in re.findall(r'href="(https?://[^"#]+)"', page):
+        u = html.unescape(u)
+        d = domain(u)
+        if d == domain(article_url) or any(x in u for x in ("facebook.", "twitter.", "t.me/", "/share", "/tag/")):
+            continue
+        if any(d == pd or d.endswith("." + pd) for pd in PRIMARY_DOMAINS) and u not in found:
+            found.append(u)
+    # documentele oficiale înaintea altor publicații de verificare
+    found.sort(key=lambda u: next((i for i, pd in enumerate(PRIMARY_DOMAINS) if domain(u).endswith(pd)), 99))
+    return found[:3]
+
+
+def enrich_primary(events, limit=25):
+    n = 0
+    for e in events:
+        if e["type"] != "news" or n >= limit:
+            continue
+        it = e["item"]
+        it["article"] = google_news_url(it["link"])
+        it["primary"] = find_primary(it["article"])
+        n += 1
+
+
+# ───────────────────────── dosarul de mențiuni al fiecărei persoane ─────────────────────────
+
+def person_id(matcher, n):
+    p = next((p for p in matcher.persons if p["n"] == n), None)
+    return (p or {}).get("id") or f"{n}"
+
+
+def record_mentions(events, matcher):
+    """Adaugă fiecare noutate în data/mentiuni/<persoana>.json și regenerează fișa .md a persoanei."""
+    os.makedirs(os.path.join(DATA, "mentiuni"), exist_ok=True)
+    touched = set()
+    for e in events:
+        if e["type"] not in ("news", "list") or not e.get("persons"):
+            continue
+        it = e["item"]
+        for n in e["persons"]:
+            pid = person_id(matcher, n)
+            path = os.path.join(DATA, "mentiuni", pid + ".json")
+            lst = load_json(path, [])
+            if any(x.get("link") == it.get("link") and x.get("title") == clean_title(it["title"]) for x in lst):
+                continue
+            lst.append({"data": it.get("pub", "")[:10], "tip": "sanctiune" if e["type"] == "list" else "stire",
+                        "titlu": clean_title(it["title"]), "link": it.get("article") or it.get("link"),
+                        "publicatie": it.get("outlet") or source_outlet(it["title"]),
+                        "sursa_primara": it.get("primary", []), "alte_publicatii": [],
+                        "persoane": [matcher.name_of(x) for x in e["persons"]], "title": it["title"]})
+            lst.sort(key=lambda x: x["data"], reverse=True)
+            save_json(path, lst)
+            touched.add((pid, n))
+    for pid, n in touched:
+        write_mentions_md(pid, matcher.name_of(n), load_json(os.path.join(DATA, "mentiuni", pid + ".json"), []))
+
+
+def write_mentions_md(pid, name, lst):
+    lines = [f"# Mențiuni monitorizate: {name}", "",
+             f"Actualizat automat: {local().strftime('%d.%m.%Y %H:%M')}. Mențiunea într-o sursă nu înseamnă confirmare;"
+             " persoanele fără condamnare definitivă sunt prezumate nevinovate.", "",
+             "| Data | Tip | Titlu | Publicația | Sursa primară |", "|---|---|---|---|---|"]
+    for x in lst:
+        prim = " ".join(f"[{domain(u)}]({u})" for u in x.get("sursa_primara", [])) or "—"
+        t = x["titlu"].replace("|", "/")
+        lines.append(f"| {x['data']} | {x['tip']} | [{t}]({x['link']}) | {x.get('publicatie', '')} | {prim} |")
+    with open(os.path.join(DATA, "mentiuni", pid + ".md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+
+
+# ───────────────────────── extinderea automată a monitorizării ─────────────────────────
+
+NAME_RE = re.compile(r"\b([A-ZȘȚĂÂÎ][a-zșțăâîşţ]{2,}(?:-[A-ZȘȚ][a-zșțăâî]+)?)\s+([A-ZȘȚĂÂÎ][a-zșțăâîşţ]{2,}|[A-ZȘȚĂÂÎ]{3,})\b"
+                     r"|\b([А-ЯЁ][а-яё]{2,})\s+([А-ЯЁ][а-яё]{2,})\b")
+NOT_NAMES = set(norm("""Republica Moldova Moldovei Uniunea Europeana Europene Curtea Apel Suprema Justitie Constitutionala Consiliul
+Partidul Partidului Blocul Victorie Pobeda Ministerul Procuratura Anticoruptie Generala Gagauzia Gagauziei Chisinau Comrat Balti
+Rusia Rusiei Ucraina Ucrainei Romania Romaniei Banca Nationala Centru Statele Unite Marea Britanie Regatul Unit Canada Elvetia
+Primul Accent Evrazia Sansa Renastere Moldova Mare Inima Alternativa Salvare Fortei Forta Comisia Situatii Exceptionale Serviciul
+Fiscal Stat Informatii Securitate Politia Frontiera Agentia Servicii Publice Parlamentul Guvernul Presedintele Premierul
+Fostul Fosta Liderul Lidera Deputatul Deputata Primarul Bascanul Bascana Procurorul Judecatorul Avocatul Ministrul Directorul
+Moscova Kremlin Kremlinul Bruxelles Bucuresti Kiev Kievul Tiraspol Transnistria Stark Industries Telegram Facebook TikTok
+Cine Ce Cum Unde Cand Cand De Dupa Inainte Iata Noi Noua Nou Breaking Video Foto Live Update Ziarul Garda Sens StopFals
+Молдова Молдовы Россия России Украина Евросоюз Европейский Союз Гагаузия Гагаузии Комрат Кишинев Кишинёв Приднестровье Шор
+Победа Евразия Возрождение Сила Альтернатива Партия Блок Суд Апелляционная Палата Конституционный Прокуратура Антикоррупционная
+Министр Бывший Бывшая Депутат Башкан Лидер Президент Премьер Правительство Парламент""").split())
+CONTEXT_WORDS = [norm(w) for w in ("sancț", "sanct", "dosar", "acuz", "condamn", "reținut", "retinut", "percheziț", "finanțare",
+                                   "spălare", "corupere", "corupție", "dezinform", "destabiliz", "Șor", "Evrazia", "Victorie",
+                                   "санкц", "обвин", "осужд", "задерж", "обыск", "финансир", "Шор", "Евразия", "Победа")]
+
+
+def extract_names(text):
+    out = []
+    for m in NAME_RE.finditer(text or ""):
+        a, b = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+        na, nb = norm(a), norm(b)
+        if na in NOT_NAMES or nb in NOT_NAMES:
+            continue
+        out.append(f"{a} {b.title() if b.isupper() else b}")
+    return out
+
+
+def observe_candidates(state, it, hits, matcher, pub):
+    """Reține numele care apar în aceeași știre cu o persoană sancționată, într-un context relevant."""
+    if not hits:
+        return
+    title = clean_title(it["title"])
+    blob = norm(title + " " + it.get("summary", ""))
+    if not any(c in blob for c in CONTEXT_WORDS):
+        return
+    cands = state.setdefault("candidates", {})
+    for name in extract_names(title + ". " + it.get("summary", "")):
+        if matcher.in_name(name) or matcher.in_text(name):
+            continue  # persoană deja urmărită
+        key = norm(name)
+        c = cands.setdefault(key, {"name": name, "articles": [], "outlets": [], "linked": []})
+        link = it.get("link") or title
+        if link not in c["articles"]:
+            c["articles"] = (c["articles"] + [link])[-20:]
+            c.setdefault("dates", []).append((pub or dt.datetime.now(dt.timezone.utc)).isoformat())
+            c.setdefault("titles", []).append(title)
+        outlet = it.get("outlet") or source_outlet(it["title"])
+        if outlet and outlet not in c["outlets"]:
+            c["outlets"].append(outlet)
+        for n in hits:
+            if n not in c["linked"]:
+                c["linked"].append(n)
+
+
+def promote_candidates(state, matcher, cfg):
+    """Regula de includere automată (configurabilă în config.json → auto_monitor):
+    numele apare în cel puțin `min_articles` articole diferite, din cel puțin `min_outlets` publicații,
+    în ultimele `window_days` zile, de fiecare dată alături de o persoană sancționată și de un cuvânt
+    de context (sancțiuni, dosar, acuzat, finanțare, Șor etc.). Maximum `max_per_month` persoane noi pe lună."""
+    rule = {"min_articles": 3, "min_outlets": 2, "window_days": 30, "max_per_month": 5, **cfg.get("auto_monitor", {})}
+    if not rule.get("enabled", True):
+        return []
+    path = os.path.join(DATA, "persoane_auto.json")
+    auto = load_json(path, {"persoane": [], "excluse": []})
+    excluded = {norm(x) for x in auto.get("excluse", [])}
+    month = local().strftime("%Y-%m")
+    added_this_month = sum(1 for p in auto["persoane"] if p.get("since", "").startswith(month))
+    limit = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=rule["window_days"])).isoformat()
+    new = []
+    for key, c in list(state.get("candidates", {}).items()):
+        recent = [d for d in c.get("dates", []) if d >= limit]
+        if key in excluded or any(norm(p["name"]) == key for p in auto["persoane"]):
+            continue
+        if len(recent) >= rule["min_articles"] and len(c["outlets"]) >= rule["min_outlets"]:
+            if added_this_month >= rule["max_per_month"]:
+                break
+            pid = "A" + str(len(auto["persoane"]) + 1).zfill(2)
+            p = {"n": pid, "id": f"{pid}-{re.sub(r'[^a-z0-9]+', '-', norm(c['name'])).strip('-')}", "name": c["name"],
+                 "variants": [c["name"]], "auto": True, "since": local().strftime("%Y-%m-%d"),
+                 "linked_to": [matcher.name_of(n) for n in c["linked"]], "motiv": c.get("titles", [])[-3:],
+                 "context_required": []}
+            auto["persoane"].append(p)
+            new.append(p)
+            added_this_month += 1
+            del state["candidates"][key]
+    # curățăm candidații vechi
+    for key in [k for k, c in state.get("candidates", {}).items() if max(c.get("dates", [""])) < limit]:
+        del state["candidates"][key]
+    if new:
+        save_json(path, auto)
+    return new
+
+
+def fmt_promoted(p):
+    lines = [f"🆕 <b>Monitorizare extinsă automat: {esc(p['name'])}</b>",
+             f"Apare în mai multe articole alături de: {esc(', '.join(p['linked_to']))}.", "Exemple:"]
+    lines += [f"• {esc(t)}" for t in p["motiv"]]
+    lines.append("<i>Persoana nu este sancționată; este doar urmărită în presă. Pentru a o scoate, adaug-o la „excluse” "
+                 "în data/persoane_auto.json.</i>")
+    return "\n".join(lines)
+
+
+# ───────────────────────── sumarul lunar și evaluarea RAV ─────────────────────────
+
+RAV_SYSTEM = """Ești analist OSINT care redactează în limba română un buletin lunar despre persoanele sancționate în legătură cu Republica Moldova.
+Lucrezi exclusiv cu materialele furnizate (mențiuni de presă, modificări în listele de sancțiuni, rezumatele fișelor). Nu adăuga fapte din afara lor.
+Reguli de formulare: descrii ce „a declarat”, „a anunțat”, „a decis” fiecare actor, cu trimitere la sursă ca [n]. Pentru fapte nedovedite printr-o hotărâre definitivă folosești „este acuzat” sau „potrivit [sursei]”. Nu califica persoanele; desemnarea într-o listă de sancțiuni nu este o condamnare.
+Structura răspunsului, text simplu fără Markdown (fără #, *, tabele):
+1. SINTEZA LUNII: 3-5 propoziții cu principalele evoluții.
+2. EVOLUȚII PE PERSOANE: doar persoanele cu activitate în luna analizată, câte 1-3 propoziții, cu trimiteri [n].
+3. EVALUARE RAV:
+   Riscuri: ... (nivel: scăzut / mediu / ridicat, cu motivarea)
+   Amenințări: ... (nivel și motivare)
+   Vulnerabilități: ... (nivel și motivare)
+4. INDICATORI DE URMĂRIT LUNA VIITOARE: 3-5 puncte.
+Dacă materialele sunt puține, spune explicit că evaluarea are încredere scăzută."""
+
+
+def monthly_report(month, matcher, state, cfg, tg):
+    """Sumarul lunar: statistici din dosarele de mențiuni + evaluare RAV cu Claude (dacă există ANTHROPIC_API_KEY)."""
+    y, m = map(int, month.split("-"))
+    items = []
+    for f in sorted(os.listdir(os.path.join(DATA, "mentiuni"))) if os.path.isdir(os.path.join(DATA, "mentiuni")) else []:
+        if f.endswith(".json"):
+            for x in load_json(os.path.join(DATA, "mentiuni", f), []):
+                if x.get("data", "").startswith(month) and x not in items:
+                    items.append(x)
+    seen, uniq = set(), []
+    for x in sorted(items, key=lambda x: x["data"]):
+        k = (x["titlu"], x["link"])
+        if k not in seen:
+            seen.add(k)
+            uniq.append(x)
+    per = {}
+    for x in uniq:
+        for name in x["persoane"]:
+            per.setdefault(name, []).append(x)
+    month_name = ["ianuarie", "februarie", "martie", "aprilie", "mai", "iunie", "iulie", "august", "septembrie",
+                  "octombrie", "noiembrie", "decembrie"][m - 1]
+    auto = load_json(os.path.join(DATA, "persoane_auto.json"), {"persoane": []})["persoane"]
+    new_auto = [p for p in auto if p.get("since", "").startswith(month)]
+    sanctions = [x for x in uniq if x["tip"] == "sanctiune"]
+
+    head = [f"📊 <b>Sumar lunar: {month_name} {y}</b>",
+            f"{len(uniq)} mențiuni unice · {len(per)} persoane cu activitate · {len(sanctions)} modificări în liste de sancțiuni"
+            + (f" · {len(new_auto)} persoane noi monitorizate" if new_auto else "")]
+    top = sorted(per.items(), key=lambda kv: -len(kv[1]))
+    head.append("")
+    head.append("<b>Cele mai menționate persoane</b>")
+    head += [f"• {esc(name)}: {len(v)}" for name, v in top[:12]]
+    if sanctions:
+        head += ["", "<b>Modificări în liste de sancțiuni</b>"] + [f"• {esc(x['data'])} {esc(x['titlu'])}" for x in sanctions]
+    if new_auto:
+        head += ["", "<b>Persoane adăugate automat în monitorizare</b>"] + [f"• {esc(p['name'])} (legat de {esc(', '.join(p['linked_to']))})" for p in new_auto]
+
+    analysis = None
+    if not uniq:
+        analysis = "Nu au fost înregistrate mențiuni noi în această lună; evaluarea RAV nu a fost actualizată."
+    elif os.environ.get("ANTHROPIC_API_KEY"):
+        analysis = rav_analysis(uniq, per, month_name, y, cfg)
+    else:
+        analysis = ("Evaluarea RAV automată nu a rulat: lipsește secretul ANTHROPIC_API_KEY în GitHub "
+                    "(Settings → Secrets and variables → Actions).")
+
+    refs = [f"[{i}] {x['data']} {x['titlu']} ({x.get('publicatie', '')}) {x['link']}" for i, x in enumerate(uniq, 1)]
+    os.makedirs(os.path.join(DATA, "rapoarte"), exist_ok=True)
+    md = [f"# Sumar lunar: {month_name} {y}", "", re.sub(r"<[^>]+>", "", "\n".join(head[1:])), "", "## Analiză și evaluare RAV",
+          "", analysis, "", "## Surse", ""] + [f"- {r}" for r in refs]
+    with open(os.path.join(DATA, "rapoarte", f"{month}.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(md) + "\n")
+
+    footer = "\n\n<i>" + esc(cfg.get("footer", "")) + "</i>" if cfg.get("footer") else ""
+    ok = tg.send("\n".join(head))
+    body = "<b>Analiză și evaluare RAV</b>\n\n" + esc(analysis)
+    for part in split_text(body, TG_LIMIT - len(footer) - 20):
+        ok &= tg.send(part + footer)
+    src_msgs = split_text("<b>Surse</b>\n" + "\n".join(f'[{i}] <a href="{esc(x["link"])}">{esc(x["titlu"][:120])}</a>'
+                                                       for i, x in enumerate(uniq, 1)), TG_LIMIT)
+    for part in src_msgs[:5]:
+        ok &= tg.send(part)
+    return ok
+
+
+def split_text(text, size):
+    parts, cur = [], ""
+    for line in text.split("\n"):
+        if len(cur) + len(line) + 1 > size and cur:
+            parts.append(cur)
+            cur = ""
+        cur += line + "\n"
+    if cur.strip():
+        parts.append(cur)
+    return parts
+
+
+def rav_analysis(uniq, per, month_name, y, cfg):
+    import anthropic  # instalat în workflow doar pentru pasul lunar
+
+    fise = {}
+    for f in os.listdir(os.path.join(DATA, "persons")) if os.path.isdir(os.path.join(DATA, "persons")) else []:
+        d = load_json(os.path.join(DATA, "persons", f), {})
+        if d.get("name") in per:
+            fise[d["name"]] = d.get("summary", "")
+    material = [f"Luna analizată: {month_name} {y}.", "", "REZUMATELE FIȘELOR (registrul OSINT 2026):"]
+    material += [f"- {k}: {v}" for k, v in fise.items()]
+    material += ["", "MENȚIUNI ȘI MODIFICĂRI (numerotate pentru trimiteri):"]
+    material += [f"[{i}] {x['data']} · {x['tip']} · {', '.join(x['persoane'])} · {x['titlu']} · {x.get('publicatie', '')}"
+                 + (f" · sursa primară: {', '.join(x['sursa_primara'])}" if x.get("sursa_primara") else "")
+                 for i, x in enumerate(uniq, 1)]
+    client = anthropic.Anthropic()
+    req = dict(model=cfg.get("rav_model", "claude-opus-5-5"), max_tokens=16000, output_config={"effort": "high"},
+               system=RAV_SYSTEM, messages=[{"role": "user", "content": "\n".join(material)}])
+    try:
+        try:  # cu rezervă automată pe alt model dacă cererea e refuzată
+            resp = client.beta.messages.create(betas=["server-side-fallback-2026-07-01"], fallbacks="default", **req)
+        except (TypeError, anthropic.BadRequestError):
+            resp = client.messages.create(**req)
+    except anthropic.APIStatusError as e:
+        return f"Evaluarea RAV nu a putut fi generată (eroare API {e.status_code})."
+    except anthropic.APIConnectionError:
+        return "Evaluarea RAV nu a putut fi generată (eroare de conexiune)."
+    if resp.stop_reason == "refusal":
+        return "Evaluarea RAV nu a putut fi generată pentru această lună."
+    return "\n".join(b.text for b in resp.content if b.type == "text").strip()
+
+
+def save_json(path, obj):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, path)
 
 
 # ───────────────────────── Telegram ─────────────────────────
@@ -486,10 +937,16 @@ def main():
     ap.add_argument("--only", help="rulează doar sursele cu aceste chei (separate prin virgulă)")
     ap.add_argument("--dry-run", action="store_true", help="nu trimite în Telegram, doar afișează")
     ap.add_argument("--test-telegram", action="store_true", help="trimite un mesaj de test și iese")
+    ap.add_argument("--monthly", nargs="?", const="auto", help="sumarul lunar (implicit luna precedentă) sau AAAA-LL")
     a = ap.parse_args()
 
     cfg = load_json(a.config, {})
+    global TZ
+    TZ = ZoneInfo(cfg.get("timezone", "Europe/Chisinau"))
     persons = load_json(a.persons, [])
+    auto = load_json(os.path.join(DATA, "persoane_auto.json"), {"persoane": []})
+    excluded = {norm(x) for x in auto.get("excluse", [])}
+    persons += [p for p in auto.get("persoane", []) if norm(p["name"]) not in excluded]
     matcher = Matcher(persons)
     state = load_json(a.state, {})
     chat_id = str(os.environ.get("TELEGRAM_CHAT_ID") or cfg.get("telegram_chat_id") or "").strip()
@@ -500,6 +957,13 @@ def main():
 
     if a.test_telegram:
         ok = tg.send("✅ Monitorizare sancțiuni RM: conexiune la canal verificată.")
+        sys.exit(0 if ok else 1)
+
+    if a.monthly:
+        first = local().replace(day=1)
+        month = a.monthly if a.monthly != "auto" else (first - dt.timedelta(days=1)).strftime("%Y-%m")
+        ok = monthly_report(month, matcher, state, cfg, tg)
+        print(f"Sumar lunar {month}: {'trimis' if ok else 'eroare la trimitere'}")
         sys.exit(0 if ok else 1)
 
     only = set(a.only.split(",")) if a.only else None
@@ -515,9 +979,23 @@ def main():
             report.append(f"⚠ {src['label']}: {e}"[:300])
     print("\n".join(report))
 
-    stamp = dt.datetime.now(dt.timezone.utc).strftime("%d.%m.%Y %H:%M UTC")
+    news = [e for e in all_events if e["type"] == "news"]
+    enrich_primary(news, limit=cfg.get("primary_lookups_per_run", 25))
+    for e in news:
+        e["text"] = fmt_news(e, matcher)
+    try:
+        record_mentions(all_events, matcher)
+    except Exception as e:  # noqa: BLE001
+        report.append(f"⚠ Dosarele de mențiuni: {e}"[:300])
+    try:
+        for p in promote_candidates(state, matcher, cfg):
+            all_events.append({"type": "auto", "persons": [], "text": fmt_promoted(p)})
+    except Exception as e:  # noqa: BLE001
+        report.append(f"⚠ Extinderea automată: {e}"[:300])
+
+    stamp = local().strftime("%d.%m.%Y %H:%M")
     footer = "\n\n<i>" + esc(cfg.get("footer", "")) + "</i>" if cfg.get("footer") else ""
-    order = {"list": 0, "page": 1, "news": 2}
+    order = {"list": 0, "page": 1, "auto": 2, "news": 3}
     all_events.sort(key=lambda e: order.get(e["type"], 9))
     sent_ok = True
     if all_events:
