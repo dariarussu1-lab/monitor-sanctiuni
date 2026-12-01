@@ -41,6 +41,7 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__))
 UA = "sanctions-monitor/1.0 (+research; contact via config)"
 TG_LIMIT = 4000
+TG_VISIBLE_LIMIT = 4000  # Telegram numără 4096 caractere vizibile; linkurile HTML nu intră în calcul
 TZ = ZoneInfo("Europe/Chisinau")  # ora afișată în mesaje (se poate schimba din config: "timezone")
 DATA = os.environ.get("MONITOR_DATA") or os.path.join(HERE, "data")
 
@@ -736,7 +737,7 @@ Răspunsul este DOAR un obiect JSON, fără alt text:
  "teme": [{"emoji": "un singur emoji potrivit temei", "titlu": "titlu scurt, max 7 cuvinte", "text": "2-3 propoziții narative cu trimiteri {n}"}],
  "rav": {"riscuri": "1-2 propoziții, cu nivelul (scăzut/mediu/ridicat)", "amenintari": "1-2 propoziții, cu nivelul", "vulnerabilitati": "1-2 propoziții, cu nivelul"},
  "de_urmarit": ["max 3 indicatori scurți pentru luna viitoare"]}
-Folosește doar știrile care privesc perioada analizată și persoanele monitorizate; ignoră reluările unor evenimente mai vechi și știrile în care persoana e doar pomenită în treacăt. Grupează știrile pe teme (o temă = un subiect sau o persoană), maximum 6 teme, cele mai importante primele. Fiecare temă citează 1-3 surse, cele mai relevante. Textul total să fie concis: sub 2500 de caractere.
+Folosește doar știrile care privesc perioada analizată și persoanele monitorizate; ignoră reluările unor evenimente mai vechi și știrile în care persoana e doar pomenită în treacăt. Grupează știrile pe teme (o temă = un subiect sau o persoană), maximum 5 teme, cele mai importante primele, câte 2 propoziții fiecare. Fiecare temă citează 1-3 surse, cele mai relevante. Câmpurile RAV au câte o propoziție. Textul total trebuie să încapă într-un singur mesaj Telegram: sub 2800 de caractere, fără numele publicațiilor (acelea se adaugă automat).
 Dacă nu există știri noi în perioadă, „teme” este o listă goală, „sinteza” spune că monitorizarea nu a identificat evoluții noi, iar evaluarea RAV se face de fond, pe baza fișelor.
 Dacă materialele sunt puține, spune în „sinteza” că evaluarea are încredere scăzută."""
 
@@ -867,7 +868,17 @@ def link_refs(text, uniq):
     return re.sub(r"\s+([,.;:])", r"\1", out).strip()
 
 
-def render_report(label, uniq, per, sanctions, new_auto, rav):
+def visible_len(html_text):
+    """Lungimea pe care o numără Telegram: doar textul vizibil, fără etichete HTML și adrese de link."""
+    return len(html.unescape(re.sub(r"<[^>]+>", "", html_text)))
+
+
+def first_sentences(text, n):
+    parts = re.split(r"(?<=[.!?])\s+(?=[A-ZȘȚĂÂÎА-Я„])", text.strip())
+    return " ".join(parts[:n])
+
+
+def render_report(label, uniq, per, sanctions, new_auto, rav, max_themes=6, max_sent=3, max_watch=3):
     """Construiește mesajul Telegram (HTML) în stilul canalului: blocuri scurte cu emoji și titlu, hyperlinkuri în text."""
     top = sorted(per.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:3]
     lines = [f"🗓 <b>Sumar lunar: {esc(label)}</b>"]
@@ -886,8 +897,9 @@ def render_report(label, uniq, per, sanctions, new_auto, rav):
                         for x in sanctions[:5])
         lines += ["", "🏛 <b>Modificări în listele de sancțiuni</b>", txt + "."]
     if isinstance(rav, dict):
-        for t in rav.get("teme", [])[:6]:
-            lines += ["", f"{esc(t.get('emoji', '📌'))} <b>{esc(t.get('titlu', ''))}</b>", link_refs(esc(t.get("text", "")), uniq)]
+        for t in rav.get("teme", [])[:max_themes]:
+            lines += ["", f"{esc(t.get('emoji', '📌'))} <b>{esc(t.get('titlu', ''))}</b>",
+                      link_refs(esc(first_sentences(t.get("text", ""), max_sent)), uniq)]
     elif uniq:  # fără analiza Claude: cele mai recente știri, câte un rând, cu linkul pe publicație
         lines += ["", "📰 <b>Știri principale</b>"]
         for x in sorted([x for x in uniq if x["tip"] != "sanctiune"], key=lambda x: x["data"], reverse=True)[:8]:
@@ -898,12 +910,13 @@ def render_report(label, uniq, per, sanctions, new_auto, rav):
                   "; ".join(f"{esc(p['name'])} (apare alături de {esc(', '.join(p['linked_to']))})" for p in new_auto) + "."]
     if isinstance(rav, dict) and rav.get("rav"):
         r = rav["rav"]
+        rs = max(max_sent - 1, 1)
         lines += ["", "📊 <b>Evaluare RAV</b>" + ("" if uniq else " <i>(de fond, pe baza fișelor)</i>"),
-                  f"<b>Riscuri:</b> {link_refs(esc(r.get('riscuri', '')), uniq)}",
-                  f"<b>Amenințări:</b> {link_refs(esc(r.get('amenintari', '')), uniq)}",
-                  f"<b>Vulnerabilități:</b> {link_refs(esc(r.get('vulnerabilitati', '')), uniq)}"]
-        if rav.get("de_urmarit"):
-            lines += ["", "🔭 <b>De urmărit</b>"] + [f"• {link_refs(esc(x), uniq)}" for x in rav["de_urmarit"][:3]]
+                  f"<b>Riscuri:</b> {link_refs(esc(first_sentences(r.get('riscuri', ''), rs)), uniq)}",
+                  f"<b>Amenințări:</b> {link_refs(esc(first_sentences(r.get('amenintari', ''), rs)), uniq)}",
+                  f"<b>Vulnerabilități:</b> {link_refs(esc(first_sentences(r.get('vulnerabilitati', ''), rs)), uniq)}"]
+        if rav.get("de_urmarit") and max_watch:
+            lines += ["", "🔭 <b>De urmărit</b>"] + [f"• {link_refs(esc(x), uniq)}" for x in rav["de_urmarit"][:max_watch]]
     elif isinstance(rav, str) and rav:
         lines += ["", f"<i>{esc(rav)}</i>"]
     return "\n".join(lines)
@@ -933,8 +946,12 @@ def monthly_report(period_arg, matcher, state, cfg, tg, backfill=True):
         rav = "Evaluarea RAV nu a rulat: lipsește secretul ANTHROPIC_API_KEY în GitHub."
     else:
         rav = None
-    text = render_report(label, uniq, per, sanctions, new_auto, rav)
     footer = "\n\n<i>" + esc(cfg.get("footer", "")) + "</i>" if cfg.get("footer") else ""
+    # un singur mesaj: dacă textul depășește limita Telegram, se scurtează treptat (mai puține teme, fraze mai puține)
+    for themes, sent, watch in ((6, 3, 3), (5, 2, 3), (5, 2, 2), (4, 2, 2), (4, 1, 2), (3, 1, 0), (2, 1, 0)):
+        text = render_report(label, uniq, per, sanctions, new_auto, rav, themes, sent, watch)
+        if visible_len(text + footer) <= TG_VISIBLE_LIMIT:
+            break
 
     os.makedirs(os.path.join(DATA, "rapoarte"), exist_ok=True)
     plain = re.sub(r'<a href="([^"]+)">([^<]+)</a>', r"[\2](\1)", text)
@@ -951,7 +968,7 @@ def monthly_report(period_arg, matcher, state, cfg, tg, backfill=True):
     links = [uniq[i - 1]["link"] for i in order if 1 <= i <= len(uniq)]
     links += [x["link"] for x in sorted(uniq, key=lambda x: x["data"], reverse=True) if x["tip"] != "sanctiune"]
     img = image_page(links)
-    parts = split_blocks(text, TG_LIMIT - len(footer) - 20)
+    parts = [text] if visible_len(text + footer) <= TG_VISIBLE_LIMIT else split_blocks(text, TG_LIMIT - len(footer) - 20)
     ok = True
     for i, part in enumerate(parts):
         ok &= tg.send(part.rstrip() + (footer if i == len(parts) - 1 else ""), image_url=img if i == 0 else None)
