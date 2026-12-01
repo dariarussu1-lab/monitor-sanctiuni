@@ -1,42 +1,57 @@
+# Monitorizare sancțiuni RM → Telegram
+# - de 4 ori pe zi: liste de sancțiuni, acte UE, presă (07:15, 12:15, 17:15, 22:15 ora Chișinăului, iarna)
+# - pe 1 ale lunii, 08:00: sumar lunar cu evaluare RAV
+# Secrete (Settings → Secrets and variables → Actions):
+#   TELEGRAM_BOT_TOKEN  (obligatoriu)
+#   ANTHROPIC_API_KEY   (pentru analiza RAV din sumarul lunar)
 name: monitor-sanctiuni
 on:
   schedule:
     - cron: "15 5,10,15,20 * * *"
+    - cron: "0 6 1 * *"
   workflow_dispatch:
     inputs:
-      test:
-        description: "Trimite doar un mesaj de test în canal"
-        type: boolean
-        default: false
+      actiune:
+        description: "Ce rulează"
+        type: choice
+        options: [monitorizare, test-telegram, sumar-lunar]
+        default: monitorizare
 permissions:
   contents: write
 concurrency: monitor
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    defaults:
-      run:
-        working-directory: monitor_sanctiuni/monitor_sanctiuni
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - name: Găsește folderul scriptului
+        run: echo "APP=$(dirname "$(find . -name monitor.py -not -path '*/.git/*' -not -path '*/tests/*' | head -1)")" >> "$GITHUB_ENV"
       - name: Test Telegram
-        if: ${{ inputs.test }}
+        if: ${{ inputs.actiune == 'test-telegram' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        run: python3 -I monitor.py --test-telegram
+        run: cd "$APP" && python3 -I monitor.py --test-telegram
+      - name: Sumar lunar
+        if: ${{ github.event.schedule == '0 6 1 * *' || inputs.actiune == 'sumar-lunar' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          pip install --quiet anthropic
+          cd "$APP" && python3 -I monitor.py --monthly
       - name: Monitorizare
-        if: ${{ !inputs.test }}
+        if: ${{ github.event.schedule == '15 5,10,15,20 * * *' || inputs.actiune == 'monitorizare' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        run: python3 -I monitor.py
-      - name: Salvează memoria scriptului
-        if: ${{ !inputs.test }}
+        run: cd "$APP" && python3 -I monitor.py
+      - name: Salvează memoria și dosarele de mențiuni
+        if: ${{ inputs.actiune != 'test-telegram' }}
         run: |
           git config user.name "monitor-bot"
           git config user.email "monitor-bot@users.noreply.github.com"
-          git add state/state.json
-          git diff --cached --quiet || git commit -m "stare monitorizare $(date -u +%F_%H%M)"
+          git add -A "$APP/state" "$APP/data"
+          git diff --cached --quiet || git commit -m "monitorizare $(date -u +%F_%H%M)"
           git push
