@@ -115,6 +115,48 @@ def mentions(pid):
 
 
 MENT = {c["id"]: mentions(c["id"]) for c in CATALOG}
+
+
+def subiecte(ms):
+    """Pentru fila Presă: același subiect (aceeași zi sau ±2 zile, alte publicații, română și rusă) o singură dată.
+    Folosește aceleași reguli ca postările din Telegram (monitor.py). Varianta în română rămâne titlul principal,
+    celelalte articole apar la „Scriu și”."""
+    try:
+        sys.path.insert(0, ROOT)
+        import monitor as mon
+        if not mon.PERSON_TOKENS:
+            mon.set_name_tokens(load(os.path.join(ROOT, "persons.json"), []) or [])
+    except Exception:  # noqa: BLE001 — fără monitor.py, lista rămâne neconsolidată
+        return [dict(x, _alte=[]) for x in ms]
+    grupe = []
+    for x in sorted(ms, key=lambda x: (x.get("data", ""), mon.is_cyrillic(x.get("titlu", ""))), reverse=False):
+        ev = mon.event_tokens(x.get("titlu", ""))
+        tk = mon.title_tokens(x.get("titlu", ""))
+        gasit = None
+        for g in grupe:
+            try:
+                zile = abs((dt.date.fromisoformat(g["data"][:10]) - dt.date.fromisoformat(x.get("data", "")[:10])).days)
+            except ValueError:
+                continue
+            if zile <= 2 and (mon.similar(tk, g["_t"]) >= 0.55 or mon.same_event(
+                    ev, g["_e"], x.get("persoane", []), g.get("persoane", []), zile * 24)):
+                gasit = g
+                break
+        if gasit:
+            gasit["_alte"].append(x)
+        else:
+            grupe.append(dict(x, _alte=[], _t=tk, _e=ev))
+    for g in grupe:
+        # titlul principal în română, dacă există o variantă românească
+        if mon.is_cyrillic(g.get("titlu", "")):
+            ro = next((y for y in g["_alte"] if not mon.is_cyrillic(y.get("titlu", ""))), None)
+            if ro:
+                g["_alte"].remove(ro)
+                g["_alte"].append({k: v for k, v in g.items() if not k.startswith("_")})
+                g.update({k: v for k, v in ro.items()})
+        g.pop("_t", None)
+        g.pop("_e", None)
+    return sorted(grupe, key=lambda x: x.get("data", ""), reverse=True)
 AZI = now_chisinau()
 LIMITA30 = (AZI.date() - dt.timedelta(days=30)).isoformat()
 
@@ -292,6 +334,11 @@ def news_item(x, show_person=None):
     who = ""
     if show_person:
         who = " · " + ", ".join('<a href="/persoane/%s/">%s</a>' % (pid, E(n)) for pid, n in show_person)
+    alte = x.get("_alte") or []
+    if alte:
+        extra += " · scriu și " + ", ".join('<a href="%s" rel="noopener" target="_blank">%s</a>'
+                                           % (E(y.get("link", "")), E(y.get("publicatie") or domain(y.get("link", ""))))
+                                           for y in alte[:6])
     return ('<li><a href="%s" rel="noopener" target="_blank">%s</a><div class="meta">%s · %s%s%s</div></li>'
             % (E(x.get("link", "")), E(x.get("titlu", "")), fmt_date(x.get("data", "")),
                E(x.get("publicatie", "")), extra, who))
@@ -400,7 +447,8 @@ def build_person(i, c):
             rows.append('<li><b>%s</b>%s: %s</li>' % (E(e["nume"]), "" if l.get("d") else ' <span class="muted">(legătură indirectă)</span>', registre(*ent_cautare(e))))
     fp = os.path.join(CONT, "fise", pid + ".html")
     doc = open(fp, encoding="utf-8").read() if os.path.exists(fp) else ""
-    body = profil.build(i, len(CATALOG), c, p, ms, count30(pid), CX, doc, avatar(c, True), news_item, rows, DISCLAIMER, AZI)
+    body = profil.build(i, len(CATALOG), c, p, ms, count30(pid), CX, doc, avatar(c, True), news_item, rows, DISCLAIMER, AZI,
+                        subiecte=subiecte(ms))
     write("persoane/%s/index.html" % pid, page(c["nume"], body, c["rezumat"]))
 
 

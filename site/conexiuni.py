@@ -16,6 +16,8 @@ def fisa_text(path):
     with open(path, encoding="utf-8") as fh:
         doc = fh.read()
     doc = re.sub(r"<(style|script|nav|button)\b.*?</\1>", " ", doc, flags=re.S | re.I)
+    # titlul unui eveniment („21.04.2026 — Actualizarea sancțiunilor”) despărțit de textul lui prin două puncte
+    doc = re.sub(r"</strong>(\s*<p\b)", r":</strong>\1", doc, flags=re.I)
     # celulele unui rând de tabel rămân pe aceeași linie („Telesistem TV SRL | Activitate de administrare”)
     doc = re.sub(r"</t[dh]>\s*(?=<t[dh]\b)", " | ", doc, flags=re.I)
     doc = re.sub(r"<(br|/p|/li|/tr|/h[1-6]|/div|/td|/th|/figcaption|/dd|/dt)\b[^>]*>", "\n", doc, flags=re.I)
@@ -269,6 +271,9 @@ def build(catalog, persons_by_id, fise_dir, portrete):
 DATA = re.compile(r"\b(\d{1,2})\.(\d{1,2})\.((?:19|20)\d{2})\b|(?<![/\d.])\b((?:19[89]|20[0-2])\d)\b(?![/\d])")
 
 
+SOURCE_LIST = re.compile(r"\b(?:Regulamentul|Decizia|Comunicatul|Hotărârea|Ordinul|Raportul|Rezoluția)\b")
+
+
 def events(pid, sents, ent_rx, pers_rx, limit=60):
     """Hiper-muchii temporale: o frază datată din fișă care leagă persoana de una sau mai multe entități.
 
@@ -276,6 +281,8 @@ def events(pid, sents, ent_rx, pers_rx, limit=60):
     """
     out, seen = [], set()
     for s in sents:
+        if len(SOURCE_LIST.findall(s)) >= 3:  # o listă de surse („Regulamentul… Decizia… Comunicatul…”), nu un eveniment
+            continue
         m = DATA.search(s)
         if not m:
             continue
