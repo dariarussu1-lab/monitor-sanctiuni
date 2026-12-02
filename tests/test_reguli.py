@@ -176,5 +176,17 @@ check("iconițe: Marea Britanie, carte, alegeri, implicit",
       [m.news_icon(titluri[3]), m.news_icon(titluri[0]), m.news_icon(titluri[4]), m.news_icon("Ilan Șor - Nokta")],
       ["🇬🇧", "📖", "🗳", "👤"])
 
+# 13. un flux RSS căzut 3 rulări la rând devine alertă; își revine → „funcționează din nou”
+src = {"key": "gnews-ro", "label": "Știri (RO)"}
+st = {"rss:gnews-ro": {"feed_errors": {"https://news.google.com/rss/search?q=%22Ilan+Sor%22&hl=ro": 3}}}
+r1 = m.feed_health(src, st)
+check("flux căzut de 3 rulări → alertă", (r1.startswith("⚠"), '"Ilan Sor"' in r1), (True, True))
+st2 = {"source_errors": {}}
+m.error_alerts(st2, [r1])
+st["rss:gnews-ro"]["feed_errors"] = {}
+check("fluxul își revine → mesaj de revenire", "din nou" in m.error_alerts(st2, [m.feed_health(src, st)]), True)
+check("flux căzut o singură dată → fără alertă",
+      m.feed_health(src, {"rss:gnews-ro": {"feed_errors": {"https://x.md/rss": 1}}}).startswith("✓"), True)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

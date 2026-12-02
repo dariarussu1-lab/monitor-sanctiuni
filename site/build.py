@@ -219,7 +219,7 @@ def build_index():
         hay = norm(" ".join([c["nume"], c["categorie"], c["rezumat"]] + p.get("variants", [])))
         chips = '<span class="chip">%s</span>' % E(c["categorie"])
         if n30:
-            chips += '<span class="chip%s">%d știri / 30 zile</span>' % (" hot" if n30 >= 10 else "", n30)
+            chips += '<span class="chip%s" title="articole din presă care o menționează; același subiect poate apărea în mai multe articole">%d articole / 30 zile</span>' % (" hot" if n30 >= 10 else "", n30)
         cards.append(
             '<a class="card" href="/persoane/%s/" data-n="%d" data-hot="%d" data-id="%s" data-cat="%s" data-text="%s">%s'
             '<div><h3>%02d. %s</h3><p>%s</p>%s%s</div></a>'
@@ -231,7 +231,7 @@ def build_index():
     rapoarte = reports()
     body = ['<h1>Persoane sancționate · Republica Moldova 2026</h1>'
             '<p class="muted">Registrul OSINT 2026 (%d fișe), completat automat cu mențiunile găsite de monitorizare.</p>' % len(CATALOG),
-            '<div class="stats"><div class="stat"><b>%d</b>persoane</div><div class="stat"><b>%d</b>știri în ultimele 30 de zile</div>'
+            '<div class="stats"><div class="stat"><b>%d</b>persoane</div><div class="stat"><b>%d</b>articole în presă în ultimele 30 de zile</div>'
             '<div class="stat"><b>%d</b>persoane menționate în 30 de zile</div></div>'
             % (len(CATALOG), total30, sum(1 for c in CATALOG if count30(c["id"]))),
             '<div class="tools"><input type="search" id="q" placeholder="Caută un nume, o firmă, un act… (și în textul fișelor)">'

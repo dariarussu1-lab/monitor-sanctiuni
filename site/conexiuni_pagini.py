@@ -334,6 +334,10 @@ function run(D){
   return pos}
  // ——— modele avansate ———
  var MEDIA=['primul','accent','telesistem','media-contact','kp','tv6','canal5','orizont','ntv','klassika','sputnik','rossiya-segodnya','gmg','exclusiv','sosedi'];
+ // modele care pun etichete automate: nota ajunge și pe imaginea descărcată, ca să nu circule fără ea
+ var AUTO_NOTE={disarm:'⚠ Încadrare automată pe fazele DISARM, după tipul entității. Orientativă, NU este o constatare.',
+  zt:'⚠ Scorurile de încredere sunt calculate automat după tipul dovezii din fișe. NU sunt o evaluare a persoanelor.',
+  fin:'⚠ Rolurile financiare sunt deduse automat din fișe. Orientative, NU sunt o constatare.'};
  var INFO={
   temporal:['Hiper-graf temporal','Fiecare romb e un eveniment datat din fișe (o frază cu dată) care leagă mai multe entități deodată: o hiper-muchie. Axa orizontală e timpul. Trage cursorul ca să vezi rețeaua până într-un anumit an.'],
   rag:['Comunități cu rezumate (GraphRAG)','Nodurile sunt grupate automat în comunități după legăturile dintre ele. Pentru fiecare comunitate, rezumatul folosește rolurile și frazele din fișe (regăsire din graf). Nu se folosește un model AI generativ: textul vine doar din fișe.'],
@@ -558,6 +562,7 @@ function run(D){
      if(l[0]==='arrow'){g.fillStyle=l[1];g.beginPath();g.moveTo(x0+60,cy_-14);g.lineTo(x0+86,cy_);g.lineTo(x0+60,cy_+14);g.fill()}}
     else if(l[0]==='pill'){g.fillStyle='#0B1220';g.strokeStyle='#475569';g.lineWidth=2.5;g.beginPath();g.roundRect(x0,cy_-22,84,42,10);g.fill();g.stroke();g.fillStyle='#E2E8F0';g.font='700 26px '+FONT;g.textAlign='center';g.fillText(l[1],x0+42,cy_+9);g.textAlign='left';g.font='500 32px '+FONT}
     g.fillStyle='#CBD5E1';g.fillText(l[2],tx,y);y+=lh});
+   var note=AUTO_NOTE[document.getElementById('layout').value];if(note){g.fillStyle=ORANGE;g.font='700 34px '+FONT;g.fillText(note,pad,H-112)}
    g.fillStyle='#64748B';g.font='500 27px '+FONT;
    g.fillText('O conexiune înseamnă că fișa menționează entitatea; nu este, prin ea însăși, dovadă de vinovăție. Se aplică prezumția de nevinovăție.',pad,H-56);
    cv.toBlob(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='conexiuni_'+sel.value+'_4K.png';document.body.appendChild(a);a.click();
