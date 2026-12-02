@@ -212,12 +212,14 @@ def build(catalog, persons_by_id, fise_dir, portrete):
         nodes.append({"id": e["id"], "nume": e["nume"], "tip": e["tip"], "img": img})
 
     seen_pp = {}
+    evenimente = []
     for c in order:
         path = os.path.join(fise_dir, c["id"] + ".html")
         if not os.path.exists(path):
             continue
         sents = sentences(fisa_text(path))
         text = "\n".join(sents)
+        evenimente.extend(events(c["id"], sents, ent_rx, {o["id"]: prx[o["id"]] for o in order if o["id"] != c["id"]}))
         for e in ents:
             n = len(ent_rx[e["id"]].findall(text))
             if n:
@@ -256,7 +258,44 @@ def build(catalog, persons_by_id, fise_dir, portrete):
     nodes = [n for n in nodes if n["tip"] == "sanctionat" or n["id"] in used]
     ierarhie = [{"s": r["sus"], "t": r["jos"], "r": r["rol"], "sursa": re.sub(r"^utilizator: ", "", r.get("sursa", ""))}
                 for r in rel if r["sus"] in used and r["jos"] in used]
-    return {"tipuri": cfg["tipuri"], "noduri": nodes, "legaturi": links, "ierarhie": ierarhie}
+    for n in nodes:
+        if n["tip"] == "sanctionat":
+            n["var"] = [v for v in (persons_by_id.get(n["id"], {}).get("variants") or []) if v != n["nume"]][:6]
+    used_ids = {n["id"] for n in nodes}
+    evenimente = [e for e in evenimente if all(m in used_ids for m in e["m"])]
+    return {"tipuri": cfg["tipuri"], "noduri": nodes, "legaturi": links, "ierarhie": ierarhie, "evenimente": evenimente}
+
+
+DATA = re.compile(r"\b(\d{1,2})\.(\d{1,2})\.((?:19|20)\d{2})\b|(?<![/\d.])\b((?:19[89]|20[0-2])\d)\b(?![/\d])")
+
+
+def events(pid, sents, ent_rx, pers_rx, limit=60):
+    """Hiper-muchii temporale: o frază datată din fișă care leagă persoana de una sau mai multe entități.
+
+    Fiecare eveniment = {p: persoana, d: data (AAAA-LL-ZZ sau AAAA), m: entitățile/persoanele din frază, t: fraza}.
+    """
+    out, seen = [], set()
+    for s in sents:
+        m = DATA.search(s)
+        if not m:
+            continue
+        if m.group(3):
+            d = "%s-%02d-%02d" % (m.group(3), int(m.group(2)), int(m.group(1)))
+        else:
+            d = m.group(4)
+        if int(d[:4]) > 2026:
+            continue
+        mem = sorted([k for k, rx in ent_rx.items() if rx.search(s)] + [k for k, rx in pers_rx.items() if rx.search(s)])
+        if not mem:
+            continue
+        key = (d, tuple(mem))
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append({"p": pid, "d": d, "m": mem, "t": s if len(s) <= 260 else s[:257].rsplit(" ", 1)[0] + "…"})
+        if len(out) >= limit:
+            break
+    return out
 
 
 def apply_hierarchy(links, rel, names):

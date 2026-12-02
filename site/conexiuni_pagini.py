@@ -140,21 +140,23 @@ body{background:radial-gradient(ellipse 58% 62% at 50% 54%,#1E293B 0%,#152039 42
 #panel blockquote{margin:8px 0;padding:7px 11px;border-left:3px solid var(--orange);background:rgba(30,41,59,.85);border-radius:8px;color:#E2E8F0}
 #panel a{color:#93C5FD}
 #head .hint{color:#64748B;font-size:12px}
+#info{position:absolute;left:20px;top:128px;padding:10px 14px;width:330px;font-size:12.5px;color:#CBD5E1;max-height:calc(100% - 230px);overflow:auto}#info b{color:#fff;font-size:13.5px}#info p{margin:6px 0}#info input{width:100%;accent-color:#F97316}
 #la{position:absolute;left:20px;top:128px;padding:10px 12px;width:330px;font-size:12px}
 #la input{width:100%;font:inherit;font-size:13px;border-radius:10px;border:1px solid var(--bd);background:#0B1220;color:var(--ink);padding:7px 10px}
 #chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}#chips button{font:inherit;font-size:11.5px;border-radius:99px;border:1.5px solid;background:#1E293B;color:#E2E8F0;padding:3px 10px;cursor:pointer}
 #chips button.off{opacity:.35;text-decoration:line-through}#la p{margin:4px 0 0;color:var(--muted)}
 #panel{top:16px;max-height:calc(100% - 440px)}
 @media (max-width:1100px){#tb{bottom:12px;right:12px;left:12px;max-width:none;justify-content:center}#legend{bottom:auto;top:16px}#head .hint{display:none}#panel{top:auto;bottom:76px;max-height:55%}}
-@media (max-width:640px){#head h1{font-size:16px}#head p{font-size:11.5px}#legend{width:auto;left:12px;right:12px;bottom:auto;top:84px;padding:9px 14px}#tb select{max-width:150px}#tb .opt{display:none}#la{top:auto;bottom:130px;left:12px;right:12px;width:auto}}
+@media (max-width:640px){#head h1{font-size:16px}#head p{font-size:11.5px}#legend{width:auto;left:12px;right:12px;bottom:auto;top:84px;padding:9px 14px}#tb select{max-width:150px}#tb .opt{display:none}#la,#info{top:auto;bottom:130px;left:12px;right:12px;width:auto;max-height:30%}}
 </style></head><body>
 <div id="cy" role="img" aria-label="Schema conexiunilor"></div>
 <div id="head"><a href="/conexiuni/">← Înapoi la selecție</a><h1>Schema conexiunilor — %(titlu)s</h1><p id="sub"></p><p class="hint" id="hint">Trage nodurile · rotița = zoom · clic pe un nod sau pe o linie pentru detalii</p></div>
 <div id="tb" class="glass"><label>Nod central <select id="center"></select></label>
-<label>Dispunere <select id="layout"><option value="radial">Păpădie (recomandat)</option><option value="cti">Graf CTI (grupuri pe categorii)</option><option value="ego">Rețea ego concentrică</option><option value="bundle">Fascicule de muchii</option><option value="la">Analiză de legături (interactiv)</option><option value="tree">Arbore ierarhic</option><option value="cose">Rețea liberă</option></select></label>
+<label>Dispunere <select id="layout"><option value="radial">Păpădie (recomandat)</option><option value="cti">Graf CTI (grupuri pe categorii)</option><option value="ego">Rețea ego concentrică</option><option value="bundle">Fascicule de muchii</option><option value="la">Analiză de legături (interactiv)</option><option value="tree">Arbore ierarhic</option><option value="temporal">Hiper-graf temporal (Temporal Hypergraph)</option><option value="rag">Comunități cu rezumate (GraphRAG)</option><option value="disarm">Cadrul DISARM (faze și tactici)</option><option value="fin">Flux financiar (Cross-Chain &amp; DeFi)</option><option value="zt">Încredere pe legături (Zero-Trust Entity Resolution)</option><option value="cose">Rețea liberă</option></select></label>
 <label><input type="checkbox" id="roles" checked> Roluri pe linii</label>
 <button id="fit" class="opt">Încadrează</button><button id="png" class="main">Descarcă imagine 4K</button></div>
 <div id="la" class="glass" hidden><input id="q" type="search" placeholder="Caută în schemă…" aria-label="Caută în schemă"><div id="chips"></div><p>Dublu-clic pe un nod = adaugă vecinii lui din registru</p></div>
+<div id="info" class="glass" hidden><b id="info-t"></b><p id="info-p"></p><div id="info-x"></div></div>
 <details id="legend" class="glass" open><summary>Legendă</summary><div id="legbody"></div></details>
 <div id="panel" class="glass"></div>
 <script src="/js/cytoscape.min.js"></script>
@@ -220,6 +222,16 @@ function run(D){
    {selector:'edge.bund',style:{'curve-style':'unbundled-bezier','control-point-distances':'data(cpd)','control-point-weights':[.5],'line-opacity':.55}},
    {selector:'edge.bund[pp=1]',style:{'line-opacity':.9}},
    {selector:'node.hid',style:{display:'none'}},
+   {selector:'edge.off',style:{display:'none'}},
+   {selector:'node.hub',style:{shape:'diamond',width:22,height:22,'background-color':'#FBBF24','border-width':2,'border-color':'#0F172A',label:'data(label)','font-size':10,'font-weight':700,color:'#FDE68A','text-valign':'top','text-margin-y':-4,'underlay-color':'#FBBF24','underlay-opacity':.25,'underlay-padding':4,'text-max-width':90}},
+   {selector:'node.hub.late',style:{display:'none'}},
+   {selector:'edge.hy',style:{width:1.4,'line-color':'#FBBF24','line-opacity':.45,'target-arrow-shape':'none','curve-style':'bezier',label:''}},
+   {selector:'node.alias',style:{width:30,height:30,'background-color':'#0B1220','border-width':2,'border-style':'dashed','border-color':'#94A3B8',label:'data(label)','font-size':11,'font-weight':600,color:'#CBD5E1'}},
+   {selector:'edge.ae',style:{'line-style':'dotted',width:1.6,'line-color':'#94A3B8','target-arrow-shape':'none',label:'data(r)','font-size':10}},
+   {selector:'edge.dim',style:{'line-opacity':.12,'target-arrow-color':'#334155','source-arrow-color':'#334155',label:'','source-label':'','target-label':'','underlay-opacity':0}},
+   {selector:'edge.fin',style:{'line-color':'#22C55E','target-arrow-color':'#22C55E','source-arrow-color':'#22C55E','line-opacity':1,width:3.5,'underlay-color':'#22C55E','underlay-opacity':.25,'underlay-padding':5,'text-border-color':'#16A34A'}},
+   {selector:'edge.zt',style:{'line-style':'solid',width:'mapData(p,0.4,0.95,1.2,5)','line-color':'mapData(p,0.4,0.95,#F43F5E,#22C55E)','target-arrow-color':'mapData(p,0.4,0.95,#F43F5E,#22C55E)','source-arrow-color':'mapData(p,0.4,0.95,#F43F5E,#22C55E)','line-opacity':'mapData(p,0.4,0.95,0.45,1)','target-label':'data(zl)','source-label':'data(zl)','underlay-opacity':0,'text-border-color':'#475569'}},
+   {selector:'node.dimn',style:{opacity:.35}},
    {selector:'node.hit',style:{'underlay-color':'#FBBF24','underlay-opacity':.55,'underlay-padding':14}},
    {selector:'node.exp',style:{'border-style':'double','border-width':6}},
    {selector:'edge.nolab',style:{label:'','source-label':'','target-label':''}},
@@ -227,7 +239,7 @@ function run(D){
    {selector:'node:selected',style:{'border-color':'#FBBF24','border-width':6}},
    {selector:'edge:selected',style:{'line-color':'#FBBF24','target-arrow-color':'#FBBF24','source-arrow-color':'#FBBF24','line-opacity':1}}]});
  var badge=cy.add({group:'nodes',data:{id:'__badge',label:'NOD CENTRAL',img:'',col:ORANGE,size:26},classes:'badge',grabbable:false,selectable:false});
- var real=function(){return cy.nodes().not('.badge,.aux')};
+ var real=function(){return cy.nodes().not('.badge,.aux,.hub,.alias')};
  var sel=document.getElementById('center');
  var ordered=real().sort(function(a,b){return (b.data('tip')==='sanctionat')-(a.data('tip')==='sanctionat')||b.data('deg')-a.data('deg')});
  ordered.forEach(function(n){var o=document.createElement('option');o.value=n.id();o.textContent=n.data('label');sel.appendChild(o)});
@@ -287,8 +299,8 @@ function run(D){
   cy.edges('[ee=0]').forEach(function(e){var ds=dist[e.source().id()],dt=dist[e.target().id()];ds=ds==null?99:ds;dt=dt==null?99:dt;
    var out=ds<=dt?e.target():e.source();e.removeClass('fwd rev').addClass(ds<=dt?'fwd':'rev');e.data('off',out.data('size')/2+30)});
   var kind=document.getElementById('layout').value;
-  cy.remove('.aux');real().removeClass('lb');cy.edges().removeClass('bund taxi');
-  document.getElementById('la').hidden=kind!=='la';
+  cy.remove('.aux,.hub,.alias');real().removeClass('lb dimn');cy.edges().removeClass('bund taxi off dim fin zt');
+  document.getElementById('la').hidden=kind!=='la';info(kind);
   if(kind!=='la'){real().removeClass('hid hit');cy.elements().removeClass('faded')}
   if(kind!=='radial')cy.edges('.seed,.branch').removeClass('seed branch');
   var pos=null;
@@ -297,9 +309,14 @@ function run(D){
   else if(kind==='ego')pos=ego(c);
   else if(kind==='bundle')pos=bundle(c);
   else if(kind==='tree')pos=tree(c);
+  else if(kind==='temporal')pos=temporal(c);
+  else if(kind==='rag')pos=rag(c);
+  else if(kind==='disarm')pos=tree(c,disarmGroups(c));
+  else if(kind==='fin')pos=fin(c);
+  else if(kind==='zt')pos=zt(c,dist);
   if(pos){
-   if(kind!=='cti'&&kind!=='tree')real().forEach(function(n){if(n.same(c))return;var p=pos[n.id()],a=Math.atan2(p.y,p.x),cs=Math.cos(a);n.addClass(cs>.42?'lr':cs<-.42?'ll':Math.sin(a)<0?'lt':'lb')});
-   var L=real().layout({name:'preset',positions:function(n){return pos[n.id()]},animate:true,animationDuration:450,fit:false});
+   if(['radial','ego','bundle','zt'].indexOf(kind)>=0)real().forEach(function(n){if(n.same(c))return;var p=pos[n.id()],a=Math.atan2(p.y,p.x),cs=Math.cos(a);n.addClass(cs>.42?'lr':cs<-.42?'ll':Math.sin(a)<0?'lt':'lb')});
+   var L=real().union(cy.nodes('.hub,.alias')).layout({name:'preset',positions:function(n){return pos[n.id()]||n.position()},animate:true,animationDuration:450,fit:false});
    L.one('layoutstop',function(){placeBadge();if(kind==='bundle')bend();fit()});L.run();
   }else{
    var rn=real(),N=rn.length;rn.forEach(function(n,i){n.position(n.same(c)?{x:0,y:0}:{x:420*Math.cos(i*2*Math.PI/N),y:420*Math.sin(i*2*Math.PI/N)})});
@@ -307,13 +324,95 @@ function run(D){
    placeBadge();fit()}
  }
  // Arbore ierarhic: nodul central sus, câte o coloană pe categorie, ramuri în unghi drept (organigramă)
- function tree(c){var pos={},G=groups(c),cols=[];pos[c.id()]={x:0,y:0};
-  G.forEach(function(g){for(var i=0;i<g.ns.length;i+=7)cols.push({t:g.t,ns:g.ns.slice(i,i+7),first:i===0})});
+ function tree(c,G0){var pos={},G=G0||groups(c),cols=[];pos[c.id()]={x:0,y:0};
+  G.forEach(function(g){for(var i=0;i<g.ns.length;i+=7)cols.push({t:g.t,name:g.name,ns:g.ns.slice(i,i+7),first:i===0})});
   var W=400,n=cols.length;
   cols.forEach(function(col,k){var x=(k-(n-1)/2)*W,left=x<0;
-   if(col.first)aux('th'+k,'clab',x+(left?-40:40),c.data('size')/2+120,{label:D.tipuri[col.t].nume,col:COL[col.t],size:tagw(col.t)});
+   if(col.first)aux('th'+k,'clab',x+(left?-40:40),c.data('size')/2+120,{label:col.name||D.tipuri[col.t].nume,col:COL[col.t],size:Math.min(380,(col.name||D.tipuri[col.t].nume).length*8.2+34)});
    col.ns.forEach(function(nd,i){pos[nd.id()]={x:x,y:c.data('size')/2+230+i*125};nd.addClass(left?'ll':'lr')})});
   c.connectedEdges('[ee=0]').addClass('taxi');
+  return pos}
+ // ——— modele avansate ———
+ var MEDIA=['primul','accent','telesistem','media-contact','kp','tv6','canal5','orizont','ntv','klassika','sputnik','rossiya-segodnya','gmg','exclusiv','sosedi'];
+ var INFO={
+  temporal:['Hiper-graf temporal','Fiecare romb e un eveniment datat din fișe (o frază cu dată) care leagă mai multe entități deodată: o hiper-muchie. Axa orizontală e timpul. Trage cursorul ca să vezi rețeaua până într-un anumit an.'],
+  rag:['Comunități cu rezumate (GraphRAG)','Nodurile sunt grupate automat în comunități după legăturile dintre ele. Pentru fiecare comunitate, rezumatul folosește rolurile și frazele din fișe (regăsire din graf). Nu se folosește un model AI generativ: textul vine doar din fișe.'],
+  disarm:['Cadrul DISARM','Entitățile sunt așezate pe fazele cadrului DISARM pentru operațiuni de dezinformare: planificare, pregătire, execuție, ținte și contramăsuri. Încadrarea e orientativă, făcută automat după tipul entității, nu o constatare.'],
+  fin:['Flux financiar (Cross-Chain & DeFi)','Liniile verzi sunt legăturile financiare descrise în fișe (finanțare, acționariat, proprietate, fraude bancare). Limită: fișele nu conțin tranzacții cripto (adrese de portofel, hash-uri, punți între rețele). Singura platformă cripto menționată este bursa MEXC. Modelul arată doar ce e documentat.'],
+  zt:['Încredere pe legături (Zero-Trust)','Nicio legătură nu e presupusă adevărată: fiecare primește un scor de încredere după tipul dovezii (rol scris în fișă 0,90; relație descrisă 0,70; prin altă entitate 0,60; doar mențiune 0,40). Roșu = încredere mică, verde = mare. Nodurile punctate sunt variantele numelui (rezolvarea identității), legate cu încredere 0,95.']};
+ function info(kind){var b=document.getElementById('info'),x=document.getElementById('info-x');if(!INFO[kind]){b.hidden=true;return}
+  b.hidden=false;document.getElementById('info-t').textContent=INFO[kind][0];document.getElementById('info-p').textContent=INFO[kind][1];x.innerHTML=''}
+ function evs(){return (D.evenimente||[]).map(function(e,i){var m=e.m.filter(function(id){return cy.getElementById(id).length&&!cy.getElementById(id).hasClass('hub')});
+   return {i:i,e:e,m:m}}).filter(function(o){return cy.getElementById(o.e.p).length&&o.m.length})}
+ function temporal(c){var pos={},E=evs(),YW=320;cy.edges().addClass('off');
+  var x=document.getElementById('info-x');
+  if(!E.length){x.innerHTML='<p>Nu există fraze datate care să lege aceste noduri.</p>';return radial(c,{})}
+  var yrs=E.map(function(o){return +o.e.d.slice(0,4)}),y0=Math.min.apply(null,yrs),y1=Math.max.apply(null,yrs);
+  var YS=yrs.filter(function(v,i,a){return a.indexOf(v)===i}).sort(function(a,b){return a-b}),YI={};YS.forEach(function(v,i){YI[v]=i});
+  function X(d){var y=+d.slice(0,4),m=d.length>4?+d.slice(5,7):6.5;return (YI[y]+(m-1)/12)*YW}
+  var stack={},HM=0,LANE={sanctionat:-420,persoana:-420,juridica:300,organizatie:470,tara:640,sanctiuni:810},acc={};
+  E.forEach(function(o){var hx=X(o.e.d),k=Math.round(hx/40);stack[k]=(stack[k]||0)+1;var hy=(stack[k]-1)*40;HM=Math.max(HM,hy);
+   var id='__ev'+o.i,lab=o.e.d.length>4?o.e.d.slice(8,10)+'.'+o.e.d.slice(5,7)+'.'+o.e.d.slice(2,4):o.e.d;
+   cy.add({group:'nodes',data:{id:id,label:lab,img:'',col:'#FBBF24',size:22,ev:o.i,yr:+o.e.d.slice(0,4)},classes:'hub',position:{x:hx,y:hy}});
+   [o.e.p].concat(o.m).forEach(function(mid,j){if(mid===o.e.p&&j>0)return;cy.add({group:'edges',data:{id:id+'_'+j,source:id,target:mid,ee:0,pp:0,d:1,r:''},classes:'hy'});
+    (acc[mid]=acc[mid]||[]).push(hx)});pos[id]={x:hx,y:hy}});
+  var lanes={},xmax=YS.length*YW;['juridica','organizatie','tara','sanctiuni'].forEach(function(t){LANE[t]+=HM});
+  real().forEach(function(n){var a=acc[n.id()],t=n.data('tip');var xx=a?a.reduce(function(p,q){return p+q},0)/a.length:xmax+260;(lanes[t]=lanes[t]||[]).push({n:n,x:xx})});
+  Object.keys(lanes).forEach(function(t){var L=lanes[t].sort(function(a,b){return a.x-b.x}),last=-1e9;
+   L.forEach(function(o,i){var xx=Math.max(o.x,last+95);last=xx;var dy=(t==='sanctionat'||t==='persoana'?-1:1)*110*(i%3);
+    pos[o.n.id()]={x:xx,y:LANE[t]+dy}})});
+  YS.forEach(function(y,i){aux('yr'+y,'clab',i*YW+YW/2,-90,{label:String(y),col:'#FBBF24',size:70})});
+  aux('nod','clab',xmax+260,-90,{label:'fără dată',col:'#94A3B8',size:96});
+  ORD.forEach(function(t){if(lanes[t]&&!(t==='persoana'&&lanes.sanctionat))aux('ln'+t,'clab',-330,LANE[t],{label:t==='sanctionat'||t==='persoana'?'Persoane':D.tipuri[t].nume,col:COL[t],size:Math.min(330,D.tipuri[t].nume.length*8.2+34)})});
+  x.innerHTML='<p>'+E.length+' evenimente datate, '+y0+'–'+y1+'.</p><label>Până în anul <b id="yv">'+y1+'</b><input id="yr" type="range" min="'+y0+'" max="'+y1+'" value="'+y1+'"></label>';
+  document.getElementById('yr').oninput=function(){var v=+this.value;document.getElementById('yv').textContent=v;cy.nodes('.hub').forEach(function(h){h.toggleClass('late',h.data('yr')>v)})};
+  return pos}
+ function rag(c){var lab={},nodes=real().filter(function(n){return !n.same(c)&&n.data('tip')!=='sanctiuni'});
+  nodes.forEach(function(n){lab[n.id()]=n.id()});
+  for(var it=0;it<12;it++){nodes.forEach(function(n){var cnt={};n.neighborhood('node').forEach(function(m){if(lab[m.id()]!=null)cnt[lab[m.id()]]=(cnt[lab[m.id()]]||0)+1});
+   var best=lab[n.id()],bc=0;Object.keys(cnt).sort().forEach(function(k){if(cnt[k]>bc){bc=cnt[k];best=k}});lab[n.id()]=best})}
+  var com={};nodes.forEach(function(n){(com[lab[n.id()]]=com[lab[n.id()]]||[]).push(n)});
+  var G=[],rest={};Object.keys(com).forEach(function(k){if(com[k].length>1)G.push({ns:com[k]});else{var t=com[k][0].data('tip');(rest[t]=rest[t]||[]).push(com[k][0])}});
+  Object.keys(rest).forEach(function(t){G.push({ns:rest[t],t:t,solo:1})});
+  var sa=real().filter(function(n){return n.data('tip')==='sanctiuni'});if(sa.length)G.push({ns:sa.toArray(),t:'sanctiuni',solo:1});
+  G.sort(function(a,b){return b.ns.length-a.ns.length});
+  var html='';
+  G.forEach(function(g,k){var tc={};g.ns.forEach(function(n){tc[n.data('tip')]=(tc[n.data('tip')]||0)+1});
+   g.t=g.t||Object.keys(tc).sort(function(a,b){return tc[b]-tc[a]})[0];
+   var roles={},evd='',bn=0,ids={};g.ns.forEach(function(n){ids[n.id()]=1});
+   cy.edges('[ee=0]').forEach(function(e){if(!ids[e.source().id()]&&!ids[e.target().id()])return;var r=e.data('r');if(r&&r!=='mențiune'&&r!=='legătură')roles[r]=(roles[r]||0)+1;
+    var l=D.legaturi[e.data('li')];if(l&&l.ev&&l.ev[0]&&l.n>bn){bn=l.n;evd=l.ev[0]}});
+   var top=Object.keys(roles).sort(function(a,b){return roles[b]-roles[a]}).slice(0,3);
+   g.name='C'+(k+1)+' · '+g.ns.length+' noduri'+(top.length?' · '+top.join(', '):'');
+   g.ns.sort(function(a,b){return b.data('deg')-a.data('deg')});
+   html+='<p><b style="color:'+COL[g.t]+'">C'+(k+1)+'</b> '+g.ns.map(function(n){return esc(n.data('label'))}).join(', ')+(top.length?'. <i>Roluri: '+esc(top.join(', '))+'.</i>':'')+(evd?'<br><span style="color:#94A3B8">„'+esc(evd.slice(0,180))+(evd.length>180?'…':'')+'”</span>':'')+'</p>'});
+  document.getElementById('info-x').innerHTML=html;
+  return cti(c,G)}
+ function disarmGroups(c){var P={plan:[],prep:[],exec:[],tinta:[],blue:[]};
+  var PLAN=['rusia','kremlin','fsb','gru','putin','belarus'],PREP=['fundatia-miron-sor','ifavis','evrazia'];
+  real().forEach(function(n){if(n.same(c))return;var id=n.id(),t=n.data('tip');
+   if(PLAN.indexOf(id)>=0)P.plan.push(n);else if(t==='sanctiuni')P.blue.push(n);else if(t==='tara')P.tinta.push(n);
+   else if(t==='juridica')(MEDIA.indexOf(id)>=0?P.exec:P.prep).push(n);else if(PREP.indexOf(id)>=0)P.prep.push(n);else P.exec.push(n)});
+  return [{k:'plan',t:'organizatie',name:'PLAN · TA01–TA02 strategie, obiective'},{k:'prep',t:'juridica',name:'PREPARE · TA15–TA16 resurse, active'},
+   {k:'exec',t:'sanctionat',name:'EXECUTE · TA07, TA09–TA11 canale, difuzare'},{k:'tinta',t:'tara',name:'ȚINTE · TA13 public și teritorii'},{k:'blue',t:'sanctiuni',name:'CONTRAMĂSURI · DISARM Blue'}]
+   .filter(function(g){return P[g.k].length}).map(function(g){g.ns=P[g.k];return g})}
+ function fin(c){var SRC=['rusia','kremlin','psb','a7','putin'],FIN=['banca-sociala','bem','unibank','mexc','dufremol','aeroport','chisinau-gaz','apa-canal','stark','pq-hosting','fundatia-miron-sor','ifavis','evrazia'];
+  var RX=/finanț|acționar|proprietar|fraud|beneficiar|deține|delapid|contabil|trezorier/;
+  var S=[],F=[],B=[],N=[];
+  cy.edges('[ee=0]').forEach(function(e){var a=e.source().id(),b=e.target().id();
+   if(RX.test(e.data('r')||'')||FIN.indexOf(a)>=0||FIN.indexOf(b)>=0||SRC.indexOf(a)>=0&&e.data('d')||SRC.indexOf(b)>=0&&e.data('d'))e.addClass('fin');else e.addClass('dim')});
+  real().forEach(function(n){if(n.same(c))return;var id=n.id();
+   if(SRC.indexOf(id)>=0)S.push(n);else if(FIN.indexOf(id)>=0)F.push(n);else if(n.connectedEdges('.fin').length)B.push(n);else{N.push(n);n.addClass('dimn')}});
+  document.getElementById('info-x').innerHTML='<p>'+cy.edges('.fin').length+' legături financiare în schemă.</p>';
+  return tree(c,[{t:'tara',name:'SURSE DE FONDURI',ns:S},{t:'juridica',name:'INTERMEDIARI (bănci, burse, firme)',ns:F},{t:'sanctionat',name:'BENEFICIARI / VEHICULE',ns:B},{t:'sanctiuni',name:'FĂRĂ ROL FINANCIAR DESCRIS',ns:N}].filter(function(g){return g.ns.length}))}
+ function zt(c,dist){var pos=radial(c,dist);
+  cy.edges().forEach(function(e){var p;if(e.data('ee'))p=.85;else{var l=D.legaturi[e.data('li')]||{};p=l.d?(l.f?.9:.7):(l.via?.6:.4);if(l.n>=3)p=Math.min(.95,p+.05)}
+   e.data('p',p);e.data('zl','p '+p.toFixed(2).replace('.',',')+(e.data('r')?' · '+e.data('r'):''));e.addClass('zt')});
+  var v=(byId[c.id()]||{}).var||[],R=c.data('size')/2+95;
+  v.forEach(function(name,i){var a=Math.PI*.15+i*(Math.PI*.7/Math.max(1,v.length-1)),id='__al'+i;
+   cy.add({group:'nodes',data:{id:id,label:name,img:'',col:'#94A3B8',size:30},classes:'alias',position:{x:R*Math.cos(a)*1.9,y:R*Math.sin(a)*1.2+R}});
+   cy.add({group:'edges',data:{id:id+'_e',source:id,target:c.id(),ee:0,pp:0,d:1,r:'alias · p 0,95'},classes:'ae'});pos[id]={x:R*Math.cos(a)*1.9,y:R*Math.sin(a)*1.2+R}});
+  document.getElementById('info-x').innerHTML=v.length?'<p>Variante ale numelui pentru '+esc(c.data('label'))+': '+esc(v.join(', '))+'.</p>':'';
   return pos}
  function aux(id,cls,x,y,data){var d={id:'__'+id,label:'',img:'',col:'#334155',size:10};for(var k in data)d[k]=data[k];
   cy.add({group:'nodes',data:d,classes:'aux '+cls,position:{x:x,y:y},grabbable:false,selectable:false})}
@@ -322,12 +421,12 @@ function run(D){
  function tagw(t){return Math.min(320,D.tipuri[t].nume.length*8.6+34)}
 
  // Graf CTI: fiecare categorie e un grup (ca într-un graf de amenințări), grupurile în jurul nodului central
- function cti(c){var pos={},G=groups(c);pos[c.id()]={x:0,y:0};
+ function cti(c,G0){var pos={},G=G0||groups(c);pos[c.id()]={x:0,y:0};
   // în grup: primul nod în mijloc, restul pe inele de 6, 12, 18...
   G.forEach(function(g){var n=g.ns.length,k=0,left=n-1;while(left>0){k++;left-=6*k}g.r=n===1?90:k*150+95});
   var tot=G.reduce(function(a,g){return a+2*g.r+90},0),R=Math.max(c.data('size')/2+260,tot/(2*Math.PI)),acc=0;
   if(G.length===1)R=0;
-  G.forEach(function(g,k){var a=-Math.PI/2+(acc+g.r+45)/tot*2*Math.PI;acc+=2*g.r+90;
+  G.forEach(function(g,k){var a=-Math.PI/2+(acc+g.r+45)/tot*2*Math.PI;acc+=2*g.r+90;var nm=g.name||D.tipuri[g.t].nume;
    var R2=R+g.r*.35,gx=R2*Math.cos(a),gy=R2*Math.sin(a);
    if(G.length===1){gx=0;gy=c.data('size')/2+g.r+120}
    var ring=1;pos[g.ns[0].id()]={x:gx,y:gy};
@@ -335,7 +434,7 @@ function run(D){
     for(var j=0;j<m;j++){var th=a+Math.PI+j*2*Math.PI/m+(ring%2?0:Math.PI/m);pos[g.ns[i+j].id()]={x:gx+ring*150*Math.cos(th),y:gy+ring*150*Math.sin(th)}}
     i+=m;ring++}
    aux('hull'+k,'hull',gx,gy,{size:2*g.r,col:COL[g.t]});
-   aux('cl'+k,'clab',gx,gy-g.r-4,{label:D.tipuri[g.t].nume,col:COL[g.t],size:tagw(g.t)})});
+   aux('cl'+k,'clab',gx,gy-g.r-4,{label:nm,col:COL[g.t],size:Math.min(420,nm.length*8.2+34)})});
   return pos}
 
  // Rețea ego concentrică: un cerc pentru fiecare categorie, de la persoane spre sancțiuni
@@ -379,7 +478,7 @@ function run(D){
   real().union(cy.edges()).layout({name:'cose',idealEdgeLength:function(e){return e.data('pp')?170:140},nodeRepulsion:function(){return 260000},nodeOverlap:40,gravity:.25,numIter:1500,randomize:false,nodeDimensionsIncludeLabels:true,animate:true,animationDuration:500,fit:false}).one('layoutstop',function(){placeBadge();fit(true)}).run()});
  // încadrare în zona liberă: sub titlu, la stânga legendei (pe ecran lat)
  function view(){var w=cy.width(),h=cy.height(),wide=w>=1100,mob=w<640;
-  var la=!document.getElementById('la').hidden&&wide;
+  var la=(!document.getElementById('la').hidden||!document.getElementById('info').hidden)&&wide;
   var x0=mob?12:(la?370:24),x1=wide?w-380:w-24,y0=mob?150:(wide?118:100),y1=h-(mob?130:84);return {x0:x0,x1:x1,y0:y0,y1:y1}}
  function fit(anim){var v=view(),bb=cy.elements().boundingBox();
   var z=Math.max(cy.minZoom(),Math.min(2,(v.x1-v.x0)/bb.w,(v.y1-v.y0)/bb.h));
@@ -413,11 +512,14 @@ function run(D){
 
  var panel=document.getElementById('panel');
  function show(h){panel.innerHTML='<button class="x" aria-label="Închide">×</button>'+h;panel.style.display='block';panel.querySelector('.x').onclick=function(){panel.style.display='none';cy.elements().removeClass('faded')}}
- cy.on('tap','node',function(ev){var n=ev.target;if(n.hasClass('badge'))return;var d=byId[n.id()];cy.elements().addClass('faded');n.closedNeighborhood().removeClass('faded');badge.removeClass('faded');
+ cy.on('tap','node',function(ev){var n=ev.target;if(n.hasClass('badge'))return;
+  if(n.hasClass('hub')){var o=D.evenimente[n.data('ev')];cy.elements().addClass('faded');n.closedNeighborhood().removeClass('faded');
+   show('<h3>Eveniment · '+esc(o.d)+'</h3><p class="muted">Hiper-muchie: '+(o.m.length+1)+' noduri legate de aceeași frază din fișa '+esc(byId[o.p].nume)+'</p><blockquote>'+esc(o.t)+'</blockquote><p><b>Noduri:</b> '+[o.p].concat(o.m).map(function(id){return esc(byId[id]?byId[id].nume:id)}).join(', ')+'</p><p><a href="/fise/'+o.p+'.html" target="_blank">Deschide fișa</a></p>');return}
+  if(n.hasClass('alias')){show('<h3>'+esc(n.data('label'))+'</h3><p class="muted">Variantă a numelui (rezolvarea identității), din registru. Încredere 0,95.</p>');return}var d=byId[n.id()];cy.elements().addClass('faded');n.closedNeighborhood().removeClass('faded');badge.removeClass('faded');
   var h='<h3>'+esc(d.nume)+'</h3><p class="muted">'+esc(D.tipuri[d.tip].nume)+' · '+n.degree()+' legături în schemă</p>';
   if(d.tip==='sanctionat')h+='<p>'+esc(d.info||'')+'</p><p><a href="/persoane/'+d.id+'/" target="_blank">Pagina persoanei</a> · <a href="/fise/'+d.id+'.html" target="_blank">Fișa completă</a></p>';
   h+='<p><b>Legat de:</b> '+n.connectedEdges().map(function(e){var m=e.source().same(n)?e.target():e.source();return esc(m.data('label'))+(e.data('r')?' <span class="muted">('+esc(e.data('r'))+')</span>':'')}).join(', ')+'</p>';show(h)});
- cy.on('tap','edge',function(ev){var e=ev.target;cy.elements().addClass('faded');e.removeClass('faded');e.connectedNodes().removeClass('faded');badge.removeClass('faded');
+ cy.on('tap','edge',function(ev){var e=ev.target;if(e.hasClass('hy')||e.hasClass('ae'))return;cy.elements().addClass('faded');e.removeClass('faded');e.connectedNodes().removeClass('faded');badge.removeClass('faded');
   if(e.data('ee')){var hh=D.ierarhie[e.data('hi')];
    show('<h3>'+esc(byId[hh.s].nume)+' → '+esc(byId[hh.t].nume)+'</h3><span class="role">'+esc(hh.r)+'</span><p class="muted">Relație între entități, folosită pentru direct/indirect: un rol de administrare la '+esc(byId[hh.s].nume)+' face legătura cu '+esc(byId[hh.t].nume)+' indirectă; un rol editorial la '+esc(byId[hh.t].nume)+' face legătura cu '+esc(byId[hh.s].nume)+' indirectă.</p>'+(hh.sursa?'<blockquote>'+esc(hh.sursa)+'</blockquote>':''));return}
   var l=D.legaturi[e.data('li')],a=byId[l.s],b=byId[l.t],src=a.tip==='sanctionat'?a:b;
@@ -440,7 +542,7 @@ function run(D){
    var og=g.createRadialGradient(gx,gy,0,gx,gy,700);og.addColorStop(0,'rgba(249,115,22,.07)');og.addColorStop(1,'rgba(249,115,22,0)');g.fillStyle=og;g.fillRect(0,0,W,H);
    g.drawImage(img,pad+(GW-img.width)/2,top+(GH-img.height)/2);
    g.fillStyle=ORANGE;g.beginPath();g.roundRect(pad,92,12,118,6);g.fill();
-   g.textBaseline='alphabetic';g.textAlign='left';g.fillStyle='#FFFFFF';g.font='800 76px '+FONT;g.fillText('Schema conexiunilor — %(titlu)s',pad+44,160);
+   g.textBaseline='alphabetic';g.textAlign='left';g.fillStyle='#FFFFFF';g.font='800 76px '+FONT;g.fillText(document.querySelector('#head h1').textContent,pad+44,160);
    g.fillStyle='#94A3B8';g.font='500 38px '+FONT;g.fillText(sub(),pad+44,212);
    var bx=W-pad-LW,by=H-pad-LH;
    g.save();g.shadowColor='rgba(2,6,23,.7)';g.shadowBlur=80;g.shadowOffsetY=20;g.fillStyle='rgba(30,41,59,.78)';g.beginPath();g.roundRect(bx,by,LW,LH,36);g.fill();g.restore();
