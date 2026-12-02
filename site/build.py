@@ -82,6 +82,8 @@ TITLU = SET.get("titlu", "Registrul sancțiunilor RM 2026")
 
 CATALOG = load(os.path.join(CONT, "meta.json"), [])
 PERS = {}
+CX = {}   # conexiunile (completate de build_conexiuni)
+ENT = {}  # site/entitati.json
 for f in glob.glob(os.path.join(DATA, "persons", "*.json")):
     p = load(f, {})
     if p.get("id"):
@@ -267,10 +269,34 @@ q.addEventListener('input',run);cat.addEventListener('change',run);ord.addEventL
 """
 
 
+# Registre de firme (versiuni gratuite): linkuri de căutare deschise de browserul utilizatoarei.
+# Datele nu se descarcă automat: site-urile nu permit acces automat, iar versiunile gratuite cer deschidere manuală.
+def _q(s):
+    from urllib.parse import quote_plus
+    return quote_plus(s)
+
+
+def registre(lat, ru=None, persoana=False):
+    """Linkuri de căutare: rusprofile.ru și list-org.com (Rusia, cu numele în rusă), infodebit.md (R. Moldova), northdata.com (UE, Regatul Unit)."""
+    out = []
+    if ru:
+        out.append(("rusprofile.ru", "https://www.rusprofile.ru/search?query=%s" % _q(ru)))
+        out.append(("list-org.com", "https://www.list-org.com/search?type=%s&val=%s" % ("boss" if persoana else "name", _q(ru))))
+    if not persoana:
+        out.append(("infodebit.md", "https://infodebit.md/company/advanced?keyword=%s" % _q(lat)))
+    out.append(("northdata.com", "https://www.northdata.com/%s" % _q(lat)))
+    return " · ".join('<a href="%s" rel="noopener noreferrer" target="_blank">%s</a>' % (E(u), n) for n, u in out)
+
+
+def ent_cautare(e):
+    lat = e.get("cautare") or re.sub(r"\s*\(.*?\)", "", e["nume"]).split(" / ")[0].strip()
+    return lat, e.get("cautare_ru")
+
+
 def build_person(i, c):
     pid, p = c["id"], PERS.get(c["id"], {})
     ms = MENT[pid]
-    facts = [("Nr. în registru", "%02d" % i), ("Categorie", c["categorie"])]
+    facts = [("ID", "%02d" % i), ("Categorie", c["categorie"])]
     if p.get("birth_date"):
         facts.append(("Data nașterii", p["birth_date"]))
     if p.get("citizenship"):
@@ -294,6 +320,18 @@ def build_person(i, c):
             body.append('<p class="muted small">Afișate cele mai recente 150 din %d.</p>' % len(ms))
     else:
         body.append('<p class="muted">Monitorizarea nu a găsit încă mențiuni pentru această persoană.</p>')
+    ru = next((v for v in p.get("variants", []) if re.search("[а-яА-Я]", v)), None)
+    rows = ['<li><b>%s</b> (persoană): %s</li>' % (E(c["nume"]), registre(c["nume"], ru, persoana=True))]
+    ents = {e["id"]: e for e in ENT.get("entitati", [])}
+    seen = set()
+    for l in CX.get("legaturi", []):
+        if l["s"] == pid and ents.get(l["t"], {}).get("tip") == "juridica" and l["t"] not in seen:
+            seen.add(l["t"])
+            e = ents[l["t"]]
+            rows.append('<li><b>%s</b>%s: %s</li>' % (E(e["nume"]), "" if l.get("d") else ' <span class="muted">(legătură indirectă)</span>', registre(*ent_cautare(e))))
+    body.append('<h2>Verificare în registre de firme</h2><p class="muted small">Căutări gata făcute în versiunile gratuite ale '
+                'rusprofile.ru, list-org.com, infodebit.md și northdata.com, pentru persoană și pentru firmele legate de ea în fișă. '
+                'Se deschid în pagină nouă; rezultatele trebuie verificate (pot exista omonimi).</p><ul class="plain">%s</ul>' % "".join(rows))
     if p.get("sources"):
         body.append('<h2>Surse oficiale și documente citate în fișă</h2><ul class="plain">%s</ul>'
                     % "".join('<li><a href="%s" rel="noopener" target="_blank">%s</a></li>' % (E(u), E(u)) for u in p["sources"]))
@@ -449,6 +487,8 @@ def build_conexiuni():
     for pid, p in PERS.items():  # variantele de nume din data/persons completează persons.json
         persons.setdefault(pid, {"id": pid, "name": p.get("name"), "variants": p.get("variants", [])})
     date = conexiuni.build(CATALOG, persons, os.path.join(CONT, "fise"), PORTRETE)
+    CX.update(date)
+    ENT.update(json.load(open(os.path.join(SITE, "entitati.json"), encoding="utf-8")))
     write("conexiuni/date.json", json.dumps(date, ensure_ascii=False, separators=(",", ":")))
     os.makedirs(os.path.join(OUT, "js"), exist_ok=True)
     shutil.copy(os.path.join(SITE, "vendor", "cytoscape.min.js"), os.path.join(OUT, "js", "cytoscape.min.js"))
@@ -483,13 +523,13 @@ def main():
         os.makedirs(os.path.join(OUT, "registru"), exist_ok=True)
         shutil.copy(xlsx, os.path.join(OUT, "registru", "registru_original.xlsx"))
     build_index()
+    nl = build_conexiuni()
     for i, c in enumerate(sorted(CATALOG, key=lambda c: c["n"]), 1):
         build_person(i, c)
         build_fisa(c)
     build_news()
     build_reports()
     build_registru()
-    nl = build_conexiuni()
     print("Conexiuni: %d legături găsite în fișe." % nl)
     n = sum(len(fs) for _, _, fs in os.walk(OUT))
     print("Site construit în public/: %d fișiere, portrete %s." % (n, "afișate" if PORTRETE else "ascunse"))
