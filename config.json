@@ -3,6 +3,10 @@
   "admin_chat_id": "-1005878797474",
   "_nota_admin": "ID-ul unui canal sau grup PRIVAT doar pentru dvs., cu botul administrator (ca la canalul principal). Acolo ajung ciorna sumarului lunar și propunerile de persoane noi. Cât timp e gol, sumarul pleacă direct în canal, iar propunerile apar în canal fără nume.",
   "timezone": "Europe/Chisinau",
+  "cron_key_expires": "2027-01-11",
+  "_nota_cron_key": "data la care expiră cheia GitHub din cron-job.org; cu 14, 7, 3 și 1 zile înainte vine un mesaj în canalul de ciorne. Când faceți o cheie nouă, scrieți aici noua dată.",
+  "max_gap_hours": 11,
+  "link_repairs_per_run": 80,
   "primary_lookups_per_run": 25,
   "rav_model": "claude-opus-5-5",
   "auto_monitor": {
