@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 02.12.2026 08:29. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 02.12.2026 10:02. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -20,5 +20,6 @@ Actualizat automat: 02.12.2026 08:29. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-11 | stire | [Marina Tauber, din nou în instanță. ANI a descoperit o avere nejustificată de peste 1,5 milioane de lei](https://evz.ro/marina-tauber-din-nou-in-instanta-ani-a-descoperit-o-avere-nejustificata-de-peste-15-milioane-de-lei.html) | Evenimentul Zilei | [jc.instante.justice.md](https://jc.instante.justice.md/) |
 | 2026-11-11 | stire | [Марину Таубер могут лишить части имущества](https://noi.md/ru/politika/marinu-tauber-mogut-lishiti-chasti-imushhestva) | noi.md | — |
 | 2026-11-11 | stire | [Дело о необоснованном обогащении Марины Таубер: заседание назначено на 10 марта](https://moldova1.md/p/89947/%D0%B4%D0%B5%D0%BB%D0%BE-%D0%BE-%D0%BD%D0%B5%D0%BE%D0%B1%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BC%D0%B0%D1%80%D0%B8%D0%BD%D1%8B-%D1%82%D0%B0%D1%83%D0%B1%D0%B5%D1%80-%D0%B7%D0%B0%D1%81%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%BE-%D0%BD%D0%B0-10-%D0%BC%D0%B0%D1%80%D1%82%D0%B0) | Moldova 1 | — |
+| 2026-11-11 | stire | [Avere nejustificată de peste 1.5 milioane de lei: Dosarul Marinei Tauber, în instanță](https://moldova1.md/p/89937/avere-nejustificata-de-peste-1-5-milioane-de-lei-dosarul-marinei-tauber-in-instanta) | Moldova 1 | — |
 | 2026-11-10 | stire | [ANI cere confiscarea a peste 1,5 milioane de lei de la Marina Tauber](https://tvrmoldova.md/article/101212808802e99b/ani-cere-confiscarea-a-peste-1-5-milioane-de-lei-de-la-marina-tauber.html) | TVR MOLDOVA | [instante.justice.md](https://instante.justice.md/ro/pigd_integration/pdf/generate/pending/2-26139779-12-2-03112026/88DDD2F6-2AA7-DD11-9299-001E0B8014EB) |
 | 2026-11-04 | stire | [Marina Tauber acuză guvernarea că încearcă să distragă atenția de la propriile eșecuri prin mediatizarea blocării bunurilor sale: „Cui îi pasă de aceste titluri, în afară de cei care le comandă?”](https://telegraph.md/marina-tauber-acuza-guvernarea-ca-incearca-sa-distraga-atentia-de-la-propriile-esecuri-prin-mediatizarea-blocarii-bunurilor-sale-cui-ii-pasa-de-aceste-titluri-in-afara-de-cei-care-le-comand/) | telegraph.md | — |

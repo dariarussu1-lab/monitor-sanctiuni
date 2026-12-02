@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 01.12.2026 21:58. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 02.12.2026 10:02. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-11-30 | stire | [Găgăuzia: Evghenia Guțul și Grigorii Uzun vor lupta în turul doi](https://realitatea.md/gagauzia-evghenia-gutul-si-grigorii-uzun-vor-lupta-in-turul-doi/?utm_source) | realitatea.md | — |
+| 2026-11-28 | stire | [După menținerea sentinței la Apel, Evghenia Guțul își pierde mandatul de bașcan al Găgăuziei](https://ipn.md/dup%C4%83-men%C8%9Binerea-sentin%C8%9Bei-la-apel-evghenia-gu%C8%9Bul-%C3%AE%C8%99i-pierde-mandatul-de-ba%C8%99can-al-g%C4%83g%C4%83uziei/) | ipn.md | — |
 | 2026-11-27 | stire | [Мнение/ Башкан пост-Гуцул](https://www.zdg.md/ru/mnenie-bashkan-post-guczul/) | Ziarul de Gardă | — |
 | 2026-11-27 | stire | [Политолог раскрыл причины преследования Гуцул в Молдавии](https://news.ru/amp/cis/politolog-raskryl-prichiny-presledovaniya-gucul-v-moldavii) | NEWS.ru | — |
 | 2026-11-26 | stire | [EDITORIAL/ Bașcanul post-Guțul](https://www.zdg.md/blog/editoriale/editorial-bascanul-post-gutul/) | Ziarul de Gardă | — |
@@ -69,4 +70,9 @@ Actualizat automat: 01.12.2026 21:58. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-03 | stire | [В администрации Санду раскрыли условие помилования Гуцул](https://news.ru/europe/v-administracii-sandu-raskryli-uslovie-pomilovaniya-gucul) | NEWS.ru | — |
 | 2026-11-03 | stire | [Санду нашла повод оставить экс-главу Гагаузии, мать двоих детей Гуцул в тюрьме](https://eadaily.com/ru/news/2026/11/03/sandu-nashla-povod-ostavit-eks-glavu-gagauzii-mat-dvoih-detey-gucul-v-tyurme) | EADaily | — |
 | 2026-11-03 | stire | [В администрации Санду объяснили отказ рассматривать просьбу Додона об освобождении Гуцул](https://life.ru/p/v-administratsii-sandu-obyasnili-otkaz-rassmatrivat-prosbu-dodona-ob) | Life.ru | — |
+| 2026-11-03 | stire | [Președinția nu va examina cererea de grațiere a ex-bașcanei Guțul](https://anticoruptie.md/ro/post_show/stiri/presedintia-nu-va-examina-cererea-de-gratiere-a-ex-bascanei) | ANTICORUPTIE.MD | — |
+| 2026-11-03 | stire | [Maia Sandu nu va examina cererea lui Dodon privind grațierea Evgheniei Guțul: „Nu întrunește condițiile”](https://cotidianul.md/41896/maia-sandu-nu-va-examina-cererea-lui-dodon-privind-gratierea-evgheniei-gutul-nu-intruneste-conditiile/) | cotidianul.md | — |
+| 2026-11-03 | stire | [Gazele naturale s-ar putea scumpi // Dodon cere grațierea Evgheniei Guțul // Semafoare de decor, haos în trafic](https://moldova1.md/f/en/12709) | Moldova 1 | — |
+| 2026-11-03 | stire | [Ce spune Președinția despre solicitarea lui Igor Dodon privind grațierea Evgheniei Guțul](https://voceabasarabiei.md/ce-spune-presedintia-despre-solicitarea-lui-igor-dodon-privind-gratierea-evgheniei-gutul/) | Vocea Basarabiei | — |
+| 2026-11-03 | stire | [Președinția nu va examina scrisoarea lui Dodon privind grațierea lui Guțul. Motivul](https://stiri.md/article/social/presedintia-nu-va-examina-scrisoarea-lui-dodon-privind-gratierea-lui-gutul-motivul) | Stiri.md | — |
 | 2026-11-02 | stire | [Кырлан и политика / Кандидат за «Гагаузия-Лэнд» и свободу Гуцул / Кто следующий лишится паспорта РМ](https://nokta.md/program/kyrlan-i-politika-kandidat-za-gagauziya-lend-i-svobodu-gutsul-kto-sledujushhij-lishitsya-pasporta-rm/) | Nokta.md | — |

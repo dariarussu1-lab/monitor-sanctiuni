@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 02.12.2026 09:31. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 02.12.2026 10:02. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-01 | stire | [Conferință de presă / Irina Vlah](https://ipn.md/conferinta-de-presa-irina-vlah-2/) | ipn.md | — |
 | 2026-12-01 | stire | [Пресс-конференция / Ирина Влах](https://ipn.md/ru/press-konferencziya-irina-vlah/) | ipn.md | — |
+| 2026-12-01 | stire | [Irina Vlah: Restricţiile de activitate impuse Partidului ”Inima Moldovei” vor expira pe data de 25 septembrie](http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source) | realitatea.md | — |
 | 2026-11-30 | stire | [(video) Irina Vlah: Începe o nouă etapă pentru Autonomia Găgăuză](https://unimedia.info/ro/news/4ecfc1723e0a1973/video-irina-vlah-incepe-o-noua-etapa-pentru-autonomia-gagauza.html) | Unimedia | — |
 | 2026-11-30 | stire | [Ирина Влах: «Дружба и сотрудничество между Молдовой и Венгрией будут укрепляться»](https://noi.md/ru/politika/irina-vlah-druzhba-i-sotrudnichestvo-mezhdu-moldovoj-i-vengriej-budut-ukreplyatisya?%3Bysclid) | noi.md | — |
 | 2026-11-29 | stire | [Ирина Влах: «Молдове нужна другая модель развития»](https://noi.md/ru/politika/irina-vlah-moldove-nuzhna-drugaya-modeli-razvitiya) | noi.md | — |
