@@ -204,13 +204,16 @@ aside.side{width:auto;height:auto;position:static;padding:14px 14px 10px;gap:0}
 nav.menu{flex-direction:row;flex-wrap:wrap;gap:4px}nav.menu a{padding:6px 10px;font-size:13.5px}nav.menu a i{display:none}
 nav.menu a.xl{margin:0}
 main.content{padding:20px 16px 0}}
-@media (max-width:560px){h1{font-size:22px}.av.big{width:92px;height:92px}.stats{grid-template-columns:repeat(3,1fr);gap:8px}.stat{padding:12px;font-size:10px;letter-spacing:.03em}.stat b{font-size:21px}}
+@media (max-width:560px){aside.side{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:10px 12px 8px}
+.brand{flex:1;margin:0 0 6px}.brand .logo{width:36px;height:36px;border-radius:10px}.brand b{font-size:16px}.brand small{display:none}
+nav.menu{width:100%;order:3}nav.menu:last-of-type{width:auto;order:1;margin:0 0 6px}nav.menu a.xl{padding:6px 10px;font-size:13px}
+h1{font-size:22px}.av.big{width:92px;height:92px}.stats{grid-template-columns:repeat(3,1fr);gap:8px}.stat{padding:12px;font-size:10px;letter-spacing:.03em}.stat b{font-size:21px}}
 """
 
 # tema aplicată și documentelor importate (fișe, raport, acte, evenimente), peste stilul lor propriu
 DOC_CSS = """
 body{font-family:Inter,"Segoe UI",system-ui,sans-serif!important;background:#f4f6fb!important;color:#0f172a!important;-webkit-font-smoothing:antialiased}
-a{color:#4f46e5!important}
+a{color:#4f46e5!important;overflow-wrap:anywhere}
 .top,main>header{background:linear-gradient(120deg,#0b1020 0%,#171847 70%,#312e81 100%)!important;color:#fff!important;border:0!important}
 .hero-title{background:linear-gradient(110deg,#4f46e5,#7c3aed)!important;color:#fff!important}
 .hero,.panel,.card,section{border:1px solid #e2e8f0!important;border-radius:16px!important;box-shadow:0 1px 2px rgba(15,23,42,.05),0 10px 30px -14px rgba(15,23,42,.18)!important}
@@ -237,11 +240,10 @@ BRAND = (_m.group(1), _m.group(2)) if _m else (TITLU, "")
 
 
 def _logo():
-    import base64
-    f = os.path.join(SITE, "favicon.png")
-    if not os.path.exists(f):
+    # un singur fișier /favicon.png (copiat în fila()), păstrat de browser în cache, nu inclus în fiecare pagină
+    if not os.path.exists(os.path.join(SITE, "favicon.png")):
         return ""
-    return '<img class="logo" alt="" src="data:image/png;base64,%s">' % base64.b64encode(open(f, "rb").read()).decode()
+    return '<img class="logo" alt="" src="/favicon.png">'
 
 
 LOGO = _logo()
@@ -608,11 +610,11 @@ def build_conexiuni():
 
 def fila():
     """Titlul și iconița din fila browserului, puse la fel pe toate paginile (inclusiv fișe și schemă)."""
-    import base64
     fav = os.path.join(SITE, "favicon.png")
     icon = ""
     if os.path.exists(fav):
-        icon = '<link rel="icon" type="image/png" href="data:image/png;base64,%s">' % base64.b64encode(open(fav, "rb").read()).decode()
+        shutil.copyfile(fav, os.path.join(OUT, "favicon.png"))
+        icon = '<link rel="icon" type="image/png" href="/favicon.png">'
     for root, _, files in os.walk(OUT):
         for fn in files:
             if not fn.endswith(".html"):
