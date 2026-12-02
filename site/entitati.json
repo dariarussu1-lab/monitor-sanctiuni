@@ -102,7 +102,9 @@
    "nume": "Compania A7",
    "tip": "juridica",
    "model": "\\bA7(?:A5)?\\b|\\bА7\\b",
-   "imagine": "icon:coin"
+   "imagine": "icon:coin",
+   "cautare": "A7",
+   "cautare_ru": "А7"
   },
   {
    "id": "mexc",
@@ -116,21 +118,25 @@
    "nume": "Promsvyazbank (PSB)",
    "tip": "juridica",
    "model": "\\bPSB\\b|Promsvyazbank",
-   "imagine": "icon:bank"
+   "imagine": "icon:bank",
+   "cautare": "Promsvyazbank",
+   "cautare_ru": "Промсвязьбанк"
   },
   {
    "id": "banca-sociala",
    "nume": "Banca Socială",
    "tip": "juridica",
    "model": "Banca Socială|Băncii Sociale",
-   "imagine": "icon:bank"
+   "imagine": "icon:bank",
+   "cautare": "Banca Sociala"
   },
   {
    "id": "bem",
    "nume": "Banca de Economii",
    "tip": "juridica",
    "model": "Banca de Economii|Băncii de Economii",
-   "imagine": "icon:bank"
+   "imagine": "icon:bank",
+   "cautare": "Banca de Economii"
   },
   {
    "id": "unibank",
@@ -151,7 +157,8 @@
    "nume": "Aeroportul Chișinău / Avia Invest",
    "tip": "juridica",
    "model": "Avia Invest|Aeroportul(?:ui)? (?:Internațional )?Chișinău",
-   "imagine": "icon:plane"
+   "imagine": "icon:plane",
+   "cautare": "Avia Invest"
   },
   {
    "id": "stark",
@@ -200,14 +207,17 @@
    "nume": "Komsomolskaya Pravda în Moldova",
    "tip": "juridica",
    "model": "Komsomolskaya Pravda",
-   "imagine": "icon:news"
+   "imagine": "icon:news",
+   "cautare": "Komsomolskaya Pravda",
+   "cautare_ru": "Комсомольская правда"
   },
   {
    "id": "tv6",
    "nume": "TV6 / Orhei TV",
    "tip": "juridica",
    "model": "\\bTV6\\b|Orhei TV",
-   "imagine": "icon:tv"
+   "imagine": "icon:tv",
+   "cautare": "TV6"
   },
   {
    "id": "canal5",
@@ -242,14 +252,18 @@
    "nume": "Sputnik Moldova",
    "tip": "juridica",
    "model": "\\bSputnik\\b",
-   "imagine": "icon:news"
+   "imagine": "icon:news",
+   "cautare": "Sputnik",
+   "cautare_ru": "Спутник"
   },
   {
    "id": "rossiya-segodnya",
    "nume": "Rossiya Segodnya (grup media de stat rus)",
    "tip": "juridica",
    "model": "Ross(?:i|iy)a Segodnya|Росси[яи] [Сс]егодня",
-   "imagine": "icon:news"
+   "imagine": "icon:news",
+   "cautare": "Rossiya Segodnya",
+   "cautare_ru": "Россия сегодня"
   },
   {
    "id": "gmg",
@@ -270,21 +284,24 @@
    "nume": "SOSEDI (proiect media)",
    "tip": "juridica",
    "model": "\\bSOSEDI\\b",
-   "imagine": "icon:tv"
+   "imagine": "icon:tv",
+   "cautare": "SOSEDI"
   },
   {
    "id": "chisinau-gaz",
    "nume": "Chișinău-Gaz",
    "tip": "juridica",
    "model": "Chișinău-Gaz",
-   "imagine": "icon:company"
+   "imagine": "icon:company",
+   "cautare": "Chisinau-Gaz"
   },
   {
    "id": "apa-canal",
    "nume": "Apă-Canal Chișinău",
    "tip": "juridica",
    "model": "Apă-Canal",
-   "imagine": "icon:company"
+   "imagine": "icon:company",
+   "cautare": "Apa-Canal Chisinau"
   },
   {
    "id": "partid-sor",
@@ -632,5 +649,6 @@
    "sursa": "fișa 19: Uniunea Populară a Găgăuziei a fuzionat cu Partidul „Renaștere”"
   }
  ],
- "_relatii": "Relații între entități (sus → jos). propaga=true: un rol de conducere/administrare la entitatea de sus face legătura cu cea de jos indirectă (prin entitatea de sus); un rol editorial (redactor-șef, prezentator) la entitatea de jos face legătura cu cea de sus indirectă (prin entitatea de jos)."
+ "_relatii": "Relații între entități (sus → jos). propaga=true: un rol de conducere/administrare la entitatea de sus face legătura cu cea de jos indirectă (prin entitatea de sus); un rol editorial (redactor-șef, prezentator) la entitatea de jos face legătura cu cea de sus indirectă (prin entitatea de jos).",
+ "_cautare": "Pentru firme: „cautare” = numele căutat în registrele de firme (infodebit.md, northdata.com); „cautare_ru” = numele în rusă, pentru firmele rusești (rusprofile.ru)."
 }
