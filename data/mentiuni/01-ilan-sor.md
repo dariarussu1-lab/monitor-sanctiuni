@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 02.12.2026 10:02. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 02.12.2026 12:17. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-02 | stire | [Marea Britanie anunță un nou pachet de sancțiuni împotriva Rusiei. Pe listă, o entitate asociată cu compania A7 a lui Șor](https://ipn.md/marea-britanie-anunta-un-nou-pachet-de-sanctiuni-impotriva-rusiei-pe-lista-o-entitate-asociata-cu-compania-a7-a-lui-sor/) | ipn.md | — |
 | 2026-12-01 | stire | [Alegerile din UTA Găgăuzia: Hai, Alexandre, lasă-te de Șor, de Dodon, de Kremlin, arată-ți europenitatea](https://observatorul.md/alegerile-din-uta-gagauzia-hai-alexandre-lasa-te-de-sor-de-dodon-de-kremlin-arata-ti-europenitatea/) | Observatorul de Nord | [stopfals.md](https://stopfals.md/) |
 | 2026-11-30 | stire | [BREAKING Fostul premier moldovean Iurie Leancă, condamnat la 6 ani de închisoare pentru că a concesionat Aeroportul Chișinău lui Ilan Șor, oligarhul fugar pro-rus / Leancă a candidat pe listele partidului lui Victor Ponta](https://www.g4media.ro/breaking-fostul-premier-moldovean-iurie-leanca-condamnat-la-6-ani-de-inchisoare-pentru-ca-a-concesionat-aeroportul-chisinau-lui-ilan-sor-oligarhul-fugar-pro-rus-leanca-a-candidat-pe-listele-partid.html) | G4Media | — |
 | 2026-11-30 | stire | [Fostul premier moldovean Iurie Leancă, condamnat la șase ani de închisoare, în dosarul concesionării Aeroportului Chișinău lui Ilan Șor](https://hotnews.ro/iurie-leanca-condamnat-6-ani-inchisoare-in-dosarul-concesionarii-aerportului-chisinau-2418020) | HotNews.ro | [zdg.md](https://www.zdg.md/stiri/ultima-ora-iurie-leanca-si-valeriu-lazar-condamnati-la-cate-6-si-5-ani-de-inchisoare-in-dosarul-concesionarii-aerportului-chisinau-fostul-premier-nu-s-a-prezentat-la-sedinta/) |

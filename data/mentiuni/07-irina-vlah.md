@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 02.12.2026 10:02. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 02.12.2026 12:17. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-02 | stire | [Irina Vlah își va prezenta în localitățile din țară cartea despre activitatea sa politică](https://ipn.md/irina-vlah-isi-va-prezenta-in-localitatile-din-tara-cartea-despre-activitatea-sa-politica/) | ipn.md | — |
+| 2026-12-02 | stire | [(video) Irina Vlah, lidera Partidului Republican „Inima Moldovei”, a lansat cartea „Direct în Inimă”: A venit timpul să vă povestesc totul](https://unimedia.info/ro/news/075672d2afb8f802/video-irina-vlah-lidera-partidului-republican-inima-moldovei-a-lansat-cartea-direct-in-inima-a-venit-timpul-sa-va-povestesc-totul.html) | Unimedia | — |
+| 2026-12-02 | stire | [Ирина Влах представит в населённых пунктах страны книгу о своей политической деятельности](https://ipn.md/ru/irina-vlah-predstavit-v-naselyonnyh-punktah-strany-knigu-o-svoej-politicheskoj-deyatelnosti/) | ipn.md | — |
 | 2026-12-01 | stire | [Conferință de presă / Irina Vlah](https://ipn.md/conferinta-de-presa-irina-vlah-2/) | ipn.md | — |
 | 2026-12-01 | stire | [Пресс-конференция / Ирина Влах](https://ipn.md/ru/press-konferencziya-irina-vlah/) | ipn.md | — |
 | 2026-12-01 | stire | [Irina Vlah: Restricţiile de activitate impuse Partidului ”Inima Moldovei” vor expira pe data de 25 septembrie](http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source) | realitatea.md | — |
