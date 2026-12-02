@@ -80,6 +80,7 @@ SET = load(os.path.join(SITE, "setari.json"), {}) or {}
 PORTRETE = bool(SET.get("portrete", False))
 TITLU = SET.get("titlu", "Registrul sancțiunilor RM 2026")
 ADRESA = SET.get("adresa", "https://monitor-sanctiuni.pages.dev").rstrip("/")
+TITLU_FILA = SET.get("titlu_fila", "")  # textul din fila browserului, același pe toate paginile
 EXCEL = "/registru/OSINT-MD_Registru.xlsx"  # regenerat la fiecare construire a site-ului
 
 CATALOG = load(os.path.join(CONT, "meta.json"), [])
@@ -512,6 +513,33 @@ def build_conexiuni():
     return len(date["legaturi"])
 
 
+def fila():
+    """Titlul și iconița din fila browserului, puse la fel pe toate paginile (inclusiv fișe și schemă)."""
+    import base64
+    fav = os.path.join(SITE, "favicon.png")
+    icon = ""
+    if os.path.exists(fav):
+        icon = '<link rel="icon" type="image/png" href="data:image/png;base64,%s">' % base64.b64encode(open(fav, "rb").read()).decode()
+    for root, _, files in os.walk(OUT):
+        for fn in files:
+            if not fn.endswith(".html"):
+                continue
+            fp = os.path.join(root, fn)
+            doc = open(fp, encoding="utf-8").read()
+            head, sep, rest = doc.partition("</head>")
+            if not sep:  # pagini fără <head> explicit (ex. raportul): până la primul <body> sau titlul existent
+                m = re.search(r"<body\b|(?<=</title>)", doc)
+                if not m:
+                    continue
+                head, sep, rest = doc[:m.start()], "", doc[m.start():]
+            head = re.sub(r'<link rel="icon"[^>]*>', "", head)
+            if TITLU_FILA:
+                head, n = re.subn(r"<title>.*?</title>", "<title>%s</title>" % E(TITLU_FILA), head, count=1, flags=re.S)
+                if not n:
+                    head += "<title>%s</title>" % E(TITLU_FILA)
+            open(fp, "w", encoding="utf-8").write(head + icon + sep + rest)
+
+
 def build_excel():
     import sys
     sys.path.insert(0, SITE)
@@ -548,6 +576,7 @@ def main():
     build_reports()
     build_registru()
     build_excel()
+    fila()
     print("Conexiuni: %d legături găsite în fișe." % nl)
     n = sum(len(fs) for _, _, fs in os.walk(OUT))
     print("Site construit în public/: %d fișiere, portrete %s." % (n, "afișate" if PORTRETE else "ascunse"))
