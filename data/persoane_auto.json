@@ -1,7 +1,30 @@
 {
  "_cum_functioneaza": "propuse = persoane găsite automat, NEurmărite încă. Ca să urmăriți una, copiați-i numele exact în lista aprobate. Ca să nu mai fie propusă, scrieți-l în excluse. persoane = cele deja urmărite după aprobare.",
  "persoane": [],
- "propuse": [],
+ "propuse": [
+  {
+   "name": "Iurie Leancă",
+   "variants": [
+    "Iurie Leancă"
+   ],
+   "propus": "2026-12-02",
+   "linked_to": [
+    "Ilan Șor",
+    "Vladimir Plahotniuc"
+   ],
+   "motiv": [
+    "Fostul premier moldovean Iurie Leancă a fost condamnat la 6 ani de închisoare pentru concesionarea aeroportului Chişinău în beneficiul lui Şor şi Plahotniuc. Leancă ar fi părăsit Republica Moldova la 19 noiembrie",
+    "Iurie Leancă, de la parteneriatul cu Victor Ponta la relația cu Plahotniuc. Fostul premier moldovean, condamnat la șase ani de închisoare",
+    "De la concesionare la condamnare. Justiție după 13 ani în dosarul înstrăinării Aeroportului Chișinău către Șor, cu trei condamnați anunțați în căutare"
+   ],
+   "articole": [
+    "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNMDVGYVQ0TUtEUGI2QUJmZG1QTmhLajl3OUxnZUg0RWE4Z2swMDNqN25hSGlGVlJTTERldUpMSURXZl9lVm9YRDJhTzY5WVAzU2VGWWtvWl9WMkZRYS1waFBxVl9hUWZ0ajFvMFZTREs0bXJMY2RqeXJlWjBGSUlZbjR0WWd4aWZTSE9zb3R0YzVtNzFnUTZHQ25LdmxjZ2sweW5aQ2NVOHdzcnhhTFdoYS1EcEdzTnBlbUlBWF9wTW9CeWNHdkNtNGpZM3hSSFJkZS16M2ppaGFOblBVRUlMSjc1MnBJNENSek02a2p1dUIyd3QwWWVjd3piQWNxUWYzS1ZjZGVVc01uTlFmTV9WTUVSbFpyVERqaW9SY1luOHM5bVZIOGhiMzNLcW9ZSllEN1hZZ00teGVDTm9vWXhiUzRiMW1sTVhqMjhVZEhLMzFSZw?oc=5",
+    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPekVNWTdJaFcxWnJFdDg1RnRiLUtFaUpWMVV5cVhWYUFjOE1FbERVOGdKOXRINE10Y19SelN1dUtQVEY4cmt2M0d6QjhjNWhEY2NIbERUSm14Uzk1TzJCLV9aSE1SVWhlYWdTOVN6MktmWmZ1bGF3aEg5aWVOY2YwM0pXM0hMWG5iQ3ZlYmp5ZUlEMTNZSXpDUUtPQ3JOSkhBSExBUVAzWFZLMGZtWWF6MC1jRDNMQ0dPUTZ5X0Z2cjBzMy1OaWE3NFJJcFo0eVB1NXlRQW9ELWpYbmpGbWd2RjJvWTlSYUt5dzZlLVYyTzdiQ1c2c1BrcGpR?oc=5",
+    "https://www.zdg.md/investigatii/dosar/de-la-concesionare-la-condamnare-justitie-dupa-13-ani-in-dosarul-instrainarii-aeroportului-chisinau-catre-sor-cu-trei-condamnati-anuntati-in-cautare/"
+   ],
+   "context_required": []
+  }
+ ],
  "aprobate": [],
  "excluse": []
 }
