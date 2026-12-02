@@ -192,6 +192,15 @@
       "min_lines": 20,
       "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie", "[Vv]izualiz", "[Dd]escărc"],
       "_nota": "Adresă confirmată de utilizator la 01.12.2026. Orice rând nou e semnalat (lista privește Moldova). Dacă pagina are sub 20 de rânduri de text (se încarcă prin JavaScript), apare o alertă în canalul privat; atunci trebuie folosit linkul direct de descărcare (CSV/JSON) al setului de date."
+    },
+    {
+      "key": "gestionare-sanctiuni",
+      "label": "Sistemul de gestionare a sancțiunilor (gestionare-sanctiuni.gov.md)",
+      "type": "page",
+      "url": "https://gestionare-sanctiuni.gov.md/",
+      "min_lines": 20,
+      "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"],
+      "_nota": "Adăugată la 02.12.2026 la cererea utilizatoarei. Sursă oficială a R. Moldova; orice rând nou e semnalat. Dacă pagina are sub 20 de rânduri de text (se încarcă prin JavaScript), apare o alertă în canalul privat și trebuie găsită adresa directă a listei."
     }
   ]
 }

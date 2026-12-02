@@ -474,8 +474,13 @@ def build_registru():
                    % (E(s["url"]), E(s["url"]), ", ".join('<a href="/fise/%s.html">%s</a>' % (d, E(names[d])) if d in names else E(str(d)) for d in s["fise"]))
                    for s in surse)
     extra = ' · <a href="/registru/registru_original.xlsx">descarcă registrul Excel original</a>' if os.path.exists(os.path.join(CONT, "registru_original.xlsx")) else ""
+    # sursele oficiale verificate automat de monitorizare (din config.json), ex. gestionare-sanctiuni.gov.md
+    cfg = load(os.path.join(ROOT, "config.json"), {}) or {}
+    oficiale = [x for x in cfg.get("sources", []) if x.get("type") in ("page", "sanctions_list") and x.get("enabled", True)]
+    orows = "".join('<li><a href="%s" rel="noopener" target="_blank">%s</a></li>' % (E(x.get("record_url") or x["url"]), E(x.get("label") or x["url"])) for x in oficiale)
     write("registru/surse.html", page("Indexul surselor",
-          '<h1>Indexul surselor</h1><p class="muted">%d surse citate în fișe%s.</p><ul class="plain">%s</ul>' % (len(surse), extra, rows)))
+          '<h1>Indexul surselor</h1><h2>Surse oficiale verificate automat</h2><p class="muted">Monitorizarea le verifică de 4 ori pe zi și semnalează schimbările.</p>'
+          '<ul class="plain">%s</ul><h2>Surse citate în fișe</h2><p class="muted">%d surse citate în fișe%s.</p><ul class="plain">%s</ul>' % (orows, len(surse), extra, rows)))
 
 
 def build_conexiuni():
