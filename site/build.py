@@ -38,6 +38,12 @@ def load(path, default=None):
 
 
 def write(rel, text):
+    if "data-nav" in text:  # marchează în meniu secțiunea paginii curente
+        cur = "/" + rel.replace(os.sep, "/")
+        cur = cur[:-10] if cur.endswith("/index.html") else cur
+        hrefs = re.findall(r'<a href="([^"]+)" data-nav>', text)
+        best = "/" if cur.startswith("/persoane/") else max((h for h in hrefs if cur.startswith(h)), key=len, default="")
+        text = re.sub(r'<a href="([^"]+)" data-nav>', lambda m: '<a href="%s"%s>' % (m.group(1), ' class="on"' if m.group(1) == best else ""), text)
     path = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as fh:
@@ -119,46 +125,101 @@ def count30(pid):
 # ---------------------------------------------------------------- aspect
 
 CSS = """
-:root{--bg:#eef3f9;--card:#fff;--ink:#1d2f45;--muted:#5b6f86;--line:#d6e1ee;--brand:#142f50;--accent:#1458a4;--chip:#e3ecf7;--warn:#fff6e0;--warnline:#e8c766}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1824;--card:#16233a;--ink:#e3ebf5;--muted:#9db0c8;--line:#26395a;--brand:#0b1a2d;--accent:#7fb3f5;--chip:#1f3150;--warn:#2b2614;--warnline:#6e5a1e}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-header.top{background:var(--brand);color:#fff;padding:14px 16px}
-header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
-header.top .brand{font-weight:750;letter-spacing:.4px;color:#fff}
-header.top .priv{font-size:12px;background:#ffffff22;border-radius:20px;padding:2px 10px}
-nav.menu{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}nav.menu a{color:#cfe0f3}nav.menu a.xl{background:#15803d;color:#fff;border-radius:6px;padding:0 8px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 16px}main.wrap{padding-top:22px;padding-bottom:40px}
-h1{font-size:26px;line-height:1.25;margin:0 0 6px}h2{font-size:19px;margin:28px 0 10px}
+:root{--bg:#f4f6fb;--card:#fff;--ink:#0f172a;--ink2:#334155;--muted:#64748b;--line:#e2e8f0;--line2:#eef2f7;
+--brand:#4f46e5;--brand2:#7c3aed;--accent:#4f46e5;--cyan:#06b6d4;--chip:#eef2f7;--warn:#fffbeb;--warnline:#f3d98b;
+--r:16px;--shadow:0 1px 2px rgba(15,23,42,.05),0 10px 30px -14px rgba(15,23,42,.18);
+--font:Inter,"Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+*{box-sizing:border-box}html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:14.5px/1.55 var(--font);-webkit-font-smoothing:antialiased;
+background:radial-gradient(1200px 500px at 100% -10%,#dff6fb 0%,rgba(223,246,251,0) 60%),radial-gradient(900px 500px at 30% -20%,#ecebff 0%,rgba(236,235,255,0) 60%),var(--bg);background-attachment:fixed}
+body.app{display:flex;min-height:100vh}
+a{color:var(--brand);text-decoration:none;font-weight:500}a:hover{text-decoration:underline}
+/* ---------- bara laterală ---------- */
+aside.side{width:248px;flex:none;background:linear-gradient(180deg,#0b1020 0%,#171847 100%);color:#c7d2fe;padding:24px 16px 18px;
+display:flex;flex-direction:column;gap:2px;position:sticky;top:0;height:100vh;overflow:auto}
+.brand{display:flex;align-items:center;gap:12px;margin:0 4px 24px;color:#fff}.brand:hover{text-decoration:none}
+.brand .logo{width:56px;height:56px;flex:none;border-radius:16px;object-fit:cover;border:2px solid rgba(165,180,252,.55);
+box-shadow:0 0 18px rgba(34,211,238,.35);transition:transform .25s ease}.brand:hover .logo{transform:translateY(-2px) rotate(-3deg)}
+.brand b{display:block;color:#fff;font-size:20px;font-weight:800;letter-spacing:.04em;line-height:1.15}
+.brand small{display:block;color:#94a3b8;font-size:12.5px;line-height:1.35;margin-top:3px}
+.nav-label{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:#64748b;margin:16px 12px 6px;font-weight:600}
+nav.menu{display:flex;flex-direction:column;gap:2px}
+nav.menu a{display:flex;align-items:center;gap:10px;color:#cbd5e1;padding:9px 12px;border-radius:12px;font-weight:500;font-size:14.5px;transition:background .15s,color .15s}
+nav.menu a i{width:8px;height:8px;border-radius:50%;background:#475569;flex:none;transition:background .15s,box-shadow .15s}
+nav.menu a:hover{background:rgba(255,255,255,.06);color:#fff;text-decoration:none}
+nav.menu a.on{background:rgba(99,102,241,.24);color:#fff;box-shadow:inset 0 0 0 1px rgba(165,180,252,.18)}
+nav.menu a.on i{background:#a5b4fc;box-shadow:0 0 0 4px rgba(165,180,252,.18)}
+nav.menu a.xl{margin:14px 4px 0;justify-content:center;color:#fff;font-weight:600;background:linear-gradient(135deg,#f43f5e,#e11d48);
+box-shadow:0 8px 18px -8px rgba(225,29,72,.75)}nav.menu a.xl i{display:none}nav.menu a.xl:hover{filter:brightness(1.07)}
+.side-foot{margin-top:auto;padding:18px 8px 0;font-size:12px;color:#64748b;line-height:1.5}
+.side-foot .priv{display:inline-block;background:rgba(244,63,94,.16);color:#fda4af;border-radius:999px;padding:2px 10px;font-weight:600;margin-bottom:6px}
+/* ---------- conținut ---------- */
+main.content{flex:1;min-width:0;padding:28px 32px 0}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px;font-weight:700;letter-spacing:-.02em}
+h2{font-size:17px;margin:30px 0 12px;font-weight:700;letter-spacing:-.01em}
+h3{font-weight:600}
 .muted{color:var(--muted)}.small{font-size:13px}
-.note{background:var(--warn);border:1px solid var(--warnline);border-radius:10px;padding:10px 14px;font-size:14px;margin:14px 0}
-.stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;min-width:140px}
-.stat b{display:block;font-size:22px}
-.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
-input[type=search],select{font:inherit;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.note{background:var(--warn);border:1px solid var(--warnline);border-left:4px solid #f59e0b;border-radius:12px;padding:11px 15px;font-size:14px;margin:16px 0;color:#713f12}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:18px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:15px 18px;position:relative;overflow:hidden;box-shadow:var(--shadow);
+font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+.stat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--brand),var(--cyan))}
+.stat b{display:block;font-size:26px;font-weight:700;letter-spacing:-.02em;color:var(--ink);text-transform:none;font-variant-numeric:tabular-nums;margin-bottom:2px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0}
+input[type=search],input[type=text],select{font:inherit;font-size:15px;padding:12px 15px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);outline:none;transition:border-color .15s,box-shadow .15s}
+input[type=search]:focus,input[type=text]:focus,select:focus{border-color:#a5b4fc;box-shadow:0 0 0 4px rgba(79,70,229,.12)}
 input[type=search]{flex:1;min-width:220px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;gap:12px;color:inherit}
-.card:hover{text-decoration:none;border-color:var(--accent)}
-.av{width:56px;height:56px;border-radius:12px;flex:none;object-fit:cover;object-position:50% 25%;background:var(--chip);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--muted)}
-.av.big{width:120px;height:120px;font-size:30px}
-.card h3{margin:0;font-size:16px}.card p{margin:4px 0 0;font-size:13px;color:var(--muted)}
-.chip{display:inline-block;background:var(--chip);border-radius:20px;padding:1px 9px;font-size:12px;margin:4px 4px 0 0}
-.chip.hot{background:#d9480f;color:#fff}
-.head{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;gap:13px;color:inherit;box-shadow:var(--shadow);font-weight:400;
+transition:transform .12s,box-shadow .15s,border-color .15s}
+.card:hover{text-decoration:none;border-color:#c7d2fe;transform:translateY(-2px);box-shadow:0 1px 2px rgba(15,23,42,.05),0 18px 34px -16px rgba(79,70,229,.35)}
+.av{width:56px;height:56px;border-radius:14px;flex:none;object-fit:cover;object-position:50% 25%;background:var(--chip);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--muted);box-shadow:0 0 0 1px var(--line)}
+.av.big{width:132px;height:132px;font-size:30px;border-radius:18px}
+.card h3{margin:0;font-size:15.5px;letter-spacing:-.01em}.card p{margin:4px 0 0;font-size:13px;color:var(--muted)}
+.chip{display:inline-block;background:#eef2ff;color:#3730a3;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;margin:6px 4px 0 0}
+.chip.hot{background:#fee2e2;color:#991b1b}
+.head{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.head::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--brand),var(--brand2),var(--cyan))}
 .head .info{flex:1;min-width:240px}
-dl.facts{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:10px 0 0;font-size:14px}dl.facts dt{color:var(--muted)}dl.facts dd{margin:0}
-.btn{display:inline-block;background:var(--accent);color:#fff;border-radius:10px;padding:8px 14px;font-weight:600;margin:12px 8px 0 0}
-.btn.alt{background:var(--chip);color:var(--ink)}.btn:hover{text-decoration:none;opacity:.9}
-ul.news{list-style:none;padding:0;margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px}
-ul.news li{padding:10px 14px;border-top:1px solid var(--line)}ul.news li:first-child{border-top:0}
-ul.news .meta{font-size:12.5px;color:var(--muted)}
-.prose{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 18px}
-.prose p{margin:12px 0}.prose h3{margin:18px 0 6px;font-size:16px}
-ul.plain{padding-left:20px}ul.plain li{margin:4px 0;word-break:break-word}
-footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;padding:18px 0 30px}
+dl.facts{display:grid;grid-template-columns:max-content 1fr;gap:0;margin:14px 0 0;font-size:14px;border-top:1px solid var(--line2)}
+dl.facts dt,dl.facts dd{padding:8px 0;border-bottom:1px solid var(--line2)}
+dl.facts dt{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;font-weight:600;padding-right:22px;padding-top:10px}dl.facts dd{margin:0}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-radius:12px;padding:10px 17px;font-weight:600;margin:14px 8px 0 0;
+box-shadow:0 8px 18px -8px rgba(79,70,229,.7);transition:transform .08s,filter .15s}
+.btn.alt{background:#eef2ff;color:var(--brand);box-shadow:none}.btn:hover{text-decoration:none;filter:brightness(1.06)}.btn:active{transform:translateY(1px)}
+ul.news{list-style:none;padding:0;margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+ul.news li{padding:12px 18px;border-top:1px solid var(--line2);transition:background .12s}ul.news li:first-child{border-top:0}
+ul.news li:hover{background:#f5f7ff}ul.news li>a{color:var(--ink);font-weight:600}
+ul.news .meta{font-size:12.5px;color:var(--muted);margin-top:2px}
+.prose{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px 24px;box-shadow:var(--shadow)}
+.prose p{margin:12px 0}.prose h3{margin:20px 0 6px;font-size:16px}
+ul.plain{padding:14px 18px 14px 38px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}ul.plain li{margin:5px 0;word-break:break-word}
+footer{color:var(--muted);font-size:12.5px;padding:22px 0 30px;margin-top:34px;border-top:1px solid var(--line)}
 .hidden{display:none!important}
-@media (max-width:560px){h1{font-size:22px}.av.big{width:88px;height:88px}}
+@media (max-width:900px){body.app{flex-direction:column}
+aside.side{width:auto;height:auto;position:static;padding:14px 14px 10px;gap:0}
+.brand{margin:0 0 10px}.brand .logo{width:42px;height:42px;border-radius:12px}.brand b{font-size:17px}
+.nav-label,.side-foot{display:none}
+nav.menu{flex-direction:row;flex-wrap:wrap;gap:4px}nav.menu a{padding:6px 10px;font-size:13.5px}nav.menu a i{display:none}
+nav.menu a.xl{margin:0}
+main.content{padding:20px 16px 0}}
+@media (max-width:560px){h1{font-size:22px}.av.big{width:92px;height:92px}.stats{grid-template-columns:repeat(3,1fr);gap:8px}.stat{padding:12px;font-size:10px;letter-spacing:.03em}.stat b{font-size:21px}}
+"""
+
+# tema aplicată și documentelor importate (fișe, raport, acte, evenimente), peste stilul lor propriu
+DOC_CSS = """
+body{font-family:Inter,"Segoe UI",system-ui,sans-serif!important;background:#f4f6fb!important;color:#0f172a!important;-webkit-font-smoothing:antialiased}
+a{color:#4f46e5!important}
+.top,main>header{background:linear-gradient(120deg,#0b1020 0%,#171847 70%,#312e81 100%)!important;color:#fff!important;border:0!important}
+.hero-title{background:linear-gradient(110deg,#4f46e5,#7c3aed)!important;color:#fff!important}
+.hero,.panel,.card,section{border:1px solid #e2e8f0!important;border-radius:16px!important;box-shadow:0 1px 2px rgba(15,23,42,.05),0 10px 30px -14px rgba(15,23,42,.18)!important}
+nav a,.chip{background:#eef2ff!important;border:1px solid #e0e7ff!important;border-radius:999px!important;color:#3730a3!important;text-decoration:none!important;font-weight:600}
+.notice{background:#eef2ff!important;border-left:4px solid #4f46e5!important;border-radius:12px!important}
+input{border-radius:12px!important;border:1px solid #e2e8f0!important}
+th{background:#f8fafc!important;color:#64748b!important;text-transform:uppercase;font-size:11.5px;letter-spacing:.06em}
+.kpi{position:relative;overflow:hidden}.kpi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,#4f46e5,#06b6d4)}
+#topbar-osint a{color:#fff!important;text-decoration:none!important}#topbar-osint a:hover{text-decoration:underline!important}
 """
 
 NAV = [("/", "Persoane"), ("/conexiuni/", "Conexiuni"), ("/stiri.html", "Știri"), ("/rapoarte/", "Sumare lunare"),
@@ -170,20 +231,38 @@ DISCLAIMER = ("Persoanele fără condamnare definitivă sunt prezumate nevinovat
               "publicație nu confirmă conținutul acesteia.")
 
 
+GRUPURI = [("Registru", NAV[:4]), ("Documente", NAV[4:8])]
+_m = re.match(r"\[(.+?)\]\s*(.+)", TITLU)
+BRAND = (_m.group(1), _m.group(2)) if _m else (TITLU, "")
+
+
+def _logo():
+    import base64
+    f = os.path.join(SITE, "favicon.png")
+    if not os.path.exists(f):
+        return ""
+    return '<img class="logo" alt="" src="data:image/png;base64,%s">' % base64.b64encode(open(f, "rb").read()).decode()
+
+
+LOGO = _logo()
+
+
 def page(title, body, desc=""):
-    nav = "".join('<a href="%s"%s>%s</a>' % (h, ' class="xl" download' if h == EXCEL else "", E(t)) for h, t in NAV)
+    side = "".join('<div class="nav-label">%s</div><nav class="menu">%s</nav>'
+                   % (E(g), "".join('<a href="%s" data-nav><i></i>%s</a>' % (h, E(t)) for h, t in items))
+                   for g, items in GRUPURI)
+    side += '<nav class="menu"><a class="xl" href="%s" download>⬇ Descarcă Excel</a></nav>' % EXCEL
     return ("<!doctype html><html lang=\"ro\"><head><meta charset=\"utf-8\">"
             "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
             "<meta name=\"robots\" content=\"noindex,nofollow\">"
             "<title>%s · %s</title><meta name=\"description\" content=\"%s\">"
-            "<link rel=\"stylesheet\" href=\"/stil.css\"></head><body>"
-            "<header class=\"top\"><div class=\"wrap\"><a class=\"brand\" href=\"/\">%s</a>"
-            "<span class=\"priv\">privat</span><nav class=\"menu\">%s</nav></div></header>"
-            "<main class=\"wrap\">%s</main>"
-            "<footer><div class=\"wrap\">%s<br>Actualizat: %s (ora Chișinăului). "
-            "Pagină privată, nu o distribui.</div></footer></body></html>"
-            ) % (E(title), E(TITLU), E(desc), E(TITLU), nav, body, E(DISCLAIMER),
-                 AZI.strftime("%d.%m.%Y %H:%M"))
+            "<link rel=\"stylesheet\" href=\"/fonturi.css\"><link rel=\"stylesheet\" href=\"/stil.css\"></head><body class=\"app\">"
+            "<aside class=\"side\"><a class=\"brand\" href=\"/\">%s<span><b>%s</b><small>%s</small></span></a>%s"
+            "<div class=\"side-foot\"><span class=\"priv\">privat</span><br>Actualizat: %s<br>(ora Chișinăului)</div></aside>"
+            "<main class=\"content\"><div class=\"wrap\">%s"
+            "<footer>%s<br>Pagină privată, nu o distribui.</footer></div></main></body></html>"
+            ) % (E(title), E(TITLU), E(desc), LOGO, E(BRAND[0]), E(BRAND[1]), side,
+                 AZI.strftime("%d.%m.%Y %H:%M"), body, E(DISCLAIMER))
 
 
 def avatar(c, big=False):
@@ -341,8 +420,19 @@ def build_person(i, c):
     write("persoane/%s/index.html" % pid, page(c["nume"], "".join(body), c["rezumat"]))
 
 
-BAR = ('<div style="position:sticky;top:0;z-index:99;background:#142f50;color:#fff;font:14px system-ui,sans-serif;'
-       'padding:8px 16px;display:flex;gap:16px;flex-wrap:wrap"><a style="color:#fff!important" href="/">← %s</a>%s</div>')
+BAR = ('<div id="topbar-osint" style="position:sticky;top:0;z-index:99;background:linear-gradient(120deg,#0b1020,#171847 70%%,#312e81);'
+       'color:#fff;font:500 14px Inter,system-ui,sans-serif;padding:9px 18px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;'
+       'box-shadow:0 6px 20px -12px rgba(15,23,42,.6)"><a style="color:#fff!important;font-weight:700;text-decoration:none" href="/">← %s</a>%s</div>')
+THEME = '<link rel="stylesheet" href="/fonturi.css"><style>%s</style>' % DOC_CSS
+
+
+def tema(doc):
+    """Aplică tema site-ului peste un document importat (după stilurile lui, ca să aibă prioritate)."""
+    if "</head>" in doc:
+        return doc.replace("</head>", THEME + "</head>", 1)
+    if re.search(r"<body\b", doc):
+        return re.sub(r"(<body[^>]*>)", lambda m: THEME + m.group(1), doc, count=1)
+    return doc.replace('<div id="topbar-osint"', THEME + '<div id="topbar-osint"', 1)
 
 
 def build_fisa(c):
@@ -357,7 +447,7 @@ def build_fisa(c):
     bar = BAR % (E(TITLU), '<a style="color:#cfe0f3!important" href="/persoane/%s/">Pagina persoanei și știrile recente</a>' % c["id"])
     doc = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + bar, doc, count=1)
     doc = doc.replace("<head>", '<head><meta name="robots" content="noindex,nofollow">', 1)
-    write("fise/%s.html" % c["id"], doc)
+    write("fise/%s.html" % c["id"], tema(doc))
 
 
 def all_news():
@@ -469,8 +559,11 @@ def build_registru():
         with open(f, encoding="utf-8") as fh:
             doc = fh.read()
         bar = BAR % (E(TITLU), "".join('<a style="color:#cfe0f3!important" href="/registru/%s.html">%s</a>' % (k, v) for k, v in titles.items()))
-        doc = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + bar, doc, count=1)
-        write("registru/%s.html" % name, doc)
+        if re.search(r"<body\b", doc):
+            doc = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + bar, doc, count=1)
+        else:  # raportul nu are <body> explicit
+            doc = doc.replace("<main", bar + "<main", 1)
+        write("registru/%s.html" % name, tema(doc))
     surse = load(os.path.join(CONT, "surse.json"), []) or []
     names = {c["id"]: c["nume"] for c in CATALOG}
     rows = "".join('<li><a href="%s" rel="noopener" target="_blank">%s</a> <span class="muted small">%s</span></li>'
@@ -557,6 +650,7 @@ def main():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     write("stil.css", CSS)
+    shutil.copy(os.path.join(SITE, "fonturi.css"), os.path.join(OUT, "fonturi.css"))
     # Cloudflare: nimic nu se indexează, nimic nu se păstrează în cache-uri publice
     write("_headers", "/*\n  X-Robots-Tag: noindex, nofollow\n  Cache-Control: private, no-cache\n  Referrer-Policy: no-referrer\n")
     write("robots.txt", "User-agent: *\nDisallow: /\n")
