@@ -107,6 +107,10 @@ Verificare pe calculator: `python3 site/build.py`, apoi `cd public && python3 -m
    - Login method: **One-time PIN** (codul vine pe email).
 5. Deschideți adresa: Cloudflare cere emailul, trimite un cod, apoi arată site-ul. Cine nu e pe listă nu vede nimic. Pentru a adăuga pe cineva: Access → Applications → aplicația → Policies → adăugați emailul.
 
+### Descărcare Excel (din 02.12.2026)
+
+Butonul verde **⬇ Excel** (în meniu și pe pagina principală) descarcă `registru/OSINT-MD_Registru.xlsx`, refăcut la fiecare construire a site-ului de `site/excel.py` (fără biblioteci externe). Foi: **Integrator** (câte un rând pe persoană, cu link spre foaia ei), câte o foaie pe persoană (profil, fișa pe secțiuni, conexiuni, evenimente datate, mențiuni în presă, surse oficiale), apoi **Știri_toate** și **Conexiuni_toate**.
+
 ### Meniul „Conexiuni” (din 01.12.2026)
 
 Pagina `/conexiuni/`: bifezi persoanele din registru, apoi conexiunile găsite în fișele lor (alte persoane, firme și media, partide și organizații, țări, cine a impus sancțiuni), iar butonul **Generează conexiunea grafică** deschide schema interactivă (nod central; dispuneri: „păpădie”, graf CTI pe categorii, rețea ego concentrică, fascicule de muchii, analiză de legături cu căutare, filtre și dublu-clic pentru extindere, arbore ierarhic, rețea liberă; din 02.12.2026 și: hiper-graf temporal pe ani, comunități cu rezumate (GraphRAG, fără AI generativ: textul vine din fișe), cadrul DISARM (încadrare orientativă), flux financiar (fișele nu conțin tranzacții cripto, doar legăturile financiare descrise) și încredere pe legături (Zero-Trust, cu variantele numelui); clic pe o linie = frazele din fișă care o susțin, **Descarcă imagine 4K** = PNG 3840×2160).
