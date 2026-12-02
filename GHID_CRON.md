@@ -75,3 +75,12 @@ Cheia îi permite lui cron-job.org **doar** să pornească rulările din acest r
 - Dacă GitHub își revine și pornește și el rularea, nu e nicio problemă: o știre deja trimisă nu se mai trimite a doua oară.
 - În cron-job.org, la **History**, vedeți fiecare apel. Răspunsul 204 înseamnă că rularea a pornit.
 - Pentru oprire temporară: în cron-job.org, la cronjob, comutatorul **Enabled**.
+
+## Partea D: anunțuri când ceva nu merge (2 minute, recomandat)
+
+1. În cron-job.org, deschideți cronjob-ul **Monitorizare sancțiuni** → tabul **Notifications** (sau **Settings → Notifications**).
+2. Bifați **Notify me when execution fails** (și, dacă apare, **when the cronjob will be disabled because of too many failures**). Salvați. Veți primi email dacă GitHub refuză apelul, de exemplu când cheia a expirat.
+3. Monitorizarea vă anunță singură în canalul privat de ciorne:
+   - când au fost ratate rulări (au trecut peste 11 ore de la rularea precedentă);
+   - cu 14, 7, 3 și 1 zile înainte să expire cheia GitHub.
+4. Când faceți o cheie nouă (partea A), puneți-o în ambele cronjob-uri (antetul `Authorization`) și scrieți noua dată de expirare în `config.json`, la `"cron_key_expires"` (format `AAAA-LL-ZZ`).

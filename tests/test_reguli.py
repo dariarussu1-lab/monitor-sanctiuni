@@ -126,5 +126,34 @@ for i, t in enumerate(titluri):
         pastrate += 1
 check("8 titluri despre 4 evenimente → 4 știri", pastrate, 4)
 
+# 9. propuneri: perechi despărțite de semne de punctuație nu sunt nume
+for t, want in [("(video) Spatari: „Datoria de stat o vor plăti.” Chicu: „Cui îi citești lecții?", []),
+                ("Alegerile din UTA Găgăuzia: Hai, Alexandre, lasă-te de Șor", []),
+                ("Iurie Leancă, de la parteneriatul cu Victor Ponta", ["Iurie Leancă", "Victor Ponta"])]:
+    check(f"nume extrase din „{t[:40]}”", m.extract_names(t), want)
+
+# 10. alerte de sănătate: rulări ratate și cheia cron-job.org
+m.TZ = m.ZoneInfo("Europe/Chisinau")
+now = dt.datetime(2027, 1, 4, 10, tzinfo=dt.timezone.utc)
+st = {"last_run": (now - dt.timedelta(hours=20)).isoformat()}
+msgs = m.health_alerts(st, {"cron_key_expires": "2027-01-11"}, now)
+check("rulări ratate + cheia expiră peste 7 zile → 2 mesaje", (len(msgs), "ratate" in msgs[0], "7 zile" in msgs[1]),
+      (2, True, True))
+check("același mesaj despre cheie nu se repetă în aceeași zi",
+      m.health_alerts(st, {"cron_key_expires": "2027-01-11"}, now + dt.timedelta(hours=5)), [])
+check("fără alertă la 8 zile înainte", m.health_alerts({}, {"cron_key_expires": "2027-01-11"},
+                                                         dt.datetime(2027, 1, 3, 10, tzinfo=dt.timezone.utc)), [])
+
+# 11. linkurile reparate ajung și în sumare; fișa de verificare a ciornei
+links = m.repaired_links()
+g = next(iter(links), None)
+check("harta linkurilor reparate", links.get(g), "https://www.zdg.md/articol-real")
+check("linkul Google din sumar e înlocuit", m.swap_links(f'<a href="{g}">ZdG</a>', links),
+      '<a href="https://www.zdg.md/articol-real">ZdG</a>')
+uniq = [{"titlu": "CJUE a respins recursul lui Plahotniuc - ZdG", "link": "https://zdg.md/a"}]
+chk = m.draft_check({"sinteza": "x {1}", "teme": [{"titlu": "Plahotniuc", "text": "Curtea a decis {1}. Sancțiunile au fost anulate."}]}, uniq)
+check("ciorna: titlul citat și fraza fără sursă apar la verificare",
+      ("CJUE a respins recursul" in chk, "Sancțiunile au fost anulate." in chk), (True, True))
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

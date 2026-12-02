@@ -787,6 +787,26 @@ def repair_links(limit=40):
     return fixed, tried
 
 
+def repaired_links():
+    """{link news.google.com: adresa reală} din dosarele de mențiuni, pentru linkurile deja reparate."""
+    folder = os.path.join(DATA, "mentiuni")
+    out = {}
+    for f in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+        if f.endswith(".json"):
+            for x in load_json(os.path.join(folder, f), []):
+                if x.get("link_google") and "news.google." not in (x.get("link") or "news.google."):
+                    out[x["link_google"]] = x["link"]
+    return out
+
+
+def swap_links(text, links):
+    """Înlocuiește în text linkurile Google News cu adresele reale, unde sunt cunoscute."""
+    if not links or "news.google." not in text:
+        return text
+    return re.sub(r'https://news\.google\.com/[^\s"\)<]+',
+                  lambda m: links.get(html.unescape(m.group(0)), links.get(m.group(0), m.group(0))), text)
+
+
 def clean_mentions(matcher):
     """Curăță dosarele de mențiuni: scoate știrile care nu mai trec de regulile de potrivire (ex. „Rothenburg ob der
     Tauber”, o altă „Alina Juc” din Belarus) și dublurile (aceeași știre, aceeași zi). Întoarce numărul de rânduri scoase."""
@@ -873,11 +893,15 @@ def extract_names(text):
     """Perechi „Prenume Nume” dintr-un titlu. Sunt sărite perechile precedate de o funcție
     (procurorul, judecătoarea, avocatul, jurnalistul, ministrul...), ca să nu fie propuși
     pentru monitorizare oamenii care doar instrumentează sau comentează un caz."""
-    words = _WORD_RE.findall(text or "")
+    ms = list(_WORD_RE.finditer(text or ""))
+    words = [m.group(0) for m in ms]
     out = []
     for i in range(len(words) - 1):
         a, b = words[i], words[i + 1]
         if not ((_CAP_LAT.match(a) and _CAP_LAT.match(b)) or (_CAP_CYR.match(a) and _CAP_CYR.match(b))):
+            continue
+        # numele și prenumele sunt separate doar de spațiu: „Spatari: «Datoria»”, „Hai, Alexandre” nu sunt nume
+        if (text[ms[i].end():ms[i + 1].start()].strip() or ms[i].start() > 0 and text[ms[i].start() - 1] in "„«\"“'"):
             continue
         if a.isupper() and not b.isupper():
             continue
@@ -964,7 +988,8 @@ def promote_candidates(state, matcher, cfg):
     new = []
     for key, c in list(state.get("candidates", {}).items()):
         recent = [d for d in c.get("dates", []) if d >= limit]
-        if key in excluded or key in known or matcher.in_text(c["name"]):
+        if (key in excluded or key in known or matcher.in_text(c["name"])
+                or not any(c["name"] in extract_names(t) for t in c.get("titles", []) or [c["name"]])):
             state["candidates"].pop(key, None)
             continue
         if len(recent) >= rule["min_articles"] and len(c["outlets"]) >= rule["min_outlets"]:
@@ -1003,6 +1028,7 @@ def fmt_activated(p):
 
 RAV_SYSTEM = """Ești analist OSINT și redactezi în limba română un buletin lunar pentru un canal Telegram, citit pe telefon, despre persoanele sancționate în legătură cu Republica Moldova.
 Lucrezi exclusiv cu materialele furnizate (știri numerotate, modificări în listele de sancțiuni, rezumatele fișelor). Nu adăuga fapte din afara lor.
+Ai doar TITLURILE știrilor, nu textul lor: nu afirma mai mult decât spune titlul. Fiecare propoziție cu un fapt din perioadă (decizie, sentință, desemnare, anulare, declarație) are trimiterea {n} la știrea al cărei titlu o susține. Hotărârile instanțelor (cine, ce instanță, ce a decis, definitiv sau nu) le redai exact ca în titlu; dacă titlul e neclar, scrii „potrivit {n}” și nu tragi concluzii.
 Reguli de formulare: descrii ce „a declarat”, „a anunțat”, „a decis” fiecare actor. Pentru fapte nedovedite printr-o hotărâre definitivă folosești „este acuzat” sau „potrivit sursei”. Nu califica persoanele; desemnarea într-o listă de sancțiuni nu este o condamnare.
 Trimiterile la surse: scrii numărul știrii între acolade, {n}, exact în locul unde ar sta numele publicației; el va fi înlocuit automat cu numele publicației, ca hyperlink. Exemple: „relatează {12}”, „potrivit {3}”, „scrie {7}, iar {9} precizează că...”. Nu scrie separat numele publicației lângă {n} și nu face liste de surse.
 Răspunsul este DOAR un obiect JSON, fără alt text:
@@ -1266,6 +1292,10 @@ def monthly_report(period_arg, matcher, state, cfg, tg, backfill=True, admin=Non
         ok = admin.send(f"📝 <b>CIORNĂ, nepublicată: sumarul pentru {esc(label)}</b>\n" + note)
         for i, part in enumerate(parts):
             ok &= admin.send(part.rstrip() + (footer if i == len(parts) - 1 else ""), image_url=img if i == 0 else None)
+        check = draft_check(rav, uniq)
+        if check:
+            for piece in split_blocks(check, TG_LIMIT - 50):
+                admin.send(piece)
         return ok
     return send_parts(tg, parts, footer, img)
 
@@ -1290,7 +1320,8 @@ def publish_draft(tg, force=False):
         if d.get("publicat_anterior") and not force:
             print(f"Ciorna {d.get('perioada')}: perioada a fost deja publicată ({d['publicat_anterior']}); nu o retrimit.")
             return True
-        ok = send_parts(tg, d["parts"], d.get("footer", ""), d.get("img"))
+        links = repaired_links()
+        ok = send_parts(tg, [swap_links(x, links) for x in d["parts"]], d.get("footer", ""), d.get("img"))
         if ok:
             d["publicat"] = local().isoformat(timespec="minutes")
             save_json(path, d)
@@ -1382,6 +1413,49 @@ def rav_analysis(uniq, per, label, cfg):
         return json.loads(raw[raw.index("{"):raw.rindex("}") + 1])
     except ValueError:
         return {"sinteza": raw[:1500], "teme": [], "rav": {}, "de_urmarit": []}
+
+
+def draft_check(rav, uniq):
+    """Fișa de verificare pentru ciornă (doar în chatul de administrare): pentru fiecare temă, titlurile
+    știrilor citate, ca afirmațiile să poată fi comparate cu sursele; plus frazele fără nicio sursă."""
+    if not isinstance(rav, dict):
+        return ""
+    lines, loose = [], []
+    blocks = [("Sinteza", rav.get("sinteza", ""))] + [(t.get("titlu", ""), t.get("text", "")) for t in rav.get("teme", [])]
+    for title, text in blocks:
+        refs = [int(n) for n in re.findall(r"[{\[]\s*(\d+)", text or "")]
+        cited = [uniq[i - 1] for i in dict.fromkeys(refs) if 1 <= i <= len(uniq)]
+        if cited:
+            lines.append(f"<b>{esc(title)}</b>: " + "; ".join(f'„<a href="{esc(x["link"])}">{esc(clean_title(x["titlu"]))}</a>”'
+                                                              for x in cited[:3]))
+        for sent in re.split(r"(?<=[.!?])\s+", text or ""):
+            if sent.strip() and not re.search(r"[{\[]\s*\d+", sent) and title != "Sinteza":
+                loose.append(f"• {esc(sent.strip())}")
+    out = []
+    if lines:
+        out.append("🔎 <b>Verificare înainte de publicare</b>\nComparați fiecare temă cu titlurile știrilor citate:\n"
+                   + "\n".join(lines))
+    if loose:
+        out.append("⚠ <b>Fraze fără sursă, de verificat sau de scos:</b>\n" + "\n".join(loose[:8]))
+    return "\n\n".join(out)
+
+
+def refresh_report_links():
+    """Rescrie sumarele salvate (data/rapoarte/*.md) cu linkurile Google deja reparate."""
+    folder = os.path.join(DATA, "rapoarte")
+    links = repaired_links()
+    n = 0
+    for f in sorted(os.listdir(folder)) if os.path.isdir(folder) and links else []:
+        if f.endswith(".md"):
+            path = os.path.join(folder, f)
+            with open(path, encoding="utf-8") as fh:
+                old = fh.read()
+            new = swap_links(old, links)
+            if new != old:
+                with open(path, "w", encoding="utf-8") as fh:
+                    fh.write(new)
+                n += 1
+    return n
 
 
 def save_json(path, obj):
@@ -1486,6 +1560,34 @@ def error_alerts(state, report, repeat_hours=24):
     return "\n\n".join(parts)
 
 
+def health_alerts(state, cfg, now=None):
+    """Semnale despre automatizare, pentru chatul de administrare:
+    - au fost ratate rulări (de la rularea precedentă au trecut mai mult de `max_gap_hours` ore);
+    - cheia GitHub folosită de cron-job.org expiră curând (`cron_key_expires`, AAAA-LL-ZZ).
+    Întoarce lista de mesaje (fiecare trimis o singură dată)."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    out = []
+    last = state.get("last_run")
+    gap = cfg.get("max_gap_hours", 11)
+    if last:
+        hours = (now - dt.datetime.fromisoformat(last)).total_seconds() / 3600
+        if hours > gap:
+            out.append(f"⏰ <b>Monitorizare: rulări ratate</b>\nRularea precedentă a fost acum {hours:.0f} ore "
+                       f"({esc(local(dt.datetime.fromisoformat(last)).strftime('%d.%m %H:%M'))}). Probabil cron-job.org nu a "
+                       "pornit rulările: verificați acolo „History” și dacă cheia GitHub mai e valabilă (vezi GHID_CRON.md).")
+    state["last_run"] = now.isoformat(timespec="seconds")
+    exp = cfg.get("cron_key_expires")
+    if exp:
+        left = (dt.date.fromisoformat(exp) - local(now).date()).days
+        if left <= 14 and state.get("key_warned") != local(now).date().isoformat() and (left in (14, 7, 3, 1) or left <= 0):
+            state["key_warned"] = local(now).date().isoformat()
+            when = "a expirat" if left < 0 else ("expiră azi" if left == 0 else f"expiră peste {left} {'zi' if left == 1 else 'zile'}")
+            out.append(f"🔑 <b>Cheia GitHub pentru cron-job.org {when}</b> ({esc(exp)}).\nFără ea monitorizarea nu mai pornește "
+                       "singură. Faceți o cheie nouă (GHID_CRON.md, partea A), puneți-o în cron-job.org și scrieți noua dată "
+                       "de expirare la „cron_key_expires” în config.json.")
+    return out
+
+
 def fix_chat_id(v):
     v = str(v or "").strip()
     if v.isdigit() and v.startswith("100") and len(v) >= 13:
@@ -1568,9 +1670,11 @@ def main():
         removed = clean_mentions(matcher)
         if removed:
             print(f"Dosare curățate: {removed} rânduri scoase (dubluri sau potriviri greșite)")
-        fixed, tried = repair_links(cfg.get("link_repairs_per_run", 40))
+        fixed, tried = repair_links(cfg.get("link_repairs_per_run", 80))
         if tried:
             print(f"Linkuri Google reparate în dosare: {fixed} din {tried} încercate")
+        if refresh_report_links():
+            print("Sumarele salvate au primit linkurile reparate")
     except Exception as e:  # noqa: BLE001
         report.append(f"⚠ Dosarele de mențiuni: {e}"[:300])
     try:
@@ -1604,6 +1708,8 @@ def main():
             for i, msg in enumerate(chunk([e["text"] for e in all_events], header, footer)):
                 sent_ok &= tg.send(msg, image_url=img if i == 0 else None)
     errors = [r for r in report if r.startswith("⚠")]
+    for msg in health_alerts(state, cfg):
+        (admin or tg).send(msg)
     if cfg.get("report_errors", True):
         alerts = error_alerts(state, report)
         if alerts:
