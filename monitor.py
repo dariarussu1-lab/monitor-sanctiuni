@@ -388,11 +388,14 @@ def run_rss(src, matcher, state):
     max_age = dt.timedelta(days=src.get("max_age_days", 7))
     now = dt.datetime.now(dt.timezone.utc)
     events, new_ids, errors, dups = [], [], [], 0
+    streak = seen.setdefault("feed_errors", {})  # flux → câte rulări la rând a eșuat
     for pn, url in feed_urls(src, matcher.persons):
         try:
             items = parse_feed(fetch(url))
+            streak.pop(url, None)
         except Exception as e:  # noqa: BLE001
             errors.append(str(e)[:120])
+            streak[url] = streak.get(url, 0) + 1
             continue
         for it in sorted(items, key=lambda x: is_cyrillic(x["title"])):
             if not it["outlet"] and src.get("outlet"):
@@ -1247,7 +1250,7 @@ def render_report(label, uniq, per, sanctions, new_auto, rav, max_themes=6, max_
     top = sorted(per.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:3]
     lines = [f"🗓 <b>Sumar lunar: {esc(label)}</b>"]
     if uniq:
-        stat = f"{len(uniq)} {'știre' if len(uniq) == 1 else 'știri'}, {len(per)} {'persoană' if len(per) == 1 else 'persoane'} în atenția presei"
+        stat = f"{len(uniq)} {'subiect' if len(uniq) == 1 else 'subiecte'} (știri unice), {len(per)} {'persoană' if len(per) == 1 else 'persoane'} în atenția presei"
         if top:
             stat += "; cele mai menționate: " + ", ".join(f"{esc(n)} ({len(v)})" for n, v in top)
         lines.append(f"<i>{stat}.</i>")
@@ -1650,6 +1653,17 @@ def health_alerts(state, cfg, now=None):
     return out
 
 
+def feed_health(src, state, runs=3):
+    """Un flux RSS care nu răspunde la `runs` rulări la rând devine alertă separată (restul sursei merge mai departe)."""
+    label = f"{src['label']} · fluxuri"
+    bad = [u for u, n in state.get("rss:" + src["key"], {}).get("feed_errors", {}).items() if n >= runs]
+    if not bad:
+        return f"✓ {label}: toate răspund"
+    names = ", ".join(sorted({urllib.parse.unquote_plus(re.sub(r".*[?&]q=([^&]+).*", r"\1", u))[:40] if "q=" in u
+                              else domain(u) for u in bad}))[:200]
+    return f"⚠ {label}: {len(bad)} {'flux nu răspunde' if len(bad) == 1 else 'fluxuri nu răspund'} de cel puțin {runs} rulări ({names})"
+
+
 def fix_chat_id(v):
     v = str(v or "").strip()
     if v.isdigit() and v.startswith("100") and len(v) >= 13:
@@ -1719,6 +1733,8 @@ def main():
             ev, note = RUNNERS[src["type"]](src, matcher, state)
             all_events += ev
             report.append(f"✓ {src['label']}: {note}")
+            if src["type"] == "rss":
+                report.append(feed_health(src, state))
         except Exception as e:  # noqa: BLE001
             report.append(f"⚠ {src['label']}: {e}"[:300])
     print("\n".join(report))

@@ -211,7 +211,7 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
 
     integ = Sheet("Integrator",
                   ["ID", "Nume", "Foaie", "Categorie", "Rezumat", "Data_nașterii", "Cetățenie", "Variante_nume",
-                   "Ediția_registrului", "Nr_știri_total", "Nr_știri_30_zile", "Ultima_mențiune", "Nr_conexiuni",
+                   "Ediția_registrului", "Nr_articole_total", "Nr_articole_30_zile", "Ultima_mențiune", "Nr_conexiuni",
                    "Conexiuni_principale", "Nr_evenimente_datate", "Nr_surse_oficiale", "Pagina_site", "Fișa_completă"],
                   [6, 24, 22, 22, 60, 13, 26, 36, 12, 10, 10, 13, 10, 50, 11, 10, 16, 16], wrap=(4, 7, 13))
     sheets = [integ]
@@ -235,7 +235,7 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
                      ("Rezumat", c.get("rezumat", "")), ("Data nașterii", p.get("birth_date", "")),
                      ("Cetățenie", p.get("citizenship", "")), ("Variante ale numelui", ", ".join(p.get("variants", []))),
                      ("Ediția registrului", p.get("registry_edition", "")),
-                     ("Știri (total / 30 de zile)", "%d / %d" % (len(ms), count30(pid))),
+                     ("Articole în presă (total / 30 de zile)", "%d / %d" % (len(ms), count30(pid))),
                      ("Notă", disclaimer)]:
             if v:
                 sh.add("Profil", k, "", v, "", "", "")
