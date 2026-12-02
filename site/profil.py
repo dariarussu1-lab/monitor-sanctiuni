@@ -51,7 +51,7 @@ def ro(d):
     return "%s.%s.%s" % (d[8:10], d[5:7], d[:4]) if re.match(r"\d{4}-\d\d-\d\d$", d) else d
 
 
-def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, registre_rows, disclaimer, azi):
+def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, registre_rows, disclaimer, azi, subiecte=None):
     pid = c["id"]
     noduri = {n["id"]: n for n in cx.get("noduri", [])}
     tipuri = cx.get("tipuri", {})
@@ -158,11 +158,13 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
                 json.dumps({"n": gn, "e": ge, "col": {k: v["culoare"] for k, v in tipuri.items()}}, ensure_ascii=False).replace("</", "<\\/")))
 
     # ---------------- presă
+    sub = subiecte if subiecte is not None else ms
     if ms:
         presa = ('<div class="card2"><div class="flt"><input type="search" id="nq" placeholder="Caută în titluri, publicații…">'
-                 '<span class="muted small" id="nqi">%d articole · %d în ultimele 30 de zile</span></div><ul class="news" id="nl">%s</ul>%s</div>'
-                 % (len(ms), n30, "".join(news_item(x) for x in ms[:200]),
-                    '<p class="muted small">Afișate cele mai recente 200 din %d.</p>' % len(ms) if len(ms) > 200 else ""))
+                 '<span class="muted small" id="nqi">%d subiecte din %d articole · %d articole în ultimele 30 de zile</span></div>'
+                 '<ul class="news" id="nl">%s</ul>%s</div>'
+                 % (len(sub), len(ms), n30, "".join(news_item(x) for x in sub[:200]),
+                    '<p class="muted small">Afișate cele mai recente 200 din %d.</p>' % len(sub) if len(sub) > 200 else ""))
     else:
         presa = '<p class="muted">Monitorizarea nu a găsit încă mențiuni pentru această persoană.</p>'
 
@@ -182,9 +184,13 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
                       for u in surse) or '<p class="muted">—</p>'))
 
     tabs = [("prez", "Prezentare", ov), ("cron", "Cronologie (%d)" % len(evs), cron), ("retea", "Rețea (%d)" % len(rows), retea),
-            ("presa", "Presă (%d)" % len(ms), presa), ("fisa", "Fișa (%d secțiuni)" % len(secs), fisa), ("ver", "Verificări", ver)]
-    nav = "".join('<button class="tab%s" data-tab="%s">%s</button>' % (" on" if k == "prez" else "", k, E(t)) for k, t, _ in tabs)
-    panes = "".join('<div class="pane%s" id="%s">%s</div>' % (" on" if k == "prez" else "", k, body) for k, _, body in tabs)
+            ("presa", "Presă (%d)" % len(sub), presa), ("fisa", "Fișa (%d secțiuni)" % len(secs), fisa), ("ver", "Verificări", ver)]
+    # file accesibile: cititoarele de ecran anunță fila deschisă; săgețile stânga/dreapta mută între file
+    nav = "".join('<button class="tab%s" data-tab="%s" role="tab" id="t-%s" aria-controls="%s" aria-selected="%s" tabindex="%s">%s</button>'
+                  % (" on" if k == "prez" else "", k, k, k, "true" if k == "prez" else "false", "0" if k == "prez" else "-1", E(t))
+                  for k, t, _ in tabs)
+    panes = "".join('<div class="pane%s" id="%s" role="tabpanel" aria-labelledby="t-%s" tabindex="0">%s</div>'
+                    % (" on" if k == "prez" else "", k, k, body) for k, _, body in tabs)
     return ('<div class="dossier"><p class="small"><a href="/">← Toate persoanele</a></p>%s%s'
             '<div class="note">%s</div><div class="tabs" role="tablist">%s</div>%s</div>'
             '<script src="/js/cytoscape.min.js"></script><script>%s</script>'
@@ -200,9 +206,12 @@ $$('[data-count]').forEach(function(b){var n=+b.dataset.count;if(red||!n)return;
  function st(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/900);b.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(st)}requestAnimationFrame(st)});
 // file
 var drawn=false;
-function show(k){$$('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.tab===k)});$$('.pane').forEach(function(p){p.classList.toggle('on',p.id===k)});
+function show(k){$$('.tab').forEach(function(b){var on=b.dataset.tab===k;b.classList.toggle('on',on);b.setAttribute('aria-selected',on?'true':'false');b.tabIndex=on?0:-1});$$('.pane').forEach(function(p){p.classList.toggle('on',p.id===k)});
  if(k==='retea'&&!drawn){drawn=true;graph()}}
 $$('.tab').forEach(function(b){b.onclick=function(){show(b.dataset.tab)}});
+$('[role=tablist]').addEventListener('keydown',function(e){var t=$$('.tab'),i=t.indexOf(document.activeElement);if(i<0)return;
+ var j=e.key==='ArrowRight'?(i+1)%t.length:e.key==='ArrowLeft'?(i-1+t.length)%t.length:e.key==='Home'?0:e.key==='End'?t.length-1:-1;
+ if(j<0)return;e.preventDefault();t[j].focus();show(t[j].dataset.tab)});
 $$('[data-go]').forEach(function(b){b.onclick=function(){show(b.dataset.go);$('.tabs').scrollIntoView({behavior:red?'auto':'smooth'})}});
 if(/^#(stiri|presa)$/.test(location.hash))show('presa');
 // cronologie
