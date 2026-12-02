@@ -79,6 +79,8 @@ def domain(url):
 SET = load(os.path.join(SITE, "setari.json"), {}) or {}
 PORTRETE = bool(SET.get("portrete", False))
 TITLU = SET.get("titlu", "Registrul sancțiunilor RM 2026")
+ADRESA = SET.get("adresa", "https://monitor-sanctiuni.pages.dev").rstrip("/")
+EXCEL = "/registru/OSINT-MD_Registru.xlsx"  # regenerat la fiecare construire a site-ului
 
 CATALOG = load(os.path.join(CONT, "meta.json"), [])
 PERS = {}
@@ -124,7 +126,7 @@ header.top{background:var(--brand);color:#fff;padding:14px 16px}
 header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
 header.top .brand{font-weight:750;letter-spacing:.4px;color:#fff}
 header.top .priv{font-size:12px;background:#ffffff22;border-radius:20px;padding:2px 10px}
-nav.menu{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}nav.menu a{color:#cfe0f3}
+nav.menu{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}nav.menu a{color:#cfe0f3}nav.menu a.xl{background:#15803d;color:#fff;border-radius:6px;padding:0 8px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 16px}main.wrap{padding-top:22px;padding-bottom:40px}
 h1{font-size:26px;line-height:1.25;margin:0 0 6px}h2{font-size:19px;margin:28px 0 10px}
 .muted{color:var(--muted)}.small{font-size:13px}
@@ -160,7 +162,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;paddin
 
 NAV = [("/", "Persoane"), ("/conexiuni/", "Conexiuni"), ("/stiri.html", "Știri"), ("/rapoarte/", "Sumare lunare"),
        ("/registru/raport.html", "Raport"), ("/registru/acte.html", "Acte normative"),
-       ("/registru/evenimente.html", "Evenimente"), ("/registru/surse.html", "Surse")]
+       ("/registru/evenimente.html", "Evenimente"), ("/registru/surse.html", "Surse"), (EXCEL, "⬇ Excel")]
 
 DISCLAIMER = ("Persoanele fără condamnare definitivă sunt prezumate nevinovate; acolo unde nu există "
               "o hotărâre definitivă, faptele sunt prezentate ca acuzații. Apariția unui nume într-o "
@@ -168,7 +170,7 @@ DISCLAIMER = ("Persoanele fără condamnare definitivă sunt prezumate nevinovat
 
 
 def page(title, body, desc=""):
-    nav = "".join('<a href="%s">%s</a>' % (h, E(t)) for h, t in NAV)
+    nav = "".join('<a href="%s"%s>%s</a>' % (h, ' class="xl" download' if h == EXCEL else "", E(t)) for h, t in NAV)
     return ("<!doctype html><html lang=\"ro\"><head><meta charset=\"utf-8\">"
             "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
             "<meta name=\"robots\" content=\"noindex,nofollow\">"
@@ -232,6 +234,9 @@ def build_index():
             '<div class="stats"><div class="stat"><b>%d</b>persoane</div><div class="stat"><b>%d</b>știri în ultimele 30 de zile</div>'
             '<div class="stat"><b>%d</b>persoane menționate în 30 de zile</div></div>'
             % (len(CATALOG), total30, sum(1 for c in CATALOG if count30(c["id"]))),
+            '<p><a class="btn" style="background:#15803d" href="%s" download>⬇ Descarcă registrul în Excel</a>'
+            '<span class="muted small"> Prima foaie: privire de ansamblu; apoi câte o foaie pentru fiecare persoană, '
+            'toate știrile și toate conexiunile. Se actualizează odată cu site-ul.</span></p>' % EXCEL,
             '<div class="tools"><input type="search" id="q" placeholder="Caută un nume, o firmă, un act… (și în textul fișelor)">'
             '<select id="cat"><option value="">Toate categoriile</option>%s</select>'
             '<select id="ord"><option value="n">Ordinea din registru</option><option value="hot">Cele mai menționate</option></select></div>'
@@ -510,6 +515,16 @@ def build_conexiuni():
     return len(date["legaturi"])
 
 
+def build_excel():
+    import sys
+    sys.path.insert(0, SITE)
+    import conexiuni
+    import excel
+    os.makedirs(os.path.join(OUT, "registru"), exist_ok=True)
+    return excel.build(os.path.join(OUT, EXCEL.lstrip("/")), TITLU, ADRESA, CATALOG, PERS, MENT, count30, CX,
+                       lambda pid: conexiuni.fisa_text(os.path.join(CONT, "fise", pid + ".html")), DISCLAIMER)
+
+
 def main():
     if not CATALOG:
         raise SystemExit("Lipsește site/continut/meta.json: rulați întâi site/extrage_registru.py")
@@ -535,6 +550,7 @@ def main():
     build_news()
     build_reports()
     build_registru()
+    build_excel()
     print("Conexiuni: %d legături găsite în fișe." % nl)
     n = sum(len(fs) for _, _, fs in os.walk(OUT))
     print("Site construit în public/: %d fișiere, portrete %s." % (n, "afișate" if PORTRETE else "ascunse"))
