@@ -155,5 +155,26 @@ chk = m.draft_check({"sinteza": "x {1}", "teme": [{"titlu": "Plahotniuc", "text"
 check("ciorna: titlul citat și fraza fără sursă apar la verificare",
       ("CJUE a respins recursul" in chk, "Sancțiunile au fost anulate." in chk), (True, True))
 
+# 12. aceeași știre în română și rusă (și același subiect din altă publicație) = o singură știre; iconițe pe subiect
+titluri = [
+    "Irina Vlah își va prezenta în localitățile din țară cartea despre activitatea sa politică - ipn.md",
+    "Ирина Влах представит в населённых пунктах страны книгу о своей политической деятельности - ipn.md",
+    "(video) Irina Vlah, lidera Partidului Republican „Inima Moldovei”, a lansat cartea „Direct în Inimă”: A venit timpul să vă povestesc totul - Unimedia",
+    "Marea Britanie anunță un nou pachet de sancțiuni împotriva Rusiei. Pe listă, o entitate asociată cu compania A7 a lui Șor - ipn.md",
+    "Irina Vlah a vorbit despre alegerile din Găgăuzia - Nokta",
+]
+st, pastrate = {}, []
+for i, t in enumerate(titluri):
+    it = {"title": t, "link": f"https://ex.md/v{i}", "outlet": m.source_outlet(t)}
+    hits = mt.in_text(t)
+    if m.find_duplicate(st, it, dt.datetime(2026, 12, 2, 8 + i, tzinfo=dt.timezone.utc), hits=hits) is None:
+        m.remember_news(st, it, hits, dt.datetime(2026, 12, 2, 8 + i, tzinfo=dt.timezone.utc))
+        pastrate.append(i)
+check("cartea Irinei Vlah (RO, RU, Unimedia) = o știre; sancțiunile UK și alegerile rămân separate", pastrate, [0, 3, 4])
+check("titlurile românești trec înaintea celor rusești", m.is_cyrillic(titluri[1]), True)
+check("iconițe: Marea Britanie, carte, alegeri, implicit",
+      [m.news_icon(titluri[3]), m.news_icon(titluri[0]), m.news_icon(titluri[4]), m.news_icon("Ilan Șor - Nokta")],
+      ["🇬🇧", "📖", "🗳", "👤"])
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

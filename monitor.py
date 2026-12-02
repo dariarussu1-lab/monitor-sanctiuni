@@ -394,7 +394,7 @@ def run_rss(src, matcher, state):
         except Exception as e:  # noqa: BLE001
             errors.append(str(e)[:120])
             continue
-        for it in items:
+        for it in sorted(items, key=lambda x: is_cyrillic(x["title"])):
             if not it["outlet"] and src.get("outlet"):
                 it["outlet"] = src["outlet"]  # flux direct al unei publicații: numele ei, pentru „relatează X”
             iid = hashlib.sha1((it["guid"] or it["title"]).encode()).hexdigest()[:16]
@@ -439,6 +439,43 @@ def run_rss(src, matcher, state):
     return events, note
 
 
+def is_cyrillic(text):
+    letters = [ch for ch in text or "" if ch.isalpha()]
+    return sum("а" <= ch.lower() <= "я" or ch.lower() == "ё" for ch in letters) > len(letters) / 2
+
+
+# iconița fiecărei știri, după subiect (prima regulă potrivită); rădăcini în română și rusă, fără diacritice
+NEWS_ICONS = [
+    ("🇬🇧", ("marea britanie", "regatul unit", "londra", "britan", "великобритан", "британ", "лондон")),
+    ("🇺🇸", ("sua", "statele unite", "washington", "ofac", "departamentul de stat", "сша", "вашингтон", "минфин сша")),
+    ("🇪🇺", ("uniunea europeana", "consiliul ue", "ue ", " ue", "bruxelles", "cjue", "евросоюз", " ес ", "брюссел")),
+    ("🇨🇦", ("canada", "канад")),
+    ("🇨🇭", ("elvetia", "elvetian", "швейцар")),
+    ("🇺🇦", ("ucraina", "ucrainean", "украин")),
+    ("🇷🇺", ("rusia", "moscova", "kremlin", "росси", "москв", "кремл")),
+    ("🚫", ("sanctiun", "санкци")),
+    ("🚔", ("retinut", "arestat", "arest", "perchezit", "задержа", "арест", "обыск")),
+    ("✈️", ("extrad", "экстрад")),
+    ("⚖️", ("condamn", "sentint", "instant", "audiat", "допрос", "judecat", "curtea", "proces", "dosar", "procuror", "суд", "приговор",
+            "осужд", "дело", "прокурор")),
+    ("📖", ("cartea", "carte", "carti", "книг")),
+    ("🗳", ("alegeri", "scrutin", "vot ", "partid", "bascan", "выбор", "партии", "партия", "башкан")),
+    ("💰", ("bani", "milioane", "miliard", "avere", "bunuri", "confisc", "frauda", "деньг", "миллион", "имуществ")),
+    ("🔍", ("investigat", "ancheta", "расследован")),
+    ("🌐", ("site", "telegram", "tiktok", "facebook", "retele sociale", "канал", "соцсет")),
+    ("🎥", ("(video)", "video", "interviu", "интервью")),
+    ("🗣", ("declarat", "a spus", "afirma", "заявил", "заявила")),
+]
+
+
+def news_icon(title):
+    t = " " + norm(clean_title(title)).replace("(", " (") + " "
+    for icon, keys in NEWS_ICONS:
+        if any(k in t for k in keys):
+            return icon
+    return "👤"
+
+
 def fmt_news(ev, matcher):
     """O știre = un bloc scurt: titlu bold, apoi o frază cu hyperlinkul pe numele publicației."""
     it, hits = ev["item"], ev["persons"]
@@ -453,7 +490,7 @@ def fmt_news(ev, matcher):
         sent += " Scriu și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"])}</a>' for x in also) + "."
     if it.get("primary"):
         sent += " Sursa primară: " + ", ".join(f'<a href="{esc(u)}">{esc(domain(u))}</a>' for u in it["primary"][:3]) + "."
-    return f"📰 <b>{esc(clean_title(it['title']))}</b>\n{sent}"
+    return f"{news_icon(it['title'])} <b>{esc(clean_title(it['title']))}</b>\n{sent}"
 
 
 def page_text(data, cfg):
@@ -541,6 +578,21 @@ _CYR = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэ�
                  "f", "h", "t", "ch", "s", "s", "", "i", "", "e", "iu", "ia"]))
 EVENT_STOP = {"video", "foto", "live", "update", "breaking", "exclusiv", "declara", "spune", "afirma", "anunta"}
 EVENT_STOP = {w[:5] for w in EVENT_STOP} | {w[:5] for w in STOP_TOKENS}
+# aceleași noțiuni în română și rusă (după transliterare și scrierea simplificată din event_tokens):
+# rădăcina cuvântului → noțiunea comună, ca „cartea” și „книгу” să fie același cuvânt-cheie
+CONCEPTS = {
+    "#carte": ("karte", "karti", "knig"), "#prezinta": ("prezen", "predst", "prezin"),
+    "#localitate": ("lokali", "naselen", "punkt", "sate", "satel", "orase", "goroda"),
+    "#tara": ("tara", "tarii", "strana", "strani", "stranu"), "#activitate": ("aktivi", "deiate"),
+    "#retinut": ("retin", "zader", "arest"), "#condamnat": ("kondam", "osujd", "osuj", "prigov", "senti"),
+    "#extradare": ("ekstra",), "#judecata": ("sud", "sudom", "sude", "suda", "instan", "judek", "kurte"),
+    "#alegeri": ("alege", "vibor", "skrut"), "#perchezitie": ("perke", "perche", "obisk"),
+    "#avere": ("avere", "averi", "imush", "aktiv"), "#dosar": ("dosar", "delo"),
+    "#lansare": ("lansa",), "#declaratie": ("dekla", "zaiav"), "#sanctiuni": ("sankt",),
+}
+_CONCEPT_OF = sorted(((stem, c) for c, stems in CONCEPTS.items() for stem in stems), key=lambda x: -len(x[0]))
+# noțiuni rare: aceeași persoană + aceeași zi + una dintre ele = același subiect, chiar dacă restul titlului diferă
+STRONG_CONCEPTS = {"#carte", "#retinut", "#condamnat", "#extradare", "#perchezitie"}
 PERSON_TOKENS = {}  # persoană (număr sau nume) → cuvintele din numele ei; completat în main()
 
 
@@ -563,6 +615,11 @@ def event_tokens(title):
     t = t.replace("kh", "h").replace("c", "k").replace("y", "i").replace("w", "v").replace("q", "k").replace("x", "ks")
     out = set()
     for w in t.split():
+        concept = next((c for stem, c in _CONCEPT_OF if w.startswith(stem) and (len(stem) > 3 or w == stem
+                                                                                 or len(w) <= len(stem) + 2)), None)
+        if concept:
+            out.add(concept)
+            continue
         if len(w) <= 3 or w.isdigit():
             continue
         k = w[:5]
@@ -572,7 +629,7 @@ def event_tokens(title):
     return out
 
 
-def same_event(a_tokens, b_tokens, a_persons, b_persons):
+def same_event(a_tokens, b_tokens, a_persons, b_persons, hours=None):
     """Același eveniment: cel puțin o persoană urmărită comună și titluri care spun același lucru
     (cel puțin 3 cuvinte-cheie comune sau jumătate din cuvintele titlului mai scurt), în orice limbă."""
     shared = set(a_persons) & set(b_persons)
@@ -583,6 +640,8 @@ def same_event(a_tokens, b_tokens, a_persons, b_persons):
     if not a or not b:
         return False
     common = len(a & b)
+    if hours is not None and hours <= 24 and a & b & STRONG_CONCEPTS:
+        return True  # ex. „Vlah își va prezenta cartea” și „Vlah a lansat cartea «Direct în Inimă»”
     return common >= 3 or (common >= 1 and common / min(len(a), len(b)) >= 0.5)
 
 
@@ -602,10 +661,11 @@ def find_duplicate(state, it, pub, days=14, threshold=0.55, hits=(), event_hours
         if similar(toks, set(r.get("tokens", []))) >= threshold:
             return r
         try:
-            close = abs(when - dt.datetime.fromisoformat(r["ts"])) <= dt.timedelta(hours=event_hours)
+            hours = abs(when - dt.datetime.fromisoformat(r["ts"])).total_seconds() / 3600
         except (KeyError, ValueError, TypeError):
-            close = False
-        if close and same_event(ev, event_tokens(r.get("title", "")), hits, r.get("persons", [])):
+            hours = None
+        if hours is not None and hours <= event_hours and same_event(ev, event_tokens(r.get("title", "")), hits,
+                                                                    r.get("persons", []), hours):
             return r
     return None
 
@@ -1127,9 +1187,11 @@ def period_mentions(start, end):
     for x in sorted(items, key=lambda x: (x["data"], x["titlu"])):
         toks = title_tokens(x["titlu"])
         ev = event_tokens(x["titlu"])
+        def days(u):
+            return abs((dt.date.fromisoformat(u["data"]) - dt.date.fromisoformat(x["data"])).days)
         same = next((u for u in uniq if (u["link"] == x["link"]) or similar(toks, u["_t"]) >= 0.55
-                     or (abs((dt.date.fromisoformat(u["data"]) - dt.date.fromisoformat(x["data"])).days) <= 2
-                         and same_event(ev, event_tokens(u["titlu"]), x["persoane"], u["persoane"]))), None)
+                     or (days(u) <= 2 and same_event(ev, event_tokens(u["titlu"]), x["persoane"], u["persoane"],
+                                                     days(u) * 24))), None)
         if same:
             for n in x["persoane"]:
                 if n not in same["persoane"]:
