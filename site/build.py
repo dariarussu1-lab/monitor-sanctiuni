@@ -234,9 +234,6 @@ def build_index():
             '<div class="stats"><div class="stat"><b>%d</b>persoane</div><div class="stat"><b>%d</b>știri în ultimele 30 de zile</div>'
             '<div class="stat"><b>%d</b>persoane menționate în 30 de zile</div></div>'
             % (len(CATALOG), total30, sum(1 for c in CATALOG if count30(c["id"]))),
-            '<p><a class="btn" style="background:#15803d" href="%s" download>⬇ Descarcă registrul în Excel</a>'
-            '<span class="muted small"> Prima foaie: privire de ansamblu; apoi câte o foaie pentru fiecare persoană, '
-            'toate știrile și toate conexiunile. Se actualizează odată cu site-ul.</span></p>' % EXCEL,
             '<div class="tools"><input type="search" id="q" placeholder="Caută un nume, o firmă, un act… (și în textul fișelor)">'
             '<select id="cat"><option value="">Toate categoriile</option>%s</select>'
             '<select id="ord"><option value="n">Ordinea din registru</option><option value="hot">Cele mai menționate</option></select></div>'

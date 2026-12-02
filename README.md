@@ -109,7 +109,7 @@ Verificare pe calculator: `python3 site/build.py`, apoi `cd public && python3 -m
 
 ### Descărcare Excel (din 02.12.2026)
 
-Butonul verde **⬇ Excel** (în meniu și pe pagina principală) descarcă `registru/OSINT-MD_Registru.xlsx`, refăcut la fiecare construire a site-ului de `site/excel.py` (fără biblioteci externe). Foi: **Integrator** (câte un rând pe persoană, cu link spre foaia ei), câte o foaie pe persoană (profil, fișa pe secțiuni, conexiuni, evenimente datate, mențiuni în presă, surse oficiale), apoi **Știri_toate** și **Conexiuni_toate**.
+Butonul verde **⬇ Excel** din meniul de sus descarcă `registru/OSINT-MD_Registru.xlsx`, refăcut la fiecare construire a site-ului de `site/excel.py` (fără biblioteci externe). Foi: **Integrator** (câte un rând pe persoană, cu link spre foaia ei), câte o foaie pe persoană (profil, fișa pe secțiuni, conexiuni, evenimente datate, mențiuni în presă, surse oficiale), apoi **Știri_toate** și **Conexiuni_toate**.
 
 ### Meniul „Conexiuni” (din 01.12.2026)
 
