@@ -19,6 +19,7 @@ import json
 import os
 import re
 import shutil
+import sys
 import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -125,7 +126,7 @@ def count30(pid):
 # ---------------------------------------------------------------- aspect
 
 CSS = """
-:root{--bg:#f4f6fb;--card:#fff;--ink:#0f172a;--ink2:#334155;--muted:#64748b;--line:#e2e8f0;--line2:#eef2f7;
+:root{--bg:#f4f6fb;--card:#fff;--ink:#0f172a;--ink2:#334155;--muted:#526075;--line:#e2e8f0;--line2:#eef2f7;
 --brand:#4f46e5;--brand2:#7c3aed;--accent:#4f46e5;--cyan:#06b6d4;--chip:#eef2f7;--warn:#fffbeb;--warnline:#f3d98b;
 --r:16px;--shadow:0 1px 2px rgba(15,23,42,.05),0 10px 30px -14px rgba(15,23,42,.18);
 --font:Inter,"Segoe UI",system-ui,-apple-system,Arial,sans-serif}
@@ -142,16 +143,16 @@ display:flex;flex-direction:column;gap:2px;position:sticky;top:0;height:100vh;ov
 box-shadow:0 0 18px rgba(34,211,238,.35);transition:transform .25s ease}.brand:hover .logo{transform:translateY(-2px) rotate(-3deg)}
 .brand b{display:block;color:#fff;font-size:20px;font-weight:800;letter-spacing:.04em;line-height:1.15}
 .brand small{display:block;color:#94a3b8;font-size:12.5px;line-height:1.35;margin-top:3px}
-.nav-label{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:#64748b;margin:16px 12px 6px;font-weight:600}
+.nav-label{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:#a5b4cf;margin:16px 12px 6px;font-weight:600}
 nav.menu{display:flex;flex-direction:column;gap:2px}
 nav.menu a{display:flex;align-items:center;gap:10px;color:#cbd5e1;padding:9px 12px;border-radius:12px;font-weight:500;font-size:14.5px;transition:background .15s,color .15s}
 nav.menu a i{width:8px;height:8px;border-radius:50%;background:#475569;flex:none;transition:background .15s,box-shadow .15s}
 nav.menu a:hover{background:rgba(255,255,255,.06);color:#fff;text-decoration:none}
 nav.menu a.on{background:rgba(99,102,241,.24);color:#fff;box-shadow:inset 0 0 0 1px rgba(165,180,252,.18)}
 nav.menu a.on i{background:#a5b4fc;box-shadow:0 0 0 4px rgba(165,180,252,.18)}
-nav.menu a.xl{margin:14px 4px 0;justify-content:center;color:#fff;font-weight:600;background:linear-gradient(135deg,#f43f5e,#e11d48);
+nav.menu a.xl{margin:14px 4px 0;justify-content:center;color:#fff;font-weight:600;background:linear-gradient(135deg,#e11d48,#be123c);
 box-shadow:0 8px 18px -8px rgba(225,29,72,.75)}nav.menu a.xl i{display:none}nav.menu a.xl:hover{filter:brightness(1.07)}
-.side-foot{margin-top:auto;padding:18px 8px 0;font-size:12px;color:#64748b;line-height:1.5}
+.side-foot{margin-top:auto;padding:18px 8px 0;font-size:12px;color:#a5b4cf;line-height:1.5}
 .side-foot .priv{display:inline-block;background:rgba(244,63,94,.16);color:#fda4af;border-radius:999px;padding:2px 10px;font-weight:600;margin-bottom:6px}
 /* ---------- conținut ---------- */
 main.content{flex:1;min-width:0;padding:28px 32px 0}
@@ -214,7 +215,7 @@ h1{font-size:22px}.av.big{width:92px;height:92px}.stats{grid-template-columns:re
 DOC_CSS = """
 body{font-family:Inter,"Segoe UI",system-ui,sans-serif!important;background:#f4f6fb!important;color:#0f172a!important;-webkit-font-smoothing:antialiased}
 a{color:#4f46e5!important;overflow-wrap:anywhere}
-.top,main>header{background:linear-gradient(120deg,#0b1020 0%,#171847 70%,#312e81 100%)!important;color:#fff!important;border:0!important}
+.top,main>header:not(.hero){background:linear-gradient(120deg,#0b1020 0%,#171847 70%,#312e81 100%)!important;color:#fff!important;border:0!important}
 .hero-title{background:linear-gradient(110deg,#4f46e5,#7c3aed)!important;color:#fff!important}
 .hero,.panel,.card,section{border:1px solid #e2e8f0!important;border-radius:16px!important;box-shadow:0 1px 2px rgba(15,23,42,.05),0 10px 30px -14px rgba(15,23,42,.18)!important}
 nav a,.chip{background:#eef2ff!important;border:1px solid #e0e7ff!important;border-radius:999px!important;color:#3730a3!important;text-decoration:none!important;font-weight:600}
@@ -222,6 +223,13 @@ nav a,.chip{background:#eef2ff!important;border:1px solid #e0e7ff!important;bord
 input{border-radius:12px!important;border:1px solid #e2e8f0!important}
 th{background:#f8fafc!important;color:#64748b!important;text-transform:uppercase;font-size:11.5px;letter-spacing:.06em}
 .kpi{position:relative;overflow:hidden}.kpi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,#4f46e5,#06b6d4)}
+.hero h1,.hero h2,.hero h3,.profile h1,.profile h3{color:#0f172a!important;font-weight:800!important;letter-spacing:-.01em}
+.hero small,.facts small,.muted,span.muted,p.muted{color:#475569!important}
+.network .pair>div,.network .center{background:linear-gradient(135deg,#312e81,#4338ca)!important;color:#fff!important}
+.network .center{background:linear-gradient(135deg,#4f46e5,#7c3aed)!important}
+small,.stage small{color:#475569!important}
+.network .pair small,.network .center small{color:#e0e7ff!important}.network .pair a,.network .center a{color:#fff!important;text-decoration:underline}
+.top small,main>header:not(.hero) small,.hero-title small{color:#cbd5e1!important}
 #topbar-osint a{color:#fff!important;text-decoration:none!important}#topbar-osint a:hover{text-decoration:underline!important}
 """
 
@@ -378,32 +386,9 @@ def ent_cautare(e):
 
 
 def build_person(i, c):
+    import profil
     pid, p = c["id"], PERS.get(c["id"], {})
     ms = MENT[pid]
-    facts = [("ID", "%02d" % i), ("Categorie", c["categorie"])]
-    if p.get("birth_date"):
-        facts.append(("Data nașterii", p["birth_date"]))
-    if p.get("citizenship"):
-        facts.append(("Cetățenie", p["citizenship"]))
-    if p.get("variants"):
-        facts.append(("Variante ale numelui", ", ".join(p["variants"])))
-    if p.get("registry_edition"):
-        facts.append(("Ediția registrului", p["registry_edition"]))
-    dl = "".join("<dt>%s</dt><dd>%s</dd>" % (E(a), E(b)) for a, b in facts)
-    body = ['<p class="small"><a href="/">← Toate persoanele</a></p>',
-            '<div class="head">%s<div class="info"><h1>%s</h1><p>%s</p><dl class="facts">%s</dl>'
-            '<a class="btn" href="/fise/%s.html">Deschide fișa completă</a>'
-            '<a class="btn alt" href="#stiri">Mențiuni în presă (%d)</a></div></div>'
-            % (avatar(c, True), E(c["nume"]), E(c["rezumat"]), dl, pid, len(ms)),
-            '<div class="note">%s</div>' % E(DISCLAIMER),
-            '<h2 id="stiri">Mențiuni în presă</h2>']
-    if ms:
-        body.append('<p class="muted small">Găsite automat de monitorizare; %d în ultimele 30 de zile.</p>' % count30(pid))
-        body.append('<ul class="news">%s</ul>' % "".join(news_item(x) for x in ms[:150]))
-        if len(ms) > 150:
-            body.append('<p class="muted small">Afișate cele mai recente 150 din %d.</p>' % len(ms))
-    else:
-        body.append('<p class="muted">Monitorizarea nu a găsit încă mențiuni pentru această persoană.</p>')
     ru = next((v for v in p.get("variants", []) if re.search("[а-яА-Я]", v)), None)
     rows = ['<li><b>%s</b> (persoană): %s</li>' % (E(c["nume"]), registre(c["nume"], ru, persoana=True))]
     ents = {e["id"]: e for e in ENT.get("entitati", [])}
@@ -413,13 +398,10 @@ def build_person(i, c):
             seen.add(l["t"])
             e = ents[l["t"]]
             rows.append('<li><b>%s</b>%s: %s</li>' % (E(e["nume"]), "" if l.get("d") else ' <span class="muted">(legătură indirectă)</span>', registre(*ent_cautare(e))))
-    body.append('<h2>Verificare în registre de firme</h2><p class="muted small">Căutări gata făcute în versiunile gratuite ale '
-                'rusprofile.ru, list-org.com, infodebit.md și northdata.com, pentru persoană și pentru firmele legate de ea în fișă. '
-                'Se deschid în pagină nouă; rezultatele trebuie verificate (pot exista omonimi).</p><ul class="plain">%s</ul>' % "".join(rows))
-    if p.get("sources"):
-        body.append('<h2>Surse oficiale și documente citate în fișă</h2><ul class="plain">%s</ul>'
-                    % "".join('<li><a href="%s" rel="noopener" target="_blank">%s</a></li>' % (E(u), E(u)) for u in p["sources"]))
-    write("persoane/%s/index.html" % pid, page(c["nume"], "".join(body), c["rezumat"]))
+    fp = os.path.join(CONT, "fise", pid + ".html")
+    doc = open(fp, encoding="utf-8").read() if os.path.exists(fp) else ""
+    body = profil.build(i, len(CATALOG), c, p, ms, count30(pid), CX, doc, avatar(c, True), news_item, rows, DISCLAIMER, AZI)
+    write("persoane/%s/index.html" % pid, page(c["nume"], body, c["rezumat"]))
 
 
 BAR = ('<div id="topbar-osint" style="position:sticky;top:0;z-index:99;background:linear-gradient(120deg,#0b1020,#171847 70%%,#312e81);'
@@ -651,7 +633,9 @@ def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT)
-    write("stil.css", CSS)
+    sys.path.insert(0, SITE)
+    import profil
+    write("stil.css", CSS + profil.CSS)
     shutil.copy(os.path.join(SITE, "fonturi.css"), os.path.join(OUT, "fonturi.css"))
     # Cloudflare: nimic nu se indexează, nimic nu se păstrează în cache-uri publice
     write("_headers", "/*\n  X-Robots-Tag: noindex, nofollow\n  Cache-Control: private, no-cache\n  Referrer-Policy: no-referrer\n")
