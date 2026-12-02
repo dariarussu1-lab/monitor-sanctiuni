@@ -3,7 +3,7 @@
 SELECTIE_CSS = """
 .cx{display:grid;grid-template-columns:minmax(260px,1fr) minmax(300px,1.4fr);gap:16px;align-items:start}
 @media (max-width:820px){.cx{grid-template-columns:1fr}}
-.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r,14px);padding:16px;box-shadow:var(--shadow,none)}
 .box h2{margin:0 0 8px;font-size:17px}
 .row{display:flex;align-items:center;gap:10px;padding:6px 4px;border-radius:8px;cursor:pointer}
 .row:hover{background:var(--chip)}.row input{width:18px;height:18px;flex:none;accent-color:var(--accent)}
@@ -11,13 +11,13 @@ SELECTIE_CSS = """
 .row .nm{flex:1}.row .ct{font-size:12px;color:var(--muted);white-space:nowrap}
 .dot{width:12px;height:12px;border-radius:50%;flex:none}
 .btns{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
-.b{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:8px;padding:6px 10px;cursor:pointer}
+.b{font:inherit;font-size:13px;font-weight:600;border:1px solid #e0e7ff;background:#eef2ff;color:#3730a3;border-radius:10px;padding:6px 11px;cursor:pointer}
 .b:hover{border-color:var(--accent)}
 .grp{margin:10px 0 2px;font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px}
 .grp .b{margin-left:auto;padding:2px 8px;font-size:12px}
 .list{max-height:62vh;overflow:auto}
-.go{position:sticky;bottom:0;margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 -4px 18px #0000001a}
-.go button{font:inherit;font-weight:700;background:var(--accent);color:#fff;border:0;border-radius:10px;padding:11px 18px;cursor:pointer}
+.go{position:sticky;bottom:0;margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r,14px);padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 -4px 18px #0000001a}
+.go button{font:inherit;font-weight:700;background:linear-gradient(135deg,#4f46e5,#7c3aed);box-shadow:0 8px 18px -8px rgba(79,70,229,.7);color:#fff;border:0;border-radius:10px;padding:11px 18px;cursor:pointer}
 .go button:disabled{opacity:.45;cursor:not-allowed}
 .empty{color:var(--muted);font-size:14px;padding:20px 4px}
 """
