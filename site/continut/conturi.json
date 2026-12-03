@@ -740,5 +740,9 @@
  "A01-iurie-leanca": {
   "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
   "conturi": []
+ },
+ "A02-valeriu-lazar": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, Wikipedia). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
  }
 }

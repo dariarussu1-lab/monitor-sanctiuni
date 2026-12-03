@@ -903,7 +903,7 @@ def build_conexiuni():
 
 def build_conexe():
     """Meniul „Persoane conexe”: persoane NEsancționate, vizate indirect alături de cele sancționate."""
-    names = {c["id"]: c["nume"] for c in CATALOG}
+    names = {c["id"]: c["nume"] for c in CATALOG + CONEXE}  # o persoană conexă poate fi legată de alta (ex. A02 → A01)
     cards = []
     for i, c in enumerate(CONEXE, 1):
         n30 = count30(c["id"])
