@@ -289,8 +289,8 @@ for title, want in [("Astăzi, de Ziua Internațională a Persoanelor cu Dizabil
     check(f"despre sancțiuni? „{title[:45]}”", m.sanctions_related(title), want)
 
 # 20. comportament care subminează interesul național (reper: Strategia națională de apărare, HP 319/2024)
-for title, want in [("Марина Таубер обвинила Санду и Гросу в попытках подорвать молдавскую государственность", ["statalitate și identitate"]),
-                    ("Фуртунэ предлагает ввести в школах предмет «История Молдовы»", ["statalitate și identitate"]),
+for title, want in [("Марина Таубер обвинила Санду и Гросу в попытках подорвать молдавскую государственность", ["statalitate și identitate", "guvernare și parcurs european"]),
+                    ("Фуртунэ предлагает ввести в школах предмет «История Молдовы»", ["statalitate și identitate", "propuneri și solicitări tendențioase"]),
                     ("Guțul cere Chișinăului să respecte autonomia Găgăuziei", ["separatism și autonomii"]),
                     ("Neutralitatea nu se apără cu mâinile goale", ["neutralitate, NATO, UE"]),
                     ("Astăzi este ziua de naștere a lui Vadim Grozavu", []),
@@ -300,6 +300,17 @@ for title, want in [("Марина Таубер обвинила Санду и �
 ev = {"item": {"title": "Таубер: режим Санду уничтожает государственность", "link": "https://t.me/x/1", "outlet": "Telegram · x",
                "tg": "x", "sna": m.national_threats("Таубер: режим Санду уничтожает государственность")}, "persons": [6], "rec": {}}
 check("marcajul 🛡 apare în mesaj", "🛡" in m.fmt_tg_line(ev, mt), True)
+
+# 21. filtrul lărgit (03.12): propuneri tendențioase, asocierea cu partidul/blocul sancționat, critica guvernării
+for title, want in [("Фуртунэ предлагает объявить 2 декабря национальным праздником и ввести в школах предмет «История Молдовы»", True),
+                    ("Astăzi este ziua de naștere a lui Vadim Grozavu, președintele partidului „Victorie”, din componența blocului „Victorie”!", True),
+                    ("Marina Tauber îi acuză pe Sandu și Grosu că subminează statalitatea Republicii Moldova", True),
+                    ("Экс-депутат призвала усилить поддержку людей с инвалидностью в Молдове", False),
+                    ("Astăzi, de Ziua Internațională a Persoanelor cu Dizabilități, vreau să reamintesc", False),
+                    ("Признавайтесь, кто не помолился?", False)]:
+    check(f"postare publicată? „{title[:45]}”", m.post_relevant(title), want)
+check("Grozavu și blocul „Victorie” = asociere cu motivul sancțiunii",
+      m.national_threats("ziua de naștere a lui Vadim Grozavu, președintele partidului „Victorie”"), ["asociere cu motivul sancțiunii"])
 
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

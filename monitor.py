@@ -654,16 +654,42 @@ NATIONAL_THREATS = {
         "schema de finantare", "схема финансирован", "vot platit"),
     "șantaj energetic": ("gazprom", "газпром", "gaz rusesc", "российский газ", "российского газа", "moldovagaz",
                          "молдовагаз", "criza energetic", "энергетическ кризис", "tranzitul gaz"),
+    "asociere cu motivul sancțiunii": (  # partidele, blocurile și organizațiile pentru care au fost sancționați
+        "blocul victorie", "blocului victorie", "partidul victorie", "partidului victorie", "blocul pobeda",
+        "блок победа", "блока победа", "блоке победа", "партия победа", "партии победа", "политический блок победа",
+        "partidul sor", "partidului sor", "partidul politic sor", "партия шор", "партии шор", "moldova mare",
+        "великая молдова", "великой молдовы", "великую молдову", "partidul sansa", "partidului sansa", "партия шанс",
+        "партии шанс", "renastere", "партия возрождение", "партии возрождение", "evrazia", "евразия", "евразии",
+        "fasm", "forta alternativa", "сила альтернативы", "garda tinara"),
+    "guvernare și parcurs european": (  # critici ale subiecților la adresa guvernării și a integrării europene
+        "sandu ", "sandu,", "sandu.", "maia sandu", "санду", "grosu", "гросу", "recean", "речан", "munteanu", "мунтяну",
+        "guvernar", "guvernul", "guvernului", "puterea de la chisinau", "правительств", "власти", "властей", "власть ",
+        "regimul pas", "partidul pas", "pas ul", "партия пас", "партии пас", "партия действия", "parcursul european",
+        "integrarea european", "aderare", "евроинтеграц", "евросоюз", "bruxelles", "брюссел", "eurocrat", "еврочиновн"),
+    "propuneri și solicitări tendențioase": (
+        "propun", "solicit", "cere ", "cerem", "предлага", "предложи", "предложени", "требу", "призыва", "призвал",
+        "initiativ", "инициатив", "proiect de lege", "законопроект", "sarbatoare national", "национальным праздником"),
     "narative de război": ("svo ", "сво ", "специальн военн", "operatiunea special", "nazist", "нацист", "денацификац",
                            "киевский режим", "regimul de la kiev", "войне на украин", "бандеров"),
 }
 
 
+# o propunere/solicitare contează doar dacă privește statul: legi, instituții, școală, sărbători, limbă, alegeri etc.
+PROPOSAL_TARGETS = ("lege", "legi ", "закон", "parlament", "парламент", "scoal", "школ", "sarbator", "праздник",
+                    "referendum", "референдум", "constituti", "конституц", "limba", "язык", "statut", "статус",
+                    "guvern", "правительств", "президент", "presedint", "alegeri", "выбор", "demisi", "отставк",
+                    "abrog", "отмен", "interzic", "запрет", "istori", "истори", "national", "национальн")
+
+
 def national_threats(text):
-    """Categoriile din Strategia națională de apărare atinse de text (gol = niciuna)."""
+    """De ce contează textul: categoriile din Strategia națională de apărare, asocierea cu motivul sancțiunii,
+    critica guvernării și a parcursului european (categoria „guvernare și parcurs european”), propunerile tendențioase (gol = niciuna)."""
     t = " " + norm(text) + " "
-    return [c for c, stems in NATIONAL_THREATS.items() if any(" " + norm(st) + (" " if st.endswith(" ") else "") in t
-                                                                for st in stems)]
+    found = [c for c, stems in NATIONAL_THREATS.items() if any(" " + norm(st) + (" " if st.endswith(" ") else "") in t
+                                                                 for st in stems)]
+    if "propuneri și solicitări tendențioase" in found and not any(" " + norm(w) in t for w in PROPOSAL_TARGETS):
+        found.remove("propuneri și solicitări tendențioase")
+    return found
 
 
 def is_cyrillic(text):
@@ -733,8 +759,13 @@ def fmt_tg_line(ev, matcher, title_max=None):
 
 
 def sna_tag(it):
-    """Marcaj pentru știrile/postările care ating amenințările din Strategia națională de apărare."""
-    return f"\n🛡 <i>Interes național: {esc(', '.join(it['sna'][:2]))}</i>" if it.get("sna") else ""
+    """Marcaj pentru știrile/postările care ating una dintre categoriile din NATIONAL_THREATS."""
+    return f"\n🛡 <i>De ce contează: {esc(', '.join(it['sna'][:3]))}</i>" if it.get("sna") else ""
+
+
+def post_relevant(text):
+    """Postare Telegram care merită publicată: despre sancțiuni/dosare sau într-una din categoriile de mai sus."""
+    return sanctions_related(text) or bool(national_threats(text))
 
 
 def fmt_news(ev, matcher, title_max=None):
