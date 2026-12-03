@@ -1,0 +1,91 @@
+# Verificarea linkurilor surselor (2026-12-03)
+
+560 linkuri: 478 funcționează, 10 moarte, 72 blocate pentru roboți (de obicei funcționează în browser).
+
+## Moarte (de înlocuit)
+
+- https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1749857093389&amp;uri=CELEX%3A62024TJ0344 (404) · în: biografie 19-victor-petrov
+- https://petrov.md (402) · în: conturi 19-victor-petrov
+- https://www.facebook.com/buimistru (400) · în: conturi 11-dmitri-buimistru
+- https://www.facebook.com/latebuimistru (400) · în: conturi 11-dmitri-buimistru
+- https://www.facebook.com/nesterovschi (400) · în: conturi 16-alexandr-nesterovschi
+- https://www.facebook.com/vlahmd (400) · în: conturi 07-irina-vlah
+- https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf (404) · în: fișa 01-ilan-sor
+- https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf (404) · în: biografie 24-irina-lozovan, fișa 23-vadim-grozavu, fișa 24-irina-lozovan
+- https://www.youtube.com/@irinavlah2024 (404) · în: conturi 07-irina-vlah
+- https://www.youtube.com/@mr.buimistr (404) · în: conturi 11-dmitri-buimistru
+
+## Blocate pentru roboți (de verificat manual, dacă e nevoie)
+
+- https://ani.md/sites/default/files/2024-12/ac199.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: biografie 19-victor-petrov, fișa 19-victor-petrov
+- https://gov.md/ro/categorii-documente/consiliul-interinstitutional-de-supervizare-cis ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: fișa 26-iurie-neculiti
+- https://gov.md/sites/default/files/media/documents/2026-03/Decizia%20CIS%20nr.%2022%20consolidata%CC%86.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: biografie 26-iurie-neculiti, biografie 27-ivan-neculiti, fișa 26-iurie-neculiti, fișa 27-ivan-neculiti
+- https://gov.md/sites/default/files/media/documents/2026-04/Decizia%20CIS%20nr.%2022%20consolidata%CC%86%20%281%29.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: fișa 27-ivan-neculiti
+- https://mfa.lt/en/news/928/lithuania-imposes-national-sanctions-against-the-moldovan-citizen-irina-vlah%3A44783 (403) · în: biografie 07-irina-vlah, fișa 07-irina-vlah
+- https://mo.gov.md/ro/monitor/3288 ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: fișa 31-ruslan-garbali
+- https://monitorul.fisc.md/editorial/presedintele_camerei_de_comert_valeriu_lazar_si-a_dat_demisia.html (403) · în: fișa A02-valeriu-lazar, persoană conexă A02-valeriu-lazar
+- https://nokta.md/dva-cheloveka-iz-komandy-gutsul-poluchili-dolzhnosti-v-ispolkome-gagauzii/ (403) · în: biografie 13-iurii-cuznetov, fișa 13-iurii-cuznetov
+- https://nokta.md/ilya-uzun-prizval-bojkotirovat-vybory-bashkana-gagauzii-eto-pozvolit-emu-ostavatsya-na-postu-do-leta-2027-goda/ (403) · în: biografie 04-ilia-uzun, fișa 04-ilia-uzun
+- https://nokta.md/shorovtsy-krali-rossijskie-dengi-prednaznachennye-dlya-zhitelej-gagauzii/ (403) · în: fișa 13-iurii-cuznetov
+- https://nokta.md/ten-gutsul-i-kurator-chjornoj-kassy-jurij-kuznetsov-ischez-iz-publichnogo-polja/ (403) · în: biografie 13-iurii-cuznetov, fișa 13-iurii-cuznetov
+- https://nokta.md/ten-shora-i-nadziratel-gutsul-kto-takoj-jurij-kuznetsov-i-kakuju-rol-on-igral-v-gagauzii/ (403) · în: biografie 13-iurii-cuznetov, fișa 13-iurii-cuznetov
+- https://nokta.md/zambashkana-viktora-petrova-otstranili-ot-dolzhnosti/ (403) · în: biografie 19-victor-petrov, fișa 19-victor-petrov
+- https://oficial.md/politica/maria-albot-despre-renuntarea-la-mandatul-de-deputat-si-legatura-cu-liderul-formatiunii-sor (403) · în: biografie 03-maria-albot, fișa 03-maria-albot
+- https://old.gov.md/ro/content/comisia-pentru-situatii-exceptionale-actualizat-lista-persoanelor-supuse-sanctiunilor ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: biografie 15-gheorghe-cavcaliuc, biografie 20-grigore-caramalac, fișa 15-gheorghe-cavcaliuc, fișa 20-grigore-caramalac
+- https://op.europa.eu/en/publication-detail/-/publication/195b9fbe-d0e1-11f1-9458-01aa75ed71a1/language-en (403) · în: fișa 07-irina-vlah
+- https://radiochisinau.md/doc-resursele-economice-ale-unor-persoane-vizate-de-sanctiuni-internationale-blocate-de-fisc---226195.html (403) · în: fișa 30-iuri-vitneanski
+- https://radiochisinau.md/marina-tauber-ramane-condamnata-la-7-ani-si-6-luni-de-inchisoare-decizia-curtii-de-apel---225077.html (403) · în: fișa 06-marina-tauber
+- https://radiochisinau.md/serviciul-fiscal-de-stat-a-dispus-blocarea-fondurilor-a-trei-persoane-vizate-de-sanctiuni-internationale---226055.html (403) · în: biografie 28-alina-juc, fișa 28-alina-juc, fișa 30-iuri-vitneanski, fișa 31-ruslan-garbali
+- https://skribi.consilium.europa.eu/ro/press/press-releases/2026/06/15/republic-of-moldova-council-lists-six-individuals-for-actions-destabilising-the-country/ (403) · în: fișa 28-alina-juc
+- https://stopfals.md/ro/article/vybory-v-gagauzii-kto-i-kak-vnov-prodviгаet-narrativy-o-politicheskom-filtre-i-nezakonnom-cis-181582 (UnicodeEncodeError) · în: fișa 08-mihail-vlah
+- https://tv6.live/ro/2026/06/09/mihail-vlah-gagauzia-nu-cere-drepturi-noi-ci-respectarea-legii/ ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: biografie 08-mihail-vlah, fișa 08-mihail-vlah
+- https://tvrinfo.ro/presedinta-partidului-moldova-mare-victoria-furtuna-a-ramas-fara-cetatenia-romana/ (403) · în: biografie 09-victoria-furtuna, fișa 09-victoria-furtuna
+- https://www.ani.md/acte?gvas=red&page=19 ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: fișa 19-victor-petrov
+- https://www.ani.md/index.php/ro/procese-verbale-de-refuz-al-initierii ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: fișa 04-ilia-uzun
+- https://www.canada.ca/en/global-affairs/news/2025/08/backgrounder-sanctions-against-individuals-and-entities-in-moldova.html (TimeoutError) · în: biografie 05-evghenia-gutul, biografie 09-victoria-furtuna, biografie 11-dmitri-buimistru, biografie 12-dumitru-chitoroaga, biografie 24-irina-lozovan, fișa 05-evghenia-gutul, fișa 07-irina-vlah, fișa 08-mihail-vlah, fișa 09-victoria-furtuna, fișa 11-dmitri-buimistru, fișa 12-dumitru-chitoroaga, fișa 18-chiril-guzun, fișa 19-victor-petrov, fișa 24-irina-lozovan
+- https://www.canada.ca/en/global-affairs/news/2025/08/minister-anand-announces-additional-sanctions-in-response-to-russias-malign-interference-activities-in-moldova.html (TimeoutError) · în: fișa 07-irina-vlah
+- https://www.consilium.europa.eu/en/press/press-releases/2024/10/14/republic-of-moldova-council-lists-further-5-individuals-and-1-entity-for-destabilising-actions/ (403) · în: biografie 10-nelli-parutenco, fișa 10-nelli-parutenco
+- https://www.consilium.europa.eu/en/press/press-releases/2026/06/15/republic-of-moldova-council-lists-six-individuals-for-actions-destabilising-the-country/ (403) · în: biografie 07-irina-vlah, fișa 07-irina-vlah
+- https://www.consilium.europa.eu/ro/press/press-releases/2024/10/14/republic-of-moldova-council-lists-further-5-individuals-and-1-entity-for-destabilising-actions/ (403) · în: biografie 04-ilia-uzun, biografie 05-evghenia-gutul, biografie 08-mihail-vlah, biografie 13-iurii-cuznetov, fișa 04-ilia-uzun, fișa 05-evghenia-gutul, fișa 08-mihail-vlah, fișa 13-iurii-cuznetov
+- https://www.consilium.europa.eu/ro/press/press-releases/2026/04/21/republic-of-moldova-eu-restrictive-measures-extended-until-april-2027/ (403) · în: fișa 18-chiril-guzun
+- https://www.consilium.europa.eu/ro/press/press-releases/2026/06/24/statement-by-the-high-representative-on-behalf-of-the-european-union-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-actions-destabilising-the-republic-of-moldova-20261357/ (403) · în: fișa 28-alina-juc
+- https://www.gov.md/ro/categorii-documente/consiliul-interinstitutional-de-supervizare-cis ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: fișa 19-victor-petrov
+- https://www.gov.md/sites/default/files/media/documents/2025-03/decizia_cis_nr.10.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: fișa 13-iurii-cuznetov
+- https://www.gov.md/sites/default/files/media/documents/2025-07/Decizia%20CIS%20nr.%2027%20din%2025.07.2025.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: biografie 22-alexandru-beschieru, biografie 25-natalia-parasca, fișa 25-natalia-parasca
+- https://www.instagram.com/irinavlah/ (429) · în: conturi 07-irina-vlah
+- https://www.instagram.com/mrbuimistr/ (429) · în: conturi 11-dmitri-buimistru
+- https://www.instagram.com/sosedi.md/ (429) · în: fișa 11-dmitri-buimistru
+- https://www.legis.md/cautare/getResults?doc_id=155162 (403) · în: fișa 28-alina-juc
+- https://www.lois.justice.gc.ca/eng/regulations/SOR-2023-109/FullText.html ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: fișa 25-natalia-parasca
+- https://www.reuters.com/business/finance/rouble-backed-a7a5-stablecoin-turnover-nears-140-billion-launch-says-psb-head-2026-08-10/ (401) · în: fișa 01-ilan-sor
+- https://www.reuters.com/business/finance/russias-a7-transborder-payments-company-plans-global-expansion-2026-06-04/ (401) · în: biografie 01-ilan-sor, fișa 01-ilan-sor
+- https://www.reuters.com/world/europe/uk-sanctions-pro-russia-network-moldova-over-election-interference-2025-04-02/ (401) · în: biografie 25-natalia-parasca, fișa 25-natalia-parasca
+- https://www.reuters.com/world/poland-bans-pro-russian-moldovan-politician-irina-vlah-territory-2025-09-25/ (401) · în: fișa 07-irina-vlah
+- https://www.reuters.com/world/us-sanctions-pro-russia-governor-moldovas-gagauzia-region-2024-06-12/ (401) · în: biografie 05-evghenia-gutul, fișa 05-evghenia-gutul
+- https://www.sis.md/en/node/692 (403) · în: biografie 16-alexandr-nesterovschi, fișa 16-alexandr-nesterovschi
+- https://www.tiktok.com/@irinavlah (403) · în: conturi 07-irina-vlah
+- https://www.tiktok.com/@latebuimistru2.0 (403) · în: conturi 11-dmitri-buimistru
+- https://www.tiktok.com/@mr.buimistr5 (403) · în: conturi 11-dmitri-buimistru
+- https://www.tiktok.com/@sosedi.official (403) · în: fișa 11-dmitri-buimistru
+- https://www.tiktok.com/@vlah_mihail (403) · în: conturi 08-mihail-vlah
+- https://www.watchdog.md/wp-content/uploads/2024/08/Evaluation-of-the-promotional-campaigns-of-Sor-and-Platon-analysis-of-investments-and-tactics-used-in-July-2024.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: conturi 16-alexandr-nesterovschi
+- https://www.zdg.md/importante/cine-sunt-proprietarii-oficiali-ai-posturilor-de-televiziune-a-caror-licenta-a-fost-suspendata/ (403) · în: fișa 12-dumitru-chitoroaga
+- https://www.zdg.md/investigatii/ancheta/procurorii-implicati-in-dosarul-caramalac/ (403) · în: biografie 20-grigore-caramalac, fișa 20-grigore-caramalac
+- https://www.zdg.md/investigatii/ancheta/video-stapanii-televiziunilor-ce-nu-s-a-schimbat-la-trei-ani-dupa-ce-plahotniuc-si-sor-au-plecat-din-r-moldova/ (403) · în: biografie 12-dumitru-chitoroaga, fișa 12-dumitru-chitoroaga
+- https://www.zdg.md/investigatii/dosar/de-la-concesionare-la-condamnare-justitie-dupa-13-ani-in-dosarul-instrainarii-aeroportului-chisinau-catre-sor-cu-trei-condamnati-anuntati-in-cautare/ (403) · în: fișa A01-iurie-leanca
+- https://www.zdg.md/investigatii/dosar/de-la-zboruri-cu-aeronave-asociate-lui-sor-la-plata-studiilor-fiului-ce-probe-a-retinut-instanta-in-cazul-lui-iurie-leanca-si-de-ce-valeriu-lazar-a-primit-o-pedeapsa-cu-suspendare-detalii-din-sentin/ (403) · în: fișa A02-valeriu-lazar, persoană conexă A02-valeriu-lazar
+- https://www.zdg.md/stiri/apararea-lui-plahotniuc-a-solicitat-scoaterea-de-sub-sechestru-a-mai-multor-bunuri-indisponibilizate/ (403) · în: fișa 17-vladimir-plahotniuc
+- https://www.zdg.md/stiri/consilierul-lui-gutul-care-a-fost-retinut-dupa-ce-a-scris-ca-maia-sandu-si-igor-dodon-trebuie-ucisi-eliberat-precizarea-pccocs/ (403) · în: fișa 08-mihail-vlah
+- https://www.zdg.md/stiri/csj-a-redus-perioada-de-limitare-a-activitatii-partidelor-inima-moldovei-si-moldova-mare-cum-si-a-motivat-instanta-decizia/ (403) · în: fișa 07-irina-vlah
+- https://www.zdg.md/stiri/curtea-de-apel-centru-a-decis-limitarea-activitatii-partidului-inima-moldovei-condus-de-irina-vlah-la-solicitarea-ministerului-justitiei/ (403) · în: biografie 07-irina-vlah, fișa 07-irina-vlah
+- https://www.zdg.md/stiri/curtea-de-apel-centru-mentine-sentinta-de-condamnare-a-fostei-deputate-irina-lozovan-si-sotului-acesteia/ (403) · în: biografie 24-irina-lozovan, fișa 24-irina-lozovan
+- https://www.zdg.md/stiri/decizie-definitiva-a-csj-partidul-moldova-mare-condus-de-victoria-furtuna-nu-va-participa-la-alegerile-parlamentare/ (403) · în: fișa 09-victoria-furtuna
+- https://www.zdg.md/stiri/foto-cu-dumnezeu-si-cu-falsuri-la-mitingul-din-comrat-gagauzia-are-nevoie-de-sor-vs-gagauzia-nu-are-nevoie-de-uniunea-europeana/ (403) · în: biografie 08-mihail-vlah, fișa 08-mihail-vlah
+- https://www.zdg.md/stiri/investigatie-bbc-cum-isi-propune-o-retea-de-stiri-false-finantata-de-rusia-sa-influenteze-alegerile-parlamentare-din-moldova/ (403) · în: biografie 28-alina-juc, fișa 28-alina-juc
+- https://www.zdg.md/stiri/politic/doc-inima-moldovei-partid-condus-de-vlah-ramane-in-afara-cursei-electorale-csj-pune-capat-litigiului/ (403) · în: biografie 07-irina-vlah, fișa 07-irina-vlah
+- https://www.zdg.md/stiri/politic/o-deputata-din-cadrul-fractiunii-partidului-sor-renunta-la-fotoliul-din-parlament/ (403) · în: biografie 03-maria-albot, fișa 03-maria-albot
+- https://www.zdg.md/stiri/presedintele-adunarii-populare-a-gagauziei-pleaca-din-partidul-lui-cavcaliuc-dupa-ce-acesta-a-fost-exclus-de-pe-lista-formatiunilor-care-pot-participa-la-alegerile-din-gagauzia-si-vine-cu-acuzatii/ (403) · în: biografie 15-gheorghe-cavcaliuc, fișa 15-gheorghe-cavcaliuc
+- https://www.zdg.md/stiri/stiri-justitie/anularea-sanctiunilor-europene-aplicate-lui-plahotniuc-mentinuta-de-curtea-de-justitie-a-uniunii-europene/ (403) · în: fișa 17-vladimir-plahotniuc
+- https://www.zdg.md/stiri/stiri-justitie/castig-de-cauza-in-prima-instanta-pentru-ca-fata-de-primul-in-moldova-in-legatura-cu-modul-de-reflectare-a-agresiunii-militare-asupra-ucrainei/ (403) · în: fișa 02-arina-corsicova
+- https://www.zdg.md/video/video-sunteti-sustinuta-de-pas-cu-bani-murdari-de-la-usaid-soros-victoria-furtuna-atac-asupra-ziarului-de-garda-dupa-ce-a-fost-intrebata-despre-afilierea-cu-sor/ (403) · în: fișa 09-victoria-furtuna
+- https://www.zdg.md/video/video-victoria-furtuna-candidata-independenta-de-reteaua-lui-sor-cariera-avere-si-controverse/ (403) · în: biografie 09-victoria-furtuna, fișa 09-victoria-furtuna
