@@ -1,7 +1,6 @@
 {
  "_cum_functioneaza": "propuse = persoane găsite automat, NEurmărite încă. Ca să urmăriți una, copiați-i numele exact în lista aprobate. Ca să nu mai fie propusă, scrieți-l în excluse. persoane = cele deja urmărite după aprobare.",
- "persoane": [],
- "propuse": [
+ "persoane": [
   {
    "name": "Iurie Leancă",
    "variants": [
@@ -25,11 +24,15 @@
     "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPekVNWTdJaFcxWnJFdDg1RnRiLUtFaUpWMVV5cVhWYUFjOE1FbERVOGdKOXRINE10Y19SelN1dUtQVEY4cmt2M0d6QjhjNWhEY2NIbERUSm14Uzk1TzJCLV9aSE1SVWhlYWdTOVN6MktmWmZ1bGF3aEg5aWVOY2YwM0pXM0hMWG5iQ3ZlYmp5ZUlEMTNZSXpDUUtPQ3JOSkhBSExBUVAzWFZLMGZtWWF6MC1jRDNMQ0dPUTZ5X0Z2cjBzMy1OaWE3NFJJcFo0eVB1NXlRQW9ELWpYbmpGbWd2RjJvWTlSYUt5dzZlLVYyTzdiQ1c2c1BrcGpR?oc=5",
     "https://www.zdg.md/investigatii/dosar/de-la-concesionare-la-condamnare-justitie-dupa-13-ani-in-dosarul-instrainarii-aeroportului-chisinau-catre-sor-cu-trei-condamnati-anuntati-in-cautare/"
    ],
-   "context_required": []
+   "context_required": [],
+   "n": "A01",
+   "id": "A01-iurie-leanca",
+   "auto": true,
+   "since": "2026-12-03",
+   "aprobat": true
   }
  ],
- "aprobate": [
-  "Iurie Leancă"
- ],
+ "propuse": [],
+ "aprobate": [],
  "excluse": []
 }
