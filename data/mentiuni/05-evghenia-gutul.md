@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 03.12.2026 07:16. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 03.12.2026 23:09. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-03 | telegram (neverificat) | [Ei bine, și cu fostul bașcan Evghenia Guțul autoritățile centrale au „colaborat” destul de const](https://t.me/rusputnikmd_2/52716) | Telegram · Sputnik Молдова 2.0🇲🇩 | — |
 | 2026-12-02 | stire | [Igor Dodon i-a cerut președintei Maia Sandu să o grațieze pe fosta guvernatoare a autonomiei găgăuze, Evghenia Guțul](https://www.jurnaltv.md/news/0bac2199694e4818/igor-dodon-i-a-cerut-presedintei-ma) | JurnalTV.md | — |
 | 2026-11-30 | stire | [Găgăuzia: Evghenia Guțul și Grigorii Uzun vor lupta în turul doi](https://realitatea.md/gagauzia-evghenia-gutul-si-grigorii-uzun-vor-lupta-in-turul-doi/?utm_source) | realitatea.md | — |
 | 2026-11-28 | stire | [După menținerea sentinței la Apel, Evghenia Guțul își pierde mandatul de bașcan al Găgăuziei](https://ipn.md/dup%C4%83-men%C8%9Binerea-sentin%C8%9Bei-la-apel-evghenia-gu%C8%9Bul-%C3%AE%C8%99i-pierde-mandatul-de-ba%C8%99can-al-g%C4%83g%C4%83uziei/) | ipn.md | — |
