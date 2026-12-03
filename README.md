@@ -87,7 +87,7 @@ Un singur mesaj-sinteză per rulare (`"mode": "digest"`), sau câte un mesaj per
 
 ## Analiza critică automată (din 03.12.2026)
 Cu 30 de minute înainte de fiecare postare (06:45, 11:45, 16:45, 21:45, ora Chișinăului) o sarcină programată Claude
-verifică proiectul, repară singură bugurile clare printr-un PR îmbinat automat (doar dacă workflow-ul **verificare** trece)
+verifică proiectul, repară singură bugurile clare printr-un PR îmbinat automat de workflow-ul **auto-imbinare** (doar cod și teste, doar dacă workflow-ul **verificare** trece)
 și trimite în canalul privat de ciorne ce are nevoie de aprobarea ta. Detalii: `docs/ANALIZA_AUTOMATA.md`.
 Plasă de siguranță: dacă testele pică la ora postării, monitorul rulează cu ultima versiune stabilă (eticheta `stabil`).
 

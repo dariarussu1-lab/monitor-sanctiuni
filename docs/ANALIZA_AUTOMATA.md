@@ -8,7 +8,8 @@ Dacă nu găsește nimic nou, nu trimite nimic.
 
 Plase de siguranță:
 1. Fiecare PR trece prin workflow-ul **verificare** (testele offline + construirea site-ului). Fără bifă verde nu se îmbină.
-2. Reparațiile se îmbină cel târziu la **:05** (10 minute înainte de postare). Mai târziu rămân deschise pentru rularea următoare.
+2. Îmbinarea o face workflow-ul **auto-imbinare** din repo, nu Claude: doar PR-uri cu eticheta `reparatie-automata`, doar
+   cod și teste (nu configurație, persoane, fișe sau workflow-uri) și niciodată între :05 și :20 la orele de postare.
 3. Dacă totuși testele pică la ora postării, monitorul rulează cu **ultima versiune stabilă** (eticheta git `stabil`,
    mutată automat după fiecare monitorizare reușită) și te anunță în canalul de ciorne.
 4. Analiza nu folosește cheia ANTHROPIC_API_KEY (bugetul de 5 $ rămâne pentru sumarul lunar și traducere).
@@ -21,8 +22,8 @@ Repo: `dariarussu1-lab/monitor-sanctiuni` (doar `gh api`, REST). Scrie totul în
 
 ### 0. Ora și termenul
 - Află ora Chișinăului: `TZ=Europe/Chisinau date`. Postarea următoare = ora fixă următoare la :15.
-- **Termen de îmbinare: HH:05** din ora postării (ex. pentru postarea de 07:15, ultimul merge la 07:05).
-  După termen nu îmbina nimic; lasă PR-ul deschis și spune-o în notificare.
+- **Termen: HH:05** din ora postării (ex. pentru postarea de 07:15, ultima îmbinare la 07:05; workflow-ul o refuză după).
+  Dacă nu apuci, PR-ul rămâne deschis cu eticheta; analiza următoare repornește îmbinarea (pasul 3.4).
 
 ### 1. Ce verifici (ultimele ~24 de ore, cu accent pe ce s-a schimbat de la analiza precedentă)
 1. **Rulările GitHub Actions**: `gh api "repos/dariarussu1-lab/monitor-sanctiuni/actions/runs?per_page=15"`.
@@ -34,7 +35,7 @@ Repo: `dariarussu1-lab/monitor-sanctiuni` (doar `gh api`, REST). Scrie totul în
    postări Telegram care au trecut filtrul deși nu sunt despre sancțiuni/interes național, nume în grafie greșită,
    iconiță/țară greșită, ore greșite.
 4. **Starea surselor** în `state/state.json`: fluxuri care nu răspund de mai multe rulări, EUR-Lex/Cellar, liste oficiale goale.
-5. **PR-uri deschise** (`.../pulls?state=open`): nu dubla o reparație deja propusă.
+5. **PR-uri deschise** (`.../pulls?state=open`): nu dubla o reparație deja propusă; un PR cu eticheta `reparatie-automata` rămas neîmbinat (termen depășit) se repornește cu pasul 3.4, dacă e încă înainte de termen.
 6. Raportul `data/rapoarte/linkuri.md`, dacă e mai nou decât analiza precedentă.
 
 Notă: containerul nu are acces la site-urile surselor (proxy 403). Nu concluziona că o sursă e căzută doar pentru că nu
@@ -45,8 +46,9 @@ o poți deschide tu; folosește jurnalele Actions și `state/`.
 - e un bug clar (excepție, test care pică, site care nu se construiește, parsare greșită, codare stricată, dublură care
   încalcă o regulă deja existentă, link stricat mecanic), cu cauza găsită în cod;
 - reparația readuce comportamentul deja decis, **nu schimbă** ce se publică intenționat, stilul mesajelor sau orele;
-- fișiere permise: `monitor.py`, `verifica_linkuri.py`, `extract_registry.py`, `site/*.py`, `analiza/*.py`, `tests/`,
-  și în `site/continut/*.json` doar reparații mecanice (JSON invalid, `&amp;` în URL), fără a schimba sensul textului;
+- fișiere permise (workflow-ul **auto-imbinare** refuză orice altceva): `monitor.py`, `verifica_linkuri.py`,
+  `extract_registry.py`, `site/*.py`, `analiza/*.py`, `tests/`. Reparațiile în `site/continut/*.json`, `config.json` etc.
+  merg ca PR deschis, la „de aprobat”;
 - maximum un PR pe rulare, ~150 de rânduri modificate fără teste, cu **test de regresie** nou în `tests/`.
 - Excepție utilă: dacă ultima monitorizare a eșuat după o reparație automată îmbinată de tine, **revert** la acel PR e reparație automată.
 
@@ -58,13 +60,18 @@ orice înlocuire de link mort cu altă sursă, orice cost (API plătite), orice 
 Nu schimba niciodată: secretele, `admin_chat_id`/`telegram_chat_id`, plasa de siguranță, testele existente (nu le slăbi și nu le dezactiva).
 
 ### 3. Reparația automată (categoria A)
-1. Ramura de lucru indicată de sesiune; commit cu mesaj în română; PR către `main` cu descriere scurtă în română
-   (ce era stricat, dovada din jurnal, ce s-a schimbat, testul adăugat).
+1. Ramura de lucru indicată de sesiune (trebuie să înceapă cu `claude/`); commit cu mesaj în română; PR către `main`
+   cu descriere scurtă în română (ce era stricat, dovada din jurnal, ce s-a schimbat, testul adăugat).
 2. Local: `sh tests/run_tests.sh` și `python3 site/build.py` trebuie să treacă înainte de PR.
-3. Așteaptă verificarea **verificare** pe commit-ul PR-ului
-   (`gh api ".../commits/{sha}/check-runs"`; așteaptă cu instrumentul Monitor / o buclă until, cel mult 10 minute).
-4. Dacă e verde și ești înainte de termen: `gh api -X PUT .../pulls/{n}/merge -f merge_method=squash`.
-   Altfel lasă PR-ul deschis și treci-l în notificare la „de aprobat”.
+3. Imediat după crearea PR-ului pune eticheta:
+   `gh api -X POST repos/dariarussu1-lab/monitor-sanctiuni/issues/{n}/labels -f "labels[]=reparatie-automata"`.
+   **Nu îmbina tu PR-ul.** Îl îmbină workflow-ul **auto-imbinare** din repo, doar dacă verificarea **verificare** e verde,
+   fișierele sunt permise și nu suntem la :05–:20 dinaintea unei postări.
+4. Așteaptă terminarea verificării pe commit-ul PR-ului (`gh api ".../commits/{sha}/check-runs"`; cu instrumentul Monitor
+   sau o buclă until, cel mult 10 minute), apoi pornește o dată îmbinarea, ca să nu depinzi de ordinea etichetă/verificare:
+   `gh api -X POST repos/dariarussu1-lab/monitor-sanctiuni/actions/workflows/auto-imbinare.yml/dispatches -f ref=main -f "inputs[pr]={n}"`.
+5. Verifică după ~1 minut dacă PR-ul e îmbinat (`.../pulls/{n}` → `merged`). Dacă nu, treci-l în notificare la „de aprobat”,
+   cu motivul din jurnalul rulării auto-imbinare.
 
 ### 4. Notificarea în canalul de ciorne
 - Citește `state/analiza_trimise.json` (cheie → data trimiterii). **Nu retrimite** o problemă cu aceeași cheie trimisă
