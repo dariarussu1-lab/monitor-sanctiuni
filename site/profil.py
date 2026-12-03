@@ -53,7 +53,7 @@ def ro(d):
 CONT_CSS = ""  # stilul tabelului de conturi, completat de build.py (același ca în fișă)
 
 
-def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, registre_rows, disclaimer, azi, subiecte=None, conex=False, bio=None, conturi=None):
+def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, registre_rows, disclaimer, azi, subiecte=None, conex=False, bio=None, conturi=None, regimuri_liste=None):
     pid = c["id"]
     noduri = {n["id"]: n for n in cx.get("noduri", [])}
     tipuri = cx.get("tipuri", {})
@@ -61,6 +61,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
     other = lambda l: l["t"] if l["s"] == pid else l["s"]
     regimuri = sorted({REGIM.get(other(l), noduri.get(other(l), {}).get("nume", ""))
                        for l in mine if noduri.get(other(l), {}).get("tip") == "sanctiuni"})
+    regimuri = sorted(set(regimuri) | set(regimuri_liste or ()))  # + listele oficiale citite de monitor
     if conex:  # o persoană conexă nu are regimuri de sancțiuni, chiar dacă fișa menționează UE
         regimuri = []
     evs = sorted([e for e in cx.get("evenimente", []) if e.get("p") == pid], key=lambda e: e.get("d", ""), reverse=True)

@@ -125,6 +125,28 @@ except Exception:  # noqa: BLE001
     _mon = None
 
 
+def regimuri_oficiale():
+    """Persoană (id) → regimurile în care o găsește monitorul în listele oficiale citite (UE, SUA, Regatul Unit, Canada).
+    Completează insignele din fișă: fișele nu menționau, de ex., listele Canadei sau Regatului Unit pentru Șor."""
+    out = {}
+    st = load(os.path.join(ROOT, "state", "state.json"), {}) or {}
+    if not _mon:
+        return out
+    try:
+        pers = load(os.path.join(ROOT, "persons.json"), []) or []
+        mt, ids = _mon.Matcher(pers), {p["n"]: p["id"] for p in pers}
+        for key, lab in (("list:eu", "UE"), ("list:ofac", "SUA"), ("list:uk", "Regatul Unit"), ("list:canada", "Canada")):
+            for e in (st.get(key) or {}).values():
+                for n in {n for nm in e.get("names", []) for n in mt.in_name(nm)}:
+                    out.setdefault(ids.get(n), set()).add(lab)
+    except Exception:  # noqa: BLE001
+        return {}
+    return out
+
+
+REGIMURI_OFICIALE = regimuri_oficiale()
+
+
 def de_ce(x):
     """Categoriile „De ce contează” ale unei mențiuni (salvate de monitor sau recalculate din titlu).
     Doar la postările Telegram (03.12): pe articolele de presă eticheta automată era des greșită."""
@@ -514,7 +536,8 @@ def build_person(i, c, conex=False):
     doc = open(fp, encoding="utf-8").read() if os.path.exists(fp) else ""
     body = profil.build(i, len(CONEXE if conex else CATALOG), c, p, ms, count30(pid), cx, doc, avatar(c, True), news_item, rows,
                         DISCLAIMER, AZI, subiecte=subiecte_p(pid), conex=conex,
-                        bio=c.get("biografie"), conturi=conturi_html(c.get("conturi"), "ct-t"))
+                        bio=c.get("biografie"), conturi=conturi_html(c.get("conturi"), "ct-t"),
+                        regimuri_liste=REGIMURI_OFICIALE.get(pid))
     write("persoane/%s/index.html" % pid, page(c["nume"], body, c["rezumat"]))
 
 
