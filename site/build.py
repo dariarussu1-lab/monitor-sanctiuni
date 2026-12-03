@@ -416,6 +416,7 @@ def news_item(x, show_person=None):
     if alte:
         extra += " · scriu și " + ", ".join('<a href="%s" rel="noopener" target="_blank">%s</a>'
                                            % (E(y.get("link", "")), E(y.get("publicatie") or domain(y.get("link", ""))))
+                                           + stat_rus(y.get("publicatie", ""), y.get("link", ""))
                                            for y in alte[:6])
     if x.get("neverificat") or x.get("tip") == "telegram":  # postare Telegram: neverificată editorial
         extra = ' · <i title="Postare Telegram, neverificată editorial">neverificat</i>' + extra
@@ -426,7 +427,14 @@ def news_item(x, show_person=None):
     dot = '<span class="tr-dot %s" title="Ton: %s%s"></span>' % (t, ton.ETICHETA[t], (" (" + ", ".join(dict.fromkeys(cuv))[:80] + ")") if cuv else "")
     return ('<li>%s<a href="%s" rel="noopener" target="_blank">%s</a><div class="meta">%s · %s%s%s</div></li>'
             % (dot, E(x.get("link", "")), E(x.get("titlu", "")), fmt_date(x.get("data", "")),
-               E(x.get("publicatie", "")), extra, who))
+               E(x.get("publicatie", "")) + stat_rus(x.get("publicatie", ""), x.get("link", "")), extra, who))
+
+
+def stat_rus(publicatie, link):
+    """Marcajul „presă de stat rusă” (aceeași listă ca în canalul Telegram, monitor.STATE_MEDIA_*)."""
+    if _mon and _mon.state_media(publicatie, link):
+        return ' <i class="muted" title="Presă de stat a Federației Ruse">(presă de stat rusă)</i>'
+    return ""
 
 
 # ---------------------------------------------------------------- pagini

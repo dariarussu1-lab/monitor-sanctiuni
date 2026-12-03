@@ -71,10 +71,11 @@
       "label": "EUR-Lex · Regulamentul (UE) 2023/888 (modificări)",
       "type": "page",
       "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX:32023R0888",
-      "extract": "eurlex_relations",
-      "_nota_extract": "Se compară doar tabelul „Modificat prin / Rectificat prin” (actele noi care modifică actul), nu meniurile sau textul paginii.",
-      "min_lines": 10,
-      "_nota_min_lines": "Actul are peste 40 de modificări. Dacă EUR-Lex întoarce o pagină de verificare anti-robot (fără tabel), rularea păstrează instantaneul vechi și semnalează problema, în loc să-l șteargă și să piardă următoarea modificare.",
+      "extract": "cellar",
+      "celex": "32023R0888",
+      "_nota_extract": "Lista actelor care modifică sau rectifică actul vine din serviciul oficial al Oficiului pentru Publicații al UE (Cellar/SPARQL, publications.europa.eu), făcut pentru programe; pagina EUR-Lex de la url blochează roboții și rămâne doar ca link în mesaj.",
+      "min_lines": 5,
+      "_nota_min_lines": "Actul are peste 9 modificări. Sub 5 rânduri = răspuns incomplet: se păstrează instantaneul vechi și se semnalează problema.",
       "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"]
     },
     {
@@ -82,10 +83,11 @@
       "label": "EUR-Lex · Decizia (PESC) 2023/891 (modificări)",
       "type": "page",
       "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX:32023D0891",
-      "extract": "eurlex_relations",
-      "_nota_extract": "Se compară doar tabelul „Modificat prin / Rectificat prin” (actele noi care modifică actul), nu meniurile sau textul paginii.",
-      "min_lines": 10,
-      "_nota_min_lines": "Actul are peste 40 de modificări. Dacă EUR-Lex întoarce o pagină de verificare anti-robot (fără tabel), rularea păstrează instantaneul vechi și semnalează problema, în loc să-l șteargă și să piardă următoarea modificare.",
+      "extract": "cellar",
+      "celex": "32023D0891",
+      "_nota_extract": "Lista actelor care modifică sau rectifică actul vine din serviciul oficial al Oficiului pentru Publicații al UE (Cellar/SPARQL, publications.europa.eu), făcut pentru programe; pagina EUR-Lex de la url blochează roboții și rămâne doar ca link în mesaj.",
+      "min_lines": 5,
+      "_nota_min_lines": "Actul are peste 9 modificări. Sub 5 rânduri = răspuns incomplet: se păstrează instantaneul vechi și se semnalează problema.",
       "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"]
     },
     {

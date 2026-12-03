@@ -363,5 +363,24 @@ check("o altă postare Canal5 despre Furtună în aceeași zi rămâne separată
                        m.dt.datetime(2026, 12, 3, 19, 0, tzinfo=m.dt.timezone.utc), hits=[9]) is None, True)
 os.environ["MONITOR_NO_TRANSLATE"] = "1"
 
+# 24. (03.12) EUR-Lex prin Cellar/SPARQL; presa de stat rusă marcată
+def _fake_sparql(url):
+    if "amends" in m.urllib.parse.unquote_plus(url):
+        b = [{"celex": {"value": "32024R0739"}, "date": {"value": "2024-02-22"}},
+             {"celex": {"value": "32026R1358"}, "date": {"value": "2026-06-15"}}]
+    else:
+        b = [{"celex": {"value": "32023R0888R(01)"}}]
+    return json.dumps({"results": {"bindings": b}}).encode()
+check("Cellar: actele care modifică/rectifică", m.cellar_relations("32023R0888", _fake_sparql),
+      ["Modificat prin 32024R0739: 22/02/2024", "Modificat prin 32026R1358: 15/06/2026", "Rectificat prin 32023R0888R(01)"])
+for outlet, url, want in [("Ритм Евразии", "https://www.ritmeurasia.ru/news/1", True),
+                          ("Telegram · Sputnik Молдова", "https://t.me/sputnikmd/12", True),
+                          ("", "https://ria.ru/2026/x.html", True), ("Вести.md", "https://vesti.md/x", False),
+                          ("Ziarul de Gardă", "https://www.zdg.md/x", False), ("Telegram · Canal5", "https://t.me/canal5/1", False)]:
+    check(f"presă de stat rusă? {outlet or url}", m.state_media(outlet, url), want)
+ev = {"item": {"title": "Таубер: Молдавия отказывается от государственности", "link": "https://www.ritmeurasia.ru/news/1",
+               "outlet": "Ритм Евразии", "pub": ""}, "persons": [6], "rec": {}}
+check("marcajul apare în mesaj", "(presă de stat rusă)" in m.fmt_news(ev, mt), True)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
