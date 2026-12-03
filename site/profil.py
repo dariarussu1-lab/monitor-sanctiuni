@@ -51,7 +51,7 @@ def ro(d):
     return "%s.%s.%s" % (d[8:10], d[5:7], d[:4]) if re.match(r"\d{4}-\d\d-\d\d$", d) else d
 
 
-def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, registre_rows, disclaimer, azi, subiecte=None, conex=False):
+def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, registre_rows, disclaimer, azi, subiecte=None, conex=False, bio=None):
     pid = c["id"]
     noduri = {n["id"]: n for n in cx.get("noduri", [])}
     tipuri = cx.get("tipuri", {})
@@ -122,6 +122,15 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
           '<div class="card2"><h3>%s Activitate în presă · 12 luni</h3><div class="bars">%s</div>'
           '<p class="muted small">Numărul de articole găsite de monitorizare în fiecare lună.</p></div></div>'
           % (ic("id"), cards, ic("news"), bars))
+    if bio:  # persoane conexe: biografie cronologică, cu accent pe ce i se reproșează, fiecare punct cu sursele lui
+        ov += ('<div class="card2 bio"><h3>%s Biografie cronologică și acuzații</h3><div class="tl">%s</div>'
+               '<p class="muted small">Punctele marcate „acuzare” redau afirmațiile procurorilor sau ale instanței de fond; '
+               'până la o hotărâre definitivă persoana este prezumată nevinovată.</p></div>'
+               % (ic("clock"), "".join('<div class="tl-i"><div class="tl-d">%s</div><div class="tl-b">%s%s<div class="bio-src">%s</div></div></div>'
+                                       % (E(b.get("data", "")), '<span class="chip acz">acuzare</span> ' if b.get("acuzare") else "", E(b.get("text", "")),
+                                          " · ".join('<a href="%s" rel="noopener" target="_blank">%s</a>' % (E(x["url"]), E(x["titlu"]))
+                                                     for x in b.get("surse", [])))
+                                       for b in bio)))
     if evs[:3]:
         ov += '<div class="card2"><h3>%s Cele mai recente evenimente din fișă</h3>%s<button class="lnk" data-go="cron">Toată cronologia →</button></div>' % (
             ic("clock"), "".join('<div class="mini-ev"><b>%s</b> %s</div>' % (E(e["d"] if len(e["d"]) == 4 else ro(e["d"])), E(re.sub(r"^\d\d\.\d\d\.\d{4}\s*[—–-]\s*", "", e["t"]))) for e in evs[:3]))
@@ -314,7 +323,8 @@ span.av.big{display:flex!important;align-items:center;justify-content:center;fon
 .flt{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:14px}.flt input{flex:1;min-width:220px}
 .yr{border:1px solid #e0e7ff;background:#eef2ff;color:#3730a3;border-radius:999px;padding:5px 12px;font:600 12.5px var(--font);cursor:pointer}
 .yr.on{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-color:transparent}
-.tl{position:relative;padding-left:22px}.tl::before{content:"";position:absolute;left:6px;top:4px;bottom:4px;width:2px;background:linear-gradient(180deg,var(--cyan),var(--brand2))}
+.tl{position:relative;padding-left:22px}
+.bio .tl-i{display:block!important}.bio .tl-i::before{border-color:#0891b2}.chip.acz{background:#fde2e2;color:#9f1239;font-weight:700}.bio-src{font-size:12.5px;margin-top:3px;color:var(--muted)}.tl::before{content:"";position:absolute;left:6px;top:4px;bottom:4px;width:2px;background:linear-gradient(180deg,var(--cyan),var(--brand2))}
 .tl-i{position:relative;padding:0 0 18px}.tl-i::before{content:"";position:absolute;left:-21px;top:5px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(79,70,229,.12)}
 .tl-d{font:700 12.5px var(--font);color:var(--brand);letter-spacing:.04em}.tl-b{font-size:14px;margin-top:2px}.tl-b .chip{font-size:11px;padding:2px 8px}
 .card2.dark{background:radial-gradient(500px 300px at 50% 40%,#1e1b4b,#0b1020);border-color:#1e293b;color:#cbd5e1}

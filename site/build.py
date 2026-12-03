@@ -457,7 +457,8 @@ def build_person(i, c, conex=False):
     fp = os.path.join(CONT, "fise", pid + ".html")
     doc = open(fp, encoding="utf-8").read() if os.path.exists(fp) else ""
     body = profil.build(i, len(CONEXE if conex else CATALOG), c, p, ms, count30(pid), cx, doc, avatar(c, True), news_item, rows,
-                        DISCLAIMER, AZI, subiecte=subiecte(ms), conex=conex)
+                        DISCLAIMER, AZI, subiecte=subiecte(ms), conex=conex,
+                        bio=c.get("biografie") if conex else None)
     write("persoane/%s/index.html" % pid, page(c["nume"], body, c["rezumat"]))
 
 
