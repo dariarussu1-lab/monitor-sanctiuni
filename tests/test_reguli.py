@@ -382,5 +382,36 @@ ev = {"item": {"title": "Таубер: Молдавия отказывается
                "outlet": "Ритм Евразии", "pub": ""}, "persons": [6], "rec": {}}
 check("marcajul apare în mesaj", "(presă de stat rusă)" in m.fmt_news(ev, mt), True)
 
+# 25. (03.12, simularea rulării de mâine) postarea de pe canalul propriu nu se pierde ca „același eveniment” cu presa
+st = {"recent_news": []}
+t0 = m.dt.datetime(2026, 12, 3, 12, 0, tzinfo=m.dt.timezone.utc)
+m.remember_news(st, {"title": "Igor Dodon i-a cerut președintei Maia Sandu să o grațieze pe fosta guvernatoare a autonomiei găgăuze, Evghenia Guțul",
+                     "link": "https://jurnal.md/x", "outlet": "JurnalTV"}, [5], t0)
+own = {"title": "Regimul Sandu și guvernul Munteanu continuă represiunile politice împotriva Găgăuziei",
+       "link": "https://t.me/evgheniagutul/902", "outlet": "Telegram · evgheniagutul", "tg": "evgheniagutul", "tg_owner": 5}
+check("postarea Guțul de pe canalul propriu nu e „dublură” a știrii despre grațiere",
+      m.find_duplicate(st, own, t0 + m.dt.timedelta(hours=20), hits=[5]) is None, True)
+press = dict(own, tg_owner=None, tg=None, link="https://ex.md/y", outlet="Ex")
+check("aceeași frază în presă rămâne comparată pe eveniment", m.find_duplicate(st, press, t0 + m.dt.timedelta(hours=20), hits=[5]) is not None, True)
+
+# 26. verificarea linkurilor: rețelele sociale nu sunt declarate „moarte” automat
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import verifica_linkuri as vl  # noqa: E402
+check("facebook = rețea socială", vl.social("https://www.facebook.com/vlahmd"), True)
+check("petrov.md nu e rețea socială", vl.social("https://petrov.md"), False)
+
+# 27. memento de revizuire pentru persoanele conexe (protecția datelor)
+import tempfile  # noqa: E402
+_f = os.path.join(tempfile.mkdtemp(), "conexe.json")
+json.dump([{"id": "A09-x", "nume": "X Y", "revizuire": "2027-06-03"}], open(_f, "w", encoding="utf-8"))
+_st = {}
+_d = lambda s: m.dt.datetime.fromisoformat(s + "T09:00:00+00:00")  # noqa: E731
+check("înainte de termen: fără memento", len(m.review_alerts(_st, _d("2027-06-02"), _f)), 0)
+check("la termen: memento", len(m.review_alerts(_st, _d("2027-06-03"), _f)), 1)
+check("a doua zi: nu se repetă", len(m.review_alerts(_st, _d("2027-06-04"), _f)), 0)
+check("după o săptămână: din nou", len(m.review_alerts(_st, _d("2027-06-10"), _f)), 1)
+check("conexe.json real are revizuire la A01/A02",
+      all(c.get("revizuire") and c.get("motiv_monitorizare") for c in json.load(open(os.path.join(os.path.dirname(m.__file__), "site", "continut", "conexe.json"), encoding="utf-8"))), True)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

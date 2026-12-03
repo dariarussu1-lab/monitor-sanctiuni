@@ -22,13 +22,21 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CONT = os.path.join(HERE, "site", "continut")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 BLOCKED = {401, 403, 405, 406, 429, 451, 503}
+# Rețelele sociale răspund roboților cu 400/402/404 chiar pentru pagini care există (cer autentificare / JavaScript):
+# nu le putem declara „moarte” automat, doar „de verificat manual”.
+SOCIAL = ("facebook.com", "instagram.com", "tiktok.com", "linkedin.com", "x.com", "twitter.com", "youtube.com", "vk.com", "ok.ru")
+
+
+def social(url):
+    host = re.sub(r"^https?://(www\.|m\.)?", "", url).split("/")[0].lower()
+    return any(host == d or host.endswith("." + d) for d in SOCIAL)
 
 
 def _walk(obj, where, out):
     if isinstance(obj, dict):
         for k, v in obj.items():
             if k == "url" and isinstance(v, str) and v.startswith("http"):
-                out.setdefault(v, set()).add(where)
+                out.setdefault(v.replace("&amp;", "&"), set()).add(where)
             else:
                 _walk(v, where, out)
     elif isinstance(obj, list):
@@ -59,6 +67,13 @@ def collect():
 
 def check(url):
     """('ok'|'moartă'|'blocată', detaliu)"""
+    st, det = _check(url)
+    if st == "moartă" and social(url) and det != "domeniul nu mai există":
+        return "blocată", det + ", rețea socială: de verificat în browser"
+    return st, det
+
+
+def _check(url):
     for method in ("HEAD", "GET"):
         req = urllib.request.Request(url, method=method, headers={"User-Agent": UA, "Accept": "*/*"})
         try:

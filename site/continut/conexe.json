@@ -5,6 +5,9 @@
   "nume": "Iurie Leancă",
   "categorie": "Persoană conexă",
   "rezumat": "Fost prim-ministru, nesancționat. Condamnat în primă instanță (30.11.2026, sentință nedefinitivă) la 6 ani în dosarul concesionării Aeroportului Chișinău, pe care acuzarea îl leagă de Ilan Șor și Vladimir Plahotniuc.",
+  "motiv_monitorizare": "Persoană publică (fost prim-ministru), nesancționată. Monitorizată pentru că acuzarea și instanța de fond (30.11.2026, sentință nedefinitivă) o leagă de dosarul concesionării Aeroportului Chișinău, asociat de procurori cu Ilan Șor și Vladimir Plahotniuc. Se urmăresc doar activitatea publică și procedurile judiciare; prezumția de nevinovăție se aplică.",
+  "adaugat": "2026-12-03",
+  "revizuire": "2027-06-03",
   "legat_de": [
    "01-ilan-sor",
    "17-vladimir-plahotniuc"
@@ -234,6 +237,9 @@
   "nume": "Valeriu Lazăr",
   "categorie": "Persoană conexă",
   "rezumat": "Fost viceprim-ministru și ministru al economiei, nesancționat. Condamnat în primă instanță (30.11.2026, sentință nedefinitivă) la 5 ani cu suspendare în dosarul concesionării Aeroportului Chișinău, pe care instanța îl leagă de grupul lui Ilan Șor.",
+  "motiv_monitorizare": "Persoană publică (fost viceprim-ministru), nesancționată. Monitorizată pentru că instanța de fond (30.11.2026, sentință nedefinitivă) o leagă de grupul lui Ilan Șor în dosarul concesionării Aeroportului Chișinău. Se urmăresc doar activitatea publică și procedurile judiciare; prezumția de nevinovăție se aplică.",
+  "adaugat": "2026-12-03",
+  "revizuire": "2027-06-03",
   "legat_de": [
    "01-ilan-sor",
    "A01-iurie-leanca"

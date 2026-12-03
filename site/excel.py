@@ -194,7 +194,8 @@ def ro(d):
     return "%s.%s.%s" % (d[8:10], d[5:7], d[:4]) if re.match(r"\d{4}-\d\d-\d\d$", d) else d
 
 
-def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, disclaimer, conexe=()):
+def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, disclaimer, conexe=(), publicatie=None):
+    pub = publicatie or (lambda x: x.get("publicatie", ""))
     """Construiește fișierul Excel al registrului. fisa_lines(pid) -> liniile de text ale fișei."""
     used = {"integrator", "știri_toate", "conexiuni_toate"}
     noduri = {n["id"]: n for n in cx.get("noduri", [])}
@@ -267,7 +268,7 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
             sh.add("Eveniment datat", ", ".join(noduri.get(m, {}).get("nume", m) for m in e.get("m", [])), d, e.get("t", ""),
                    "", "fișa OSINT", "")
         for x in ms:
-            sh.add("Mențiune în presă", x.get("publicatie", ""), ro(x.get("data")), x.get("titlu", ""),
+            sh.add("Mențiune în presă", pub(x), ro(x.get("data")), x.get("titlu", ""),
                    ", ".join(x.get("persoane", [])), x.get("tip", ""), ("link", x.get("link", "")) if x.get("link") else "")
         for u in p.get("sources", []):
             sh.add("Sursă oficială", re.sub(r"^https?://(www\.)?", "", u).split("/")[0], "", u, "", "", ("link", u))
@@ -280,7 +281,7 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
             k = x.get("link") or x.get("titlu")
             by.setdefault(k, (x, []))[1].append(c["id"])
     for x, pids in sorted(by.values(), key=lambda t: t[0].get("data", ""), reverse=True):
-        stiri.add(ro(x.get("data")), x.get("titlu", ""), x.get("publicatie", ""),
+        stiri.add(ro(x.get("data")), x.get("titlu", ""), pub(x),
                   ", ".join(next(c["nume"] for c in pcs if c["id"] == q) for q in pids),
                   (names[pids[0]], "#" + names[pids[0]]), ("link", x["link"]) if x.get("link") else "")
     sheets.append(stiri)

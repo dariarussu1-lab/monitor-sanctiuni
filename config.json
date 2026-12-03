@@ -223,6 +223,16 @@
         {
           "ch": "risemoldova",
           "title": "RISE Moldova"
+        },
+        {
+          "ch": "canal5_md",
+          "title": "Canal5",
+          "_nota": "Aprobat de utilizatoare 03.12.2026 (descoperit automat: 47 de referințe)."
+        },
+        {
+          "ch": "canal5ru",
+          "title": "Канал5",
+          "_nota": "Aprobat de utilizatoare 03.12.2026; varianta RU a Canal5 (aceeași știre RO/RU = o singură știre, chan_key)."
         }
       ]
     },
