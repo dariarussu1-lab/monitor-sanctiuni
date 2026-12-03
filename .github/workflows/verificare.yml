@@ -1,0 +1,22 @@
+# Verificare automată a fiecărui pull request: testele offline ale monitorului și construirea site-ului.
+# Analiza automată îmbină o reparație DOAR dacă această verificare a trecut.
+name: verificare
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Sintaxă Python
+        run: python3 -m py_compile monitor.py verifica_linkuri.py extract_registry.py analiza/notifica.py site/*.py
+      - name: Teste offline ale monitorului
+        run: sh tests/run_tests.sh
+      - name: Construiește site-ul
+        run: python3 site/build.py

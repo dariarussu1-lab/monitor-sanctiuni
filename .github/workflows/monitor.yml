@@ -6,6 +6,7 @@
 # - manual: publica-sumar = trimite în canal ciorna de sumar verificată (dacă admin_chat_id e completat în config.json)
 # - manual: publica-sumar-din-nou = doar pentru o versiune corectată a unui sumar deja publicat
 # - manual: verifica-linkuri = verifică sursele din biografii, fișe, conturi (raport în data/rapoarte/linkuri.md + canalul de ciorne)
+# Plasă de siguranță: dacă testele pică, rulează codul din eticheta „stabil” (ultima monitorizare reușită) și anunță în ciorne.
 # Secrete (Settings → Secrets and variables → Actions):
 #   TELEGRAM_BOT_TOKEN  (obligatoriu)
 #   ANTHROPIC_API_KEY   (pentru analiza RAV din sumarul lunar)
@@ -48,9 +49,22 @@ jobs:
           else
             echo "RUN=${{ inputs.actiune }}" >> "$GITHUB_ENV"
           fi
-      - name: Test offline (dacă pică, nu se publică nimic)
+      - name: Test offline (dacă pică, se folosește ultima versiune stabilă; dacă pică și aceea, nu se publică nimic)
         if: ${{ env.RUN != 'test-telegram' && env.RUN != 'nimic' && env.RUN != 'verifica-linkuri' }}
-        run: sh "$APP/tests/run_tests.sh" > /tmp/teste.log 2>&1 || { tail -40 /tmp/teste.log; exit 1; }
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          sh "$APP/tests/run_tests.sh" > /tmp/teste.log 2>&1 && exit 0
+          tail -40 /tmp/teste.log
+          # plasa de siguranță: codul din eticheta „stabil” (ultima versiune cu care monitorizarea a mers),
+          # memoria (state/) și dosarele (data/) rămân cele de acum
+          git fetch --quiet --force origin "refs/tags/stabil:refs/tags/stabil" || exit 1
+          git checkout stabil -- . ':(exclude)state' ':(exclude)data'
+          git reset --quiet
+          sh "$APP/tests/run_tests.sh" > /tmp/teste2.log 2>&1 || { tail -40 /tmp/teste2.log; exit 1; }
+          echo "REVENIT=1" >> "$GITHUB_ENV"
+          MESAJ="⚠️ Plasa de siguranță: testele au picat pe versiunea curentă (ultima modificare: $(git log -1 --format='%h %s' | cut -c1-120)). Rularea de acum ($RUN) folosește ultima versiune stabilă. Analiza automată de dinainte de următoarea postare va propune reparația." \
+            python3 -I "$APP/analiza/notifica.py" || true
       - name: Test Telegram
         if: ${{ env.RUN == 'test-telegram' }}
         env:
@@ -101,9 +115,17 @@ jobs:
           git config user.email "monitor-bot@users.noreply.github.com"
           git add -A "$APP/state" "$APP/data"
           git diff --cached --quiet || git commit -m "monitorizare $(date -u +%F_%H%M)"
+          # dacă a rulat versiunea stabilă (plasa de siguranță), codul ei nu se salvează peste cel curent
+          git reset --hard --quiet
           # dacă între timp ați salvat ceva din editorul GitHub, îl aducem întâi, apoi trimitem
           for i in 1 2 3; do
             git pull --rebase --quiet && git push && exit 0
             sleep $((i * 10))
           done
           exit 1
+      - name: Marchează versiunea stabilă
+        # după o monitorizare reușită pe codul curent, eticheta „stabil” trece pe acest cod (plasa de siguranță)
+        if: ${{ success() && env.RUN == 'monitorizare' && env.REVENIT != '1' }}
+        run: |
+          git tag -f stabil "$GITHUB_SHA"
+          git push -f --quiet origin refs/tags/stabil
