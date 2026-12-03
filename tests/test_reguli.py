@@ -388,6 +388,14 @@ os.remove(_p)
 os.remove(_p[:-5] + ".md") if os.path.exists(_p[:-5] + ".md") else None
 os.environ["MONITOR_NO_TRANSLATE"] = "1"
 
+# 23c. (04.12, aprobat de utilizatoare) „Eastern Shore”/„Истерн Шор” nu e Șor
+_pers = json.load(open(os.path.join(os.path.dirname(m.__file__), "persons.json"), encoding="utf-8"))
+_mt = m.Matcher(_pers)
+check("pronosticul sportiv cu „Истерн Шор” nu e despre Șor",
+      _mt.in_text("Мэриленд Истерн Шор Хокс (жен) - Колорадо Буфалос (жен): прогнозы 28 ноября 2026, ставки Баскетбол WNCAA"), [])
+check("știrea reală despre Șor rămâne", _mt.in_text("Имущество Шора на 31,5 млн леев выставят на аукцион в Кишиневе"), [1])
+check("Șor numit lângă „Eastern Shore” rămâne", _mt.in_text("Eastern Shore și Ilan Șor, în Moldova"), [1])
+
 # 24. (03.12) EUR-Lex prin Cellar/SPARQL; presa de stat rusă marcată
 def _fake_sparql(url):
     if "amends" in m.urllib.parse.unquote_plus(url):

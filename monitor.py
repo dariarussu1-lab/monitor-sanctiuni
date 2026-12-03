@@ -133,6 +133,8 @@ class Matcher:
                     need_md = len(toks) == 1 or bool(p.get("context_moldova"))
                     self.text_variants.append((p, [_forms(t) for t in toks], need_md))
         self.ctx = {p["n"]: [norm(c) for c in p.get("context_required", [])] for p in persons}
+        # expresii care conțin numele dar nu sunt despre persoană (ex. „Eastern Shore” pentru Șor), aprobate de utilizatoare
+        self.excl = {p["n"]: [norm(x) for x in p.get("excluse_text", []) if norm(x)] for p in persons}
 
     def in_name(self, name):
         """Pentru câmpul de nume al unei liste de sancțiuni."""
@@ -158,9 +160,15 @@ class Matcher:
         for p, forms, need_md in self.text_variants:
             if p["n"] in hits or (need_md and not md):
                 continue
+            ptoks = toks
+            if self.excl.get(p["n"]):
+                s_ = nt
+                for e in self.excl[p["n"]]:
+                    s_ = s_.replace(" " + e + " ", " ")
+                ptoks = s_.split()
             k = len(forms)
-            for i in range(len(toks) - k + 1):
-                if self._window_match(toks[i:i + k], forms):
+            for i in range(len(ptoks) - k + 1):
+                if self._window_match(ptoks[i:i + k], forms):
                     ctx = self.ctx.get(p["n"])
                     if not ctx or any(" " + c in nt for c in ctx):
                         hits.add(p["n"])
