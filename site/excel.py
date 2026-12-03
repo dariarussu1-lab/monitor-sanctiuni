@@ -243,9 +243,9 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
                      ("Notă", disclaimer)]:
             if v:
                 sh.add("Profil", k, "", v, "", "", "")
-        for b in c.get("biografie", []):  # persoane conexe: biografie cronologică cu sursele fiecărui punct
+        for b in c.get("biografie", []):  # biografie cronologică (sancționați și conexe) cu sursele fiecărui punct
             sx = b.get("surse", [])
-            sh.add("Biografie", "acuzare" if b.get("acuzare") else "", b.get("data", ""), b.get("text", ""), "",
+            sh.add("Biografie", "condamnare definitivă" if b.get("condamnare") else ("acuzare" if b.get("acuzare") else ""), b.get("data", ""), b.get("text", ""), "",
                    ", ".join(x["titlu"] for x in sx), ("link", sx[0]["url"]) if sx else "")
         for t, body in fisa_sections(fisa_lines(pid)):
             sh.add("Fișă", t, "", "\n".join(body)[:32000], "", "fișa OSINT", ("fișa", "%s/fise/%s.html" % (site_url, pid)))
