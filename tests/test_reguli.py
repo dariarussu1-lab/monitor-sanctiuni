@@ -288,5 +288,18 @@ for title, want in [("Astăzi, de Ziua Internațională a Persoanelor cu Dizabil
                     ("Uniunea Europeană a prelungit măsurile restrictive", True)]:
     check(f"despre sancțiuni? „{title[:45]}”", m.sanctions_related(title), want)
 
+# 20. comportament care subminează interesul național (reper: Strategia națională de apărare, HP 319/2024)
+for title, want in [("Марина Таубер обвинила Санду и Гросу в попытках подорвать молдавскую государственность", ["statalitate și identitate"]),
+                    ("Фуртунэ предлагает ввести в школах предмет «История Молдовы»", ["statalitate și identitate"]),
+                    ("Guțul cere Chișinăului să respecte autonomia Găgăuziei", ["separatism și autonomii"]),
+                    ("Neutralitatea nu se apără cu mâinile goale", ["neutralitate, NATO, UE"]),
+                    ("Astăzi este ziua de naștere a lui Vadim Grozavu", []),
+                    ("Astăzi, de Ziua Internațională a Persoanelor cu Dizabilități", []),
+                    ("В Молдове нашли идеального подрядчика для проектирования автомагистрали А8", [])]:
+    check(f"interes național „{title[:45]}”", m.national_threats(title), want)
+ev = {"item": {"title": "Таубер: режим Санду уничтожает государственность", "link": "https://t.me/x/1", "outlet": "Telegram · x",
+               "tg": "x", "sna": m.national_threats("Таубер: режим Санду уничтожает государственность")}, "persons": [6], "rec": {}}
+check("marcajul 🛡 apare în mesaj", "🛡" in m.fmt_tg_line(ev, mt), True)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

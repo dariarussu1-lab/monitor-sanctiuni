@@ -548,7 +548,10 @@ def run_rss(src, matcher, state):
                 continue
             blob = it["title"] + " " + it["summary"]
             hits = matcher.in_text(blob)
-            kw_hit = (sanctions_related(blob, src.get("keywords")) if tg
+            threats = national_threats(blob)
+            if threats:
+                it["sna"] = threats
+            kw_hit = ((sanctions_related(blob, src.get("keywords")) or bool(threats)) if tg
                       else any(norm(k) in norm(blob) for k in src.get("keywords", [])))
             observe_candidates(state, it, hits, matcher, pub)
             quiet = False
@@ -623,6 +626,46 @@ def sanctions_related(text, extra=None):
     return any(" " + st in t for st in stems if st.strip())
 
 
+# Comportament care subminează interesul național al RM / promovează interesul Federației Ruse.
+# Reper: Strategia națională de apărare (Hotărârea Parlamentului nr. 319/2024, legis.md doc_id=146655),
+# care numește Federația Rusă principala sursă de amenințări (război hibrid, dezinformare, ingerință electorală,
+# separatism, șantaj energetic, subminarea statalității și a parcursului european). Categoria → rădăcini de cuvinte
+# (fără diacritice, litere mici; un spațiu la final = cuvântul exact).
+NATIONAL_THREATS = {
+    "aliniere la Rusia": ("kremlin", "putin", "moscov", "pro rus", "prorus", "русский мир", "lumea rusa", "uniunea eurasiat",
+                          "eurasiat", "евразийск", "еаэс", "csi ", "снг ", "кремл", "путин", "пророссийск", "союз с росси",
+                          "partener strategic rusia", "дружба с россией", "сближение с россией", "rusia ", "россия ", "росси"),
+    "statalitate și identitate": ("statalitat", "государственност", "suveranit", "суверенит", "limba moldoveneasca",
+                                  "молдавский язык", "молдавского языка", "istoria moldovei", "история молдовы", "unionis",
+                                  "унионис", "румыниз", "romaniz", "moldovenism", "молдовенизм", "anexare", "аннекс"),
+    "neutralitate, NATO, UE": ("neutralit", "нейтралитет", "nato", "нато", "antieuropean", "антиевропейск",
+                               "евроинтеграц", "integrarea europeana", "aderarea la ue", "вступление в ес",
+                               "референдум", "referendum"),
+    "separatism și autonomii": ("separat", "сепарат", "federaliz", "федерализ", "autonomi", "автоном", "gagauz", "гагауз",
+                                "transnistr", "приднестров", "pmr ", "пмр ", "tiraspol", "тираспол", "comrat", "комрат"),
+    "destabilizare, delegitimarea instituțiilor": (
+        "protest", "протест", "miting", "митинг", "rasturn", "сверг", "свержен", "revolut", "революц", "maidan", "майдан",
+        "nesupunere", "неповинов", "boicot", "бойкот", "dictatur", "диктатур", "regimul sandu", "режим санду",
+        "режима санду", "uzurp", "узурп", "justitia capturata", "justitie capturata", "захват власти", "capturarea statului",
+        "repres", "репресс", "prizonier politic", "политзаключ", "политическ преследован", "persecuti", "преследован"),
+    "ingerință electorală, finanțare ilicită": (
+        "cumparare de voturi", "cumpararea voturi", "corupere electoral", "coruperea aleg", "подкуп", "финансирован",
+        "finantare ilicit", "finantarea ilegal", "bani din rusia", "деньги из росси", "promsvyaz", "промсвязь",
+        "schema de finantare", "схема финансирован", "vot platit"),
+    "șantaj energetic": ("gazprom", "газпром", "gaz rusesc", "российский газ", "российского газа", "moldovagaz",
+                         "молдовагаз", "criza energetic", "энергетическ кризис", "tranzitul gaz"),
+    "narative de război": ("svo ", "сво ", "специальн военн", "operatiunea special", "nazist", "нацист", "денацификац",
+                           "киевский режим", "regimul de la kiev", "войне на украин", "бандеров"),
+}
+
+
+def national_threats(text):
+    """Categoriile din Strategia națională de apărare atinse de text (gol = niciuna)."""
+    t = " " + norm(text) + " "
+    return [c for c, stems in NATIONAL_THREATS.items() if any(" " + norm(st) + (" " if st.endswith(" ") else "") in t
+                                                                for st in stems)]
+
+
 def is_cyrillic(text):
     letters = [ch for ch in text or "" if ch.isalpha()]
     return sum("а" <= ch.lower() <= "я" or ch.lower() == "ё" for ch in letters) > len(letters) / 2
@@ -685,7 +728,13 @@ def fmt_tg_line(ev, matcher, title_max=None):
         src += " (și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"].replace("Telegram · ", ""))}</a>'
                                    for x in also) + ")"
     tmax = min(title_max or 140, 140)  # postările Telegram n-au titlu: primele rânduri, scurtate
-    return f"{news_icon(it['title'])} <b>{esc(short_title(it['title'], tmax))}</b>\n{src}" + (f", {when}" if when else "")
+    return (f"{news_icon(it['title'])} <b>{esc(short_title(it['title'], tmax))}</b>\n{src}" + (f", {when}" if when else "")
+            + sna_tag(it))
+
+
+def sna_tag(it):
+    """Marcaj pentru știrile/postările care ating amenințările din Strategia națională de apărare."""
+    return f"\n🛡 <i>Interes național: {esc(', '.join(it['sna'][:2]))}</i>" if it.get("sna") else ""
 
 
 def fmt_news(ev, matcher, title_max=None):
@@ -711,7 +760,7 @@ def fmt_news(ev, matcher, title_max=None):
     if it.get("primary"):
         sent += " Sursa primară: " + ", ".join(f'<a href="{esc(u)}">{esc(domain(u))}</a>' for u in it["primary"][:3]) + "."
     unv = " <i>(neverificat)</i>" if it.get("tg") else ""  # postările Telegram nu sunt verificate editorial
-    return f"{news_icon(it['title'])} <b>{esc(short_title(it['title'], title_max))}</b>{unv}\n{sent}"
+    return f"{news_icon(it['title'])} <b>{esc(short_title(it['title'], title_max))}</b>{unv}\n{sent}{sna_tag(it)}"
 
 
 def page_text(data, cfg):
@@ -1034,7 +1083,8 @@ def record_mentions(events, matcher):
                         "publicatie": it.get("outlet") or source_outlet(it["title"]),
                         "sursa_primara": it.get("primary", []), "alte_publicatii": [],
                         "persoane": [matcher.name_of(x) for x in e["persons"]], "title": it["title"],
-                        **({"neverificat": True} if it.get("tg") else {})})
+                        **({"neverificat": True} if it.get("tg") else {}),
+                        **({"interes_national": it["sna"]} if it.get("sna") else {})})
             lst.sort(key=lambda x: x["data"], reverse=True)
             save_json(path, lst)
             touched.add((pid, n))
