@@ -220,5 +220,11 @@ check("ordinea citirii: cele cu știri întâi, fără cele moarte sau goale rec
 ev = {"item": dict(it, pub="2026-12-01T12:00:00+00:00"), "persons": mt.in_text(it["title"]), "rec": {}}
 check("postarea Telegram e marcată (neverificat)", "(neverificat)" in m.fmt_news(ev, mt), True)
 
+# 17. persoană aprobată ulterior (n = „A01”, text) alături de cele din registru (n = număr): fără eroare la sortare
+mx = m.Matcher([{"n": 1, "id": "01-ilan-sor", "name": "Ilan Șor", "variants": ["Ilan Șor"], "surnames": []},
+                {"n": "A01", "id": "A01-iurie-leanca", "name": "Iurie Leancă", "variants": ["Iurie Leancă"], "surnames": []}])
+check("Șor și Leancă în același titlu", mx.in_text("Iurie Leancă, condamnat în dosarul aeroportului în beneficiul lui Ilan Șor"), [1, "A01"])
+check("lista de sancțiuni cu ambele nume", sorted({n for nm in ["Ilan Șor", "Iurie Leancă"] for n in mx.in_name(nm)}, key=m.nkey), [1, "A01"])
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
