@@ -303,7 +303,7 @@ check("marcajul 🛡 apare în mesaj", "🛡" in m.fmt_tg_line(ev, mt), True)
 
 # 21. filtrul lărgit (03.12): propuneri tendențioase, asocierea cu partidul/blocul sancționat, critica guvernării
 for title, want in [("Фуртунэ предлагает объявить 2 декабря национальным праздником и ввести в школах предмет «История Молдовы»", True),
-                    ("Astăzi este ziua de naștere a lui Vadim Grozavu, președintele partidului „Victorie”, din componența blocului „Victorie”!", False),
+                    ("Astăzi este ziua de naștere a lui Vadim Grozavu, președintele partidului „Victorie”, din componența blocului „Victorie”!", True),
                     ("Marina Tauber îi acuză pe Sandu și Grosu că subminează statalitatea Republicii Moldova", True),
                     ("Экс-депутат призвала усилить поддержку людей с инвалидностью в Молдове", False),
                     ("Astăzi, de Ziua Internațională a Persoanelor cu Dizabilități, vreau să reamintesc", False),
@@ -314,8 +314,10 @@ check("Grozavu și blocul „Victorie” = asociere cu motivul sancțiunii",
       ["asociere cu motivul sancțiunii", "guvernare și parcurs european"])
 
 # 23. (03.12, analiza critică) fals pozitive găsite în dosarele reale
-for title, want in [("Astăzi este ziua de naștere a lui Vadim Grozavu, președintele partidului „Victorie”", []),
-                    ("Поздравляем Марину Таубер с днем рождения! Партия «Победа»", []),
+for title, want in [("Astăzi este ziua de naștere a lui Vadim Grozavu, președintele partidului „Victorie”", ["asociere cu motivul sancțiunii"]),
+                    ("Поздравляем Марину Таубер с днем рождения! Партия «Победа»", ["asociere cu motivul sancțiunii"]),
+                    ("La mulți ani, Guțul! Felicitări de la Comrat, Găgăuzia, și de la guvernul autonomiei", []),
+                    ("С днем рождения, Гуцул! Желаем Гагаузии процветания", []),
                     ("Додон утверждает, что Плахотнюк нанял киллеров, чтобы удержаться у власти в 2019 году", []),
                     ("Таубер: власти Санду ведут страну к войне", ["guvernare și parcurs european"]),
                     ("Victoria Furtună acuză PAS că ar încerca să controleze alegerile din Găgăuzia", ["separatism și autonomii"])]:

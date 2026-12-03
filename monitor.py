@@ -779,7 +779,7 @@ PROPOSAL_TARGETS = ("lege", "legi ", "закон", "parlament", "парламе�
                     "abrog", "отмен", "interzic", "запрет", "istori", "истори", "national", "национальн")
 
 
-# felicitări, zile de naștere, sărbători: nu sunt „de ce contează”, chiar dacă numesc partidul sau blocul
+# felicitări, zile de naștere, sărbători: păstrează doar „asociere cu motivul sancțiunii” (partidul/blocul sancționat)
 GREETINGS = ("zi de nastere", "ziua de nastere", "zilei de nastere", "la multi ani", "felicit", "aniversar",
              "с днем рождения", "днем рождения", "день рождения", "поздравл", "юбиле", "craciun fericit",
              "paste fericit", "sarbatori fericite", "с рождеством", "с пасхой", "с праздником")
@@ -791,13 +791,14 @@ def national_threats(text):
     """De ce contează textul: categoriile din Strategia națională de apărare, asocierea cu motivul sancțiunii,
     critica guvernării și a parcursului european (categoria „guvernare și parcurs european”), propunerile tendențioase (gol = niciuna)."""
     t = " " + norm(text) + " "
-    if any(" " + norm(g) in t for g in GREETINGS) and not sanctions_related(text):
-        return []
+    greeting = any(" " + norm(g) in t for g in GREETINGS) and not sanctions_related(text)
     found = []
     for c, stems in NATIONAL_THREATS.items():
         hit = {norm(st) for st in stems if " " + norm(st) + (" " if st.endswith(" ") else "") in t}
         if len(hit) >= (2 if c in NEED_TWO else 1):
             found.append(c)
+    if greeting:  # o felicitare contează doar dacă numește partidul/blocul sancționat (decis de utilizatoare, 03.12)
+        found = [c for c in found if c == "asociere cu motivul sancțiunii"]
     if "propuneri și solicitări tendențioase" in found and not any(" " + norm(w) in t for w in PROPOSAL_TARGETS):
         found.remove("propuneri și solicitări tendențioase")
     return found
