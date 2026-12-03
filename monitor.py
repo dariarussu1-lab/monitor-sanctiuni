@@ -526,7 +526,10 @@ def _tr_claude(text):
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
         return ""
-    body = json.dumps({"model": "claude-haiku-5-5", "max_tokens": 400, "messages": [{"role": "user", "content":
+    # Haiku 5.5 gândește implicit, iar gândirea consumă din max_tokens: efort mic și loc suficient,
+    # altfel traducerea iese tăiată la jumătate (ex. „Stoianoglo” în loc de tot titlul).
+    body = json.dumps({"model": "claude-haiku-5-5", "max_tokens": 2000, "output_config": {"effort": "low"},
+                       "messages": [{"role": "user", "content":
                        "Tradu în limba română titlul de mai jos. Răspunde doar cu traducerea, fără ghilimele "
                        "suplimentare și fără explicații. Numele proprii se scriu în grafia românească "
                        "(ex. Шор → Șor, Фуртунэ → Furtună).\n\n" + text}]}).encode()
@@ -534,7 +537,24 @@ def _tr_claude(text):
         "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     with urllib.request.urlopen(req, timeout=40) as r:
         out = json.load(r)
+    if out.get("stop_reason") not in (None, "end_turn", "stop_sequence"):
+        return ""  # răspuns tăiat (max_tokens) sau refuzat: nu păstrăm o traducere incompletă
     return "".join(b.get("text", "") for b in out.get("content", []) if b.get("type") == "text").strip()
+
+
+def _unclosed(s):
+    return s.count("(") > s.count(")") or s.count("„") + s.count("«") > s.count("”") + s.count("»")
+
+
+def looks_cut(ro, orig):
+    """Traducere vizibil incompletă: mult mai scurtă decât originalul sau cu o paranteză/ghilimea deschisă
+    care în original e închisă (ex. „Maryland Eastern Shore Hawks (”)."""
+    ro, orig = (ro or "").strip(), clean_title(orig or "")
+    if not ro:
+        return False
+    if len(orig) >= 30 and len(ro) < 0.4 * len(orig):
+        return True
+    return _unclosed(ro) and not _unclosed(orig.replace('"', "”"))
 
 
 def to_ro(state, text):
@@ -544,7 +564,9 @@ def to_ro(state, text):
     cache = state.setdefault("tr_cache", {})
     k = hashlib.sha1(text.encode()).hexdigest()[:16]
     if k in cache:
-        return cache[k]
+        if not looks_cut(cache[k], text):
+            return cache[k]
+        del cache[k]  # traducere tăiată păstrată de o rulare mai veche: o refacem
     if _TR_COUNT[0] >= TR_PER_RUN:
         return ""
     _TR_COUNT[0] += 1
@@ -558,7 +580,7 @@ def to_ro(state, text):
             ro = _tr_claude(text)
         except Exception:  # noqa: BLE001
             ro = ""
-    if ro and ro.strip().lower() != text.strip().lower():
+    if ro and ro.strip().lower() != text.strip().lower() and not looks_cut(ro, text):
         ro = fix_names(ro)
         cache[k] = ro
         if len(cache) > 4000:
@@ -1390,6 +1412,10 @@ def translate_mentions(state, matcher, limit=25):
         for x in lst:
             if done >= limit:
                 break
+            if x.get("titlu_original") and looks_cut(x.get("titlu", ""), x["titlu_original"]):
+                # traducere tăiată dintr-o rulare anterioară: revine titlul original și se traduce din nou
+                x["titlu"] = x.pop("titlu_original")
+                changed = True
             if x.get("titlu_original") or not needs_ro(x.get("titlu", "")):
                 continue
             ro = to_ro(state, x["titlu"])
