@@ -126,7 +126,10 @@ except Exception:  # noqa: BLE001
 
 
 def de_ce(x):
-    """Categoriile „De ce contează” ale unei mențiuni (salvate de monitor sau recalculate din titlu)."""
+    """Categoriile „De ce contează” ale unei mențiuni (salvate de monitor sau recalculate din titlu).
+    Doar la postările Telegram (03.12): pe articolele de presă eticheta automată era des greșită."""
+    if not (x.get("neverificat") or x.get("tip") == "telegram"):
+        return []
     if x.get("interes_national"):
         return x["interes_national"]
     return _mon.national_threats(x.get("titlu", "")) if _mon else []
