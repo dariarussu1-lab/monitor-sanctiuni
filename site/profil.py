@@ -146,7 +146,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
             continue
         gn.append({"id": o["id"], "l": o.get("nume", o["id"]), "t": o.get("tip"), "img": o.get("img", "")})
         ge.append({"s": pid, "t": o["id"], "r": l.get("r") or "", "d": 1 if l.get("d") else 0, "ev": (l.get("ev") or [""])[0][:400]})
-        link = ' <a href="/persoane/%s/">profil →</a>' % o["id"] if o.get("tip") == "sanctionat" else ""
+        link = ' <a href="/persoane/%s/">profil →</a>' % o["id"] if o.get("tip") in ("sanctionat", "conex") else ""
         rows.append('<div class="cx-r" data-t="%s"><i style="background:%s"></i><b>%s</b><span class="chip">%s</span>'
                     '<span class="muted small">%s · %d mențiuni</span>%s</div>'
                     % (E(o.get("tip", "")), tipuri.get(o.get("tip"), {}).get("culoare", "#64748b"), E(o.get("nume", "")),

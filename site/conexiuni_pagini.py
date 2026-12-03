@@ -53,7 +53,7 @@ function norm(s){return (s||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLower
 fetch('/conexiuni/date.json').then(function(r){return r.json()}).then(function(d){D=d;
  d.noduri.forEach(function(n){byId[n.id]=n;adj[n.id]={}});
  d.legaturi.forEach(function(l){adj[l.s][l.t]=l;adj[l.t][l.s]=l});
- P=d.noduri.filter(function(n){return n.tip==='sanctionat'});
+ P=d.noduri.filter(function(n){return n.tip==='sanctionat'||n.tip==='conex'});
  try{var saved=JSON.parse(sessionStorage.getItem('cx')||'{}');(saved.p||[]).forEach(function(x){if(byId[x])sp.add(x)});(saved.e||[]).forEach(function(x){if(byId[x])se.add(x)})}catch(e){}
  drawP();drawE();});
 function save(){try{sessionStorage.setItem('cx',JSON.stringify({p:[...sp],e:[...se]}))}catch(e){}}
@@ -162,8 +162,8 @@ body{background:radial-gradient(ellipse 58% 62% at 50% 54%,#1E293B 0%,#152039 42
 <script src="/js/cytoscape.min.js"></script>
 <script>
 (function(){
-var COL={sanctionat:'#3B82F6',persoana:'#A78BFA',juridica:'#F59E0B',organizatie:'#F43F5E',tara:'#10B981',sanctiuni:'#94A3B8'};
-var ORD=['sanctionat','persoana','juridica','organizatie','tara','sanctiuni'];
+var COL={sanctionat:'#3B82F6',conex:'#06B6D4',persoana:'#A78BFA',juridica:'#F59E0B',organizatie:'#F43F5E',tara:'#10B981',sanctiuni:'#94A3B8'};
+var ORD=['sanctionat','conex','persoana','juridica','organizatie','tara','sanctiuni'];
 var FONT='Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
 var ORANGE='#F97316',BLUE='#2563EB',DIRECT='#CBD5E1',INDIRECT='#64748B',HIER='#F59E0B';
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -193,6 +193,7 @@ function run(D){
    {selector:'node[img!=""]',style:{'background-image':'data(img)','background-fit':'contain','background-width':'60%','background-height':'60%','background-clip':'node','background-image-smoothing':'yes'}},
    {selector:'node[tip="tara"][img!=""],node[tip="sanctiuni"][img!=""]',style:{'background-width':'68%','background-height':'68%'}},
    {selector:'node[tip="sanctionat"]',style:{'border-width':4,'font-size':15,'font-weight':700,'underlay-opacity':.2,'underlay-padding':9}},
+   {selector:'node[tip="conex"][img!=""]',style:{'background-fit':'cover','background-width':'100%','background-height':'100%','background-position-y':'22%','background-color':'#334155'}},
    {selector:'node[tip="sanctionat"][img!=""]',style:{'background-fit':'cover','background-width':'100%','background-height':'100%','background-position-y':'22%','background-color':'#334155'}},
    {selector:'node.lr',style:{'text-valign':'center','text-halign':'right','text-margin-x':11,'text-margin-y':0,'text-justification':'left'}},
    {selector:'node.ll',style:{'text-valign':'center','text-halign':'left','text-margin-x':-11,'text-margin-y':0,'text-justification':'right'}},
@@ -354,7 +355,7 @@ function run(D){
   var yrs=E.map(function(o){return +o.e.d.slice(0,4)}),y0=Math.min.apply(null,yrs),y1=Math.max.apply(null,yrs);
   var YS=yrs.filter(function(v,i,a){return a.indexOf(v)===i}).sort(function(a,b){return a-b}),YI={};YS.forEach(function(v,i){YI[v]=i});
   function X(d){var y=+d.slice(0,4),m=d.length>4?+d.slice(5,7):6.5;return (YI[y]+(m-1)/12)*YW}
-  var stack={},HM=0,LANE={sanctionat:-420,persoana:-420,juridica:300,organizatie:470,tara:640,sanctiuni:810},acc={};
+  var stack={},HM=0,LANE={sanctionat:-420,conex:-420,persoana:-420,juridica:300,organizatie:470,tara:640,sanctiuni:810},acc={};
   E.forEach(function(o){var hx=X(o.e.d),k=Math.round(hx/40);stack[k]=(stack[k]||0)+1;var hy=(stack[k]-1)*40;HM=Math.max(HM,hy);
    var id='__ev'+o.i,lab=o.e.d.length>4?o.e.d.slice(8,10)+'.'+o.e.d.slice(5,7)+'.'+o.e.d.slice(2,4):o.e.d;
    cy.add({group:'nodes',data:{id:id,label:lab,img:'',col:'#FBBF24',size:22,ev:o.i,yr:+o.e.d.slice(0,4)},classes:'hub',position:{x:hx,y:hy}});
@@ -363,11 +364,11 @@ function run(D){
   var lanes={},xmax=YS.length*YW;['juridica','organizatie','tara','sanctiuni'].forEach(function(t){LANE[t]+=HM});
   real().forEach(function(n){var a=acc[n.id()],t=n.data('tip');var xx=a?a.reduce(function(p,q){return p+q},0)/a.length:xmax+260;(lanes[t]=lanes[t]||[]).push({n:n,x:xx})});
   Object.keys(lanes).forEach(function(t){var L=lanes[t].sort(function(a,b){return a.x-b.x}),last=-1e9;
-   L.forEach(function(o,i){var xx=Math.max(o.x,last+95);last=xx;var dy=(t==='sanctionat'||t==='persoana'?-1:1)*110*(i%3);
+   L.forEach(function(o,i){var xx=Math.max(o.x,last+95);last=xx;var dy=(t==='sanctionat'||t==='conex'||t==='persoana'?-1:1)*110*(i%3);
     pos[o.n.id()]={x:xx,y:LANE[t]+dy}})});
   YS.forEach(function(y,i){aux('yr'+y,'clab',i*YW+YW/2,-90,{label:String(y),col:'#FBBF24',size:70})});
   aux('nod','clab',xmax+260,-90,{label:'fără dată',col:'#94A3B8',size:96});
-  ORD.forEach(function(t){if(lanes[t]&&!(t==='persoana'&&lanes.sanctionat))aux('ln'+t,'clab',-330,LANE[t],{label:t==='sanctionat'||t==='persoana'?'Persoane':D.tipuri[t].nume,col:COL[t],size:Math.min(330,D.tipuri[t].nume.length*8.2+34)})});
+  ORD.forEach(function(t){if(lanes[t]&&!((t==='persoana'||t==='conex')&&lanes.sanctionat))aux('ln'+t,'clab',-330,LANE[t],{label:t==='sanctionat'||t==='conex'||t==='persoana'?'Persoane':D.tipuri[t].nume,col:COL[t],size:Math.min(330,D.tipuri[t].nume.length*8.2+34)})});
   x.innerHTML='<p>'+E.length+' evenimente datate, '+y0+'–'+y1+'.</p><label>Până în anul <b id="yv">'+y1+'</b><input id="yr" type="range" min="'+y0+'" max="'+y1+'" value="'+y1+'"></label>';
   document.getElementById('yr').oninput=function(){var v=+this.value;document.getElementById('yv').textContent=v;cy.nodes('.hub').forEach(function(h){h.toggleClass('late',h.data('yr')>v)})};
   return pos}
@@ -521,12 +522,13 @@ function run(D){
    show('<h3>Eveniment · '+esc(o.d)+'</h3><p class="muted">Hiper-muchie: '+(o.m.length+1)+' noduri legate de aceeași frază din fișa '+esc(byId[o.p].nume)+'</p><blockquote>'+esc(o.t)+'</blockquote><p><b>Noduri:</b> '+[o.p].concat(o.m).map(function(id){return esc(byId[id]?byId[id].nume:id)}).join(', ')+'</p><p><a href="/fise/'+o.p+'.html" target="_blank">Deschide fișa</a></p>');return}
   if(n.hasClass('alias')){show('<h3>'+esc(n.data('label'))+'</h3><p class="muted">Variantă a numelui (rezolvarea identității), din registru. Încredere 0,95.</p>');return}var d=byId[n.id()];cy.elements().addClass('faded');n.closedNeighborhood().removeClass('faded');badge.removeClass('faded');
   var h='<h3>'+esc(d.nume)+'</h3><p class="muted">'+esc(D.tipuri[d.tip].nume)+' · '+n.degree()+' legături în schemă</p>';
-  if(d.tip==='sanctionat')h+='<p>'+esc(d.info||'')+'</p><p><a href="/persoane/'+d.id+'/" target="_blank">Pagina persoanei</a> · <a href="/fise/'+d.id+'.html" target="_blank">Fișa completă</a></p>';
+  if(d.tip==='conex')h+='<p class="muted">Nesancționat · vizat indirect alături de persoane sancționate.</p>';
+  if(d.tip==='sanctionat'||d.tip==='conex')h+='<p>'+esc(d.info||'')+'</p><p><a href="/persoane/'+d.id+'/" target="_blank">Pagina persoanei</a> · <a href="/fise/'+d.id+'.html" target="_blank">Fișa completă</a></p>';
   h+='<p><b>Legat de:</b> '+n.connectedEdges().map(function(e){var m=e.source().same(n)?e.target():e.source();return esc(m.data('label'))+(e.data('r')?' <span class="muted">('+esc(e.data('r'))+')</span>':'')}).join(', ')+'</p>';show(h)});
  cy.on('tap','edge',function(ev){var e=ev.target;if(e.hasClass('hy')||e.hasClass('ae'))return;cy.elements().addClass('faded');e.removeClass('faded');e.connectedNodes().removeClass('faded');badge.removeClass('faded');
   if(e.data('ee')){var hh=D.ierarhie[e.data('hi')];
    show('<h3>'+esc(byId[hh.s].nume)+' → '+esc(byId[hh.t].nume)+'</h3><span class="role">'+esc(hh.r)+'</span><p class="muted">Relație între entități, folosită pentru direct/indirect: un rol de administrare la '+esc(byId[hh.s].nume)+' face legătura cu '+esc(byId[hh.t].nume)+' indirectă; un rol editorial la '+esc(byId[hh.t].nume)+' face legătura cu '+esc(byId[hh.s].nume)+' indirectă.</p>'+(hh.sursa?'<blockquote>'+esc(hh.sursa)+'</blockquote>':''));return}
-  var l=D.legaturi[e.data('li')],a=byId[l.s],b=byId[l.t],src=a.tip==='sanctionat'?a:b;
+  var l=D.legaturi[e.data('li')],a=byId[l.s],b=byId[l.t],src=(a.tip==='sanctionat'||a.tip==='conex')?a:b;
   var h='<h3>'+esc(a.nume)+' — '+esc(b.nume)+'</h3>'+(l.r?'<span class="role">'+esc(l.r)+'</span>':'')+'<p class="muted">'+(l.d?'Legătură directă: fișa descrie o relație':l.via?'Legătură indirectă, prin '+esc(byId[l.via]?byId[l.via].nume:l.via):'Legătură indirectă: doar menționat în fișă')+(l.n?' · apare de '+l.n+' ori':'')+'</p>'+
    (l.ev||[]).map(function(s){return '<blockquote>'+esc(s)+'</blockquote>'}).join('')+'<p><a href="/fise/'+src.id+'.html" target="_blank">Deschide fișa: '+esc(src.nume)+'</a></p>';show(h)});
  cy.on('tap',function(ev){if(ev.target===cy){panel.style.display='none';cy.elements().removeClass('faded')}});
