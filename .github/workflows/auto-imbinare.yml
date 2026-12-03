@@ -19,6 +19,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  checks: read  # fără el, citirea verificării (check-runs) dă 403 și nimic nu se îmbină
 jobs:
   imbina:
     if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'pull_request') }}
