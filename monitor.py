@@ -548,19 +548,23 @@ def run_rss(src, matcher, state):
                 continue
             blob = it["title"] + " " + it["summary"]
             hits = matcher.in_text(blob)
-            kw_hit = any(norm(k) in norm(blob) for k in src.get("keywords", []))
+            kw_hit = (sanctions_related(blob, src.get("keywords")) if tg
+                      else any(norm(k) in norm(blob) for k in src.get("keywords", [])))
             observe_candidates(state, it, hits, matcher, pub)
             quiet = False
             if tg and pn.get("owner"):
                 # canalul propriu al unei persoane urmărite: postarea intră în dosarul ei (Presă pe profil);
                 # în canalul de alerte apare doar dacă e despre sancțiuni/dosare sau numește altă persoană urmărită
-                others = [h for h in hits if h != pn["owner"]]
+                # în canalul de alerte apare DOAR dacă e despre sancțiuni, dosare, procese sau restricții
+                # (chiar dacă numește și altă persoană urmărită); restul rămâne doar în dosar
                 hits = sorted(set(hits) | {pn["owner"]}, key=nkey)
-                quiet = not others and not kw_hit
+                quiet = not kw_hit
             elif not hits and not kw_hit and not src.get("publish_all"):
                 continue
             elif tg and not hits:
                 continue  # canal de știri: doar postările care numesc o persoană urmărită
+            elif tg and not kw_hit:
+                quiet = True  # despre o persoană urmărită, dar fără legătură cu sancțiunile: doar în dosar
             dup = find_duplicate(state, it, pub, hits=hits)
             if dup is not None:  # același eveniment deja reținut (altă publicație sau altă limbă): nu se repetă
                 outlet = it["outlet"] or source_outlet(it["title"])
@@ -589,6 +593,34 @@ def run_rss(src, matcher, state):
     if errors:
         note += f"; {len(errors)} fluxuri cu eroare"
     return events, note
+
+
+# Postare Telegram „despre sancțiuni”: cuvinte care încep cu una dintre aceste rădăcini (fără diacritice,
+# litere mici). Un spațiu la final = cuvântul exact (ex. „суд ” nu prinde „судьба”, „ес ” nu prinde „интерес”).
+SANCTION_STEMS = [
+    # sancțiuni, restricții
+    "sanctiun", "sanction", "sanctionat", "restricti", "masuri restrictive", "lista neagra", "embargo", "ofac",
+    "inghetarea activ", "inghetarea bunuri", "active inghetat", "bunuri inghetat", "blocare", "blocarea", "blocat ", "blocate", "confisc", "sechest", "interdictie de", "interzis intrarea",
+    "санкц", "санкцион", "ограничительн", "черн список", "черный список", "заморожен", "заблокир", "блокировк",
+    "конфиск", "арестован", "запрет на въезд",
+    # dosare, procese, justiție
+    "dosar", "proces penal", "procesul ", "procesului", "urmarir", "penal", "condamn", "sentint", "instant",
+    "judecat", "judecator", "tribunal", "curtea de apel", "curtea suprema", "curtea constitutional", "cedo",
+    "strasbourg", "procuror", "procuratur", "anticoruptie", "cna ", "inculpat", "invinuit", "acuzat de",
+    "acuzati de", "arest", "retinut", "retinere", "perchezit", "extrad", "interpol", "mandat de arest",
+    "уголовн", "дело ", "делу ", "деле ", "по делу", "суд ", "суда ", "суде ", "судом ", "суду ", "судебн", "судья",
+    "судьи", "приговор", "осужд", "осуди", "прокурор", "прокуратур", "антикорруп", "нац ", "обвиняем",
+    "обвинительн", "арест", "задерж", "обыск", "экстрад", "интерпол", "еспч", "страсбург", "розыск",
+    # decizii ale UE
+    "ue a ", "uniunea europeana a", "consiliul ue", "евросоюз ввел", "ес ввел",
+]
+
+
+def sanctions_related(text, extra=None):
+    """Postarea vorbește despre regimul de sancțiuni (sancțiuni, restricții, dosare, procese, judecată)?"""
+    t = " " + norm(text) + " "
+    stems = SANCTION_STEMS + [norm(k) + (" " if k.endswith(" ") else "") for k in (extra or [])]
+    return any(" " + st in t for st in stems if st.strip())
 
 
 def is_cyrillic(text):
@@ -628,7 +660,35 @@ def news_icon(title):
     return "👤"
 
 
-def fmt_news(ev, matcher):
+def short_title(title, limit=None):
+    t = clean_title(title)
+    if limit and len(t) > limit:
+        t = t[:limit].rsplit(" ", 1)[0].rstrip(" ,.;:–-") + "…"
+    return t
+
+
+def fmt_tg_line(ev, matcher, title_max=None):
+    """Postare Telegram în varianta compactă (în secțiunea „Din canale Telegram”): titlu + un rând scurt."""
+    it, hits = ev["item"], ev["persons"]
+    url = it.get("article") or it["link"]
+    chan = (it.get("outlet") or domain(url)).replace("Telegram · ", "")
+    when = local(dt.datetime.fromisoformat(it["pub"])).strftime("%d.%m %H:%M") if it.get("pub") else ""
+    if it.get("tg_owner"):
+        rest = [matcher.name_of(n) for n in hits if n != it["tg_owner"]]
+        src = (f'<b>{esc(matcher.name_of(it["tg_owner"]))}</b>, pe <a href="{esc(url)}">canalul propriu</a>'
+               + (f", despre {esc(', '.join(rest))}" if rest else ""))
+    else:
+        who = ", ".join(matcher.name_of(n) for n in hits)
+        src = (f"<b>{esc(who)}</b> · " if who else "") + f'<a href="{esc(url)}">{esc(chan)}</a>'
+    also = [x for x in (ev.get("rec") or {}).get("also_links", []) if x.get("link")][:2]
+    if also:
+        src += " (și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"].replace("Telegram · ", ""))}</a>'
+                                   for x in also) + ")"
+    tmax = min(title_max or 140, 140)  # postările Telegram n-au titlu: primele rânduri, scurtate
+    return f"{news_icon(it['title'])} <b>{esc(short_title(it['title'], tmax))}</b>\n{src}" + (f", {when}" if when else "")
+
+
+def fmt_news(ev, matcher, title_max=None):
     """O știre = un bloc scurt: titlu bold, apoi o frază cu hyperlinkul pe numele publicației."""
     it, hits = ev["item"], ev["persons"]
     who = ", ".join(matcher.name_of(n) for n in hits)
@@ -651,7 +711,7 @@ def fmt_news(ev, matcher):
     if it.get("primary"):
         sent += " Sursa primară: " + ", ".join(f'<a href="{esc(u)}">{esc(domain(u))}</a>' for u in it["primary"][:3]) + "."
     unv = " <i>(neverificat)</i>" if it.get("tg") else ""  # postările Telegram nu sunt verificate editorial
-    return f"{news_icon(it['title'])} <b>{esc(clean_title(it['title']))}</b>{unv}\n{sent}"
+    return f"{news_icon(it['title'])} <b>{esc(short_title(it['title'], title_max))}</b>{unv}\n{sent}"
 
 
 def page_text(data, cfg):
@@ -825,16 +885,26 @@ def find_duplicate(state, it, pub, days=14, threshold=0.55, hits=(), event_hours
             hours = abs(when - dt.datetime.fromisoformat(r["ts"])).total_seconds() / 3600
         except (KeyError, ValueError, TypeError):
             hours = None
+        if (hours is not None and hours <= 0.5 and it.get("tg") and r.get("tg") and set(hits) & set(r.get("persons", []))
+                and chan_key(it.get("outlet")) == chan_key(r.get("outlet"))):
+            return r  # același canal (ex. Canal5 și Канал5), aceeași persoană, la aceeași oră: versiunea în altă limbă
         if hours is not None and hours <= event_hours and same_event(ev, event_tokens(r.get("title", "")), hits,
                                                                     r.get("persons", []), hours):
             return r
     return None
 
 
+def chan_key(outlet):
+    """Numele canalului scris la fel în română și rusă: „Canal5” și „Канал5” → „kanal5”."""
+    t = norm((outlet or "").replace("Telegram · ", ""))
+    t = "".join(_CYR.get(ch, ch) for ch in t).replace("c", "k").replace("y", "i")
+    return re.sub(r"[^a-z0-9]", "", t)
+
+
 def remember_news(state, it, hits, pub):
     rec = {"tokens": sorted(title_tokens(it["title"])), "link": it.get("link"), "title": clean_title(it["title"]),
            "outlet": it.get("outlet") or source_outlet(it["title"]), "persons": hits,
-           "ts": (pub or dt.datetime.now(dt.timezone.utc)).isoformat()}
+           "ts": (pub or dt.datetime.now(dt.timezone.utc)).isoformat(), **({"tg": True} if it.get("tg") else {})}
     lst = state.setdefault("recent_news", [])
     lst.append(rec)
     state["recent_news"] = lst[-3000:]
@@ -1741,6 +1811,46 @@ class Telegram:
         return False
 
 
+def digest_message(events, header, footer, matcher, limit=None):
+    """Toate noutățile unei rulări într-un SINGUR mesaj Telegram (limita: 4096 caractere vizibile).
+    Știrile din presă rămân blocuri scurte; postările Telegram (neverificate) sunt adunate într-o secțiune
+    compactă (titlu + sursă, fără frazele repetate). Dacă tot nu încape: titluri mai scurte, apoi ultimele noutăți sunt înlocuite
+    cu „… și încă N” (ele rămân în dosarele persoanelor, pe site)."""
+    limit = limit or TG_VISIBLE_LIMIT
+    other = [e for e in events if e["type"] != "news"]
+    press = [e for e in events if e["type"] == "news" and not e["item"].get("tg")]
+    tgs = [e for e in events if e["type"] == "news" and e["item"].get("tg")]
+
+    def render(n_keep, tmax):
+        kept, n = [], n_keep
+        for e in other + press + tgs:
+            if n <= 0:
+                break
+            kept.append(e)
+            n -= 1
+        blocks = [e["text"] for e in kept if e["type"] != "news"]
+        blocks += [fmt_news(e, matcher, tmax) if matcher else e["text"] for e in kept if e["type"] == "news"
+                   and not e["item"].get("tg")]
+        lines = [fmt_tg_line(e, matcher, tmax) for e in kept if e["type"] == "news" and e["item"].get("tg")]
+        if lines:
+            blocks.append("📲 <b>Din canale Telegram</b> <i>(neverificat)</i>\n\n" + "\n\n".join(lines))
+        left = len(events) - len(kept)
+        if left:
+            blocks.append(f"➕ <i>… și încă {left} {'noutate' if left == 1 else 'noutăți'}, "
+                          "păstrate în dosarele persoanelor de pe site.</i>")
+        return header + "".join("\n\n" + b for b in blocks) + footer
+
+    for tmax in (None, 110, 80, 60):
+        msg = render(len(events), tmax)
+        if visible_len(msg) <= limit:
+            return msg
+    for k in range(len(events) - 1, 0, -1):
+        msg = render(k, 60)
+        if visible_len(msg) <= limit:
+            return msg
+    return render(1, 60)
+
+
 def chunk(messages, header, footer):
     """Grupează mesajele în blocuri sub limita Telegram."""
     out, cur = [], header
@@ -1955,8 +2065,8 @@ def main():
         else:
             header = f"🔔 <b>Sancțiuni RM: {len(all_events)} {'noutate' if len(all_events) == 1 else 'noutăți'}</b> · {stamp}"
             img = image_page([e["item"].get("article") or e["item"].get("link") for e in all_events if e["type"] == "news"])
-            for i, msg in enumerate(chunk([e["text"] for e in all_events], header, footer)):
-                sent_ok &= tg.send(msg, image_url=img if i == 0 else None)
+            # un singur mesaj pe rulare (fără „(cont.)”): vezi digest_message
+            sent_ok &= tg.send(digest_message(all_events, header, footer, matcher), image_url=img)
     errors = [r for r in report if r.startswith("⚠")]
     for msg in health_alerts(state, cfg):
         (admin or tg).send(msg)
