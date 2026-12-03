@@ -176,6 +176,78 @@
       "_nota": "Flux direct al publicației, pe lângă Google News. Se publică doar articolele care pomenesc o persoană urmărită; repetările cu Google News sunt eliminate. Adresa e de confirmat la prima rulare: dacă dă eroare, se oprește cu enabled:false."
     },
     {
+      "key": "telegram",
+      "label": "Telegram · canale publice",
+      "type": "telegram",
+      "max_age_days": 3,
+      "own_channels": true,
+      "_nota": "Citește fără abonare previzualizarea publică t.me/s/<canal> (ultimele ~20 de postări). Canalele proprii ale persoanelor vin din site/continut/conturi.json (confirmate sau probabile; „monitorizat”: false le scoate). Postările din canalele proprii intră în dosarul persoanei (Presă pe profil); în canalul de alerte apar doar cele despre sancțiuni/dosare (cuvintele de mai jos) sau care numesc altă persoană urmărită. Din canalele de știri de mai jos se rețin doar postările care numesc o persoană urmărită. Deduplicarea e aceeași ca la știri: același eveniment o singură dată, și față de presă, și între română și rusă.",
+      "keywords": [
+        "sancți",
+        "sanctiun",
+        "санкц",
+        "sanction",
+        "dosar",
+        "дело",
+        "процес",
+        "proces",
+        "condamn",
+        "осужд",
+        "приговор",
+        "instanț",
+        "instanta",
+        "суд",
+        "procuror",
+        "прокурор",
+        "arest",
+        "арест",
+        "extrăd",
+        "экстрад",
+        "CNA",
+        "НАЦ",
+        "Procuratura",
+        "interpol",
+        "интерпол",
+        "perchezi",
+        "обыск",
+        "blocat",
+        "заблок",
+        "Uniunea Europeană",
+        "Евросоюз",
+        "ЕС "
+      ],
+      "channels": [
+        {
+          "ch": "newsmakerlive",
+          "title": "NewsMaker"
+        },
+        {
+          "ch": "ro_newsmakerlive",
+          "title": "NewsMaker (RO)"
+        },
+        {
+          "ch": "zdgmd",
+          "title": "Ziarul de Gardă"
+        },
+        {
+          "ch": "tv8md",
+          "title": "TV8"
+        },
+        {
+          "ch": "nokta_live",
+          "title": "Nokta"
+        },
+        {
+          "ch": "pointnews",
+          "title": "Point.md"
+        },
+        {
+          "ch": "risemoldova",
+          "title": "RISE Moldova"
+        }
+      ]
+    },
+    {
       "key": "monitorul",
       "label": "Monitorul Oficial",
       "type": "page",

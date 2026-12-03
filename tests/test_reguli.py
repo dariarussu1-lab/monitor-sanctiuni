@@ -188,5 +188,20 @@ check("fluxul își revine → mesaj de revenire", "din nou" in m.error_alerts(s
 check("flux căzut o singură dată → fără alertă",
       m.feed_health(src, {"rss:gnews-ro": {"feed_errors": {"https://x.md/rss": 1}}}).startswith("✓"), True)
 
+# 15. Telegram: postarea despre un eveniment deja găsit în presă (și invers) nu se repetă
+st = {}
+web = {"title": "Lozovan, Nesterovschi și Pînzari s-ar afla în regiunea transnistreană, afirmă ministra de Interne - Realitatea.md",
+       "link": "https://ex.md/w1", "outlet": "Realitatea.md"}
+pub = dt.datetime(2026, 12, 1, 10, tzinfo=dt.timezone.utc)
+m.remember_news(st, web, mt.in_text(web["title"]), pub)
+tgp = m.parse_tg(("<html><head><meta property=\"og:title\" content=\"NewsMaker\"></head>"
+                  "<div data-post=\"newsmakerlive/9\"><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">"
+                  "Лозован, Нестеровский и Пынзарь находятся в Приднестровье, заявила министр внутренних дел<br/>Подробнее на сайте.</div>"
+                  "<time datetime=\"2026-12-01T12:00:00+00:00\"></time></div></html>").encode(), "newsmakerlive")
+check("postarea Telegram citită corect", (len(tgp), tgp[0]["link"], tgp[0]["outlet"]), (1, "https://t.me/newsmakerlive/9", "Telegram · NewsMaker"))
+check("Telegram + presă despre același eveniment → o singură știre",
+      m.find_duplicate(st, tgp[0], m.parse_date(tgp[0]["date"]), hits=mt.in_text(tgp[0]["title"])) is not None, True)
+check("handle din adresa canalului", (m.tg_handle("https://t.me/ilanshor"), m.tg_handle("https://t.me/+abc")), ("ilanshor", None))
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

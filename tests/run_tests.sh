@@ -11,9 +11,13 @@ mk() { sed "s#@V@#$1#g" > $T/config.json <<JSON
  {"key":"ofac","label":"OFAC","type":"sanctions_list","parser":"ofac_csv","url":"file://$F/ofac.csv","expect_min":2},
  {"key":"ca","label":"Canada","type":"sanctions_list","parser":"canada_xml","url":"file://$F/canada.xml","programme_filter":["Moldova"]},
  {"key":"news","label":"Știri","type":"rss","url":"file://$F/feed_@V@.xml"},
- {"key":"page","label":"EUR-Lex","type":"page","url":"file://$F/page_@V@.html"}]}
+ {"key":"page","label":"EUR-Lex","type":"page","url":"file://$F/page_@V@.html"},
+ {"key":"tg","label":"Telegram","type":"telegram","own_channels":false,"keywords":["sancțiun"],"channels":[{"ch":"canaltest","owner":"05-evghenia-gutul","url":"file://$T/tg_@V@.html"}]}]}
 JSON
 }
+# postările Telegram au ora de acum (altfel ar fi prea vechi și ar fi ignorate)
+sed -e "s/@T1@/$(date -u -d '-2 hours' +%Y-%m-%dT%H:%M:%S+00:00)/" -e "s/@T2@/$(date -u -d '-1 hours' +%Y-%m-%dT%H:%M:%S+00:00)/" $F/tg_v2.html > $T/tg_v2.html
+cp $F/tg_v1.html $T/tg_v1.html
 mk v1; python3 -I $D/../monitor.py --config $T/config.json --state $T/state.json --dry-run
 echo "=== a doua rulare ==="
 mk v2; python3 -I $D/../monitor.py --config $T/config.json --state $T/state.json --dry-run

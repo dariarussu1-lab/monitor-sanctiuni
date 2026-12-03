@@ -372,8 +372,85 @@ def parse_feed(data):
     return items
 
 
+# ───────────────────────── canale Telegram publice ─────────────────────────
+# Canalele publice pot fi citite fără abonare prin previzualizarea web t.me/s/<canal> (ultimele ~20 de postări).
+# Fiecare postare devine un „articol” ca în RSS și trece prin aceeași deduplicare (același eveniment o dată,
+# și față de știrile din presă, și între RO/RU).
+
+CONTURI = os.path.join(HERE, "site", "continut", "conturi.json")
+
+
+def tg_handle(url):
+    m = re.match(r"https?://(?:t\.me|telegram\.me)/(?:s/)?([A-Za-z0-9_]{4,})/?$", (url or "").strip())
+    return m.group(1) if m else None
+
+
+def tg_own_channels(persons):
+    """Canalele proprii (confirmate sau probabile) ale persoanelor urmărite, din site/continut/conturi.json."""
+    by_id = {p.get("id"): p["n"] for p in persons}
+    out = []
+    for pid, rec in (load_json(CONTURI, {}) or {}).items():
+        if pid.startswith("_") or pid not in by_id:
+            continue
+        for c in rec.get("conturi", []):
+            h = tg_handle(c.get("url"))
+            if c.get("platforma") == "Telegram" and h and c.get("verificare") in ("confirmat", "probabil") \
+                    and c.get("monitorizat", True) and c.get("stare") not in ("șters", "privat"):
+                out.append({"ch": h, "owner": by_id[pid], "title": c.get("nume") or h})
+    return out
+
+
+def parse_tg(data, ch, title=""):
+    """Postările din pagina publică t.me/s/<canal>: text, link permanent, ora."""
+    s = data.decode("utf-8", errors="replace")
+    m = re.search(r'<meta property="og:title" content="([^"]*)"', s)
+    name = html.unescape(m.group(1)) if m else (title or ch)
+    items = []
+    for block in s.split('data-post="')[1:]:
+        post = block.split('"', 1)[0]
+        if "/" not in post:
+            continue
+        t = re.search(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', block, re.S)
+        if not t:
+            continue
+        text = re.sub(r"<br\s*/?>", "\n", t.group(1))
+        text = html.unescape(re.sub(r"<[^>]+>", " ", text))
+        text = re.sub(r"[ \t]+", " ", text).strip()
+        if len(text) < 20:
+            continue
+        d = re.search(r'<time[^>]*datetime="([^"]+)"', block)
+        first = next((x.strip() for x in text.split("\n") if len(x.strip()) >= 15), text)
+        items.append({"title": first[:180] + ("…" if len(first) > 180 else ""), "summary": text[:1500],
+                      "link": "https://t.me/" + post, "guid": "tg:" + post, "date": d.group(1) if d else "",
+                      "outlet": "Telegram · " + name, "tg": ch})
+    return items
+
+
+def parse_date(v):
+    if not v:
+        return None
+    try:
+        d = dt.datetime.fromisoformat(v.replace("Z", "+00:00"))
+    except ValueError:
+        try:
+            d = email.utils.parsedate_to_datetime(v)
+        except Exception:  # noqa: BLE001
+            return None
+    return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
+
+
 def feed_urls(src, persons):
-    if src.get("per_person"):
+    if src.get("type") == "telegram":
+        by_id = {p.get("id"): p["n"] for p in persons}
+        chans = [dict(c, owner=by_id.get(c.get("owner"))) for c in src.get("channels", [])]
+        if src.get("own_channels", True):
+            chans = tg_own_channels(persons) + chans
+        seen = set()
+        for c in chans:
+            if c["ch"].lower() not in seen:
+                seen.add(c["ch"].lower())
+                yield c, c.get("url") or "https://t.me/s/" + c["ch"]
+    elif src.get("per_person"):
         for p in persons:
             q = " OR ".join(f'"{v}"' for v in p["variants"][:3] + p.get("surnames", [])[:3])
             yield p["n"], src["url"].format(q=urllib.parse.quote(q))
@@ -389,9 +466,10 @@ def run_rss(src, matcher, state):
     now = dt.datetime.now(dt.timezone.utc)
     events, new_ids, errors, dups = [], [], [], 0
     streak = seen.setdefault("feed_errors", {})  # flux → câte rulări la rând a eșuat
+    tg = src.get("type") == "telegram"
     for pn, url in feed_urls(src, matcher.persons):
         try:
-            items = parse_feed(fetch(url))
+            items = parse_tg(fetch(url), pn["ch"], pn.get("title", "")) if tg else parse_feed(fetch(url))
             streak.pop(url, None)
         except Exception as e:  # noqa: BLE001
             errors.append(str(e)[:120])
@@ -406,20 +484,24 @@ def run_rss(src, matcher, state):
             new_ids.append(iid)
             if not seen["init"]:
                 continue
-            try:
-                pub = email.utils.parsedate_to_datetime(it["date"]) if it["date"] else None
-                if pub and pub.tzinfo is None:
-                    pub = pub.replace(tzinfo=dt.timezone.utc)
-            except Exception:  # noqa: BLE001
-                pub = None
+            pub = parse_date(it["date"])
             if pub and now - pub > max_age:
                 continue
             blob = it["title"] + " " + it["summary"]
             hits = matcher.in_text(blob)
             kw_hit = any(norm(k) in norm(blob) for k in src.get("keywords", []))
             observe_candidates(state, it, hits, matcher, pub)
-            if not hits and not kw_hit and not src.get("publish_all"):
+            quiet = False
+            if tg and pn.get("owner"):
+                # canalul propriu al unei persoane urmărite: postarea intră în dosarul ei (Presă pe profil);
+                # în canalul de alerte apare doar dacă e despre sancțiuni/dosare sau numește altă persoană urmărită
+                others = [h for h in hits if h != pn["owner"]]
+                hits = sorted(set(hits) | {pn["owner"]})
+                quiet = not others and not kw_hit
+            elif not hits and not kw_hit and not src.get("publish_all"):
                 continue
+            elif tg and not hits:
+                continue  # canal de știri: doar postările care numesc o persoană urmărită
             dup = find_duplicate(state, it, pub, hits=hits)
             if dup is not None:  # același eveniment deja reținut (altă publicație sau altă limbă): nu se repetă
                 outlet = it["outlet"] or source_outlet(it["title"])
@@ -428,13 +510,17 @@ def run_rss(src, matcher, state):
                     dup.setdefault("also_links", []).append({"outlet": outlet, "link": it.get("link", "")})
                 dups += 1
                 continue
+            if tg and pn.get("owner"):
+                it["tg_owner"] = pn["owner"]
             rec = remember_news(state, it, hits, pub)
-            events.append({"type": "news", "persons": hits, "src": src["label"], "rec": rec,
+            events.append({"type": "news", "persons": hits, "src": src["label"], "rec": rec, "quiet": quiet,
                            "item": {**it, "pub": pub.isoformat() if pub else ""}})
     first = not seen["init"]
     seen["ids"] = (seen["ids"] + new_ids)[-src.get("keep_ids", 20000):]
     seen["init"] = True
-    note = f"{len(new_ids)} articole noi văzute, {len(events)} relevante, {dups} repetate omise"
+    note = f"{len(new_ids)} {'postări' if tg else 'articole'} noi văzute, {len(events)} relevante, {dups} repetate omise"
+    if tg and any(e.get("quiet") for e in events):
+        note += f" ({sum(1 for e in events if e.get('quiet'))} din canale proprii doar în dosare)"
     if first:
         note += " (instantaneu inițial, nimic publicat)"
     if errors:
@@ -487,6 +573,14 @@ def fmt_news(ev, matcher):
     url = it.get("article") or it["link"]
     when = local(dt.datetime.fromisoformat(it["pub"])).strftime("%d.%m, ora %H:%M") if it.get("pub") else ""
     sent = (f"Despre <b>{esc(who)}</b>, relatează " if who else "Relatează ") + f'<a href="{esc(url)}">{esc(outlet)}</a>'
+    if it.get("tg"):  # postare dintr-un canal Telegram public
+        chan = outlet.replace("Telegram · ", "")
+        if it.get("tg_owner"):
+            sent = f'<b>{esc(matcher.name_of(it["tg_owner"]))}</b> a scris pe <a href="{esc(url)}">canalul său de Telegram</a>'
+            rest = [matcher.name_of(n) for n in hits if n != it["tg_owner"]]
+            sent += f", despre <b>{esc(', '.join(rest))}</b>" if rest else ""
+        else:
+            sent = (f"Despre <b>{esc(who)}</b>, scrie pe Telegram " if who else "Scrie pe Telegram ") + f'<a href="{esc(url)}">{esc(chan)}</a>'
     sent += f", {when}." if when else "."
     also = [x for x in (ev.get("rec") or {}).get("also_links", []) if x.get("link")][:3]
     if also:
@@ -542,7 +636,7 @@ def run_page(src, matcher, state):
     return [{"type": "page", "persons": hits, "text": txt}], f"{len(added)} rânduri noi"
 
 
-RUNNERS = {"sanctions_list": run_sanctions_list, "rss": run_rss, "page": run_page}
+RUNNERS = {"sanctions_list": run_sanctions_list, "rss": run_rss, "page": run_page, "telegram": run_rss}
 
 
 # ───────────────────────── știri: titluri, dubluri ─────────────────────────
@@ -801,7 +895,7 @@ def record_mentions(events, matcher):
             if any(x.get("link") in (it.get("link"), it.get("article")) or
                    (x.get("titlu") == clean_title(it["title"]) and x.get("data") == day) for x in lst):
                 continue
-            lst.append({"data": it.get("pub", "")[:10], "tip": "sanctiune" if e["type"] == "list" else "stire",
+            lst.append({"data": it.get("pub", "")[:10], "tip": "sanctiune" if e["type"] == "list" else ("telegram" if it.get("tg") else "stire"),
                         "titlu": clean_title(it["title"]), "link": it.get("article") or it.get("link"),
                         "publicatie": it.get("outlet") or source_outlet(it["title"]),
                         "sursa_primara": it.get("primary", []), "alte_publicatii": [],
@@ -1733,13 +1827,13 @@ def main():
             ev, note = RUNNERS[src["type"]](src, matcher, state)
             all_events += ev
             report.append(f"✓ {src['label']}: {note}")
-            if src["type"] == "rss":
+            if src["type"] in ("rss", "telegram"):
                 report.append(feed_health(src, state))
         except Exception as e:  # noqa: BLE001
             report.append(f"⚠ {src['label']}: {e}"[:300])
     print("\n".join(report))
 
-    news = [e for e in all_events if e["type"] == "news"]
+    news = [e for e in all_events if e["type"] == "news" and not e.get("quiet")]
     enrich_primary(news, limit=cfg.get("primary_lookups_per_run", 25))
     for e in news:
         e["text"] = fmt_news(e, matcher)
@@ -1772,6 +1866,7 @@ def main():
     stamp = local().strftime("%d.%m.%Y %H:%M")
     footer = "\n\n<i>" + esc(cfg.get("footer", "")) + "</i>" if cfg.get("footer") else ""
     order = {"list": 0, "page": 1, "auto": 2, "news": 3}
+    all_events = [e for e in all_events if not e.get("quiet")]  # postările din canale proprii fără legătură cu sancțiunile: doar în dosare
     all_events.sort(key=lambda e: order.get(e["type"], 9))
     sent_ok = True
     if all_events:
