@@ -2,7 +2,7 @@
 
 Prima foaie, „Integrator”, are câte un rând pe persoană. Urmează câte o foaie pentru fiecare persoană
 (profil, conținutul fișei pe secțiuni, conexiuni, evenimente datate, mențiuni în presă, surse) și,
-la final, foile „Știri_toate” și „Conexiuni_toate”. Formatul urmează exportul Telegram dat ca exemplu:
+la final, foile „Știri_toate”, „Conexiuni_toate” și „Conturi_toate” (conturile Telegram și rețele sociale proprii). Formatul urmează exportul Telegram dat ca exemplu:
 antet îngroșat pe fundal albastru-deschis, primul rând înghețat, filtre pe coloane, linkuri active.
 """
 import re
@@ -247,6 +247,13 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
             sx = b.get("surse", [])
             sh.add("Biografie", "condamnare definitivă" if b.get("condamnare") else ("acuzare" if b.get("acuzare") else ""), b.get("data", ""), b.get("text", ""), "",
                    ", ".join(x["titlu"] for x in sx), ("link", sx[0]["url"]) if sx else "")
+        cr = c.get("conturi") or {}
+        for x in cr.get("conturi", []):  # conturi publice proprii (Telegram și rețele sociale)
+            sh.add("Cont propriu", "%s · %s" % (x["platforma"], x.get("nume") or ""), x.get("creat", ""), x["url"],
+                   "%s · %s%s" % (x.get("verificare", ""), x.get("stare", ""), " · %s abonați" % x["abonati"] if x.get("abonati") else ""),
+                   ", ".join(y["titlu"] for y in x.get("surse", [])), ("link", x["url"]))
+        if cr.get("nota"):
+            sh.add("Cont propriu", "Notă", "", cr["nota"], "", "", "")
         for t, body in fisa_sections(fisa_lines(pid)):
             sh.add("Fișă", t, "", "\n".join(body)[:32000], "", "fișa OSINT", ("fișa", "%s/fise/%s.html" % (site_url, pid)))
         for l in mine:
@@ -286,5 +293,12 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
                 b.get("nume", l["t"]), tipuri.get(b.get("tip"), {}).get("nume", b.get("tip", "")),
                 l.get("r") or "legătură", bool(l.get("d")), l.get("n", 0), " / ".join(l.get("ev") or []))
     sheets.append(con)
+    ct = Sheet("Conturi_toate", ["Persoana", "Platformă", "Cont", "Rol", "Verificare", "Stare", "Abonați", "Dovadă", "Link"],
+               [26, 14, 30, 12, 12, 30, 10, 70, 16], wrap=(7,))
+    for c in pcs:
+        for x in (c.get("conturi") or {}).get("conturi", []):
+            ct.add((c["nume"], "#" + names[c["id"]]), x["platforma"], x.get("nume", ""), x.get("rol", ""), x.get("verificare", ""),
+                   x.get("stare", ""), x.get("abonati", ""), x.get("dovada", ""), ("link", x["url"]))
+    sheets.append(ct)
     write_xlsx(path, sheets, title)
     return len(sheets)

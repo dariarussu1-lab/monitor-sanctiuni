@@ -1,0 +1,744 @@
+{
+ "_despre": "Conturile publice proprii (Telegram și rețele sociale) ale fiecărei persoane. verificare: „confirmat” = adresa e dată de site-ul oficial al persoanei sau de o sursă de încredere; „probabil” = canal public cu numele persoanei, fără confirmare independentă. Canalele Telegram confirmate sau probabile sunt citite de monitorizare (t.me/s/...). Verificat la 03.12.2026.",
+ "_verificat_la": "03.12.2026",
+ "01-ilan-sor": {
+  "nota": "Telegram a restricționat pentru utilizatorii din Republica Moldova, la 10.10.2024, canalele lui Ilan Șor, Evgheniei Guțul, Marinei Tauber, Vasile Bolea și Alexandr Nesterovschi, „pentru încălcarea legislației locale” (NewsMaker). Canalele rămân vizibile din afara Moldovei. Adresele exacte ale canalelor blocate nu sunt date în articole.",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "Илан Шор | Ilan Șor",
+    "url": "https://t.me/ilanshor",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "restricționat în RM din 10.10.2024 (relatat)",
+    "abonati": 15737,
+    "creat": "13.05.2021",
+    "dovada": "Canal public cu numele și fotografia lui Ilan Șor, creat la 13.05.2021, cel mai mare canal cu acest nume; nu este marcat „verificat” de Telegram.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/ilanshor"
+     },
+     {
+      "titlu": "NewsMaker, 10.10.2024 – canale blocate în RM",
+      "url": "https://newsmaker.md/rus/novosti/v-telegram-zablokirovali-kanaly-gutsul-shora-i-ego-gruppy-za-narushenie-mestnogo-zakonodatelstva/"
+     }
+    ]
+   }
+  ]
+ },
+ "02-arina-corsicova": {
+  "nota": "",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "Arina Corșicova | Арина Коршикова",
+    "url": "https://t.me/arinacorsicova",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 158,
+    "dovada": "Canal public cu numele în română și rusă; audiență mică, nicio sursă independentă care să-l numească.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/arinacorsicova"
+     }
+    ]
+   }
+  ]
+ },
+ "03-maria-albot": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "04-ilia-uzun": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "05-evghenia-gutul": {
+  "nota": "Telegram a restricționat pentru utilizatorii din Republica Moldova, la 10.10.2024, canalele lui Ilan Șor, Evgheniei Guțul, Marinei Tauber, Vasile Bolea și Alexandr Nesterovschi, „pentru încălcarea legislației locale” (NewsMaker). Canalele rămân vizibile din afara Moldovei. Evghenia Guțul a avertizat public despre escroci care folosesc online numele ei; există mai multe canale cu numele ei (ex. t.me/eugeniagutul, t.me/evghenia_gutul) care nu au fost atribuite. Canalul t.me/gagauziaofficial este al Comitetului Executiv al Găgăuziei (instituție), nu cont personal.",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "Евгения Гуцул I Evghenia Guțul",
+    "url": "https://t.me/evgheniagutul",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "restricționat în RM din 10.10.2024 (relatat)",
+    "abonati": 4000,
+    "dovada": "Descrierea canalului: „Canalul oficial al bașcanului UTA Găgăuzia Evghenia Guțul”; nu este marcat „verificat” de Telegram.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/evgheniagutul"
+     },
+     {
+      "titlu": "NewsMaker, 10.10.2024 – canale blocate în RM",
+      "url": "https://newsmaker.md/rus/novosti/v-telegram-zablokirovali-kanaly-gutsul-shora-i-ego-gruppy-za-narushenie-mestnogo-zakonodatelstva/"
+     }
+    ]
+   }
+  ]
+ },
+ "06-marina-tauber": {
+  "nota": "Telegram a restricționat pentru utilizatorii din Republica Moldova, la 10.10.2024, canalele lui Ilan Șor, Evgheniei Guțul, Marinei Tauber, Vasile Bolea și Alexandr Nesterovschi, „pentru încălcarea legislației locale” (NewsMaker). Canalele rămân vizibile din afara Moldovei.",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "Marina Tauber",
+    "url": "https://t.me/marina_tauber",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "restricționat în RM din 10.10.2024 (relatat)",
+    "abonati": 2046,
+    "creat": "23.10.2021",
+    "dovada": "Canal public cu numele ei, creat la 23.10.2021; fișa notează că atribuirea nu a fost confirmată independent.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/marina_tauber"
+     },
+     {
+      "titlu": "NewsMaker, 10.10.2024 – canale blocate în RM",
+      "url": "https://newsmaker.md/rus/novosti/v-telegram-zablokirovali-kanaly-gutsul-shora-i-ego-gruppy-za-narushenie-mestnogo-zakonodatelstva/"
+     }
+    ]
+   }
+  ]
+ },
+ "07-irina-vlah": {
+  "nota": "Conturile Facebook, Instagram, TikTok, X și YouTube sunt cele afișate pe site-ul ei oficial (irinavlah.md). Site-ul nu indică un canal Telegram.",
+  "conturi": [
+   {
+    "platforma": "Site",
+    "nume": "irinavlah.md",
+    "url": "https://irinavlah.md/ro",
+    "rol": "site",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Site-ul oficial al Irinei Vlah, lidera Platformei Moldova.",
+    "surse": [
+     {
+      "titlu": "Site-ul oficial irinavlah.md",
+      "url": "https://irinavlah.md/ro"
+     }
+    ]
+   },
+   {
+    "platforma": "Facebook",
+    "nume": "vlahmd",
+    "url": "https://www.facebook.com/vlahmd",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Link de pe site-ul oficial.",
+    "surse": [
+     {
+      "titlu": "Site-ul oficial irinavlah.md",
+      "url": "https://irinavlah.md/ro"
+     }
+    ]
+   },
+   {
+    "platforma": "Instagram",
+    "nume": "irinavlah",
+    "url": "https://www.instagram.com/irinavlah/",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Link de pe site-ul oficial.",
+    "surse": [
+     {
+      "titlu": "Site-ul oficial irinavlah.md",
+      "url": "https://irinavlah.md/ro"
+     }
+    ]
+   },
+   {
+    "platforma": "TikTok",
+    "nume": "@irinavlah",
+    "url": "https://www.tiktok.com/@irinavlah",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Link de pe site-ul oficial.",
+    "surse": [
+     {
+      "titlu": "Site-ul oficial irinavlah.md",
+      "url": "https://irinavlah.md/ro"
+     }
+    ]
+   },
+   {
+    "platforma": "X (Twitter)",
+    "nume": "@VlahIrina",
+    "url": "https://x.com/VlahIrina",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Link de pe site-ul oficial.",
+    "surse": [
+     {
+      "titlu": "Site-ul oficial irinavlah.md",
+      "url": "https://irinavlah.md/ro"
+     }
+    ]
+   },
+   {
+    "platforma": "YouTube",
+    "nume": "@irinavlah2024",
+    "url": "https://www.youtube.com/@irinavlah2024",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Link de pe site-ul oficial.",
+    "surse": [
+     {
+      "titlu": "Site-ul oficial irinavlah.md",
+      "url": "https://irinavlah.md/ro"
+     }
+    ]
+   },
+   {
+    "platforma": "Telegram",
+    "nume": "Irina Vlah",
+    "url": "https://t.me/irinavlahofficial",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 1541,
+    "creat": "31.07.2023",
+    "dovada": "Canal public cu numele ei, creat la 31.07.2023; nu e trimis de pe site-ul oficial.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/irinavlahofficial"
+     }
+    ]
+   }
+  ]
+ },
+ "08-mihail-vlah": {
+  "nota": "",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "Михаил Влах",
+    "url": "https://t.me/mishavlah1978",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 363,
+    "creat": "13.08.2024",
+    "dovada": "Descrierea canalului: „Jurnalist, activist social-politic”, cu trimitere la contul TikTok de mai jos; creat la 13.08.2024.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/mishavlah1978"
+     }
+    ]
+   },
+   {
+    "platforma": "TikTok",
+    "nume": "@vlah_mihail",
+    "url": "https://www.tiktok.com/@vlah_mihail",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "dovada": "Trimis din descrierea canalului Telegram de mai sus; fără confirmare independentă.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/mishavlah1978"
+     }
+    ]
+   }
+  ]
+ },
+ "09-victoria-furtuna": {
+  "nota": "",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "Victoria Furtuna / Виктория Фуртунэ",
+    "url": "https://t.me/victoria_furtuna",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 11024,
+    "creat": "16.04.2024",
+    "dovada": "Descrierea canalului: „Președintele Partidului Politic «Moldova Mare»”, cu adresă de e-mail pe domeniul victoriafurtuna.md; creat la 16.04.2024.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/victoria_furtuna"
+     }
+    ]
+   }
+  ]
+ },
+ "10-nelli-parutenco": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "11-dmitri-buimistru": {
+  "nota": "Conturile sunt cele din profilul Media Ownership Monitor Moldova (date 2024). Contul TikTok @latebuimistru a fost blocat în 2024, iar înlocuitorul @latebuimistru2.0 în septembrie 2025 (fișa OSINT).",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "mr. Buimistr",
+    "url": "https://t.me/mr_buimistr",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Canalul personal, potrivit MOM; citat ca sursă a declarațiilor lui de CJI (07.08.2025).",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/mr_buimistr"
+     },
+     {
+      "titlu": "Media Ownership Monitor Moldova – profil Dumitru Buimistru",
+      "url": "https://moldova.mom-gmr.org/ro/media/socialmedia/outlet/dumitru-buimistru-98195/"
+     },
+     {
+      "titlu": "CJI, 07.08.2025 – narative pe Telegram",
+      "url": "https://cji.md/en/plahotniuc-supreme-security-council-meeting-and-alleged-censorship-on-networks-the-main-disinformation-narratives-on-telegram/"
+     }
+    ]
+   },
+   {
+    "platforma": "Telegram",
+    "nume": "Вечерний Буймистру",
+    "url": "https://t.me/latebuimistru",
+    "rol": "emisiune",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Canalul emisiunii sale, potrivit MOM.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/latebuimistru"
+     },
+     {
+      "titlu": "Media Ownership Monitor Moldova – profil Dumitru Buimistru",
+      "url": "https://moldova.mom-gmr.org/ro/media/socialmedia/outlet/dumitru-buimistru-98195/"
+     }
+    ]
+   },
+   {
+    "platforma": "Facebook",
+    "nume": "buimistru",
+    "url": "https://www.facebook.com/buimistru",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Profil personal, potrivit MOM.",
+    "surse": [
+     {
+      "titlu": "Media Ownership Monitor Moldova – profil Dumitru Buimistru",
+      "url": "https://moldova.mom-gmr.org/ro/media/socialmedia/outlet/dumitru-buimistru-98195/"
+     }
+    ]
+   },
+   {
+    "platforma": "Facebook",
+    "nume": "latebuimistru",
+    "url": "https://www.facebook.com/latebuimistru",
+    "rol": "emisiune",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Pagina emisiunii, potrivit MOM.",
+    "surse": [
+     {
+      "titlu": "Media Ownership Monitor Moldova – profil Dumitru Buimistru",
+      "url": "https://moldova.mom-gmr.org/ro/media/socialmedia/outlet/dumitru-buimistru-98195/"
+     }
+    ]
+   },
+   {
+    "platforma": "Instagram",
+    "nume": "mrbuimistr",
+    "url": "https://www.instagram.com/mrbuimistr/",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Cont personal, potrivit MOM.",
+    "surse": [
+     {
+      "titlu": "Media Ownership Monitor Moldova – profil Dumitru Buimistru",
+      "url": "https://moldova.mom-gmr.org/ro/media/socialmedia/outlet/dumitru-buimistru-98195/"
+     }
+    ]
+   },
+   {
+    "platforma": "TikTok",
+    "nume": "@mr.buimistr5",
+    "url": "https://www.tiktok.com/@mr.buimistr5",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Cont personal, potrivit MOM.",
+    "surse": [
+     {
+      "titlu": "Media Ownership Monitor Moldova – profil Dumitru Buimistru",
+      "url": "https://moldova.mom-gmr.org/ro/media/socialmedia/outlet/dumitru-buimistru-98195/"
+     }
+    ]
+   },
+   {
+    "platforma": "YouTube",
+    "nume": "@mr.buimistr",
+    "url": "https://www.youtube.com/@mr.buimistr",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Canal personal, potrivit MOM.",
+    "surse": [
+     {
+      "titlu": "Media Ownership Monitor Moldova – profil Dumitru Buimistru",
+      "url": "https://moldova.mom-gmr.org/ro/media/socialmedia/outlet/dumitru-buimistru-98195/"
+     }
+    ]
+   },
+   {
+    "platforma": "TikTok",
+    "nume": "@latebuimistru2.0",
+    "url": "https://www.tiktok.com/@latebuimistru2.0",
+    "rol": "emisiune",
+    "verificare": "confirmat",
+    "stare": "blocat (septembrie 2025)",
+    "dovada": "Contul emisiunii, potrivit MOM.",
+    "surse": [
+     {
+      "titlu": "Media Ownership Monitor Moldova – profil Dumitru Buimistru",
+      "url": "https://moldova.mom-gmr.org/ro/media/socialmedia/outlet/dumitru-buimistru-98195/"
+     }
+    ]
+   }
+  ]
+ },
+ "12-dumitru-chitoroaga": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "13-iurii-cuznetov": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "14-alexei-lungu": {
+  "nota": "Alexei Lungu a declarat la 10.10.2024 că paginile lui de Facebook și Instagram fuseseră blocate cu o zi înainte (NewsMaker); adresele lor nu sunt cunoscute.",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "Alexei Lungu",
+    "url": "https://t.me/alexeilungu",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 582,
+    "dovada": "Descrierea canalului: „Președintele Partidului Politic «Șansă»”.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/alexeilungu"
+     },
+     {
+      "titlu": "NewsMaker, 10.10.2024 – canale blocate în RM",
+      "url": "https://newsmaker.md/rus/novosti/v-telegram-zablokirovali-kanaly-gutsul-shora-i-ego-gruppy-za-narushenie-mestnogo-zakonodatelstva/"
+     }
+    ]
+   }
+  ]
+ },
+ "15-gheorghe-cavcaliuc": {
+  "nota": "Presa citează declarații publicate pe pagina lui de Facebook (inclusiv septembrie 2026), fără adresa paginii. Un al doilea canal, t.me/gheorghecavcaliuc (134 abonați), nu a fost atribuit.",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "Lider PACE G.CAVCALIUC",
+    "url": "https://t.me/cavcaliuc",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 668,
+    "creat": "20.08.2022",
+    "dovada": "Canal public care îl prezintă drept liderul partidului PACE; creat la 20.08.2022.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/cavcaliuc"
+     }
+    ]
+   }
+  ]
+ },
+ "16-alexandr-nesterovschi": {
+  "nota": "Telegram a restricționat pentru utilizatorii din Republica Moldova, la 10.10.2024, canalele lui Ilan Șor, Evgheniei Guțul, Marinei Tauber, Vasile Bolea și Alexandr Nesterovschi, „pentru încălcarea legislației locale” (NewsMaker). Canalele rămân vizibile din afara Moldovei. După blocare a apărut canalul „Nестеровский 2.0”.",
+  "conturi": [
+   {
+    "platforma": "Facebook",
+    "nume": "nesterovschi",
+    "url": "https://www.facebook.com/nesterovschi",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "public",
+    "dovada": "Pagina lui, potrivit WatchDog.MD (iulie 2024).",
+    "surse": [
+     {
+      "titlu": "WatchDog.MD, iulie 2024 – campanii promoționale",
+      "url": "https://www.watchdog.md/wp-content/uploads/2024/08/Evaluation-of-the-promotional-campaigns-of-Sor-and-Platon-analysis-of-investments-and-tactics-used-in-July-2024.pdf"
+     }
+    ]
+   },
+   {
+    "platforma": "Telegram",
+    "nume": "Nesterovskii",
+    "url": "https://t.me/nesterovskiia",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "restricționat în RM din 10.10.2024 (relatat)",
+    "abonati": 863,
+    "creat": "16.02.2022",
+    "dovada": "Descrierea canalului: „Deputat în Parlamentul RM”; creat la 16.02.2022.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/nesterovskiia"
+     },
+     {
+      "titlu": "NewsMaker, 10.10.2024 – canale blocate în RM",
+      "url": "https://newsmaker.md/rus/novosti/v-telegram-zablokirovali-kanaly-gutsul-shora-i-ego-gruppy-za-narushenie-mestnogo-zakonodatelstva/"
+     }
+    ]
+   },
+   {
+    "platforma": "Telegram",
+    "nume": "Nестеровский 2.0",
+    "url": "https://t.me/nesterovskiy2",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 429,
+    "dovada": "Canal de rezervă cu același nume; fără confirmare independentă.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/nesterovskiy2"
+     }
+    ]
+   }
+  ]
+ },
+ "17-vladimir-plahotniuc": {
+  "nota": "Potrivit Radio Moldova (29.07.2025), Plahotniuc și-a creat la 18.07.2025 conturi pe Facebook, Instagram, TikTok, Telegram, YouTube și LinkedIn și a anunțat că mesajele oficiale despre el vor fi difuzate „exclusiv” prin acestea; articolul nu dă adresele. Cele două canale Telegram din tabel îi poartă numele, dar atribuirea nu e confirmată de o sursă independentă.",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "Vlad Plahotniuc",
+    "url": "https://t.me/vladplahotniucmd",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 3284,
+    "creat": "24.07.2025",
+    "dovada": "Canal public cu numele lui, creat la 24.07.2025, în perioada în care, potrivit presei, și-a lansat conturile.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/vladplahotniucmd"
+     },
+     {
+      "titlu": "Radio Moldova, 29.07.2025 – conturile create de Plahotniuc",
+      "url": "https://radiomoldova.md/p/56150"
+     }
+    ]
+   },
+   {
+    "platforma": "Telegram",
+    "nume": "Vlad Plahotniuc",
+    "url": "https://t.me/vplahotniuc",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 1092,
+    "creat": "22.06.2024",
+    "dovada": "Canal public cu numele lui, creat la 22.06.2024; descriere: „Aici voi publica reflecțiile mele”.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/vplahotniuc"
+     }
+    ]
+   }
+  ]
+ },
+ "18-chiril-guzun": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "19-victor-petrov": {
+  "nota": "",
+  "conturi": [
+   {
+    "platforma": "Site",
+    "nume": "petrov.md",
+    "url": "https://petrov.md",
+    "rol": "site",
+    "verificare": "confirmat",
+    "stare": "nu a răspuns la verificarea din 03.12.2026",
+    "dovada": "Site-ul lui Victor Petrov, menționat de DFRLab (31.03.2026).",
+    "surse": [
+     {
+      "titlu": "DFRLab, 31.03.2026",
+      "url": "https://dfrlab.org/2026/03/31/gagauznews-rebrands-to-launder-sanctioned-content-into-moldova/"
+     }
+    ]
+   }
+  ]
+ },
+ "20-grigore-caramalac": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "21-anatoli-prizenko": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "22-alexandru-beschieru": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "23-vadim-grozavu": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "24-irina-lozovan": {
+  "nota": "",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "Irina Lozovan",
+    "url": "https://t.me/i_lozovan",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 334,
+    "creat": "31.03.2023",
+    "dovada": "Canal public cu numele ei, creat la 31.03.2023; fără confirmare independentă.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/i_lozovan"
+     }
+    ]
+   }
+  ]
+ },
+ "25-natalia-parasca": {
+  "nota": "",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "Parasca Natalia I Наталья Параска",
+    "url": "https://t.me/nataliaparasca",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 373,
+    "dovada": "Canal public cu numele în română și rusă; fără confirmare independentă.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/nataliaparasca"
+     }
+    ]
+   }
+  ]
+ },
+ "26-iurie-neculiti": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "27-ivan-neculiti": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "28-alina-juc": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "30-iuri-vitneanski": {
+  "nota": "Potrivit lui Alexei Lungu (NewsMaker, 10.10.2024), paginile lui Iurii Vitneanski au fost blocate atunci; canalele „2.0” și „3.0” au fost create la 10 și 11.10.2024.",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "Vitneanski Iurii",
+    "url": "https://t.me/vitneanski",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 404,
+    "creat": "14.05.2023",
+    "dovada": "Canal public cu numele lui, creat la 14.05.2023.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/vitneanski"
+     },
+     {
+      "titlu": "NewsMaker, 10.10.2024 – canale blocate în RM",
+      "url": "https://newsmaker.md/rus/novosti/v-telegram-zablokirovali-kanaly-gutsul-shora-i-ego-gruppy-za-narushenie-mestnogo-zakonodatelstva/"
+     }
+    ]
+   },
+   {
+    "platforma": "Telegram",
+    "nume": "Iurii Vitneanski 2.0",
+    "url": "https://t.me/vitnenski",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 245,
+    "creat": "10.10.2024",
+    "dovada": "Canal de rezervă creat la 10.10.2024, ziua blocării.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/vitnenski"
+     }
+    ]
+   },
+   {
+    "platforma": "Telegram",
+    "nume": "Iurii VITNEANSKI 3.0",
+    "url": "https://t.me/vitneanski1",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "public",
+    "abonati": 228,
+    "creat": "11.10.2024",
+    "dovada": "Canal de rezervă creat la 11.10.2024.",
+    "surse": [
+     {
+      "titlu": "Previzualizarea publică a canalului (date de catalog Telemetrio, 03.12.2026)",
+      "url": "https://t.me/s/vitneanski1"
+     }
+    ]
+   }
+  ]
+ },
+ "31-ruslan-garbali": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "32-veaceslav-valico": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ },
+ "A01-iurie-leanca": {
+  "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
+  "conturi": []
+ }
+}

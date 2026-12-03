@@ -104,6 +104,11 @@ BIO = load(os.path.join(CONT, "biografii.json"), {}) or {}
 for _c in CATALOG:
     if BIO.get(_c["id"]):
         _c["biografie"] = BIO[_c["id"]]
+# Conturile publice proprii (Telegram și rețele sociale): {id: {nota, conturi: [{platforma, nume, url, rol, verificare, stare, ...}]}}
+CONTURI = load(os.path.join(CONT, "conturi.json"), {}) or {}
+for _c in CATALOG + CONEXE:
+    if CONTURI.get(_c["id"]):
+        _c["conturi"] = CONTURI[_c["id"]]
 PERS = {}
 CX = {}   # conexiunile (completate de build_conexiuni)
 ENT = {}  # site/entitati.json
@@ -447,6 +452,7 @@ def ent_cautare(e):
 
 def build_person(i, c, conex=False):
     import profil
+    profil.CONT_CSS = CONT_CSS % {"r": ".ct"}
     pid, p = c["id"], PERS.get(c["id"], {})
     cx = CX
     ms = MENT[pid]
@@ -463,7 +469,7 @@ def build_person(i, c, conex=False):
     doc = open(fp, encoding="utf-8").read() if os.path.exists(fp) else ""
     body = profil.build(i, len(CONEXE if conex else CATALOG), c, p, ms, count30(pid), cx, doc, avatar(c, True), news_item, rows,
                         DISCLAIMER, AZI, subiecte=subiecte(ms), conex=conex,
-                        bio=c.get("biografie"))
+                        bio=c.get("biografie"), conturi=conturi_html(c.get("conturi"), "ct-t"))
     write("persoane/%s/index.html" % pid, page(c["nume"], body, c["rezumat"]))
 
 
@@ -511,11 +517,62 @@ def bio_fisa(doc, bio):
     return re.sub(r"(<nav>\s*<a [^>]*>.*?</a>)", lambda m: m.group(1) + '<a href="#bio">Biografie cronologică și acuzații</a>', doc, count=1, flags=re.S)
 
 
+CONT_NOTA = ("Conturile publice ale persoanei înseși (nu ale susținătorilor, ale partidului sau ale presei). "
+             "„Confirmat”: adresa este dată de site-ul oficial al persoanei sau de o sursă de încredere. "
+             "„Probabil”: canal public cu numele persoanei, fără confirmare independentă; atribuirea trebuie tratată cu prudență. "
+             "Canalele Telegram din listă sunt citite de monitorizare, iar postările lor apar la Presă.")
+
+
+# Același aspect în fișă și pe profil; pe telefon fiecare cont devine un card (fără tabel lat).
+CONT_CSS = ("%(r)s .cv{display:inline-block;white-space:nowrap;font:700 12px/1.4 system-ui,sans-serif;padding:2px 9px;border-radius:999px}"
+            "%(r)s th{white-space:nowrap}%(r)s td:first-child{white-space:nowrap}%(r)s td a{word-break:break-word}"
+            "%(r)s .small{font-size:12.5px}%(r)s .muted{color:#64748b}"
+            "@media(max-width:700px){%(r)s thead{display:none}%(r)s table,%(r)s tbody,%(r)s tr,%(r)s td{display:block;width:auto}"
+            "%(r)s tr{padding:10px 0;border-top:1px solid #e2e8f0}%(r)s td{border:0!important;padding:2px 0!important;white-space:normal!important}"
+            "%(r)s td:nth-child(3),%(r)s td:nth-child(4){display:inline-block;margin-right:8px}}")
+
+
+def conturi_html(rec, cls="conturi"):
+    """Tabelul conturilor proprii, același în fișă și pe profil."""
+    if not rec:
+        return ""
+    rows = "".join(
+        '<tr><td><b>%s</b>%s</td><td><a href="%s" rel="noopener noreferrer" target="_blank">%s</a><div class="small muted">%s</div></td>'
+        '<td><span class="cv" style="%s">%s</span></td><td>%s%s</td><td class="small">%s</td></tr>'
+        % (E(x["platforma"]), ' <span class="muted small">(%s)</span>' % E({"emisiune": "emisiunea sa", "site": "site"}.get(x.get("rol"), ""))
+           if x.get("rol") in ("emisiune", "site") else "",
+           E(x["url"]), E(x.get("nume") or x["url"]), E(x.get("dovada", "")),
+           "background:#dcfce7;color:#166534" if x.get("verificare") == "confirmat" else "background:#fef3c7;color:#92400e",
+           E(x.get("verificare", "")),
+           E(x.get("stare", "")), (" · %s abonați" % format(x["abonati"], ",").replace(",", ".")) if x.get("abonati") else "",
+           " · ".join('<a href="%s" rel="noopener noreferrer" target="_blank">%s</a>' % (E(y["url"]), E(y["titlu"])) for y in x.get("surse", [])))
+        for x in rec.get("conturi", []))
+    tab = ('<div class="table-wrap"><table class="%s"><thead><tr><th>Platformă</th><th>Cont</th><th>Verificare</th><th>Stare</th><th>Sursa</th></tr></thead>'
+           '<tbody>%s</tbody></table></div>' % (cls, rows)) if rows else ""
+    nota = '<p>%s</p>' % E(rec["nota"]) if rec.get("nota") else ""
+    return tab + nota
+
+
+def conturi_fisa(doc, rec):
+    """Pune secțiunea „Conturi Telegram și rețele sociale proprii” în fișă, după biografie (sau după prima secțiune)."""
+    if not rec or 'id="conturi"' in doc:
+        return doc
+    sec = ('<section class="panel" id="conturi"><h2>Conturi Telegram și rețele sociale proprii</h2><p>%s</p>%s'
+           '<style>%s</style></section>' % (E(CONT_NOTA), conturi_html(rec), CONT_CSS % {"r": "#conturi"}))
+    i = doc.find('</section>', doc.find('id="bio"')) if 'id="bio"' in doc else doc.find("</section>")
+    if i < 0:
+        return doc
+    doc = doc[:i + 10] + sec + doc[i + 10:]
+    return re.sub(r"(<nav>\s*<a [^>]*>.*?</a>(?:<a href=\"#bio\">[^<]*</a>)?)",
+                  lambda m: m.group(1) + '<a href="#conturi">Conturi Telegram și rețele sociale</a>', doc, count=1, flags=re.S)
+
+
 def build_fisa(c):
     src = os.path.join(CONT, "fise", c["id"] + ".html")
     with open(src, encoding="utf-8") as fh:
         doc = fh.read()
     doc = bio_fisa(doc, c.get("biografie"))
+    doc = conturi_fisa(doc, c.get("conturi"))
     if not PORTRETE:
         doc = re.sub(r'<img data-portret[^>]*>',
                      '<div style="width:140px;height:140px;border-radius:12px;background:#dfe8f3;display:flex;'

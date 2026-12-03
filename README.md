@@ -65,6 +65,14 @@ Cât timp `admin_chat_id` e gol, sumarul pleacă direct în canal (ca înainte),
 
 **Nume de familie.** Pentru numele rare, în `persons.json` → `surnames` (de ex. „Plahotniuc”, „Шор”), știrile sunt recunoscute și după numele de familie singur, și în forme declinate („Irinei Vlah”, „Плахотнюка”). Nu adăugați aici nume comune (Petrov, Lungu, Vlah, Furtună): ar aduce știri despre alți oameni.
 
+## Canale Telegram publice (din 03.12.2026)
+
+- Sursa „Telegram · canale publice” din `config.json` citește, fără abonare, previzualizarea publică `t.me/s/<canal>` (ultimele ~20 de postări).
+- **Canalele proprii** ale persoanelor vin din `site/continut/conturi.json` (cele marcate „confirmat” sau „probabil”). Pentru a opri citirea unui canal, adăugați la contul respectiv `"monitorizat": false`.
+  Postările lor intră în dosarul persoanei (fila Presă de pe profil). În canalul de alerte apar doar cele despre sancțiuni, dosare și procese (lista `keywords`) sau care numesc altă persoană urmărită.
+- **Canalele de știri** (NewsMaker, ZdG, TV8, Nokta, Point.md, RISE) sunt în lista `channels`; din ele se rețin doar postările care numesc o persoană urmărită. Un canal nou se adaugă cu `{"ch": "numele_canalului", "title": "Nume afișat"}`.
+- Deduplicarea este aceeași ca pentru presă: un eveniment apare o singură dată, fie că e găsit pe web sau pe Telegram, în română sau în rusă. Postările intră în actualizările de la orele obișnuite.
+
 ## Formatul mesajelor
 
 Un singur mesaj-sinteză per rulare (`"mode": "digest"`), sau câte un mesaj per noutate (`"mode": "individual"`). Ordinea: liste de sancțiuni, acte, apoi știri. Fiecare mesaj are subsolul: „Mențiunea într-o sursă nu înseamnă confirmare. Persoanele fără condamnare definitivă sunt prezumate nevinovate.”
