@@ -593,15 +593,19 @@ def run_rss(src, matcher, state):
     if tg:
         known = {c["ch"].lower() for c in src.get("channels", [])} | {c["ch"].lower() for c in tg_own_channels(matcher.persons)}
     found_n = 0
+    fixed_ok = False  # cel puțin un canal urmărit (nu descoperit) a răspuns la rularea asta
     for pn, url in feed_urls(src, matcher.persons, state if tg else None):
         pool_e = state.get("tg_pool", {}).get(pn["ch"].lower()) if tg and pn.get("found") else None
         try:
             items = parse_tg(fetch(url, timeout=30, retries=1 if pool_e else 3), pn["ch"], pn.get("title", "")) if tg else parse_feed(fetch(url))
             if not pool_e:
                 streak.pop(url, None)
+                fixed_ok = True
         except Exception as e:  # noqa: BLE001
             if pool_e is not None:  # un canal descoperit care nu răspunde nu e eroare a sursei
-                pool_e["fail"] += 1
+                # dacă nici canalele urmărite n-au răspuns, a căzut t.me (nu canalul): nu-l penalizăm,
+                # altfel o pană de câteva ore a Telegramului ar scoate definitiv toate canalele descoperite
+                pool_e["fail"] += 1 if fixed_ok else 0
                 pool_e["last"] = now.isoformat()
                 continue
             errors.append(str(e)[:120])
@@ -652,19 +656,19 @@ def run_rss(src, matcher, state):
                 # canal descoperit automat, neaprobat: nu ajunge în canalul public, doar în dosar și în canalul de ciorne
                 quiet = "descoperit"
             translate_item(state, it)
+            if tg and pn.get("owner"):
+                it["tg_owner"] = pn["owner"]
             dup = find_duplicate(state, it, pub, hits=hits)
             if dup is not None:  # același eveniment deja reținut (altă publicație sau altă limbă): nu se repetă
                 outlet = it["outlet"] or source_outlet(it["title"])
                 if dup.get("translated") and not it.get("translated") and id(dup) in RUN_RECS and not dup.get("ro_alt"):
                     # știrea reținută acum e o traducere, iar aceasta e originalul românesc: se publică varianta RO
                     dup["ro_alt"] = {"title": it["title"], "link": it.get("link", ""), "outlet": outlet}
-                if outlet and outlet not in dup.setdefault("also", []) and outlet != dup.get("outlet"):
+                if outlet and quiet != "descoperit" and outlet not in dup.setdefault("also", []) and outlet != dup.get("outlet"):
                     dup["also"].append(outlet)
                     dup.setdefault("also_links", []).append({"outlet": outlet, "link": it.get("link", "")})
                 dups += 1
                 continue
-            if tg and pn.get("owner"):
-                it["tg_owner"] = pn["owner"]
             if pool_e is not None:
                 pool_e["hits"] += 1
             rec = remember_news(state, it, hits, pub)
@@ -1209,6 +1213,11 @@ def find_duplicate(state, it, pub, days=14, threshold=0.55, hits=(), event_hours
                 and (hours <= 0.5 or (hours <= 24 and similar(toks, set(r.get("tokens", []))) >= 0.3))):
             # același canal (ex. Canal5 și Канал5), aceeași persoană: versiunea în altă limbă, chiar la altă oră
             return r
+        if it.get("tg_owner"):
+            # postarea de pe canalul propriu al persoanei e declarația ei: nu o comparăm „pe eveniment” cu presa
+            # (03.12: „Regimul Sandu… guvernul… Găgăuziei” de pe canalul Guțul era luat drept „Dodon îi cere Maiei Sandu
+            # grațierea fostei guvernatoare a Găgăuziei” și se pierdea, inclusiv din dosar)
+            continue
         if hours is not None and hours <= event_hours and same_event(ev, event_tokens(r.get("title", "")), hits,
                                                                     r.get("persons", []), hours):
             return r

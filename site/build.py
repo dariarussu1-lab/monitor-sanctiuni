@@ -993,7 +993,8 @@ def build_excel():
     import excel
     os.makedirs(os.path.join(OUT, "registru"), exist_ok=True)
     return excel.build(os.path.join(OUT, EXCEL.lstrip("/")), TITLU, ADRESA, CATALOG, PERS, MENT, count30, CX,
-                       lambda pid: conexiuni.fisa_text(os.path.join(CONT, "fise", pid + ".html")), DISCLAIMER, conexe=CONEXE)
+                       lambda pid: conexiuni.fisa_text(os.path.join(CONT, "fise", pid + ".html")), DISCLAIMER, conexe=CONEXE,
+                       publicatie=lambda x: x.get("publicatie", "") + (" (presă de stat rusă)" if stat_rus(x.get("publicatie", ""), x.get("link", "")) else ""))
 
 
 def main():
