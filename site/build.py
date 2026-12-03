@@ -118,11 +118,35 @@ for f in glob.glob(os.path.join(DATA, "persons", "*.json")):
         PERS[p["id"]] = p
 
 
+try:  # aceleași reguli de relevanță ca în canalul Telegram (monitor.py)
+    sys.path.insert(0, ROOT)
+    import monitor as _mon
+except Exception:  # noqa: BLE001
+    _mon = None
+
+
+def de_ce(x):
+    """Categoriile „De ce contează” ale unei mențiuni (salvate de monitor sau recalculate din titlu)."""
+    if x.get("interes_national"):
+        return x["interes_national"]
+    return _mon.national_threats(x.get("titlu", "")) if _mon else []
+
+
+def relevanta(x):
+    """Postările Telegram apar pe site doar dacă sunt despre sancțiuni/dosare sau într-o categorie „De ce contează”
+    (ca în canalul Telegram); restul rămân în data/mentiuni, dar nu se afișează. Presa apare toată."""
+    if not (x.get("neverificat") or x.get("tip") == "telegram") or not _mon:
+        return True
+    return bool(de_ce(x)) or _mon.sanctions_related(x.get("titlu", ""))
+
+
 def mentions(pid):
     """Mențiunile unei persoane, fără repetări (același link sau același titlu în aceeași zi)."""
     seen, out = set(), []
     for x in sorted(load(os.path.join(DATA, "mentiuni", pid + ".json"), []) or [],
                     key=lambda x: x.get("data", ""), reverse=True):
+        if not relevanta(x):
+            continue
         k1 = x.get("link")
         k2 = (x.get("data", "")[:10], norm(x.get("titlu"))[:80])
         if k1 in seen or k2 in seen:
@@ -262,6 +286,7 @@ ul.news{list-style:none;padding:0;margin:0;background:var(--card);border:1px sol
 ul.news li{padding:12px 18px;border-top:1px solid var(--line2);transition:background .12s}ul.news li:first-child{border-top:0}
 ul.news li:hover{background:#f5f7ff}ul.news li>a{color:var(--ink);font-weight:600}
 ul.news .meta{font-size:12.5px;color:var(--muted);margin-top:2px}
+ul.news .meta .dece{color:#9a3412;font-style:italic}
 .prose{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px 24px;box-shadow:var(--shadow)}
 .prose p{margin:12px 0}.prose h3{margin:20px 0 6px;font-size:16px}
 ul.plain{padding:14px 18px 14px 38px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}ul.plain li{margin:5px 0;word-break:break-word}
@@ -369,6 +394,9 @@ def news_item(x, show_person=None):
                                            for y in alte[:6])
     if x.get("neverificat") or x.get("tip") == "telegram":  # postare Telegram: neverificată editorial
         extra = ' · <i title="Postare Telegram, neverificată editorial">neverificat</i>' + extra
+    motive = de_ce(x)
+    if motive:
+        extra += ' · <span class="dece" title="De ce contează">🛡 %s</span>' % E(", ".join(motive[:3]))
     t, cuv = ton.ton(x)
     dot = '<span class="tr-dot %s" title="Ton: %s%s"></span>' % (t, ton.ETICHETA[t], (" (" + ", ".join(dict.fromkeys(cuv))[:80] + ")") if cuv else "")
     return ('<li>%s<a href="%s" rel="noopener" target="_blank">%s</a><div class="meta">%s · %s%s%s</div></li>'
