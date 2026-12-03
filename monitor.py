@@ -500,6 +500,86 @@ def feed_urls(src, persons, state=None):
         yield None, src["url"]
 
 
+# ───────────────────────── traducere în română ─────────────────────────
+# Limba de postare: doar română. Titlurile în rusă/engleză sunt traduse automat: întâi gratuit (Google Translate,
+# fără cheie), iar dacă nu merge, cu Claude Haiku (secretul ANTHROPIC_API_KEY; câțiva cenți pe lună). Traducerile
+# se țin minte în stare, ca același titlu să nu fie tradus de două ori.
+RO_MARKERS = re.compile(r"[ăâîșțşţ]|\b(și|si|de|la|în|in|cu|pe|din|pentru|despre|că|nu|este|a fost)\b", re.I)
+TR_PER_RUN = 60
+_TR_COUNT = [0]
+
+
+def needs_ro(text):
+    t = clean_title(text or "")
+    if not re.search(r"[A-Za-zА-Яа-яЁё]", t):
+        return False
+    return is_cyrillic(t) or not RO_MARKERS.search(t)
+
+
+def _tr_google(text):
+    q = urllib.parse.urlencode({"client": "gtx", "sl": "auto", "tl": "ro", "dt": "t", "q": text})
+    data = json.loads(fetch("https://translate.googleapis.com/translate_a/single?" + q, timeout=20, retries=2))
+    return "".join(seg[0] for seg in data[0] if seg and seg[0]).strip(), (data[2] if len(data) > 2 else "")
+
+
+def _tr_claude(text):
+    key = os.environ.get("ANTHROPIC_API_KEY")
+    if not key:
+        return ""
+    body = json.dumps({"model": "claude-haiku-5-5", "max_tokens": 400, "messages": [{"role": "user", "content":
+                       "Tradu în limba română titlul de mai jos. Răspunde doar cu traducerea, fără ghilimele "
+                       "suplimentare și fără explicații. Numele proprii se scriu în grafia românească "
+                       "(ex. Шор → Șor, Фуртунэ → Furtună).\n\n" + text}]}).encode()
+    req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={
+        "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        out = json.load(r)
+    return "".join(b.get("text", "") for b in out.get("content", []) if b.get("type") == "text").strip()
+
+
+def to_ro(state, text):
+    """Traducerea în română a unui titlu (sau "" dacă nu e nevoie ori nu s-a putut)."""
+    if not needs_ro(text) or os.environ.get("MONITOR_NO_TRANSLATE"):
+        return ""
+    cache = state.setdefault("tr_cache", {})
+    k = hashlib.sha1(text.encode()).hexdigest()[:16]
+    if k in cache:
+        return cache[k]
+    if _TR_COUNT[0] >= TR_PER_RUN:
+        return ""
+    _TR_COUNT[0] += 1
+    ro = ""
+    try:
+        ro, lang = _tr_google(text)
+        if lang == "ro":
+            ro = ""
+    except Exception:  # noqa: BLE001
+        try:
+            ro = _tr_claude(text)
+        except Exception:  # noqa: BLE001
+            ro = ""
+    if ro and ro.strip().lower() != text.strip().lower():
+        ro = fix_names(ro)
+        cache[k] = ro
+        if len(cache) > 4000:
+            for old in list(cache)[:1000]:
+                del cache[old]
+        return ro
+    return ""
+
+
+def translate_item(state, it):
+    """Titlul știrii devine românesc; originalul rămâne în title_orig (și în dosar, la „titlu_original”)."""
+    orig = it["title"]
+    ro = to_ro(state, clean_title(orig))
+    if ro:
+        it["outlet"] = it.get("outlet") or source_outlet(orig)
+        it["title_orig"], it["title"], it["translated"] = orig, ro, True
+
+
+RUN_RECS = set()  # știrile reținute în rularea curentă (id-ul obiectului)
+
+
 def run_rss(src, matcher, state):
     key = "rss:" + src["key"]
     seen = state.setdefault(key, {"init": False, "ids": []})
@@ -568,9 +648,13 @@ def run_rss(src, matcher, state):
                 continue  # canal de știri: doar postările care numesc o persoană urmărită
             elif tg and not kw_hit:
                 quiet = True  # despre o persoană urmărită, dar fără legătură cu sancțiunile: doar în dosar
+            translate_item(state, it)
             dup = find_duplicate(state, it, pub, hits=hits)
             if dup is not None:  # același eveniment deja reținut (altă publicație sau altă limbă): nu se repetă
                 outlet = it["outlet"] or source_outlet(it["title"])
+                if dup.get("translated") and not it.get("translated") and id(dup) in RUN_RECS and not dup.get("ro_alt"):
+                    # știrea reținută acum e o traducere, iar aceasta e originalul românesc: se publică varianta RO
+                    dup["ro_alt"] = {"title": it["title"], "link": it.get("link", ""), "outlet": outlet}
                 if outlet and outlet not in dup.setdefault("also", []) and outlet != dup.get("outlet"):
                     dup["also"].append(outlet)
                     dup.setdefault("also_links", []).append({"outlet": outlet, "link": it.get("link", "")})
@@ -581,6 +665,7 @@ def run_rss(src, matcher, state):
             if pool_e is not None:
                 pool_e["hits"] += 1
             rec = remember_news(state, it, hits, pub)
+            RUN_RECS.add(id(rec))
             events.append({"type": "news", "persons": hits, "src": src["label"], "rec": rec, "quiet": quiet,
                            "item": {**it, "pub": pub.isoformat() if pub else ""}})
     first = not seen["init"]
@@ -810,8 +895,42 @@ def page_text(data, cfg):
     return [ln for ln in lines if len(ln) > 3 and not any(r.search(ln) for r in ignore)]
 
 
+EURLEX_MARKERS = {"modified by": "Modificat prin", "corrected by": "Rectificat prin", "modificat de": "Modificat prin",
+                  "rectificat de": "Rectificat prin", "completed by": "Completat prin", "completat de": "Completat prin"}
+CELEX_RE = re.compile(r"\b(3\d{4}[A-Z]\d{4}(?:\(\d+\)|R\(\d+\))?)")
+
+
+def eurlex_relations(lines):
+    """Din pagina EUR-Lex a unui act păstrează doar tabelul „Modificat prin / Rectificat prin” (actul nou, ce schimbă,
+    partea vizată, de la ce dată). Meniurile, limbile și textul actului nu mai contează la comparare."""
+    out, cur = [], None
+    for ln in lines:
+        key = ln.strip().rstrip(":").lower()
+        if key in EURLEX_MARKERS and not ln.strip().endswith(":"):
+            if cur:
+                out.append(cur)
+            cur = [EURLEX_MARKERS[key]]
+            continue
+        if cur is None:
+            continue
+        if ln.strip().endswith(":") or len(cur) >= 5:  # alt tabel („Affected by case:” etc.): intrarea s-a încheiat
+            out.append(cur)
+            cur = None
+            continue
+        cur.append(ln.strip())
+    if cur:
+        out.append(cur)
+    res = []
+    for e in out:
+        if len(e) >= 2 and CELEX_RE.match(e[1]):
+            res.append(f"{e[0]} {e[1]}" + (": " + ", ".join(e[2:]) if len(e) > 2 else ""))
+    return list(dict.fromkeys(res))
+
+
 def run_page(src, matcher, state):
     lines = page_text(fetch(src["url"]), src)
+    if src.get("extract") == "eurlex_relations":
+        lines = eurlex_relations(lines)
     if len(lines) < src.get("min_lines", 0):
         # pagina e aproape goală: probabil se încarcă prin JavaScript sau adresa s-a schimbat
         raise RuntimeError(f"doar {len(lines)} rânduri de text (minim {src['min_lines']}); "
@@ -819,19 +938,24 @@ def run_page(src, matcher, state):
     key = "page:" + src["key"]
     prev = state.get(key)
     h = digest(lines)
-    state[key] = {"hash": h, "lines": lines[-3000:]}
-    if prev is None:
+    state[key] = {"hash": h, "lines": lines[-3000:], **({"extract": src["extract"]} if src.get("extract") else {})}
+    if prev is None or not prev.get("lines") or prev.get("extract") != src.get("extract"):
+        # prima citire reușită (sau alt mod de citire): doar instantaneu, nimic publicat
         return [], f"{len(lines)} rânduri (instantaneu inițial)"
     if prev["hash"] == h:
         return [], "fără schimbări"
     old = set(prev.get("lines", []))
     added = [ln for ln in lines if ln not in old]
+    if len(added) > 60 and len(added) > len(lines) / 2:
+        # aproape toată pagina „nouă”: s-a schimbat aspectul site-ului (meniuri, limbă), nu conținutul
+        return [], f"aspectul paginii s-a schimbat ({len(added)} rânduri); instantaneu reînnoit, nimic publicat"
     if src.get("only_matching"):
         added = [ln for ln in added if matcher.in_text(ln)]
         if not added:
             return [], "schimbări fără persoane urmărite"
     hits = sorted({n for ln in added for n in matcher.in_text(ln)}, key=nkey)
-    body = "\n".join("• " + esc(ln[:300]) for ln in added[:12])
+    body = "\n".join("• " + CELEX_RE.sub(lambda m: f'<a href="https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:{m.group(1)}">{m.group(1)}</a>',
+                                         esc(ln[:300])) for ln in added[:12])
     more = f"\n… și încă {len(added) - 12} rânduri" if len(added) > 12 else ""
     txt = (f"🔎 <b>Pagină actualizată: {esc(src['label'])}</b>\n"
            + (f"Menționează: <b>{esc(', '.join(matcher.name_of(n) for n in hits))}</b>\n" if hits else "")
@@ -897,10 +1021,37 @@ STRONG_CONCEPTS = {"#carte", "#retinut", "#condamnat", "#extradare", "#perchezit
 PERSON_TOKENS = {}  # persoană (număr sau nume) → cuvintele din numele ei; completat în main()
 
 
+NAME_FIX = {"Gutsul": "Guțul", "Gutul": "Guțul", "Furtune": "Furtună", "Furtuna": "Furtună", "Leanca": "Leancă",
+            "Chisinau": "Chișinău", "Kishinev": "Chișinău", "Gagauzia": "Găgăuzia", "Tiraspol": "Tiraspol"}
+
+
+def set_name_fix(persons):
+    """Grafia românească a numelor după traducerea automată (Shor → Șor), din variantele latine ale persoanelor."""
+    import difflib
+    ro_tokens = {t for p in persons for t in p["name"].split()}
+    simple = lambda w: norm(w).replace("k", "c").replace("y", "i").replace("sh", "s").replace("kh", "h")  # noqa: E731
+    for p in persons:
+        ro = p["name"].split()
+        for v in p.get("variants", []):
+            parts = v.split()
+            if len(parts) == len(ro) and not is_cyrillic(v):
+                for a, b in zip(parts, ro):
+                    # doar grafii ale aceluiași nume (Shor/Șor), nu alt nume (Dmitri ≠ Dumitru, nume de domnișoară)
+                    if (a != b and len(a) > 3 and a not in ro_tokens
+                            and difflib.SequenceMatcher(None, simple(a), simple(b)).ratio() >= 0.75):
+                        NAME_FIX.setdefault(a, b)
+
+
+def fix_names(text):
+    return re.sub(r"\b(" + "|".join(map(re.escape, sorted(NAME_FIX, key=len, reverse=True))) + r")\b",
+                  lambda m: NAME_FIX[m.group(1)], text) if NAME_FIX else text
+
+
 def set_name_tokens(persons):
     """Numele persoanei comune nu contează la compararea evenimentelor (persoana se compară separat);
     numele altor persoane din titlu contează (ex. „Lozovan” în ambele titluri)."""
     PERSON_TOKENS.clear()
+    set_name_fix(persons)
     for p in persons:
         toks = set()
         for v in p.get("variants", []) + p.get("surnames", []):
@@ -965,9 +1116,11 @@ def find_duplicate(state, it, pub, days=14, threshold=0.55, hits=(), event_hours
             hours = abs(when - dt.datetime.fromisoformat(r["ts"])).total_seconds() / 3600
         except (KeyError, ValueError, TypeError):
             hours = None
-        if (hours is not None and hours <= 0.5 and it.get("tg") and r.get("tg") and set(hits) & set(r.get("persons", []))
-                and chan_key(it.get("outlet")) == chan_key(r.get("outlet"))):
-            return r  # același canal (ex. Canal5 și Канал5), aceeași persoană, la aceeași oră: versiunea în altă limbă
+        if (hours is not None and it.get("tg") and r.get("tg") and set(hits) & set(r.get("persons", []))
+                and chan_key(it.get("outlet")) == chan_key(r.get("outlet"))
+                and (hours <= 0.5 or (hours <= 24 and similar(toks, set(r.get("tokens", []))) >= 0.3))):
+            # același canal (ex. Canal5 și Канал5), aceeași persoană: versiunea în altă limbă, chiar la altă oră
+            return r
         if hours is not None and hours <= event_hours and same_event(ev, event_tokens(r.get("title", "")), hits,
                                                                     r.get("persons", []), hours):
             return r
@@ -984,7 +1137,8 @@ def chan_key(outlet):
 def remember_news(state, it, hits, pub):
     rec = {"tokens": sorted(title_tokens(it["title"])), "link": it.get("link"), "title": clean_title(it["title"]),
            "outlet": it.get("outlet") or source_outlet(it["title"]), "persons": hits,
-           "ts": (pub or dt.datetime.now(dt.timezone.utc)).isoformat(), **({"tg": True} if it.get("tg") else {})}
+           "ts": (pub or dt.datetime.now(dt.timezone.utc)).isoformat(), **({"tg": True} if it.get("tg") else {}),
+           **({"translated": True} if it.get("translated") else {})}
     lst = state.setdefault("recent_news", [])
     lst.append(rec)
     state["recent_news"] = lst[-3000:]
@@ -1115,12 +1269,42 @@ def record_mentions(events, matcher):
                         "sursa_primara": it.get("primary", []), "alte_publicatii": [],
                         "persoane": [matcher.name_of(x) for x in e["persons"]], "title": it["title"],
                         **({"neverificat": True} if it.get("tg") else {}),
-                        **({"interes_national": it["sna"]} if it.get("sna") else {})})
+                        **({"interes_national": it["sna"]} if it.get("sna") else {}),
+                        **({"titlu_original": clean_title(it["title_orig"])} if it.get("title_orig") else {})})
             lst.sort(key=lambda x: x["data"], reverse=True)
             save_json(path, lst)
             touched.add((pid, n))
     for pid, n in touched:
         write_mentions_md(pid, matcher.name_of(n), load_json(os.path.join(DATA, "mentiuni", pid + ".json"), []))
+
+
+def translate_mentions(state, matcher, limit=25):
+    """Dosarele (și site-ul) doar în română: titlurile vechi în rusă/engleză sunt traduse treptat, câte `limit` pe rulare;
+    originalul rămâne în „titlu_original”. Întoarce câte au fost traduse."""
+    folder = os.path.join(DATA, "mentiuni")
+    if not os.path.isdir(folder) or os.environ.get("MONITOR_NO_TRANSLATE"):
+        return 0
+    done = 0
+    for f in sorted(os.listdir(folder)):
+        if not f.endswith(".json") or done >= limit:
+            continue
+        path = os.path.join(folder, f)
+        lst, changed = load_json(path, []), False
+        for x in lst:
+            if done >= limit:
+                break
+            if x.get("titlu_original") or not needs_ro(x.get("titlu", "")):
+                continue
+            ro = to_ro(state, x["titlu"])
+            done += 1
+            if ro:
+                x["titlu_original"], x["titlu"], changed = x["titlu"], ro, True
+        if changed:
+            save_json(path, lst)
+            pid = f[:-5]
+            name = next((p["name"] for p in matcher.persons if person_id(matcher, p["n"]) == pid), pid)
+            write_mentions_md(pid, name, lst)
+    return done
 
 
 def repair_links(limit=40):
@@ -2101,12 +2285,29 @@ def main():
             report.append(f"⚠ {src['label']}: {e}"[:300])
     print("\n".join(report))
 
+    for e in all_events:  # unde există originalul românesc al aceleiași știri, se publică acela în locul traducerii
+        alt = (e.get("rec") or {}).pop("ro_alt", None)
+        if alt and e["type"] == "news":
+            it = e["item"]
+            moved = {"outlet": it.get("outlet") or source_outlet(it.get("title_orig", "")), "link": it.get("link", "")}
+            for k in ("title_orig", "translated", "article", "primary"):
+                it.pop(k, None)
+            it.update(alt)
+            rec = e["rec"]
+            rec.update({"title": alt["title"], "link": alt["link"], "outlet": alt["outlet"],
+                        "tokens": sorted(title_tokens(alt["title"]))})
+            rec.pop("translated", None)
+            rec["also"] = [o for o in rec.get("also", []) if o != alt["outlet"]] + [moved["outlet"]]
+            rec["also_links"] = [x for x in rec.get("also_links", []) if x.get("link") != alt["link"]] + [moved]
     news = [e for e in all_events if e["type"] == "news" and not e.get("quiet")]
     enrich_primary(news, limit=cfg.get("primary_lookups_per_run", 25))
     for e in news:
         e["text"] = fmt_news(e, matcher)
     try:
         record_mentions(all_events, matcher)
+        tr = translate_mentions(state, matcher, cfg.get("translations_per_run", 25))
+        if tr:
+            print(f"Dosare: {tr} titluri vechi traduse în română")
         removed = clean_mentions(matcher)
         if removed:
             print(f"Dosare curățate: {removed} rânduri scoase (dubluri sau potriviri greșite)")
