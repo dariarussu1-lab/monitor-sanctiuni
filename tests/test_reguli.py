@@ -400,5 +400,18 @@ import verifica_linkuri as vl  # noqa: E402
 check("facebook = rețea socială", vl.social("https://www.facebook.com/vlahmd"), True)
 check("petrov.md nu e rețea socială", vl.social("https://petrov.md"), False)
 
+# 27. memento de revizuire pentru persoanele conexe (protecția datelor)
+import tempfile  # noqa: E402
+_f = os.path.join(tempfile.mkdtemp(), "conexe.json")
+json.dump([{"id": "A09-x", "nume": "X Y", "revizuire": "2027-06-03"}], open(_f, "w", encoding="utf-8"))
+_st = {}
+_d = lambda s: m.dt.datetime.fromisoformat(s + "T09:00:00+00:00")  # noqa: E731
+check("înainte de termen: fără memento", len(m.review_alerts(_st, _d("2027-06-02"), _f)), 0)
+check("la termen: memento", len(m.review_alerts(_st, _d("2027-06-03"), _f)), 1)
+check("a doua zi: nu se repetă", len(m.review_alerts(_st, _d("2027-06-04"), _f)), 0)
+check("după o săptămână: din nou", len(m.review_alerts(_st, _d("2027-06-10"), _f)), 1)
+check("conexe.json real are revizuire la A01/A02",
+      all(c.get("revizuire") and c.get("motiv_monitorizare") for c in json.load(open(os.path.join(os.path.dirname(m.__file__), "site", "continut", "conexe.json"), encoding="utf-8"))), True)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

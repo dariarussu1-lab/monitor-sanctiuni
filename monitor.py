@@ -2291,6 +2291,33 @@ def health_alerts(state, cfg, now=None):
             out.append(f"🔑 <b>Cheia GitHub pentru cron-job.org {when}</b> ({esc(exp)}).\nFără ea monitorizarea nu mai pornește "
                        "singură. Faceți o cheie nouă (GHID_CRON.md, partea A), puneți-o în cron-job.org și scrieți noua dată "
                        "de expirare la „cron_key_expires” în config.json.")
+    out += review_alerts(state, now)
+    return out
+
+
+def review_alerts(state, now=None, path=None):
+    """Persoanele conexe (nesancționate) au o dată de revizuire (protecția datelor): de la acea dată, o dată pe
+    săptămână, un memento în chatul de administrare să se decidă dacă rămân monitorizate."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    path = path or os.path.join(HERE, "site", "continut", "conexe.json")
+    try:
+        conexe = load_json(path, []) or []
+    except ValueError:
+        return []
+    today, out = local(now).date(), []
+    warned = state.setdefault("review_warned", {})
+    for c in conexe:
+        rev = c.get("revizuire")
+        try:
+            due = rev and dt.date.fromisoformat(rev) <= today
+        except ValueError:
+            continue
+        last = warned.get(c.get("id"))
+        if due and (not last or (today - dt.date.fromisoformat(last)).days >= 7):
+            warned[c["id"]] = today.isoformat()
+            out.append(f"🗓 <b>Revizuire persoană conexă: {esc(c.get('nume', c.get('id')))}</b> (termen {esc(rev)}).\n"
+                       "Mai e justificată monitorizarea? Dacă legătura a dispărut sau persoana a fost achitată definitiv, "
+                       "spuneți-i lui Claude să o scoată; altfel, să mute data „revizuire” din site/continut/conexe.json cu 6 luni.")
     return out
 
 

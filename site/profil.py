@@ -104,6 +104,12 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
     if regimuri:
         facts.append(("shield", "Regimuri de sancțiuni", ", ".join(regimuri)))
     cards = "".join('<div class="fc">%s<div><span>%s</span><b>%s</b></div></div>' % (ic(a), E(l), E(v)) for a, l, v in facts)
+    if conex and c.get("motiv_monitorizare"):  # protecția datelor: de ce e prelucrată o persoană nesancționată
+        rev = c.get("revizuire", "")
+        rev = ".".join(reversed(rev.split("-"))) if rev else ""
+        cards += ('<div class="fc wide">%s<div><span>De ce e monitorizat</span><b>%s</b>%s</div></div>'
+                  % (ic("id"), E(c["motiv_monitorizare"]),
+                     ('<span>Următoarea revizuire: %s (se scoate dacă legătura dispare sau e achitat definitiv)</span>' % E(rev)) if rev else ""))
     if p.get("variants"):
         cards += '<div class="fc wide">%s<div><span>Variante ale numelui</span><b>%s</b></div></div>' % (
             ic("users"), " ".join('<em class="var">%s</em>' % E(v) for v in p["variants"]))
