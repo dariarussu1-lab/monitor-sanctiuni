@@ -107,6 +107,12 @@ MD_CONTEXT = [norm(w) for w in (
     "infotag", "noi", "realitatea", "ipn", "kp", "sputnik", "bani", "mold street", "tvr moldova", "pro tv")]
 
 
+def nkey(n):
+    """Ordinea persoanelor: întâi cele din registru (numere 1, 2…), apoi cele aprobate ulterior („A01”, „A02”…).
+    Numerele și textele nu pot fi comparate direct în Python, de aici cheia comună."""
+    return (1, str(n)) if isinstance(n, str) else (0, "%06d" % n)
+
+
 class Matcher:
     """Potrivește o persoană dacă toate cuvintele unei variante apar ca un grup de cuvinte
     consecutive (în orice ordine, și în forme declinate: „Irinei Vlah”, „Плахотнюка”) în text.
@@ -131,7 +137,7 @@ class Matcher:
     def in_name(self, name):
         """Pentru câmpul de nume al unei liste de sancțiuni."""
         toks = set(norm(name).split())
-        return sorted({p["n"] for p, v in self.variants if set(v) <= toks})
+        return sorted({p["n"] for p, v in self.variants if set(v) <= toks}, key=nkey)
 
     @staticmethod
     def _window_match(window, forms):
@@ -159,7 +165,7 @@ class Matcher:
                     if not ctx or any(" " + c in nt for c in ctx):
                         hits.add(p["n"])
                     break
-        return sorted(hits)
+        return sorted(hits, key=nkey)
 
     def name_of(self, n):
         return next((p["name"] for p in self.persons if p["n"] == n), str(n))
@@ -297,7 +303,7 @@ def run_sanctions_list(src, matcher, state):
     prog_filter = [p.lower() for p in src.get("programme_filter", [])]
     keep = {}
     for r in records:
-        hits = sorted({n for nm in r["names"] for n in matcher.in_name(nm)})
+        hits = sorted({n for nm in r["names"] for n in matcher.in_name(nm)}, key=nkey)
         prog_hit = any(pf in (r["programme"] or "").lower() for pf in prog_filter)
         if hits or prog_hit:
             r["persons"] = hits
@@ -549,7 +555,7 @@ def run_rss(src, matcher, state):
                 # canalul propriu al unei persoane urmărite: postarea intră în dosarul ei (Presă pe profil);
                 # în canalul de alerte apare doar dacă e despre sancțiuni/dosare sau numește altă persoană urmărită
                 others = [h for h in hits if h != pn["owner"]]
-                hits = sorted(set(hits) | {pn["owner"]})
+                hits = sorted(set(hits) | {pn["owner"]}, key=nkey)
                 quiet = not others and not kw_hit
             elif not hits and not kw_hit and not src.get("publish_all"):
                 continue
@@ -684,7 +690,7 @@ def run_page(src, matcher, state):
         added = [ln for ln in added if matcher.in_text(ln)]
         if not added:
             return [], "schimbări fără persoane urmărite"
-    hits = sorted({n for ln in added for n in matcher.in_text(ln)})
+    hits = sorted({n for ln in added for n in matcher.in_text(ln)}, key=nkey)
     body = "\n".join("• " + esc(ln[:300]) for ln in added[:12])
     more = f"\n… și încă {len(added) - 12} rânduri" if len(added) > 12 else ""
     txt = (f"🔎 <b>Pagină actualizată: {esc(src['label'])}</b>\n"
@@ -1832,6 +1838,9 @@ def load_json(path, default):
         return default
 
 
+LOST_20261203 = {'https://news.google.com/rss/articles/CBMiowFBVV95cUxQODQ4NUtXb21oSlBfZ08xSVdzdVl2c3JnTk5HeTdBaWNrUzFYYXdxV2lQT1ZScHkyeHJkLTZVNHlTa0d3MF9IVm50ajdmay10WUJBaGxoZmNDZ3I4RWw1bWxuOGNhVXZBMUhYaXB4Y1lQYkJidk8xWkNGNGZpb2t5cVNpcURwY1I5S21tRHEzNGpPMm5yM1hNLWYzdlhGSjg4QUNB?oc=5'}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--config", default=os.path.join(HERE, "config.json"))
@@ -1877,11 +1886,17 @@ def main():
         print(f"Sumar {a.monthly}: {'trimis' if ok else 'eroare la trimitere'}")
         sys.exit(0 if ok else 1)
 
+    # reparație unică (03.12.2026): știrea reținută de rularea de la 12:15 în care „Știri (RO)” a căzut
+    # (persoana A01 cu număr-text) nu a fost publicată; o scoatem din memorie ca să fie reluată
+    if "repar-20261203" not in state.setdefault("reparatii", []):
+        state["recent_news"] = [r for r in state.get("recent_news", []) if r.get("link") not in LOST_20261203]
+        state["reparatii"].append("repar-20261203")
     only = set(a.only.split(",")) if a.only else None
     all_events, report = [], []
     for src in cfg.get("sources", []):
         if not src.get("enabled", True) or (only and src["key"] not in only):
             continue
+        before = list(state.get("recent_news", []))
         try:
             ev, note = RUNNERS[src["type"]](src, matcher, state)
             all_events += ev
@@ -1889,6 +1904,9 @@ def main():
             if src["type"] in ("rss", "telegram"):
                 report.append(feed_health(src, state))
         except Exception as e:  # noqa: BLE001
+            # sursa a căzut la mijloc: uităm și știrile reținute până la eroare, altfel ar fi socotite
+            # „deja publicate” și s-ar pierde; articolele ei sunt reluate la rularea următoare
+            state["recent_news"] = before
             report.append(f"⚠ {src['label']}: {e}"[:300])
     print("\n".join(report))
 
