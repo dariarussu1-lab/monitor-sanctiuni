@@ -194,7 +194,7 @@ def ro(d):
     return "%s.%s.%s" % (d[8:10], d[5:7], d[:4]) if re.match(r"\d{4}-\d\d-\d\d$", d) else d
 
 
-def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, disclaimer):
+def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, disclaimer, conexe=()):
     """Construiește fișierul Excel al registrului. fisa_lines(pid) -> liniile de text ale fișei."""
     used = {"integrator", "știri_toate", "conexiuni_toate"}
     noduri = {n["id"]: n for n in cx.get("noduri", [])}
@@ -202,9 +202,12 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
     leg = cx.get("legaturi", [])
     evs = cx.get("evenimente", [])
     pcs = sorted(catalog, key=lambda c: int(c["n"]))
+    # persoanele conexe (nesancționate) vin după cele sancționate, cu ID-urile lor (A01, A02…)
+    toate = [("%02d" % i, c, False) for i, c in enumerate(pcs, 1)] + [(str(c["n"]), c, True) for c in conexe]
+    pcs = [c for _, c, _ in toate]
     names = {}
-    for i, c in enumerate(pcs, 1):
-        names[c["id"]] = sheet_name("%02d %s" % (i, c["nume"]), used)
+    for nr, c, _ in toate:
+        names[c["id"]] = sheet_name("%s %s" % (nr, c["nume"]), used)
 
     def other(l, pid):
         return l["t"] if l["s"] == pid else l["s"]
@@ -212,26 +215,27 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
     integ = Sheet("Integrator",
                   ["ID", "Nume", "Foaie", "Categorie", "Rezumat", "Data_nașterii", "Cetățenie", "Variante_nume",
                    "Ediția_registrului", "Nr_articole_total", "Nr_articole_30_zile", "Ultima_mențiune", "Nr_conexiuni",
-                   "Conexiuni_principale", "Nr_evenimente_datate", "Nr_surse_oficiale", "Pagina_site", "Fișa_completă"],
-                  [6, 24, 22, 22, 60, 13, 26, 36, 12, 10, 10, 13, 10, 50, 11, 10, 16, 16], wrap=(4, 7, 13))
+                   "Conexiuni_principale", "Nr_evenimente_datate", "Nr_surse_oficiale", "Pagina_site", "Fișa_completă", "Statut"],
+                  [6, 24, 22, 22, 60, 13, 26, 36, 12, 10, 10, 13, 10, 50, 11, 10, 16, 16, 26], wrap=(4, 7, 13))
     sheets = [integ]
-    for i, c in enumerate(pcs, 1):
+    for nr, c, conex in toate:
         pid, p, ms = c["id"], pers.get(c["id"], {}), ment.get(c["id"], [])
         mine = [l for l in leg if pid in (l["s"], l["t"])]
         mine.sort(key=lambda l: (-int(bool(l.get("d"))), -l.get("n", 0)))
         top = ", ".join("%s (%s)" % (noduri.get(other(l, pid), {}).get("nume", other(l, pid)), l.get("r") or "legătură")
                         for l in mine[:6])
         ev = [e for e in evs if e.get("p") == pid]
-        integ.add("%02d" % i, c["nume"], (names[pid], "#" + names[pid]), c.get("categorie", ""), c.get("rezumat", ""),
+        statut = "Persoană conexă (nesancționată)" if conex else "Sancționat"
+        integ.add(nr, c["nume"], (names[pid], "#" + names[pid]), c.get("categorie", ""), c.get("rezumat", ""),
                   p.get("birth_date", ""), p.get("citizenship", ""), ", ".join(p.get("variants", [])),
                   p.get("registry_edition", ""), len(ms), count30(pid),
                   ro(ms[0].get("data")) if ms else "", len(mine), top, len(ev), len(p.get("sources", [])),
-                  ("deschide", "%s/persoane/%s/" % (site_url, pid)), ("deschide", "%s/fise/%s.html" % (site_url, pid)))
+                  ("deschide", "%s/persoane/%s/" % (site_url, pid)), ("deschide", "%s/fise/%s.html" % (site_url, pid)), statut)
 
         sh = Sheet(names[pid], ["Secțiune", "Element", "Data", "Conținut", "Detaliu", "Sursa", "Link"],
                    [22, 30, 12, 80, 34, 18, 16], wrap=(1, 3, 4))
         sh.add("Profil", "Înapoi la foaia integratoare", "", ("Integrator", "#Integrator"), "", "", "")
-        for k, v in [("ID", "%02d" % i), ("Nume", c["nume"]), ("Categorie", c.get("categorie", "")),
+        for k, v in [("ID", nr), ("Nume", c["nume"]), ("Statut", statut), ("Categorie", c.get("categorie", "")),
                      ("Rezumat", c.get("rezumat", "")), ("Data nașterii", p.get("birth_date", "")),
                      ("Cetățenie", p.get("citizenship", "")), ("Variante ale numelui", ", ".join(p.get("variants", []))),
                      ("Ediția registrului", p.get("registry_edition", "")),

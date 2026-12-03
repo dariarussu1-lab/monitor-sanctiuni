@@ -101,7 +101,6 @@ CATALOG = load(os.path.join(CONT, "meta.json"), [])
 CONEXE = load(os.path.join(CONT, "conexe.json"), []) or []
 PERS = {}
 CX = {}   # conexiunile (completate de build_conexiuni)
-CX_CONEXE = {}  # aceleași, plus persoanele conexe (doar pentru profilurile lor)
 ENT = {}  # site/entitati.json
 for f in glob.glob(os.path.join(DATA, "persons", "*.json")):
     p = load(f, {})
@@ -444,7 +443,7 @@ def ent_cautare(e):
 def build_person(i, c, conex=False):
     import profil
     pid, p = c["id"], PERS.get(c["id"], {})
-    cx = CX_CONEXE if conex else CX
+    cx = CX
     ms = MENT[pid]
     ru = next((v for v in p.get("variants", []) if re.search("[а-яА-Я]", v)), None)
     rows = ['<li><b>%s</b> (persoană): %s</li>' % (E(c["nume"]), registre(c["nume"], ru, persoana=True))]
@@ -621,6 +620,44 @@ def build_registru():
           '<ul class="plain">%s</ul><h2>Surse citate în fișe</h2><p class="muted">%d surse citate în fișe%s.</p><ul class="plain">%s</ul>' % (orows, len(surse), extra, rows)))
 
 
+def adauga_conexe(date, conexiuni, persons):
+    """Pune persoanele conexe în schemă ca tip separat („conex”), nu ca persoane sancționate.
+    Legăturile lor sunt cele scrise de mână în conexe.json; dacă fișele altor persoane le menționau deja ca
+    entitate (ex. „Iurie Leancă” în entitati.json), acele linii trec pe nodul persoanei conexe."""
+    date["tipuri"] = dict(date["tipuri"], conex={"nume": "Persoane conexe (nesancționate)", "culoare": "#0891b2"})
+    # evenimentele datate din fișele persoanelor conexe (aceeași metodă ca la cei sancționați)
+    extra = conexiuni.build(CATALOG + [dict(c, n=1000 + i) for i, c in enumerate(CONEXE)], persons, os.path.join(CONT, "fise"), PORTRETE)
+    ids_noduri = {n["id"] for n in date["noduri"]}
+    ent = load(os.path.join(SITE, "entitati.json"), {}) or {}
+    for c in CONEXE:
+        vechi = [e["id"] for e in ent.get("entitati", []) if norm(e["nume"]) == norm(c["nume"])]
+        date["noduri"] = [n for n in date["noduri"] if n["id"] not in vechi]
+        for l in date["legaturi"]:
+            l["s"], l["t"] = (c["id"] if l["s"] in vechi else l["s"]), (c["id"] if l["t"] in vechi else l["t"])
+        for e in date["evenimente"]:
+            e["m"] = [c["id"] if m in vechi else m for m in e["m"]]
+        p = PERS.get(c["id"], {})
+        date["noduri"].append({"id": c["id"], "nume": c["nume"], "tip": "conex", "nr": c["n"], "info": c["rezumat"],
+                               "img": ("/portrete/" + c["portret"]) if PORTRETE and c.get("portret") else "",
+                               "var": [v for v in p.get("variants", []) if v != c["nume"]][:6]})
+        ids_noduri.add(c["id"])
+        pereche = {tuple(sorted((l["s"], l["t"]))): l for l in date["legaturi"]}
+        for x in c.get("legaturi", []):
+            if x["t"] not in ids_noduri:  # entitate nefolosită până acum în schemă (ex. o țară)
+                nod = next((n for n in extra["noduri"] if n["id"] == x["t"]), None)
+                if not nod:
+                    continue
+                date["noduri"].append(nod)
+                ids_noduri.add(x["t"])
+            nou = {"s": c["id"], "t": x["t"], "n": 1, "d": x.get("d", 0), "r": x["r"], "f": "relatie", "ev": [x.get("ev", "")]}
+            vechea = pereche.get(tuple(sorted((c["id"], x["t"]))))
+            if vechea:  # menționată deja în fișa celuilalt: păstrăm dovezile, rolul verificat are prioritate
+                vechea.update({"r": x["r"], "d": max(vechea.get("d", 0), nou["d"]), "ev": nou["ev"] + (vechea.get("ev") or [])[:2]})
+            else:
+                date["legaturi"].append(nou)
+        date["evenimente"] += [e for e in extra["evenimente"] if e.get("p") == c["id"] and all(m in ids_noduri for m in e["m"])]
+
+
 def build_conexiuni():
     import sys
     sys.path.insert(0, SITE)
@@ -630,6 +667,8 @@ def build_conexiuni():
     for pid, p in PERS.items():  # variantele de nume din data/persons completează persons.json
         persons.setdefault(pid, {"id": pid, "name": p.get("name"), "variants": p.get("variants", [])})
     date = conexiuni.build(CATALOG, persons, os.path.join(CONT, "fise"), PORTRETE)
+    if CONEXE:
+        adauga_conexe(date, conexiuni, persons)
     CX.update(date)
     ENT.update(json.load(open(os.path.join(SITE, "entitati.json"), encoding="utf-8")))
     write("conexiuni/date.json", json.dumps(date, ensure_ascii=False, separators=(",", ":")))
@@ -650,18 +689,6 @@ def build_conexiuni():
 
 def build_conexe():
     """Meniul „Persoane conexe”: persoane NEsancționate, vizate indirect alături de cele sancționate."""
-    import conexiuni
-    persons = {p["id"]: p for p in load(os.path.join(ROOT, "persons.json"), []) or []}
-    for pid, p in PERS.items():
-        persons.setdefault(pid, {"id": pid, "name": p.get("name"), "variants": p.get("variants", [])})
-    # legăturile se calculează din fișe ca pentru cei sancționați, dar NU intră în schema „Conexiuni” a registrului
-    CX_CONEXE.update(conexiuni.build(CATALOG + [dict(c, n=1000 + i) for i, c in enumerate(CONEXE)], persons, os.path.join(CONT, "fise"), PORTRETE) if CONEXE else {})
-    # legăturile scrise de mână în conexe.json (verificate) înlocuiesc ghicirea automată din textul fișei
-    for c in CONEXE:
-        if c.get("legaturi") and CX_CONEXE:
-            CX_CONEXE["legaturi"] = [l for l in CX_CONEXE["legaturi"] if c["id"] not in (l["s"], l["t"])] + [
-                {"s": c["id"], "t": l["t"], "n": 1, "d": l.get("d", 0), "r": l["r"], "f": "relatie", "ev": [l.get("ev", "")]}
-                for l in c["legaturi"]]
     names = {c["id"]: c["nume"] for c in CATALOG}
     cards = []
     for i, c in enumerate(CONEXE, 1):
@@ -718,7 +745,7 @@ def build_excel():
     import excel
     os.makedirs(os.path.join(OUT, "registru"), exist_ok=True)
     return excel.build(os.path.join(OUT, EXCEL.lstrip("/")), TITLU, ADRESA, CATALOG, PERS, MENT, count30, CX,
-                       lambda pid: conexiuni.fisa_text(os.path.join(CONT, "fise", pid + ".html")), DISCLAIMER)
+                       lambda pid: conexiuni.fisa_text(os.path.join(CONT, "fise", pid + ".html")), DISCLAIMER, conexe=CONEXE)
 
 
 def main():
