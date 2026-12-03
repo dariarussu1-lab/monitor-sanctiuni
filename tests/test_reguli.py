@@ -312,5 +312,34 @@ for title, want in [("Фуртунэ предлагает объявить 2 д�
 check("Grozavu și blocul „Victorie” = asociere cu motivul sancțiunii",
       m.national_threats("ziua de naștere a lui Vadim Grozavu, președintele partidului „Victorie”"), ["asociere cu motivul sancțiunii"])
 
+# 22. EUR-Lex: doar tabelul „Modificat prin”, nu meniurile; traducere în română; Canal5/Канал5 la ore diferite
+pagina = ["Regulament - 2023/888 - EN - EUR-Lex", "Skip to main content", "Log in", "My EUR-Lex", "English",
+          "Modified by:", "Relation", "Comment", "Subdivision concerned", "From",
+          "Corrected by", "32023R0888R(01)", "(ES, MT)",
+          "Modified by", "32026R1358", "adăugare", "anexă I secțiune A punct 28", "15/06/2026",
+          "Affected by case:", "Inapplicability requested by 62023TN0489", "Hidden intermediate versions"]
+check("EUR-Lex: doar actele care modifică", m.eurlex_relations(pagina),
+      ["Rectificat prin 32023R0888R(01): (ES, MT)", "Modificat prin 32026R1358: adăugare, anexă I secțiune A punct 28, 15/06/2026"])
+check("titlu rusesc → de tradus", m.needs_ro("Кому униря, а кому – оккупация"), True)
+check("titlu englezesc → de tradus", m.needs_ro("Moldovan oligarch sanctioned by the UK"), True)
+check("titlu românesc → rămâne", m.needs_ro("Pentru unii – unirea, pentru alții – ocupație"), False)
+os.environ.pop("MONITOR_NO_TRANSLATE", None)
+m._tr_google = lambda text: ("Pentru unii unirea, pentru alții ocupația. La Chișinău s-a discutat de ce Moldova nu este România", "ru")
+st = {"recent_news": []}
+ru = {"title": "Кому униря, а кому – оккупация. В Кишинёве обсуждали, почему Молдова не Румыния", "link": "https://t.me/kanal5/9",
+      "outlet": "Telegram · Канал5", "tg": "kanal5"}
+m.translate_item(st, ru)
+check("postarea rusească e tradusă (originalul păstrat)", (ru["title"].startswith("Pentru unii"), ru["title_orig"].startswith("Кому")), (True, True))
+rec = m.remember_news(st, ru, [9], m.dt.datetime(2026, 12, 3, 17, 37, tzinfo=m.dt.timezone.utc))
+ro = {"title": "Pentru unii – unirea, pentru alții – ocupație. La Chișinău s-a vorbit de ce Moldova nu e România",
+      "link": "https://t.me/canal5/9", "outlet": "Telegram · Canal5", "tg": "canal5"}
+check("Канал5 19:37 (RU) și Canal5 20:47 (RO) = aceeași știre",
+      m.find_duplicate(st, ro, m.dt.datetime(2026, 12, 3, 18, 47, tzinfo=m.dt.timezone.utc), hits=[9]) is rec, True)
+check("o altă postare Canal5 despre Furtună în aceeași zi rămâne separată",
+      m.find_duplicate(st, {"title": "Furtună a depus flori la monumentul lui Ștefan cel Mare", "link": "https://t.me/canal5/10",
+                            "outlet": "Telegram · Canal5", "tg": "canal5"},
+                       m.dt.datetime(2026, 12, 3, 19, 0, tzinfo=m.dt.timezone.utc), hits=[9]) is None, True)
+os.environ["MONITOR_NO_TRANSLATE"] = "1"
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

@@ -71,6 +71,8 @@
       "label": "EUR-Lex · Regulamentul (UE) 2023/888 (modificări)",
       "type": "page",
       "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX:32023R0888",
+      "extract": "eurlex_relations",
+      "_nota_extract": "Se compară doar tabelul „Modificat prin / Rectificat prin” (actele noi care modifică actul), nu meniurile sau textul paginii.",
       "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"]
     },
     {
@@ -78,6 +80,8 @@
       "label": "EUR-Lex · Decizia (PESC) 2023/891 (modificări)",
       "type": "page",
       "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX:32023D0891",
+      "extract": "eurlex_relations",
+      "_nota_extract": "Se compară doar tabelul „Modificat prin / Rectificat prin” (actele noi care modifică actul), nu meniurile sau textul paginii.",
       "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"]
     },
     {
