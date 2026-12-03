@@ -548,19 +548,23 @@ def run_rss(src, matcher, state):
                 continue
             blob = it["title"] + " " + it["summary"]
             hits = matcher.in_text(blob)
-            kw_hit = any(norm(k) in norm(blob) for k in src.get("keywords", []))
+            kw_hit = (sanctions_related(blob, src.get("keywords")) if tg
+                      else any(norm(k) in norm(blob) for k in src.get("keywords", [])))
             observe_candidates(state, it, hits, matcher, pub)
             quiet = False
             if tg and pn.get("owner"):
                 # canalul propriu al unei persoane urmărite: postarea intră în dosarul ei (Presă pe profil);
                 # în canalul de alerte apare doar dacă e despre sancțiuni/dosare sau numește altă persoană urmărită
-                others = [h for h in hits if h != pn["owner"]]
+                # în canalul de alerte apare DOAR dacă e despre sancțiuni, dosare, procese sau restricții
+                # (chiar dacă numește și altă persoană urmărită); restul rămâne doar în dosar
                 hits = sorted(set(hits) | {pn["owner"]}, key=nkey)
-                quiet = not others and not kw_hit
+                quiet = not kw_hit
             elif not hits and not kw_hit and not src.get("publish_all"):
                 continue
             elif tg and not hits:
                 continue  # canal de știri: doar postările care numesc o persoană urmărită
+            elif tg and not kw_hit:
+                quiet = True  # despre o persoană urmărită, dar fără legătură cu sancțiunile: doar în dosar
             dup = find_duplicate(state, it, pub, hits=hits)
             if dup is not None:  # același eveniment deja reținut (altă publicație sau altă limbă): nu se repetă
                 outlet = it["outlet"] or source_outlet(it["title"])
@@ -589,6 +593,34 @@ def run_rss(src, matcher, state):
     if errors:
         note += f"; {len(errors)} fluxuri cu eroare"
     return events, note
+
+
+# Postare Telegram „despre sancțiuni”: cuvinte care încep cu una dintre aceste rădăcini (fără diacritice,
+# litere mici). Un spațiu la final = cuvântul exact (ex. „суд ” nu prinde „судьба”, „ес ” nu prinde „интерес”).
+SANCTION_STEMS = [
+    # sancțiuni, restricții
+    "sanctiun", "sanction", "sanctionat", "restricti", "masuri restrictive", "lista neagra", "embargo", "ofac",
+    "inghetarea activ", "inghetarea bunuri", "active inghetat", "bunuri inghetat", "blocare", "blocarea", "blocat ", "blocate", "confisc", "sechest", "interdictie de", "interzis intrarea",
+    "санкц", "санкцион", "ограничительн", "черн список", "черный список", "заморожен", "заблокир", "блокировк",
+    "конфиск", "арестован", "запрет на въезд",
+    # dosare, procese, justiție
+    "dosar", "proces penal", "procesul ", "procesului", "urmarir", "penal", "condamn", "sentint", "instant",
+    "judecat", "judecator", "tribunal", "curtea de apel", "curtea suprema", "curtea constitutional", "cedo",
+    "strasbourg", "procuror", "procuratur", "anticoruptie", "cna ", "inculpat", "invinuit", "acuzat de",
+    "acuzati de", "arest", "retinut", "retinere", "perchezit", "extrad", "interpol", "mandat de arest",
+    "уголовн", "дело ", "делу ", "деле ", "по делу", "суд ", "суда ", "суде ", "судом ", "суду ", "судебн", "судья",
+    "судьи", "приговор", "осужд", "осуди", "прокурор", "прокуратур", "антикорруп", "нац ", "обвиняем",
+    "обвинительн", "арест", "задерж", "обыск", "экстрад", "интерпол", "еспч", "страсбург", "розыск",
+    # decizii ale UE
+    "ue a ", "uniunea europeana a", "consiliul ue", "евросоюз ввел", "ес ввел",
+]
+
+
+def sanctions_related(text, extra=None):
+    """Postarea vorbește despre regimul de sancțiuni (sancțiuni, restricții, dosare, procese, judecată)?"""
+    t = " " + norm(text) + " "
+    stems = SANCTION_STEMS + [norm(k) + (" " if k.endswith(" ") else "") for k in (extra or [])]
+    return any(" " + st in t for st in stems if st.strip())
 
 
 def is_cyrillic(text):

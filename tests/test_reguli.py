@@ -277,5 +277,16 @@ m.remember_news(st, a, [6], t0)
 check("Canal5 în română = Канал5 în rusă, la aceeași oră → o singură știre", m.find_duplicate(st, b, t0, hits=[6]) is not None, True)
 check("alt canal, alt subiect → știre separată", m.find_duplicate(st, c, t0, hits=[6]) is None, True)
 
+# 19. postările de pe Telegram intră în canal doar dacă sunt despre regimul de sancțiuni
+for title, want in [("Astăzi, de Ziua Internațională a Persoanelor cu Dizabilități, vreau să reamintesc", False),
+                    ("Astăzi este ziua de naștere a lui Vadim Grozavu", False),
+                    ("В Молдове нашли идеального подрядчика для проектирования автомагистрали А8", False),
+                    ("Марина Таубер обвинила Санду и Гросу в попытках подорвать молдавскую государственность", False),
+                    ("Лянкэ заметили в аэропорту Пекина", False), ("Какая судьба у Молдовы", False),
+                    ("«Великая Молдова» заявила о регистрации жалобы против Республики Молдова в ЕСПЧ", True),
+                    ("Tauber: sancțiunile UE sunt politice", True), ("Суд продлил арест", True),
+                    ("Uniunea Europeană a prelungit măsurile restrictive", True)]:
+    check(f"despre sancțiuni? „{title[:45]}”", m.sanctions_related(title), want)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
