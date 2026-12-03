@@ -1,0 +1,40 @@
+[
+  {
+    "n": "A01",
+    "id": "A01-iurie-leanca",
+    "nume": "Iurie Leancă",
+    "categorie": "Persoană conexă",
+    "rezumat": "Fost prim-ministru, nesancționat. Condamnat în primă instanță (30.11.2026, sentință nedefinitivă) la 6 ani în dosarul concesionării Aeroportului Chișinău, pe care acuzarea îl leagă de Ilan Șor și Vladimir Plahotniuc.",
+    "legat_de": [
+      "01-ilan-sor",
+      "17-vladimir-plahotniuc"
+    ],
+    "portret": "",
+    "legaturi": [
+      {
+        "t": "01-ilan-sor",
+        "r": "beneficiar al concesionării, potrivit acuzării",
+        "d": 0,
+        "ev": "Procurorii susțin că aeroportul a fost concesionat în interesul grupului criminal organizat Șor și că Ilan Șor ar fi plătit zboruri private și studiile fiului lui Iurie Leancă (Newsweek România, 30.11.2026)."
+      },
+      {
+        "t": "17-vladimir-plahotniuc",
+        "r": "beneficiar al concesionării, potrivit presei",
+        "d": 0,
+        "ev": "Presa scrie că aeroportul a fost concesionat în interesul lui Ilan Șor și al lui Vladimir Plahotniuc (Ziarul Național, 30.11.2026)."
+      },
+      {
+        "t": "aeroport",
+        "r": "concesionare în 2013 (dosar penal)",
+        "d": 1,
+        "ev": "În 2013, Aeroportul Internațional Chișinău a fost concesionat pentru 49 de ani companiei „Avia Invest”; Iurie Leancă, atunci prim-ministru, a fost condamnat în primă instanță în acest dosar (sentință nedefinitivă)."
+      },
+      {
+        "t": "romania",
+        "r": "cetățenie",
+        "d": 1,
+        "ev": "Cetățenia Republicii Moldova și a României (Wikipedia)."
+      }
+    ]
+  }
+]

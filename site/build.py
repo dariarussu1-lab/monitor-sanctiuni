@@ -43,7 +43,12 @@ def write(rel, text):
         cur = "/" + rel.replace(os.sep, "/")
         cur = cur[:-10] if cur.endswith("/index.html") else cur
         hrefs = re.findall(r'<a href="([^"]+)" data-nav>', text)
-        best = "/" if cur.startswith("/persoane/") else max((h for h in hrefs if cur.startswith(h)), key=len, default="")
+        if cur.startswith("/persoane/A") or cur.startswith("/fise/A"):
+            best = "/conexe/"  # persoanele conexe au ID-uri A01, A02…
+        elif cur.startswith("/persoane/"):
+            best = "/"
+        else:
+            best = max((h for h in hrefs if cur.startswith(h)), key=len, default="")
         text = re.sub(r'<a href="([^"]+)" data-nav>', lambda m: '<a href="%s"%s>' % (m.group(1), ' class="on"' if m.group(1) == best else ""), text)
     path = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -91,8 +96,12 @@ TITLU_FILA = SET.get("titlu_fila", "")  # textul din fila browserului, același 
 EXCEL = "/registru/OSINT-MD_Registru.xlsx"  # regenerat la fiecare construire a site-ului
 
 CATALOG = load(os.path.join(CONT, "meta.json"), [])
+# Persoane conexe: NU sunt sancționate, dar sunt vizate indirect alături de persoanele sancționate
+# (ex. coinculpați, beneficiari sau decidenți în dosarele acestora). ID-uri A01, A02… ca în monitorizare.
+CONEXE = load(os.path.join(CONT, "conexe.json"), []) or []
 PERS = {}
 CX = {}   # conexiunile (completate de build_conexiuni)
+CX_CONEXE = {}  # aceleași, plus persoanele conexe (doar pentru profilurile lor)
 ENT = {}  # site/entitati.json
 for f in glob.glob(os.path.join(DATA, "persons", "*.json")):
     p = load(f, {})
@@ -114,7 +123,7 @@ def mentions(pid):
     return out
 
 
-MENT = {c["id"]: mentions(c["id"]) for c in CATALOG}
+MENT = {c["id"]: mentions(c["id"]) for c in CATALOG + CONEXE}
 
 
 def subiecte(ms):
@@ -275,7 +284,7 @@ small,.stage small{color:#475569!important}
 #topbar-osint a{color:#fff!important;text-decoration:none!important}#topbar-osint a:hover{text-decoration:underline!important}
 """
 
-NAV = [("/", "Persoane"), ("/conexiuni/", "Conexiuni"), ("/stiri.html", "Știri"), ("/rapoarte/", "Sumare lunare"),
+NAV = [("/", "Persoane"), ("/conexe/", "Persoane conexe"), ("/conexiuni/", "Conexiuni"), ("/stiri.html", "Știri"), ("/rapoarte/", "Sumare lunare"),
        ("/registru/raport.html", "Raport"), ("/registru/acte.html", "Acte normative"),
        ("/registru/evenimente.html", "Evenimente"), ("/registru/surse.html", "Surse"), (EXCEL, "⬇ Excel")]
 
@@ -284,7 +293,7 @@ DISCLAIMER = ("Persoanele fără condamnare definitivă sunt prezumate nevinovat
               "publicație nu confirmă conținutul acesteia.")
 
 
-GRUPURI = [("Registru", NAV[:4]), ("Documente", NAV[4:8])]
+GRUPURI = [("Registru", NAV[:5]), ("Documente", NAV[5:9])]
 _m = re.match(r"\[(.+?)\]\s*(.+)", TITLU)
 BRAND = (_m.group(1), _m.group(2)) if _m else (TITLU, "")
 
@@ -362,7 +371,7 @@ def build_index():
             '<div><h3>%02d. %s</h3><p>%s</p>%s%s</div></a>'
             % (c["id"], i, n30, c["id"], E(c["categorie"]), E(hay), avatar(c), i, E(c["nume"]), E(c["rezumat"]), chips,
                '<p>Ultima mențiune: %s</p>' % fmt_date(last) if last else ""))
-    total30 = len({x["link"] for pid in MENT for x in MENT[pid] if x.get("data", "") >= LIMITA30})
+    total30 = len({x["link"] for c in CATALOG for x in MENT[c["id"]] if x.get("data", "") >= LIMITA30})
     latest = all_news()[:8]
     auto = load(os.path.join(DATA, "persoane_auto.json"), {}) or {}
     rapoarte = reports()
@@ -432,23 +441,24 @@ def ent_cautare(e):
     return lat, e.get("cautare_ru")
 
 
-def build_person(i, c):
+def build_person(i, c, conex=False):
     import profil
     pid, p = c["id"], PERS.get(c["id"], {})
+    cx = CX_CONEXE if conex else CX
     ms = MENT[pid]
     ru = next((v for v in p.get("variants", []) if re.search("[а-яА-Я]", v)), None)
     rows = ['<li><b>%s</b> (persoană): %s</li>' % (E(c["nume"]), registre(c["nume"], ru, persoana=True))]
     ents = {e["id"]: e for e in ENT.get("entitati", [])}
     seen = set()
-    for l in CX.get("legaturi", []):
+    for l in cx.get("legaturi", []):
         if l["s"] == pid and ents.get(l["t"], {}).get("tip") == "juridica" and l["t"] not in seen:
             seen.add(l["t"])
             e = ents[l["t"]]
             rows.append('<li><b>%s</b>%s: %s</li>' % (E(e["nume"]), "" if l.get("d") else ' <span class="muted">(legătură indirectă)</span>', registre(*ent_cautare(e))))
     fp = os.path.join(CONT, "fise", pid + ".html")
     doc = open(fp, encoding="utf-8").read() if os.path.exists(fp) else ""
-    body = profil.build(i, len(CATALOG), c, p, ms, count30(pid), CX, doc, avatar(c, True), news_item, rows, DISCLAIMER, AZI,
-                        subiecte=subiecte(ms))
+    body = profil.build(i, len(CONEXE if conex else CATALOG), c, p, ms, count30(pid), cx, doc, avatar(c, True), news_item, rows,
+                        DISCLAIMER, AZI, subiecte=subiecte(ms), conex=conex)
     write("persoane/%s/index.html" % pid, page(c["nume"], body, c["rezumat"]))
 
 
@@ -485,7 +495,7 @@ def build_fisa(c):
 def all_news():
     """Toate știrile, o singură dată fiecare, cu persoanele menționate."""
     by = {}
-    names = {c["id"]: c["nume"] for c in CATALOG}
+    names = {c["id"]: c["nume"] for c in CATALOG + CONEXE}
     for pid, ms in MENT.items():
         for x in ms:
             k = x.get("link")
@@ -506,7 +516,7 @@ def build_news():
     news = all_news()
     limit = (AZI.date() - dt.timedelta(days=90)).isoformat()
     news = [t for t in news if t[0].get("data", "") >= limit]
-    opts = "".join('<option value="%s">%s</option>' % (c["id"], E(c["nume"])) for c in sorted(CATALOG, key=lambda c: c["nume"]))
+    opts = "".join('<option value="%s">%s</option>' % (c["id"], E(c["nume"])) for c in sorted(CATALOG + CONEXE, key=lambda c: c["nume"]))
     groups, cur = [], None
     for x, ps in news:
         d = x.get("data", "")[:10]
@@ -597,7 +607,7 @@ def build_registru():
             doc = doc.replace("<main", bar + "<main", 1)
         write("registru/%s.html" % name, tema(doc))
     surse = load(os.path.join(CONT, "surse.json"), []) or []
-    names = {c["id"]: c["nume"] for c in CATALOG}
+    names = {c["id"]: c["nume"] for c in CATALOG + CONEXE}
     rows = "".join('<li><a href="%s" rel="noopener" target="_blank">%s</a> <span class="muted small">%s</span></li>'
                    % (E(s["url"]), E(s["url"]), ", ".join('<a href="/fise/%s.html">%s</a>' % (d, E(names[d])) if d in names else E(str(d)) for d in s["fise"]))
                    for s in surse)
@@ -636,6 +646,42 @@ def build_conexiuni():
                                        "Generează schema conexiunilor dintre persoanele din registru"))
     write("conexiuni/graf.html", cp.GRAF_HTML.replace("%(titlu)s", E(TITLU)))
     return len(date["legaturi"])
+
+
+def build_conexe():
+    """Meniul „Persoane conexe”: persoane NEsancționate, vizate indirect alături de cele sancționate."""
+    import conexiuni
+    persons = {p["id"]: p for p in load(os.path.join(ROOT, "persons.json"), []) or []}
+    for pid, p in PERS.items():
+        persons.setdefault(pid, {"id": pid, "name": p.get("name"), "variants": p.get("variants", [])})
+    # legăturile se calculează din fișe ca pentru cei sancționați, dar NU intră în schema „Conexiuni” a registrului
+    CX_CONEXE.update(conexiuni.build(CATALOG + [dict(c, n=1000 + i) for i, c in enumerate(CONEXE)], persons, os.path.join(CONT, "fise"), PORTRETE) if CONEXE else {})
+    # legăturile scrise de mână în conexe.json (verificate) înlocuiesc ghicirea automată din textul fișei
+    for c in CONEXE:
+        if c.get("legaturi") and CX_CONEXE:
+            CX_CONEXE["legaturi"] = [l for l in CX_CONEXE["legaturi"] if c["id"] not in (l["s"], l["t"])] + [
+                {"s": c["id"], "t": l["t"], "n": 1, "d": l.get("d", 0), "r": l["r"], "f": "relatie", "ev": [l.get("ev", "")]}
+                for l in c["legaturi"]]
+    names = {c["id"]: c["nume"] for c in CATALOG}
+    cards = []
+    for i, c in enumerate(CONEXE, 1):
+        n30 = count30(c["id"])
+        legat = ", ".join(names.get(x, x) for x in c.get("legat_de", []))
+        chips = '<span class="chip">%s</span>' % E(c["categorie"])
+        if n30:
+            chips += '<span class="chip">%d articole / 30 zile</span>' % n30
+        cards.append('<a class="card" href="/persoane/%s/">%s<div><h3>%s. %s</h3><p>%s</p>%s%s</div></a>'
+                     % (c["id"], avatar(c), E(c["n"]), E(c["nume"]), E(c["rezumat"]), chips,
+                        '<p>Legat de: %s</p>' % E(legat) if legat else ""))
+        build_person(i, c, conex=True)
+        build_fisa(c)
+    body = ('<h1>Persoane conexe</h1><p class="muted">Persoane care <b>nu sunt sancționate</b>, dar sunt vizate indirect alături de persoanele '
+            'sancționate din registru: coinculpați, beneficiari sau decidenți în aceleași dosare, potrivit autorităților și presei.</p>'
+            '<div class="note">Includerea aici nu înseamnă o sancțiune și nici o constatare proprie a registrului. Legătura este cea afirmată în '
+            'sursele citate în fiecare fișă. Persoanele noi intră doar după aprobare (lista „aprobate” din monitorizare).</div>'
+            '<div class="stats"><div class="stat"><b>%d</b>persoane conexe</div></div>'
+            '<div class="grid">%s</div>' % (len(CONEXE), "".join(cards) or '<p class="muted">Nicio persoană încă.</p>'))
+    write("conexe/index.html", page("Persoane conexe", body, "Persoane vizate indirect alături de persoanele sancționate"))
 
 
 def fila():
@@ -700,6 +746,7 @@ def main():
     for i, c in enumerate(sorted(CATALOG, key=lambda c: c["n"]), 1):
         build_person(i, c)
         build_fisa(c)
+    build_conexe()
     build_news()
     build_reports()
     build_registru()

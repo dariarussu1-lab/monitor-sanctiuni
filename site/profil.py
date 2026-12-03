@@ -51,7 +51,7 @@ def ro(d):
     return "%s.%s.%s" % (d[8:10], d[5:7], d[:4]) if re.match(r"\d{4}-\d\d-\d\d$", d) else d
 
 
-def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, registre_rows, disclaimer, azi, subiecte=None):
+def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, registre_rows, disclaimer, azi, subiecte=None, conex=False):
     pid = c["id"]
     noduri = {n["id"]: n for n in cx.get("noduri", [])}
     tipuri = cx.get("tipuri", {})
@@ -59,12 +59,16 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
     other = lambda l: l["t"] if l["s"] == pid else l["s"]
     regimuri = sorted({REGIM.get(other(l), noduri.get(other(l), {}).get("nume", ""))
                        for l in mine if noduri.get(other(l), {}).get("tip") == "sanctiuni"})
+    if conex:  # o persoană conexă nu are regimuri de sancțiuni, chiar dacă fișa menționează UE
+        regimuri = []
     evs = sorted([e for e in cx.get("evenimente", []) if e.get("p") == pid], key=lambda e: e.get("d", ""), reverse=True)
     secs = fisa_sectiuni(fisa_doc)
     surse = p.get("sources", [])
 
     # ---------------- antet
     badges = "".join('<span class="bdg red">%s Sancțiuni %s</span>' % (ic("shield", "ic s"), E(r)) for r in regimuri)
+    if conex:  # persoană conexă: nu este sancționată
+        badges = '<span class="bdg">Nesancționat · vizat indirect</span>'
     badges += '<span class="bdg">%s</span>' % E(c.get("categorie", ""))
     if n30:
         badges += '<span class="bdg amber"><i class="pulse"></i>%d mențiuni în 30 de zile</span>' % n30
@@ -87,7 +91,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
         ic("clock"), E(last))
 
     # ---------------- prezentare: carduri cu date
-    facts = [("id", "ID registru", "%02d" % i), ("tag", "Categorie", c.get("categorie", ""))]
+    facts = [("id", "ID registru", str(c["n"]) if conex else "%02d" % i), ("tag", "Categorie", c.get("categorie", ""))]
     if p.get("birth_date"):
         facts.append(("cal", "Data nașterii", p["birth_date"]))
     if p.get("citizenship"):
@@ -134,7 +138,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
             if evs else '<p class="muted">Fișa nu conține fraze datate care să lege alte entități.</p>')
 
     # ---------------- rețea: mini-graf + listă
-    gn = [{"id": pid, "l": c["nume"], "t": "sanctionat", "img": noduri.get(pid, {}).get("img", ""), "c": 1}]
+    gn = [{"id": pid, "l": c["nume"], "t": "persoana" if conex else "sanctionat", "img": noduri.get(pid, {}).get("img", ""), "c": 1}]
     ge, rows = [], []
     for l in sorted(mine, key=lambda l: (-int(bool(l.get("d"))), -l.get("n", 0)))[:40]:
         o = noduri.get(other(l), {})
@@ -191,10 +195,12 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
                   for k, t, _ in tabs)
     panes = "".join('<div class="pane%s" id="%s" role="tabpanel" aria-labelledby="t-%s" tabindex="0">%s</div>'
                     % (" on" if k == "prez" else "", k, k, body) for k, _, body in tabs)
-    return ('<div class="dossier"><p class="small"><a href="/">← Toate persoanele</a></p>%s%s'
+    if conex:
+        head = head.replace('<div class="dos-code">DOSAR %02d / %02d' % (i, n_total), '<div class="dos-code">PERSOANĂ CONEXĂ %s' % E(str(c["n"])), 1)
+    return ('<div class="dossier"><p class="small"><a href="%s">← %s</a></p>%s%s'
             '<div class="note">%s</div><div class="tabs" role="tablist">%s</div>%s</div>'
             '<script src="/js/cytoscape.min.js"></script><script>%s</script>'
-            % (head, kpi, E(disclaimer), nav, panes, JS))
+            % ("/conexe/" if conex else "/", "Persoane conexe" if conex else "Toate persoanele", head, kpi, E(disclaimer), nav, panes, JS))
 
 
 JS = r"""
@@ -259,6 +265,7 @@ box-shadow:0 30px 60px -30px rgba(15,23,42,.7);animation:fu .5s ease both}
 .dos-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(148,163,184,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.07) 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(180deg,#000,transparent);pointer-events:none}
 .dos-por{position:relative;flex:none;border-radius:18px;padding:3px;background:linear-gradient(160deg,#22d3ee,#6366f1 50%,#a855f7);box-shadow:0 0 34px rgba(34,211,238,.35)}
 .dos-por .av.big{width:170px;height:210px;border-radius:15px;display:block;box-shadow:none;background:#0f172a;color:#c7d2fe}
+span.av.big{display:flex!important;align-items:center;justify-content:center;font-size:52px;letter-spacing:.04em}
 .dos-scan{position:absolute;left:3px;right:3px;top:3px;height:36%;border-radius:15px 15px 0 0;background:linear-gradient(180deg,rgba(34,211,238,.28),transparent);animation:scan 3.6s ease-in-out infinite;pointer-events:none}
 @keyframes scan{0%,100%{transform:translateY(0);opacity:.0}10%{opacity:.9}50%{transform:translateY(170%);opacity:.6}60%{opacity:0}}
 .dos-id{position:relative;flex:1;min-width:260px}

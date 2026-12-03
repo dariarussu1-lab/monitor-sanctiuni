@@ -1,0 +1,22 @@
+{
+  "n": "A01",
+  "id": "A01-iurie-leanca",
+  "name": "Iurie Leancă",
+  "variants": [
+    "Iurie Leancă",
+    "Юрие Лянкэ",
+    "Юрий Лянкэ"
+  ],
+  "category": "Persoană conexă",
+  "summary": "Fost prim-ministru, nesancționat; condamnat în primă instanță (sentință nedefinitivă) în dosarul Aeroportului Chișinău.",
+  "birth_date": "20.10.1963",
+  "citizenship": "Republica Moldova, România",
+  "conex": true,
+  "sources": [
+    "https://www.ziarulnational.md/iurie-leanca-condamnat-la-sase-ani-de-inchisoare-in-dosarul-concesionarii-aeroportului-chisinau/",
+    "https://newsweek.ro/international/dosarul-concesionarii-aeroportului-chisinau-fostul-premier-iurie-leanca-condamnat-la-6-ani-inchisoare",
+    "https://www.radioromania.ro/Actualitate/republica-moldova-fostul-premier-iurie-leanca-condamnat-la-6-ani-de-inchisoare-in-dosarul-concesionarii-aeroportului-chisinau-id244703.html",
+    "https://procuratura.md/anticoruptie/sites/procuratura.md.anticoruptie/files/2024-05/prezentare-briefing-de-presa-02-mai-2023.pdf"
+  ],
+  "registry_edition": "03.12.2026"
+}
