@@ -32,7 +32,31 @@
    "aprobat": true
   }
  ],
- "propuse": [],
+ "propuse": [
+  {
+   "name": "Valeriu Lazăr",
+   "variants": [
+    "Valeriu Lazăr"
+   ],
+   "propus": "2026-12-03",
+   "linked_to": [
+    "Ilan Șor",
+    "Vladimir Plahotniuc",
+    "Iurie Leancă"
+   ],
+   "motiv": [
+    "De la zboruri cu aeronave asociate lui Șor la plata studiilor fiului. Ce probe a reținut instanța în cazul lui Iurie Leancă și de ce Valeriu Lazăr a primit o pedeapsă cu suspendare. Detalii din sentința motivată",
+    "De la zboruri cu aeronave asociate lui Șor la plata studiilor fiului. Ce probe a reținut instanța în cazul lui Iurie Leancă și de ce Valeriu Lazăr a primit o pedeapsă cu suspendare. Detalii din sentința motivată",
+    "⚖️ Iurie Leancă, Valeriu Lazăr și alți foști demnitari de stat au fost condamnați la pușcărie în dosarul concesionării Aeroportului Internațional Chișinău. Anul 2026 a adus mai mul…"
+   ],
+   "articole": [
+    "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQNGJSZFhLalAyeV9MSHNTWFNTWWNtdGhiS0ZZOVEyTW9McFlYNzhJSVcyRXM5cmxsYUF0eUdzdkU3dUJyMnpNcTMtWUQ5Q0QwUWVKN2VFb3ZJVWJBX0RkVjVEWlJtQnhrUDBtd25FbnJvWU93dktnVVJRbTl5RkJldDNvSEZFY1cwVURaUjFmYmhVTkpoT3NIbnFPR2UzZVVmUk5aVkhqRDU3V25uSHNVazdVVGFsVWdfS0pCeXJiTHhkZjdmcVFRTHZpYXNzTDY4VXF5SlE2VDVHRDlOSlF3RThKQzR0MGktUFBLaDBwd3JKaGh4cFlSUjNDd2JzLTIwMnNKU0pfcVJPVk54cERKbTlIX3hfbVV1a2lHTnpaUTJablhValJkLXhqVHZEc3hPUWlUYy1FQlNGbDBBMzhRaW1MS3NIUkhUazgtM0h0anlCbVgxeXkxeQ?oc=5",
+    "https://www.zdg.md/investigatii/dosar/de-la-zboruri-cu-aeronave-asociate-lui-sor-la-plata-studiilor-fiului-ce-probe-a-retinut-instanta-in-cazul-lui-iurie-leanca-si-de-ce-valeriu-lazar-a-primit-o-pedeapsa-cu-suspendare-detalii-din-sentin/",
+    "https://t.me/tv8md/31126"
+   ],
+   "context_required": []
+  }
+ ],
  "aprobate": [],
  "excluse": []
 }

@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 02.12.2026 12:17. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 03.12.2026 22:17. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-03 | telegram (neverificat) | [Din 2021, PAS deține întreaga putere, însă singurul lucru la care s-a priceput este să găsească scuze pentru propriile eșecuri. INIMA MOLDOVEI propune o altă abordare a guvernării …](https://t.me/irinavlahofficial/4177) | Telegram · Irina Vlah | — |
 | 2026-12-02 | stire | [Irina Vlah își va prezenta în localitățile din țară cartea despre activitatea sa politică](https://ipn.md/irina-vlah-isi-va-prezenta-in-localitatile-din-tara-cartea-despre-activitatea-sa-politica/) | ipn.md | — |
 | 2026-12-02 | stire | [(video) Irina Vlah, lidera Partidului Republican „Inima Moldovei”, a lansat cartea „Direct în Inimă”: A venit timpul să vă povestesc totul](https://unimedia.info/ro/news/075672d2afb8f802/video-irina-vlah-lidera-partidului-republican-inima-moldovei-a-lansat-cartea-direct-in-inima-a-venit-timpul-sa-va-povestesc-totul.html) | Unimedia | — |
 | 2026-12-02 | stire | [Ирина Влах представит в населённых пунктах страны книгу о своей политической деятельности](https://ipn.md/ru/irina-vlah-predstavit-v-naselyonnyh-punktah-strany-knigu-o-svoej-politicheskoj-deyatelnosti/) | ipn.md | — |

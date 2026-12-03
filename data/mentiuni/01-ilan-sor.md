@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 03.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 03.12.2026 22:17. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-03 | stire | [Cornelia Cozonac: „Șor cu toate schemele lui s-a mutat în Kârgâzstan”](https://www.veridica.md/interviuri/cornelia-cozonac-sor-cu-toate-schemele-lui-s-a-mutat-in-kargazstan) | Veridica.md | — |
 | 2026-12-03 | telegram (neverificat) | [Astăzi, de Ziua Internațională a Persoanelor cu Dizabilități, vreau să reamintesc câteva lucruri simple, dar foarte importante: fiecare om merită respect, grijă și posibilitatea de…](https://t.me/alexeilungu/7613) | Telegram · Alexei Lungu | — |
+| 2026-12-03 | telegram (neverificat) | [💸 Пусть расследуют все деньги](https://t.me/realmorarinews/28915) | Telegram · Morari.news | — |
 | 2026-12-02 | stire | [Marea Britanie anunță un nou pachet de sancțiuni împotriva Rusiei. Pe listă, o entitate asociată cu compania A7 a lui Șor](https://ipn.md/marea-britanie-anunta-un-nou-pachet-de-sanctiuni-impotriva-rusiei-pe-lista-o-entitate-asociata-cu-compania-a7-a-lui-sor/) | ipn.md | — |
 | 2026-12-02 | stire | [Курэрару: Победа Стояногло не должна поставить точку в делах о сети Шора](https://nokta.md/kureraru-pobeda-stoyanoglo-ne-dolzhna-postavit-tochku-v-delah-o-seti-shora/) | Nokta.md | — |
 | 2026-12-02 | stire | [Великобритания объявила о новом пакете санкций против России. В список вошла структура, связанная с компанией Шора A7](https://ipn.md/ru/velikobritaniya-obyavila-o-novom-pakete-sankczij-protiv-rossii-v-spisok-voshla-struktura-svyazannaya-s-kompaniej-shora-a7/) | ipn.md | — |

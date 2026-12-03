@@ -1,11 +1,14 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 03.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 03.12.2026 22:17. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-03 | stire | [„Maia Sandu votează”: video publicat de Iurie Leancă despre concesionarea aeroportului](https://noi.md/md/societate/maia-sandu-voteaza-video-publicat-de-iurie-leanca-despre-concesionarea-aeroportului) | noi.md | — |
 | 2026-12-03 | stire | [«Не получается? Ну так уйди». Ведущие nokta — о приговоре Лянкэ и цене премьерского кресла](https://nokta.md/ne-poluchaetsya-nu-tak-ujdi-vedushhie-nokta-o-prigovore-lyanke-i-tsene-premerskogo-kresla/) | nokta.md | — |
+| 2026-12-03 | stire | [/VIDEO/ Iurie Leancă ar urma să dezvăluie în următoarele zile unde se află: Ce spune avocatul fostului premier](https://tv8.md/2026/12/03/video-iurie-leanca-ar-urma-sa-dezvaluie-in-urmatoarele-zile-unde-se-afla-ce-spune-avocatul-fostului-premier/313790) | TV8.md | — |
+| 2026-12-03 | stire | [Iurie Leancă a plecat din țară cu aproape două săptămîni înainte de condamnare](https://noi.md/md/societate/iurie-leanca-a-plecat-din-tara-cu-aproape-doua-saptamini-inainte-de-condamnare?prev) | noi.md | [zdg.md](https://zdg.md) |
+| 2026-12-03 | stire | [Дело о концессии аэропорта: какова роль Лянкэ, Лазэра и Яралова - logos-pres.md](https://logos-pres.md/ru/novosti/delo-o-kontsessii-aeroporta-kakova-rol-lyanke-lazera-i-yaralova/) | logos-pres.md | — |
 | 2026-12-02 | telegram (neverificat) | [Лянкэ заметили в аэропорту Пекина](https://t.me/salutmd/39493) | Telegram · Salut Молдова!🇲🇩 | — |
 | 2026-12-01 | stire | [Юрий Лянкэ, приговорённый к шести годам лишения свободы, замечен в одном из аэропортов Азии](https://noi.md/ru/politika/yurij-lyankje-prigovoryonnyj-k-shesti-godam-lisheniya-svobody-zamechen-v-odnom-iz-ajeroportov-azii) | noi.md | — |
 | 2026-12-01 | stire | [Лянкэ опубликовал видеозапись, на которой Санду голосует за проект концессии](https://evedomosti.md/news/lyanke-opublikoval-videozapis-na-kotoroj-sandu-golosuet-za-p) | Молдавские Ведомости | — |
