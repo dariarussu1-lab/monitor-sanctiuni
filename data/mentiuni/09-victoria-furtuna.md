@@ -1,9 +1,14 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 02.12.2026 09:31. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 03.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-03 | stire | [Neutralitatea nu se apără cu mâinile goale. Falsul Victoriei Furtună despre dronele Republicii Moldova](https://www.rfi.fr/ro/republica-moldova/20261203-neutralitatea-nu-se-ap%C4%83r%C4%83-cu-m%C3%A2inile-goale-falsul-victoriei-furtun%C4%83-despre-dronele-republicii-moldova) | RFI | — |
+| 2026-12-03 | telegram (neverificat) | [🔳 "MOLDOVA MARE" DUCE LUPTA PENTRU DREPTATE LA STRASBOURG! JUSTIȚIA CAPTURATĂ DIN ȚARĂ NU NE POATE ÎMPEDICA SĂ OBȚINEM DREPTATEA!](https://t.me/Victoria_Furtuna/2209) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
+| 2026-12-03 | telegram (neverificat) | [🇲🇩 Фуртунэ предлагает объявить 2 декабря национальным праздником и ввести в школах предмет «История Молдовы»](https://t.me/canal5ru/77847) | Telegram · Канал5 | — |
+| 2026-12-03 | telegram (neverificat) | [⚖️ «Великая Молдова» заявила о регистрации жалобы против Республики Молдова в ЕСПЧ](https://t.me/canal5ru/77858) | Telegram · Канал5 | — |
+| 2026-12-03 | telegram (neverificat) | [⚖️ „Moldova Mare” anunță înregistrarea unei cereri împotriva Republicii Moldova la CEDO](https://t.me/canal5_md/63250) | Telegram · Canal5 | — |
 | 2026-11-26 | stire | [Eurocronica - De ce tac amicii de la București ai activistei pro-ruse Victoria Furtună?](https://www.rfi.fr/ro/podcasturi/eurocronica/20261126-de-ce-tac-amicii-de-la-bucure%C8%99ti-ai-activistei-pro-ruse-victoria-furtun%C4%83) | RFI | — |
 | 2026-11-25 | stire | [Lidera partidului pro-rus Moldova Mare, susținut de Ilan Șor, a rămas fără cetățenia română. Cine este Victoria Furtună](https://adevarul.ro/stiri-externe/republica-moldova/lidera-partidului-pro-rus-moldova-mare-sustinut-2574290.html) | Adevarul.ro | — |
 | 2026-11-25 | stire | [Victoria Furtună, afiliată condamnatului Șor, a rămas fără cetățenia României. Deputat PNL: Este un semnal pentru toți, o chestiune de respect față de legea română](https://www.rfi.fr/ro/republica-moldova/20261125-victoria-furtun%C4%83-afiliat%C4%83-lui-%C8%99or-a-r%C4%83mas-f%C4%83r%C4%83-cet%C4%83%C8%9Benia-rom%C3%A2niei-deputat-pnl-acest-caz-un-semnal-pentru-to%C8%9Bi-este-o-chestiune-de-respect-fa%C8%9B%C4%83-de-legea-rom%C3%A2n%C4%83) | RFI | — |
