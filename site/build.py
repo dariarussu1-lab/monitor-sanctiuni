@@ -164,17 +164,14 @@ def subiecte(ms):
             gasit["_alte"].append(x)
         else:
             grupe.append(dict(x, _alte=[], _t=tk, _e=ev))
+    out = []
     for g in grupe:
-        # titlul principal în română, dacă există o variantă românească
-        if mon.is_cyrillic(g.get("titlu", "")):
-            ro = next((y for y in g["_alte"] if not mon.is_cyrillic(y.get("titlu", ""))), None)
-            if ro:
-                g["_alte"].remove(ro)
-                g["_alte"].append({k: v for k, v in g.items() if not k.startswith("_")})
-                g.update({k: v for k, v in ro.items()})
-        g.pop("_t", None)
-        g.pop("_e", None)
-    return sorted(grupe, key=lambda x: x.get("data", ""), reverse=True)
+        # titlul principal: întâi presa (nu Telegram, care e neverificat), apoi varianta în română
+        toate = [{k: v for k, v in g.items() if not k.startswith("_")}] + g["_alte"]
+        cheie = lambda y: (bool(y.get("neverificat") or y.get("tip") == "telegram"), mon.is_cyrillic(y.get("titlu", "")))
+        princ = min(toate, key=cheie)
+        out.append(dict(princ, _alte=[y for y in toate if y is not princ]))
+    return sorted(out, key=lambda x: x.get("data", ""), reverse=True)
 AZI = now_chisinau()
 LIMITA30 = (AZI.date() - dt.timedelta(days=30)).isoformat()
 
@@ -357,6 +354,8 @@ def news_item(x, show_person=None):
         extra += " · scriu și " + ", ".join('<a href="%s" rel="noopener" target="_blank">%s</a>'
                                            % (E(y.get("link", "")), E(y.get("publicatie") or domain(y.get("link", ""))))
                                            for y in alte[:6])
+    if x.get("neverificat") or x.get("tip") == "telegram":  # postare Telegram: neverificată editorial
+        extra = ' · <i title="Postare Telegram, neverificată editorial">neverificat</i>' + extra
     return ('<li><a href="%s" rel="noopener" target="_blank">%s</a><div class="meta">%s · %s%s%s</div></li>'
             % (E(x.get("link", "")), E(x.get("titlu", "")), fmt_date(x.get("data", "")),
                E(x.get("publicatie", "")), extra, who))

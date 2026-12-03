@@ -71,6 +71,8 @@ Cât timp `admin_chat_id` e gol, sumarul pleacă direct în canal (ca înainte),
 - **Canalele proprii** ale persoanelor vin din `site/continut/conturi.json` (cele marcate „confirmat” sau „probabil”). Pentru a opri citirea unui canal, adăugați la contul respectiv `"monitorizat": false`.
   Postările lor intră în dosarul persoanei (fila Presă de pe profil). În canalul de alerte apar doar cele despre sancțiuni, dosare și procese (lista `keywords`) sau care numesc altă persoană urmărită.
 - **Canalele de știri** (NewsMaker, ZdG, TV8, Nokta, Point.md, RISE) sunt în lista `channels`; din ele se rețin doar postările care numesc o persoană urmărită. Un canal nou se adaugă cu `{"ch": "numele_canalului", "title": "Nume afișat"}`.
+- **Descoperire automată (din 03.12.2026, a doua etapă)**: canalele citate de postările citite (redirecționări, linkuri t.me, @menționări) intră într-o rezervă (`tg_pool` în fișierul de stare). La fiecare rulare se citesc până la `discover_per_run` (40) dintre ele: întâi cele care au mai adus știri despre persoane, apoi cele citate des. Canalele fără nicio știre după 5 citiri se recitesc doar o dată pe săptămână; cele private sau care nu răspund de 3 ori ies. Din ele se rețin numai postările care numesc o persoană urmărită. Se oprește cu `"discover": false`.
+- Toate știrile venite din Telegram poartă marcajul **„(neverificat)”** în canal, în fila Presă și în dosare. Când același eveniment apare și în presă, titlul principal rămâne cel din presă.
 - Deduplicarea este aceeași ca pentru presă: un eveniment apare o singură dată, fie că e găsit pe web sau pe Telegram, în română sau în rusă. Postările intră în actualizările de la orele obișnuite.
 
 ## Formatul mesajelor

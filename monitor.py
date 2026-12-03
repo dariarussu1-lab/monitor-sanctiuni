@@ -420,10 +420,42 @@ def parse_tg(data, ch, title=""):
             continue
         d = re.search(r'<time[^>]*datetime="([^"]+)"', block)
         first = next((x.strip() for x in text.split("\n") if len(x.strip()) >= 15), text)
+        # alte canale publice citate de postare (redirecționare, linkuri, @menționări): pentru descoperirea automată
+        refs = set(re.findall(r'href="https?://t\.me/(?:s/)?([A-Za-z][A-Za-z0-9_]{4,31})(?:/\d+)?"', block))
+        refs |= set(re.findall(r"(?<![\w.])@([A-Za-z][A-Za-z0-9_]{4,31})\b", text))
         items.append({"title": first[:180] + ("…" if len(first) > 180 else ""), "summary": text[:1500],
                       "link": "https://t.me/" + post, "guid": "tg:" + post, "date": d.group(1) if d else "",
-                      "outlet": "Telegram · " + name, "tg": ch})
+                      "outlet": "Telegram · " + name, "tg": ch, "refs": sorted(refs)})
     return items
+
+
+TG_SKIP = re.compile(r"(bot|^joinchat|^share|^addstickers|^iv|^proxy|^socks|^setlanguage|^addtheme|^contact)$|^(s|c|c/\d+)$", re.I)
+
+
+def tg_discover(state, items, known):
+    """Adaugă în rezervă canalele citate de postări (fără cele deja urmărite)."""
+    pool = state.setdefault("tg_pool", {})
+    for it in items:
+        for h in it.get("refs", []):
+            k = h.lower()
+            if k in known or TG_SKIP.search(k):
+                continue
+            e = pool.setdefault(k, {"ch": h, "refs": 0, "crawls": 0, "hits": 0, "fail": 0, "last": ""})
+            e["refs"] += 1
+    if len(pool) > 3000:  # păstrează cele mai promițătoare
+        keep = sorted(pool.items(), key=lambda kv: (-kv[1]["hits"], -kv[1]["refs"]))[:2500]
+        state["tg_pool"] = dict(keep)
+
+
+def tg_pick(state, budget, now=None):
+    """Canalele descoperite citite la această rulare: întâi cele care au mai adus știri, apoi cele citate des;
+    canalele fără nicio știre după 5 citiri sunt recitite doar o dată pe săptămână, cele care nu răspund (3 ori) ies."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    week = (now - dt.timedelta(days=7)).isoformat()
+    ok = [e for e in state.get("tg_pool", {}).values()
+          if e["fail"] < 3 and not (e["hits"] == 0 and e["crawls"] >= 5 and e["last"] > week)]
+    ok.sort(key=lambda e: (-e["hits"], e["last"] != "", -e["refs"], e["last"]))
+    return ok[:budget]
 
 
 def parse_date(v):
@@ -439,12 +471,16 @@ def parse_date(v):
     return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
 
 
-def feed_urls(src, persons):
+def feed_urls(src, persons, state=None):
     if src.get("type") == "telegram":
         by_id = {p.get("id"): p["n"] for p in persons}
         chans = [dict(c, owner=by_id.get(c.get("owner"))) for c in src.get("channels", [])]
         if src.get("own_channels", True):
             chans = tg_own_channels(persons) + chans
+        if state is not None and src.get("discover", True):
+            known = {c["ch"].lower() for c in chans}
+            chans += [{"ch": e["ch"], "owner": None, "found": True}
+                      for e in tg_pick(state, src.get("discover_per_run", 40)) if e["ch"].lower() not in known]
         seen = set()
         for c in chans:
             if c["ch"].lower() not in seen:
@@ -467,14 +503,31 @@ def run_rss(src, matcher, state):
     events, new_ids, errors, dups = [], [], [], 0
     streak = seen.setdefault("feed_errors", {})  # flux → câte rulări la rând a eșuat
     tg = src.get("type") == "telegram"
-    for pn, url in feed_urls(src, matcher.persons):
+    known = set()
+    if tg:
+        known = {c["ch"].lower() for c in src.get("channels", [])} | {c["ch"].lower() for c in tg_own_channels(matcher.persons)}
+    found_n = 0
+    for pn, url in feed_urls(src, matcher.persons, state if tg else None):
+        pool_e = state.get("tg_pool", {}).get(pn["ch"].lower()) if tg and pn.get("found") else None
         try:
-            items = parse_tg(fetch(url), pn["ch"], pn.get("title", "")) if tg else parse_feed(fetch(url))
-            streak.pop(url, None)
+            items = parse_tg(fetch(url, timeout=30, retries=1 if pool_e else 3), pn["ch"], pn.get("title", "")) if tg else parse_feed(fetch(url))
+            if not pool_e:
+                streak.pop(url, None)
         except Exception as e:  # noqa: BLE001
+            if pool_e is not None:  # un canal descoperit care nu răspunde nu e eroare a sursei
+                pool_e["fail"] += 1
+                pool_e["last"] = now.isoformat()
+                continue
             errors.append(str(e)[:120])
             streak[url] = streak.get(url, 0) + 1
             continue
+        if tg:
+            tg_discover(state, items, known)
+            if pool_e is not None:
+                found_n += 1
+                pool_e["crawls"] += 1
+                pool_e["last"] = now.isoformat()
+                pool_e["fail"] = 0 if items else pool_e["fail"] + 1  # fără previzualizare publică: canal privat sau blocat
         for it in sorted(items, key=lambda x: is_cyrillic(x["title"])):
             if not it["outlet"] and src.get("outlet"):
                 it["outlet"] = src["outlet"]  # flux direct al unei publicații: numele ei, pentru „relatează X”
@@ -512,6 +565,8 @@ def run_rss(src, matcher, state):
                 continue
             if tg and pn.get("owner"):
                 it["tg_owner"] = pn["owner"]
+            if pool_e is not None:
+                pool_e["hits"] += 1
             rec = remember_news(state, it, hits, pub)
             events.append({"type": "news", "persons": hits, "src": src["label"], "rec": rec, "quiet": quiet,
                            "item": {**it, "pub": pub.isoformat() if pub else ""}})
@@ -519,6 +574,8 @@ def run_rss(src, matcher, state):
     seen["ids"] = (seen["ids"] + new_ids)[-src.get("keep_ids", 20000):]
     seen["init"] = True
     note = f"{len(new_ids)} {'postări' if tg else 'articole'} noi văzute, {len(events)} relevante, {dups} repetate omise"
+    if tg and src.get("discover", True):
+        note += f"; canale descoperite: {len(state.get('tg_pool', {}))} în rezervă, {found_n} citite acum"
     if tg and any(e.get("quiet") for e in events):
         note += f" ({sum(1 for e in events if e.get('quiet'))} din canale proprii doar în dosare)"
     if first:
@@ -587,7 +644,8 @@ def fmt_news(ev, matcher):
         sent += " Scriu și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"])}</a>' for x in also) + "."
     if it.get("primary"):
         sent += " Sursa primară: " + ", ".join(f'<a href="{esc(u)}">{esc(domain(u))}</a>' for u in it["primary"][:3]) + "."
-    return f"{news_icon(it['title'])} <b>{esc(clean_title(it['title']))}</b>\n{sent}"
+    unv = " <i>(neverificat)</i>" if it.get("tg") else ""  # postările Telegram nu sunt verificate editorial
+    return f"{news_icon(it['title'])} <b>{esc(clean_title(it['title']))}</b>{unv}\n{sent}"
 
 
 def page_text(data, cfg):
@@ -899,7 +957,8 @@ def record_mentions(events, matcher):
                         "titlu": clean_title(it["title"]), "link": it.get("article") or it.get("link"),
                         "publicatie": it.get("outlet") or source_outlet(it["title"]),
                         "sursa_primara": it.get("primary", []), "alte_publicatii": [],
-                        "persoane": [matcher.name_of(x) for x in e["persons"]], "title": it["title"]})
+                        "persoane": [matcher.name_of(x) for x in e["persons"]], "title": it["title"],
+                        **({"neverificat": True} if it.get("tg") else {})})
             lst.sort(key=lambda x: x["data"], reverse=True)
             save_json(path, lst)
             touched.add((pid, n))
@@ -1011,7 +1070,7 @@ def write_mentions_md(pid, name, lst):
     for x in lst:
         prim = " ".join(f"[{domain(u)}]({u})" for u in x.get("sursa_primara", [])) or "—"
         t = x["titlu"].replace("|", "/")
-        lines.append(f"| {x['data']} | {x['tip']} | [{t}]({x['link']}) | {x.get('publicatie', '')} | {prim} |")
+        lines.append(f"| {x['data']} | {x['tip']}{' (neverificat)' if x.get('neverificat') else ''} | [{t}]({x['link']}) | {x.get('publicatie', '')} | {prim} |")
     with open(os.path.join(DATA, "mentiuni", pid + ".md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 
