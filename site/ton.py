@@ -1,0 +1,208 @@
+"""Tonul știrilor (negativ / neutru / pozitiv) față de persoana menționată și trendul lor în timp.
+
+Clasificare euristică, fără cost: cuvinte-cheie în română și rusă din titlu (și din titlurile celorlalte
+publicații care scriu despre același subiect).
+  negativ = știre defavorabilă persoanei (sancțiuni, acuzații, dosare, rețineri, scheme, condamnări…)
+  pozitiv = știre favorabilă (achitare, ridicarea sancțiunilor, eliberare, clasarea dosarului, felicitări…)
+  neutru  = restul (declarații, interviuri, mențiuni fără judecată).
+Corecturi manuale: site/continut/ton_manual.json {"<link articol>": "negativ" | "neutru" | "pozitiv"}.
+Postările din canalele Telegram ale persoanei însăși nu intră în trend (nu arată cum e vizată de alții).
+"""
+import datetime as dt
+import html
+import json
+import os
+import re
+import unicodedata
+
+E = html.escape
+
+# Fragmente de cuvânt: se potrivesc de la începutul unui cuvânt; „$” la final = cuvânt întreg.
+NEG = """
+sanctiun sanctionat acuz inculp invinuit banuit suspect dosar\\w*\\s+penal urmarir\\w*\\s+penal cauza\\s+penala retinut retiner
+arest condamnat condamnar dosar\\w*$ avere\\w*\\s+nejustificat nejustificat retras\\w*\\s+cetatenia
+retrager\\w*\\s+(a\\s+)?cetateni fara\\s+cetatenia inchisoare detentie puscarie perchezit frauda$ fraude fraudul coruptie corupt mita$ mituir mituit
+spalare spalarea finantare\\w*\\s+ilegal finantar\\w*\\s+ocult cumpar\\w*\\s+(de\\s+)?vot coruper\\w*\\s+alegator schema$ scheme schemel
+ilegal contraband evaziune delapid escroc trafic\\w*\\s+de\\s+influent tradare tradator fugar fugit$ in\\s+cautare dat\\w*\\s+in\\s+urmarire
+mandat\\w*\\s+de\\s+arest extrad confiscat confiscar sechestr interdicti interzis expulz persona\\s+non\\s+grata amenda$ amenzi amendat
+scandal propaganda dezinformar destabiliz ingerint subminar furt$ furturi$ jefuit prejudic delict infractiun ancheta anchetat trimis\\w*\\s+(\\w+\\s+)?in\\s+judecata
+mizerie manipul santaj
+санкц обвин подозрева задерж арест осужд осуди приговор лишени\\w*\\s+свобод тюрьм колони\\w*\\s+обыск мошенн коррупц взятк подкуп
+по\\s+делу дело\\s+о лиши\\w*\\s+гражданств отмыв незаконн нелегальн схем контрабанд хищен растрат розыск беглы бежал экстрадиц конфиск запрет выдвор штраф скандал
+заключени передач\\w*\\s+в\\s+суд пропаганд дезинформ дестабилиз уголовн преступ расследова фальсифик шантаж
+"""
+POZ_TARE = """
+achitat achitar ridicar\\w*\\s+sanctiun ridicat\\w*\\s+sanctiun scos\\w*\\s+de\\s+pe\\s+list exclus\\w*\\s+de\\s+pe\\s+list
+elimina\\w*\\s+de\\s+pe\\s+list anular\\w*\\s+sanctiun anulat\\w*\\s+sanctiun (a\\s+fost|au\\s+fost)\\s+(eliberat|anulat)\\w*
+eliberat\\w*\\s+din\\s+(arest|detenti|inchisoare|custodie) clasat clasar
+incetar\\w*\\s+urmarir incetat\\w*\\s+urmarir reabilitat victorie\\s+in\\s+instanta castigat\\w*\\s+(procesul|la\\s+cedo|in\\s+instanta)
+оправда снят\\w*\\s+санкц сняли\\s+санкц исключ\\w*\\s+из\\s+(санкц|списк) отмен\\w*\\s+санкц (был\\w*|были)\\s+освобожд освобожд\\w*\\s+из\\s+(под|сизо|тюрьм|заключ)
+прекращ\\w*\\s+уголовн выиграл\\w*\\s+(суд|дело|процесс)
+"""
+POZ = """
+felicit apreciat laudat castigat$ a\\s+castigat in\\s+favoarea nevinovat
+поздрав победил в\\s+пользу невинов
+"""
+
+
+def _norm(s):
+    s = unicodedata.normalize("NFKD", (s or "").lower().replace("ё", "е").replace("й", "и"))
+    return "".join(ch for ch in s if not unicodedata.combining(ch))
+
+
+def _rx(words):
+    parts = []
+    for w in words.split():
+        w = _norm(w)
+        parts.append(r"(?<!\w)" + (w[:-1] + r"(?!\w)" if w.endswith("$") else w))
+    return re.compile("|".join(parts))
+
+
+R_NEG, R_POZ_TARE, R_POZ = _rx(NEG), _rx(POZ_TARE), _rx(POZ)
+ETICHETA = {"neg": "negativ", "neu": "neutru", "poz": "pozitiv"}
+DIN_ETICHETA = {v: k for k, v in ETICHETA.items()}
+MANUAL = {}
+
+
+def incarca_manual(cont_dir):
+    global MANUAL
+    try:
+        with open(os.path.join(cont_dir, "ton_manual.json"), encoding="utf-8") as fh:
+            MANUAL = {k: DIN_ETICHETA.get(str(v).lower(), "neu") for k, v in (json.load(fh) or {}).items() if not k.startswith("_")}
+    except (OSError, ValueError):
+        MANUAL = {}
+
+
+def clasifica(text):
+    """Întoarce (ton, cuvintele găsite)."""
+    t = _norm(re.sub(r"\s+", " ", text or ""))
+    tare = [m.group(0) for m in R_POZ_TARE.finditer(t)]  # cântăresc dublu (ex. „anularea sancțiunilor” conține și „sancțiuni”)
+    neg = [m.group(0) for m in R_NEG.finditer(t)]
+    poz = [m.group(0) for m in R_POZ.finditer(t)]
+    sn, sp = len(neg), len(poz) + 2 * len(tare)
+    if sn > sp:
+        return "neg", neg
+    if sp > sn:
+        return "poz", tare + poz
+    return "neu", neg + tare + poz
+
+
+def ton(x):
+    """Tonul unui subiect: link corectat manual, altfel titlul lui + titlurile celorlalte publicații despre același subiect."""
+    for y in [x] + list(x.get("_alte") or []):
+        if y.get("link") in MANUAL:
+            return MANUAL[y["link"]], ["corectat manual"]
+    texte = [x.get("titlu", "")] + [y.get("titlu", "") for y in (x.get("_alte") or [])]
+    return clasifica(" . ".join(texte))
+
+
+def propriu(x, nume):
+    """Postare din canalul Telegram al persoanei însăși („Telegram · Nume Prenume”)."""
+    pub = _norm(x.get("publicatie", ""))
+    return pub.startswith("telegram") and _norm(nume) in pub
+
+
+def puncte(subiecte, nume):
+    """[(data, ton)] pentru trend, fără postările proprii ale persoanei."""
+    return [(x.get("data", "")[:10], ton(x)[0]) for x in subiecte if x.get("data") and not propriu(x, nume)]
+
+
+def saptamani(azi, n=12):
+    """Lunile primelor zile ale ultimelor n săptămâni (luni–duminică), de la cea mai veche."""
+    d = azi.date() if isinstance(azi, dt.datetime) else azi
+    start = d - dt.timedelta(days=d.weekday())
+    return [start - dt.timedelta(weeks=k) for k in range(n - 1, -1, -1)]
+
+
+def pe_saptamani(pts, azi, n=12):
+    sap = saptamani(azi, n)
+    out = [{"s": s, "neg": 0, "neu": 0, "poz": 0} for s in sap]
+    for d, t in pts:
+        try:
+            z = dt.date.fromisoformat(d)
+        except ValueError:
+            continue
+        k = (z - sap[0]).days // 7
+        if 0 <= k < n:
+            out[k][t] += 1
+    return out
+
+
+def _dm(d):
+    return d.strftime("%d.%m")
+
+
+COL = {"neg": "#d63c3d", "neu": "#b8bfca", "poz": "#2370cd"}
+NUME = {"neg": "negative", "neu": "neutre", "poz": "pozitive"}
+
+
+def grafic(sapt, h=150):
+    """Coloane stivuite pe săptămâni (negative jos, apoi neutre, pozitive sus), cu sugestie la atingere."""
+    mx = max([w["neg"] + w["neu"] + w["poz"] for w in sapt] + [1])
+    cols = []
+    for w in sapt:
+        tot = w["neg"] + w["neu"] + w["poz"]
+        segs = "".join('<i class="tr-%s" style="height:%.1f%%"></i>' % (k, 100.0 * w[k] / mx) for k in ("poz", "neu", "neg") if w[k])
+        fin = w["s"] + dt.timedelta(days=6)
+        tip = "%s–%s: %d subiecte · %d negative · %d neutre · %d pozitive" % (_dm(w["s"]), _dm(fin), tot, w["neg"], w["neu"], w["poz"])
+        cols.append('<div class="tr-c" title="%s" tabindex="0" aria-label="%s"><div class="tr-st">%s</div><small>%s</small></div>'
+                    % (E(tip), E(tip), segs, _dm(w["s"])))
+    leg = "".join('<span><i class="tr-%s"></i>%s</span>' % (k, NUME[k]) for k in ("neg", "neu", "poz"))
+    return ('<div class="tr-leg">%s</div><div class="tr-ch" style="height:%dpx">%s</div>' % (leg, h, "".join(cols)))
+
+
+def rezumat(pts, azi, zile=30):
+    lim = ((azi.date() if isinstance(azi, dt.datetime) else azi) - dt.timedelta(days=zile)).isoformat()
+    c = {"neg": 0, "neu": 0, "poz": 0}
+    for d, t in pts:
+        if d >= lim:
+            c[t] += 1
+    return c
+
+
+def indice(c):
+    """De la -100 (toate negative) la +100 (toate pozitive)."""
+    tot = sum(c.values())
+    return round(100.0 * (c["poz"] - c["neg"]) / tot) if tot else 0
+
+
+CSS = """
+.tr-leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--ink2);margin-bottom:8px}
+.tr-leg i,.tr-k i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.tr-ch{display:flex;align-items:flex-end;gap:5px;border-bottom:1px solid var(--line);padding-top:4px}
+.tr-c{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;outline:none}
+.tr-st{width:100%;max-width:26px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;gap:2px}
+.tr-st i{display:block;width:100%;min-height:3px}.tr-st i:first-child{border-radius:4px 4px 0 0}
+.tr-c small{font-size:10px;color:var(--muted);margin-top:4px;white-space:nowrap;transform:translateY(100%);position:relative;top:-2px}
+.tr-c:hover .tr-st,.tr-c:focus .tr-st{filter:brightness(1.1);box-shadow:0 0 0 2px #c7d2fe;border-radius:4px}
+.tr-ch{margin-bottom:22px}
+i.tr-neg{background:#d63c3d}i.tr-neu{background:#b8bfca}i.tr-poz{background:#2370cd}
+.tr-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.tr-dot.neg{background:#d63c3d}.tr-dot.neu{background:#b8bfca}.tr-dot.poz{background:#2370cd}
+.tr-k{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;margin:10px 0 2px}.tr-k b{font-variant-numeric:tabular-nums}
+.tr-tip{position:fixed;z-index:50;pointer-events:none;background:#0f172a;color:#fff;font-size:12.5px;padding:7px 10px;border-radius:8px;max-width:260px;box-shadow:0 8px 20px -8px rgba(15,23,42,.6)}
+/* pagina comparativă */
+.tr-per{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.tr-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+table.tr-t{width:100%;border-collapse:collapse;font-size:14px}
+.tr-t th{text-align:left;font:600 11.5px var(--font);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding:10px 10px;border-bottom:1px solid var(--line);white-space:nowrap;background:#f8fafc}
+.tr-t td{padding:8px 10px;border-top:1px solid var(--line2);vertical-align:middle}
+.tr-t td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tr-t tr:hover td{background:#f5f7ff}.tr-t a{white-space:nowrap}
+.tr-bar{display:flex;gap:2px;height:12px;min-width:120px}.tr-bar i{display:block;height:100%}.tr-bar i:first-child{border-radius:3px 0 0 3px}.tr-bar i:last-child{border-radius:0 3px 3px 0}
+.tr-hm td.c{width:34px;min-width:34px;height:26px;padding:0;text-align:center;font-size:11.5px;font-variant-numeric:tabular-nums;border:2px solid #fff;border-radius:6px}
+.tr-hm th.c{font-size:10px;text-transform:none;letter-spacing:0;padding:8px 2px;text-align:center}
+@media (max-width:560px){.tr-t:not(.tr-hm) th:nth-child(3),.tr-t:not(.tr-hm) td:nth-child(3){display:none}.tr-t td,.tr-t th{padding:8px 6px}}
+.tr-idx{font-weight:700}.tr-idx.neg{color:#b42324}.tr-idx.poz{color:#1b5fb4}
+"""
+
+# sugestie la atingere / hover pentru coloanele graficului și celulele hărții (titlul elementului, fără biblioteci)
+JS = r"""
+(function(){var tip=null;function show(el,x,y){if(!tip){tip=document.createElement('div');tip.className='tr-tip';document.body.appendChild(tip)}
+tip.textContent=el.getAttribute('aria-label')||el.dataset.tip;tip.style.display='block';var w=tip.offsetWidth;tip.style.left=Math.max(8,Math.min(innerWidth-w-8,x-w/2))+'px';tip.style.top=Math.max(8,y-tip.offsetHeight-12)+'px'}
+function hide(){if(tip)tip.style.display='none'}
+document.addEventListener('mouseover',function(e){var el=e.target.closest&&e.target.closest('.tr-c,[data-tip]');if(el){if(el.title){el.removeAttribute('title')}show(el,e.clientX,e.clientY)}else hide()});
+document.addEventListener('mousemove',function(e){var el=e.target.closest&&e.target.closest('.tr-c,[data-tip]');if(el)show(el,e.clientX,e.clientY)});
+document.addEventListener('focusin',function(e){var el=e.target.closest&&e.target.closest('.tr-c,[data-tip]');if(el){var r=el.getBoundingClientRect();if(el.title)el.removeAttribute('title');show(el,r.left+r.width/2,r.top)}});
+document.addEventListener('focusout',hide);document.addEventListener('scroll',hide,true);})();
+"""

@@ -4,7 +4,6 @@ inclus local), cronologie filtrabilă pe ani, căutare în știri. Totul funcți
 import html
 import json
 import re
-from collections import Counter
 
 E = html.escape
 
@@ -107,24 +106,22 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
     if p.get("variants"):
         cards += '<div class="fc wide">%s<div><span>Variante ale numelui</span><b>%s</b></div></div>' % (
             ic("users"), " ".join('<em class="var">%s</em>' % E(v) for v in p["variants"]))
-    # activitate în presă pe luni (ultimele 12)
-    y, m = azi.year, azi.month
-    luni = []
-    for _ in range(12):
-        luni.append("%04d-%02d" % (y, m))
-        m -= 1
-        if not m:
-            y, m = y - 1, 12
-    luni.reverse()
-    cnt = Counter((x.get("data") or "")[:7] for x in ms)
-    mx = max([cnt[k] for k in luni] + [1])
-    LN = ["ian", "feb", "mar", "apr", "mai", "iun", "iul", "aug", "sep", "oct", "noi", "dec"]
-    bars = "".join('<div class="bar" title="%s: %d"><i style="--h:%d%%"></i><small>%s</small></div>'
-                   % (k, cnt[k], round(100 * cnt[k] / mx), LN[int(k[5:]) - 1]) for k in luni)
+    # trendul tonului știrilor pe săptămâni (ultimele 12): cât de vizată e persoana și în ce fel
+    import ton
+    pts = ton.puncte(subiecte if subiecte is not None else ms, c["nume"])
+    sapt = ton.pe_saptamani(pts, azi, 12)
+    r30 = ton.rezumat(pts, azi, 30)
+    idx = ton.indice(r30)
     ov = ('<div class="cols"><div class="card2"><h3>%s Date de identificare</h3><div class="fcs">%s</div></div>'
-          '<div class="card2"><h3>%s Activitate în presă · 12 luni</h3><div class="bars">%s</div>'
-          '<p class="muted small">Numărul de articole găsite de monitorizare în fiecare lună.</p></div></div>'
-          % (ic("id"), cards, ic("news"), bars))
+          '<div class="card2"><h3>%s Trendul știrilor · 12 săptămâni</h3>%s'
+          '<div class="tr-k"><span>Ultimele 30 de zile:</span><span><i class="tr-dot neg"></i><b>%d</b> negative</span>'
+          '<span><i class="tr-dot neu"></i><b>%d</b> neutre</span><span><i class="tr-dot poz"></i><b>%d</b> pozitive</span>'
+          '<span>indice ton <b class="tr-idx %s">%+d</b></span></div>'
+          '<p class="muted small">Subiecte de presă pe săptămâni (același subiect în mai multe publicații o singură dată), după tonul față de persoană: '
+          'negativ = sancțiuni, acuzații, dosare, rețineri; pozitiv = achitări, anularea sancțiunilor, sprijin. Clasificare automată după cuvinte-cheie, '
+          'orientativă; fără postările din canalele proprii. <a href="/trend/">Compară toate persoanele →</a></p></div></div>'
+          % (ic("id"), cards, ic("news"), ton.grafic(sapt), r30["neg"], r30["neu"], r30["poz"],
+             "neg" if idx < 0 else ("poz" if idx > 0 else ""), idx))
     if bio:  # biografie cronologică, cu accent pe ce i se reproșează, fiecare punct cu sursele lui
         ov += ('<div class="card2 bio"><h3>%s Biografie cronologică și acuzații</h3><div class="tl">%s</div>'
                '<p class="muted small">Punctele marcate „acuzare” redau afirmațiile procurorilor, hotărârile nedefinitive sau motivarea '
@@ -218,8 +215,8 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
         head = head.replace('<div class="dos-code">DOSAR %02d / %02d' % (i, n_total), '<div class="dos-code">PERSOANĂ CONEXĂ %s' % E(str(c["n"])), 1)
     return ('<div class="dossier"><p class="small"><a href="%s">← %s</a></p>%s%s'
             '<div class="note">%s</div><div class="tabs" role="tablist">%s</div>%s</div>'
-            '<script src="/js/cytoscape.min.js"></script><script>%s</script>'
-            % ("/conexe/" if conex else "/", "Persoane conexe" if conex else "Toate persoanele", head, kpi, E(disclaimer), nav, panes, JS))
+            '<script src="/js/cytoscape.min.js"></script><script>%s</script><script>%s</script>'
+            % ("/conexe/" if conex else "/", "Persoane conexe" if conex else "Toate persoanele", head, kpi, E(disclaimer), nav, panes, JS, ton.JS))
 
 
 JS = r"""
