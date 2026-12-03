@@ -28,8 +28,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - name: Ora Chișinăului (iarna/vara)
         run: |
@@ -85,6 +85,8 @@ jobs:
         if: ${{ env.RUN == 'monitorizare' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          # doar rezerva de traducere (Claude Haiku), când Google Translate nu răspunde; maximum 60 de titluri pe rulare
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: cd "$APP" && python3 -I monitor.py
       - name: Salvează memoria și dosarele de mențiuni
         if: ${{ env.RUN != 'test-telegram' && env.RUN != 'nimic' }}

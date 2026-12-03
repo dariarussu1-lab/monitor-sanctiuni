@@ -73,6 +73,8 @@
       "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX:32023R0888",
       "extract": "eurlex_relations",
       "_nota_extract": "Se compară doar tabelul „Modificat prin / Rectificat prin” (actele noi care modifică actul), nu meniurile sau textul paginii.",
+      "min_lines": 10,
+      "_nota_min_lines": "Actul are peste 40 de modificări. Dacă EUR-Lex întoarce o pagină de verificare anti-robot (fără tabel), rularea păstrează instantaneul vechi și semnalează problema, în loc să-l șteargă și să piardă următoarea modificare.",
       "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"]
     },
     {
@@ -82,6 +84,8 @@
       "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX:32023D0891",
       "extract": "eurlex_relations",
       "_nota_extract": "Se compară doar tabelul „Modificat prin / Rectificat prin” (actele noi care modifică actul), nu meniurile sau textul paginii.",
+      "min_lines": 10,
+      "_nota_min_lines": "Actul are peste 40 de modificări. Dacă EUR-Lex întoarce o pagină de verificare anti-robot (fără tabel), rularea păstrează instantaneul vechi și semnalează problema, în loc să-l șteargă și să piardă următoarea modificare.",
       "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"]
     },
     {
