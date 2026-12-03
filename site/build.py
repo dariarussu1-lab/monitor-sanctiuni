@@ -133,6 +133,9 @@ def mentions(pid):
 
 
 MENT = {c["id"]: mentions(c["id"]) for c in CATALOG + CONEXE}
+sys.path.insert(0, SITE)
+import ton  # noqa: E402  tonul știrilor și trendul
+ton.incarca_manual(CONT)
 
 
 def subiecte(ms):
@@ -172,6 +175,15 @@ def subiecte(ms):
         princ = min(toate, key=cheie)
         out.append(dict(princ, _alte=[y for y in toate if y is not princ]))
     return sorted(out, key=lambda x: x.get("data", ""), reverse=True)
+_SUB = {}
+
+
+def subiecte_p(pid):
+    if pid not in _SUB:
+        _SUB[pid] = subiecte(MENT[pid])
+    return _SUB[pid]
+
+
 AZI = now_chisinau()
 LIMITA30 = (AZI.date() - dt.timedelta(days=30)).isoformat()
 
@@ -290,7 +302,8 @@ small,.stage small{color:#475569!important}
 #topbar-osint a{color:#fff!important;text-decoration:none!important}#topbar-osint a:hover{text-decoration:underline!important}
 """
 
-NAV = [("/", "Persoane"), ("/conexe/", "Persoane conexe"), ("/conexiuni/", "Conexiuni"), ("/stiri.html", "Știri"), ("/rapoarte/", "Sumare lunare"),
+NAV = [("/", "Persoane"), ("/conexe/", "Persoane conexe"), ("/conexiuni/", "Conexiuni"), ("/stiri.html", "Știri"), ("/trend/", "Trend știri"),
+       ("/rapoarte/", "Sumare lunare"),
        ("/registru/raport.html", "Raport"), ("/registru/acte.html", "Acte normative"),
        ("/registru/evenimente.html", "Evenimente"), ("/registru/surse.html", "Surse"), (EXCEL, "⬇ Excel")]
 
@@ -299,7 +312,7 @@ DISCLAIMER = ("Persoanele fără condamnare definitivă sunt prezumate nevinovat
               "publicație nu confirmă conținutul acesteia.")
 
 
-GRUPURI = [("Registru", NAV[:5]), ("Documente", NAV[5:9])]
+GRUPURI = [("Registru", NAV[:6]), ("Documente", NAV[6:10])]
 _m = re.match(r"\[(.+?)\]\s*(.+)", TITLU)
 BRAND = (_m.group(1), _m.group(2)) if _m else (TITLU, "")
 
@@ -356,8 +369,10 @@ def news_item(x, show_person=None):
                                            for y in alte[:6])
     if x.get("neverificat") or x.get("tip") == "telegram":  # postare Telegram: neverificată editorial
         extra = ' · <i title="Postare Telegram, neverificată editorial">neverificat</i>' + extra
-    return ('<li><a href="%s" rel="noopener" target="_blank">%s</a><div class="meta">%s · %s%s%s</div></li>'
-            % (E(x.get("link", "")), E(x.get("titlu", "")), fmt_date(x.get("data", "")),
+    t, cuv = ton.ton(x)
+    dot = '<span class="tr-dot %s" title="Ton: %s%s"></span>' % (t, ton.ETICHETA[t], (" (" + ", ".join(dict.fromkeys(cuv))[:80] + ")") if cuv else "")
+    return ('<li>%s<a href="%s" rel="noopener" target="_blank">%s</a><div class="meta">%s · %s%s%s</div></li>'
+            % (dot, E(x.get("link", "")), E(x.get("titlu", "")), fmt_date(x.get("data", "")),
                E(x.get("publicatie", "")), extra, who))
 
 
@@ -467,7 +482,7 @@ def build_person(i, c, conex=False):
     fp = os.path.join(CONT, "fise", pid + ".html")
     doc = open(fp, encoding="utf-8").read() if os.path.exists(fp) else ""
     body = profil.build(i, len(CONEXE if conex else CATALOG), c, p, ms, count30(pid), cx, doc, avatar(c, True), news_item, rows,
-                        DISCLAIMER, AZI, subiecte=subiecte(ms), conex=conex,
+                        DISCLAIMER, AZI, subiecte=subiecte_p(pid), conex=conex,
                         bio=c.get("biografie"), conturi=conturi_html(c.get("conturi"), "ct-t"))
     write("persoane/%s/index.html" % pid, page(c["nume"], body, c["rezumat"]))
 
@@ -627,6 +642,85 @@ def build_news():
             'h.classList.toggle("hidden",!ul.querySelector("li:not(.hidden)"))})});</script>'
             % (len(news), opts, "".join(groups) or '<p class="muted">Nicio știre încă.</p>'))
     write("stiri.html", page("Știri", body))
+
+
+def build_trend():
+    """Pagina comparativă: cine e mai vizat de știri și în ce ton, pe perioade și pe săptămâni."""
+    pers = [(c, False) for c in sorted(CATALOG, key=lambda c: c["n"])] + [(c, True) for c in CONEXE]
+    sapt = ton.saptamani(AZI, 12)
+    date, randuri = {}, []
+    for c, conex in pers:
+        pts = ton.puncte(subiecte_p(c["id"]), c["nume"])
+        date[c["id"]] = {"n": c["nume"], "x": 1 if conex else 0, "d": [[d, t] for d, t in pts]}
+        w = ton.pe_saptamani(pts, AZI, 12)
+        randuri.append((sum(x["neg"] for x in w[-5:]), sum(x["neg"] + x["neu"] + x["poz"] for x in w), c, conex, w))
+    randuri.sort(key=lambda r: (-r[0], -r[1], r[2]["nume"]))
+    mx = max([x["neg"] for r in randuri for x in r[4]] + [1])
+    ramp = ["#fbe3e3", "#f6bcbc", "#ef9191", "#e46262", "#d63c3d", "#b42324"]  # roșu, de la puțin la mult (doar negative)
+
+    def cel(x, nume):
+        fin = x["s"] + dt.timedelta(days=6)
+        tip = "%s · %s–%s: %d negative, %d neutre, %d pozitive" % (nume, x["s"].strftime("%d.%m"), fin.strftime("%d.%m"), x["neg"], x["neu"], x["poz"])
+        if not x["neg"]:
+            bg, fg = ("#f1f5f9" if (x["neu"] or x["poz"]) else "#fff"), "#94a3b8"
+            txt = "·" if (x["neu"] or x["poz"]) else ""
+        else:
+            k = min(len(ramp) - 1, int((len(ramp) - 1) * x["neg"] / mx + 0.999)) if mx > 1 else len(ramp) - 2
+            bg, fg, txt = ramp[k], ("#fff" if k >= 3 else "#7f1d1d"), str(x["neg"])
+        return '<td class="c" style="background:%s;color:%s" data-tip="%s" tabindex="0">%s</td>' % (bg, fg, E(tip), txt)
+
+    hm = "".join('<tr><td><a href="/persoane/%s/">%s</a>%s</td>%s<td class="n">%d</td></tr>'
+                 % (c["id"], E(c["nume"]), ' <span class="chip">conex</span>' if conex else "",
+                    "".join(cel(x, c["nume"]) for x in w), tot)
+                 for _, tot, c, conex, w in randuri if tot)
+    fara = [c["nume"] for _, tot, c, _, _ in randuri if not tot]
+    body = ('<h1>Trendul știrilor pe persoane</h1>'
+            '<p class="muted">Cine este mai vizat de presă într-o anumită perioadă și în ce ton. Se numără <b>subiectele</b> găsite de monitorizare '
+            '(același subiect în mai multe publicații sau în română și rusă o singură dată), fără postările din canalele proprii ale persoanei.</p>'
+            '<div class="note">Tonul e stabilit automat, după cuvinte-cheie din titluri (română și rusă): <b>negativ</b> = sancțiuni, acuzații, dosare, '
+            'rețineri, condamnări, scheme; <b>pozitiv</b> = achitări, anularea sancțiunilor, eliberare, sprijin; <b>neutru</b> = restul. Este orientativ: '
+            'punctul colorat de lângă fiecare știre (la Presă și Știri) arată tonul ales, iar greșelile se corectează în '
+            '<code>site/continut/ton_manual.json</code>.</div>'
+            '<h2>Clasament pe perioadă</h2><div class="tr-per" role="group" aria-label="Perioada">'
+            '<button class="yr" data-z="7">7 zile</button><button class="yr on" data-z="30">30 de zile</button>'
+            '<button class="yr" data-z="90">90 de zile</button><button class="yr" data-z="0">Toată perioada</button>'
+            '<label class="small muted" style="margin-left:8px"><input type="checkbox" id="trx" checked> include persoanele conexe</label></div>'
+            '<div class="tr-leg"><span><i class="tr-neg"></i>negative</span><span><i class="tr-neu"></i>neutre</span><span><i class="tr-poz"></i>pozitive</span></div>'
+            '<div class="tr-wrap"><table class="tr-t"><thead><tr><th>#</th><th>Persoană</th><th>Distribuție</th><th class="n">Negative</th>'
+            '<th class="n">Neutre</th><th class="n">Pozitive</th><th class="n">Total</th><th class="n" title="de la −100 (toate negative) la +100 (toate pozitive)">Indice ton</th></tr></thead>'
+            '<tbody id="trb"></tbody></table></div><p class="muted small" id="tri"></p>'
+            '<h2>Știri negative pe săptămâni · ultimele 12</h2>'
+            '<p class="muted small">Fiecare celulă = numărul de subiecte negative din săptămâna respectivă (luni–duminică); cu cât mai închisă, cu atât mai multe. '
+            '„·” = doar știri neutre sau pozitive. Ordonat după știrile negative din ultimele 5 săptămâni.</p>'
+            '<div class="tr-wrap"><table class="tr-t tr-hm"><thead><tr><th>Persoană</th>%s<th class="n">Total</th></tr></thead><tbody>%s</tbody></table></div>'
+            '%s<script>window.__TR=%s;</script><script>%s</script><script>%s</script>'
+            % ("".join('<th class="c">%s</th>' % w.strftime("%d.%m") for w in sapt), hm,
+               '<p class="muted small">Fără știri în ultimele 12 săptămâni: %s.</p>' % E(", ".join(fara)) if fara else "",
+               json.dumps({"azi": AZI.date().isoformat(), "p": date}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
+               TREND_JS, ton.JS))
+    write("trend/index.html", page("Trend știri", body, "Trendul știrilor negative și pozitive pe persoane"))
+
+
+TREND_JS = r"""
+(function(){var T=window.__TR,tb=document.getElementById('trb'),info=document.getElementById('tri'),cx=document.getElementById('trx'),z=30;
+var C={neg:'#d63c3d',neu:'#b8bfca',poz:'#2370cd'};
+function lim(z){if(!z)return '';var d=new Date(T.azi+'T12:00:00');d.setDate(d.getDate()-z);return d.toISOString().slice(0,10)}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function run(){var l=lim(z),rows=[],mx=1;
+ for(var id in T.p){var p=T.p[id];if(p.x&&!cx.checked)continue;var k={neg:0,neu:0,poz:0};
+  p.d.forEach(function(e){if(e[0]>=l)k[e[1]]++});k.t=k.neg+k.neu+k.poz;if(!k.t)continue;k.id=id;k.n=p.n;k.x=p.x;rows.push(k);if(k.t>mx)mx=k.t}
+ rows.sort(function(a,b){return b.neg-a.neg||b.t-a.t||a.n.localeCompare(b.n)});
+ tb.innerHTML=rows.map(function(k,i){var ix=Math.round(100*(k.poz-k.neg)/k.t),
+  bar=['neg','neu','poz'].filter(function(t){return k[t]}).map(function(t){return '<i style="width:'+(100*k[t]/mx).toFixed(1)+'%;background:'+C[t]+'"></i>'}).join('');
+  var tip=esc(k.n)+': '+k.neg+' negative, '+k.neu+' neutre, '+k.poz+' pozitive';
+  return '<tr><td class="n">'+(i+1)+'</td><td><a href="/persoane/'+k.id+'/">'+esc(k.n)+'</a>'+(k.x?' <span class="chip">conex</span>':'')+'</td>'+
+  '<td><div class="tr-bar" data-tip="'+tip+'" tabindex="0">'+bar+'</div></td><td class="n"><b>'+k.neg+'</b></td><td class="n">'+k.neu+'</td><td class="n">'+k.poz+'</td><td class="n">'+k.t+'</td>'+
+  '<td class="n"><span class="tr-idx '+(ix<0?'neg':ix>0?'poz':'')+'">'+(ix>0?'+':'')+ix+'</span></td></tr>'}).join('')||'<tr><td colspan="8" class="muted">Nicio știre în perioada aleasă.</td></tr>';
+ info.textContent=rows.length+' persoane cu știri '+(z?'în ultimele '+z+' zile':'în toată perioada monitorizată')+'. Ordonat după numărul de știri negative.'}
+[].forEach.call(document.querySelectorAll('[data-z]'),function(b){b.onclick=function(){z=+b.dataset.z;
+ [].forEach.call(document.querySelectorAll('[data-z]'),function(o){o.classList.toggle('on',o===b)});run()}});
+cx.onchange=run;run();})();
+"""
 
 
 def md_inline(s):
@@ -848,7 +942,7 @@ def main():
     os.makedirs(OUT)
     sys.path.insert(0, SITE)
     import profil
-    write("stil.css", CSS + profil.CSS)
+    write("stil.css", CSS + profil.CSS + ton.CSS)
     shutil.copy(os.path.join(SITE, "fonturi.css"), os.path.join(OUT, "fonturi.css"))
     # Cloudflare: nimic nu se indexează, nimic nu se păstrează în cache-uri publice
     write("_headers", "/*\n  X-Robots-Tag: noindex, nofollow\n  Cache-Control: private, no-cache\n  Referrer-Policy: no-referrer\n")
@@ -867,6 +961,7 @@ def main():
         build_fisa(c)
     build_conexe()
     build_news()
+    build_trend()
     build_reports()
     build_registru()
     build_excel()
