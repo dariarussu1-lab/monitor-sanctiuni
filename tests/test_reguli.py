@@ -363,6 +363,39 @@ check("o altă postare Canal5 despre Furtună în aceeași zi rămâne separată
                        m.dt.datetime(2026, 12, 3, 19, 0, tzinfo=m.dt.timezone.utc), hits=[9]) is None, True)
 os.environ["MONITOR_NO_TRANSLATE"] = "1"
 
+# 23b. (04.12) traducerile tăiate (Haiku gândea și rămânea fără max_tokens) nu se mai păstrează
+os.environ.pop("MONITOR_NO_TRANSLATE", None)
+check("tăiat: un singur cuvânt din titlu", m.looks_cut("Stoianoglo", "Стояногло выиграл, но может проиграть? Кто возьмет Гагаузию, и при чем тут Шор"), True)
+check("tăiat: paranteză deschisă", m.looks_cut("Maryland Eastern Shore Hawks (", "Мэриленд Истерн Шор Хокс (жен) - Колорадо Буфалос (жен): прогнозы 28 ноября 2026, ставки Баскетбол WNCAA"), True)
+check("tăiat: ghilimele deschise", m.looks_cut("Spătaru, după transmiterea dosarului lui Șor în instanță: „Am", 'Спэтару после передачи в суд дела Шора: "Я была агентом под прикрытием"'), True)
+check("traducere întreagă: nu e tăiată", m.looks_cut("Spătaru, după transmiterea dosarului lui Șor în instanță: „Am fost agent sub acoperire”", 'Спэтару после передачи в суд дела Шора: "Я была агентом под прикрытием"'), False)
+check("titlu scurt tradus scurt: nu e tăiat", m.looks_cut("💸 Să fie investigați toți banii", "💸 Пусть расследуют все деньги"), False)
+_orig = "Стояногло выиграл, но может проиграть? Кто возьмет Гагаузию, и при чем тут Шор"
+_full = "Stoianoglo a câștigat, dar ar putea pierde? Cine ia Găgăuzia și ce legătură are Șor"
+_st = {"tr_cache": {m.hashlib.sha1(_orig.encode()).hexdigest()[:16]: "Stoianoglo"}}
+m._tr_google = lambda text: ("Stoianoglo", "ru")
+m._TR_COUNT[0] = 0
+check("traducerea tăiată nu e întoarsă și nici păstrată", (m.to_ro(_st, _orig), len(_st["tr_cache"])), ("", 0))
+m._tr_google = lambda text: (_full, "ru")
+check("se traduce din nou, întreg", m.to_ro(_st, _orig), _full)
+_p = os.path.join(m.DATA, "mentiuni", "98-test.json")
+m.save_json(_p, [{"data": "2026-11-16", "tip": "stire", "titlu": "Stoianoglo", "titlu_original": _orig, "link": "https://x.md/a", "publicatie": "x"}])
+_st = {}
+m.translate_mentions(_st, type("M", (), {"persons": []})())
+_x = m.load_json(_p, [])[0]
+check("dosar: titlul tăiat e refăcut din original", (_x["titlu"], _x.get("titlu_original")), (_full, _orig))
+os.remove(_p)
+os.remove(_p[:-5] + ".md") if os.path.exists(_p[:-5] + ".md") else None
+os.environ["MONITOR_NO_TRANSLATE"] = "1"
+
+# 23c. (04.12, aprobat de utilizatoare) „Eastern Shore”/„Истерн Шор” nu e Șor
+_pers = json.load(open(os.path.join(os.path.dirname(m.__file__), "persons.json"), encoding="utf-8"))
+_mt = m.Matcher(_pers)
+check("pronosticul sportiv cu „Истерн Шор” nu e despre Șor",
+      _mt.in_text("Мэриленд Истерн Шор Хокс (жен) - Колорадо Буфалос (жен): прогнозы 28 ноября 2026, ставки Баскетбол WNCAA"), [])
+check("știrea reală despre Șor rămâne", _mt.in_text("Имущество Шора на 31,5 млн леев выставят на аукцион в Кишиневе"), [1])
+check("Șor numit lângă „Eastern Shore” rămâne", _mt.in_text("Eastern Shore și Ilan Șor, în Moldova"), [1])
+
 # 24. (03.12) EUR-Lex prin Cellar/SPARQL; presa de stat rusă marcată
 def _fake_sparql(url):
     if "amends" in m.urllib.parse.unquote_plus(url):

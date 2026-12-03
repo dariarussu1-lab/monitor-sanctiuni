@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 03.12.2026 23:12. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 00:14. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -21,7 +21,6 @@ Actualizat automat: 03.12.2026 23:12. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-29 | stire | [(video) Spatari: „Datoria de stat o vor plăti copiii și nepoții noștri.” Chicu: „Cui îi citești lecții? «Șefinea» ta a votat 14 miliarde garanții pentru băncile lui Șor în 2014”](https://unimedia.info/ro/news/4b058fe4138cd87a/video-spatari-datoria-de-stat-o-vor-plati-copiii-si-nepotii-nostri-chicu-cui-ii-citesti-lectii-sefinea-ta-a-votat-14-miliarde-garantii-pentru-bancile-lui-sor-in-2014.html) | Unimedia | — |
 | 2026-11-29 | stire | [Marcel Dumbravan, despre dosarul lui Șor: „Sîntem pe ultima sută de metri”](https://noi.md/md/politica/marcel-dumbravan-despre-dosarul-lui-sor-sintem-pe-ultima-suta-de-metri?mibextid) | noi.md | — |
 | 2026-11-28 | stire | [Proprietățile de lux ale lui Ilan Șor, scoase la licitație. Cât valorează imobilele din Chișinău](https://evz.ro/proprietatile-de-lux-ale-lui-ilan-sor-scoase-la-licitatie-cat-valoreaza-imobilele-din-chisinau.html) | Evenimentul Zilei | — |
-| 2026-11-28 | stire | [Maryland Eastern Shore Hawks (](https://kushvsporte.ru/event/7123323-merilend-istern-shor-hoks-zhen-kolorado-bufalos-zhen) | Лига прогнозов на спорт | — |
 | 2026-11-27 | stire | [Luxul lui Șor, scos la licitație. Imagini EXCLUSIVE din interiorul imobilelor: cinci dormitoare, birou din lemn și garderobă uriașă - GALERIE FOTO](https://protv.md/actualitate/luxul-de-altadata-se-masoara-acum-in-preturi-de-licitatie-imagini-exclusive-din-imobilele-fugarului-ilan-sor-scoase-la-vanzare-galerie-foto---2772987.html) | PRO TV Chisinau | — |
 | 2026-11-27 | stire | [/ВИДЕО/ «Сетка Шора» снова выходит на выборы? ЦИК сообщила о риске подкупа избирателей в Гагаузии](https://tv8.md/ru/2026/11/27/video-setka-shora-snova-vikhodit-na-vibori-tsik-soobshchila-o-riske-podkupa-izbiratelei-v-gagauzii/313361) | TV8.md | — |
 | 2026-11-26 | stire | [Alertă înaintea turului 2 al alegerilor din Găgăuzia: Rețeaua lui Șor s-ar reactiva pentru a mobiliza votanții](https://tv8.md/2026/11/26/alerta-inaintea-turului-2-al-alegerilor-din-gagauzia-reteaua-lui-sor-s-ar-reactiva-pentru-a-mobiliza-votantii/313347) | TV8.md | — |
