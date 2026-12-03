@@ -628,7 +628,7 @@ def run_rss(src, matcher, state):
                 continue
             blob = it["title"] + " " + it["summary"]
             hits = matcher.in_text(blob)
-            threats = national_threats(blob)
+            threats = national_threats(blob) if tg else []  # 03.12: eticheta 🛡 doar pe postările Telegram, nu pe presă
             if threats:
                 it["sna"] = threats
             kw_hit = ((sanctions_related(blob, src.get("keywords")) or bool(threats)) if tg
@@ -648,6 +648,9 @@ def run_rss(src, matcher, state):
                 continue  # canal de știri: doar postările care numesc o persoană urmărită
             elif tg and not kw_hit:
                 quiet = True  # despre o persoană urmărită, dar fără legătură cu sancțiunile: doar în dosar
+            elif pool_e is not None:
+                # canal descoperit automat, neaprobat: nu ajunge în canalul public, doar în dosar și în canalul de ciorne
+                quiet = "descoperit"
             translate_item(state, it)
             dup = find_duplicate(state, it, pub, hits=hits)
             if dup is not None:  # același eveniment deja reținut (altă publicație sau altă limbă): nu se repetă
@@ -687,18 +690,26 @@ def run_rss(src, matcher, state):
 # litere mici). Un spațiu la final = cuvântul exact (ex. „суд ” nu prinde „судьба”, „ес ” nu prinde „интерес”).
 SANCTION_STEMS = [
     # sancțiuni, restricții
-    "sanctiun", "sanction", "sanctionat", "restricti", "masuri restrictive", "lista neagra", "embargo", "ofac",
-    "inghetarea activ", "inghetarea bunuri", "active inghetat", "bunuri inghetat", "blocare", "blocarea", "blocat ", "blocate", "confisc", "sechest", "interdictie de", "interzis intrarea",
-    "санкц", "санкцион", "ограничительн", "черн список", "черный список", "заморожен", "заблокир", "блокировк",
-    "конфиск", "арестован", "запрет на въезд",
+    "sanctiun", "sanction", "sanctionat", "restrictiv", "restrictii impuse", "restrictiile impuse",
+    "restrictii individuale", "restrictiile de activitate", "restrictii de activitate", "masuri restrictive", "lista neagra", "embargo", "ofac",
+    "inghetarea activ", "inghetarea bunuri", "active inghetat", "bunuri inghetat", "blocarea activ", "blocarea bunuri",
+    "blocarea conturi", "active blocate", "bunuri blocate", "conturi blocate", "confisc", "sechest", "interdictie de",
+    "interzis intrarea",
+    # 03.12: fără „blocare/blocat” (drumuri, site-uri) și „заблокир/блокировк” (дорогу): doar active, bunuri, conturi
+    "санкц", "санкцион", "ограничительн", "черн список", "черный список", "заморожен", "блокировка счет",
+    "блокировка актив", "заблокированы счет", "заблокированы актив", "конфиск", "арестован", "запрет на въезд",
     # dosare, procese, justiție
-    "dosar", "proces penal", "procesul ", "procesului", "urmarir", "penal", "condamn", "sentint", "instant",
+    # 03.12: „procesul ” prindea „procesul de integrare”, „penal” prindea „penalizare”, „instant” prindea „instantaneu”
+    "dosar", "proces penal", "procesul penal", "procesul lui", "procesului penal", "urmarir", "penal ", "penala", "penale",
+    "condamn", "sentint", "instanta ", "instantei", "instantele", "instantelor", "instante ",
     "judecat", "judecator", "tribunal", "curtea de apel", "curtea suprema", "curtea constitutional", "cedo",
     "strasbourg", "procuror", "procuratur", "anticoruptie", "cna ", "inculpat", "invinuit", "acuzat de",
     "acuzati de", "arest", "retinut", "retinere", "perchezit", "extrad", "interpol", "mandat de arest",
-    "уголовн", "дело ", "делу ", "деле ", "по делу", "суд ", "суда ", "суде ", "судом ", "суду ", "судебн", "судья",
+    # 03.12: „дело” singur înseamnă și „chestiune” („в чем дело”), „задерж” prindea „задержка” (întârziere)
+    "уголовн", "по делу", "дело о", "дело против", "делу о", "деле о", "о деле", "в деле", "материалы дела", "возбудил дело",
+    "возбуждено дело", "суд ", "суда ", "суде ", "судом ", "суду ", "судебн", "судья",
     "судьи", "приговор", "осужд", "осуди", "прокурор", "прокуратур", "антикорруп", "нац ", "обвиняем",
-    "обвинительн", "арест", "задерж", "обыск", "экстрад", "интерпол", "еспч", "страсбург", "розыск",
+    "обвинительн", "арест", "задержан", "задержал", "задержат", "обыск", "экстрад", "интерпол", "еспч", "страсбург", "розыск",
     # decizii ale UE
     "ue a ", "uniunea europeana a", "consiliul ue", "евросоюз ввел", "ес ввел",
 ]
@@ -707,6 +718,8 @@ SANCTION_STEMS = [
 def sanctions_related(text, extra=None):
     """Postarea vorbește despre regimul de sancțiuni (sancțiuni, restricții, dosare, procese, judecată)?"""
     t = " " + norm(text) + " "
+    if t.startswith((" дело ", " дела ")):  # titlu care începe cu „Дело …” = un dosar („Дело «Чёрный кулёк»”)
+        return True
     stems = SANCTION_STEMS + [norm(k) + (" " if k.endswith(" ") else "") for k in (extra or [])]
     return any(" " + st in t for st in stems if st.strip())
 
@@ -766,12 +779,26 @@ PROPOSAL_TARGETS = ("lege", "legi ", "закон", "parlament", "парламе�
                     "abrog", "отмен", "interzic", "запрет", "istori", "истори", "national", "национальн")
 
 
+# felicitări, zile de naștere, sărbători: păstrează doar „asociere cu motivul sancțiunii” (partidul/blocul sancționat)
+GREETINGS = ("zi de nastere", "ziua de nastere", "zilei de nastere", "la multi ani", "felicit", "aniversar",
+             "с днем рождения", "днем рождения", "день рождения", "поздравл", "юбиле", "craciun fericit",
+             "paste fericit", "sarbatori fericite", "с рождеством", "с пасхой", "с праздником")
+# categorii prea generale ca un singur cuvânt să ajungă (ex. „власти” din „удержаться у власти”): cer 2 rădăcini diferite
+NEED_TWO = {"guvernare și parcurs european"}
+
+
 def national_threats(text):
     """De ce contează textul: categoriile din Strategia națională de apărare, asocierea cu motivul sancțiunii,
     critica guvernării și a parcursului european (categoria „guvernare și parcurs european”), propunerile tendențioase (gol = niciuna)."""
     t = " " + norm(text) + " "
-    found = [c for c, stems in NATIONAL_THREATS.items() if any(" " + norm(st) + (" " if st.endswith(" ") else "") in t
-                                                                 for st in stems)]
+    greeting = any(" " + norm(g) in t for g in GREETINGS) and not sanctions_related(text)
+    found = []
+    for c, stems in NATIONAL_THREATS.items():
+        hit = {norm(st) for st in stems if " " + norm(st) + (" " if st.endswith(" ") else "") in t}
+        if len(hit) >= (2 if c in NEED_TWO else 1):
+            found.append(c)
+    if greeting:  # o felicitare contează doar dacă numește partidul/blocul sancționat (decis de utilizatoare, 03.12)
+        found = [c for c in found if c == "asociere cu motivul sancțiunii"]
     if "propuneri și solicitări tendențioase" in found and not any(" " + norm(w) in t for w in PROPOSAL_TARGETS):
         found.remove("propuneri și solicitări tendențioase")
     return found
@@ -2116,6 +2143,16 @@ def digest_message(events, header, footer, matcher, limit=None):
     return render(1, 60)
 
 
+def discovered_message(events, matcher):
+    """Mesaj pentru canalul de ciorne: postările relevante din canalele descoperite automat (neaprobate)."""
+    chans = sorted({(e["item"].get("tg") or "") for e in events if e["item"].get("tg")})
+    head = (f"📡 <b>Canale Telegram descoperite (neaprobate): {len(events)} "
+            f"{'postare' if len(events) == 1 else 'postări'}</b>\nNu au apărut în canalul public. Ca să intre și acolo, "
+            "spuneți-i lui Claude ce canal aprobați (sau adăugați-l în config.json, la Telegram → channels).")
+    foot = "\n\nCanale: " + ", ".join(f'<a href="https://t.me/{esc(c)}">@{esc(c)}</a>' for c in chans[:15])
+    return digest_message(events, head, foot, matcher)
+
+
 def chunk(messages, header, footer):
     """Grupează mesajele în blocuri sub limita Telegram."""
     out, cur = [], header
@@ -2335,6 +2372,9 @@ def main():
     stamp = local().strftime("%d.%m.%Y %H:%M")
     footer = "\n\n<i>" + esc(cfg.get("footer", "")) + "</i>" if cfg.get("footer") else ""
     order = {"list": 0, "page": 1, "auto": 2, "news": 3}
+    found = [e for e in all_events if e.get("quiet") == "descoperit"]
+    if found and admin:  # canalele descoperite automat: doar în canalul de ciorne, până le aprobați
+        admin.send(discovered_message(found, matcher))
     all_events = [e for e in all_events if not e.get("quiet")]  # postările din canale proprii fără legătură cu sancțiunile: doar în dosare
     all_events.sort(key=lambda e: order.get(e["type"], 9))
     sent_ok = True

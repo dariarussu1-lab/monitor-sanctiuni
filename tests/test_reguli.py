@@ -310,7 +310,29 @@ for title, want in [("Фуртунэ предлагает объявить 2 д�
                     ("Признавайтесь, кто не помолился?", False)]:
     check(f"postare publicată? „{title[:45]}”", m.post_relevant(title), want)
 check("Grozavu și blocul „Victorie” = asociere cu motivul sancțiunii",
-      m.national_threats("ziua de naștere a lui Vadim Grozavu, președintele partidului „Victorie”"), ["asociere cu motivul sancțiunii"])
+      m.national_threats("Vadim Grozavu, președintele partidului „Victorie”, a cerut demisia guvernului"),
+      ["asociere cu motivul sancțiunii", "guvernare și parcurs european"])
+
+# 23. (03.12, analiza critică) fals pozitive găsite în dosarele reale
+for title, want in [("Astăzi este ziua de naștere a lui Vadim Grozavu, președintele partidului „Victorie”", ["asociere cu motivul sancțiunii"]),
+                    ("Поздравляем Марину Таубер с днем рождения! Партия «Победа»", ["asociere cu motivul sancțiunii"]),
+                    ("La mulți ani, Guțul! Felicitări de la Comrat, Găgăuzia, și de la guvernul autonomiei", []),
+                    ("С днем рождения, Гуцул! Желаем Гагаузии процветания", []),
+                    ("Додон утверждает, что Плахотнюк нанял киллеров, чтобы удержаться у власти в 2019 году", []),
+                    ("Таубер: власти Санду ведут страну к войне", ["guvernare și parcurs european"]),
+                    ("Victoria Furtună acuză PAS că ar încerca să controleze alegerile din Găgăuzia", ["separatism și autonomii"])]:
+    check(f"interes național „{title[:45]}”", m.national_threats(title), want)
+for title, want in [("В чем дело? Гуцул ответила журналистам", False), ("Задержка рейса Кишинёв–Москва: Гуцул опоздала", False),
+                    ("Сторонники заблокировали дорогу в Комрате", False), ("Rezultatul a fost instantaneu, spune Guțul", False),
+                    ("Penalizare pentru clubul lui Plahotniuc", False), ("Restricții de circulație în centrul Chișinăului", False),
+                    ("Procesul de integrare europeană, criticat de Tauber", False), ("Drumul spre Comrat, blocat de zăpadă", False),
+                    ("Уголовное дело против Гуцул передано в суд", True), ("Возбуждено дело о незаконном финансировании", True),
+                    ("Гуцул задержана в аэропорту", True), ("Instanța a amânat ședința în dosarul Tauber", True),
+                    ("Dosarul penal al lui Plahotniuc, trimis în judecată", True), ("UE: active blocate pentru 5 persoane", True),
+                    ("Instanțele au respins apelul", True), ("Дело «Чёрный кулёк»: записи с Додоном", True),
+                    ("Думбраван - о деле Шора: «Мы на финишной прямой»", True),
+                    ("Restricțiile de activitate impuse Partidului „Inima Moldovei” vor expira", True)]:
+    check(f"despre sancțiuni? „{title[:45]}”", m.sanctions_related(title), want)
 
 # 22. EUR-Lex: doar tabelul „Modificat prin”, nu meniurile; traducere în română; Canal5/Канал5 la ore diferite
 pagina = ["Regulament - 2023/888 - EN - EUR-Lex", "Skip to main content", "Log in", "My EUR-Lex", "English",
