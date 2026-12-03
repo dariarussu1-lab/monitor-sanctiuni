@@ -85,6 +85,12 @@ Un singur mesaj-sinteză per rulare (`"mode": "digest"`), sau câte un mesaj per
 - Dacă trimiterea în Telegram eșuează, starea nu se salvează, deci noutățile se retrimit la rularea următoare.
 - Pentru nume frecvente (Victor Petrov, Iurii Cuznețov) știrile trebuie să conțină și un cuvânt de context (Găgăuzia, Comrat, „Renaștere” etc.), configurabil în `persons.json` → `context_required`.
 
+## Analiza critică automată (din 03.12.2026)
+Cu 30 de minute înainte de fiecare postare (06:45, 11:45, 16:45, 21:45, ora Chișinăului) o sarcină programată Claude
+verifică proiectul, repară singură bugurile clare printr-un PR îmbinat automat de workflow-ul **auto-imbinare** (doar cod și teste, doar dacă workflow-ul **verificare** trece)
+și trimite în canalul privat de ciorne ce are nevoie de aprobarea ta. Detalii: `docs/ANALIZA_AUTOMATA.md`.
+Plasă de siguranță: dacă testele pică la ora postării, monitorul rulează cu ultima versiune stabilă (eticheta `stabil`).
+
 ## De verificat la prima rulare cu internet
 
 Scriptul a fost testat pe fișiere-model, nu pe sursele reale (mediul în care l-am scris nu are acces la internet). La prima rulare reală, verifică în raportul afișat că fiecare sursă are `✓`. Cel mai probabil de ajustat: coloanele listei UK (`name_columns`) și adresele surselor naționale.

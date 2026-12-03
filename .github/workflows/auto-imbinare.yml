@@ -1,0 +1,51 @@
+# Îmbinare automată a reparațiilor făcute de analiza critică automată (docs/ANALIZA_AUTOMATA.md).
+# Se îmbină DOAR un PR care îndeplinește toate condițiile:
+#   - are eticheta „reparatie-automata” și vine dintr-o ramură claude/… a acestui repo;
+#   - verificarea (testele offline + construirea site-ului) a trecut pe ultimul lui commit;
+#   - atinge doar cod și teste (nu config.json, persons.json, persoane conexe, workflow-uri, fișe);
+#   - nu suntem în cele 10 minute dinaintea unei postări (07, 12, 17, 22 :05–:20, ora Chișinăului).
+# Altfel PR-ul rămâne deschis, pentru aprobarea ta.
+name: auto-imbinare
+on:
+  workflow_run:
+    workflows: [verificare]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: "Numărul PR-ului de verificat din nou"
+        type: string
+        required: true
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  imbina:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'pull_request') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      R: ${{ github.repository }}
+    steps:
+      - name: Verifică și îmbină
+        run: |
+          set -e
+          if [ -n "${{ inputs.pr }}" ]; then N="${{ inputs.pr }}"; else
+            N=$(gh api "repos/$R/pulls?state=open&per_page=100" --jq '.[] | select(.head.sha == "${{ github.event.workflow_run.head_sha }}") | .number' | head -1)
+          fi
+          [ -n "$N" ] || { echo "Niciun PR deschis pentru acest commit."; exit 0; }
+          gh api "repos/$R/pulls/$N" > /tmp/pr.json
+          jq -e '.state == "open" and .draft == false and (.head.repo.full_name == env.R) and (.head.ref | startswith("claude/")) and ([.labels[].name] | index("reparatie-automata"))' /tmp/pr.json >/dev/null \
+            || { echo "PR #$N nu e o reparație automată: rămâne pentru aprobare."; exit 0; }
+          SHA=$(jq -r .head.sha /tmp/pr.json)
+          OK=$(gh api "repos/$R/commits/$SHA/check-runs" --jq '[.check_runs[] | select(.name == "teste")] | (length > 0 and all(.conclusion == "success"))')
+          [ "$OK" = "true" ] || { echo "Verificarea nu e verde pe $SHA."; exit 0; }
+          gh api "repos/$R/pulls/$N/files?per_page=100" --jq '.[].filename' > /tmp/files.txt
+          cat /tmp/files.txt
+          if grep -Ev '^(monitor\.py|verifica_linkuri\.py|extract_registry\.py|site/[^/]+\.py|analiza/[^/]+\.py|tests/.*)$' /tmp/files.txt; then
+            echo "PR #$N atinge fișiere care cer aprobarea ta (mai sus): nu îl îmbin."; exit 0
+          fi
+          H=$(TZ=Europe/Chisinau date +%H); M=$(TZ=Europe/Chisinau date +%M)
+          case "$H" in 07|12|17|22) if [ "$M" -ge 5 ] && [ "$M" -le 20 ]; then echo "Prea aproape de postare: nu îmbin acum."; exit 0; fi ;; esac
+          gh api -X PUT "repos/$R/pulls/$N/merge" -f merge_method=squash -f sha="$SHA" --jq .message

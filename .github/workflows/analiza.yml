@@ -1,0 +1,45 @@
+# Notificări din analiza critică automată (rulează cu 30 de minute înainte de fiecare monitorizare).
+# Analiza este făcută de o sarcină programată Claude (instrucțiunile: docs/ANALIZA_AUTOMATA.md);
+# ea pornește acest workflow doar când are ceva de spus: ce a reparat singură și ce îți cere aprobarea.
+# Mesajul ajunge în canalul privat de ciorne (admin_chat_id din config.json), prin botul monitorului.
+name: analiza-critica
+on:
+  workflow_dispatch:
+    inputs:
+      mesaj:
+        description: "Textul notificării (text simplu)"
+        type: string
+        required: true
+      chei:
+        description: "Cheile problemelor semnalate (separate prin virgulă), ca să nu fie trimise din nou"
+        type: string
+        default: ""
+permissions:
+  contents: write
+concurrency: analiza-notificare
+jobs:
+  notifica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Trimite în canalul de ciorne
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          MESAJ: ${{ inputs.mesaj }}
+          CHEI: ${{ inputs.chei }}
+        run: python3 -I analiza/notifica.py
+      - name: Notează problemele trimise
+        run: |
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
+          git add state/analiza_trimise.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "analiza: probleme semnalate $(date -u +%F_%H%M)"
+          for i in 1 2 3 4; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
