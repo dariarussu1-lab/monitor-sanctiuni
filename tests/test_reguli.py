@@ -226,5 +226,56 @@ mx = m.Matcher([{"n": 1, "id": "01-ilan-sor", "name": "Ilan Șor", "variants": [
 check("Șor și Leancă în același titlu", mx.in_text("Iurie Leancă, condamnat în dosarul aeroportului în beneficiul lui Ilan Șor"), [1, "A01"])
 check("lista de sancțiuni cu ambele nume", sorted({n for nm in ["Ilan Șor", "Iurie Leancă"] for n in mx.in_name(nm)}, key=m.nkey), [1, "A01"])
 
+# 18. o rulare cu 18 noutăți (ca la 03.12, 17:18) încape într-un SINGUR mesaj Telegram
+P, T = "2026-12-03T{}:00+00:00", "Telegram · "
+rows = [  # (titlu, persoane, publicație, ora UTC, telegram?, proprietar canal)
+    ("Cornelia Cozonac: „Șor cu toate schemele lui s-a mutat în Kârgâzstan”", [1], "Veridica.md", "08:55", 0, None),
+    ("Neutralitatea nu se apără cu mâinile goale. Falsul Victoriei Furtună despre dronele Republicii Moldova", [9], "RFI", "10:24", 0, None),
+    ("„Maia Sandu votează”: video publicat de Iurie Leancă despre concesionarea aeroportului", [1], "noi.md", "11:05", 0, None),
+    ("Iurie Leancă, surprins la Beijing", [1], "Evenimentul Zilei", "21:34", 0, None),
+    ("«Не получается? Ну так уйди». Ведущие nokta — о приговоре Лянкэ и цене премьерского кресла", [1], "nokta.md", "15:05", 0, None),
+    ("Молдавия приучает граждан к отказу от государственности, заявила Таубер", [6], "Ритм Евразии", "12:30", 0, None),
+    ("„MOLDOVA MARE” DUCE LUPTA PENTRU DREPTATE LA STRASBOURG! JUSTIȚIA CAPTURATĂ DIN ȚARĂ NU NE POATE ÎMPIEDICA SĂ OBȚINEM DREPTATEA!", [9], T + "furtuna", "14:12", 1, 9),
+    ("В Молдове нашли идеального подрядчика для проектирования первой автомагистрали А8", [11], T + "buimistru", "11:38", 1, 11),
+    ("Признавайтесь, кто не помолился?", [11], T + "buimistru", "13:10", 1, 11),
+    ("Astăzi, de Ziua Internațională a Persoanelor cu Dizabilități, vreau să reamintesc câteva lucruri simple, dar foarte importante: fiecare om merită respect, grijă și posibilitatea de a fi auzit", [14, 1], T + "lungu", "13:51", 1, 14),
+    ("Марина Таубер обвинила Санду и Гросу в попытках подорвать молдавскую государственность", [6], T + "Канал5", "12:15", 1, None),
+    ("Фуртунэ предлагает объявить 2 декабря национальным праздником и ввести в школах предмет «История Молдовы»", [9], T + "Канал5", "12:38", 1, None),
+    ("«Великая Молдова» заявила о регистрации жалобы против Республики Молдова в ЕСПЧ", [9], T + "Канал5", "14:45", 1, None),
+    ("Лянкэ заметили в аэропорту Пекина", [1], T + "Salut Moldova", "10:01", 1, None),
+    ("Astăzi este ziua de naștere a lui Vadim Grozavu, președintele partidului „Victorie”, din componența blocului „Victorie”!", [23], T + "Blocul Politic „Victorie” Политический блок «Победа»", "10:40", 1, None),
+    ("Marina Tauber îi acuză pe Sandu și Grosu că subminează statalitatea Republicii Moldova", [6], T + "Canal5", "12:15", 1, None),
+    ("„Moldova Mare” anunță înregistrarea unei cereri împotriva Republicii Moldova la CEDO", [9], T + "Canal5", "14:45", 1, None),
+    ("Экс-депутат призвала усилить поддержку людей с инвалидностью в Молдове", [6], T + "Бельцы Сегодня", "13:26", 1, None),
+]
+evs = []
+for i, (title, pers, outlet, hh, tgp, owner) in enumerate(rows):
+    it = {"title": title, "link": f"https://example.org/{i}", "outlet": outlet, "pub": P.format(hh)}
+    if tgp:
+        it["tg"] = "canal"
+    if owner:
+        it["tg_owner"] = owner
+    evs.append({"type": "news", "persons": pers, "item": it, "rec": {}})
+for e in evs:
+    e["text"] = m.fmt_news(e, mt)
+head = "🔔 <b>Sancțiuni RM: 18 noutăți</b> · 03.12.2026 17:18"
+foot = "\n\n<i>Mențiunea într-o sursă nu înseamnă confirmare. Persoanele fără condamnare definitivă sunt prezumate nevinovate.</i>"
+msg = m.digest_message(evs, head, foot, mt)
+check("18 noutăți într-un singur mesaj, sub limita Telegram", m.visible_len(msg) <= 4096, True)
+check("postările Telegram rămân marcate (neverificat)", "(neverificat)" in msg, True)
+check("nimic pierdut la 18 noutăți", "și încă" in msg, False)
+with open(os.path.join(os.environ.get("MONITOR_OUTBOX", "/tmp"), "exemplu_18.html"), "w", encoding="utf-8") as f:
+    f.write(msg)
+big = m.digest_message(evs * 4, head, foot, mt)
+check("72 de noutăți: tot un mesaj, cu „… și încă N”", (m.visible_len(big) <= 4096, "și încă" in big), (True, True))
+st = {"recent_news": []}
+a = {"title": "Марина Таубер обвинила Санду и Гросу", "link": "https://t.me/kanal5/1", "outlet": T + "Канал5", "tg": "kanal5"}
+b = {"title": "Marina Tauber îi acuză pe Sandu și Grosu", "link": "https://t.me/canal5/1", "outlet": T + "Canal5", "tg": "canal5"}
+c = {"title": "Tauber, despre altceva", "link": "https://t.me/altcanal/1", "outlet": T + "Alt canal", "tg": "altcanal"}
+t0 = m.dt.datetime(2026, 12, 3, 12, 15, tzinfo=m.dt.timezone.utc)
+m.remember_news(st, a, [6], t0)
+check("Canal5 în română = Канал5 în rusă, la aceeași oră → o singură știre", m.find_duplicate(st, b, t0, hits=[6]) is not None, True)
+check("alt canal, alt subiect → știre separată", m.find_duplicate(st, c, t0, hits=[6]) is None, True)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
