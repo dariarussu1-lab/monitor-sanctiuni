@@ -203,5 +203,22 @@ check("Telegram + presă despre același eveniment → o singură știre",
       m.find_duplicate(st, tgp[0], m.parse_date(tgp[0]["date"]), hits=mt.in_text(tgp[0]["title"])) is not None, True)
 check("handle din adresa canalului", (m.tg_handle("https://t.me/ilanshor"), m.tg_handle("https://t.me/+abc")), ("ilanshor", None))
 
+# 16. Telegram: descoperirea automată a canalelor și marcajul „neverificat”
+pg = ('<div data-post="a_canal/5"><a class="tgme_widget_message_forwarded_from_name" href="https://t.me/canal_sursa/77">Sursa</a>'
+      '<div class="tgme_widget_message_text js-message_text" dir="auto">Ilan Șor, despre noile sancțiuni, scrie @alt_canal; '
+      'vezi și <a href="https://t.me/al_treilea">aici</a> și @stirile_bot</div><time datetime="2026-12-01T12:00:00+00:00"></time></div>').encode()
+it = m.parse_tg(pg, "a_canal")[0]
+check("canalele citate de postare", it["refs"], ["al_treilea", "alt_canal", "canal_sursa", "stirile_bot"])
+st = {}
+m.tg_discover(st, [it], known={"alt_canal"})
+check("rezerva nu ia canalele cunoscute și boții", sorted(st["tg_pool"]), ["al_treilea", "canal_sursa"])
+st["tg_pool"]["al_treilea"].update(hits=2, crawls=3, last="2026-12-02T00:00:00+00:00")
+st["tg_pool"]["mort"] = {"ch": "mort", "refs": 9, "crawls": 1, "hits": 0, "fail": 3, "last": ""}
+st["tg_pool"]["gol"] = {"ch": "gol", "refs": 9, "crawls": 6, "hits": 0, "fail": 0, "last": "2026-12-02T00:00:00+00:00"}
+check("ordinea citirii: cele cu știri întâi, fără cele moarte sau goale recent",
+      [e["ch"] for e in m.tg_pick(st, 10, now=dt.datetime(2026, 12, 3, tzinfo=dt.timezone.utc))], ["al_treilea", "canal_sursa"])
+ev = {"item": dict(it, pub="2026-12-01T12:00:00+00:00"), "persons": mt.in_text(it["title"]), "rec": {}}
+check("postarea Telegram e marcată (neverificat)", "(neverificat)" in m.fmt_news(ev, mt), True)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
