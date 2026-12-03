@@ -1,0 +1,3407 @@
+{
+ "01-ilan-sor": [
+  {
+   "data": "06.03.1987",
+   "text": "Se naște. Cetățean al Republicii Moldova și al Israelului, potrivit anexei UE.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Registrul consolidat al sancțiunilor UE",
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/888"
+    },
+    {
+     "titlu": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ilan_Shor"
+    }
+   ]
+  },
+  {
+   "data": "2014",
+   "text": "Grupul de firme asociat lui Ilan Șor este pus în centrul fraudei bancare din 2014 (Banca de Economii, Banca Socială, Unibank), prejudiciu de circa 1 miliard USD.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ilan_Shor"
+    },
+    {
+     "titlu": "Procuratura Anticorupție – decizia irevocabilă",
+     "url": "https://www.procuratura.md/anticoruptie/comunicate/comunicate-de-presa/decizie-irevocabila-dosarul-de-condamnare-lui-ilan-sor"
+    }
+   ]
+  },
+  {
+   "data": "2015",
+   "text": "Este ales primar al orașului Orhei.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ilan_Shor"
+    }
+   ]
+  },
+  {
+   "data": "2019",
+   "text": "Părăsește Republica Moldova; continuă activitatea politică din străinătate (Israel, apoi Federația Rusă).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ilan_Shor"
+    }
+   ]
+  },
+  {
+   "data": "13.04.2023",
+   "text": "Condamnat la 15 ani de închisoare în dosarul fraudei bancare, cu obligația de a repara un prejudiciu de circa 5,29 miliarde MDL; hotărârea a fost menținută de Curtea Supremă de Justiție.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Procuratura Anticorupție – decizia irevocabilă",
+     "url": "https://www.procuratura.md/anticoruptie/comunicate/comunicate-de-presa/decizie-irevocabila-dosarul-de-condamnare-lui-ilan-sor"
+    }
+   ],
+   "condamnare": true
+  },
+  {
+   "data": "30.05.2023",
+   "text": "Inclus pe lista sancțiunilor UE. Consiliul UE îl acuză de finanțarea ilegală a partidelor, organizarea manifestațiilor destabilizatoare și acțiuni împotriva ordinii constituționale.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2023/1045",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2023/1045/oj"
+    },
+    {
+     "titlu": "Decizia PESC 2023/891",
+     "url": "https://eur-lex.europa.eu/eli/dec/2023/891/oj/ron"
+    }
+   ]
+  },
+  {
+   "data": "21.04.2026",
+   "text": "Consiliul UE actualizează motivarea, cu referiri la organizația Evrazia și Blocul Victorie, și prelungește regimul până la 29.04.2027.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2026/897",
+     "url": "https://eur-lex.europa.eu/eli/dec/2026/897/oj/eng"
+    },
+    {
+     "titlu": "Regulamentul UE 2026/898",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/898/oj/ron"
+    }
+   ]
+  },
+  {
+   "data": "04.06.2026",
+   "text": "Într-un interviu pentru Reuters, în calitate de director executiv și coproprietar al companiei A7, anunță extinderea internațională a acesteia, în pofida sancțiunilor.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Reuters – interviul original",
+     "url": "https://www.reuters.com/business/finance/russias-a7-transborder-payments-company-plans-global-expansion-2026-06-04/"
+    }
+   ]
+  },
+  {
+   "data": "17.06.2026",
+   "text": "Instanța dispune arestarea preventivă în lipsă pentru 30 de zile în dosarul delapidării a 100 milioane USD de la Banca de Economii. Procurorii îl acuză de organizarea delapidării.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Comunicatul Procuraturii Anticorupție",
+     "url": "https://www.procuratura.md/anticoruptie/comunicate/comunicate-de-presa/instanta-dispus-arestarea-lui-ilan-sor-cauza-privind-delapidarea-100"
+    }
+   ]
+  },
+  {
+   "data": "05.10.2026",
+   "text": "Autoritățile SUA publică documentarea suplimentară privind mecanismul A7.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Federal Register – documentul oficial",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-05/html/2026-20371.htm"
+    }
+   ]
+  },
+  {
+   "data": "11.2026",
+   "text": "Procuratura Anticorupție trimite în judecată dosarul privind presupusa finanțare ilegală a partidului ALDE cu peste 452.000 USD.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Trimiterea cauzei în judecată",
+     "url": "https://procuratura.md/anticoruptie/comunicate/comunicate-de-presa/ilan-sor-trimis-din-nou-judecata-este-acuzat-de-organizarea"
+    },
+    {
+     "titlu": "Mandatul de arest în dosarul ALDE",
+     "url": "https://procuratura.md/anticoruptie/en/comunicate/comunicate-de-presa/mandat-de-arest-emis-pe-numele-lui-ilan-sor-dosarul-alde"
+    }
+   ]
+  }
+ ],
+ "02-arina-corsicova": [
+  {
+   "data": "28.12.1974",
+   "text": "Se naște. Cetățeană a Republicii Moldova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2026/898",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/898/oj/ron"
+    }
+   ]
+  },
+  {
+   "data": "2022",
+   "text": "Administratoare la Telesistem TV și Media Contact, companiile care administrau posturile Accent TV și Primul în Moldova, potrivit Consiliului UE.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2024/739",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/739/oj"
+    },
+    {
+     "titlu": "TV-Nord — Sateliții lui Șor la Primăria Bălți",
+     "url": "https://tvn.md/satelitii-lui-sor-la-primaria-balti/"
+    }
+   ]
+  },
+  {
+   "data": "16.12.2022",
+   "text": "Licențele de emisie ale posturilor Accent TV și Primul în Moldova sunt suspendate.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2024/739",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/739/oj"
+    }
+   ]
+  },
+  {
+   "data": "2023",
+   "text": "Candidează independent la funcția de primar al municipiului Bălți, cu susținerea publică a lui Ilan Șor.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Cu Sens — Cunoaște-ți primarul",
+     "url": "https://cusens.md/ro/investigatii/cunoaste-ti-primarul/"
+    },
+    {
+     "titlu": "TV-Nord — Sateliții lui Șor la Primăria Bălți",
+     "url": "https://tvn.md/satelitii-lui-sor-la-primaria-balti/"
+    }
+   ]
+  },
+  {
+   "data": "08.11.2023",
+   "text": "Este exclusă din cursa electorală de la Bălți pentru utilizarea unor fonduri nedeclarate în campanie.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "TV-Nord — Excluderea din cursa electorală",
+     "url": "https://tvn.md/video-satelitii-lu-sor-la-primaria-balti-arina-corsicova-scoasa-din-cursa-electorala-pentru-turul-doi/"
+    }
+   ]
+  },
+  {
+   "data": "22.02.2024",
+   "text": "Inclusă pe lista sancțiunilor UE. Consiliul UE o acuză că posturile administrate au difuzat informații incorecte despre agresiunea rusă împotriva Ucrainei și despre politica internă și că participa indirect la capitalul Băncii Sociale.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2024/739",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/739/oj"
+    }
+   ]
+  },
+  {
+   "data": "29.10.2025",
+   "text": "Tribunalul UE respinge acțiunea ei de anulare a sancțiunilor (T-345/24).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Hotărârea Tribunalului UE, T-345/24",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A62024TJ0345"
+    }
+   ]
+  },
+  {
+   "data": "15.01.2026",
+   "text": "Contestă hotărârea prin recurs la Curtea de Justiție (C-14/26 P).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Recurs C-14/26 P",
+     "url": "https://juris.curia.europa.eu/juris/document/document.jsf?docid=309542&amp;doclang=RO"
+    }
+   ]
+  },
+  {
+   "data": "21.04.2026",
+   "text": "Consiliul UE menține sancțiunile și notează că Primul în Moldova continuă să difuzeze informații false după pierderea licenței.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2026/898",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/898/oj/ron"
+    }
+   ]
+  },
+  {
+   "data": "02.07.2026",
+   "text": "Introduce o nouă acțiune împotriva Consiliului UE (T-420/26).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Acțiune T-420/26",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=OJ%3AC_202604330"
+    }
+   ]
+  }
+ ],
+ "03-maria-albot": [
+  {
+   "data": "21.01.1986",
+   "text": "Se naște. Cetățeană a Republicii Moldova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "UE 2026/898",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32026R0898"
+    }
+   ]
+  },
+  {
+   "data": "2019",
+   "text": "Deputată a Partidului Politic „Șor”.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Oficial.md — declarațiile din 31.07.2019",
+     "url": "https://oficial.md/politica/maria-albot-despre-renuntarea-la-mandatul-de-deputat-si-legatura-cu-liderul-formatiunii-sor"
+    }
+   ]
+  },
+  {
+   "data": "31.07.2019",
+   "text": "Renunță la mandatul de deputat și anunță că își continuă activitatea în Fundația „Miron Șor”. Respinge acuzațiile lui Veaceslav Platon și neagă implicarea în frauda bancară.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Oficial.md — declarațiile din 31.07.2019",
+     "url": "https://oficial.md/politica/maria-albot-despre-renuntarea-la-mandatul-de-deputat-si-legatura-cu-liderul-formatiunii-sor"
+    },
+    {
+     "titlu": "Ziarul de Gardă — renunțarea la mandat",
+     "url": "https://www.zdg.md/stiri/politic/o-deputata-din-cadrul-fractiunii-partidului-sor-renunta-la-fotoliul-din-parlament/"
+    }
+   ]
+  },
+  {
+   "data": "22.02.2024",
+   "text": "Inclusă pe lista sancțiunilor UE pentru asocierea cu Ilan Șor. Consiliul UE invocă rolul de administrator al Fundației „Miron Șor”, calitatea de acționară la Banca Socială și implicarea în frauda bancară; menționează și funcția de consilieră pe relații externe a bașcanului Găgăuziei.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "UE 2024/739",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/739/oj"
+    },
+    {
+     "titlu": "UE 2026/898",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32026R0898"
+    }
+   ]
+  },
+  {
+   "data": "01.10.2025",
+   "text": "Tribunalul UE respinge acțiunea ei de anulare a sancțiunilor (T-343/24).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "T-343/24 — hotărârea Tribunalului UE",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/CASE/?uri=CELEX%3A62024TJ0343"
+    },
+    {
+     "titlu": "Moldova 1 — hotărârea Tribunalului UE",
+     "url": "https://www.moldova1.md/p/62253/tribunalul-ue-mentine-sanctiunile-impuse-mariei-albot-persoana-afiliata-condamnatului-ilan-sor"
+    }
+   ]
+  },
+  {
+   "data": "11.12.2025",
+   "text": "Contestă hotărârea prin recurs (C-825/25 P).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "C-825/25 P — recurs",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=oj%3AC_202600783"
+    }
+   ]
+  },
+  {
+   "data": "21.04.2026",
+   "text": "Consiliul UE menține sancțiunile și asocierea cu Ilan Șor și rolul în fundație.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "UE 2026/898",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32026R0898"
+    }
+   ]
+  },
+  {
+   "data": "02.07.2026",
+   "text": "Cere anularea actelor UE din aprilie 2026 (T-423/26).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "T-423/26 — acțiune introdusă",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=OJ%3AC_202604423"
+    }
+   ]
+  }
+ ],
+ "04-ilia-uzun": [
+  {
+   "data": "16.05.1967",
+   "text": "Se naște. Cetățean al Republicii Moldova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "UE 2024/2700 — desemnare",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2700/oj"
+    }
+   ]
+  },
+  {
+   "data": "2012–2023",
+   "text": "Trei mandate de deputat în Adunarea Populară a Găgăuziei.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — profil Ilia Uzun",
+     "url": "https://profiles.rise.md/profile.php?id=260920110921"
+    }
+   ]
+  },
+  {
+   "data": "02.2014",
+   "text": "Susține referendumurile regionale privind orientarea geopolitică și statutul autonomiei.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — profil Ilia Uzun",
+     "url": "https://profiles.rise.md/profile.php?id=260920110921"
+    }
+   ]
+  },
+  {
+   "data": "04.2023",
+   "text": "Potrivit RISE Moldova, Curtea de Apel Cahul îl condamnă la cinci ani într-o cauză de vătămare corporală (din 2014), fiind liberat de executarea pedepsei prin amnistie.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — profil Ilia Uzun",
+     "url": "https://profiles.rise.md/profile.php?id=260920110921"
+    }
+   ]
+  },
+  {
+   "data": "05.2023",
+   "text": "Participă la întâlnirea cu Ilan Șor după victoria electorală a Evgheniei Guțul.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — profil Ilia Uzun",
+     "url": "https://profiles.rise.md/profile.php?id=260920110921"
+    }
+   ]
+  },
+  {
+   "data": "09.2023",
+   "text": "Numit prim-vicepreședinte al Comitetului Executiv al Găgăuziei.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — profil Ilia Uzun",
+     "url": "https://profiles.rise.md/profile.php?id=260920110921"
+    }
+   ]
+  },
+  {
+   "data": "14.10.2024",
+   "text": "Inclus pe lista sancțiunilor UE pentru activități destabilizatoare în colaborare cu Ilan Șor și Evghenia Guțul.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "UE 2024/2700 — desemnare",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2700/oj"
+    },
+    {
+     "titlu": "Consiliul UE — 14.10.2024",
+     "url": "https://www.consilium.europa.eu/ro/press/press-releases/2024/10/14/republic-of-moldova-council-lists-further-5-individuals-and-1-entity-for-destabilising-actions/"
+    }
+   ]
+  },
+  {
+   "data": "03.2025",
+   "text": "Preia de facto conducerea Comitetului Executiv, după reținerea Evgheniei Guțul.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "UE 2026/898 — motivare actualizată",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32026R0898"
+    }
+   ]
+  },
+  {
+   "data": "26.08.2025",
+   "text": "Sancționat de Canada.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Guvernul Canadei — sancțiuni Moldova",
+     "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/moldova.aspx?lang=eng"
+    }
+   ]
+  },
+  {
+   "data": "20.03.2026",
+   "text": "Presa relatează o investigație privind presupusul exces de putere la alocarea banilor publici în Găgăuzia; potrivit surselor Deschide.md, dispozițiile din 2025 contestate i-ar aparține.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Deschide.md — 20.03.2026",
+     "url": "https://www.deschide.md/un-nou-dosar-penal-pe-numele-evgheniei-gutul-ex-bascanul-si-adjunctul-sau-ilia-uzun-suspectati-de-exces-de-putere"
+    }
+   ]
+  },
+  {
+   "data": "21.04.2026",
+   "text": "Consiliul UE completează motivarea cu declarațiile sale despre coordonarea Comitetului Executiv cu Evghenia Guțul prin avocații acesteia.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "UE 2026/898 — motivare actualizată",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32026R0898"
+    }
+   ]
+  },
+  {
+   "data": "04.11.2026",
+   "text": "Îndeamnă la boicotarea alegerilor pentru funcția de bașcan; observatorii califică unele afirmații drept discriminatorii.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Promo-LEX — raportul nr. 2",
+     "url": "https://promolex.md/raport-nr-2-misiunea-promo-lex-de-observare-a-alegerilor-regionale-din-uta-gagauzia/"
+    },
+    {
+     "titlu": "Nokta — 05.11.2026",
+     "url": "https://nokta.md/ilya-uzun-prizval-bojkotirovat-vybory-bashkana-gagauzii-eto-pozvolit-emu-ostavatsya-na-postu-do-leta-2027-goda/"
+    }
+   ]
+  }
+ ],
+ "05-evghenia-gutul": [
+  {
+   "data": "05.09.1986",
+   "text": "Se naște la Etulia, raionul Vulcănești (06.09.1986 în registrul OFAC).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2024/2701",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024D2701"
+    },
+    {
+     "titlu": "OFAC — 12.06.2024",
+     "url": "https://ofac.treasury.gov/recent-actions/20240612"
+    }
+   ]
+  },
+  {
+   "data": "2019–2022",
+   "text": "Secretară în Departamentul de Monitorizare, Planificare și Control al Partidului „Șor”.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Procuratura Anticorupție — trimiterea în judecată",
+     "url": "https://www.procuratura.md/anticoruptie/comunicate/comunicate-de-presa/cauza-penala-privinta-evgheniei-gutul-si-unei-secretare-din-cadrul"
+    }
+   ]
+  },
+  {
+   "data": "2019–2022",
+   "text": "Procurorii o acuză că a participat la aducerea în țară a unor fonduri necontabilizate, în mare parte din Federația Rusă, pentru Partidul „Șor”, și la remunerarea participanților la proteste.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Procuratura Anticorupție — trimiterea în judecată",
+     "url": "https://www.procuratura.md/anticoruptie/comunicate/comunicate-de-presa/cauza-penala-privinta-evgheniei-gutul-si-unei-secretare-din-cadrul"
+    }
+   ]
+  },
+  {
+   "data": "2023",
+   "text": "Aleasă bașcană a Găgăuziei. CNA o acuză că și-a finanțat campania cu circa 370.000 MDL din surse interzise.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Consiliul UE — 14.10.2024",
+     "url": "https://www.consilium.europa.eu/ro/press/press-releases/2024/10/14/republic-of-moldova-council-lists-further-5-individuals-and-1-entity-for-destabilising-actions/"
+    },
+    {
+     "titlu": "Moldova 1 — informațiile CNA",
+     "url": "https://moldova1.md/p/46166/retinerea-bascanei-gagauziei--cna-evghenia-gutul-este-cercetata-intr-un-dosar-privind-gestionarea-frauduloasa-a-fondurilor-electorale"
+    }
+   ]
+  },
+  {
+   "data": "23.04.2024",
+   "text": "Dosarul de finanțare ilegală a Partidului „Șor” ajunge în instanță.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "CRJM — dosarul 1ra-767/26",
+     "url": "https://anticoruptie.crjm.org/en/cases/1ra-76726"
+    }
+   ]
+  },
+  {
+   "data": "12.06.2024",
+   "text": "Sancționată de SUA (OFAC).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "OFAC — 12.06.2024",
+     "url": "https://ofac.treasury.gov/recent-actions/20240612"
+    },
+    {
+     "titlu": "Reuters — 12.06.2024",
+     "url": "https://www.reuters.com/world/us-sanctions-pro-russia-governor-moldovas-gagauzia-region-2024-06-12/"
+    }
+   ]
+  },
+  {
+   "data": "14.10.2024",
+   "text": "Inclusă pe lista sancțiunilor UE. Consiliul UE invocă finanțarea ilegală a Partidului „Șor”, promovarea oamenilor lui Ilan Șor în Comitetul Executiv și vizita în Rusia cu întâlnirea cu Vladimir Putin.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2024/2700",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2700/oj"
+    },
+    {
+     "titlu": "Consiliul UE — 14.10.2024",
+     "url": "https://www.consilium.europa.eu/ro/press/press-releases/2024/10/14/republic-of-moldova-council-lists-further-5-individuals-and-1-entity-for-destabilising-actions/"
+    }
+   ]
+  },
+  {
+   "data": "25.03.2025",
+   "text": "Reținută pe Aeroportul Chișinău.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Europa Liberă — reținerea din 25.03.2025",
+     "url": "https://romania.europalibera.org/a/bascana-gagauziei-evghenia-gutul-retinuta-chisinau/33360428.html"
+    }
+   ]
+  },
+  {
+   "data": "05.08.2025",
+   "text": "Judecătoria Chișinău o condamnă la șapte ani de închisoare.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Procuratura Anticorupție — condamnarea",
+     "url": "https://procuratura.md/anticoruptie/en/comunicate/comunicate-de-presa/evghenia-gutul-si-o-secretara-pp-sor-condamnate-la-7-si-6-ani-de"
+    }
+   ]
+  },
+  {
+   "data": "28.08.2025",
+   "text": "Sancționată de Canada.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Global Affairs Canada — comunicat",
+     "url": "https://www.canada.ca/en/global-affairs/news/2025/08/backgrounder-sanctions-against-individuals-and-entities-in-moldova.html"
+    }
+   ]
+  },
+  {
+   "data": "28.05.2026",
+   "text": "Curtea de Apel Centru menține condamnarea; apărarea declară recurs la CSJ (înregistrat la 27.07.2026), deci sentința nu este definitivă.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "CRJM — dosarul 1ra-767/26",
+     "url": "https://anticoruptie.crjm.org/en/cases/1ra-76726"
+    }
+   ]
+  },
+  {
+   "data": "26.05.2026",
+   "text": "Publică din penitenciar o carte despre condițiile de detenție.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "NewsMaker — 26.05.2026",
+     "url": "https://newsmaker.md/ro/evghenia-gu%C8%9Bul-aflat%C4%83-%C3%AEn-penitenciar-a-publicat-o-carte-despre-condi%C8%9Biile-de-deten%C8%9Bie-%C3%AEn-celul%C4%83-a-intrat-un-g%C3%A2ndac"
+    }
+   ]
+  }
+ ],
+ "06-marina-tauber": [
+  {
+   "data": "01.05.1986",
+   "text": "Se naște la Chișinău.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "OFAC — fișa nominală",
+     "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=48039"
+    },
+    {
+     "titlu": "EUR-Lex — Regulamentul UE 2023/1045",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2023/1045/oj"
+    }
+   ]
+  },
+  {
+   "data": "03.2019",
+   "text": "Devine deputată; ulterior vicepreședintă a Partidului „Șor”.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "EUR-Lex — Regulamentul UE 2023/1045",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2023/1045/oj"
+    },
+    {
+     "titlu": "Decizia PESC 2025/824",
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/824/oj"
+    }
+   ]
+  },
+  {
+   "data": "2021",
+   "text": "Procurorii o acuză că a primit circa 9,75 milioane MDL de la grupul lui Ilan Șor pentru campania electorală din Bălți și că a înregistrat fictiv donații de circa 740.000 MDL.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Procuratura Anticorupție — sentința 30.09.2025",
+     "url": "https://procuratura.md/anticoruptie/comunicate/comunicate-de-presa/marina-tauber-fost-condamnata-la-7-ani-si-6-luni-de-inchisoare-peste"
+    }
+   ]
+  },
+  {
+   "data": "04.2023",
+   "text": "Procurorii o acuză de amestec în înfăptuirea justiției în procesul lui Ilan Șor; fapta a fost recalificată ulterior drept contravenție.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Procuratura Anticorupție — apelul din 13.10.2025",
+     "url": "https://procuratura.md/anticoruptie/ru/comunicate/comunicate-de-presa/procuratura-anticoruptie-contestat-sentinta-cazul-fostei-deputate"
+    }
+   ]
+  },
+  {
+   "data": "30.05.2023",
+   "text": "Inclusă pe lista sancțiunilor UE pentru asocierea cu Ilan Șor și organizarea manifestațiilor destabilizatoare; sancționată în aceeași zi și de Canada.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "EUR-Lex — Regulamentul UE 2023/1045",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2023/1045/oj"
+    },
+    {
+     "titlu": "Canada — Special Economic Measures (Moldova) Regulations",
+     "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-109/FullText.html"
+    }
+   ]
+  },
+  {
+   "data": "23.02.2024",
+   "text": "Sancționată de SUA, care o descriu drept reprezentanta lui Ilan Șor în Moldova.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Departamentul de Stat al SUA — 23.02.2024",
+     "url": "https://2021-2025.state.gov/imposing-measures-in-response-to-navalnys-death-and-two-years-of-russias-full-scale-war-against-ukraine/"
+    }
+   ]
+  },
+  {
+   "data": "18.12.2024",
+   "text": "Tribunalul UE respinge acțiunea ei împotriva sancțiunilor (T-493/23); recursul C-179/25 P este introdus la 03.03.2025.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "EUR-Lex — T-493/23",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:62023TJ0493"
+    },
+    {
+     "titlu": "CURIA — C-179/25 P",
+     "url": "https://infocuria.curia.europa.eu/tabs/affair?publishedId=C-179%2F25+P"
+    }
+   ]
+  },
+  {
+   "data": "02.04.2025",
+   "text": "Sancționată de Regatul Unit.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "GOV.UK — 02.04.2025",
+     "url": "https://www.gov.uk/government/news/campaign-to-tackle-dirty-money-steps-up-with-new-sanctions"
+    }
+   ]
+  },
+  {
+   "data": "30.09.2025",
+   "text": "Condamnată la șapte ani și șase luni pentru finanțarea ilegală a Partidului „Șor” și falsificarea rapoartelor; instanța dispune anunțarea ei în căutare.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Procuratura Anticorupție — sentința 30.09.2025",
+     "url": "https://procuratura.md/anticoruptie/comunicate/comunicate-de-presa/marina-tauber-fost-condamnata-la-7-ani-si-6-luni-de-inchisoare-peste"
+    }
+   ]
+  },
+  {
+   "data": "05.06.2026",
+   "text": "Curtea de Apel menține condamnarea; presa relatează că pedeapsa nu este executată.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Moldpres — 05.06.2026",
+     "url": "https://www.moldpres.md/rom/societate/curtea-de-apel-a-mentinut-condamnarea-marinei-tauber-la-7-ani-si-6-luni-de-inchisoare"
+    },
+    {
+     "titlu": "Pro TV — neexecutarea pedepsei, 05.06.2026",
+     "url": "https://protv.md/politic/curtea-de-apel-centru-mentine-sentinta-de-condamnare-in-cazul-marinei-tauber-video---2760076.html"
+    }
+   ]
+  },
+  {
+   "data": "18.06.2026",
+   "text": "Face afirmații despre efectele integrării europene pe care Cu Sens le contrazice cu date.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Cu Sens — Falsul Marinei Tauber despre UE",
+     "url": "https://cusens.md/ro/verificat/falsul-marinei-tauber-despre-ue/"
+    }
+   ]
+  },
+  {
+   "data": "28.10.2026",
+   "text": "CSJ respinge recursul ei în litigiul cu Serviciul Fiscal de Stat privind blocarea bunurilor.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "CSJ — încheierea din 28.10.2026",
+     "url": "https://jurisprudenta.csj.md/search_col_civil.php?id=82859"
+    }
+   ]
+  }
+ ],
+ "07-irina-vlah": [
+  {
+   "data": "27.02.1974",
+   "text": "Se naște la Comrat (26.02.1974 în registrul canadian).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2026/1358",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32026R1358"
+    },
+    {
+     "titlu": "Canada Gazette — SOR/2025-163",
+     "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html"
+    }
+   ]
+  },
+  {
+   "data": "2015–2023",
+   "text": "Bașcană a Găgăuziei.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2026/1358",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32026R1358"
+    }
+   ]
+  },
+  {
+   "data": "2025",
+   "text": "Liderei Partidului Republican „Inima Moldovei” i se reproșează întâlniri cu oficiali ruși, în contextul presupusului sprijin electoral, și participarea la organizarea unei manifestații electorale remunerate în iulie 2025.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2026/1357",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32026D1357"
+    },
+    {
+     "titlu": "Consiliul UE — 15.06.2026",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/15/republic-of-moldova-council-lists-six-individuals-for-actions-destabilising-the-country/"
+    }
+   ]
+  },
+  {
+   "data": "26.08.2025",
+   "text": "Sancționată de Canada.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Canada Gazette — SOR/2025-163",
+     "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html"
+    }
+   ]
+  },
+  {
+   "data": "09.2025",
+   "text": "Lituania, Polonia și Letonia îi interzic intrarea; partidul ei este exclus din alegerile parlamentare (26.09.2025) într-o anchetă privind finanțarea ilegală.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "MAE Lituania — 16.09.2025",
+     "url": "https://mfa.lt/en/news/928/lithuania-imposes-national-sanctions-against-the-moldovan-citizen-irina-vlah%3A44783"
+    },
+    {
+     "titlu": "MAE Polonia — interdicție de intrare",
+     "url": "https://www.gov.pl/web/diplomacy/iriny-vlah"
+    },
+    {
+     "titlu": "ZdG — excluderea din alegeri",
+     "url": "https://www.zdg.md/stiri/politic/doc-inima-moldovei-partid-condus-de-vlah-ramane-in-afara-cursei-electorale-csj-pune-capat-litigiului/"
+    }
+   ]
+  },
+  {
+   "data": "15.06.2026",
+   "text": "Inclusă pe lista sancțiunilor UE. Consiliul UE afirmă că ea și partidul sunt controlați de Ilan Șor.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2026/1357",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32026D1357"
+    },
+    {
+     "titlu": "Consiliul UE — 15.06.2026",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/15/republic-of-moldova-council-lists-six-individuals-for-actions-destabilising-the-country/"
+    }
+   ]
+  },
+  {
+   "data": "22.06.2026",
+   "text": "Într-o scrisoare deschisă către diplomați neagă finanțarea și controlul partidului de către grupul Șor și implicarea în manifestația remunerată.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Scrisoarea originală — 22.06.2026",
+     "url": "https://irinavlah.md/articles/neudobnaya-pravda-o-sanktsiyah-es-protiv-irini-vlah-otkritoe-pismo-dipkorpusu"
+    },
+    {
+     "titlu": "NewsMaker — 22.06.2026",
+     "url": "https://newsmaker.md/ro/scrisoare-deschis%C4%83-dup%C4%83-sanc%C8%9Biunile-ue-irina-vlah-cere-diploma%C8%9Bilor-acredita%C8%9Bi-%C3%AEn-moldova-o-reevaluare-a-cazului-s%C4%83u"
+    }
+   ]
+  },
+  {
+   "data": "04.08.2026",
+   "text": "Curtea de Apel Centru limitează activitatea partidului pentru 12 luni; CSJ reduce termenul la 30.10.2026.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "ZdG — 04.08.2026",
+     "url": "https://www.zdg.md/stiri/curtea-de-apel-centru-a-decis-limitarea-activitatii-partidului-inima-moldovei-condus-de-irina-vlah-la-solicitarea-ministerului-justitiei/"
+    },
+    {
+     "titlu": "CSJ — dosarul 2ra-748/26, 30.10.2026",
+     "url": "https://jurisprudenta.csj.md/search_col_civil.php?id=82921"
+    }
+   ]
+  },
+  {
+   "data": "11.08.2026",
+   "text": "Sancționată de Elveția.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "SECO — actul nominal, pag. 2–3",
+     "url": "https://www.seco.admin.ch/dam/de/sd-web/tBxURf7KcYUV/Moldova_Delta_2026-08-10.pdf#page=2"
+    }
+   ]
+  },
+  {
+   "data": "03.11.2026",
+   "text": "Califică restricțiile partidului drept motivate politic și anunță că se va adresa CEDO.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Declarația din 03.11.2026",
+     "url": "https://irinavlah.md/index.php/ro/articles/delo-inima-moldovei-udar-po-demokratii-v-moldove"
+    }
+   ]
+  }
+ ],
+ "08-mihail-vlah": [
+  {
+   "data": "04.02.1978",
+   "text": "Se naște. Cetățean al Republicii Moldova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2024/2700",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2700/oj"
+    }
+   ]
+  },
+  {
+   "data": "2023–2024",
+   "text": "Consilier pentru relații cu presa al Evgheniei Guțul; numirea sa ca adjunct al bașcanului nu a fost aprobată de Adunarea Populară.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Consiliul UE — 14.10.2024",
+     "url": "https://www.consilium.europa.eu/ro/press/press-releases/2024/10/14/republic-of-moldova-council-lists-further-5-individuals-and-1-entity-for-destabilising-actions/"
+    },
+    {
+     "titlu": "Regulamentul UE 2024/2700, poziția 16",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2700/oj"
+    }
+   ]
+  },
+  {
+   "data": "21.09.2024",
+   "text": "Participă la mitingul de la Comrat cu mesaje favorabile lui Ilan Șor și împotriva integrării europene.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ziarul de Gardă — mitingul din Comrat, 21.09.2024",
+     "url": "https://www.zdg.md/stiri/foto-cu-dumnezeu-si-cu-falsuri-la-mitingul-din-comrat-gagauzia-are-nevoie-de-sor-vs-gagauzia-nu-are-nevoie-de-uniunea-europeana/"
+    }
+   ]
+  },
+  {
+   "data": "14.10.2024",
+   "text": "Inclus pe lista sancțiunilor UE pentru asocierea cu Ilan Șor și Evghenia Guțul și participarea la activități destabilizatoare.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2024/2700",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2700/oj"
+    },
+    {
+     "titlu": "Consiliul UE — 14.10.2024",
+     "url": "https://www.consilium.europa.eu/ro/press/press-releases/2024/10/14/republic-of-moldova-council-lists-further-5-individuals-and-1-entity-for-destabilising-actions/"
+    }
+   ]
+  },
+  {
+   "data": "08.11.2024",
+   "text": "Reținut 72 de ore după un mesaj video care îndemna la violență împotriva Maiei Sandu și a lui Igor Dodon; anchetat apoi în libertate. Dosarul nu are o soluție definitivă cunoscută.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "NewsMaker — 09.11.2024",
+     "url": "https://newsmaker.md/ro/trebuie-ucisi-consilierul-bascanei-gagauziei-mesaj-inadecvat-despre-maia-sandu-si-igor-dodon"
+    },
+    {
+     "titlu": "Radio Moldova — 12.11.2024",
+     "url": "https://radiomoldova.md/p/42921"
+    }
+   ]
+  },
+  {
+   "data": "26.08.2025",
+   "text": "Sancționat de Canada.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Canada Gazette — SOR/2025-163, poziția 18",
+     "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html"
+    }
+   ]
+  },
+  {
+   "data": "09.06.2026",
+   "text": "Prezintă condițiile autorităților centrale pentru alegerile din Găgăuzia drept presiuni asupra autonomiei.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "TV6 — 09.06.2026",
+     "url": "https://tv6.live/ro/2026/06/09/mihail-vlah-gagauzia-nu-cere-drepturi-noi-ci-respectarea-legii/"
+    }
+   ]
+  }
+ ],
+ "09-victoria-furtuna": [
+  {
+   "data": "24.02.1981",
+   "text": "Se naște la Hâncești.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "EUR-Lex — Regulamentul UE 2025/1434",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX%3A32025R1434"
+    }
+   ]
+  },
+  {
+   "data": "04.05.2006",
+   "text": "Numită procuror stagiar.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Curtea Constituțională — Decizia nr. 69/2025",
+     "url": "https://constcourt.md/ccdocview.php?docid=1748&amp;l=ro&amp;tip=decizii"
+    }
+   ]
+  },
+  {
+   "data": "06.07.2016",
+   "text": "Transferată la Procuratura Anticorupție.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Curtea Constituțională — Decizia nr. 69/2025",
+     "url": "https://constcourt.md/ccdocview.php?docid=1748&amp;l=ro&amp;tip=decizii"
+    }
+   ]
+  },
+  {
+   "data": "14.03.2024",
+   "text": "Recunoscută bănuită pentru divulgarea datelor urmăririi penale (art. 315 Cod penal).",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Curtea Constituțională — Decizia nr. 69/2025",
+     "url": "https://constcourt.md/ccdocview.php?docid=1748&amp;l=ro&amp;tip=decizii"
+    }
+   ]
+  },
+  {
+   "data": "25.03.2024",
+   "text": "Demisionează din Procuratura Anticorupție.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Curtea Constituțională — Decizia nr. 69/2025",
+     "url": "https://constcourt.md/ccdocview.php?docid=1748&amp;l=ro&amp;tip=decizii"
+    }
+   ]
+  },
+  {
+   "data": "2024",
+   "text": "Candidează la alegerile prezidențiale; investigațiile jurnalistice descriu susținerea candidaturii de rețeaua electorală asociată lui Ilan Șor.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Moldova Curată — profil de integritate",
+     "url": "https://www.moldovacurata.md/index.php/electorala-2025-profil-de-integritate-victoria-furtuna-1-2675"
+    },
+    {
+     "titlu": "Ziarul de Gardă — profil și documentare electorală",
+     "url": "https://www.zdg.md/video/video-victoria-furtuna-candidata-independenta-de-reteaua-lui-sor-cariera-avere-si-controverse/"
+    }
+   ]
+  },
+  {
+   "data": "16.04.2025",
+   "text": "Declară public că știe cum să-l readucă pe Ilan Șor în țară prin negocieri cu Rusia.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Democracy.md — 16.04.2025",
+     "url": "https://democracy.md/victoria-furtuna-stiu-cum-sa-l-aduc-pe-ilan-sor-in-tara/"
+    }
+   ]
+  },
+  {
+   "data": "15.07.2025",
+   "text": "Inclusă pe lista sancțiunilor UE ca președintă a Partidului „Moldova Mare”; Consiliul UE invocă sprijinul semnificativ primit de la Ilan Șor și Blocul Victorie. Urmează sancțiunile Canadei (august 2025).",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "EUR-Lex — Regulamentul UE 2025/1434",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX%3A32025R1434"
+    },
+    {
+     "titlu": "EUR-Lex — Decizia PESC 2025/1435",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202501435"
+    },
+    {
+     "titlu": "Guvernul Canadei — desemnări august 2025",
+     "url": "https://www.canada.ca/en/global-affairs/news/2025/08/backgrounder-sanctions-against-individuals-and-entities-in-moldova.html"
+    }
+   ]
+  },
+  {
+   "data": "26.09.2025",
+   "text": "Înregistrarea partidului pentru alegerile parlamentare este anulată.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — hotărârea instanței, document",
+     "url": "https://profiles.rise.md/upload/260626-Hotarire-%20Partid%20Moldova%20Mare.pdf"
+    }
+   ]
+  },
+  {
+   "data": "22.07.2026",
+   "text": "Curtea de Apel Centru limitează activitatea partidului pentru 12 luni; CSJ reduce perioada la 30.10.2026.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ministerul Justiției — 22.07.2026",
+     "url": "https://justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni"
+    }
+   ]
+  },
+  {
+   "data": "24.11.2026",
+   "text": "Anunță reluarea activității partidului. În aceeași zi presa relatează retragerea cetățeniei române, la sesizarea SRI; ea spune că va contesta măsura.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "HotNews — 24.11.2026",
+     "url": "https://hotnews.md/video-victoria-furtuna-moldova-mare-a-revenit-mai-puternica-si-mai-hotarata-partidul-isi-reia-activitatea-si-isi-anunta-prioritatile/"
+    },
+    {
+     "titlu": "TVR — 24.11.2026",
+     "url": "https://tvrinfo.ro/presedinta-partidului-moldova-mare-victoria-furtuna-a-ramas-fara-cetatenia-romana/"
+    },
+    {
+     "titlu": "Știri.md — reacție la retragerea cetățeniei",
+     "url": "https://stiri.md/article/politica/furtuna-si-cetatenia-romana-nu-a-fost-informata-oficial-dar-va-contesta-decizia"
+    }
+   ]
+  },
+  {
+   "data": "24.11.2026",
+   "text": "Cu Sens califică drept falsă afirmația ei că producția de drone ar duce la pierderea neutralității.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Cu Sens — 24.11.2026",
+     "url": "https://cusens.md/ro/verificat/falsul-victoriei-furtuna-despre-drone-si-neutralitate/"
+    }
+   ]
+  }
+ ],
+ "10-nelli-parutenco": [
+  {
+   "data": "21.03.1962",
+   "text": "Se naște. Cetățeană a Republicii Moldova și a Federației Ruse, potrivit OFAC.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2024/2700",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32024R2700"
+    },
+    {
+     "titlu": "OFAC — desemnare 13.09.2024",
+     "url": "https://ofac.treasury.gov/recent-actions/20240913"
+    }
+   ]
+  },
+  {
+   "data": "2014–2016",
+   "text": "Contabilă-șefă la Dufremol SRL, companie asociată familiei Șor.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — Nelli Parutenco",
+     "url": "https://profiles.rise.md/mobile/profile.php?id=250729114443"
+    }
+   ]
+  },
+  {
+   "data": "2019, 2021",
+   "text": "Trezorieră în campaniile electorale pentru alegerile locale (2019) și parlamentare (2021).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — Nelli Parutenco",
+     "url": "https://profiles.rise.md/mobile/profile.php?id=250729114443"
+    }
+   ]
+  },
+  {
+   "data": "2022",
+   "text": "Părăsește Republica Moldova în timpul anchetelor privind finanțarea Partidului „Șor”.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — Nelli Parutenco",
+     "url": "https://profiles.rise.md/mobile/profile.php?id=250729114443"
+    }
+   ]
+  },
+  {
+   "data": "2024",
+   "text": "Fondatoare și directoare a organizației Evrazia (Moscova).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Consiliul UE — 14.10.2024",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/10/14/republic-of-moldova-council-lists-further-5-individuals-and-1-entity-for-destabilising-actions/"
+    },
+    {
+     "titlu": "Regulamentul UE 2024/2700",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32024R2700"
+    }
+   ]
+  },
+  {
+   "data": "13.09.2024",
+   "text": "Sancționată de SUA (OFAC).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "OFAC — desemnare 13.09.2024",
+     "url": "https://ofac.treasury.gov/recent-actions/20240913"
+    }
+   ]
+  },
+  {
+   "data": "14.10.2024",
+   "text": "Inclusă pe lista sancțiunilor UE. Consiliul UE o acuză că prin Evrazia a distribuit bani de la Ilan Șor pentru a influența alegerile și referendumul din 2024.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Consiliul UE — 14.10.2024",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/10/14/republic-of-moldova-council-lists-further-5-individuals-and-1-entity-for-destabilising-actions/"
+    },
+    {
+     "titlu": "Regulamentul UE 2025/817",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32025R0817"
+    }
+   ]
+  },
+  {
+   "data": "02.04.2025",
+   "text": "Sancționată de Regatul Unit pentru asocierea cu Ilan Șor.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "GOV.UK — 02.04.2025",
+     "url": "https://www.gov.uk/government/news/campaign-to-tackle-dirty-money-steps-up-with-new-sanctions"
+    }
+   ]
+  },
+  {
+   "data": "08.2025",
+   "text": "Potrivit Procuraturii Anticorupție, citată de RISE Moldova, este învinuită de falsificarea documentelor financiare ale partidului și acceptarea finanțării de la un grup criminal și este anunțată în căutare.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — Nelli Parutenco",
+     "url": "https://profiles.rise.md/mobile/profile.php?id=250729114443"
+    }
+   ]
+  },
+  {
+   "data": "19.02.2026",
+   "text": "Semnează, ca fondatoare unică, decizia nr. 37 care aprobă regulamentul Premiului Internațional Evrazia 2026.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Regulamentul Premiului Evrazia 2026 — document original, p. 1",
+     "url": "https://premiyaevrazia.su/%D0%9F%D0%9E%D0%9B%D0%9E%D0%96%D0%95%D0%9D%D0%98%D0%95_%D0%9F%D1%80%D0%B5%D0%BC%D0%B8%D1%8F_%D0%95%D0%B2%D1%80%D0%B0%D0%B7%D0%B8%D1%8F_2026.pdf#page=1"
+    }
+   ]
+  }
+ ],
+ "11-dmitri-buimistru": [
+  {
+   "data": "26.11.1992",
+   "text": "Se naște la Chișinău.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "UE 2025/1444",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1444/oj/ron"
+    }
+   ]
+  },
+  {
+   "data": "până în 2023",
+   "text": "Prezentator TV, actor și blogger; producător al proiectului SOSEDI, potrivit Media Ownership Monitor.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "UE 2025/1444",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1444/oj/ron"
+    },
+    {
+     "titlu": "Media Ownership Monitor",
+     "url": "https://moldova.mom-gmr.org/ro/owners/individual-owners/owner/dumitru-buimistru-98210/"
+    }
+   ]
+  },
+  {
+   "data": "2023",
+   "text": "Pleacă din Moldova; activează la MD24, televiziune online creată de Ilan Șor și operată din Rusia.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "UE 2025/1444",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1444/oj/ron"
+    },
+    {
+     "titlu": "RISE Moldova",
+     "url": "https://profiles.rise.md/profile.php?id=260918143151"
+    }
+   ]
+  },
+  {
+   "data": "15.07.2025",
+   "text": "Inclus pe lista UE pentru manipulare și ingerințe informaționale coordonate: Consiliul UE îi atribuie afirmații false despre război, neutralitate, „românizarea” instituțiilor și referendum.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "PESC 2025/1443",
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/1443/oj"
+    },
+    {
+     "titlu": "UE 2025/1444",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1444/oj/ron"
+    }
+   ]
+  },
+  {
+   "data": "26.08.2025",
+   "text": "Sancționat de Canada; în septembrie 2025 îi sunt blocate fondurile bancare în Moldova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Guvernul Canadei",
+     "url": "https://www.canada.ca/en/global-affairs/news/2025/08/backgrounder-sanctions-against-individuals-and-entities-in-moldova.html"
+    },
+    {
+     "titlu": "Moldova 1 — blocarea fondurilor",
+     "url": "https://moldova1.md/p/57324/"
+    }
+   ]
+  },
+  {
+   "data": "09.2025",
+   "text": "Contul TikTok @latebuimistru2.0 este blocat.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "CJI — monitorizare TikTok",
+     "url": "https://cji.md/finalul-campaniei-electorale-pe-tiktok-dezinformarea-s-a-mutat-pe-conturi-clona-si-continua-post-scrutin/"
+    }
+   ]
+  },
+  {
+   "data": "începutul 2026",
+   "text": "Emisiunea lui nu mai apare pe canalul YouTube TV6; continuă să publice pe Facebook și Telegram (circa 100.000 de abonați în septembrie 2026).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova",
+     "url": "https://profiles.rise.md/profile.php?id=260918143151"
+    }
+   ]
+  },
+  {
+   "data": "08.10.2026",
+   "text": "UE prelungește regimul de sancțiuni până la 09.10.2027.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "PESC 2026/2258",
+     "url": "https://eur-lex.europa.eu/legal-content/ro/TXT/?uri=CELEX%3A32026D2258"
+    }
+   ]
+  }
+ ],
+ "12-dumitru-chitoroaga": [
+  {
+   "data": "23.12.1984",
+   "text": "Se naște. Cetățean al Republicii Moldova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2024/739",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/739/oj"
+    }
+   ]
+  },
+  {
+   "data": "2008–2014",
+   "text": "Jurnalist la Sport-Plus și Teleradio-Moldova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — profil documentar",
+     "url": "https://profiles.rise.md/profile.php?id=260914131034"
+    }
+   ]
+  },
+  {
+   "data": "2014",
+   "text": "Preia funcții administrative în presă, inclusiv la Klassika Media SRL.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ziarul de Gardă — Stăpânii televiziunilor",
+     "url": "https://www.zdg.md/investigatii/ancheta/video-stapanii-televiziunilor-ce-nu-s-a-schimbat-la-trei-ani-dupa-ce-plahotniuc-si-sor-au-plecat-din-r-moldova/"
+    }
+   ]
+  },
+  {
+   "data": "2018",
+   "text": "Prezentator la Sputnik Moldova (grupul Rossia Segodnya).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — profil documentar",
+     "url": "https://profiles.rise.md/profile.php?id=260914131034"
+    }
+   ]
+  },
+  {
+   "data": "2019",
+   "text": "Candidat al Partidului „Șor” la alegerile parlamentare.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Alegeri.md — circumscripția nr. 25",
+     "url": "https://alegeri.md/w/Circumscrip%C8%9Bia_uninominal%C4%83_nr._25%2C_Chi%C8%99in%C4%83u_la_alegerile_parlamentare_din_2019"
+    }
+   ]
+  },
+  {
+   "data": "2022–2023",
+   "text": "Licențele TV6 și Orhei TV sunt suspendate; licența Orhei TV nu este prelungită.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "NewsMaker — licențele TV6 și Orhei TV",
+     "url": "https://newsmaker.md/ro/posturile-tv6-si-orhei-tv-asociate-cu-ilan-sor-au-ramas-fara-licenta"
+    },
+    {
+     "titlu": "Moldpres — licența Orhei TV",
+     "url": "https://www.moldpres.md/rom/societate/consiliul-audiovizualului-a-sistat-licenta-de-emisie-a-postului-orhei-tv"
+    }
+   ]
+  },
+  {
+   "data": "22.02.2024",
+   "text": "Inclus pe lista sancțiunilor UE pentru conducerea unor posturi TV asociate lui Ilan Șor, cărora Consiliul UE le impută difuzarea de informații incorecte.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2024/739",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/739/oj"
+    }
+   ]
+  },
+  {
+   "data": "06.06.2025",
+   "text": "Serviciul Fiscal de Stat îi blochează participațiile la Media Resurse SRL și într-o gospodărie țărănească.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "NewsMaker — deciziile SFS din 06.06.2025",
+     "url": "https://newsmaker.md/ro/plahotniuc-platon-si-doua-persoane-aproape-lui-sor-cu-bunuri-blocate-deciziile-sfs-publicate-in-monitorul-oficial"
+    }
+   ]
+  },
+  {
+   "data": "08.2025",
+   "text": "Sancționat de Canada.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Guvernul Canadei — lista nominală",
+     "url": "https://www.canada.ca/en/global-affairs/news/2025/08/backgrounder-sanctions-against-individuals-and-entities-in-moldova.html"
+    }
+   ]
+  },
+  {
+   "data": "14.09.2026",
+   "text": "RISE Moldova descrie reducerea activității Media Resurse și reorientarea lui profesională.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — profil documentar",
+     "url": "https://profiles.rise.md/profile.php?id=260914131034"
+    }
+   ]
+  }
+ ],
+ "13-iurii-cuznetov": [
+  {
+   "data": "18.07.1988",
+   "text": "Se naște. Cetățean al Republicii Moldova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "UE",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32024R2700"
+    }
+   ]
+  },
+  {
+   "data": "2022",
+   "text": "Lucrează în structurile Parlamentului; afiliat politic fostului Partid „Șor”.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "LAF.md",
+     "url": "https://laf.md/news/%D1%8E%D1%80%D0%B8%D0%B9-%D0%BA%D1%83%D0%B7%D0%BD%D0%B5%D1%86%D0%BE%D0%B2-%D0%B1%D0%B5%D1%81%D1%81%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA"
+    }
+   ]
+  },
+  {
+   "data": "2023",
+   "text": "Susține campania electorală a Evgheniei Guțul, apoi se transferă la Comitetul Executiv al Găgăuziei.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "UE",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32024R2700"
+    },
+    {
+     "titlu": "LAF.md",
+     "url": "https://laf.md/news/%D1%8E%D1%80%D0%B8%D0%B9-%D0%BA%D1%83%D0%B7%D0%BD%D0%B5%D1%86%D0%BE%D0%B2-%D0%B1%D0%B5%D1%81%D1%81%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA"
+    }
+   ]
+  },
+  {
+   "data": "02.2024",
+   "text": "Numit șef adjunct al Direcției pentru relații externe a Găgăuziei.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Nokta — numire",
+     "url": "https://nokta.md/dva-cheloveka-iz-komandy-gutsul-poluchili-dolzhnosti-v-ispolkome-gagauzii/"
+    }
+   ]
+  },
+  {
+   "data": "14.10.2024",
+   "text": "Inclus pe lista sancțiunilor UE. Consiliul UE invocă asocierea cu Evghenia Guțul, vizita în Rusia și implicarea într-un mecanism de plăți către găgăuzi printr-o bancă rusă.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Consiliul UE",
+     "url": "https://www.consilium.europa.eu/ro/press/press-releases/2024/10/14/republic-of-moldova-council-lists-further-5-individuals-and-1-entity-for-destabilising-actions/"
+    },
+    {
+     "titlu": "UE",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32024R2700"
+    }
+   ]
+  },
+  {
+   "data": "2025",
+   "text": "Presa îl acuză că ar fi distribuit remunerații neoficiale.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Nokta 2025",
+     "url": "https://nokta.md/ten-gutsul-i-kurator-chjornoj-kassy-jurij-kuznetsov-ischez-iz-publichnogo-polja/"
+    }
+   ]
+  },
+  {
+   "data": "26.08.2025",
+   "text": "Sancționat de Canada.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Canada Gazette",
+     "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html"
+    }
+   ]
+  },
+  {
+   "data": "14.01.2026",
+   "text": "Apare la o ședință de judecată în dosarul Guțul și își exprimă public sprijinul pentru ea.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Nokta 2026",
+     "url": "https://nokta.md/ten-shora-i-nadziratel-gutsul-kto-takoj-jurij-kuznetsov-i-kakuju-rol-on-igral-v-gagauzii/"
+    }
+   ]
+  }
+ ],
+ "14-alexei-lungu": [
+  {
+   "data": "19.11.1983",
+   "text": "Se naște. Cetățean al Republicii Moldova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2026/898",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32026R0898"
+    }
+   ]
+  },
+  {
+   "data": "până în 2019",
+   "text": "Jurnalist la General Media Group (Publika TV, Prime TV).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — cariera jurnalistică",
+     "url": "https://www.rise.md/articol/detaliile-nestiute-din-cariera-lui-alexei-lungu-consultant-cnam-si-reporter-rossiya-segodnya/"
+    }
+   ]
+  },
+  {
+   "data": "2022–2023",
+   "text": "Lucrează în presa asociată lui Ilan Șor (emisiunea PULS) și ca corespondent pentru Rossiya Segodnya.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — profil",
+     "url": "https://profiles.rise.md/profile.php?id=250820130811"
+    },
+    {
+     "titlu": "RISE Moldova — cariera jurnalistică",
+     "url": "https://www.rise.md/articol/detaliile-nestiute-din-cariera-lui-alexei-lungu-consultant-cnam-si-reporter-rossiya-segodnya/"
+    }
+   ]
+  },
+  {
+   "data": "vara 2023",
+   "text": "Devine președinte al Partidului „Șansă”.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — profil",
+     "url": "https://profiles.rise.md/profile.php?id=250820130811"
+    }
+   ]
+  },
+  {
+   "data": "09.2023",
+   "text": "Numit primar interimar al municipiului Orhei.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Europa Liberă — numirea la Primăria Orhei",
+     "url": "https://www.europalibera.md/a/fostul-prezentator-tv-alexei-lungu-numit-primar-interimar-la-orhei-fieful-lui-ilan-sor/32589573.html"
+    }
+   ]
+  },
+  {
+   "data": "04.2024",
+   "text": "Partidul intră în Blocul Victorie, lansat la Moscova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2025/1435",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32025D1435"
+    }
+   ]
+  },
+  {
+   "data": "15.07.2025",
+   "text": "Inclus pe lista sancțiunilor UE pentru activitatea în Partidul „Șansă” și asocierea cu structurile lui Ilan Șor; sancționat și de Canada la 26.08.2025.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2025/1435",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32025D1435"
+    },
+    {
+     "titlu": "Canada Gazette — SOR/2025-163",
+     "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html"
+    }
+   ]
+  },
+  {
+   "data": "05.2026",
+   "text": "Trimis în judecată, potrivit RISE Moldova, într-un dosar de finanțare ilegală a partidelor; respinge acuzațiile.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — profil",
+     "url": "https://profiles.rise.md/profile.php?id=250820130811"
+    },
+    {
+     "titlu": "NewsMaker — trimiterea în judecată",
+     "url": "https://newsmaker.md/ro/alexei-lungu-va-comparea-pe-banca-acuzatilor-intr-un-dosar-privind-finantarea-ilegala-a-partidelor-politice"
+    }
+   ]
+  },
+  {
+   "data": "22.07.2026",
+   "text": "Curtea de Apel Centru dispune dizolvarea Partidului „Șansă”; conducerea anunță contestarea.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Radio Moldova — dizolvarea partidului",
+     "url": "https://radiomoldova.md/p/81394/partidul-sansa--dizolvat-de-curtea-de-apel-centru--altele-trei--cu-activitatea-limitata"
+    },
+    {
+     "titlu": "Moldova 1 — hotărârea din 22.07.2026",
+     "url": "https://moldova1.md/p/81340"
+    }
+   ]
+  }
+ ],
+ "15-gheorghe-cavcaliuc": [
+  {
+   "data": "25.10.1982",
+   "text": "Se naște la Micăuți, raionul Strășeni. Cetățean al Republicii Moldova și al României.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova – profil documentar",
+     "url": "https://profiles.rise.md/profile.php?id=200623074627&amp;lang=rom"
+    },
+    {
+     "titlu": "EUR-Lex – decizia consolidată 15.06.2026",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX%3A02023D0891-20260615"
+    }
+   ]
+  },
+  {
+   "data": "2003–2014",
+   "text": "Carieră în poliție: inspector la Strășeni, apoi șef al Direcției misiuni speciale și al Direcției nr. 5 din INI.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova – profil documentar",
+     "url": "https://profiles.rise.md/profile.php?id=200623074627&amp;lang=rom"
+    }
+   ]
+  },
+  {
+   "data": "2014–2019",
+   "text": "Șef adjunct al IGP (interimar la conducerea IGP în 2015–2016); demisionează în iunie 2019.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova – profil documentar",
+     "url": "https://profiles.rise.md/profile.php?id=200623074627&amp;lang=rom"
+    }
+   ]
+  },
+  {
+   "data": "06.2020",
+   "text": "Intră în politică și preia conducerea Partidului PACE.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova – profil documentar",
+     "url": "https://profiles.rise.md/profile.php?id=200623074627&amp;lang=rom"
+    }
+   ]
+  },
+  {
+   "data": "2021",
+   "text": "Procuratura deschide dosare privind presupuse abuzuri din perioada interimatului la IGP și dosarul „Verde de briliant” (huliganism, instigare la violență); este anunțat în căutare în iulie 2021.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "RISE Moldova – profil documentar",
+     "url": "https://profiles.rise.md/profile.php?id=200623074627&amp;lang=rom"
+    },
+    {
+     "titlu": "NewsMaker – dosarele Petic și Verbițchi",
+     "url": "https://newsmaker.md/ro/urmarirea-penala-in-privinta-lui-cavcaliuc-in-dosarele-petic-si-verbitchi-finalizata-ce-spun-procurorii"
+    }
+   ]
+  },
+  {
+   "data": "05.11.2021",
+   "text": "Pus sub învinuire în dosarele Petic și Verbițchi, privind presupusa fabricare a unor dosare penale în 2018; urmărirea penală se finalizează în lipsa lui în 2023.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Curtea Constituțională – sesizarea 192g/2023 (PDF)",
+     "url": "https://constcourt.md/public/ccdoc/sesizari/192g_2023.08.02.pdf"
+    },
+    {
+     "titlu": "Moldova 1 – finalizarea urmăririi penale",
+     "url": "https://moldova1.md/p/3076"
+    }
+   ]
+  },
+  {
+   "data": "10.2022",
+   "text": "Consiliul UE îi atribuie implicarea, alături de Ilan Șor, în organizarea manifestațiilor violente.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2023/1047",
+     "url": "https://eur-lex.europa.eu/eli/dec/2023/1047/oj/ron"
+    }
+   ]
+  },
+  {
+   "data": "30.05.2023",
+   "text": "Inclus pe listele de sancțiuni ale UE și Canadei; din 28.06.2023 și pe lista națională.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2023/1047",
+     "url": "https://eur-lex.europa.eu/eli/dec/2023/1047/oj/ron"
+    },
+    {
+     "titlu": "Canada – lista din 30.05.2023",
+     "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-109/section-sched1401601-20230530.html?wbdisable=true"
+    },
+    {
+     "titlu": "Guvernul RM – 28.06.2023",
+     "url": "https://old.gov.md/ro/content/comisia-pentru-situatii-exceptionale-actualizat-lista-persoanelor-supuse-sanctiunilor"
+    }
+   ]
+  },
+  {
+   "data": "17.03.2026",
+   "text": "Potrivit presei, CSJ confirmă că acuzațiile lui din 2022 despre sustragerea carburanților în MAI au fost defăimătoare.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Democracy.md – 18.06.2026",
+     "url": "https://democracy.md/csj-mentine-decizia-cavcaliuc-obligat-sa-dezminta-acuzatiile-si-sa-plateasca-despagubiri/"
+    },
+    {
+     "titlu": "Point.md – litigiul civil",
+     "url": "https://point.md/ro/noutati/politica/cavcaliuc-obligat-sa-dezminte-acuzatiile-aduse-lui-cernauteanu-si-postovanu/"
+    }
+   ]
+  },
+  {
+   "data": "09.2026",
+   "text": "PACE contestă excluderea din alegerile pentru Adunarea Populară a Găgăuziei.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "NewsMaker – 01.09.2026",
+     "url": "https://newsmaker.md/ro/gaidarji-r%C4%83m%C3%A2ne-%C3%AEn-afara-cursei-pentru-adunarea-popular%C4%83-partidul-lui-cavcaliuc-va-ataca-decizia-cec-%C3%AEn-instan%C8%9B%C4%83"
+    },
+    {
+     "titlu": "Ziarul de Gardă – retragerea lui Gaidarji",
+     "url": "https://www.zdg.md/stiri/presedintele-adunarii-populare-a-gagauziei-pleaca-din-partidul-lui-cavcaliuc-dupa-ce-acesta-a-fost-exclus-de-pe-lista-formatiunilor-care-pot-participa-la-alegerile-din-gagauzia-si-vine-cu-acuzatii/"
+    }
+   ]
+  }
+ ],
+ "16-alexandr-nesterovschi": [
+  {
+   "data": "11.01.1981",
+   "text": "Se naște la Răuțel. Cetățean al Republicii Moldova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "EUR-Lex – Regulamentul UE 2025/1434",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R1434"
+    }
+   ]
+  },
+  {
+   "data": "până în 2023",
+   "text": "Deputat al Blocului Comuniștilor și Socialiștilor, apoi membru al Partidului „Renaștere”.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "CRJM – dosarul 1ra-282/2026",
+     "url": "https://anticoruptie.crjm.org/cases/1ra-2822026"
+    }
+   ]
+  },
+  {
+   "data": "03–09.2023",
+   "text": "Procurorii îl acuză că a primit cel puțin 35.000 USD și alte avantaje de la grupul lui Ilan Șor, în schimbul promovării intereselor acestuia în Parlament.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Procuratura Anticorupție – 19.03.2025",
+     "url": "https://www.procuratura.md/anticoruptie/comunicate/comunicate-de-presa/deputatul-parlamentul-rm-alexandr-nesterovschi-condamnat-la-12-ani"
+    },
+    {
+     "titlu": "CRJM – dosarul 1ra-282/2026",
+     "url": "https://anticoruptie.crjm.org/cases/1ra-2822026"
+    }
+   ]
+  },
+  {
+   "data": "19.03.2025",
+   "text": "Condamnat în lipsă la 12 ani pentru corupere pasivă și pregătirea finanțării ilegale a unui partid; este anunțat în căutare.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Procuratura Anticorupție – 19.03.2025",
+     "url": "https://www.procuratura.md/anticoruptie/comunicate/comunicate-de-presa/deputatul-parlamentul-rm-alexandr-nesterovschi-condamnat-la-12-ani"
+    },
+    {
+     "titlu": "Moldpres – anunțarea în căutare",
+     "url": "https://www.moldpres.md/rom/societate/alexandr-nesterovschi-a-fost-anuntat-in-cautare-are-interdictia-de-a-ocupa-functii-publice-pentru-urmatorii-12-ani"
+    }
+   ]
+  },
+  {
+   "data": "31.03.2025",
+   "text": "SIS afirmă că s-a eschivat cu sprijinul reprezentanților Federației Ruse; ambasada Rusiei neagă. Presa rusă anunță acordarea cetățeniei ruse.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "SIS – comunicatul din 31.03.2025",
+     "url": "https://www.sis.md/en/node/692"
+    },
+    {
+     "titlu": "Europa Liberă – relatarea privind cetățenia rusă",
+     "url": "https://romania.rferl.org/a/serviciul-moldovean-de-securitate-acuis-acuza-ambasada-rusiei-ca-l-a-ajutat-pe-deputatul-nesterovschi-sa-fuga-in-regiunea-transnistreana/33365456.html"
+    }
+   ]
+  },
+  {
+   "data": "15.07.2025",
+   "text": "Inclus pe lista sancțiunilor UE; sancționat și de Canada la 26.08.2025.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "EUR-Lex – Regulamentul UE 2025/1434",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R1434"
+    },
+    {
+     "titlu": "Canada Gazette – SOR/2025-163, poziția 31",
+     "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html"
+    }
+   ]
+  },
+  {
+   "data": "23.12.2025",
+   "text": "Curtea de Apel menține condamnarea; recursul la CSJ este înregistrat la 19.02.2026, deci sentința nu e definitivă.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "PRO TV – apelul din 23.12.2025",
+     "url": "https://protv.md/politic/sentinta-de-condamnare-a-fostului-deputat-alexandr-nesterovschi-ramane-definitiva-curtea-de-apel-respinge-apelul-apararii---2745898.html"
+    },
+    {
+     "titlu": "CRJM – dosarul 1ra-282/2026",
+     "url": "https://anticoruptie.crjm.org/cases/1ra-2822026"
+    }
+   ]
+  },
+  {
+   "data": "20.07.2026",
+   "text": "Curtea de Apel respinge apelul lui împotriva actului ANI privind averea nejustificată.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "NewsMaker – averea nejustificată, 20.07.2026",
+     "url": "https://newsmaker.md/ro/averea-nejustificat%C4%83-a-ex-deputatului-fugar-nesterovschi-curtea-de-apel-a-men%C8%9Binut-actul-de-constatare-al-ani"
+    }
+   ]
+  },
+  {
+   "data": "11.11.2026",
+   "text": "Este menționat în dosarul ALDE, în care Ilan Șor este trimis în judecată.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Procuratura Anticorupție – 11.11.2026",
+     "url": "https://www.procuratura.md/anticoruptie/ru/comunicate/comunicate-de-presa/ilan-sor-trimis-din-nou-judecata-este-acuzat-de-organizarea"
+    },
+    {
+     "titlu": "Radio Moldova – 11.11.2026",
+     "url": "https://radiomoldova.md/p/89428/noul-dosar-pe-numele-lui-sor-in-instanta-risca-pana-la-sase-ani-de-inchisoare-pentru-finantarea-alde-cu-peste-452-000-de-dolari"
+    }
+   ]
+  }
+ ],
+ "17-vladimir-plahotniuc": [
+  {
+   "data": "01.01.1966",
+   "text": "Se naște la Pitușca, raionul Călărași (25.12.1965 în altă variantă din registrul UE). Cetățean al Republicii Moldova, României și Federației Ruse.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2026/897",
+     "url": "https://eur-lex.europa.eu/eli/dec/2026/897/oj/eng"
+    }
+   ]
+  },
+  {
+   "data": "anii 2000",
+   "text": "Funcții de conducere la Victoriabank și Petrom Moldova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vladimir_Plahotniuc"
+    }
+   ]
+  },
+  {
+   "data": "12.2010",
+   "text": "Intră în Parlament și devine prim-vicepreședinte al legislativului.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — profil",
+     "url": "https://profiles.rise.md/profile.php?id=190114120938"
+    }
+   ]
+  },
+  {
+   "data": "2013–2014",
+   "text": "Episoadele financiare examinate ulterior în dosarul fraudei bancare.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Procuratura — sentința din 22.04.2026",
+     "url": "https://procuratura.md/web/stiri-si-mass-media/comunicate-de-presa/vladimir-plahotniuc-fost-condamnat-la-19-de-ani-de"
+    }
+   ]
+  },
+  {
+   "data": "24.12.2016",
+   "text": "Ales președinte al Partidului Democrat din Moldova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vladimir_Plahotniuc"
+    }
+   ]
+  },
+  {
+   "data": "06.2019",
+   "text": "Părăsește Republica Moldova după schimbarea guvernării.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vladimir_Plahotniuc"
+    }
+   ]
+  },
+  {
+   "data": "26.10.2022",
+   "text": "Sancționat de SUA pentru corupție și control asupra sistemelor judiciar și electoral; Regatul Unit urmează la 08.12.2022.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "US Treasury — 26.10.2022",
+     "url": "https://home.treasury.gov/news/press-releases/jy1049"
+    },
+    {
+     "titlu": "UK Sanctions List — GAC0030",
+     "url": "https://search-uk-sanctions-list.service.gov.uk/designations/GAC0030/Individual"
+    }
+   ]
+  },
+  {
+   "data": "30.05.2023",
+   "text": "Inclus pe listele UE și Canadei; Tribunalul UE anulează actele UE inițiale la 23.10.2024.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Canada Gazette — SOR/2023-109",
+     "url": "https://gazette.gc.ca/rp-pr/p2/2023/2023-06-21/html/sor-dors109-eng.html"
+    },
+    {
+     "titlu": "Tribunalul UE — T-480/23",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62023TJ0480"
+    }
+   ]
+  },
+  {
+   "data": "22.07.2025",
+   "text": "Reținut în Grecia; extrădat în Moldova la 25.09.2025.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Procuratura Anticorupție — 22.07.2025",
+     "url": "https://procuratura.md/anticoruptie/comunicate/comunicate-de-presa/retinerea-de-catre-autoritatile-din-grecia-lui-vladimir-plahotniuc"
+    },
+    {
+     "titlu": "Procuratura Anticorupție — 25.09.2025",
+     "url": "https://procuratura.md/anticoruptie/en/comunicate/comunicate-de-presa/vladimir-plahotniuc-fost-informat-oficial-despre-acuzatiile-ce-i-se"
+    },
+    {
+     "titlu": "Al Jazeera — extrădarea, 25.09.2025",
+     "url": "https://www.aljazeera.com/news/2025/9/25/moldovan-oligarch-extradited-to-face-charges-over-1bn-fraud"
+    }
+   ]
+  },
+  {
+   "data": "21.04.2026",
+   "text": "UE îl sancționează din nou prin acte noi, invocând dosarele de delapidare și presupuse întâlniri cu reprezentanți ai Kremlinului pentru influențarea alegerilor din 2025.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2026/897",
+     "url": "https://eur-lex.europa.eu/eli/dec/2026/897/oj/eng"
+    },
+    {
+     "titlu": "Regulamentul UE 2026/898",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/898/oj/eng"
+    }
+   ]
+  },
+  {
+   "data": "22.04.2026",
+   "text": "Condamnat în primă instanță la 19 ani pentru constituirea unei organizații criminale, escrocherie și spălare de bani în dosarul fraudei bancare.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Procuratura — sentința din 22.04.2026",
+     "url": "https://procuratura.md/web/stiri-si-mass-media/comunicate-de-presa/vladimir-plahotniuc-fost-condamnat-la-19-de-ani-de"
+    },
+    {
+     "titlu": "Euronews — sentința din 22.04.2026",
+     "url": "https://www.euronews.com/2026/04/22/moldovan-oligarch-vladimir-plahotniuc-sentenced-to-19-years-in-prison-over-1bn-fraud"
+    }
+   ]
+  },
+  {
+   "data": "12.11.2026",
+   "text": "Curtea de Justiție a UE menține anularea actelor din 2023; sancțiunile din aprilie 2026 rămân în vigoare.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "CJUE — C-897/24 P, 12.11.2026",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62024CJ0897"
+    },
+    {
+     "titlu": "TV8 — 13.11.2026",
+     "url": "https://tv8.md/2026/11/13/plahotniuc-a-castigat-definitiv-procesul-privind-sanctiunile-ue-de-ce-ramane-pe-lista-neagra/312568"
+    }
+   ]
+  },
+  {
+   "data": "16.11.2026",
+   "text": "În apel, procurorii cer 25 de ani; apărarea cere rejudecarea.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "TV8 — 16.11.2026",
+     "url": "https://tv8.md/2026/11/16/video-procesul-lui-plahotniuc-reluat-de-la-zero-avocatii-cer-rejudecarea-procurorii-o-pedeapsa-mai-aspra/312740"
+    }
+   ]
+  }
+ ],
+ "18-chiril-guzun": [
+  {
+   "data": "2013",
+   "text": "Ofițer al Poliției de Frontieră; condamnat în septembrie 2013 pentru abuz în serviciu, hotărâre anulată în 2016 din cauza prescripției.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Anticoruptie.md — litigiul privind demiterea, 2026",
+     "url": "https://anticoruptie.md/ro/post_show/dosare/doc-paznicul-protestelor-din-2023-chiril-guzun-fara-drum-de-intoarcere-in-politia-de-frontiera-decizie-irevocabila"
+    },
+    {
+     "titlu": "Decizia (PESC) 2024/740",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32024D0740"
+    }
+   ]
+  },
+  {
+   "data": "02.2023",
+   "text": "Organizația „Scutul Poporului”, pe care o conduce, participă la protestele antiguvernamentale; Consiliul UE o califică drept paramilitară.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Regulamentul de punere în aplicare (UE) 2024/739",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/739/oj/eng"
+    },
+    {
+     "titlu": "Anticoruptie.md — litigiul în apel și protestele din 2023",
+     "url": "https://anticoruptie.md/ro/post_show/dosare/docscandalul-demisiilor-de-la-frontiera-coordonatorul-scutului-poporului-cu-cererea-de-apel-neadmisa"
+    }
+   ]
+  },
+  {
+   "data": "12.03.2023",
+   "text": "„Scutul Poporului” anunță că nu participă la protestul din acea zi.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Anticoruptie.md — litigiul în apel și protestele din 2023",
+     "url": "https://anticoruptie.md/ro/post_show/dosare/docscandalul-demisiilor-de-la-frontiera-coordonatorul-scutului-poporului-cu-cererea-de-apel-neadmisa"
+    }
+   ]
+  },
+  {
+   "data": "22.02.2024",
+   "text": "Inclus pe lista sancțiunilor UE pentru conducerea „Scutului Poporului”, sprijinul acordat grupurilor afiliate Partidului „Șor” și PACE și asocierea cu Gheorghe Cavcaliuc.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2024/740",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32024D0740"
+    }
+   ]
+  },
+  {
+   "data": "30.05.2025",
+   "text": "Presa relatează blocarea fondurilor și bunurilor sale imobile.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Moldova 1 — blocarea activelor, 30.05.2025",
+     "url": "https://moldova1.md/p/49922"
+    }
+   ]
+  },
+  {
+   "data": "26.08.2025",
+   "text": "Sancționat de Canada, împreună cu organizația.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Canada Gazette — SOR/2025-163",
+     "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html"
+    }
+   ]
+  },
+  {
+   "data": "18.02.2026",
+   "text": "Potrivit presei, CSJ declară inadmisibil recursul lui în litigiul privind demiterea.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Anticoruptie.md — litigiul privind demiterea, 2026",
+     "url": "https://anticoruptie.md/ro/post_show/dosare/doc-paznicul-protestelor-din-2023-chiril-guzun-fara-drum-de-intoarcere-in-politia-de-frontiera-decizie-irevocabila"
+    }
+   ]
+  },
+  {
+   "data": "26.02.2026",
+   "text": "Cere rectificarea informațiilor publicate despre el și susține că a câștigat un alt litigiu privind probele.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Anticoruptie.md — dreptul la replică, 26.02.2026",
+     "url": "https://anticoruptie.md/ro/post_show/dosare/doc-fostul-politist-de-frontiera-chiril-guzun-se-declara-linsat-mediatic-si-vine-cu-precizari"
+    }
+   ]
+  }
+ ],
+ "19-victor-petrov": [
+  {
+   "data": "2020–2022",
+   "text": "Fondează Centrul Comunitar Anticriză NAȘ (2020) și mișcarea Gagauz Halk Birlii (2022); portalul Gagauznews.md, asociat lui, este blocat în 2022.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Centrul de Investigații Jurnalistice – investigație 2024",
+     "url": "https://anticoruptie.md/ro/post_show/investigatii/comanda-de-stat-pentru-lichidare-victor-petrov-pe-cale-sa-si-piarda-caravana-de-propaganda"
+    },
+    {
+     "titlu": "Media Ownership Monitor – Victor Petrov",
+     "url": "https://moldova.mom-gmr.org/ro/owners/individual-owners/owner/victor-petrov-98176/"
+    }
+   ]
+  },
+  {
+   "data": "2023",
+   "text": "Candidează la funcția de bașcan al Găgăuziei.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Media Ownership Monitor – Victor Petrov",
+     "url": "https://moldova.mom-gmr.org/ro/owners/individual-owners/owner/victor-petrov-98176/"
+    }
+   ]
+  },
+  {
+   "data": "22.02.2024",
+   "text": "Inclus pe lista sancțiunilor UE ca lider al Uniunii Populare a Găgăuziei, fuzionată cu Partidul „Renaștere”; Consiliul UE îi impută activități informaționale și politice destabilizatoare.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2024/740",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024D0740"
+    },
+    {
+     "titlu": "EUR-Lex – decizia consolidată, 15.06.2026",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023D0891-20260615"
+    }
+   ]
+  },
+  {
+   "data": "26.12.2024",
+   "text": "ANI emite actul nr. 199/05 privind declarațiile de avere; contestația lui este respinsă la 10.07.2025.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "ANI – actul nr. 199/05 (PDF)",
+     "url": "https://ani.md/sites/default/files/2024-12/ac199.pdf"
+    },
+    {
+     "titlu": "Anticoruptie.md – hotărârea din 10.07.2025",
+     "url": "https://anticoruptie.md/ro/post_show/dosare/doc-adjunctul-bascanei-gutul-victor-petrov-tot-mai-aproape-de-confiscare-decizia-instantei-de-apel"
+    }
+   ]
+  },
+  {
+   "data": "16.07.2025",
+   "text": "Tribunalul UE se pronunță în cauza T-344/24 privind actele din 2024.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "EUR-Lex – cauza T-344/24, 16.07.2025",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1749857093389&amp;uri=CELEX%3A62024TJ0344"
+    }
+   ]
+  },
+  {
+   "data": "26.08.2025",
+   "text": "Sancționat de Canada.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Canada Gazette – SOR/2025-163",
+     "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html"
+    }
+   ]
+  },
+  {
+   "data": "01.2026",
+   "text": "Acționează în judecată Poliția de Frontieră din România pentru refuzul intrării.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "PRO TV – litigiul din România, 13.01.2026",
+     "url": "https://protv.md/politic/adjunctul-evgheniei-gutul-sanctionat-de-ue-pentru-destabilizarea-republicii-moldova-oprit-de-vamesii-romani-de-doua-ori-la-granita-a-dat-in-judecata-politia-de-frontiera-iasi---2747552.html"
+    }
+   ]
+  },
+  {
+   "data": "16.03.2026",
+   "text": "Suspendat din funcția de adjunct al bașcanului ca învinuit într-un dosar de spălare de bani și evaziune fiscală.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "IPN – 17.03.2026",
+     "url": "https://ipn.md/adjunctul-bascanei-gagauziei-victor-petrov-suspendat-din-functie/"
+    },
+    {
+     "titlu": "NewsMaker – 17.03.2026",
+     "url": "https://newsmaker.md/ro/victor-petrov-adjunctul-bascanei-gagauziei-suspendat-din-functie-ce-spune-presedintele-adunarii-populare"
+    },
+    {
+     "titlu": "Nokta – 17.03.2026, articolele 243 și 244",
+     "url": "https://nokta.md/zambashkana-viktora-petrova-otstranili-ot-dolzhnosti/"
+    }
+   ]
+  }
+ ],
+ "20-grigore-caramalac": [
+  {
+   "data": "2013",
+   "text": "O cauză penală pe numele lui este transmisă autorităților ruse, care o clasează în 2015.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "ZdG — Procurorii implicați în dosarul Caramalac",
+     "url": "https://www.zdg.md/investigatii/ancheta/procurorii-implicati-in-dosarul-caramalac/"
+    },
+    {
+     "titlu": "RISE Moldova — Fabricat în Parlament",
+     "url": "https://www.rise.md/articol/fabricat-in-parlament/?lang=ru"
+    }
+   ]
+  },
+  {
+   "data": "2017",
+   "text": "Este menționat într-o anchetă privind tentativa de omor a unui lider politic.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "IGP — comunicatul privind cauza penală",
+     "url": "https://old.igp.gov.md/ro/content/detalii-cazul-tentativei-de-omor-esuata-unui-lider-politic-din-republica-moldova"
+    }
+   ]
+  },
+  {
+   "data": "19.10.2020",
+   "text": "PCCOCS precizează că este învinuit în două dosare (șantaj și tentativă de omor), cu mandate de arest emise.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "NewsMaker — precizările PCCOCS, 19.10.2020",
+     "url": "https://newsmaker.md/ro/pccocs-despre-clasarea-unei-cauze-penale-pe-numele-lui-caramalac-mai-are-alte-doua"
+    },
+    {
+     "titlu": "Jurnal.md — precizările PCCOCS, 19.10.2020",
+     "url": "https://www.jurnal.md/ro/news/9ab3e0e136a8f9d7/pccocs-despre-scoaterea-lui-caramalac-de-sub-urmarire-internationala-a-fost-clasata-o-cauza-penala-alte-doua-active.html"
+    }
+   ]
+  },
+  {
+   "data": "2021",
+   "text": "Procuratura Generală confirmă că a fost anunțat în căutare internațională.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "NewsMaker — poziția Procuraturii Generale, 2021",
+     "url": "https://newsmaker.md/ro/grigore-caramalac-alias-bulgaru-a-fost-retinut-la-moscova-tass"
+    }
+   ]
+  },
+  {
+   "data": "02.2023",
+   "text": "Face declarații critice la adresa guvernării de la Chișinău.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Jurnal TV — declarații din februarie 2023",
+     "url": "https://www.jurnaltv.md/news/b827627c4583faef/index.html"
+    }
+   ]
+  },
+  {
+   "data": "30.05.2023",
+   "text": "Inclus pe lista UE privind Ucraina, ca om de afaceri, președinte al Fundației IFAVIS, vicepreședinte al Federației ruse de lupte și asistent al senatorului rus Alexandr Brîksin.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2023/1048",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32023D1048"
+    },
+    {
+     "titlu": "Regulamentul UE 2023/1046",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32023R1046"
+    }
+   ]
+  },
+  {
+   "data": "28.06.2023",
+   "text": "Inclus pe lista națională a Republicii Moldova; Canada îl sancționează la 16.10.2023.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Guvernul RM — 28.06.2023",
+     "url": "https://old.gov.md/ro/content/comisia-pentru-situatii-exceptionale-actualizat-lista-persoanelor-supuse-sanctiunilor"
+    },
+    {
+     "titlu": "Canada Gazette — SOR/2023-218",
+     "url": "https://gazette.gc.ca/rp-pr/p2/2023/2023-10-25/html/sor-dors218-eng.html"
+    }
+   ]
+  },
+  {
+   "data": "03.11.2026",
+   "text": "O investigație KibOrg, preluată de presa moldovenească, îl acuză de presupusa coordonare a incendierii unor stații electrice din Ucraina.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "NewsMaker — investigație, 03.11.2026",
+     "url": "https://newsmaker.md/ro/investiga%C8%9Bie-doi-moldoveni-ar-fi-fost-implica%C8%9Bi-%C3%AEn-incendierea-unor-sta%C8%9Bii-electrice-din-ucraina-sabotajul-pus-la-cale-de-rusia"
+    },
+    {
+     "titlu": "Deschide.md — investigație, 03.11.2026",
+     "url": "https://www.deschide.md/investigatie-caramalac-ar-fi-coordonat-la-indicatia-fsb-incendierea-a-doua-statii-electrice-din-ucraina-executantii-doi-interlopi-din-gagauzia"
+    }
+   ]
+  }
+ ],
+ "21-anatoli-prizenko": [
+  {
+   "data": "2014–2015",
+   "text": "Implicat în Mișcarea Populară pentru Uniunea Vamală.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Moldova 1 – 16.12.2024",
+     "url": "https://moldova1.md/p/40923/null"
+    }
+   ]
+  },
+  {
+   "data": "10.2023",
+   "text": "Consiliul UE îl acuză că a coordonat deplasarea unor moldoveni în Franța pentru a desena stele ale lui David, contra plată, într-o operațiune atribuită GRU.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2025/969",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=OJ%3AL_202500969"
+    },
+    {
+     "titlu": "Le Monde – 07.11.2023",
+     "url": "https://www.lemonde.fr/societe/article/2023/11/07/pochoirs-d-etoiles-de-david-a-paris-la-piste-d-une-operation-d-ingerence-russe-privilegiee_6198775_3224.html"
+    }
+   ]
+  },
+  {
+   "data": "16.12.2024",
+   "text": "Inclus pe lista UE privind activitățile destabilizatoare ale Rusiei.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2024/3174",
+     "url": "https://eur-lex.europa.eu/eli/dec/2024/3174/oj/eng"
+    },
+    {
+     "titlu": "Regulamentul UE 2024/3188",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R3188"
+    }
+   ]
+  },
+  {
+   "data": "12.02.2025",
+   "text": "Reținut la Chișinău, potrivit unei investigații jurnalistice.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Observatorul de Nord – Instruiți să facă haos II",
+     "url": "https://observatorul.md/instruiti-sa-faca-haos-partea-ii-video/"
+    }
+   ]
+  },
+  {
+   "data": "20.05.2025",
+   "text": "UE actualizează motivarea și notează că și-a asumat public rolul de organizator al operațiunii din Franța.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia PESC 2025/969",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=OJ%3AL_202500969"
+    },
+    {
+     "titlu": "Regulamentul UE 2025/968",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/968/oj/eng"
+    }
+   ]
+  },
+  {
+   "data": "11.2025",
+   "text": "PCCOCS trimite în judecată cauza recrutorului de participanți la instruirile din Bosnia, pe care presa și IRSEM îl identifică drept Prizenko.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "PCCOCS – trimiterea recrutorului în judecată",
+     "url": "https://www.procuratura.md/pccocs/comunicate/comunicate-de-presa/recrutorul-participantilor-la-instruiri-bosnia-si-hertegovina-pentru"
+    },
+    {
+     "titlu": "PCCOCS – comunicatul din 06.02.2026",
+     "url": "https://procuratura.md/pccocs/node/650"
+    },
+    {
+     "titlu": "IRSEM – The Last Mile of Russian Interference",
+     "url": "https://www.irsem.fr/en/publications/the-last-mile-of-russian-interference-an-ethnographic-and-digital-investigation-in-southern-moldova"
+    }
+   ]
+  }
+ ],
+ "22-alexandru-beschieru": [
+  {
+   "data": "15.07.2025",
+   "text": "Inclus pe lista sancțiunilor UE, ca președinte al partidului FASM, considerat succesor al Partidului „Șor”.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2025/1435",
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/1435/oj/ron"
+    },
+    {
+     "titlu": "Regulamentul de punere în aplicare (UE) 2025/1434",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1434/oj/ron"
+    }
+   ]
+  },
+  {
+   "data": "25.07.2025",
+   "text": "Măsurile restrictive se aplică și în Republica Moldova (Decizia CIS nr. 27).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Guvernul RM — Decizia CIS nr. 27 din 25.07.2025",
+     "url": "https://www.gov.md/sites/default/files/media/documents/2025-07/Decizia%20CIS%20nr.%2027%20din%2025.07.2025.pdf"
+    }
+   ]
+  },
+  {
+   "data": "19.08.2025",
+   "text": "La cererea Ministerului Justiției, activitatea FASM este limitată provizoriu, ca partid presupus succesor al Partidului „Șor”.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ministerul Justiției — 19.08.2025",
+     "url": "https://justice.gov.md/ro/content/curtea-de-apel-centru-decis-limitarea-activitatii-patru-partide-politice-pana-la-pronuntarea"
+    }
+   ]
+  },
+  {
+   "data": "22.07.2026",
+   "text": "Curtea de Apel Centru constată că FASM este partid succesor și dispune dizolvarea lui.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ministerul Justiției — 22.07.2026",
+     "url": "https://justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni"
+    }
+   ]
+  }
+ ],
+ "23-vadim-grozavu": [
+  {
+   "data": "11.12.2023",
+   "text": "Înregistrat ca președinte al Partidului „Victorie” (mandat până în 2029).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "ASP — Partidul Politic „VICTORIE”",
+     "url": "https://www.asp.gov.md/ro/date-deschise/lista-partidelor-politice-din-republica-moldova/79"
+    }
+   ]
+  },
+  {
+   "data": "04.2024",
+   "text": "Partidul participă la constituirea la Moscova a blocului „Victorie/Pobeda”.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2025/1435",
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/1435/oj"
+    }
+   ]
+  },
+  {
+   "data": "15.07.2025",
+   "text": "Inclus pe lista sancțiunilor UE pentru conducerea Partidului „Victorie”, pe care Consiliul UE îl consideră succesor al fostului Partid „Șor”.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2025/1435",
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/1435/oj"
+    },
+    {
+     "titlu": "Regulamentul (UE) 2025/1434",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R1434"
+    }
+   ]
+  },
+  {
+   "data": "19.07.2025",
+   "text": "Înregistrarea blocului electoral „Victorie-Победа” este refuzată.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Curtea Constituțională — Hotărârea nr. 7/2026",
+     "url": "https://constcourt.md/ccdocview.php?docid=894&amp;l=ro&amp;tip=hotariri"
+    }
+   ]
+  },
+  {
+   "data": "12.08.2025",
+   "text": "Sancționat de Elveția.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "SECO — lista din 12.08.2025",
+     "url": "https://www.seco.admin.ch/dam/fr/sd-web/vIjsvH9yehob/Moldova_2025-08-12.pdf"
+    }
+   ]
+  },
+  {
+   "data": "25.08.2025",
+   "text": "CSJ respinge recursul împotriva limitării provizorii a activității partidului.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "CSJ — dosarul 2r-315/25, 25.08.2025",
+     "url": "https://jurisprudenta.csj.md/search_col_civil.php?id=79309"
+    },
+    {
+     "titlu": "NewsMaker — 26.08.2025",
+     "url": "https://newsmaker.md/ro/decizie-irevocabila-cele-patru-partide-afiliate-lui-sor-raman-cu-activitatea-limitata"
+    }
+   ]
+  },
+  {
+   "data": "22.07.2026",
+   "text": "Curtea de Apel Centru constată că partidul este succesor al Partidului „Șor” și dispune dizolvarea lui.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ministerul Justiției — 22.07.2026",
+     "url": "https://justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni"
+    }
+   ]
+  }
+ ],
+ "24-irina-lozovan": [
+  {
+   "data": "2023",
+   "text": "Fostă deputată, membră a Biroului Politic al Partidului „Renaștere”. Procurorii o acuză că a încercat să-l atragă în partid pe primarul orașului Ocnița cu bani atribuiți grupului lui Ilan Șor.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Alegeri.md – profil electoral",
+     "url": "https://alegeri.md/w/Irina_Lozovan"
+    },
+    {
+     "titlu": "Procuratura Anticorupție – condamnarea din 31.03.2025",
+     "url": "https://procuratura.md/anticoruptie/comunicate/comunicate-de-presa/deputata-irina-lozovan-si-sotul-acesteia-condamnati-la-6-ani-si"
+    }
+   ]
+  },
+  {
+   "data": "03.03.2025",
+   "text": "Primește interdicția de a părăsi țara pentru 60 de zile, după ce nu s-a prezentat la ședințe.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Procuratura Anticorupție – măsura preventivă",
+     "url": "https://procuratura.md/anticoruptie/ru/comunicate/comunicate-de-presa/precizari-cu-privire-la-informatiile-aparute-spatiul-public-cu"
+    }
+   ]
+  },
+  {
+   "data": "31.03.2025",
+   "text": "Condamnată la șase ani pentru finanțarea ilegală a Partidului „Renaștere”; ulterior este anunțată în căutare.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Procuratura Anticorupție – condamnarea din 31.03.2025",
+     "url": "https://procuratura.md/anticoruptie/comunicate/comunicate-de-presa/deputata-irina-lozovan-si-sotul-acesteia-condamnati-la-6-ani-si"
+    },
+    {
+     "titlu": "Europa Liberă – condamnarea și poziția apărării",
+     "url": "https://www.europalibera.md/a/deputata-irina-lozovan-si-sotul-ei-condamnati-la-inchisoare-cu-executare-si-anuntati-in-cautare/33365253.html"
+    }
+   ]
+  },
+  {
+   "data": "15.07.2025",
+   "text": "Inclusă pe lista sancțiunilor UE pentru rolul atribuit în corupția electorală asociată lui Ilan Șor în 2024; sancționată și de Elveția și Canada în august 2025.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2025/1435",
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/1435/oj/eng"
+    },
+    {
+     "titlu": "SECO – modificarea din 11.08.2025, p. 2",
+     "url": "https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf"
+    },
+    {
+     "titlu": "Global Affairs Canada – desemnare",
+     "url": "https://www.canada.ca/en/global-affairs/news/2025/08/backgrounder-sanctions-against-individuals-and-entities-in-moldova.html"
+    }
+   ]
+  },
+  {
+   "data": "25.11.2025",
+   "text": "Curtea de Apel Centru menține condamnarea.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Moldpres – menținerea sentinței în apel",
+     "url": "https://www.moldpres.md/rom/societate/curtea-de-apel-centru-a-mentinut-sentinta-pronuntata-in-cazul-deputatei-irina-lozovan"
+    },
+    {
+     "titlu": "Ziarul de Gardă – condamnarea în apel",
+     "url": "https://www.zdg.md/stiri/curtea-de-apel-centru-mentine-sentinta-de-condamnare-a-fostei-deputate-irina-lozovan-si-sotului-acesteia/"
+    }
+   ]
+  },
+  {
+   "data": "22.01.2026",
+   "text": "Recursul ei este înregistrat la CSJ; sentința nu este definitivă.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "CSJ – fișa oficială 01-96/26",
+     "url": "https://jurisprudenta.csj.md/pdf_gen_dosare.php?id=129001"
+    },
+    {
+     "titlu": "CRJM – dosarul 1ra-70/2026",
+     "url": "https://anticoruptie.crjm.org/cases/1ra-702026"
+    }
+   ]
+  },
+  {
+   "data": "24.06.2026",
+   "text": "Presa relatează recursul ei pentru drepturile salariale din perioada arestului la domiciliu din 2023 și menționează că rămâne anunțată în căutare.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Anticoruptie.md – litigiul salarial, 24.06.2026",
+     "url": "https://anticoruptie.md/ro/post_show/dosare/doc-condamnata-si-data-in-cautare-irina-lozovan-nu-renunta-la-banii-din-parlament"
+    },
+    {
+     "titlu": "Observatorul de Nord – 24.06.2026",
+     "url": "https://observatorul.md/condamnata-si-data-in-cautare-irina-lozovan-nu-renunta-la-banii-din-parlament/"
+    }
+   ]
+  }
+ ],
+ "25-natalia-parasca": [
+  {
+   "data": "04.2024",
+   "text": "Partidul „Renaștere”, pe care îl conduce, intră în blocul „Victorie/Pobeda”, constituit la Moscova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2025/1435 – 15.07.2025",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32025D1435"
+    }
+   ]
+  },
+  {
+   "data": "02.04.2025",
+   "text": "Sancționată de Regatul Unit pentru acțiuni în numele lui Ilan Șor, inclusiv rolul în conducerea organizației Evrazia.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "FCDO – desemnarea din 02.04.2025",
+     "url": "https://www.gov.uk/government/news/campaign-to-tackle-dirty-money-steps-up-with-new-sanctions"
+    },
+    {
+     "titlu": "Reuters – sancțiunile britanice, 02.04.2025",
+     "url": "https://www.reuters.com/world/europe/uk-sanctions-pro-russia-network-moldova-over-election-interference-2025-04-02/"
+    }
+   ]
+  },
+  {
+   "data": "15.07.2025",
+   "text": "Inclusă pe lista sancțiunilor UE. Consiliul UE invocă conducerea „Renașterii” și funcția în consiliul Evrazia, organizație acuzată de finanțări ilegale.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2025/1435 – 15.07.2025",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32025D1435"
+    },
+    {
+     "titlu": "Regulamentul (UE) 2025/1434",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX%3A32025R1434"
+    }
+   ]
+  },
+  {
+   "data": "25.07.2025",
+   "text": "Măsurile se aplică și în Republica Moldova (Decizia CIS nr. 27); urmează Elveția (12.08.2025) și Canada (26.08.2025).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Guvernul RM – Decizia CIS nr. 27 din 25.07.2025",
+     "url": "https://www.gov.md/sites/default/files/media/documents/2025-07/Decizia%20CIS%20nr.%2027%20din%2025.07.2025.pdf"
+    },
+    {
+     "titlu": "SECO – documentul inițial din 11.08.2025, p. 3",
+     "url": "https://www.seco.admin.ch/dam/de/sd-web/oLnEmWg0rlGk/Moldova_Delta_2025-08-11.pdf#page=3"
+    },
+    {
+     "titlu": "Canada Gazette – SOR/2025-163, poziția 24",
+     "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html"
+    }
+   ]
+  },
+  {
+   "data": "25.08.2025",
+   "text": "CSJ respinge recursul partidelor împotriva limitării provizorii a activității.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "CSJ – decizia 2r-315/25 din 25.08.2025",
+     "url": "https://jurisprudenta.csj.md/search_col_civil.php?id=79309"
+    }
+   ]
+  },
+  {
+   "data": "22.07.2026",
+   "text": "Curtea de Apel Centru limitează activitatea „Renașterii” pentru șase luni și, separat, o declară succesoare a Partidului „Șor” și dispune dizolvarea.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ministerul Justiției – dizolvarea și limitarea activității, 22.07.2026",
+     "url": "https://www.justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni"
+    }
+   ]
+  }
+ ],
+ "26-iurie-neculiti": [
+  {
+   "data": "05.2024",
+   "text": "Krebs on Security și CORRECTIV descriu folosirea serviciilor companiei Stark Industries, pe care o conduce, în activități cibernetice atribuite unor actori ruși.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Krebs on Security — investigația din mai 2024",
+     "url": "https://krebsonsecurity.com/2024/05/stark-industries-solutions-an-iron-hammer-in-the-cloud/"
+    }
+   ]
+  },
+  {
+   "data": "20.05.2025",
+   "text": "Inclus pe lista UE privind activitățile destabilizatoare ale Rusiei, ca director executiv al Stark Industries Solutions.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2025/966 — desemnarea inițială",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32025D0966"
+    },
+    {
+     "titlu": "Regulamentul (UE) 2025/965 — desemnarea nominală",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32025R0965"
+    }
+   ]
+  },
+  {
+   "data": "30.07.2025",
+   "text": "Cere Tribunalului UE anularea sancțiunilor (T-521/25).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "EUR-Lex — T-521/25, Iurie Neculiti împotriva Consiliului",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TN0521"
+    }
+   ]
+  },
+  {
+   "data": "2025",
+   "text": "Măsurile restrictive se aplică și în Republica Moldova (Decizia CIS nr. 22).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Decizia CIS nr. 22 — versiunea consolidată disponibilă din martie 2026",
+     "url": "https://gov.md/sites/default/files/media/documents/2026-03/Decizia%20CIS%20nr.%2022%20consolidata%CC%86.pdf"
+    }
+   ]
+  },
+  {
+   "data": "08.10.2026",
+   "text": "UE actualizează motivarea: îl descrie drept fost director și susține că serviciile au continuat prin firme reorganizate în 2025, de care ar beneficia.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2026/2258 — actualizarea din 08.10.2026",
+     "url": "https://eur-lex.europa.eu/legal-content/ro/TXT/?uri=CELEX%3A32026D2258"
+    },
+    {
+     "titlu": "Regulamentul (UE) 2026/2257 — actualizarea anexei",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32026R2257"
+    }
+   ]
+  }
+ ],
+ "27-ivan-neculiti": [
+  {
+   "data": "10.02.2022",
+   "text": "Este înregistrată societatea britanică Stark Industries Solutions Ltd.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Companies House — istoricul documentelor",
+     "url": "https://find-and-update.company-information.service.gov.uk/company/13906017/filing-history"
+    }
+   ]
+  },
+  {
+   "data": "05.2024",
+   "text": "CORRECTIV descrie folosirea serviciilor companiei în operațiuni atribuite actorilor ruși; el respinge acuzațiile.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "CORRECTIV — investigația din 31.05.2024",
+     "url": "https://correctiv.org/en/fact-checking-en/2024/05/31/hacks-and-propaganda-meet-the-two-brothers-bringing-russias-cyber-war-to-europe/"
+    }
+   ]
+  },
+  {
+   "data": "20.05.2025",
+   "text": "Inclus pe lista UE privind activitățile destabilizatoare ale Rusiei, ca proprietar al Stark Industries și PQ Hosting.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2025/966",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32025D0966"
+    },
+    {
+     "titlu": "Regulamentul (UE) 2025/965",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32025R0965"
+    }
+   ]
+  },
+  {
+   "data": "24.07.2025",
+   "text": "Măsurile se aplică și în Republica Moldova (Decizia CIS nr. 22).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Guvernul RM — Decizia CIS nr. 22, consolidată",
+     "url": "https://gov.md/sites/default/files/media/documents/2026-03/Decizia%20CIS%20nr.%2022%20consolidata%CC%86.pdf"
+    }
+   ]
+  },
+  {
+   "data": "30.07.2025",
+   "text": "Cere Tribunalului UE anularea sancțiunilor (T-520/25); dezbaterile orale au loc la 20.10.2026.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "EUR-Lex — T-520/25, comunicarea acțiunii",
+     "url": "https://eur-lex.europa.eu/eli/C/2025/4824/oj"
+    },
+    {
+     "titlu": "CURIA — calendar judiciar 20.10.2026",
+     "url": "https://curia.europa.eu/site/jcms/d2_5117/fr/calendrier-judiciaire?dateDebut=20%2F10%2F2026&amp;dateFin=20%2F10%2F2026"
+    }
+   ]
+  },
+  {
+   "data": "16.09.2025",
+   "text": "Societatea britanică este radiată la cerere.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Companies House — istoricul documentelor",
+     "url": "https://find-and-update.company-information.service.gov.uk/company/13906017/filing-history"
+    }
+   ]
+  },
+  {
+   "data": "08.10.2026",
+   "text": "UE actualizează motivarea: fost proprietar, dar beneficiar, susține Consiliul, al structurilor reorganizate.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2026/2258",
+     "url": "https://eur-lex.europa.eu/legal-content/ro/TXT/?uri=CELEX%3A32026D2258"
+    },
+    {
+     "titlu": "Regulamentul (UE) 2026/2257",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2257"
+    }
+   ]
+  }
+ ],
+ "28-alina-juc": [
+  {
+   "data": "09.2025",
+   "text": "O investigație BBC, preluată de Ziarul de Gardă, îi atribuie coordonarea unei rețele plătite de influențare a alegerilor parlamentare, asociată lui Ilan Șor.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "BBC — investigația originală",
+     "url": "https://www.bbc.co.uk/news/articles/c4g5kl0n5d2o"
+    },
+    {
+     "titlu": "Ziarul de Gardă — investigația BBC",
+     "url": "https://www.zdg.md/stiri/investigatie-bbc-cum-isi-propune-o-retea-de-stiri-false-finantata-de-rusia-sa-influenteze-alegerile-parlamentare-din-moldova/"
+    }
+   ]
+  },
+  {
+   "data": "15.06.2026",
+   "text": "Inclusă pe lista sancțiunilor UE: Consiliul UE o acuză de coordonarea participanților, recrutare, plata remunerațiilor și implementarea programelor Evrazia.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2026/1357",
+     "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32026D1357"
+    },
+    {
+     "titlu": "Regulamentul (UE) 2026/1358",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1358/oj/ron"
+    }
+   ]
+  },
+  {
+   "data": "23.06.2026",
+   "text": "Serviciul Fiscal de Stat îi blochează fondurile (decizia nr. 247, publicată la 30.06.2026).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Decizia SFS nr. 247/23.06.2026 — Legix",
+     "url": "https://legix.md/decizie/2026/247-sfs"
+    },
+    {
+     "titlu": "Radio Chișinău — blocarea fondurilor",
+     "url": "https://radiochisinau.md/serviciul-fiscal-de-stat-a-dispus-blocarea-fondurilor-a-trei-persoane-vizate-de-sanctiuni-internationale---226055.html"
+    }
+   ]
+  },
+  {
+   "data": "11.08.2026",
+   "text": "Sancționată de Elveția.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "SECO — modificarea din 10.08.2026",
+     "url": "https://www.seco.admin.ch/dam/fr/sd-web/tBxURf7KcYUV/Moldova_Delta_2026-08-10.pdf#page=1"
+    }
+   ]
+  }
+ ],
+ "30-iuri-vitneanski": [
+  {
+   "data": "2011",
+   "text": "Activează în „Garda Tânără”, organizația de tineret a PSRM.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "StopFals — 16.01.2025",
+     "url": "https://stopfals.md/ro/article/profil-de-propagandist-iuri-vitneanski-reprezentantul-blocului-victorie-promotor-al-propagandei-antieuropene-si-figurant-al-raportului-sis-privind-amestecul-extern-in-alegerile-din-r-moldova-181085"
+    }
+   ]
+  },
+  {
+   "data": "2015",
+   "text": "Ales consilier municipal la Chișinău din partea PSRM.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "StopFals — 16.01.2025",
+     "url": "https://stopfals.md/ro/article/profil-de-propagandist-iuri-vitneanski-reprezentantul-blocului-victorie-promotor-al-propagandei-antieuropene-si-figurant-al-raportului-sis-privind-amestecul-extern-in-alegerile-din-r-moldova-181085"
+    }
+   ]
+  },
+  {
+   "data": "2019–2022",
+   "text": "Vicepretor al sectorului Botanica; demisionează în octombrie 2022.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "StopFals — 16.01.2025",
+     "url": "https://stopfals.md/ro/article/profil-de-propagandist-iuri-vitneanski-reprezentantul-blocului-victorie-promotor-al-propagandei-antieuropene-si-figurant-al-raportului-sis-privind-amestecul-extern-in-alegerile-din-r-moldova-181085"
+    }
+   ]
+  },
+  {
+   "data": "05.2023",
+   "text": "Anunță aderarea la Partidul „Renaștere”.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "StopFals — 16.01.2025",
+     "url": "https://stopfals.md/ro/article/profil-de-propagandist-iuri-vitneanski-reprezentantul-blocului-victorie-promotor-al-propagandei-antieuropene-si-figurant-al-raportului-sis-privind-amestecul-extern-in-alegerile-din-r-moldova-181085"
+    }
+   ]
+  },
+  {
+   "data": "15.06.2026",
+   "text": "Inclus pe lista sancțiunilor UE: Consiliul UE îl acuză că a răspândit informații false despre neutralitate și militarizare, că primea bani periodic de la Ilan Șor și că a participat la acțiuni coordonate de Evrazia.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2026/1358",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1358/oj/ron"
+    },
+    {
+     "titlu": "Decizia PESC 2026/1357",
+     "url": "https://eur-lex.europa.eu/eli/dec/2026/1357/oj/eng"
+    }
+   ]
+  },
+  {
+   "data": "23–26.06.2026",
+   "text": "Serviciul Fiscal de Stat emite trei decizii de blocare a bunurilor lui.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Decizia SFS nr. 248 — Legix",
+     "url": "https://legix.md/decizie/2026/248-sfs"
+    },
+    {
+     "titlu": "Decizia SFS nr. 252 — Legix",
+     "url": "https://legix.md/decizie/2026/252-sfs"
+    }
+   ]
+  },
+  {
+   "data": "11.08.2026",
+   "text": "Sancționat de Elveția.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "SECO — modificarea anexei, p. 3",
+     "url": "https://www.seco.admin.ch/dam/fr/sd-web/tBxURf7KcYUV/Moldova_Delta_2026-08-10.pdf#page=3"
+    }
+   ]
+  }
+ ],
+ "31-ruslan-garbali": [
+  {
+   "data": "2006–2013",
+   "text": "Lucrează la Banca de Economii; de profesie economist și inginer.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Moldova Curată – profil candidat",
+     "url": "https://www.moldovacurata.md/index.php/profil-candidat-ruslan-garbali-1-2517"
+    }
+   ]
+  },
+  {
+   "data": "2015–2016",
+   "text": "Candidează la funcția de bașcan (2015); ales în Adunarea Populară din partea PSRM (2016).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Moldova Curată – profil candidat",
+     "url": "https://www.moldovacurata.md/index.php/profil-candidat-ruslan-garbali-1-2517"
+    }
+   ]
+  },
+  {
+   "data": "2017–2025",
+   "text": "Director la „Chișinău-Gaz” (2017–2019), apoi activează la „Apă-Canal Chișinău”, de unde este demis în aprilie 2025.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Articol CU SENS (titlu omis)",
+     "url": "https://cusens.md/ro/investigatii/nasul-lui-ceban-omul-lui-sor/"
+    },
+    {
+     "titlu": "#diez – 22.04.2025",
+     "url": "https://diez.md/2025/04/22/cine-este-nasul-demis-al-lui-ion-ceban-fost-deputat-din-uta-gagauzia-prezent-la-lansarea-blocului-victorie-de-la-moscova/"
+    }
+   ]
+  },
+  {
+   "data": "07.2023",
+   "text": "Preia conducerea organizației teritoriale Vulcănești a Partidului „Renaștere”.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Articol CU SENS (titlu omis)",
+     "url": "https://cusens.md/ro/investigatii/nasul-lui-ceban-omul-lui-sor/"
+    }
+   ]
+  },
+  {
+   "data": "04.2024",
+   "text": "Participă la lansarea blocului „Victorie” la Moscova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "#diez – 22.04.2025",
+     "url": "https://diez.md/2025/04/22/cine-este-nasul-demis-al-lui-ion-ceban-fost-deputat-din-uta-gagauzia-prezent-la-lansarea-blocului-victorie-de-la-moscova/"
+    }
+   ]
+  },
+  {
+   "data": "08.2025",
+   "text": "Acuzat că a organizat proteste plătite înaintea alegerilor parlamentare, anunțate de Ilan Șor; materialele sunt transmise poliției.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Articol CU SENS (titlu omis)",
+     "url": "https://cusens.md/ro/investigatii/nasul-lui-ceban-omul-lui-sor/"
+    },
+    {
+     "titlu": "Decizia PESC 2026/1357",
+     "url": "https://eur-lex.europa.eu/eli/dec/2026/1357/oj/eng"
+    }
+   ]
+  },
+  {
+   "data": "15.06.2026",
+   "text": "Inclus pe lista sancțiunilor UE pentru organizarea manifestațiilor remunerate.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Regulamentul UE 2026/1358",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1358/oj/ron"
+    }
+   ]
+  },
+  {
+   "data": "06.2026",
+   "text": "Măsurile se aplică în Moldova (Decizia CIS nr. 48); Serviciul Fiscal de Stat emite cinci decizii de blocare a bunurilor.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Decizia CIS nr. 48 – Legix",
+     "url": "https://legix.md/decizie/2026/48-cis"
+    },
+    {
+     "titlu": "Decizia SFS nr. 250 – Legix",
+     "url": "https://legix.md/decizie/2026/250-sfs"
+    }
+   ]
+  },
+  {
+   "data": "11.08.2026",
+   "text": "Sancționat de Elveția.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "SECO – modificarea anexei, p. 3",
+     "url": "https://www.seco.admin.ch/dam/fr/sd-web/tBxURf7KcYUV/Moldova_Delta_2026-08-10.pdf#page=3"
+    }
+   ]
+  }
+ ],
+ "32-veaceslav-valico": [
+  {
+   "data": "11.07.2021",
+   "text": "Candidează independent la alegerile parlamentare anticipate.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Media Ownership Monitor Moldova (MOM-GMR) – Profil Veaceslav Valico",
+     "url": "https://moldova.mom-gmr.org/ro/media/socialmedia/outlet/veaceslav-valico-98194/"
+    }
+   ]
+  },
+  {
+   "data": "10.2023",
+   "text": "Consiliul UE îl acuză că a participat, alături de Anatoli Prizenko, la operațiunea din Franța cu stelele lui David desenate în spațiul public.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2025/1443",
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/1443/oj"
+    }
+   ]
+  },
+  {
+   "data": "15.07.2025",
+   "text": "Inclus pe lista UE privind activitățile destabilizatoare ale Rusiei.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Decizia (PESC) 2025/1443",
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/1443/oj"
+    },
+    {
+     "titlu": "Regulamentul (UE) 2025/1444",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1444/oj"
+    }
+   ]
+  },
+  {
+   "data": "05.09.2025",
+   "text": "Moldova aplică măsurile restrictive ale Canadei (Decizia CIS nr. 32, poziția 12); fondurile îi sunt blocate prin decizii SFS publicate la 16.09.2025.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "MOM Moldova",
+     "url": "https://moldova.mom-gmr.org/ro/media/socialmedia/outlet/veaceslav-valico-98194/"
+    }
+   ]
+  },
+  {
+   "data": "13.07.2026",
+   "text": "Rămâne în regulamentul UE consolidat; regimul este prelungit la 08.10.2026 până la 09.10.2027.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "EUR-Lex consolidat 13.07.2026",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/2642/2026-07-13/ron"
+    }
+   ]
+  }
+ ]
+}

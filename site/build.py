@@ -99,6 +99,11 @@ CATALOG = load(os.path.join(CONT, "meta.json"), [])
 # Persoane conexe: NU sunt sancționate, dar sunt vizate indirect alături de persoanele sancționate
 # (ex. coinculpați, beneficiari sau decidenți în dosarele acestora). ID-uri A01, A02… ca în monitorizare.
 CONEXE = load(os.path.join(CONT, "conexe.json"), []) or []
+# Biografia cronologică a persoanelor sancționate (cele conexe o au în conexe.json): {id: [{data, text, acuzare, condamnare?, surse}]}
+BIO = load(os.path.join(CONT, "biografii.json"), {}) or {}
+for _c in CATALOG:
+    if BIO.get(_c["id"]):
+        _c["biografie"] = BIO[_c["id"]]
 PERS = {}
 CX = {}   # conexiunile (completate de build_conexiuni)
 ENT = {}  # site/entitati.json
@@ -458,7 +463,7 @@ def build_person(i, c, conex=False):
     doc = open(fp, encoding="utf-8").read() if os.path.exists(fp) else ""
     body = profil.build(i, len(CONEXE if conex else CATALOG), c, p, ms, count30(pid), cx, doc, avatar(c, True), news_item, rows,
                         DISCLAIMER, AZI, subiecte=subiecte(ms), conex=conex,
-                        bio=c.get("biografie") if conex else None)
+                        bio=c.get("biografie"))
     write("persoane/%s/index.html" % pid, page(c["nume"], body, c["rezumat"]))
 
 
@@ -477,10 +482,40 @@ def tema(doc):
     return doc.replace('<div id="topbar-osint"', THEME + '<div id="topbar-osint"', 1)
 
 
+BIO_NOTA = ("Parcursul public al persoanei, cu accent pe faptele care i se reproșează. Punctele marcate „acuzare” redau "
+            "afirmațiile procurorilor, hotărârile nedefinitive sau motivarea autorităților care au impus sancțiunile; "
+            "până la o hotărâre definitivă, persoana este prezumată nevinovată. Punctele marcate „condamnare definitivă” "
+            "redau hotărâri rămase definitive.")
+
+
+def bio_fisa(doc, bio):
+    """Pune secțiunea „Biografie cronologică și acuzații” în fișă, după datele de identificare (prima secțiune)."""
+    if not bio or 'id="bio"' in doc:
+        return doc
+    chip = ('<span style="display:inline-block;font:700 12px/1.4 system-ui,sans-serif;padding:2px 9px;border-radius:999px;'
+            'margin-left:6px;vertical-align:1px;%s">%s</span>')
+    ev = "".join(
+        '<div class="event"><strong>%s</strong>%s<p>%s</p><p class="source">Sursa: %s</p></div>'
+        % (E(b.get("data", "")),
+           chip % ("background:#7f1d1d;color:#fff", "condamnare definitivă") if b.get("condamnare")
+           else (chip % ("background:#fde2e2;color:#9f1239", "acuzare") if b.get("acuzare") else ""),
+           E(b.get("text", "")),
+           " · ".join('<a class="source-link" href="%s" rel="noopener noreferrer" target="_blank">%s</a>' % (E(x["url"]), E(x["titlu"]))
+                      for x in b.get("surse", [])))
+        for b in bio)
+    sec = '<section class="panel" id="bio"><h2>Biografie cronologică și acuzații</h2><p>%s</p>%s</section>' % (E(BIO_NOTA), ev)
+    i = doc.find("</section>")
+    if i < 0:
+        return doc
+    doc = doc[:i + 10] + sec + doc[i + 10:]
+    return re.sub(r"(<nav>\s*<a [^>]*>.*?</a>)", lambda m: m.group(1) + '<a href="#bio">Biografie cronologică și acuzații</a>', doc, count=1, flags=re.S)
+
+
 def build_fisa(c):
     src = os.path.join(CONT, "fise", c["id"] + ".html")
     with open(src, encoding="utf-8") as fh:
         doc = fh.read()
+    doc = bio_fisa(doc, c.get("biografie"))
     if not PORTRETE:
         doc = re.sub(r'<img data-portret[^>]*>',
                      '<div style="width:140px;height:140px;border-radius:12px;background:#dfe8f3;display:flex;'
