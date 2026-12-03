@@ -5,6 +5,7 @@
 # - manual: sumar-lunar (luna trecută) sau sumar-30-zile (ultimele 30 de zile, inclusiv azi)
 # - manual: publica-sumar = trimite în canal ciorna de sumar verificată (dacă admin_chat_id e completat în config.json)
 # - manual: publica-sumar-din-nou = doar pentru o versiune corectată a unui sumar deja publicat
+# - manual: verifica-linkuri = verifică sursele din biografii, fișe, conturi (raport în data/rapoarte/linkuri.md + canalul de ciorne)
 # Secrete (Settings → Secrets and variables → Actions):
 #   TELEGRAM_BOT_TOKEN  (obligatoriu)
 #   ANTHROPIC_API_KEY   (pentru analiza RAV din sumarul lunar)
@@ -18,7 +19,7 @@ on:
       actiune:
         description: "Ce rulează"
         type: choice
-        options: [monitorizare, test-telegram, sumar-lunar, sumar-30-zile, publica-sumar, publica-sumar-din-nou]
+        options: [monitorizare, test-telegram, sumar-lunar, sumar-30-zile, publica-sumar, publica-sumar-din-nou, verifica-linkuri]
         default: monitorizare
 permissions:
   contents: write
@@ -48,7 +49,7 @@ jobs:
             echo "RUN=${{ inputs.actiune }}" >> "$GITHUB_ENV"
           fi
       - name: Test offline (dacă pică, nu se publică nimic)
-        if: ${{ env.RUN != 'test-telegram' && env.RUN != 'nimic' }}
+        if: ${{ env.RUN != 'test-telegram' && env.RUN != 'nimic' && env.RUN != 'verifica-linkuri' }}
         run: sh "$APP/tests/run_tests.sh" > /tmp/teste.log 2>&1 || { tail -40 /tmp/teste.log; exit 1; }
       - name: Test Telegram
         if: ${{ env.RUN == 'test-telegram' }}
@@ -81,6 +82,11 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: cd "$APP" && python3 -I monitor.py --publish --force
+      - name: Verifică linkurile surselor
+        if: ${{ env.RUN == 'verifica-linkuri' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: cd "$APP" && python3 -I verifica_linkuri.py
       - name: Monitorizare
         if: ${{ env.RUN == 'monitorizare' }}
         env:

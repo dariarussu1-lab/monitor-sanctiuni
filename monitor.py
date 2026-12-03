@@ -860,7 +860,7 @@ def fmt_tg_line(ev, matcher, title_max=None):
                + (f", despre {esc(', '.join(rest))}" if rest else ""))
     else:
         who = ", ".join(matcher.name_of(n) for n in hits)
-        src = (f"<b>{esc(who)}</b> · " if who else "") + f'<a href="{esc(url)}">{esc(chan)}</a>'
+        src = (f"<b>{esc(who)}</b> · " if who else "") + f'<a href="{esc(url)}">{esc(chan)}</a>' + sm_tag(chan, url)
     also = [x for x in (ev.get("rec") or {}).get("also_links", []) if x.get("link")][:2]
     if also:
         src += " (și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"].replace("Telegram · ", ""))}</a>'
@@ -887,7 +887,8 @@ def fmt_news(ev, matcher, title_max=None):
     outlet = it.get("outlet") or source_outlet(it["title"]) or domain(it.get("article") or it["link"])
     url = it.get("article") or it["link"]
     when = local(dt.datetime.fromisoformat(it["pub"])).strftime("%d.%m, ora %H:%M") if it.get("pub") else ""
-    sent = (f"Despre <b>{esc(who)}</b>, relatează " if who else "Relatează ") + f'<a href="{esc(url)}">{esc(outlet)}</a>'
+    sent = ((f"Despre <b>{esc(who)}</b>, relatează " if who else "Relatează ") + f'<a href="{esc(url)}">{esc(outlet)}</a>'
+            + sm_tag(outlet, url))
     if it.get("tg"):  # postare dintr-un canal Telegram public
         chan = outlet.replace("Telegram · ", "")
         if it.get("tg_owner"):
@@ -895,11 +896,13 @@ def fmt_news(ev, matcher, title_max=None):
             rest = [matcher.name_of(n) for n in hits if n != it["tg_owner"]]
             sent += f", despre <b>{esc(', '.join(rest))}</b>" if rest else ""
         else:
-            sent = (f"Despre <b>{esc(who)}</b>, scrie pe Telegram " if who else "Scrie pe Telegram ") + f'<a href="{esc(url)}">{esc(chan)}</a>'
+            sent = ((f"Despre <b>{esc(who)}</b>, scrie pe Telegram " if who else "Scrie pe Telegram ")
+                    + f'<a href="{esc(url)}">{esc(chan)}</a>' + sm_tag(chan, url))
     sent += f", {when}." if when else "."
     also = [x for x in (ev.get("rec") or {}).get("also_links", []) if x.get("link")][:3]
     if also:
-        sent += " Scriu și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"])}</a>' for x in also) + "."
+        sent += " Scriu și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"])}</a>' + sm_tag(x["outlet"], x["link"])
+                                         for x in also) + "."
     if it.get("primary"):
         sent += " Sursa primară: " + ", ".join(f'<a href="{esc(u)}">{esc(domain(u))}</a>' for u in it["primary"][:3]) + "."
     unv = " <i>(neverificat)</i>" if it.get("tg") else ""  # postările Telegram nu sunt verificate editorial
@@ -954,8 +957,36 @@ def eurlex_relations(lines):
     return list(dict.fromkeys(res))
 
 
+CELLAR_SPARQL = "https://publications.europa.eu/webapi/rdf/sparql"
+CELLAR_RELATIONS = (("resource_legal_amends_resource_legal", "Modificat prin"),
+                    ("resource_legal_corrects_resource_legal", "Rectificat prin"))
+
+
+def cellar_relations(celex, fetch_fn=None):
+    """Actele care modifică sau rectifică actul `celex`, din serviciul oficial al Oficiului pentru Publicații al UE
+    (Cellar, SPARQL), făcut pentru acces automat. Înlocuiește citirea paginii EUR-Lex, blocată pentru roboți.
+    Rânduri în același format ca eurlex_relations: „Modificat prin 32024R0739: 22/02/2024”."""
+    fetch_fn = fetch_fn or fetch
+    out = []
+    for prop, label in CELLAR_RELATIONS:
+        q = ("PREFIX cdm: <http://publications.europa.eu/ontology/cdm#> PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> "
+             "SELECT DISTINCT ?celex ?date WHERE { ?target cdm:resource_legal_id_celex \"%s\"^^xsd:string . "
+             "?act cdm:%s ?target . ?act cdm:resource_legal_id_celex ?celex . "
+             "OPTIONAL { ?act cdm:work_date_document ?date } } ORDER BY ?date" % (celex, prop))
+        url = CELLAR_SPARQL + "?" + urllib.parse.urlencode({"query": q, "format": "application/sparql-results+json"})
+        data = json.loads(fetch_fn(url))
+        for b in data["results"]["bindings"]:
+            d = b.get("date", {}).get("value", "")
+            d = "/".join(reversed(d.split("-"))) if d else ""
+            out.append(f"{label} {b['celex']['value']}" + (f": {d}" if d else ""))
+    return list(dict.fromkeys(out))
+
+
 def run_page(src, matcher, state):
-    lines = page_text(fetch(src["url"]), src)
+    if src.get("extract") == "cellar":
+        lines = cellar_relations(src["celex"])
+    else:
+        lines = page_text(fetch(src["url"]), src)
     if src.get("extract") == "eurlex_relations":
         lines = eurlex_relations(lines)
     if len(lines) < src.get("min_lines", 0):
@@ -995,6 +1026,36 @@ RUNNERS = {"sanctions_list": run_sanctions_list, "rss": run_rss, "page": run_pag
 
 
 # ───────────────────────── știri: titluri, dubluri ─────────────────────────
+
+# Presă de stat rusă (decizia utilizatoarei, 03.12.2026): rămâne în monitorizare, dar e marcată ca atare oriunde apare.
+# Se recunoaște după numele publicației sau al canalului (fără diacritice, litere mici) ori după domeniul linkului.
+STATE_MEDIA_NAMES = ("sputnik", "спутник", "ритм евразии", "ritm evrazii", "ritmeurasia", "риа новости", "ria novosti",
+                     "ria ru", "тасс", "tass", "russia today", "rt на русском", "российская газета", "rossiiskaia gazeta",
+                     "вести ru", "россия 24", "первый канал", "радио sputnik")  # nu „вести” singur: Вести.md e moldovenesc
+STATE_MEDIA_DOMAINS = ("sputnik.md", "sputniknews", "sputnik-", "ritmeurasia.", "ria.ru", "tass.ru", "tass.com", "rt.com",
+                       "russian.rt.com", "rg.ru", "vesti.ru", "1tv.ru", "smotrim.ru")
+STATE_MEDIA_TG = ("sputnikmd", "sputnik_md", "sputnikmoldova", "md_sputnik", "rian_ru", "tass_agency", "rt_russian",
+                  "ritmeurasia", "rgrunews", "vestiru24")
+STATE_MEDIA_LABEL = "presă de stat rusă"
+
+
+def state_media(outlet="", url=""):
+    """Publicația sau canalul ține de presa de stat rusă?"""
+    o = " " + norm(outlet).replace("telegram ", "") + " "
+    if any(" " + norm(n) in o for n in STATE_MEDIA_NAMES):
+        return True
+    u = (url or "").lower()
+    host = urllib.parse.urlparse(u).netloc
+    if host.endswith("t.me"):
+        parts = urllib.parse.urlparse(u).path.strip("/").split("/")
+        ch = parts[1] if parts and parts[0] == "s" and len(parts) > 1 else (parts[0] if parts else "")
+        return ch.lower() in STATE_MEDIA_TG or any(k in ch.lower() for k in ("sputnik", "ritmeurasia"))
+    return any(d in host for d in STATE_MEDIA_DOMAINS)
+
+
+def sm_tag(outlet="", url=""):
+    return f" <i>({STATE_MEDIA_LABEL})</i>" if state_media(outlet, url) else ""
+
 
 def source_outlet(title):
     """Google News adaugă „ - Publicația” la finalul titlului."""
