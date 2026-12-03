@@ -1,231 +1,463 @@
 [
-  {
-    "n": "A01",
-    "id": "A01-iurie-leanca",
-    "nume": "Iurie Leancă",
-    "categorie": "Persoană conexă",
-    "rezumat": "Fost prim-ministru, nesancționat. Condamnat în primă instanță (30.11.2026, sentință nedefinitivă) la 6 ani în dosarul concesionării Aeroportului Chișinău, pe care acuzarea îl leagă de Ilan Șor și Vladimir Plahotniuc.",
-    "legat_de": [
-      "01-ilan-sor",
-      "17-vladimir-plahotniuc"
-    ],
-    "portret": "A01-iurie-leanca.jpg",
-    "legaturi": [
-      {
-        "t": "01-ilan-sor",
-        "r": "beneficiar al concesionării, potrivit acuzării",
-        "d": 0,
-        "ev": "Procurorii susțin că aeroportul a fost concesionat în interesul grupului criminal organizat Șor și că Ilan Șor ar fi plătit zboruri private și studiile fiului lui Iurie Leancă (Newsweek România, 30.11.2026)."
-      },
-      {
-        "t": "17-vladimir-plahotniuc",
-        "r": "beneficiar al concesionării, potrivit presei",
-        "d": 0,
-        "ev": "Presa scrie că aeroportul a fost concesionat în interesul lui Ilan Șor și al lui Vladimir Plahotniuc (Ziarul Național, 30.11.2026)."
-      },
-      {
-        "t": "aeroport",
-        "r": "concesionare în 2013 (dosar penal)",
-        "d": 1,
-        "ev": "În 2013, Aeroportul Internațional Chișinău a fost concesionat pentru 49 de ani companiei „Avia Invest”; Iurie Leancă, atunci prim-ministru, a fost condamnat în primă instanță în acest dosar (sentință nedefinitivă)."
-      },
-      {
-        "t": "romania",
-        "r": "cetățenie",
-        "d": 1,
-        "ev": "Cetățenia Republicii Moldova și a României (Wikipedia)."
-      }
-    ],
-    "biografie": [
-      {
-        "data": "20.10.1963",
-        "text": "Data nașterii: 20.10.1963, Cimișlia.",
-        "acuzare": false,
-        "surse": [
-          {
-            "titlu": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
-          }
-        ]
-      },
-      {
-        "data": "1986–1993",
-        "text": "Lucrează în Ministerul Afacerilor Externe, după studii la MGIMO.",
-        "acuzare": false,
-        "surse": [
-          {
-            "titlu": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
-          }
-        ]
-      },
-      {
-        "data": "1998–2001",
-        "text": "Viceministru, apoi prim-viceministru al Afacerilor Externe.",
-        "acuzare": false,
-        "surse": [
-          {
-            "titlu": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
-          }
-        ]
-      },
-      {
-        "data": "25.09.2009",
-        "text": "Devine ministru al Afacerilor Externe și Integrării Europene și viceprim-ministru (până la 30.05.2013).",
-        "acuzare": false,
-        "surse": [
-          {
-            "titlu": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
-          }
-        ]
-      },
-      {
-        "data": "30.05.2013",
-        "text": "Este învestit prim-ministru (interimar din 25.04.2013).",
-        "acuzare": false,
-        "surse": [
-          {
-            "titlu": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
-          }
-        ]
-      },
-      {
-        "data": "2013",
-        "text": "Guvernul condus de el adoptă hotărârile care permit concesionarea Aeroportului Internațional Chișinău pentru 49 de ani companiei „Avia Invest”, pe care presa o asociază cu Ilan Șor. Procurorii îl acuză că a promovat și facilitat aceste hotărâri, în condiții defavorabile statului, în interesul grupului Șor.",
-        "acuzare": true,
-        "surse": [
-          {
-            "titlu": "Radio România",
-            "url": "https://www.radioromania.ro/Actualitate/republica-moldova-fostul-premier-iurie-leanca-condamnat-la-6-ani-de-inchisoare-in-dosarul-concesionarii-aeroportului-chisinau-id244703.html"
-          },
-          {
-            "titlu": "G4Media",
-            "url": "https://www.g4media.ro/breaking-fostul-premier-moldovean-iurie-leanca-condamnat-la-6-ani-de-inchisoare-pentru-ca-a-concesionat-aeroportul-chisinau-lui-ilan-sor-oligarhul-fugar-pro-rus-leanca-a-candidat-pe-listele-partid.html"
-          },
-          {
-            "titlu": "Newsweek România",
-            "url": "https://newsweek.ro/international/dosarul-concesionarii-aeroportului-chisinau-fostul-premier-iurie-leanca-condamnat-la-6-ani-inchisoare"
-          }
-        ]
-      },
-      {
-        "data": "2013 (potrivit acuzării)",
-        "text": "Procurorii susțin că ar fi beneficiat indirect de avantaje: zboruri private plătite de Ilan Șor și plata studiilor fiului său. Iurie Leancă a pledat nevinovat.",
-        "acuzare": true,
-        "surse": [
-          {
-            "titlu": "Newsweek România",
-            "url": "https://newsweek.ro/international/dosarul-concesionarii-aeroportului-chisinau-fostul-premier-iurie-leanca-condamnat-la-6-ani-inchisoare"
-          },
-          {
-            "titlu": "Radio România",
-            "url": "https://www.radioromania.ro/Actualitate/republica-moldova-fostul-premier-iurie-leanca-condamnat-la-6-ani-de-inchisoare-in-dosarul-concesionarii-aeroportului-chisinau-id244703.html"
-          },
-          {
-            "titlu": "Europa Liberă",
-            "url": "https://romania.europalibera.org/a/republica-moldova-leanca-concesiune-50-ani-aeroport-asociat-ilan-sor/32390453.html"
-          }
-        ]
-      },
-      {
-        "data": "18.02.2015",
-        "text": "Își încheie mandatul de prim-ministru.",
-        "acuzare": false,
-        "surse": [
-          {
-            "titlu": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
-          }
-        ]
-      },
-      {
-        "data": "2015–2019",
-        "text": "Conduce Partidul Popular European din Moldova.",
-        "acuzare": false,
-        "surse": [
-          {
-            "titlu": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
-          }
-        ]
-      },
-      {
-        "data": "10.01.2018–08.06.2019",
-        "text": "Viceprim-ministru pentru integrare europeană.",
-        "acuzare": false,
-        "surse": [
-          {
-            "titlu": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
-          }
-        ]
-      },
-      {
-        "data": "26.05.2019",
-        "text": "Candidează la alegerile europarlamentare din România, pe lista PRO România (Victor Ponta).",
-        "acuzare": false,
-        "surse": [
-          {
-            "titlu": "G4Media",
-            "url": "https://www.g4media.ro/breaking-fostul-premier-moldovean-iurie-leanca-condamnat-la-6-ani-de-inchisoare-pentru-ca-a-concesionat-aeroportul-chisinau-lui-ilan-sor-oligarhul-fugar-pro-rus-leanca-a-candidat-pe-listele-partid.html"
-          }
-        ]
-      },
-      {
-        "data": "02.05.2023",
-        "text": "Procuratura Anticorupție anunță trimiterea dosarului în judecată. Iurie Leancă este acuzat de abuz în legătură cu concesionarea; toți acuzații pledează nevinovați.",
-        "acuzare": true,
-        "surse": [
-          {
-            "titlu": "Procuratura Anticorupție (briefing PDF)",
-            "url": "https://procuratura.md/anticoruptie/sites/procuratura.md.anticoruptie/files/2024-05/prezentare-briefing-de-presa-02-mai-2023.pdf"
-          },
-          {
-            "titlu": "Europa Liberă",
-            "url": "https://romania.europalibera.org/a/republica-moldova-leanca-concesiune-50-ani-aeroport-asociat-ilan-sor/32390453.html"
-          }
-        ]
-      },
-      {
-        "data": "19.11.2026",
-        "text": "Părăsește Republica Moldova, potrivit procurorului de caz.",
-        "acuzare": false,
-        "surse": [
-          {
-            "titlu": "Ziarul Național",
-            "url": "https://www.ziarulnational.md/iurie-leanca-condamnat-la-sase-ani-de-inchisoare-in-dosarul-concesionarii-aeroportului-chisinau/"
-          }
-        ]
-      },
-      {
-        "data": "30.11.2026",
-        "text": "Judecătoria Chișinău (sediul Buiucani) îl condamnă în primă instanță la 6 ani de închisoare pentru abuz de serviciu cu urmări grave; prejudiciu reținut: 392,1 milioane lei. Sentința nu este definitivă.",
-        "acuzare": true,
-        "surse": [
-          {
-            "titlu": "Ziarul Național",
-            "url": "https://www.ziarulnational.md/iurie-leanca-condamnat-la-sase-ani-de-inchisoare-in-dosarul-concesionarii-aeroportului-chisinau/"
-          },
-          {
-            "titlu": "Newsweek România",
-            "url": "https://newsweek.ro/international/dosarul-concesionarii-aeroportului-chisinau-fostul-premier-iurie-leanca-condamnat-la-6-ani-inchisoare"
-          }
-        ]
-      },
-      {
-        "data": "decembrie 2026",
-        "text": "Anunță că va contesta sentința prin toate căile de atac, până la CEDO, și spune că hotărârea de Guvern a fost votată și de Maia Sandu.",
-        "acuzare": false,
-        "surse": [
-          {
-            "titlu": "News.ro",
-            "url": "https://www.news.ro/externe/r-moldova-iurie-leanca-dupa-condamnat-inchisoare-dosarul-concesionarii-aeroportului-chisinau-hotararea-privind-conditiile-concesionarii-votata-maia-sandu-contesta-toate-caile-atac-prevazute-lege-1922401401512026121223021443"
-          }
-        ]
-      }
+ {
+  "n": "A01",
+  "id": "A01-iurie-leanca",
+  "nume": "Iurie Leancă",
+  "categorie": "Persoană conexă",
+  "rezumat": "Fost prim-ministru, nesancționat. Condamnat în primă instanță (30.11.2026, sentință nedefinitivă) la 6 ani în dosarul concesionării Aeroportului Chișinău, pe care acuzarea îl leagă de Ilan Șor și Vladimir Plahotniuc.",
+  "legat_de": [
+   "01-ilan-sor",
+   "17-vladimir-plahotniuc"
+  ],
+  "portret": "A01-iurie-leanca.jpg",
+  "legaturi": [
+   {
+    "t": "01-ilan-sor",
+    "r": "beneficiar al concesionării, potrivit acuzării",
+    "d": 0,
+    "ev": "Procurorii susțin că aeroportul a fost concesionat în interesul grupului criminal organizat Șor și că Ilan Șor ar fi plătit zboruri private și studiile fiului lui Iurie Leancă (Newsweek România, 30.11.2026)."
+   },
+   {
+    "t": "17-vladimir-plahotniuc",
+    "r": "beneficiar al concesionării, potrivit presei",
+    "d": 0,
+    "ev": "Presa scrie că aeroportul a fost concesionat în interesul lui Ilan Șor și al lui Vladimir Plahotniuc (Ziarul Național, 30.11.2026)."
+   },
+   {
+    "t": "aeroport",
+    "r": "concesionare în 2013 (dosar penal)",
+    "d": 1,
+    "ev": "În 2013, Aeroportul Internațional Chișinău a fost concesionat pentru 49 de ani companiei „Avia Invest”; Iurie Leancă, atunci prim-ministru, a fost condamnat în primă instanță în acest dosar (sentință nedefinitivă)."
+   },
+   {
+    "t": "romania",
+    "r": "cetățenie",
+    "d": 1,
+    "ev": "Cetățenia Republicii Moldova și a României (Wikipedia)."
+   }
+  ],
+  "biografie": [
+   {
+    "data": "20.10.1963",
+    "text": "Data nașterii: 20.10.1963, Cimișlia.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
+     }
     ]
-  }
+   },
+   {
+    "data": "1986–1993",
+    "text": "Lucrează în Ministerul Afacerilor Externe, după studii la MGIMO.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
+     }
+    ]
+   },
+   {
+    "data": "1998–2001",
+    "text": "Viceministru, apoi prim-viceministru al Afacerilor Externe.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
+     }
+    ]
+   },
+   {
+    "data": "25.09.2009",
+    "text": "Devine ministru al Afacerilor Externe și Integrării Europene și viceprim-ministru (până la 30.05.2013).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
+     }
+    ]
+   },
+   {
+    "data": "30.05.2013",
+    "text": "Este învestit prim-ministru (interimar din 25.04.2013).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
+     }
+    ]
+   },
+   {
+    "data": "2013",
+    "text": "Guvernul condus de el adoptă hotărârile care permit concesionarea Aeroportului Internațional Chișinău pentru 49 de ani companiei „Avia Invest”, pe care presa o asociază cu Ilan Șor. Procurorii îl acuză că a promovat și facilitat aceste hotărâri, în condiții defavorabile statului, în interesul grupului Șor.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Radio România",
+      "url": "https://www.radioromania.ro/Actualitate/republica-moldova-fostul-premier-iurie-leanca-condamnat-la-6-ani-de-inchisoare-in-dosarul-concesionarii-aeroportului-chisinau-id244703.html"
+     },
+     {
+      "titlu": "G4Media",
+      "url": "https://www.g4media.ro/breaking-fostul-premier-moldovean-iurie-leanca-condamnat-la-6-ani-de-inchisoare-pentru-ca-a-concesionat-aeroportul-chisinau-lui-ilan-sor-oligarhul-fugar-pro-rus-leanca-a-candidat-pe-listele-partid.html"
+     },
+     {
+      "titlu": "Newsweek România",
+      "url": "https://newsweek.ro/international/dosarul-concesionarii-aeroportului-chisinau-fostul-premier-iurie-leanca-condamnat-la-6-ani-inchisoare"
+     }
+    ]
+   },
+   {
+    "data": "2013 (potrivit acuzării)",
+    "text": "Procurorii susțin că ar fi beneficiat indirect de avantaje: zboruri private plătite de Ilan Șor și plata studiilor fiului său. Iurie Leancă a pledat nevinovat.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Newsweek România",
+      "url": "https://newsweek.ro/international/dosarul-concesionarii-aeroportului-chisinau-fostul-premier-iurie-leanca-condamnat-la-6-ani-inchisoare"
+     },
+     {
+      "titlu": "Radio România",
+      "url": "https://www.radioromania.ro/Actualitate/republica-moldova-fostul-premier-iurie-leanca-condamnat-la-6-ani-de-inchisoare-in-dosarul-concesionarii-aeroportului-chisinau-id244703.html"
+     },
+     {
+      "titlu": "Europa Liberă",
+      "url": "https://romania.europalibera.org/a/republica-moldova-leanca-concesiune-50-ani-aeroport-asociat-ilan-sor/32390453.html"
+     }
+    ]
+   },
+   {
+    "data": "18.02.2015",
+    "text": "Își încheie mandatul de prim-ministru.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
+     }
+    ]
+   },
+   {
+    "data": "2015–2019",
+    "text": "Conduce Partidul Popular European din Moldova.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
+     }
+    ]
+   },
+   {
+    "data": "10.01.2018–08.06.2019",
+    "text": "Viceprim-ministru pentru integrare europeană.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iurie_Leanc%C4%83"
+     }
+    ]
+   },
+   {
+    "data": "26.05.2019",
+    "text": "Candidează la alegerile europarlamentare din România, pe lista PRO România (Victor Ponta).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "G4Media",
+      "url": "https://www.g4media.ro/breaking-fostul-premier-moldovean-iurie-leanca-condamnat-la-6-ani-de-inchisoare-pentru-ca-a-concesionat-aeroportul-chisinau-lui-ilan-sor-oligarhul-fugar-pro-rus-leanca-a-candidat-pe-listele-partid.html"
+     }
+    ]
+   },
+   {
+    "data": "02.05.2023",
+    "text": "Procuratura Anticorupție anunță trimiterea dosarului în judecată. Iurie Leancă este acuzat de abuz în legătură cu concesionarea; toți acuzații pledează nevinovați.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Procuratura Anticorupție (briefing PDF)",
+      "url": "https://procuratura.md/anticoruptie/sites/procuratura.md.anticoruptie/files/2024-05/prezentare-briefing-de-presa-02-mai-2023.pdf"
+     },
+     {
+      "titlu": "Europa Liberă",
+      "url": "https://romania.europalibera.org/a/republica-moldova-leanca-concesiune-50-ani-aeroport-asociat-ilan-sor/32390453.html"
+     }
+    ]
+   },
+   {
+    "data": "19.11.2026",
+    "text": "Părăsește Republica Moldova, potrivit procurorului de caz.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ziarul Național",
+      "url": "https://www.ziarulnational.md/iurie-leanca-condamnat-la-sase-ani-de-inchisoare-in-dosarul-concesionarii-aeroportului-chisinau/"
+     }
+    ]
+   },
+   {
+    "data": "30.11.2026",
+    "text": "Judecătoria Chișinău (sediul Buiucani) îl condamnă în primă instanță la 6 ani de închisoare pentru abuz de serviciu cu urmări grave; prejudiciu reținut: 392,1 milioane lei. Sentința nu este definitivă.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Ziarul Național",
+      "url": "https://www.ziarulnational.md/iurie-leanca-condamnat-la-sase-ani-de-inchisoare-in-dosarul-concesionarii-aeroportului-chisinau/"
+     },
+     {
+      "titlu": "Newsweek România",
+      "url": "https://newsweek.ro/international/dosarul-concesionarii-aeroportului-chisinau-fostul-premier-iurie-leanca-condamnat-la-6-ani-inchisoare"
+     }
+    ]
+   },
+   {
+    "data": "decembrie 2026",
+    "text": "Anunță că va contesta sentința prin toate căile de atac, până la CEDO, și spune că hotărârea de Guvern a fost votată și de Maia Sandu.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "News.ro",
+      "url": "https://www.news.ro/externe/r-moldova-iurie-leanca-dupa-condamnat-inchisoare-dosarul-concesionarii-aeroportului-chisinau-hotararea-privind-conditiile-concesionarii-votata-maia-sandu-contesta-toate-caile-atac-prevazute-lege-1922401401512026121223021443"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": "A02",
+  "id": "A02-valeriu-lazar",
+  "nume": "Valeriu Lazăr",
+  "categorie": "Persoană conexă",
+  "rezumat": "Fost viceprim-ministru și ministru al economiei, nesancționat. Condamnat în primă instanță (30.11.2026, sentință nedefinitivă) la 5 ani cu suspendare în dosarul concesionării Aeroportului Chișinău, pe care instanța îl leagă de grupul lui Ilan Șor.",
+  "legat_de": [
+   "01-ilan-sor",
+   "A01-iurie-leanca"
+  ],
+  "portret": "A02-valeriu-lazar.jpg",
+  "legaturi": [
+   {
+    "t": "01-ilan-sor",
+    "r": "beneficiar al concesionării, potrivit sentinței",
+    "d": 0,
+    "ev": "Instanța a reținut că aeroportul a fost concesionat companiei „Avia Invest”, afiliată grupului condus de Ilan Șor, iar Valeriu Lazăr a fost unul dintre principalii promotori ai concesionării (Ziarul de Gardă, sentința motivată). Sursele nu afirmă că Lazăr ar fi primit avantaje personale de la Șor."
+   },
+   {
+    "t": "A01-iurie-leanca",
+    "r": "coinculpat în dosarul aeroportului; membri ai aceluiași Guvern",
+    "d": 0,
+    "ev": "Viceprim-ministru și ministru al economiei în Guvernul condus de Iurie Leancă (2013–2014); amândoi condamnați în primă instanță la 30.11.2026 în același dosar (Stiri.md, TV8)."
+   },
+   {
+    "t": "aeroport",
+    "r": "promotor al concesionării din 2013 (dosar penal)",
+    "d": 1,
+    "ev": "A prezentat în Guvern argumentele economice și a contrasemnat hotărârea cu redevența de 1%, potrivit sentinței de primă instanță (nedefinitivă)."
+   },
+   {
+    "t": "pdm",
+    "r": "membru și vicepreședinte (din 2009)",
+    "d": 1,
+    "ev": "Membru al Partidului Democrat din Moldova din 2009 și vicepreședinte al partidului (Wikipedia)."
+   }
+  ],
+  "biografie": [
+   {
+    "data": "20.05.1968",
+    "text": "Data nașterii: 20.05.1968, satul Mingir, raionul Hîncești.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/Valeriu_Laz%C4%83r"
+     }
+    ]
+   },
+   {
+    "data": "1992",
+    "text": "Absolvă Facultatea de Mecanizare și Automatizare a Universității Agrare de Stat din Moldova.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/Valeriu_Laz%C4%83r"
+     }
+    ]
+   },
+   {
+    "data": "1994–1999",
+    "text": "Lucrează în Ministerul Economiei (relații economice internaționale, consilier al ministrului); în martie–decembrie 1999 este prim-locțiitor al ministrului de stat.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/Valeriu_Laz%C4%83r"
+     }
+    ]
+   },
+   {
+    "data": "2000–2004",
+    "text": "Director al companiei de consultanță „Business Intelligent Services”.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/Valeriu_Laz%C4%83r"
+     }
+    ]
+   },
+   {
+    "data": "18.02.2004",
+    "text": "Numit viceministru al economiei.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/Valeriu_Laz%C4%83r"
+     }
+    ]
+   },
+   {
+    "data": "19.04.2005–18.09.2006",
+    "text": "Ministru al economiei și comerțului (Guvernul Tarlev).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/Valeriu_Laz%C4%83r"
+     }
+    ]
+   },
+   {
+    "data": "2009",
+    "text": "Devine membru al Partidului Democrat din Moldova (ulterior vicepreședinte al partidului) și este ales deputat.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/Valeriu_Laz%C4%83r"
+     }
+    ]
+   },
+   {
+    "data": "25.09.2009",
+    "text": "Numit viceprim-ministru și ministru al economiei (guvernele Filat și Leancă).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/Valeriu_Laz%C4%83r"
+     }
+    ]
+   },
+   {
+    "data": "2012–2013",
+    "text": "Potrivit sentinței de primă instanță, are un rol determinant în inițierea și promovarea concesionării Aeroportului Internațional Chișinău: prezintă în ședințele Guvernului argumentele economice, susține și contrasemnează hotărârea care stabilește redevența de 1% (față de cel puțin 8% recomandat în studiul de fezabilitate) și promovează perioada de grație de cinci ani.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Ziarul de Gardă (sentința motivată)",
+      "url": "https://www.zdg.md/investigatii/dosar/de-la-zboruri-cu-aeronave-asociate-lui-sor-la-plata-studiilor-fiului-ce-probe-a-retinut-instanta-in-cazul-lui-iurie-leanca-si-de-ce-valeriu-lazar-a-primit-o-pedeapsa-cu-suspendare-detalii-din-sentin/"
+     }
+    ]
+   },
+   {
+    "data": "30.08.2013",
+    "text": "Agenția Proprietății Publice semnează contractul de concesiune pe 49 de ani cu „Avia Invest”, companie pe care instanța o asociază grupului condus de Ilan Șor.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Stiri.md",
+      "url": "https://stiri.md/article/social/dosarul-concesionarii-aic-leanca-condamnat-cu-executare-lazar-scapa-de-inchisoare"
+     },
+     {
+      "titlu": "Ziarul de Gardă (sentința motivată)",
+      "url": "https://www.zdg.md/investigatii/dosar/de-la-zboruri-cu-aeronave-asociate-lui-sor-la-plata-studiilor-fiului-ce-probe-a-retinut-instanta-in-cazul-lui-iurie-leanca-si-de-ce-valeriu-lazar-a-primit-o-pedeapsa-cu-suspendare-detalii-din-sentin/"
+     }
+    ]
+   },
+   {
+    "data": "02.07.2014",
+    "text": "Își anunță demisia din funcția de ministru al economiei.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/Valeriu_Laz%C4%83r"
+     }
+    ]
+   },
+   {
+    "data": "iulie 2014–25.03.2016",
+    "text": "Președinte al Camerei de Comerț și Industrie a Republicii Moldova; demisionează la 25.03.2016.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Monitorul Fiscal FISC.md",
+      "url": "https://monitorul.fisc.md/editorial/presedintele_camerei_de_comert_valeriu_lazar_si-a_dat_demisia.html"
+     }
+    ]
+   },
+   {
+    "data": "02.05.2023",
+    "text": "Procuratura Anticorupție anunță trimiterea dosarului în judecată. Valeriu Lazăr este unul dintre cei opt acuzați de abuz de serviciu; el respinge acuzațiile și spune că va cere ședințe publice ca să-și dovedească nevinovăția.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Procuratura Anticorupție (briefing PDF)",
+      "url": "https://procuratura.md/anticoruptie/sites/procuratura.md.anticoruptie/files/2024-05/prezentare-briefing-de-presa-02-mai-2023.pdf"
+     },
+     {
+      "titlu": "IPN",
+      "url": "https://ipn.md/en/ex-minister-valeriu-lazars-reaction-to-his-indictment-in-7966_1096720.html"
+     }
+    ]
+   },
+   {
+    "data": "30.11.2026",
+    "text": "Judecătoria Chișinău (sediul Buiucani) îl condamnă în primă instanță la 5 ani de închisoare, cu suspendarea condiționată a executării pe un termen de probațiune de 3 ani, și interdicția de a ocupa funcții publice 5 ani; acțiunea civilă de 392,1 milioane lei este admisă în solidar față de cei opt condamnați. Sentința nu este definitivă.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Stiri.md",
+      "url": "https://stiri.md/article/social/dosarul-concesionarii-aic-leanca-condamnat-cu-executare-lazar-scapa-de-inchisoare"
+     },
+     {
+      "titlu": "TV8",
+      "url": "https://tv8.md/2026/11/30/video-dosarul-concesionarii-aeroportului-chisinau-8-fosti-functionari-printre-care-iurie-leanca-si-valeriu-lazar-gasiti-vinovati/313540"
+     },
+     {
+      "titlu": "Ziarul de Gardă (sentința motivată)",
+      "url": "https://www.zdg.md/investigatii/dosar/de-la-zboruri-cu-aeronave-asociate-lui-sor-la-plata-studiilor-fiului-ce-probe-a-retinut-instanta-in-cazul-lui-iurie-leanca-si-de-ce-valeriu-lazar-a-primit-o-pedeapsa-cu-suspendare-detalii-din-sentin/"
+     }
+    ]
+   },
+   {
+    "data": "30.11.2026",
+    "text": "După sentință spune că Iurie Leancă i-a scris un mesaj și că i-a răspuns; refuză să comenteze plecarea acestuia din țară.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Pro TV Chișinău",
+      "url": "https://protv.md/politic/copaci-si-susan-incatusati-dupa-pronuntarea-sentintei-in-dosarul-concesionarii-aeroportului-ce-spune-lazar-ca-a-vorbit-cu-leanca-mi-a-scris-un-mesaj-si-eu-i-am-raspuns-video---2773152.html"
+     }
+    ]
+   },
+   {
+    "data": "decembrie 2026",
+    "text": "Sentința motivată arată că instanța a suspendat executarea pedepsei din motive familiale și a apreciat că supravegherea prin probațiune este suficientă.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ziarul de Gardă (sentința motivată)",
+      "url": "https://www.zdg.md/investigatii/dosar/de-la-zboruri-cu-aeronave-asociate-lui-sor-la-plata-studiilor-fiului-ce-probe-a-retinut-instanta-in-cazul-lui-iurie-leanca-si-de-ce-valeriu-lazar-a-primit-o-pedeapsa-cu-suspendare-detalii-din-sentin/"
+     }
+    ]
+   }
+  ]
+ }
 ]

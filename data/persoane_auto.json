@@ -30,13 +30,14 @@
    "auto": true,
    "since": "2026-12-03",
    "aprobat": true
-  }
- ],
- "propuse": [
+  },
   {
    "name": "Valeriu Lazăr",
    "variants": [
-    "Valeriu Lazăr"
+    "Valeriu Lazăr",
+    "Валериу Лазэр",
+    "Валерий Лазэр",
+    "Лазэр"
    ],
    "propus": "2026-12-03",
    "linked_to": [
@@ -54,9 +55,15 @@
     "https://www.zdg.md/investigatii/dosar/de-la-zboruri-cu-aeronave-asociate-lui-sor-la-plata-studiilor-fiului-ce-probe-a-retinut-instanta-in-cazul-lui-iurie-leanca-si-de-ce-valeriu-lazar-a-primit-o-pedeapsa-cu-suspendare-detalii-din-sentin/",
     "https://t.me/tv8md/31126"
    ],
-   "context_required": []
+   "context_required": [],
+   "n": "A02",
+   "id": "A02-valeriu-lazar",
+   "auto": true,
+   "since": "2026-12-03",
+   "aprobat": true
   }
  ],
+ "propuse": [],
  "aprobate": [],
  "excluse": []
 }
