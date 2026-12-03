@@ -5,7 +5,10 @@
   {
    "name": "Iurie Leancă",
    "variants": [
-    "Iurie Leancă"
+    "Iurie Leancă",
+    "Юрие Лянкэ",
+    "Юрий Лянкэ",
+    "Лянкэ"
    ],
    "propus": "2026-12-02",
    "linked_to": [
@@ -25,6 +28,8 @@
    "context_required": []
   }
  ],
- "aprobate": [],
+ "aprobate": [
+  "Iurie Leancă"
+ ],
  "excluse": []
 }
