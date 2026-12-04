@@ -1347,6 +1347,34 @@ def article_page(article_url, timeout=20):
         return ""
 
 
+_SITE_FEEDS = {}  # domeniu → [(adresa fără parametri, data)] din fluxul RSS al publicației, o dată pe rulare
+
+
+def _bare(u):
+    return re.sub(r"[?#].*$", "", u or "").rstrip("/").lower()
+
+
+def feed_date(article_url):
+    """Rezervă când pagina articolului nu se poate citi: data articolului din fluxul RSS al publicației
+    (/feed/, /rss). Fluxul are doar articolele recente; dacă articolul nu e acolo, întoarce None."""
+    d = domain(article_url)
+    if not d or "news.google" in d:
+        return None
+    if d not in _SITE_FEEDS:
+        _SITE_FEEDS[d] = []
+        base = re.match(r"https?://[^/]+", article_url).group(0)
+        for path in ("/feed/", "/rss", "/ro/rss", "/rss.xml"):
+            try:
+                items = parse_feed(fetch(base + path, timeout=20, retries=1))
+            except Exception:  # noqa: BLE001
+                continue
+            _SITE_FEEDS[d] = [(_bare(i["link"]), parse_date(i["date"])) for i in items if i.get("link")]
+            if _SITE_FEEDS[d]:
+                break
+    want = _bare(article_url)
+    return next((when for link, when in _SITE_FEEDS[d] if link == want and when), None)
+
+
 # Data reală a publicării, din pagina articolului (nu data din Google News: Google readuce uneori articole
 # vechi de luni sau ani cu dată nouă, ca în postarea din 04.12.2026 de la 7:15). Doar data PUBLICĂRII,
 # nu a modificării (dateModified), fiindcă un articol vechi actualizat rămâne o știre veche.
@@ -1387,6 +1415,15 @@ def article_date(page, url=""):
                     return d
             except ValueError:
                 pass
+        # dată relativă sub titlu (ex. moldpres.md: „Acum 10 ore”; în rusă „10 часов назад”)
+        txt = norm(re.sub(r"<[^>]+>", " ", near))
+        r = (re.search(r"\bacum (\d+|o|un) (minut|ora|ore|zi|zile)\b", txt)
+             or re.search(r"\b(\d+) (минут|час|дн|ден)\w* назад", txt))
+        if r:
+            k = 1 if r.group(1) in ("o", "un") else int(r.group(1))
+            unit = r.group(2)
+            hours = k / 60 if unit.startswith(("minut", "минут")) else k * 24 if unit.startswith(("zi", "дн", "ден")) else k
+            return now - dt.timedelta(hours=hours)
     m = _URL_DATE.search(url or "")
     if m:
         try:
@@ -1428,7 +1465,8 @@ def enrich_primary(events, limit=25):
         it["article"] = google_news_url(it["link"])
         page = article_page(it["article"])
         it["primary"] = find_primary(it["article"], page=page)
-        real = article_date(page, it["article"])
+        real = article_date(page, it["article"]) or feed_date(it["article"])
+        it["page_ok"] = bool(page)
         if real:
             it["real_pub"] = real.isoformat()
         n += 1
@@ -1443,6 +1481,10 @@ def stale_reason(it, max_hours, now=None):
     when = real or feed
     if when and now - when > dt.timedelta(hours=max_hours):
         return f"publicată {when.astimezone(TZ).strftime('%d.%m.%Y')}" + ("" if real else " (data din flux)")
+    if not real and "news.google." in (it.get("link") or ""):
+        # 04.12.2026: data din Google News nu e de încredere (readuce articole vechi cu dată nouă). Fără data
+        # reală din pagina articolului sau din fluxul publicației, știrea nu intră în canal, doar în dosar
+        return "dată neverificată" + ("" if it.get("page_ok") else " (pagina articolului nu s-a putut citi)")
     return ""
 
 

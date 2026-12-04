@@ -475,5 +475,16 @@ check("raționamentul Haiku nu e traducere",
       m.looks_cut("Opinia / Fostul șef al Găgăuziei... \n\nWait, let me translate carefully: x", "Мнение/ Башкан пост-Гуцул"), True)
 check("traducere normală acceptată", m.looks_cut("Opinie / Bașcanul post-Guțul", "Мнение/ Башкан пост-Гуцул"), False)
 
+check("dată relativă sub titlu (moldpres: „Acum 10 ore”)",
+      round((m.dt.datetime.now(m.dt.timezone.utc) - m.article_date('<h1>Chișinăul este deschis</h1><span>Politică / Acum 10 ore</span>')).total_seconds() / 3600), 10)
+check("dată relativă în rusă", round((m.dt.datetime.now(m.dt.timezone.utc) - m.article_date('<h1>Т</h1><span>3 часа назад</span>')).total_seconds() / 3600), 3)
+_g = {"pub": m.dt.datetime.now(m.dt.timezone.utc).isoformat(), "link": "https://news.google.com/rss/articles/X", "page_ok": False}
+check("Google News fără dată reală (pagina blocată): nu intră în canal", m.stale_reason(_g, 24).startswith("dată neverificată"), True)
+check("flux direct fără dată reală: data fluxului e de încredere",
+      m.stale_reason({"pub": m.dt.datetime.now(m.dt.timezone.utc).isoformat(), "link": "https://www.zdg.md/x"}, 24), "")
+m._SITE_FEEDS["realitatea.md"] = [(m._bare("https://realitatea.md/stire-noua/"), m.dt.datetime(2026, 12, 4, 6, tzinfo=m.dt.timezone.utc))]
+check("data din fluxul publicației (pagina blocată)", m.feed_date("https://realitatea.md/stire-noua/?utm_source").day, 4)
+check("articol vechi: lipsește din fluxul publicației", m.feed_date("https://realitatea.md/membrii-partidului-sor/?utm_source"), None)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
