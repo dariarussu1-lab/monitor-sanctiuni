@@ -57,16 +57,24 @@ def _txt_fisa(e):
     return re.sub(r"^\d\d\.\d\d\.\d{4}\s*[—–-]\s*", "", e["t"])
 
 
+NIV_TITLU = {}  # „A2” -> „A2 · Presă independentă: …”, completat de build.py din niveluri_surse.json
+
+
+def niv(lvl):
+    """Insigna nivelului sursei (A1–A5)."""
+    return ' <span class="niv n%s" title="%s">%s</span>' % (E(lvl), E(NIV_TITLU.get(lvl, lvl)), E(lvl)) if lvl else ""
+
+
 RUS = ' <i title="Presă de stat a Federației Ruse">(presă de stat rusă)</i>'
 
 
 def presa_meta(e):
     """Publicația (cu marcajele „presă de stat rusă” / „neverificat”) și „scriu și” pentru un eveniment din presă."""
-    m = E(e.get("pub", "")) + (RUS if e.get("rus") else "")
+    m = E(e.get("pub", "")) + (RUS if e.get("rus") else "") + niv(e.get("niv"))
     if e.get("tg"):
         m += ' · <i title="Postare Telegram, neverificată editorial">neverificat</i>'
     if e.get("alte"):
-        m += " · scriu și " + ", ".join('<a href="%s" rel="noopener" target="_blank">%s</a>%s' % (E(y["link"]), E(y["pub"]), RUS if y.get("rus") else "")
+        m += " · scriu și " + ", ".join('<a href="%s" rel="noopener" target="_blank">%s</a>%s' % (E(y["link"]), E(y["pub"]), (RUS if y.get("rus") else "") + niv(y.get("niv")))
                                        for y in e["alte"])
     return m
 

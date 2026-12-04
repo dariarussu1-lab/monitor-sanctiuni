@@ -894,11 +894,11 @@ def fmt_tg_line(ev, matcher, title_max=None):
     when = local(dt.datetime.fromisoformat(it["pub"])).strftime("%d.%m %H:%M") if it.get("pub") else ""
     if it.get("tg_owner"):
         rest = [matcher.name_of(n) for n in hits if n != it["tg_owner"]]
-        src = (f'<b>{esc(matcher.name_of(it["tg_owner"]))}</b>, pe <a href="{esc(url)}">canalul propriu</a>'
+        src = (f'<b>{esc(matcher.name_of(it["tg_owner"]))}</b>, pe <a href="{esc(url)}">canalul propriu</a>' + lvl_tag(chan, url)
                + (f", despre {esc(', '.join(rest))}" if rest else ""))
     else:
         who = ", ".join(matcher.name_of(n) for n in hits)
-        src = (f"<b>{esc(who)}</b> · " if who else "") + f'<a href="{esc(url)}">{esc(chan)}</a>' + sm_tag(chan, url)
+        src = (f"<b>{esc(who)}</b> · " if who else "") + f'<a href="{esc(url)}">{esc(chan)}</a>' + src_tags(chan, url)
     also = [x for x in (ev.get("rec") or {}).get("also_links", []) if x.get("link")][:2]
     if also:
         src += " (și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"].replace("Telegram · ", ""))}</a>'
@@ -926,20 +926,20 @@ def fmt_news(ev, matcher, title_max=None):
     url = it.get("article") or it["link"]
     when = local(dt.datetime.fromisoformat(it["pub"])).strftime("%d.%m, ora %H:%M") if it.get("pub") else ""
     sent = ((f"Despre <b>{esc(who)}</b>, relatează " if who else "Relatează ") + f'<a href="{esc(url)}">{esc(outlet)}</a>'
-            + sm_tag(outlet, url))
+            + src_tags(outlet, url))
     if it.get("tg"):  # postare dintr-un canal Telegram public
         chan = outlet.replace("Telegram · ", "")
         if it.get("tg_owner"):
-            sent = f'<b>{esc(matcher.name_of(it["tg_owner"]))}</b> a scris pe <a href="{esc(url)}">canalul său de Telegram</a>'
+            sent = f'<b>{esc(matcher.name_of(it["tg_owner"]))}</b> a scris pe <a href="{esc(url)}">canalul său de Telegram</a>' + lvl_tag(chan, url)
             rest = [matcher.name_of(n) for n in hits if n != it["tg_owner"]]
             sent += f", despre <b>{esc(', '.join(rest))}</b>" if rest else ""
         else:
             sent = ((f"Despre <b>{esc(who)}</b>, scrie pe Telegram " if who else "Scrie pe Telegram ")
-                    + f'<a href="{esc(url)}">{esc(chan)}</a>' + sm_tag(chan, url))
+                    + f'<a href="{esc(url)}">{esc(chan)}</a>' + src_tags(chan, url))
     sent += f", {when}." if when else "."
     also = [x for x in (ev.get("rec") or {}).get("also_links", []) if x.get("link")][:3]
     if also:
-        sent += " Scriu și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"])}</a>' + sm_tag(x["outlet"], x["link"])
+        sent += " Scriu și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"])}</a>' + src_tags(x["outlet"], x["link"])
                                          for x in also) + "."
     if it.get("primary"):
         sent += " Sursa primară: " + ", ".join(f'<a href="{esc(u)}">{esc(domain(u))}</a>' for u in it["primary"][:3]) + "."
@@ -1093,6 +1093,81 @@ def state_media(outlet="", url=""):
 
 def sm_tag(outlet="", url=""):
     return f" <i>({STATE_MEDIA_LABEL})</i>" if state_media(outlet, url) else ""
+
+
+# Calificarea surselor A1–A5 (cerută de utilizatoare 04.12.2026): lista e în site/continut/niveluri_surse.json.
+# A1 oficial · A2 presă independentă · A3 alt site de știri · A4 propagandă · A5 Telegram neconfirmat.
+NIVELURI = os.path.join(HERE, "site", "continut", "niveluri_surse.json")
+_NIV = None
+
+
+def _niv_cfg():
+    global _NIV
+    if _NIV is None:
+        c = load_json(NIVELURI, {}) or {}
+        dom, names = {}, []
+        for lvl, lst in (c.get("domenii") or {}).items():
+            for d in lst:
+                d = d.strip()
+                if "." in d and " " not in d:
+                    dom[d.lower().removeprefix("www.")] = lvl
+                elif d:
+                    names.append((" " + norm(d) + " ", lvl))
+        tg = {h.lower(): lvl for lvl, lst in (c.get("telegram") or {}).items() for h in lst}
+        own = {}
+        for pid, rec in (load_json(CONTURI, {}) or {}).items():
+            if not pid.startswith("_"):
+                for a in rec.get("conturi", []):
+                    h = tg_handle(a.get("url"))
+                    if h and a.get("verificare") in ("confirmat", "probabil"):
+                        own[h.lower()] = (c.get("canale_proprii") or {}).get(a["verificare"])
+        _NIV = {"cfg": c, "dom": dom, "names": names, "tg": tg, "own": own,
+                "suf": [s.lower() for s in c.get("sufixe_oficiale", [])]}
+    return _NIV
+
+
+def source_level(outlet="", url=""):
+    """Nivelul sursei (A1–A5) după canalul Telegram, domeniul linkului sau numele publicației."""
+    n = _niv_cfg()
+    c = n["cfg"]
+    u = (url or "").strip()
+    pu = urllib.parse.urlparse(u.lower())
+    host = pu.netloc.split("@")[-1].split(":")[0].removeprefix("www.")
+    if host in ("t.me", "telegram.me") or (outlet or "").startswith("Telegram"):
+        parts = urllib.parse.urlparse(u).path.strip("/").split("/")
+        ch = (parts[1] if parts and parts[0] == "s" and len(parts) > 1 else (parts[0] if parts else "")).lower()
+        if state_media(outlet, url):
+            return "A4"
+        return n["tg"].get(ch) or n["own"].get(ch) or c.get("implicit_telegram", "A5")
+    if state_media(outlet, url):
+        return "A4"
+    best = ""
+    for d, lvl in n["dom"].items():
+        if (host == d or host.endswith("." + d)) and len(d) > len(best):
+            best = d
+    if best:
+        return n["dom"][best]
+    if host and any(host.endswith(s) or host == s.lstrip(".") for s in n["suf"]):
+        return "A1"
+    o = " " + norm(outlet) + " "
+    for nm, lvl in n["names"]:
+        if nm in o:
+            return lvl
+    return c.get("implicit_site", "A3")
+
+
+def level_name(lvl):
+    return ((_niv_cfg()["cfg"].get("niveluri") or {}).get(lvl) or {}).get("nume", "")
+
+
+def src_tags(outlet="", url=""):
+    return sm_tag(outlet, url) + lvl_tag(outlet, url)
+
+
+def lvl_tag(outlet="", url=""):
+    """Insigna nivelului în mesajele Telegram, ex. „ [A2]”."""
+    lvl = source_level(outlet, url)
+    return f" <code>{lvl}</code>" if lvl else ""
 
 
 def source_outlet(title):
