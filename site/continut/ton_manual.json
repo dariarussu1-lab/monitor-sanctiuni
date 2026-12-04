@@ -101,6 +101,24 @@
   "data": "2026-11-09",
   "corectat": "2026-12-04"
  },
+ "https://ipn.md/cerere-de-recuzare-in-dosarul-plahotniuc-procurorul-respinge-acuzatiile-avocatilor/": {
+  "ton": "negativ",
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ],
+  "titlu": "Cerere de recuzare în dosarul Plahotniuc. Procurorul respinge acuzațiile avocaților",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-20",
+  "corectat": "2026-12-04",
+  "issue": 73
+ },
  "https://ipn.md/ru/%D0%B0%D0%B4%D0%B2%D0%BE%D0%BA%D0%B0%D1%82-%D0%BF%D0%BB%D0%B0%D1%85%D0%BE%D1%82%D0%BD%D1%8E%D0%BA%D0%B0-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D1%8F%D0%B5%D1%82-%D0%B2-%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8/": {
   "ton": "negativ",
   "subiecte": [
@@ -380,6 +398,25 @@
   ],
   "data": "2026-11-27",
   "corectat": "2026-12-04"
+ },
+ "https://tvrmoldova.md/article/22cce9d0dfedfb2a/invocam-incalcari-vladimir-plahotniuc-cere-rejudecarea-dosarului-sau-de-alti-judecatori.html": {
+  "ton": "neutru",
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Strategia procesuală de apărare"
+  ],
+  "titlu": "„Invocăm încălcări”. Vladimir Plahotniuc cere rejudecarea dosarului său de alți judecători",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-16",
+  "corectat": "2026-12-04",
+  "issue": 73
  },
  "https://ua.news/ru/world/moldova-vistavila-na-auktsion-nerukhomist-oligarkha-ilana-shora": {
   "ton": "pozitiv",
