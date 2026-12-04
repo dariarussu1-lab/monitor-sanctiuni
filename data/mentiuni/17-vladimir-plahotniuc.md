@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 04.12.2026 07:49. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 08:00. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-03 | stire | [„Nici Plahotniuc nu s-a gândit la asta”: Platon acuză o schemă de furt prin compensațiile la energie](https://mlive.md/2026/12/68408/) | Mlive.md | — |
 | 2026-12-02 | stire | [O nouă ședință de judecată a avut loc astăzi la Curtea de Apel Centru, în care este vizat fostul șef al PD, Vladimir Plahotniuc](https://www.jurnaltv.md/news/ada4a1764ca8ca39/o-noua-sedinta-de-judeca) | JurnalTV.md | — |
+| 2026-12-02 | telegram (neverificat) | [Nimeni nu trebuie să sune un judecător. Ajunge ca acesta să aștepte un verdict despre propria avere sau o semnătură pentru propria carieră.](https://t.me/bloggermd/594) | Telegram · BLOGGER.MD | Opinii | — |
 | 2026-12-01 | stire | [Iurie Leancă, de la parteneriatul cu Victor Ponta la relația cu Plahotniuc. Fostul premier moldovean, condamnat la șase ani de închisoare](https://www.presshub.ro/iurie-leanca-de-la-parteneriatul-cu-victor-ponta-la-relatia-cu-plahotniuc-fostul-premier-moldovean-condamnat-la-sase-ani-de-inchisoare-425549/) | PRESShub | [zdg.md](https://www.zdg.md/stiri/stiri-justitie/relatia-lui-iurie-leanca-cu-ilan-sor-zboruri-cu-avioane-charter-bani-pentru-studiile-fiului-chiria-spatiilor-ambasadei-r-moldova-in-moscova-si-numere-diplomatice-pentru-artisti-rusi-marturii-din/?utm_source=chatgpt.com) |
 | 2026-12-01 | stire | [Fostul consilier pentru comunicare al lui Vladimir Plahotniuc, Adrian Radu, a fost audiat astăzi în dosarul „punga neagră”](https://www.jurnaltv.md/news/d5a7349033862beb/index.html) | JurnalTV.md | — |
 | 2026-11-30 | stire | [Ion Sturza, după condamnările în dosarul concesionării Aeroportului, dezvăluie discuțiile pe care le-ar fi avut cu Iurie Leancă înaintea tranzacției. Fostul premier susține că Filat, Șor și Plahotniuc ar fi trebuit să se afle și ei pe banca acuzaților](https://cotidianul.md/43761/ion-sturza-dupa-condamnarile-in-dosarul-concesionarii-aeroportului-dezvaluie-discutiile-pe-care-le-ar-fi-avut-cu-iurie-leanca-inaintea-tranzactiei-fostul-premier-sustine-ca-filat-sor-si-plahotniuc/) | cotidianul.md | — |

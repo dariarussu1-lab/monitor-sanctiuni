@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 04.12.2026 07:49. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 08:00. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@ Actualizat automat: 04.12.2026 07:49. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-03 | telegram (neverificat) | [⚡️ Марина Таубер обвинила Санду и Гросу в попытках подорвать молдавскую государственность](https://t.me/canal5ru/77844) | Telegram · Канал5 | — |
 | 2026-12-03 | telegram (neverificat) | [⚡️ Marina Tauber îi acuză pe Sandu și Grosu că subminează statalitatea Republicii Moldova](https://t.me/canal5_md/63236) | Telegram · Canal5 | — |
 | 2026-12-03 | telegram (neverificat) | [♿ Экс-депутат призвала усилить поддержку людей с инвалидностью в Молдове](https://t.me/beltskienovosti/23461) | Telegram · Бельцы Сегодня | — |
+| 2026-12-02 | telegram (neverificat) | [Nimeni nu trebuie să sune un judecător. Ajunge ca acesta să aștepte un verdict despre propria avere sau o semnătură pentru propria carieră.](https://t.me/bloggermd/594) | Telegram · BLOGGER.MD | Opinii | — |
 | 2026-11-25 | stire | [Tauber critică premiul NATO acordat Maiei Sandu, dar închide ochii la dronele rusești peste Moldova](https://tvrmoldova.md/article/882cd715412578ad/tauber-critica-premiul-nato-acordat-maiei-sandu-dar-inchide-ochii-la-dronele-rusesti-peste-moldova.html) | TVR MOLDOVA | — |
 | 2026-11-24 | stire | [Judecătoarea din dosarul Tauber mai câștigă timp. CSM a amânat examinarea raportului de evaluare](https://tvrmoldova.md/article/63ac7c83d7b49829/judecatoarea-din-dosarul-tauber-mai-castiga-timp-csm-a-amanat-examinarea-raportului-de-evaluare.html) | TVR MOLDOVA | — |
 | 2026-11-22 | stire | [Таубер: власти Молдавии устроили гонения на друзей России](https://www.osnmedia.ru/world/tauber-vlasti-moldavii-ustroili-goneniya-na-druzej-rossii/) | Общественная служба новостей | — |
