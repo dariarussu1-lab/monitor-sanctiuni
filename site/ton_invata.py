@@ -42,6 +42,11 @@ si sau dar ca care ce cu de din la in pe pentru despre dupa spre prin fara este 
 cele un o unei unui unor lui lor ei el ea nu se sa isi le l-a i-a doar tot toate acest aceasta acesta acum dintre intre
 fostul fosta fostului fostei premier premierul presedinte presedintele deputat deputata deputatul liderul lidera partidul partidului
 moldova moldovei republica republicii chisinau chisinaului spune spus declarat afirma anunta
+sanctiuni sanctiunile sanctiunilor sanctiune sanctiunea sanctionat sanctionata sanctionati milioane milioanelor milion
+lei euro dolari bunuri bunurile bunurilor imobile imobilele licitatie licitatia scoase scoasa scos vanzare dosar dosarul
+dosarului dosare cazul procesul instanta instantei judecata judecatorie avocat avocatul procuratura procurorii politia
+anuleaza anulat anulate anularea ultima ultimul prima primul ziua anul anului luna luni saptamana despre reactioneaza
+санкции санкций санкциям санкциях миллионов миллиона имущество имущества аукцион аукционе дело дела суд суда адвокат
 и в во на не что как с со по за от до из у к о об для это его ее их он она они был была были будет
 """.split())
 
@@ -135,7 +140,7 @@ def etichete_noi(cor):
     return noi
 
 
-def aplica_corecturi(cor, art):
+def aplica_corecturi(cor, art, issue=0):
     manual = _load(F_MANUAL, {}) or {}
     azi = dt.date.today().isoformat()
     aplicate, necunoscute = [], []
@@ -172,6 +177,8 @@ def aplica_corecturi(cor, art):
         else:
             v.update({kk: vv for kk, vv in (("titlu", a.get("titlu") or v.get("titlu", "")), ("persoane", a.get("persoane") or v.get("persoane", [])),
                                              ("data", a.get("data") or v.get("data", "")), ("corectat", azi))})
+            if issue:  # numărul trimiterii: pagina „Trend știri” știe așa că trimiterea a ajuns pe site
+                v["issue"] = issue
             manual[link] = v
         aplicate.append((link, "; ".join(descr)))
     manual.setdefault("_cum", "Corecturile tale: linkul articolului și tonul („negativ”, „neutru”, „pozitiv”), plus subiectele "
@@ -221,27 +228,35 @@ def invata_expresii(ex):
     for p in (conexe.get("persoane", []) if isinstance(conexe, dict) else conexe):
         if isinstance(p, dict):
             nume.update(re.findall(r"\w+", ton._norm(p.get("nume", ""))))
-    tot, gresit, zile = {}, {}, {}
+    manual = _load(F_MANUAL, {}) or {}
+    tot, gresit, zile, pers = {}, {}, {}, {}
     for e in (e for e in ex if e["ton"]):
+        m = manual.get(e["link"]) if isinstance(manual.get(e["link"]), dict) else {}
+        if m.get("nu_despre"):  # știrea nu e (doar) despre persoana ei: tonul ei nu spune nimic despre cuvinte
+            continue
         baza = ton.clasifica(e["titlu"], invatat=False)[0]
-        d = (_load(F_MANUAL, {}).get(e["link"]) or {})
-        d = d.get("data", "") if isinstance(d, dict) else ""
+        d = m.get("data", "")
         for c in _cuvinte(e["titlu"], nume):
             tot.setdefault(c, {"neg": 0, "neu": 0, "poz": 0})[e["ton"]] += 1
             gresit[c] = gresit.get(c, 0) + (baza != e["ton"])
             zile.setdefault(c, set()).add(d or e["link"])
+            pers.setdefault(c, set()).add(tuple(sorted(e["persoane"])) or e["link"])
     out = {"neg": [], "neu": [], "poz": []}
     for c, k in tot.items():
         t = max(k, key=k.get)
         n = sum(k.values())
-        # cel puțin 2 exemple (3 pentru un singur cuvânt), din zile diferite (nu aceeași știre în mai multe publicații)
-        if k[t] >= (2 if " " in c else 3) and k[t] >= 0.8 * n and gresit.get(c, 0) >= 2 and len(zile[c]) >= 2:
+        # prudent: o expresie decide tonul doar dacă e dovedită pe mai multe povești, nu pe o singură știre preluată de
+        # mai multe publicații: cel puțin 3 exemple (4 pentru un singur cuvânt), 85% același ton, din cel puțin 3 zile
+        # diferite și despre cel puțin 2 persoane (sau grupuri de persoane) diferite; cuvintele generice nu se învață.
+        if (k[t] >= (3 if " " in c else 4) and k[t] >= 0.85 * n and gresit.get(c, 0) >= 2
+                and len(zile[c]) >= 3 and len(pers[c]) >= 2):
             out[t].append({"expresie": c, "exemple": k[t]})
     for t in out:
         out[t] = sorted(out[t], key=lambda e: (-e["exemple"], e["expresie"]))[:80]
     out["_cum"] = ("Expresii învățate automat din corecturile tale (fișierul se rescrie la fiecare corectură). O expresie intră "
-                   "aici dacă apare în cel puțin 2 știri corectate de tine, aproape mereu cu același ton, și cuvintele-cheie "
-                   "le clasificaseră greșit. Se folosesc pentru știrile pe care Claude nu le-a citit.")
+                   "aici doar cu dovezi solide: cel puțin 3 știri corectate de tine (4 pentru un singur cuvânt), din cel puțin 3 zile, "
+                   "despre cel puțin 2 persoane diferite, aproape mereu cu același ton; cuvintele generice (sancțiuni, milioane, "
+                   "bunuri, licitație, dosar…) nu se învață. Se folosesc doar pentru știrile pe care unitatea de analiză nu le-a citit.")
     _save(F_INV, {k: out[k] for k in ("_cum", "neg", "neu", "poz")})
     return out
 
@@ -329,7 +344,7 @@ def _cere(client, ex_text, lot):
     return {lot[i - 1][0]: v for i, v in rez.items() if 1 <= i <= len(lot) and v["ton"] in ton.ETICHETA}
 
 
-def clasifica_ai(art, ex, doar_noi):
+def clasifica_ai(art, ex, doar_noi, persoane=None):
     if not os.environ.get("ANTHROPIC_API_KEY"):
         return None, "fără cheie ANTHROPIC_API_KEY: rămân cuvintele-cheie și expresiile învățate"
     try:
@@ -345,9 +360,13 @@ def clasifica_ai(art, ex, doar_noi):
     complete = set(e["link"] for e in ex if e["ton"] and e.get("subiecte") is not None and e.get("narative") is not None)
     candid = [(l, a) for l, a in sorted(art.items(), key=lambda kv: kv[1]["data"], reverse=True)
               if a["data"] >= lim and l not in complete]
-    if doar_noi and ai.get("_exemple") == amprenta:
+    if doar_noi:  # după monitorizare: doar știrile încă necitite
         candid = [(l, a) for l, a in candid if l not in ai]
-    # altfel (corecturi noi sau --tot): Claude recitește toate știrile cu exemplele noi
+    elif persoane is not None:
+        # după o corectură: se recitesc doar știrile persoanelor din corecturi (plus cele necitite). Restul își păstrează
+        # tonul: o recitire a tuturor schimba de fiecare dată, la întâmplare, câteva zeci de tonuri care nu aveau legătură
+        # cu corectura și dura ~3 minute. Recitirea completă rămâne la „Run workflow” (--tot).
+        candid = [(l, a) for l, a in candid if l not in ai or set(a["persoane"]) & persoane]
     if not candid:
         return 0, "nimic nou de citit"
     client = anthropic.Anthropic()
@@ -364,15 +383,13 @@ def clasifica_ai(art, ex, doar_noi):
         return 0, "Unitatea de analiză nu a răspuns; rămân rezultatele de dinainte"
     schimbate = sum(1 for l, v in nou.items() if l in vechi and ton.ton_din(vechi[l]) != v["ton"])
     cu_narativ = sum(1 for v in nou.values() if v.get("narative"))
-    complet = len(nou) >= len(candid)
     ai_nou = dict(vechi)
     ai_nou.update(nou)
     for l in complete:
         ai_nou.pop(l, None)
     meta = {"_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corecturile tale ca exemple (scris automat de "
                     "site/ton_invata.py). Corecturile tale din ton_manual.json au prioritate.",
-            # amprenta exemplelor se schimbă doar când toate știrile au fost recitite cu exemplele noi
-            "_exemple": amprenta if complet else ai.get("_exemple", ""), "_model": MODEL,
+            "_exemple": amprenta, "_model": MODEL,
             "_actualizat": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}
     _save(F_AI, dict(meta, **dict(sorted(ai_nou.items()))))
     return len(nou), "%d știri citite de unitatea de analiză (%d cu ton schimbat față de citirea anterioară, %d cu narative)" % (
@@ -389,10 +406,16 @@ def main():
     ton.incarca_manual(CONT)
     art = articole()
     rez = []
+    persoane = None
     if a.issue:
         cor = corecturi_din_issue(a.issue)
         noi = etichete_noi(cor)
-        aplicate, necunoscute = aplica_corecturi(cor, art)
+        try:
+            nr = int(((_load(a.issue, {}) or {}).get("issue") or {}).get("number") or 0)
+        except (TypeError, ValueError):
+            nr = 0
+        aplicate, necunoscute = aplica_corecturi(cor, art, nr)
+        persoane = set(p for c in cor for p in (art.get(c["link"]) or {}).get("persoane", []))
         rez.append("✅ Am salvat %d corecturi." % len(aplicate))
         for l, d in aplicate[:30]:
             rez.append("- %s → **%s** (%s)" % ((art.get(l) or {}).get("titlu", l)[:120], d, l))
@@ -405,9 +428,9 @@ def main():
         inv = invata_expresii(ex)
         n = sum(len(inv[t]) for t in ("neg", "neu", "poz"))
         rez.append("🧠 Expresii învățate din toate corecturile tale (%d): %s" % (
-            n, "; ".join("%s → %s" % (e["expresie"], ton.ETICHETA[t]) for t in ("neg", "neu", "poz") for e in inv[t][:8]) or "încă niciuna (e nevoie de cel puțin 2 exemple asemănătoare)"))
+            n, "; ".join("%s → %s" % (e["expresie"], ton.ETICHETA[t]) for t in ("neg", "neu", "poz") for e in inv[t][:8]) or "încă niciuna (e nevoie de cel puțin 3 știri despre cel puțin 2 persoane)"))
     ton.incarca_manual(CONT)
-    _, msg = clasifica_ai(art, ex, doar_noi=a.nou and not a.issue and not a.tot)
+    _, msg = clasifica_ai(art, ex, doar_noi=a.nou and not a.issue and not a.tot, persoane=None if a.tot else persoane)
     rez.append("🤖 " + msg + ".")
     rez.append("Site-ul se actualizează singur în câteva minute.")
     text = "\n".join(rez)

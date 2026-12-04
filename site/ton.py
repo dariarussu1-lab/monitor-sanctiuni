@@ -102,6 +102,10 @@ def incarca_manual(cont_dir):
     man = {k: v for k, v in _json(os.path.join(cont_dir, "ton_manual.json")).items() if not k.startswith("_")}
     ET_MANUAL = {k: _et(v) for k, v in man.items() if isinstance(v, dict) and ("subiecte" in v or "narative" in v)}
     ET_AI = {k: _et(v) for k, v in ai.items() if isinstance(v, dict) and ("subiecte" in v or "narative" in v)}
+    # expresiile învățate (înainte aceste rânduri erau, din greșeală, după un „return” și nu se încărcau deloc)
+    inv = _json(os.path.join(cont_dir, "ton_invatat.json"))
+    INVATAT = {t: [_norm(e.get("expresie", "") if isinstance(e, dict) else e) for e in (inv.get(t) or [])]
+               for t in ("neg", "neu", "poz")}
 
 
 def _et(v):
@@ -117,9 +121,6 @@ def etichete(x):
                 e = d[y["link"]]
                 return e["subiecte"], e["narative"], src
     return [], [], ""
-    inv = _json(os.path.join(cont_dir, "ton_invatat.json"))
-    INVATAT = {t: [_norm(e.get("expresie", "") if isinstance(e, dict) else e) for e in (inv.get(t) or [])]
-               for t in ("neg", "neu", "poz")}
 
 
 def _invatate(t):
@@ -306,6 +307,8 @@ ul.tr-list{list-style:none;margin:0;padding:0}
 .tr-ant select{font:inherit;font-size:13px;border:1px solid #cbd5e1;border-radius:10px;padding:6px 8px;background:#fff}
 button.tr-save{font:700 13px var(--font,inherit);border:0;border-radius:10px;padding:7px 14px;color:#fff;cursor:pointer;background:linear-gradient(135deg,#6366f1,#8b5cf6)}
 .tr-bar2{position:sticky;bottom:10px;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:#0f172a;color:#fff;border-radius:14px;padding:10px 14px;margin:18px 0;box-shadow:0 12px 30px -12px rgba(15,23,42,.6)}
+.tr-bar2[hidden]{display:none}.tr-bar2.tr-bar-mic{position:static;background:#eef2ff;color:#1e3a8a;box-shadow:none;padding:8px 12px;font-size:13.5px}.tr-bar2.tr-bar-mic .ux{color:#1e3a8a;border-color:#c7d2fe}
+.tr-ndg summary{cursor:pointer;color:#64748b}.tr-ndg[open] summary{color:#b42324}
 .tr-bar2 .small{flex-basis:100%;color:#cbd5e1}.tr-bar2 .ux{background:none;border:1px solid #475569;color:#e2e8f0;border-radius:10px;padding:6px 12px;cursor:pointer;font:inherit;font-size:13px}
 @media (max-width:640px){.tr-it{flex-direction:column}.tr-ant th:nth-child(1),.tr-ant td:nth-child(1),.tr-ant th:nth-child(4),.tr-ant td:nth-child(4){display:none}}
 .tr-it{display:block}.tr-top{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}.tr-top>div:first-child{min-width:0;flex:1}
@@ -313,7 +316,7 @@ button.tr-save{font:700 13px var(--font,inherit);border:0;border-radius:10px;pad
 .tr-su,.tr-na{display:inline-block;white-space:normal;text-align:left;font:600 11.5px var(--font,inherit);border-radius:999px;padding:3px 9px;border:1.5px solid transparent}
 span.tr-su{background:#eef2ff;color:#3730a3}span.tr-na{background:#fff1f2;color:#9f1239}
 button.tr-su,button.tr-na{background:#fff;border-color:#cbd5e1;color:#334155;cursor:pointer;margin:0 4px 4px 0}
-button.tr-nd{display:inline-block;font:600 11.5px var(--font,inherit);border-radius:999px;padding:3px 9px;background:#fff;border:1.5px solid #cbd5e1;color:#334155;cursor:pointer;margin:0 4px 4px 0}button.tr-nd.on{background:#475569;border-color:#475569;color:#fff;text-decoration:line-through}
+button.tr-nd{display:inline-block;font:600 11.5px var(--font,inherit);border-radius:999px;padding:3px 9px;background:#fff;border:1.5px solid #cbd5e1;color:#334155;cursor:pointer;margin:0 4px 4px 0}button.tr-nd.on{background:#b42324;border-color:#b42324;color:#fff;text-decoration:line-through}
 button.tr-su.on{background:#6366f1;border-color:#6366f1;color:#fff}button.tr-na.on{background:#e11d48;border-color:#e11d48;color:#fff}
 button.tr-ed{font:600 12px var(--font,inherit);background:#fff;border:1.5px solid #c7d2fe;color:#4338ca;border-radius:999px;padding:3px 10px;cursor:pointer}
 .tr-edp{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:#f8fafc;border:1px solid var(--line2);border-radius:12px;padding:10px 12px;margin-top:8px}

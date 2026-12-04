@@ -1,24 +1,6 @@
 {
- "_cum": "Expresii învățate automat din corecturile tale (fișierul se rescrie la fiecare corectură). O expresie intră aici dacă apare în cel puțin 2 știri corectate de tine, aproape mereu cu același ton, și cuvintele-cheie le clasificaseră greșit. Se folosesc pentru știrile pe care Claude nu le-a citit.",
- "neg": [
-  {
-   "expresie": "sanctiunile",
-   "exemple": 3
-  }
- ],
+ "_cum": "Expresii învățate automat din corecturile tale (fișierul se rescrie la fiecare corectură). O expresie intră aici doar cu dovezi solide: cel puțin 3 știri corectate de tine (4 pentru un singur cuvânt), din cel puțin 3 zile, despre cel puțin 2 persoane diferite, aproape mereu cu același ton; cuvintele generice (sancțiuni, milioane, bunuri, licitație, dosar…) nu se învață. Se folosesc doar pentru știrile pe care unitatea de analiză nu le-a citit.",
+ "neg": [],
  "neu": [],
- "poz": [
-  {
-   "expresie": "scoase",
-   "exemple": 5
-  },
-  {
-   "expresie": "milioane",
-   "exemple": 3
-  },
-  {
-   "expresie": "bunuri imobile",
-   "exemple": 2
-  }
- ]
+ "poz": []
 }
