@@ -1,0 +1,38 @@
+{
+  "n": "O05",
+  "id": "O05-blocul-victorie",
+  "name": "Blocul Victorie",
+  "variants": [
+    "blocul Victorie",
+    "blocului Victorie",
+    "Blocul Victorie-Pobeda",
+    "blocul politic Victorie",
+    "blocului politic Victorie",
+    "Victorie-Pobeda",
+    "Victorie-Победа",
+    "Victoria-Pobeda",
+    "Victory/Pobeda",
+    "Pobeda bloc",
+    "Victory bloc",
+    "блок Победа",
+    "блока Победа",
+    "блоку Победа",
+    "блоком Победа",
+    "блоке Победа",
+    "Partidul Victorie",
+    "Partidului Victorie",
+    "Partidul Politic Victorie"
+  ],
+  "category": "Bloc politic (Republica Moldova)",
+  "summary": "Bloc politic lansat la Moscova la 21.04.2024 de Ilan Șor, din partidele „Renaștere”, „Șansă”, FASM și „Victorie”. CEC a refuzat înregistrarea lui la alegerile din 2024 și 2025. Sancționat de UE (15.07.2025) și Canada (26.08.2025). La 22.07.2026, Curtea de Apel Centru a constatat că partidele membre sunt succesoare ale Partidului „Șor” și a dispus dizolvarea lor.",
+  "organizatie": true,
+  "conex": true,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Victory_(political_bloc)",
+    "https://www.consilium.europa.eu/en/press/press-releases/2025/07/15/republic-of-moldova-council-lists-seven-individuals-and-three-entities-for-actions-destabilising-the-country/",
+    "https://www.moldpres.md/eng/politics/moldovan-central-electoral-commission-refuses-registration-of-victorie-pobeda-electoral-bloc",
+    "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html",
+    "https://www.justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni"
+  ],
+  "registry_edition": "04.12.2026"
+}

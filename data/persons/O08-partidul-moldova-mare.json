@@ -1,0 +1,24 @@
+{
+  "n": "O08",
+  "id": "O08-partidul-moldova-mare",
+  "name": "Partidul Moldova Mare",
+  "variants": [
+    "Partidul Moldova Mare",
+    "Partidului Moldova Mare",
+    "Partidul Politic Moldova Mare",
+    "партия Великая Молдова",
+    "партии Великая Молдова",
+    "партия Молдова Маре",
+    "партии Молдова Маре"
+  ],
+  "category": "Partid politic",
+  "summary": "Partid condus de fosta procuroare Victoria Furtună. Exclus de CEC din alegerile parlamentare din 28.09.2025 pentru suspiciuni de finanțare din Rusia și corupere a alegătorilor; activitatea i-a fost limitată de Curtea de Apel Centru, perioadă redusă de CSJ la patru luni. Și-a reluat activitatea la 22.11.2026.",
+  "organizatie": true,
+  "conex": true,
+  "sources": [
+    "https://moldova1.md/p/58211/electorala-2025--partidul-moldova-mare-a-fost-exclus-din-cursa-electorala-bani-din-strainatate-pentru-coruperea-alegatorilor",
+    "https://moldova1.md/p/89062/partidele-irinei-vlah-si-victoriei-furtuna-scapa-de-o-parte-din-restrictii-csj-le-reduce-perioada-de-limitare-a-activitati",
+    "https://telegraph.md/partidul-moldova-mare-condus-de-victoria-furtuna-isi-reia-activitatea-politica-dupa-expirarea-restrictiilor-stabilite-de-instanta/"
+  ],
+  "registry_edition": "04.12.2026"
+}

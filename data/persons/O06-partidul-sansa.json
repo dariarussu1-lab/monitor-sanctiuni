@@ -1,0 +1,25 @@
+{
+  "n": "O06",
+  "id": "O06-partidul-sansa",
+  "name": "Partidul Șansă",
+  "variants": [
+    "Partidul Șansă",
+    "Partidului Șansă",
+    "Partidul Șansa",
+    "Partidului Șansa",
+    "Partidul Politic Șansă",
+    "Партия Шанс",
+    "Партии Шанс",
+    "партией Шанс"
+  ],
+  "category": "Partid politic (dizolvat)",
+  "summary": "Partid politic condus de Alexei Lungu, fost „Ai Noștri”, membru al blocului „Victorie”. Exclus din alegerile locale din 2023 de Comisia pentru Situații Excepționale, decizie menținută de CSJ (28.06.2024). Consiliul UE îl consideră succesor al Partidului „Șor”. Dizolvat de Curtea de Apel Centru la 22.07.2026 (hotărâre atacabilă la CSJ).",
+  "organizatie": true,
+  "conex": true,
+  "sources": [
+    "https://newsmaker.md/ro/punct-final-pentru-sansa-lui-sor-decizia-curtii-supreme-de-justitie-privind-excluderea-din-alegerile-locale",
+    "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX%3A32025R1434",
+    "https://www.justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni"
+  ],
+  "registry_edition": "04.12.2026"
+}

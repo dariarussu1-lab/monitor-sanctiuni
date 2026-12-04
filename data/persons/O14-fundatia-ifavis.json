@@ -1,0 +1,24 @@
+{
+  "n": "O14",
+  "id": "O14-fundatia-ifavis",
+  "name": "Fundația IFAVIS",
+  "variants": [
+    "IFAVIS",
+    "ИФАВИС",
+    "Fondul IFAVIS",
+    "Fundația IFAVIS",
+    "Fundației IFAVIS",
+    "Фонд IFAVIS",
+    "фонда IFAVIS",
+    "фонд ИФАВИС"
+  ],
+  "category": "Fundație internațională",
+  "summary": "Fond internațional condus de omul de afaceri Grigore Caramalac, prezentat ca președinte al IFAVIS în actele UE din 2023. În februarie 2023, fundația a anunțat prezența lui Caramalac la Melitopol, oraș ucrainean ocupat, pentru o „acțiune sportiv-patriotică”.",
+  "organizatie": true,
+  "conex": true,
+  "sources": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32023R1046",
+    "https://unimedia.info/ro/news/23908fe246dada70/grigore-caramalac-alias-bulgaru-inconjurat-de-copiii-in-orasul-melitopol-din-ucraina-anuntul-facut-de-fundatia-pe-care-o-conduce.html"
+  ],
+  "registry_edition": "04.12.2026"
+}

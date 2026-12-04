@@ -1006,7 +1006,7 @@
    "Regatul Unit"
   ],
   "entitate": "evrazia",
-  "sigla": "simbol neutru (organizația nu are în registru o siglă dintr-o sursă oficială)",
+  "sigla": "sigla de pe site-ul oficial evrazia.su",
   "rezumat": "Organizație necomercială înregistrată la Moscova în aprilie 2024 (АНО «Евразия»), fondată și administrată de Nelli Parutenco, fostă contabilă a structurilor lui Ilan Șor. Sancționată de SUA (13.09.2024), UE (14.10.2024) și Regatul Unit (02.04.2025), inclusă în lista națională a Republicii Moldova (26.05.2025). Mai multe persoane din registru sunt legate de ea.",
   "motiv_monitorizare": "Organizație sancționată de SUA, UE și Regatul Unit, pe care Consiliul UE o descrie ca promovând interesele Rusiei în străinătate, inclusiv în Republica Moldova. Este legată de mai multe persoane din registru (fondatoare, membri ai conducerii, participanți la programele ei). Se urmăresc sancțiunile, procedurile oficiale și activitatea publică; afirmațiile autorităților sunt redate ca motivări.",
   "adaugat": "2026-12-04",
@@ -1225,6 +1225,1532 @@
       "url": "https://premiyaevrazia.su/%D0%9F%D0%9E%D0%9B%D0%9E%D0%96%D0%95%D0%9D%D0%98%D0%95_%D0%9F%D1%80%D0%B5%D0%BC%D0%B8%D1%8F_%D0%95%D0%B2%D1%80%D0%B0%D0%B7%D0%B8%D1%8F_2026.pdf#page=1"
      }
     ]
+   }
+  ]
+ },
+ {
+  "n": "O05",
+  "id": "O05-blocul-victorie",
+  "nume": "Blocul politic „Victorie/Pobeda”",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "UE",
+   "Canada"
+  ],
+  "sigla": "sigla transmisă de utilizatoare la 04.12.2026",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "portret": "O05-blocul-victorie.jpg",
+  "logo": true,
+  "categorie": "Bloc politic (Republica Moldova)",
+  "entitate": "victorie",
+  "statut": "Organizație sancționată (UE, Canada) · partidele membre dizolvate sau cu activitatea limitată",
+  "rezumat": "Bloc politic lansat la Moscova la 21.04.2024 de Ilan Șor, din partidele „Renaștere”, „Șansă”, FASM și „Victorie”. CEC a refuzat înregistrarea lui la alegerile din 2024 și 2025. Sancționat de UE (15.07.2025) și Canada (26.08.2025). La 22.07.2026, Curtea de Apel Centru a constatat că partidele membre sunt succesoare ale Partidului „Șor” și a dispus dizolvarea lor.",
+  "motiv_monitorizare": "Bloc sancționat de UE și Canada, creat de Ilan Șor, cu mai multe persoane din registru în conducere sau printre membri. Se urmăresc sancțiunile, deciziile instanțelor și ale CEC și activitatea publică; afirmațiile autorităților sunt redate ca motivări.",
+  "legat_de": [
+   "01-ilan-sor",
+   "05-evghenia-gutul",
+   "06-marina-tauber",
+   "23-vadim-grozavu",
+   "25-natalia-parasca",
+   "14-alexei-lungu",
+   "22-alexandru-beschieru"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Blocul politic „Victorie/Pobeda” (Победа; Victory)"
+   ],
+   [
+    "Lansare",
+    "21.04.2024, Moscova"
+   ],
+   [
+    "Fondator",
+    "Ilan Șor (fișa 01)"
+   ],
+   [
+    "Partide membre",
+    "„Renaștere”, „Șansă”, FASM, „Victorie”"
+   ],
+   [
+    "Sancțiuni",
+    "UE (15.07.2025); Canada (26.08.2025)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "21.04.2024",
+    "text": "Ilan Șor lansează la Moscova blocul politic „Victorie/Pobeda”, format din partidele „Renaștere”, „Șansă”, FASM și „Victorie”; Evghenia Guțul devine secretară executivă.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — Victory (political bloc)",
+      "url": "https://en.wikipedia.org/wiki/Victory_(political_bloc)"
+     }
+    ]
+   },
+   {
+    "data": "07.08.2024",
+    "text": "Comisia Electorală Centrală refuză înregistrarea blocului pentru alegerile prezidențiale și referendumul constituțional din 20.10.2024.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Reuters — CEC respinge înregistrarea blocului, 07.08.2024",
+      "url": "https://www.reuters.com/world/europe/moldova-authorities-throw-out-registration-pro-russian-election-bloc-2024-08-07/"
+     },
+     {
+      "titlu": "Wikipedia — Victory (political bloc)",
+      "url": "https://en.wikipedia.org/wiki/Victory_(political_bloc)"
+     }
+    ]
+   },
+   {
+    "data": "august 2024",
+    "text": "Curtea Supremă de Justiție declară inadmisibil recursul împotriva deciziei CEC; blocul rămâne în afara cursei electorale.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Moldpres — CSJ declară inadmisibil recursul blocului „Victorie”",
+      "url": "https://www.moldpres.md/eng/politics/victoriepobeda-bloc-stays-outside-electoral-race-supreme-court-of-justice-declares-inadmissible-appeal-submitted-against-central-electoral-body-"
+     }
+    ]
+   },
+   {
+    "data": "15.07.2025",
+    "text": "Consiliul UE listează blocul, „înființat de Ilan Șor și implicat în răspândirea de informații false și în scheme de cumpărare a voturilor”.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Consiliul UE — comunicat 15.07.2025",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2025/07/15/republic-of-moldova-council-lists-seven-individuals-and-three-entities-for-actions-destabilising-the-country/"
+     },
+     {
+      "titlu": "EUR-Lex — Regulamentul (UE) 2025/1434",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX%3A32025R1434"
+     }
+    ]
+   },
+   {
+    "data": "19.07.2025",
+    "text": "CEC refuză înregistrarea blocului „Victorie-Pobeda” pentru alegerile parlamentare din 28.09.2025 și sesizează Ministerul Justiției.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Moldpres — CEC refuză înregistrarea blocului „Victorie-Pobeda”, 19.07.2025",
+      "url": "https://www.moldpres.md/eng/politics/moldovan-central-electoral-commission-refuses-registration-of-victorie-pobeda-electoral-bloc"
+     }
+    ]
+   },
+   {
+    "data": "26.08.2025",
+    "text": "Canada include blocul „Victory/Pobeda” în lista sancțiunilor privind Moldova.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Canada Gazette — SOR/2025-163 (în vigoare la 26.08.2025)",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html"
+     }
+    ]
+   },
+   {
+    "data": "22.07.2026",
+    "text": "Curtea de Apel Centru, la cererea Ministerului Justiției, constată că partidele „Renaștere”, „Șansă”, FASM și „Victorie” sunt succesoare ale Partidului „Șor” și dispune dizolvarea lor; hotărârile pot fi atacate la CSJ.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ministerul Justiției — dizolvarea și limitarea activității, 22.07.2026",
+      "url": "https://www.justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "01-ilan-sor",
+    "r": "fondator (21.04.2024)",
+    "d": 1,
+    "ev": "Ilan Șor a lansat blocul la Moscova la 21.04.2024 (Wikipedia; Consiliul UE, 15.07.2025)."
+   },
+   {
+    "t": "05-evghenia-gutul",
+    "r": "secretară executivă",
+    "d": 1,
+    "ev": "Wikipedia o indică pe Evghenia Guțul drept secretară executivă a blocului."
+   },
+   {
+    "t": "06-marina-tauber",
+    "r": "secretară a comitetului executiv",
+    "d": 1,
+    "ev": "Wikipedia o indică pe Marina Tauber drept secretară a comitetului executiv al blocului."
+   },
+   {
+    "t": "23-vadim-grozavu",
+    "r": "partidul său, „Victorie”, membru al blocului",
+    "d": 1,
+    "ev": "Partidul „Victorie”, condus de Vadim Grozavu, este membru al blocului (actele UE; ASP)."
+   },
+   {
+    "t": "24-irina-lozovan",
+    "r": "participare la constituire, potrivit UE",
+    "d": 0,
+    "ev": "Consiliul UE menționează participarea Irinei Lozovan la constituirea blocului în aprilie 2024 (fișa 24)."
+   },
+   {
+    "t": "09-victoria-furtuna",
+    "r": "sprijin din partea blocului, potrivit UE",
+    "d": 0,
+    "ev": "Consiliul UE consemnează sprijinul primit de Victoria Furtună din partea lui Ilan Șor și a blocului (fișa 09)."
+   },
+   {
+    "t": "renastere",
+    "r": "partid membru",
+    "d": 1,
+    "ev": "„Renaștere” este membru al blocului (Wikipedia)."
+   },
+   {
+    "t": "sansa",
+    "r": "partid membru",
+    "d": 1,
+    "ev": "„Șansă” este membru al blocului (Wikipedia)."
+   },
+   {
+    "t": "fasm",
+    "r": "partid membru",
+    "d": 1,
+    "ev": "FASM este membru al blocului (Wikipedia)."
+   },
+   {
+    "t": "rusia",
+    "r": "lansat la Moscova",
+    "d": 1,
+    "ev": "Blocul a fost lansat la Moscova la 21.04.2024 (Wikipedia)."
+   },
+   {
+    "t": "ue",
+    "r": "sancționat (15.07.2025)",
+    "d": 1,
+    "ev": "Consiliul UE listează blocul la 15.07.2025."
+   },
+   {
+    "t": "canada",
+    "r": "sancționat (26.08.2025)",
+    "d": 1,
+    "ev": "Canada Gazette, SOR/2025-163."
+   }
+  ]
+ },
+ {
+  "n": "O06",
+  "id": "O06-partidul-sansa",
+  "nume": "Partidul Politic „Șansă”",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [],
+  "sigla": "sigla transmisă de utilizatoare la 04.12.2026",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "portret": "O06-partidul-sansa.jpg",
+  "logo": true,
+  "categorie": "Partid politic (dizolvat)",
+  "entitate": "sansa",
+  "statut": "Partid dizolvat de Curtea de Apel Centru (22.07.2026) · nesancționat ca organizație; liderul este sancționat",
+  "rezumat": "Partid politic condus de Alexei Lungu, fost „Ai Noștri”, membru al blocului „Victorie”. Exclus din alegerile locale din 2023 de Comisia pentru Situații Excepționale, decizie menținută de CSJ (28.06.2024). Consiliul UE îl consideră succesor al Partidului „Șor”. Dizolvat de Curtea de Apel Centru la 22.07.2026 (hotărâre atacabilă la CSJ).",
+  "motiv_monitorizare": "Partid condus de o persoană din registru (Alexei Lungu), considerat de Consiliul UE succesor al Partidului „Șor”. Se urmăresc deciziile instanțelor și ale autorităților electorale și activitatea publică.",
+  "legat_de": [
+   "14-alexei-lungu",
+   "01-ilan-sor"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Partidul Politic „Șansă” (anterior „Ai Noștri”)"
+   ],
+   [
+    "Președinte",
+    "Alexei Lungu (fișa 14)"
+   ],
+   [
+    "Statut",
+    "Dizolvat de Curtea de Apel Centru (22.07.2026)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "08.08.2023",
+    "text": "Europa Liberă descrie partidul „Șansă” (fost „Ai Noștri”) drept un nou vehicul politic aflat pe orbita lui Ilan Șor, după declararea Partidului „Șor” ca neconstituțional.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Europa Liberă — „Șansa” lui Șor, 08.08.2023",
+      "url": "https://moldova.europalibera.org/a/sansa-lui-sor-un-nou-vechi-partid-pe-orbita-oligarhului-/32539397.html"
+     }
+    ]
+   },
+   {
+    "data": "03.11.2023",
+    "text": "Comisia pentru Situații Excepționale exclude partidul din alegerile locale din 05.11.2023, invocând securitatea națională.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "NewsMaker — CSJ, excluderea „Șansă” din alegerile locale, 28.06.2024",
+      "url": "https://newsmaker.md/ro/punct-final-pentru-sansa-lui-sor-decizia-curtii-supreme-de-justitie-privind-excluderea-din-alegerile-locale"
+     }
+    ]
+   },
+   {
+    "data": "12.12.2023",
+    "text": "Curtea de Apel Chișinău anulează decizia CSE.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "TV8 — Curtea de Apel anulează decizia CSE, 12.12.2023",
+      "url": "https://tv8.md/2023/12/12/ultima-ora-decizia-cse-prin-care-partidul-sansa-a-fost-scos-din-alegeri-anulata-hotararea-curtii-de-apel-chisinau/246576"
+     }
+    ]
+   },
+   {
+    "data": "21.04.2024",
+    "text": "Partidul intră în blocul „Victorie/Pobeda”, lansat la Moscova de Ilan Șor.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — Victory (political bloc)",
+      "url": "https://en.wikipedia.org/wiki/Victory_(political_bloc)"
+     }
+    ]
+   },
+   {
+    "data": "28.06.2024",
+    "text": "Curtea Supremă de Justiție respinge recursul partidului; excluderea din alegerile locale din 2023 rămâne în vigoare.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "NewsMaker — CSJ, excluderea „Șansă” din alegerile locale, 28.06.2024",
+      "url": "https://newsmaker.md/ro/punct-final-pentru-sansa-lui-sor-decizia-curtii-supreme-de-justitie-privind-excluderea-din-alegerile-locale"
+     }
+    ]
+   },
+   {
+    "data": "15.07.2025",
+    "text": "Consiliul UE îl sancționează pe președintele partidului, Alexei Lungu, descriind „Șansă” drept succesor al Partidului „Șor”.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "EUR-Lex — Regulamentul (UE) 2025/1434",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX%3A32025R1434"
+     }
+    ]
+   },
+   {
+    "data": "22.07.2026",
+    "text": "Curtea de Apel Centru dispune dizolvarea partidului, ca succesor al Partidului „Șor” și pentru nedepunerea rapoartelor financiare; hotărârea poate fi atacată la CSJ.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ministerul Justiției — dizolvarea și limitarea activității, 22.07.2026",
+      "url": "https://www.justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni"
+     },
+     {
+      "titlu": "Moldpres — „Șansă” va fi dizolvat, 22.07.2026",
+      "url": "https://www.moldpres.md/rom/societate/partidul-sansa-va-fi-dizolvat-iar-activitatea-altor-trei-formatiuni-va-fi-limitata"
+     },
+     {
+      "titlu": "Moldova 1 — hotărârea din 22.07.2026",
+      "url": "https://moldova1.md/p/81340"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "14-alexei-lungu",
+    "r": "președinte",
+    "d": 1,
+    "ev": "Alexei Lungu conduce Partidul „Șansă”; Consiliul UE îl sancționează pentru acest rol (15.07.2025)."
+   },
+   {
+    "t": "01-ilan-sor",
+    "r": "succesor al Partidului „Șor”, potrivit UE",
+    "d": 0,
+    "ev": "Consiliul UE descrie „Șansă” drept succesor al Partidului „Șor”."
+   },
+   {
+    "t": "victorie",
+    "r": "membru al blocului",
+    "d": 1,
+    "ev": "„Șansă” este membru al blocului „Victorie/Pobeda” (Wikipedia)."
+   },
+   {
+    "t": "md-national",
+    "r": "dizolvat (22.07.2026)",
+    "d": 1,
+    "ev": "Curtea de Apel Centru dispune dizolvarea partidului (Ministerul Justiției)."
+   }
+  ]
+ },
+ {
+  "n": "O07",
+  "id": "O07-partidul-renastere",
+  "nume": "Partidul Politic „Renaștere”",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [],
+  "sigla": "sigla transmisă de utilizatoare la 04.12.2026",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "portret": "O07-partidul-renastere.jpg",
+  "logo": true,
+  "categorie": "Partid politic (dizolvat, hotărâre atacabilă)",
+  "entitate": "renastere",
+  "statut": "Partid dizolvat de Curtea de Apel Centru (22.07.2026, atacabil la CSJ) · nesancționat ca organizație; lidera este sancționată",
+  "rezumat": "Partid înființat la 29.10.2011 ca desprindere din PCRM, condus din 2023 de Natalia Parasca; membru al blocului „Victorie”, cu care a fuzionat mișcarea „Uniunea Populară a Găgăuziei”. Curtea de Apel Centru i-a limitat activitatea și a dispus dizolvarea (22.07.2026).",
+  "motiv_monitorizare": "Partid condus de o persoană din registru (Natalia Parasca), cu mai mulți membri sancționați, considerat de autorități succesor al Partidului „Șor”. Se urmăresc deciziile instanțelor și activitatea publică.",
+  "legat_de": [
+   "25-natalia-parasca",
+   "24-irina-lozovan",
+   "16-alexandr-nesterovschi",
+   "30-iuri-vitneanski",
+   "31-ruslan-garbali",
+   "19-victor-petrov"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Partidul Politic „Renaștere” (Партия «Возрождение»)"
+   ],
+   [
+    "Înființare",
+    "29.10.2011"
+   ],
+   [
+    "Președintă",
+    "Natalia Parasca (fișa 25)"
+   ],
+   [
+    "Statut",
+    "Dizolvat de Curtea de Apel Centru (22.07.2026; atacabil la CSJ)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "29.10.2011",
+    "text": "Este înființat Partidul „Renaștere”, ca desprindere din Partidul Comuniștilor; fondatori: Vadim Mișin, Vasile Tarlev, Oleg Babenco.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — Revival Party (Moldova)",
+      "url": "https://en.wikipedia.org/wiki/Revival_Party_(Moldova)"
+     }
+    ]
+   },
+   {
+    "data": "iulie 2023",
+    "text": "Natalia Parasca conduce partidul ca președinte interimar și anunță pregătirea unui congres.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Tribuna — Natalia Parasca conduce Partidul „Renaștere”, 16.07.2023",
+      "url": "https://tribuna.md/2023/07/16/partidul-renastere-are-un-nou-conducator-si-se-pregateste-de-congres-inca-veti-auzi-multe-despre-noi/"
+     }
+    ]
+   },
+   {
+    "data": "21.04.2024",
+    "text": "Partidul intră în blocul „Victorie/Pobeda”, lansat la Moscova de Ilan Șor.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — Victory (political bloc)",
+      "url": "https://en.wikipedia.org/wiki/Victory_(political_bloc)"
+     }
+    ]
+   },
+   {
+    "data": "02.04.2025",
+    "text": "Regatul Unit o sancționează pe Natalia Parasca; ulterior o sancționează UE (15.07.2025), Elveția și Canada, invocând rolul ei în „Renaștere” și în Evrazia.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "GOV.UK — sancțiuni noi, 02.04.2025",
+      "url": "https://www.gov.uk/government/news/campaign-to-tackle-dirty-money-steps-up-with-new-sanctions"
+     },
+     {
+      "titlu": "EUR-Lex — Regulamentul (UE) 2025/1434",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX%3A32025R1434"
+     }
+    ]
+   },
+   {
+    "data": "22.07.2026",
+    "text": "Curtea de Apel Centru limitează activitatea partidului pentru 6 luni și, într-o procedură distinctă, constată că este succesor al Partidului „Șor” și dispune dizolvarea; hotărârile pot fi atacate la CSJ.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ministerul Justiției — dizolvarea și limitarea activității, 22.07.2026",
+      "url": "https://www.justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "25-natalia-parasca",
+    "r": "președintă",
+    "d": 1,
+    "ev": "Natalia Parasca conduce partidul (Tribuna, 16.07.2023; actele de desemnare)."
+   },
+   {
+    "t": "24-irina-lozovan",
+    "r": "membră a Biroului Politic",
+    "d": 1,
+    "ev": "Fosta deputată Irina Lozovan a aderat la partid (BreakingNews); Consiliul UE o indică membră a Biroului Politic (fișa 24)."
+   },
+   {
+    "t": "16-alexandr-nesterovschi",
+    "r": "membru (fost deputat)",
+    "d": 1,
+    "ev": "Alexandr Nesterovschi a aderat la partid (BreakingNews)."
+   },
+   {
+    "t": "30-iuri-vitneanski",
+    "r": "membru",
+    "d": 0,
+    "ev": "Iuri Vitneanski este membru al partidului, potrivit actului european (fișa 30)."
+   },
+   {
+    "t": "31-ruslan-garbali",
+    "r": "șef al organizației teritoriale Vulcănești",
+    "d": 0,
+    "ev": "Potrivit actelor citate în fișa 31."
+   },
+   {
+    "t": "upg",
+    "r": "a fuzionat cu partidul, potrivit UE",
+    "d": 0,
+    "ev": "Consiliul UE: mișcarea „Uniunea Populară a Găgăuziei” a fuzionat cu Partidul „Renaștere”."
+   },
+   {
+    "t": "victorie",
+    "r": "membru al blocului",
+    "d": 1,
+    "ev": "„Renaștere” este membru al blocului „Victorie/Pobeda” (Wikipedia)."
+   }
+  ]
+ },
+ {
+  "n": "O08",
+  "id": "O08-partidul-moldova-mare",
+  "nume": "Partidul Politic „Moldova Mare”",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [],
+  "sigla": "sigla transmisă de utilizatoare la 04.12.2026",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "portret": "O08-partidul-moldova-mare.jpg",
+  "logo": true,
+  "categorie": "Partid politic",
+  "entitate": "moldova-mare",
+  "statut": "Partid activ (restricțiile au expirat la 22.11.2026) · nesancționat ca organizație; lidera este sancționată",
+  "rezumat": "Partid condus de fosta procuroare Victoria Furtună. Exclus de CEC din alegerile parlamentare din 28.09.2025 pentru suspiciuni de finanțare din Rusia și corupere a alegătorilor; activitatea i-a fost limitată de Curtea de Apel Centru, perioadă redusă de CSJ la patru luni. Și-a reluat activitatea la 22.11.2026.",
+  "motiv_monitorizare": "Partid condus de o persoană din registru (Victoria Furtună). Se urmăresc deciziile instanțelor și ale CEC și activitatea publică; acuzațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [
+   "09-victoria-furtuna"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Partidul Politic „Moldova Mare”"
+   ],
+   [
+    "Președintă",
+    "Victoria Furtună (fișa 09)"
+   ],
+   [
+    "Statut",
+    "Activ din 22.11.2026, după expirarea limitării"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "26.09.2025",
+    "text": "CEC anulează înregistrarea partidului la alegerile parlamentare din 28.09.2025, invocând bani din Federația Rusă pentru coruperea alegătorilor, pe baza sesizărilor SIS, CNA și Poliției; Victoria Furtună contestă decizia.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Moldova 1 — „Moldova Mare” exclus din cursa electorală, 26.09.2025",
+      "url": "https://moldova1.md/p/58211/electorala-2025--partidul-moldova-mare-a-fost-exclus-din-cursa-electorala-bani-din-strainatate-pentru-coruperea-alegatorilor"
+     },
+     {
+      "titlu": "NewsMaker — partidul Victoriei Furtună exclus din alegerile parlamentare",
+      "url": "https://newsmaker.md/ro/partidul-victoriei-furtuna-a-fost-exclus-din-alegerile-parlamentare-decizia-cec"
+     }
+    ]
+   },
+   {
+    "data": "01.10.2025",
+    "text": "Ministerul Justiției cere instanței limitarea activității partidului pentru 12 luni.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Europa Liberă — Ministerul Justiției cere limitarea activității pentru un an",
+      "url": "https://www.europalibera.md/a/ministerul-justitiei-cere-instantei-sa-limiteze-pentru-un-an-activitatea-partidului-victoriei-furtuna/33546143.html"
+     }
+    ]
+   },
+   {
+    "data": "22.07.2026",
+    "text": "Curtea de Apel Centru limitează activitatea partidului pentru 12 luni.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ministerul Justiției — dizolvarea și limitarea activității, 22.07.2026",
+      "url": "https://www.justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni"
+     }
+    ]
+   },
+   {
+    "data": "noiembrie 2026",
+    "text": "Curtea Supremă de Justiție reduce perioada de limitare la patru luni; decizia este irevocabilă.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Moldova 1 — CSJ reduce perioada de limitare a activității",
+      "url": "https://moldova1.md/p/89062/partidele-irinei-vlah-si-victoriei-furtuna-scapa-de-o-parte-din-restrictii-csj-le-reduce-perioada-de-limitare-a-activitati"
+     },
+     {
+      "titlu": "Radio Moldova — decizia CSJ privind „Inima Moldovei” și „Moldova Mare”",
+      "url": "https://radiomoldova.md/p/88616/partidele-irinei-vlah-si-victoriei-furtuna-nu-vor-mai-avea-activitatea-limitata-timp-de-un-an-decizia-csj"
+     }
+    ]
+   },
+   {
+    "data": "22.11.2026",
+    "text": "Partidul își reia activitatea, după expirarea restricțiilor, anunță Victoria Furtună.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Telegraph — „Moldova Mare” își reia activitatea, 24.11.2026",
+      "url": "https://telegraph.md/partidul-moldova-mare-condus-de-victoria-furtuna-isi-reia-activitatea-politica-dupa-expirarea-restrictiilor-stabilite-de-instanta/"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "09-victoria-furtuna",
+    "r": "președintă",
+    "d": 1,
+    "ev": "Victoria Furtună conduce partidul (Moldova 1, Telegraph)."
+   },
+   {
+    "t": "md-national",
+    "r": "activitate limitată (2026)",
+    "d": 1,
+    "ev": "Curtea de Apel Centru și CSJ au limitat activitatea partidului (Ministerul Justiției; Moldova 1)."
+   }
+  ]
+ },
+ {
+  "n": "O09",
+  "id": "O09-partidul-inima-moldovei",
+  "nume": "Partidul Republican „Inima Moldovei”",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [],
+  "sigla": "sigla transmisă de utilizatoare la 04.12.2026",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "portret": "O09-partidul-inima-moldovei.jpg",
+  "logo": true,
+  "categorie": "Partid politic",
+  "entitate": "inima",
+  "statut": "Partid activ (după limitarea activității în 2025–2026) · nesancționat ca organizație; lidera este sancționată",
+  "rezumat": "Partid condus de fosta bașcană a Găgăuziei Irina Vlah. În septembrie 2025, la sesizarea CEC privind finanțarea ilegală, Ministerul Justiției a cerut limitarea activității; Curtea de Apel Centru a limitat-o pentru 12 luni, iar CSJ a redus perioada la trei luni și 20 de zile. Și-a reluat activitatea.",
+  "motiv_monitorizare": "Partid condus de o persoană din registru (Irina Vlah). Se urmăresc deciziile instanțelor și activitatea publică; acuzațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [
+   "07-irina-vlah"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Partidul Republican „Inima Moldovei” (PRIM)"
+   ],
+   [
+    "Președintă",
+    "Irina Vlah (fișa 07)"
+   ],
+   [
+    "Site oficial",
+    "inimamoldovei.md"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "19.09.2025",
+    "text": "Ministerul Justiției cere limitarea activității partidului pentru 12 luni, după o sesizare a CEC privind finanțarea ilegală; partidul califică cererea drept un atac politic.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Radio Moldova — „Inima Moldovei” riscă limitarea activității pentru 12 luni",
+      "url": "https://radiomoldova.md/p/59474/electorala-2025---inima-moldovei-risca-limitarea-activitatii-pentru-12-luni-cererea-a-fost-depusa-la-curtea-de-apel-centru"
+     },
+     {
+      "titlu": "Radio Moldova — decizia CSJ privind „Inima Moldovei” și „Moldova Mare”",
+      "url": "https://radiomoldova.md/p/88616/partidele-irinei-vlah-si-victoriei-furtuna-nu-vor-mai-avea-activitatea-limitata-timp-de-un-an-decizia-csj"
+     }
+    ]
+   },
+   {
+    "data": "25.09.2025",
+    "text": "Curtea de Apel Centru dispune provizoriu limitarea activității partidului.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "NewsMaker — Curtea de Apel: activitatea „Inima Moldovei” limitată pentru 12 luni",
+      "url": "https://newsmaker.md/ro/curtea-de-apel-a-decis-activitatea-inima-moldovei-limitata-pentru-12-luni-cand-expira-interdictia"
+     }
+    ]
+   },
+   {
+    "data": "octombrie 2025",
+    "text": "Curtea de Apel Centru limitează activitatea pentru 12 luni, calculate de la 25.09.2025.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "NewsMaker — Curtea de Apel: activitatea „Inima Moldovei” limitată pentru 12 luni",
+      "url": "https://newsmaker.md/ro/curtea-de-apel-a-decis-activitatea-inima-moldovei-limitata-pentru-12-luni-cand-expira-interdictia"
+     },
+     {
+      "titlu": "TVR Moldova — „Inima Moldovei” rămâne cu activitatea limitată",
+      "url": "https://tvrmoldova.md/article/a2ba4a28a68aba8c/veste-proasta-pentru-irina-vlah-partidul-inima-moldovei-ramane-cu-activitatea-limitata.html"
+     }
+    ]
+   },
+   {
+    "data": "30.06.2026",
+    "text": "Curtea Constituțională adoptă Hotărârea nr. 7 pe excepția de neconstituționalitate ridicată de Irina Vlah în dosarul partidului.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Curtea Constituțională — Hotărârea nr. 7/2026",
+      "url": "https://constcourt.md/ccdocview.php?docid=894&l=ro&tip=hotariri"
+     }
+    ]
+   },
+   {
+    "data": "2026",
+    "text": "Curtea Supremă de Justiție reduce perioada de limitare la trei luni și 20 de zile; partidul își reia activitatea, iar Lilia Cazac devine secretară generală.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Moldova 1 — CSJ reduce perioada de limitare a activității",
+      "url": "https://moldova1.md/p/89062/partidele-irinei-vlah-si-victoriei-furtuna-scapa-de-o-parte-din-restrictii-csj-le-reduce-perioada-de-limitare-a-activitati"
+     },
+     {
+      "titlu": "Știri.md — „Inima Moldovei” își reia activitatea",
+      "url": "https://stiri.md/article/politica/partidul-inima-moldovei-isi-reia-activitatea-dupa-ridicarea-restrictiilor"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "07-irina-vlah",
+    "r": "președintă",
+    "d": 1,
+    "ev": "Irina Vlah conduce partidul (Știri.md; site-ul oficial)."
+   },
+   {
+    "t": "md-national",
+    "r": "activitate limitată (2025–2026)",
+    "d": 1,
+    "ev": "Curtea de Apel Centru și CSJ au limitat activitatea partidului (NewsMaker; Moldova 1)."
+   }
+  ]
+ },
+ {
+  "n": "O10",
+  "id": "O10-partidul-fasm",
+  "nume": "Partidul „Forța de Alternativă și de Salvare a Moldovei” (FASM)",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [],
+  "sigla": "sigla „Alternativa” (FASM), transmisă de utilizatoare la 04.12.2026",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "portret": "O10-partidul-fasm.jpg",
+  "logo": true,
+  "categorie": "Partid politic (dizolvat, hotărâre atacabilă)",
+  "entitate": "fasm",
+  "statut": "Partid dizolvat de Curtea de Apel Centru (22.07.2026, atacabil la CSJ) · nesancționat ca organizație; liderul este sancționat",
+  "rezumat": "Partid condus de Alexandru Beșchieru, membru al blocului „Victorie”. Consiliul UE îl consideră succesor al Partidului „Șor”. La 22.07.2026, Curtea de Apel Centru i-a limitat activitatea pentru 6 luni și, separat, a dispus dizolvarea.",
+  "motiv_monitorizare": "Partid condus de o persoană din registru (Alexandru Beșchieru), considerat de autorități succesor al Partidului „Șor”. Se urmăresc deciziile instanțelor și activitatea publică.",
+  "legat_de": [
+   "22-alexandru-beschieru",
+   "01-ilan-sor"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Partidul „Forța de Alternativă și de Salvare a Moldovei” (FASM)"
+   ],
+   [
+    "Președinte",
+    "Alexandru Beșchieru (fișa 22)"
+   ],
+   [
+    "Statut",
+    "Dizolvat de Curtea de Apel Centru (22.07.2026; atacabil la CSJ)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "21.04.2024",
+    "text": "FASM intră în blocul „Victorie/Pobeda”, lansat la Moscova de Ilan Șor.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — Victory (political bloc)",
+      "url": "https://en.wikipedia.org/wiki/Victory_(political_bloc)"
+     }
+    ]
+   },
+   {
+    "data": "15.07.2025",
+    "text": "Consiliul UE îl sancționează pe Alexandru Beșchieru pentru conducerea FASM, partid considerat succesor al Partidului „Șor”, și pentru rolul în blocul „Victorie/Pobeda”.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "EUR-Lex — Regulamentul (UE) 2025/1434",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX%3A32025R1434"
+     }
+    ]
+   },
+   {
+    "data": "22.07.2026",
+    "text": "Curtea de Apel Centru constată că FASM este succesor al Partidului „Șor” și dispune dizolvarea; în dosarul distinct 2-11/2025 limitează activitatea pentru 6 luni. Hotărârile pot fi atacate la CSJ.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ministerul Justiției — dizolvarea și limitarea activității, 22.07.2026",
+      "url": "https://www.justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "22-alexandru-beschieru",
+    "r": "președinte",
+    "d": 1,
+    "ev": "Alexandru Beșchieru conduce FASM; Consiliul UE îl sancționează pentru acest rol (15.07.2025)."
+   },
+   {
+    "t": "victorie",
+    "r": "membru al blocului",
+    "d": 1,
+    "ev": "FASM este membru al blocului „Victorie/Pobeda” (Wikipedia)."
+   },
+   {
+    "t": "md-national",
+    "r": "dizolvat (22.07.2026)",
+    "d": 1,
+    "ev": "Curtea de Apel Centru dispune dizolvarea partidului (Ministerul Justiției)."
+   }
+  ]
+ },
+ {
+  "n": "O11",
+  "id": "O11-partidul-pace",
+  "nume": "Partidul „Acasă Construim Europa” (PACE)",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [],
+  "sigla": "sigla transmisă de utilizatoare la 04.12.2026",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "portret": "O11-partidul-pace.jpg",
+  "logo": true,
+  "categorie": "Partid politic",
+  "entitate": "pace",
+  "statut": "Partid înregistrat · nesancționat ca organizație; liderul este sancționat",
+  "rezumat": "Partid înregistrat la 25.08.2020, condus de fostul șef adjunct al Poliției Gheorghe Cavcaliuc. A participat la alegerile parlamentare anticipate din 11.07.2021. În 2026 a fost exclus de pe lista formațiunilor admise la alegerile pentru Adunarea Populară a Găgăuziei.",
+  "motiv_monitorizare": "Partid condus de o persoană din registru (Gheorghe Cavcaliuc); Consiliul UE îl menționează și în motivarea sancțiunii lui Chiril Guzun. Se urmăresc deciziile oficiale și activitatea publică.",
+  "legat_de": [
+   "15-gheorghe-cavcaliuc",
+   "18-chiril-guzun"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Partidul Politic Partidul Acasă Construim Europa „PACE”"
+   ],
+   [
+    "Înregistrare",
+    "25.08.2020 (IDNO 1020620006311)"
+   ],
+   [
+    "Președinte",
+    "Gheorghe Cavcaliuc (fișa 15)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "25.08.2020",
+    "text": "Este înregistrat Partidul Politic Partidul Acasă Construim Europa „PACE”, condus de Gheorghe Cavcaliuc.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "ASP — Partidul Politic Partidul Acasă Construim Europa „PACE”",
+      "url": "https://www.asp.gov.md/ro/date-deschise/lista-partidelor-politice-din-republica-moldova/64"
+     }
+    ]
+   },
+   {
+    "data": "28.05.2021",
+    "text": "PACE se lansează în campania pentru alegerile parlamentare anticipate din 11.07.2021.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Alegeri.md — declarațiile PACE la alegerile parlamentare din 2021",
+      "url": "https://alegeri.md/w/Declara%C8%9Biile_PACE_%C3%AEn_perioada_alegerilor_parlamentare_din_2021"
+     }
+    ]
+   },
+   {
+    "data": "30.05.2023",
+    "text": "UE și Canada îl sancționează pe Gheorghe Cavcaliuc, președintele partidului.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "EUR-Lex — Regulamentul de punere în aplicare (UE) 2023/1045",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2023/1045/oj/ron"
+     },
+     {
+      "titlu": "Canada — lista din 30.05.2023 (SOR/2023-109)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-109/section-sched1401601-20230530.html?wbdisable=true"
+     }
+    ]
+   },
+   {
+    "data": "01.09.2026",
+    "text": "PACE rămâne în afara alegerilor pentru Adunarea Populară a Găgăuziei; partidul anunță că va ataca decizia CEC în instanță.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "NewsMaker — PACE rămâne în afara cursei pentru Adunarea Populară, 01.09.2026",
+      "url": "https://newsmaker.md/ro/gaidarji-r%C4%83m%C3%A2ne-%C3%AEn-afara-cursei-pentru-adunarea-popular%C4%83-partidul-lui-cavcaliuc-va-ataca-decizia-cec-%C3%AEn-instan%C8%9B%C4%83"
+     }
+    ]
+   },
+   {
+    "data": "04.09.2026",
+    "text": "Președintele Adunării Populare, Valentin Gaidarji, anunță că părăsește PACE.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ziarul de Gardă — Gaidarji pleacă din partidul lui Cavcaliuc, 04.09.2026",
+      "url": "https://www.zdg.md/stiri/presedintele-adunarii-populare-a-gagauziei-pleaca-din-partidul-lui-cavcaliuc-dupa-ce-acesta-a-fost-exclus-de-pe-lista-formatiunilor-care-pot-participa-la-alegerile-din-gagauzia-si-vine-cu-acuzatii/"
+     },
+     {
+      "titlu": "NewsMaker — Gaidarji părăsește PACE, 04.09.2026",
+      "url": "https://newsmaker.md/ro/gaidarji-p%C4%83r%C4%83se%C8%99te-pace-partidul-lui-cavcaliuc-nu-poate-participa-nici-la-alegerile-pentru-ba%C8%99canul-g%C4%83g%C4%83uziei"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "15-gheorghe-cavcaliuc",
+    "r": "fondator și președinte",
+    "d": 1,
+    "ev": "Gheorghe Cavcaliuc este președintele partidului (registrul ASP)."
+   },
+   {
+    "t": "18-chiril-guzun",
+    "r": "sprijin, potrivit UE",
+    "d": 0,
+    "ev": "Consiliul UE menționează sprijinul acordat de Chiril Guzun PACE (fișa 18)."
+   },
+   {
+    "t": "O02-adunarea-populara-gagauzia",
+    "r": "excluderea din alegerile din 2026",
+    "d": 0,
+    "ev": "PACE nu a fost admis la alegerile pentru Adunarea Populară; președintele Adunării a părăsit partidul (NewsMaker, ZdG)."
+   }
+  ]
+ },
+ {
+  "n": "O12",
+  "id": "O12-uniunea-populara-gagauziei",
+  "nume": "Mișcarea „Uniunea Populară a Găgăuziei”",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [],
+  "sigla": "simbol neutru (registrul nu are o siglă dintr-o sursă oficială)",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "portret": "O12-uniunea-populara-gagauziei.jpg",
+  "logo": true,
+  "categorie": "Mișcare politică (UTA Găgăuzia)",
+  "entitate": "upg",
+  "statut": "Mișcare politică · nesancționată ca organizație; liderul este sancționat",
+  "rezumat": "Mișcare politică din Găgăuzia condusă de Victor Petrov, care, potrivit Consiliului UE, a fuzionat cu Partidul „Renaștere”. Victor Petrov este sancționat de UE din 22.02.2024 și a fost suspendat din funcția de vicebașcan la 17.03.2026.",
+  "motiv_monitorizare": "Mișcare condusă de o persoană din registru (Victor Petrov), legată de Partidul „Renaștere”. Se urmăresc deciziile oficiale și activitatea publică.",
+  "legat_de": [
+   "19-victor-petrov"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Mișcarea „Uniunea Populară a Găgăuziei”"
+   ],
+   [
+    "Lider",
+    "Victor Petrov (fișa 19)"
+   ],
+   [
+    "Legătură",
+    "A fuzionat cu Partidul „Renaștere”, potrivit Consiliului UE"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "22.02.2024",
+    "text": "Consiliul UE îl sancționează pe Victor Petrov, prezentat drept conducător al mișcării „Uniunea Populară a Găgăuziei”, care a fuzionat cu Partidul „Renaștere”.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "EUR-Lex — Regulamentul de punere în aplicare (UE) 2024/739",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/739/oj"
+     },
+     {
+      "titlu": "EUR-Lex — Decizia (PESC) 2023/891, text consolidat 15.06.2026",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023D0891-20260615"
+     }
+    ]
+   },
+   {
+    "data": "26.08.2025",
+    "text": "Canada îl include pe Victor Petrov în lista sancțiunilor privind Moldova.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Canada Gazette — SOR/2025-163 (în vigoare la 26.08.2025)",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html"
+     }
+    ]
+   },
+   {
+    "data": "17.03.2026",
+    "text": "Victor Petrov este suspendat din funcția de vicebașcan al Găgăuziei.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "IPN — Victor Petrov suspendat din funcție, 17.03.2026",
+      "url": "https://ipn.md/adjunctul-bascanei-gagauziei-victor-petrov-suspendat-din-functie/"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "19-victor-petrov",
+    "r": "lider",
+    "d": 1,
+    "ev": "Consiliul UE îl prezintă pe Victor Petrov drept conducător al mișcării."
+   },
+   {
+    "t": "renastere",
+    "r": "fuziune, potrivit UE",
+    "d": 0,
+    "ev": "Consiliul UE: mișcarea a fuzionat cu Partidul „Renaștere”."
+   }
+  ]
+ },
+ {
+  "n": "O13",
+  "id": "O13-fundatia-miron-sor",
+  "nume": "Fundația „Miron Șor”",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [],
+  "sigla": "sigla transmisă de utilizatoare la 04.12.2026",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "portret": "O13-fundatia-miron-sor.jpg",
+  "logo": true,
+  "categorie": "Fundație (Republica Moldova)",
+  "entitate": "fundatia-miron-sor",
+  "statut": "Fundație · nesancționată ca organizație; administratoarea este sancționată",
+  "rezumat": "Fundație asociată familiei lui Ilan Șor. Consiliul UE o indică pe Maria Albot drept administratoare a fundației în motivarea sancțiunii (22.02.2024), menținută în 2026; Tribunalul UE a respins contestația ei (cauza T-343/24).",
+  "motiv_monitorizare": "Fundație menționată în motivarea sancțiunii unei persoane din registru (Maria Albot) și asociată lui Ilan Șor. Se urmăresc sancțiunile și activitatea publică.",
+  "legat_de": [
+   "03-maria-albot",
+   "01-ilan-sor"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Fundația „Miron Șor” (Фонд Мирона Шора)"
+   ],
+   [
+    "Administratoare",
+    "Maria Albot (fișa 03), potrivit UE"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "31.07.2019",
+    "text": "Maria Albot renunță la mandatul de deputat și anunță că își continuă activitatea în cadrul Fundației „Miron Șor”.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Oficial.md — Maria Albot despre renunțarea la mandat, 31.07.2019",
+      "url": "https://oficial.md/politica/maria-albot-despre-renuntarea-la-mandatul-de-deputat-si-legatura-cu-liderul-formatiunii-sor"
+     },
+     {
+      "titlu": "Ziarul de Gardă — o deputată a fracțiunii Șor renunță la mandat",
+      "url": "https://www.zdg.md/stiri/politic/o-deputata-din-cadrul-fractiunii-partidului-sor-renunta-la-fotoliul-din-parlament/"
+     }
+    ]
+   },
+   {
+    "data": "22.02.2024",
+    "text": "Consiliul UE o sancționează pe Maria Albot, indicată drept administratoare a Fundației „Miron Șor” și asociată cu Ilan Șor.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "EUR-Lex — Regulamentul de punere în aplicare (UE) 2024/739",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/739/oj"
+     },
+     {
+      "titlu": "TV8 — UE sancționează șase persoane din anturajul lui Ilan Șor, 22.02.2024",
+      "url": "https://tv8.md/2024/02/22/ultima-ora-ue-impune-sanctiuni-impotriva-a-sase-persoane-din-anturajul-lui-ilan-sor-printre-acestea-se-numara-si-proprietari-de-canale-tv/252025"
+     }
+    ]
+   },
+   {
+    "data": "17.11.2025",
+    "text": "Tribunalul UE respinge acțiunea Mariei Albot împotriva sancțiunilor (cauza T-343/24).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "EUR-Lex — hotărârea Tribunalului UE în cauza T-343/24",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/CASE/?uri=CELEX%3A62024TJ0343"
+     },
+     {
+      "titlu": "TV8 — Tribunalul UE respinge contestația Mariei Albot, 17.11.2025",
+      "url": "https://tv8.md/2025/11/17/maria-albot-nu-scapa-de-sanctiunile-europene-curtea-ue-respinge-contestatia-fostei-deputate-sor/292477"
+     }
+    ]
+   },
+   {
+    "data": "21.04.2026",
+    "text": "Regulamentul (UE) 2026/898 menține motivarea privind rolul în fundație.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "EUR-Lex — Regulamentul de punere în aplicare (UE) 2026/898",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/898/oj/ron"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "03-maria-albot",
+    "r": "administratoare, potrivit UE",
+    "d": 1,
+    "ev": "Anexa UE o indică pe Maria Albot drept administratoare a fundației (Reg. 2024/739; Reg. 2026/898)."
+   },
+   {
+    "t": "01-ilan-sor",
+    "r": "asociere, potrivit UE",
+    "d": 0,
+    "ev": "Consiliul UE leagă fundația de Ilan Șor în motivarea sancțiunii Mariei Albot."
+   }
+  ]
+ },
+ {
+  "n": "O14",
+  "id": "O14-fundatia-ifavis",
+  "nume": "Fondul internațional IFAVIS",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [],
+  "sigla": "sigla transmisă de utilizatoare la 04.12.2026",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "portret": "O14-fundatia-ifavis.jpg",
+  "logo": true,
+  "categorie": "Fundație internațională",
+  "entitate": "ifavis",
+  "statut": "Fundație · nesancționată ca organizație; președintele este sancționat",
+  "rezumat": "Fond internațional condus de omul de afaceri Grigore Caramalac, prezentat ca președinte al IFAVIS în actele UE din 2023. În februarie 2023, fundația a anunțat prezența lui Caramalac la Melitopol, oraș ucrainean ocupat, pentru o „acțiune sportiv-patriotică”.",
+  "motiv_monitorizare": "Fundație condusă de o persoană din registru (Grigore Caramalac). Se urmăresc sancțiunile și activitatea publică.",
+  "legat_de": [
+   "20-grigore-caramalac"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Fondul internațional IFAVIS"
+   ],
+   [
+    "Președinte",
+    "Grigore Caramalac (fișa 20)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "20.02.2023",
+    "text": "Fundația IFAVIS anunță că Grigore Caramalac se află la Melitopol (Ucraina, oraș ocupat), unde va organiza o „acțiune sportiv-patriotică”.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Unimedia — anunțul fundației IFAVIS despre Melitopol, 20.02.2023",
+      "url": "https://unimedia.info/ro/news/23908fe246dada70/grigore-caramalac-alias-bulgaru-inconjurat-de-copiii-in-orasul-melitopol-din-ucraina-anuntul-facut-de-fundatia-pe-care-o-conduce.html"
+     }
+    ]
+   },
+   {
+    "data": "2023",
+    "text": "Consiliul UE îl sancționează pe Grigore Caramalac, prezentat drept președinte al Fundației IFAVIS; Canada îl sancționează în octombrie 2023.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "EUR-Lex — Regulamentul (UE) 2023/1046",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32023R1046"
+     },
+     {
+      "titlu": "EUR-Lex — Decizia (PESC) 2023/1048",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32023D1048"
+     },
+     {
+      "titlu": "Canada Gazette — SOR/2023-218",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2023/2023-10-25/html/sor-dors218-eng.html"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "20-grigore-caramalac",
+    "r": "președinte",
+    "d": 1,
+    "ev": "Actul UE din 2023 îl prezintă pe Grigore Caramalac drept președinte al Fundației IFAVIS (fișa 20)."
+   }
+  ]
+ },
+ {
+  "n": "O15",
+  "id": "O15-miscarea-uniunea-vamala",
+  "nume": "Mișcarea Populară pentru Uniunea Vamală",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [],
+  "sigla": "fotografie cu inscripția mișcării, transmisă de utilizatoare la 04.12.2026",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "portret": "O15-miscarea-uniunea-vamala.jpg",
+  "logo": true,
+  "categorie": "Mișcare sociopolitică (istorică)",
+  "entitate": "uniunea-vamala",
+  "statut": "Mișcare sociopolitică (activitate relatată în 2014–2015) · nesancționată",
+  "rezumat": "Mișcare sociopolitică ce promova aderarea Republicii Moldova la Uniunea Vamală Eurasiatică. Implicarea lui Anatoli Prizenko în 2014–2015 este relatată în fișa lui; Prizenko a fost sancționat de UE la 16.12.2024 pentru acțiuni destabilizatoare ale Rusiei.",
+  "motiv_monitorizare": "Mișcare legată de activitatea anterioară a unei persoane din registru (Anatoli Prizenko). Se urmăresc doar mențiunile documentate.",
+  "legat_de": [
+   "21-anatoli-prizenko"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Mișcarea Populară pentru Uniunea Vamală"
+   ],
+   [
+    "Persoană din registru",
+    "Anatoli Prizenko (fișa 21)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "2014–2015",
+    "text": "Anatoli Prizenko este implicat, potrivit relatărilor, în Mișcarea Populară pentru Uniunea Vamală, care promova aderarea la Uniunea Vamală Eurasiatică.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Moldova 1 — UE sancționează un cetățean moldovean, 16.12.2024",
+      "url": "https://moldova1.md/p/40923/null"
+     }
+    ]
+   },
+   {
+    "data": "07.11.2023",
+    "text": "Le Monde relatează reținerea la Paris a unui cuplu moldovean în cazul stelelor lui David desenate pe clădiri; ancheta urmărește pista unei operațiuni de ingerință rusă.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Le Monde — stelele lui David de la Paris, 07.11.2023",
+      "url": "https://www.lemonde.fr/societe/article/2023/11/07/pochoirs-d-etoiles-de-david-a-paris-la-piste-d-une-operation-d-ingerence-russe-privilegiee_6198775_3224.html"
+     }
+    ]
+   },
+   {
+    "data": "16.12.2024",
+    "text": "Consiliul UE îl sancționează pe Anatoli Prizenko pentru acțiuni destabilizatoare ale Rusiei în străinătate.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "EUR-Lex — Regulamentul de punere în aplicare (UE) 2024/3188",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R3188"
+     },
+     {
+      "titlu": "Moldova 1 — UE sancționează un cetățean moldovean, 16.12.2024",
+      "url": "https://moldova1.md/p/40923/null"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "21-anatoli-prizenko",
+    "r": "implicare relatată (2014–2015)",
+    "d": 0,
+    "ev": "Fișa 21 consemnează implicarea lui Anatoli Prizenko în mișcare, 2014–2015 (Moldova 1)."
+   }
+  ]
+ },
+ {
+  "n": "O16",
+  "id": "O16-media-resurse",
+  "nume": "Media Resurse SRL",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [],
+  "sigla": "denumirea companiei, din captura transmisă de utilizatoare la 04.12.2026",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "portret": "O16-media-resurse.jpg",
+  "logo": true,
+  "categorie": "Companie media (Republica Moldova)",
+  "entitate": "media-resurse",
+  "statut": "Companie · fără licențe de emisie pentru Orhei TV și TV6 · nesancționată ca entitate; asociatul este sancționat",
+  "rezumat": "Companie fondatoare a posturilor Orhei TV și TV6, care a rămas fără licențele de emisie printr-o decizie a Consiliului pentru promovarea proiectelor investiționale de importanță națională, care a calificat-o drept afiliată grupării lui Ilan Șor. Dumitru Chitoroagă, sancționat de UE din 22.02.2024, deține participații în companie.",
+  "motiv_monitorizare": "Companie legată de o persoană din registru (Dumitru Chitoroagă) și de posturi TV asociate lui Ilan Șor. Se urmăresc deciziile oficiale.",
+  "legat_de": [
+   "12-dumitru-chitoroaga",
+   "01-ilan-sor"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Media Resurse SRL"
+   ],
+   [
+    "Posturi",
+    "Orhei TV, TV6 (licențe retrase)"
+   ],
+   [
+    "Persoană din registru",
+    "Dumitru Chitoroagă (fișa 12)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "22.02.2024",
+    "text": "Consiliul UE sancționează șase persoane din anturajul lui Ilan Șor, între care și proprietari de canale TV; printre ei, Dumitru Chitoroagă.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "TV8 — UE sancționează șase persoane din anturajul lui Ilan Șor, 22.02.2024",
+      "url": "https://tv8.md/2024/02/22/ultima-ora-ue-impune-sanctiuni-impotriva-a-sase-persoane-din-anturajul-lui-ilan-sor-printre-acestea-se-numara-si-proprietari-de-canale-tv/252025"
+     }
+    ]
+   },
+   {
+    "data": "2024",
+    "text": "Media Resurse rămâne fără licențele de emisie pentru Orhei TV și TV6, prin decizia Consiliului pentru promovarea proiectelor investiționale de importanță națională, care a calificat compania drept afiliată grupării lui Ilan Șor.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Anticoruptie.md — Media Resurse rămâne fără licențe",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/media-resurse-srl-este-o-companie-afiliata-gruparii-criminale-organizate-ilan-sor-orhei-tv-si-tv6-raman-fara-licente"
+     },
+     {
+      "titlu": "TVR Moldova — două posturi asociate lui Ilan Șor rămân fără licențe",
+      "url": "https://tvrmoldova.md/article/6e049538391a886a/doua-posturi-de-televiziune-asociate-fugarului-ilan-sor-au-ramas-fara-licente-de-emisie.html"
+     },
+     {
+      "titlu": "Ziarul de Gardă — posturile asociate lui Ilan Șor rămân fără licențe",
+      "url": "https://www.zdg.md/stiri/doua-posturi-de-televiziune-asociate-oligarhului-fugar-ilan-sor-au-ramas-fara-licente-de-emisie/"
+     }
+    ]
+   },
+   {
+    "data": "06.06.2025",
+    "text": "Serviciul Fiscal de Stat blochează participațiile lui Dumitru Chitoroagă în Media Resurse SRL (potrivit fișei 12).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "RISE Moldova — profilul Dumitru Chitoroagă",
+      "url": "https://profiles.rise.md/profile.php?id=260914131034"
+     }
+    ]
+   },
+   {
+    "data": "septembrie 2026",
+    "text": "RISE Moldova documentează reducerea activității economice a companiei.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "RISE Moldova — profilul Dumitru Chitoroagă",
+      "url": "https://profiles.rise.md/profile.php?id=260914131034"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "12-dumitru-chitoroaga",
+    "r": "asociat",
+    "d": 1,
+    "ev": "RISE Moldova și fișa 12 documentează participațiile lui Dumitru Chitoroagă în companie."
+   },
+   {
+    "t": "01-ilan-sor",
+    "r": "afiliere, potrivit autorităților",
+    "d": 0,
+    "ev": "Autoritatea care a retras licențele a calificat compania drept afiliată grupării lui Ilan Șor (Anticoruptie.md)."
+   }
+  ]
+ },
+ {
+  "n": "O17",
+  "id": "O17-stark-industries",
+  "nume": "Stark Industries Solutions Ltd.",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "UE"
+  ],
+  "sigla": "sigla transmisă de utilizatoare la 04.12.2026",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "portret": "O17-stark-industries.jpg",
+  "logo": true,
+  "categorie": "Furnizor de găzduire web (Regatul Unit)",
+  "entitate": "stark",
+  "statut": "Organizație sancționată (UE)",
+  "rezumat": "Furnizor de găzduire web înregistrat la Londra (nr. 13906017), fondat de frații Iurie și Ivan Neculiți, originari din Bender. Sancționat de UE la 20.05.2025 pentru că ar fi facilitat operațiuni cibernetice și de manipulare a informației sponsorizate de statul rus; motivarea a fost actualizată la 08.10.2026.",
+  "motiv_monitorizare": "Companie sancționată de UE, condusă și deținută de două persoane din registru. Se urmăresc sancțiunile, procesele de la Tribunalul UE și relatările despre activitate; afirmațiile sunt redate ca motivări.",
+  "legat_de": [
+   "26-iurie-neculiti",
+   "27-ivan-neculiti"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Stark Industries Solutions Ltd."
+   ],
+   [
+    "Înregistrare",
+    "Regatul Unit, nr. 13906017 (Londra)"
+   ],
+   [
+    "Conducere",
+    "Iurie Neculiți (director executiv); Ivan Neculiți (proprietar)"
+   ],
+   [
+    "Sancțiuni",
+    "UE (20.05.2025; actualizare 08.10.2026)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "mai 2024",
+    "text": "Krebs on Security publică o investigație despre Stark Industries Solutions, apărut cu două săptămâni înainte de invazia Rusiei în Ucraina și asociat cu atacuri cibernetice și campanii de dezinformare.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Krebs on Security — Stark Industries Solutions, mai 2024",
+      "url": "https://krebsonsecurity.com/2024/05/stark-industries-solutions-an-iron-hammer-in-the-cloud/"
+     }
+    ]
+   },
+   {
+    "data": "20.05.2025",
+    "text": "Consiliul UE listează Stark Industries, directorul executiv Iurie Neculiți și proprietarul Ivan Neculiți, pentru facilitarea operațiunilor cibernetice și de manipulare a informației sponsorizate de statul rus.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Consiliul UE — amenințări hibride ruse, 20.05.2025",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2025/05/20/russian-hybrid-threats-eu-lists-further-21-individuals-and-6-entities-and-introduces-sectoral-measures-in-response-to-destabilising-activities-against-the-eu-its-member-states-and-international-partners/"
+     },
+     {
+      "titlu": "EUR-Lex — Decizia (PESC) 2025/966",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32025D0966"
+     },
+     {
+      "titlu": "EUR-Lex — Regulamentul (UE) 2025/965",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32025R0965"
+     }
+    ]
+   },
+   {
+    "data": "2025",
+    "text": "Frații Neculiți atacă sancțiunile la Tribunalul UE (cauzele T-520/25 și T-521/25).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "EUR-Lex — cauza T-520/25, Ivan Neculiți împotriva Consiliului",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TN0520"
+     },
+     {
+      "titlu": "EUR-Lex — cauza T-521/25, Iurie Neculiți împotriva Consiliului",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TN0521"
+     }
+    ]
+   },
+   {
+    "data": "08.10.2026",
+    "text": "Consiliul UE actualizează motivarea: activitatea ar fi continuat prin entități reorganizate (Decizia PESC 2026/2258).",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "EUR-Lex — Decizia (PESC) 2026/2258, 08.10.2026",
+      "url": "https://eur-lex.europa.eu/legal-content/ro/TXT/?uri=CELEX%3A32026D2258"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "26-iurie-neculiti",
+    "r": "director executiv",
+    "d": 1,
+    "ev": "Consiliul UE îl indică pe Iurie Neculiți drept director executiv (20.05.2025)."
+   },
+   {
+    "t": "27-ivan-neculiti",
+    "r": "proprietar",
+    "d": 1,
+    "ev": "Consiliul UE îl indică pe Ivan Neculiți drept proprietar (20.05.2025)."
+   },
+   {
+    "t": "uk",
+    "r": "înregistrată la Londra",
+    "d": 1,
+    "ev": "Companies House: Stark Industries Solutions Ltd, nr. 13906017."
+   },
+   {
+    "t": "ue",
+    "r": "sancționată (20.05.2025)",
+    "d": 1,
+    "ev": "Consiliul UE listează compania la 20.05.2025."
    }
   ]
  }

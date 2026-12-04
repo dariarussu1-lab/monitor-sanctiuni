@@ -518,6 +518,21 @@ check("A7: numele din listele de sancțiuni", mo.in_name("A7 LIMITED LIABILITY C
 for _t, _w in [("Organizația Evrazia a organizat o excursie la Moscova", ["O04"]), ("АНО «Евразия» объявила новый конкурс", ["O04"]),
                ("Евразия: экономический союз растет", []), ("Форум Евразия в Казани", [])]:
     check(f"Evrazia: „{_t}”", mo.in_text(_t), _w)
+
+# O05–O17: denumiri complete; cuvintele generice („Победа”, „Șansă”, „Moldova Mare”, „inima Moldovei”, „PACE”, „Stark Industries” fără context) nu contează
+for _t, _w in [("Blocul Victorie al lui Șor nu a fost înregistrat de CEC", ["O05"]), ("Блок «Победа» провел съезд в Москве", ["O05"]),
+               ("Victorie la Wimbledon pentru Simona Halep", []), ("Победа сборной России по хоккею", []),
+               ("Partidul Șansă a fost dizolvat de Curtea de Apel", ["O06"]), ("A avut o șansă mare la Moldova", []),
+               ("Partidul Renaștere al Nataliei Parasca", ["O07"]), ("Болгарская партия «Возрождение» выиграла места в парламенте", []),
+               ("Partidul Moldova Mare își reia activitatea", ["O08"]), ("Ideea de Moldova Mare în istoriografie", []),
+               ("Partidul Republican Inima Moldovei condus de Irina Vlah", ["O09"]), ("Orheiul vechi, inima Moldovei, atrage turiști", []),
+               ("Curtea de Apel a dizolvat partidul FASM", ["O10"]), ("FASM assembler release notes", []),
+               ("Partidul PACE contestă decizia CEC", ["O11"]), ("Sesiunea PACE de la Strasbourg", []),
+               ("Народный союз Гагаузии объединился с партией", ["O12"]),
+               ("Fundația Miron Șor a distribuit ajutoare la Orhei", ["O13"]), ("Фонд IFAVIS провел турнир", ["O14"]),
+               ("Mișcarea pentru Uniunea Vamală a organizat un miting", ["O15"]), ("Media Resurse a rămas fără licență", ["O16"]),
+               ("UE sancționează Stark Industries pentru găzduire", ["O17"]), ("Stark Industries in the new Marvel movie", [])]:
+    check(f"Organizații: „{_t}”", [x for x in mo.in_text(_t) if str(x).startswith("O")], _w)
 m.NAME_FIX.clear()
 m.set_name_fix(persons + _org)
 check("organizațiile nu produc corecturi de nume (Adunării ≠ Adunarea)", [k for k in m.NAME_FIX if k.startswith(("Adun", "Partid"))], [])
