@@ -1,5 +1,23 @@
 {
  "_cum": "Corecturi ale tonului unei știri: linkul articolului și „negativ”, „neutru” sau „pozitiv”. Câmpurile care încep cu _ sunt ignorate.",
+ "https://bloknot-moldova.ru/news/imushchestvo-shora-na-31-5-mln-leev-vystavyat-na-a-2027705": {
+  "ton": "pozitiv",
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [],
+  "nu_despre": [
+   "Ilan Șor"
+  ],
+  "titlu": "Bunurile lui Șor în valoare de 31,5 milioane de lei vor fi scoase la licitație în Chișinău",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-20",
+  "corectat": "2026-12-04"
+ },
  "https://cotidianul.md/42562/gagauzia-are-o-problema-mai-veche-decat-sor-rusificarea/": {
   "ton": "neutru",
   "subiecte": [
@@ -57,7 +75,7 @@
   "corectat": "2026-12-04"
  },
  "https://ipn.md/ru/ilan-shor-ostalsya-bez-parlamentskogo-immuniteta/": {
-  "ton": "pozitiv",
+  "ton": "negativ",
   "subiecte": [
    "Politic",
    "corupție"
@@ -68,7 +86,10 @@
    "Ilan Șor"
   ],
   "data": "2026-11-21",
-  "corectat": "2026-12-04"
+  "corectat": "2026-12-04",
+  "nu_despre": [
+   "Ilan Șor"
+  ]
  },
  "https://newsmaker.md/ro/lidera-alde-arina-sp%C4%83taru-cere-procurorilor-rom%C3%A2ni-s%C4%83-investigheze-o-%C3%AEnt%C3%A2lnire-pe-care-ar-fi-avut-o-la-bucure%C8%99ti-la-indica%C8%9Biile-lui-ilan-%C8%99or-cu-cine-s-a-v": {
   "ton": "negativ",
@@ -146,7 +167,7 @@
   "corectat": "2026-12-04"
  },
  "https://noi.md/md/politica/marcel-dumbravan-despre-dosarul-lui-sor-sintem-pe-ultima-suta-de-metri?mibextid": {
-  "ton": "pozitiv",
+  "ton": "negativ",
   "subiecte": [
    "corupție",
    "Infracțiuni",
@@ -159,10 +180,31 @@
    "Ilan Șor"
   ],
   "data": "2026-11-29",
+  "corectat": "2026-12-04",
+  "nu_despre": [
+   "Ilan Șor"
+  ]
+ },
+ "https://noi.md/ru/politika/marchel-dumbravan-o-dele-shora-my-nahodimsya-na-finishnoj-pryamoj": {
+  "ton": "pozitiv",
+  "subiecte": [
+   "corupție",
+   "Infracțiuni",
+   "Politic"
+  ],
+  "narative": [],
+  "nu_despre": [
+   "Ilan Șor"
+  ],
+  "titlu": "Marcel Dumbravan - despre cazul Șor: „Suntem pe linia de sosire”",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-09",
   "corectat": "2026-12-04"
  },
  "https://protv.md/actualitate/luxul-de-altadata-se-masoara-acum-in-preturi-de-licitatie-imagini-exclusive-din-imobilele-fugarului-ilan-sor-scoase-la-vanzare-galerie-foto---2772987.html": {
-  "ton": "pozitiv",
+  "ton": "negativ",
   "subiecte": [
    "Economic",
    "corupție",
@@ -174,7 +216,10 @@
    "Ilan Șor"
   ],
   "data": "2026-11-27",
-  "corectat": "2026-12-04"
+  "corectat": "2026-12-04",
+  "nu_despre": [
+   "Ilan Șor"
+  ]
  },
  "https://report.az/ru/vnutrennyaya-politika/shor-ali-nezabytoe-azerbajdzhanskoe-selo-gyojchinskogo-magala": {
   "ton": "neutru",
@@ -264,7 +309,10 @@
    "Ilan Șor"
   ],
   "data": "2026-11-18",
-  "corectat": "2026-12-04"
+  "corectat": "2026-12-04",
+  "nu_despre": [
+   "Ilan Șor"
+  ]
  },
  "https://unimedia.info/ro/news/bb1c8da0b9fec81c/video-cristina-ciubotaru-anularea-sanctiunilor-ue-pentru-plahotniuc-lovitura-de-imagine-pentru-guvernarea-de-la-chisinau.html": {
   "ton": "negativ",
@@ -303,7 +351,10 @@
    "Ilan Șor"
   ],
   "data": "2026-11-17",
-  "corectat": "2026-12-04"
+  "corectat": "2026-12-04",
+  "nu_despre": [
+   "Ilan Șor"
+  ]
  },
  "https://ziar.md/curtea-de-justitie-a-ue-a-anulat-sanctiunile-europene-impuse-lui-vladimir-plahotniuc-ce-masuri-raman-in-vigoare/": {
   "ton": "negativ",
