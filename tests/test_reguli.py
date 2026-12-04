@@ -508,6 +508,12 @@ for _t, _w in [("Partidului Șor i-au fost confiscate bunurile", [1, "O01"]), ("
                ("Adunarea Populară Națională a Chinei", [])]:
     check(f"organizații: „{_t}”", mo.in_text(_t), _w)
 check("Adunarea Populară: știrile obișnuite doar în dosar", mo.doar_dosar, {"O02"})
+# O03 Rețeaua A7: „A7” singur nu contează (mașini, telefoane, autostrăzi), doar denumirile compuse și A7A5 cu un cuvânt-cheie
+for _t, _w in [("Rețeaua A7 a fost desemnată organizație criminală transnațională", ["O03"]), ("Компания А7 опровергла связи с Ираном", ["O03"]),
+               ("Stablecoinul A7A5 atinge un rulaj record", ["O03"]), ("UK sanctions A7 Agent and Old Vector", ["O03"]),
+               ("Audi A7 Sportback review", []), ("Samsung Galaxy A7 price", []), ("Autostrada A7 închisă pentru reparații", [])]:
+    check(f"A7: „{_t}”", mo.in_text(_t), _w)
+check("A7: numele din listele de sancțiuni", mo.in_name("A7 LIMITED LIABILITY COMPANY"), ["O03"])
 m.NAME_FIX.clear()
 m.set_name_fix(persons + _org)
 check("organizațiile nu produc corecturi de nume (Adunării ≠ Adunarea)", [k for k in m.NAME_FIX if k.startswith(("Adun", "Partid"))], [])

@@ -696,5 +696,298 @@
     ]
    }
   ]
+ },
+ {
+  "n": "O03",
+  "id": "O03-retea-a7",
+  "nume": "Rețeaua A7",
+  "categorie": "Rețea de plăți internaționale (Rusia)",
+  "organizatie": true,
+  "statut": "Organizație sancționată (SUA, UE, Regatul Unit) · desemnată de SUA organizație criminală transnațională",
+  "insigne": [
+   "Organizație criminală transnațională · SUA, 01.10.2026"
+  ],
+  "regimuri": [
+   "SUA",
+   "UE",
+   "Regatul Unit"
+  ],
+  "entitate": "a7",
+  "rezumat": "Companie rusă de plăți transfrontaliere (ООО «А7», Moscova, înregistrată la 02.09.2024), creată de banca de stat PSB; Ilan Șor este director executiv și coproprietar, potrivit Reuters. Emite prin rețeaua sa stablecoinul în ruble A7A5. Sancționată de Regatul Unit (2025), UE (2025) și SUA (2025); la 01.10.2026, SUA au desemnat rețeaua A7 organizație criminală transnațională.",
+  "motiv_monitorizare": "Rețea sancționată de SUA, UE și Regatul Unit, condusă de Ilan Șor, pe care Consiliul UE o leagă de încercările de influențare a alegerilor prezidențiale și a referendumului din 2024 din Republica Moldova. Se urmăresc sancțiunile, procedurile oficiale și activitatea publică a rețelei; afirmațiile autorităților sunt redate ca motivări ale sancțiunilor, nu ca fapte constatate de o instanță.",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "legat_de": [
+   "01-ilan-sor"
+  ],
+  "portret": "O03-retea-a7.jpg",
+  "logo": true,
+  "date_identificare": [
+   [
+    "Denumire",
+    "A7 (ООО «А7», A7 LLC); se prezintă ca „Российская система международных расчетов” (Sistemul rus de decontări internaționale)"
+   ],
+   [
+    "Înregistrare",
+    "02.09.2024, Moscova; OGRN 1247700586891, INN 9710137165"
+   ],
+   [
+    "Fondator și conducere",
+    "Creată în 2024 de banca de stat rusă PSB; director executiv și coproprietar: Ilan Șor (Reuters)"
+   ],
+   [
+    "Activitate",
+    "Plăți transfrontaliere pentru firme ruse; stablecoinul în ruble A7A5, emis de Old Vector (Kârgâzstan)"
+   ],
+   [
+    "Sancțiuni",
+    "Regatul Unit (20.05.2025); UE (15.07.2025 și 23.10.2025); SUA (14.08.2025; organizație criminală transnațională, 01.10.2026)"
+   ],
+   [
+    "Site oficial",
+    "a7.ru"
+   ]
+  ],
+  "legaturi": [
+   {
+    "t": "01-ilan-sor",
+    "r": "director executiv și coproprietar",
+    "d": 1,
+    "ev": "Reuters (04.06.2026) îl prezintă pe Ilan Șor drept director executiv și coproprietar al A7. Consiliul UE afirmă că A7 a fost înființată de Ilan Șor împreună cu mai multe companii financiare din Moscova (motivarea sancțiunii, 15.07.2025)."
+   },
+   {
+    "t": "psb",
+    "r": "fondator și acționar, potrivit surselor",
+    "d": 1,
+    "ev": "Reuters: A7 a fost creată în 2024 de banca PSB. UE și Elveția: LLC A7 este deținută parțial de PSB Bank și a fost cocreată de aceasta pentru a lansa A7A5 (motivări citate de OpenSanctions)."
+   },
+   {
+    "t": "rusia",
+    "r": "înregistrată la Moscova",
+    "d": 1,
+    "ev": "ООО «А7» este înregistrată la Moscova la 02.09.2024 (OGRN 1247700586891), potrivit registrului rus și listelor de sancțiuni (OpenSanctions)."
+   },
+   {
+    "t": "kargazstan",
+    "r": "emitentul A7A5 și operațiuni",
+    "d": 1,
+    "ev": "Stablecoinul A7A5 este emis de Old Vector, firmă din Kârgâzstan, pentru utilizatorii ruși ai A7 (OFAC, citat de CoinDesk, 14.08.2025). Regatul Unit a vizat la 26.05.2026 rețeaua A7 care folosește sisteme financiare din Kârgâzstan."
+   },
+   {
+    "t": "partid-sor",
+    "r": "același beneficiar, potrivit UE",
+    "d": 0,
+    "ev": "Consiliul UE a sancționat A7 la 15.07.2025, în același act cu blocul Victorie/Pobeda, ca parte a rețelei asociate lui Ilan Șor, care a condus fostul Partid „Șor”."
+   },
+   {
+    "t": "victorie",
+    "r": "sancționate în același act UE",
+    "d": 0,
+    "ev": "Decizia (PESC) 2025/1435 din 15.07.2025 include atât compania A7, cât și blocul Victorie/Pobeda, ambele asociate lui Ilan Șor de Consiliul UE."
+   },
+   {
+    "t": "uk",
+    "r": "sancționată (20.05.2025; extindere 26.05.2026)",
+    "d": 1,
+    "ev": "Regatul Unit include A7 Limited Liability Company în sancțiunile privind Rusia la 20.05.2025 și adaugă la 26.05.2026 18 desemnări privind rețeaua A7 (GOV.UK)."
+   },
+   {
+    "t": "ue",
+    "r": "sancționată (15.07.2025; 23.10.2025)",
+    "d": 1,
+    "ev": "UE listează A7 în regimul privind destabilizarea Republicii Moldova (15.07.2025) și apoi în regimul privind Rusia (pachetul 19, 23.10.2025)."
+   },
+   {
+    "t": "sua",
+    "r": "sancționată (14.08.2025); organizație criminală transnațională (01.10.2026)",
+    "d": 1,
+    "ev": "OFAC sancționează A7 LLC, filialele A71 și A7 Agent și pe Old Vector la 14.08.2025. La 01.10.2026, Trezoreria SUA desemnează rețeaua A7 organizație criminală transnațională semnificativă (RFE/RL, IPN)."
+   }
+  ],
+  "biografie": [
+   {
+    "data": "02.09.2024",
+    "text": "Este înregistrată la Moscova societatea ООО «А7» (OGRN 1247700586891, INN 9710137165). Potrivit Reuters, compania a fost creată de banca de stat rusă PSB.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "OpenSanctions — A7 Limited Liability Company",
+      "url": "https://www.opensanctions.org/entities/NK-ZoBhzZv7NdLLmjMYu9QXxg/"
+     },
+     {
+      "titlu": "Reuters — A7 plănuiește extinderea globală, 04.06.2026",
+      "url": "https://www.reuters.com/business/finance/russias-a7-transborder-payments-company-plans-global-expansion-2026-06-04/"
+     }
+    ]
+   },
+   {
+    "data": "toamna 2024",
+    "text": "Potrivit Consiliului UE, A7 este legată de eforturile de influențare a alegerilor prezidențiale și a referendumului constituțional privind aderarea la UE din Republica Moldova; Ilan Șor ar fi folosit A7 pentru a transfera bani alegătorilor, în schimbul voturilor (motivarea sancțiunii).",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Consiliul UE — comunicat 15.07.2025",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2025/07/15/republic-of-moldova-council-lists-seven-individuals-and-three-entities-for-actions-destabilising-the-country/"
+     },
+     {
+      "titlu": "OpenSanctions — A7 Limited Liability Company",
+      "url": "https://www.opensanctions.org/entities/NK-ZoBhzZv7NdLLmjMYu9QXxg/"
+     }
+    ]
+   },
+   {
+    "data": "februarie 2025",
+    "text": "Este lansat stablecoinul în ruble A7A5, emis de Old Vector (Kârgâzstan) pentru utilizatorii ruși ai platformei A7.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Reuters — rulajul A7A5, 10.08.2026",
+      "url": "https://www.reuters.com/business/finance/rouble-backed-a7a5-stablecoin-turnover-nears-140-billion-launch-says-psb-head-2026-08-10/"
+     },
+     {
+      "titlu": "CoinDesk — sancțiunile SUA din 14.08.2025",
+      "url": "https://www.coindesk.com/policy/2025/08/14/ofac-sanctions-crypto-network-behind-ruble-backed-stablecoin-and-shuttered-exchange-garantex"
+     }
+    ]
+   },
+   {
+    "data": "20.05.2025",
+    "text": "Regatul Unit include „A7 Limited Liability Company” în sancțiunile privind Rusia, la capitolul entităților din sectorul financiar rus.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "GOV.UK — lista sancțiunilor privind Rusia, 20.05.2025",
+      "url": "https://www.gov.uk/government/publications/list-of-russia-sanctions-targets-20-may-2025/list-of-russia-sanctions-targets-20-may-2025"
+     }
+    ]
+   },
+   {
+    "data": "15.07.2025",
+    "text": "Consiliul UE sancționează compania A7, „cu multiple legături cu Moscova”, în regimul privind destabilizarea Republicii Moldova, în același act cu blocul Victorie/Pobeda (Decizia PESC 2025/1435, Regulamentul 2025/1434).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Consiliul UE — comunicat 15.07.2025",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2025/07/15/republic-of-moldova-council-lists-seven-individuals-and-three-entities-for-actions-destabilising-the-country/"
+     },
+     {
+      "titlu": "EUR-Lex — Regulamentul (UE) 2025/1434",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX%3A32025R1434"
+     }
+    ]
+   },
+   {
+    "data": "14.08.2025",
+    "text": "Trezoreria SUA (OFAC) sancționează A7 LLC, filialele ei A71 și A7 Agent și emitentul A7A5, Old Vector, alături de schimburile Garantex și Grinex, acuzate că au ajutat la eludarea sancțiunilor.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "OFAC — acțiunile din 14.08.2025",
+      "url": "https://ofac.treasury.gov/recent-actions/20250814"
+     },
+     {
+      "titlu": "CoinDesk — sancțiunile SUA din 14.08.2025",
+      "url": "https://www.coindesk.com/policy/2025/08/14/ofac-sanctions-crypto-network-behind-ruble-backed-stablecoin-and-shuttered-exchange-garantex"
+     }
+    ]
+   },
+   {
+    "data": "23.10.2025",
+    "text": "Prin pachetul 19 de sancțiuni împotriva Rusiei, UE vizează și stablecoinul A7A5; A7 este listată și în regimul privind Rusia, cu motivarea că este deținută parțial de PSB și a primit împrumuturi de la VEB.RF.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Consiliul UE — pachetul 19 de sancțiuni, 23.10.2025",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2025/10/23/19th-package-of-sanctions-against-russia-eu-targets-russian-energy-third-country-banks-and-crypto-providers/"
+     },
+     {
+      "titlu": "LIGA.net — A7A5 inclus în pachetul 19 al UE",
+      "url": "https://finance.liga.net/en/all/novosti/eu-includes-ruble-pegged-shora-stablecoin-in-19th-package-of-sanctions-against-russia"
+     },
+     {
+      "titlu": "OpenSanctions — A7 Limited Liability Company",
+      "url": "https://www.opensanctions.org/entities/NK-ZoBhzZv7NdLLmjMYu9QXxg/"
+     }
+    ]
+   },
+   {
+    "data": "26.05.2026",
+    "text": "Regatul Unit anunță 18 desemnări noi privind rețeaua A7, pe care o descrie ca sprijinită de Kremlin și folosind sisteme financiare din Kârgâzstan.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "GOV.UK — măsuri noi împotriva eludării sancțiunilor, 26.05.2026",
+      "url": "https://www.gov.uk/government/news/uk-cracks-down-on-backdoor-russian-sanctions-evasion-with-tough-new-measures"
+     },
+     {
+      "titlu": "Moldova Live — compania A7 sancționată de britanici, 26.05.2026",
+      "url": "https://moldovalive.md/shors-a7-company-sanctioned-by-the-british-a-blow-to-the-kremlins-shadow-financial-networks/"
+     }
+    ]
+   },
+   {
+    "data": "04.06.2026",
+    "text": "Într-un interviu pentru Reuters, Ilan Șor, director executiv și coproprietar al A7, anunță extinderea globală a companiei, în pofida sancțiunilor.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Reuters — A7 plănuiește extinderea globală, 04.06.2026",
+      "url": "https://www.reuters.com/business/finance/russias-a7-transborder-payments-company-plans-global-expansion-2026-06-04/"
+     }
+    ]
+   },
+   {
+    "data": "10.08.2026",
+    "text": "Șeful PSB, Piotr Fradkov, declară pentru Reuters că rulajul A7A5 se apropie de 140 de miliarde de dolari de la lansare; 90% din tranzacții sunt cu țări din Asia, în principal China.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Reuters — rulajul A7A5, 10.08.2026",
+      "url": "https://www.reuters.com/business/finance/rouble-backed-a7a5-stablecoin-turnover-nears-140-billion-launch-says-psb-head-2026-08-10/"
+     }
+    ]
+   },
+   {
+    "data": "09.09.2026",
+    "text": "Agenția britanică NCA emite o alertă privind mecanismul A7 de eludare a sancțiunilor, publicată și de Guvernul Jersey.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "NCA (Regatul Unit), publicată de Guvernul Jersey — alertă privind mecanismul A7",
+      "url": "https://www.gov.je/gazette/Pages/NCAFlashAlertA7SanctionsEvasionMechanism.aspx"
+     }
+    ]
+   },
+   {
+    "data": "01.10.2026",
+    "text": "Trezoreria SUA desemnează rețeaua A7 „organizație criminală transnațională semnificativă”. Potrivit FinCEN, subagenții A7 au procesat peste 17 miliarde de dolari între ianuarie 2025 și iunie 2026, inclusiv pentru entități iraniene. A7 a respins acuzațiile la 02.10.2026.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "RFE/RL — SUA vizează rețeaua A7, 02.10.2026",
+      "url": "https://www.rferl.org/a/us-targets-russia-a7-network-iran-sanctions/33868974.html"
+     },
+     {
+      "titlu": "IPN — SUA desemnează rețeaua A7 organizație criminală transnațională, 02.10.2026",
+      "url": "https://ipn.md/en/the-usa-designates-ilan-shors-a7-network-as-a-transnational-criminal-organization/"
+     }
+    ]
+   },
+   {
+    "data": "05.10.2026",
+    "text": "FinCEN propune o măsură specială care ar interzice transferurile de fonduri legate de subagenții rețelei A7 și publică o alertă pentru instituțiile financiare.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Federal Register — măsura specială propusă privind subagenții A7, 05.10.2026",
+      "url": "https://www.federalregister.gov/documents/2026/10/05/2026-20371/proposal-of-special-measure-prohibiting-the-transmittal-of-funds-regarding-transactions-involving"
+     },
+     {
+      "titlu": "FinCEN — alerta privind rețeaua A7 (PDF)",
+      "url": "https://www.fincen.gov/system/files/2026-10/FinCEN-Alert-A7-Network.pdf"
+     }
+    ]
+   }
+  ]
  }
 ]
