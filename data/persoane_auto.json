@@ -250,6 +250,652 @@
    "auto": false,
    "since": "2026-12-04",
    "aprobat": true
+  },
+  {
+   "name": "Blocul Victorie",
+   "variants": [
+    "blocul Victorie",
+    "blocului Victorie",
+    "Blocul Victorie-Pobeda",
+    "blocul politic Victorie",
+    "blocului politic Victorie",
+    "Victorie-Pobeda",
+    "Victorie-Победа",
+    "Victoria-Pobeda",
+    "Victory/Pobeda",
+    "Pobeda bloc",
+    "Victory bloc",
+    "блок Победа",
+    "блока Победа",
+    "блоку Победа",
+    "блоком Победа",
+    "блоке Победа",
+    "Partidul Victorie",
+    "Partidului Victorie",
+    "Partidul Politic Victorie"
+   ],
+   "cautare": [
+    "blocul Victorie",
+    "Victorie-Pobeda",
+    "блок Победа Шор"
+   ],
+   "context_required": [
+    "partid",
+    "moldov",
+    "молдов",
+    "кишин",
+    "chisin",
+    "шор",
+    "gagauz",
+    "гагауз",
+    "orhei",
+    "орхе",
+    "comrat",
+    "комрат",
+    "lungu",
+    "лунгу",
+    "parasc",
+    "параск",
+    "victorie",
+    "pobeda",
+    "победа",
+    "furtun",
+    "фуртун",
+    "vlah",
+    "влах",
+    "cavcaliuc",
+    "кавкалюк",
+    "beschier",
+    "бешкер",
+    "cec",
+    "цик",
+    "pas"
+   ],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Ilan Șor",
+    "Evghenia Guțul",
+    "Vadim Grozavu"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O05",
+   "id": "O05-blocul-victorie",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Partidul Șansă",
+   "variants": [
+    "Partidul Șansă",
+    "Partidului Șansă",
+    "Partidul Șansa",
+    "Partidului Șansa",
+    "Partidul Politic Șansă",
+    "Партия Шанс",
+    "Партии Шанс",
+    "партией Шанс"
+   ],
+   "cautare": [
+    "Partidul Șansă",
+    "партия Шанс Лунгу"
+   ],
+   "context_required": [
+    "partid",
+    "moldov",
+    "молдов",
+    "кишин",
+    "chisin",
+    "шор",
+    "gagauz",
+    "гагауз",
+    "orhei",
+    "орхе",
+    "comrat",
+    "комрат",
+    "lungu",
+    "лунгу",
+    "parasc",
+    "параск",
+    "victorie",
+    "pobeda",
+    "победа",
+    "furtun",
+    "фуртун",
+    "vlah",
+    "влах",
+    "cavcaliuc",
+    "кавкалюк",
+    "beschier",
+    "бешкер",
+    "cec",
+    "цик",
+    "pas"
+   ],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Alexei Lungu"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O06",
+   "id": "O06-partidul-sansa",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Partidul Renaștere",
+   "variants": [
+    "Partidul Renaștere",
+    "Partidului Renaștere",
+    "Partidul Politic Renaștere",
+    "партия Возрождение",
+    "партии Возрождение",
+    "партией Возрождение"
+   ],
+   "cautare": [
+    "Partidul Renaștere",
+    "партия Возрождение Молдова"
+   ],
+   "context_required": [
+    "partid",
+    "moldov",
+    "молдов",
+    "кишин",
+    "chisin",
+    "шор",
+    "gagauz",
+    "гагауз",
+    "orhei",
+    "орхе",
+    "comrat",
+    "комрат",
+    "lungu",
+    "лунгу",
+    "parasc",
+    "параск",
+    "victorie",
+    "pobeda",
+    "победа",
+    "furtun",
+    "фуртун",
+    "vlah",
+    "влах",
+    "cavcaliuc",
+    "кавкалюк",
+    "beschier",
+    "бешкер",
+    "cec",
+    "цик",
+    "pas"
+   ],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Natalia Parasca",
+    "Irina Lozovan"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O07",
+   "id": "O07-partidul-renastere",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Partidul Moldova Mare",
+   "variants": [
+    "Partidul Moldova Mare",
+    "Partidului Moldova Mare",
+    "Partidul Politic Moldova Mare",
+    "партия Великая Молдова",
+    "партии Великая Молдова",
+    "партия Молдова Маре",
+    "партии Молдова Маре"
+   ],
+   "cautare": [
+    "Partidul Moldova Mare",
+    "партия Великая Молдова"
+   ],
+   "context_required": [
+    "partid",
+    "moldov",
+    "молдов",
+    "кишин",
+    "chisin",
+    "шор",
+    "gagauz",
+    "гагауз",
+    "orhei",
+    "орхе",
+    "comrat",
+    "комрат",
+    "lungu",
+    "лунгу",
+    "parasc",
+    "параск",
+    "victorie",
+    "pobeda",
+    "победа",
+    "furtun",
+    "фуртун",
+    "vlah",
+    "влах",
+    "cavcaliuc",
+    "кавкалюк",
+    "beschier",
+    "бешкер",
+    "cec",
+    "цик",
+    "pas"
+   ],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Victoria Furtună"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O08",
+   "id": "O08-partidul-moldova-mare",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Partidul Inima Moldovei",
+   "variants": [
+    "Partidul Inima Moldovei",
+    "Partidului Inima Moldovei",
+    "Partidul Republican Inima Moldovei",
+    "Partidului Republican Inima Moldovei",
+    "партия Сердце Молдовы",
+    "партии Сердце Молдовы",
+    "Республиканская партия Сердце Молдовы"
+   ],
+   "cautare": [
+    "Partidul Inima Moldovei",
+    "партия Сердце Молдовы"
+   ],
+   "context_required": [
+    "partid",
+    "moldov",
+    "молдов",
+    "кишин",
+    "chisin",
+    "шор",
+    "gagauz",
+    "гагауз",
+    "orhei",
+    "орхе",
+    "comrat",
+    "комрат",
+    "lungu",
+    "лунгу",
+    "parasc",
+    "параск",
+    "victorie",
+    "pobeda",
+    "победа",
+    "furtun",
+    "фуртун",
+    "vlah",
+    "влах",
+    "cavcaliuc",
+    "кавкалюк",
+    "beschier",
+    "бешкер",
+    "cec",
+    "цик",
+    "pas"
+   ],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Irina Vlah"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O09",
+   "id": "O09-partidul-inima-moldovei",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Partidul FASM",
+   "variants": [
+    "FASM",
+    "ФАСМ",
+    "Forța de Alternativă și de Salvare a Moldovei",
+    "Forța de Alternativă",
+    "Сила альтернативы и спасения Молдовы"
+   ],
+   "cautare": [
+    "partidul FASM",
+    "Forța de Alternativă și de Salvare a Moldovei"
+   ],
+   "context_required": [
+    "partid",
+    "moldov",
+    "молдов",
+    "кишин",
+    "chisin",
+    "шор",
+    "gagauz",
+    "гагауз",
+    "orhei",
+    "орхе",
+    "comrat",
+    "комрат",
+    "lungu",
+    "лунгу",
+    "parasc",
+    "параск",
+    "victorie",
+    "pobeda",
+    "победа",
+    "furtun",
+    "фуртун",
+    "vlah",
+    "влах",
+    "cavcaliuc",
+    "кавкалюк",
+    "beschier",
+    "бешкер",
+    "cec",
+    "цик",
+    "pas"
+   ],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Alexandru Beșchieru"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O10",
+   "id": "O10-partidul-fasm",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Partidul PACE",
+   "variants": [
+    "Partidul PACE",
+    "Partidului PACE",
+    "Acasă Construim Europa",
+    "партия PACE",
+    "партии PACE",
+    "PACE Cavcaliuc"
+   ],
+   "cautare": [
+    "Partidul PACE",
+    "Acasă Construim Europa",
+    "партия PACE Кавкалюк"
+   ],
+   "context_required": [
+    "partid",
+    "moldov",
+    "молдов",
+    "кишин",
+    "chisin",
+    "шор",
+    "gagauz",
+    "гагауз",
+    "orhei",
+    "орхе",
+    "comrat",
+    "комрат",
+    "lungu",
+    "лунгу",
+    "parasc",
+    "параск",
+    "victorie",
+    "pobeda",
+    "победа",
+    "furtun",
+    "фуртун",
+    "vlah",
+    "влах",
+    "cavcaliuc",
+    "кавкалюк",
+    "beschier",
+    "бешкер",
+    "cec",
+    "цик",
+    "pas"
+   ],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Gheorghe Cavcaliuc"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O11",
+   "id": "O11-partidul-pace",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Uniunea Populară a Găgăuziei",
+   "variants": [
+    "Uniunea Populară a Găgăuziei",
+    "Uniunii Populare a Găgăuziei",
+    "Народный союз Гагаузии",
+    "Народного союза Гагаузии",
+    "Народным союзом Гагаузии"
+   ],
+   "cautare": [
+    "Uniunea Populară a Găgăuziei",
+    "Народный союз Гагаузии"
+   ],
+   "context_required": [],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Victor Petrov"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O12",
+   "id": "O12-uniunea-populara-gagauziei",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Fundația Miron Șor",
+   "variants": [
+    "Fundația Miron Șor",
+    "Fundației Miron Șor",
+    "Fundatia Miron Sor",
+    "Фонд Мирона Шора",
+    "Фонда Мирона Шора",
+    "Фонд Мирон Шор",
+    "Miron Shor Foundation"
+   ],
+   "cautare": [
+    "Fundația Miron Șor",
+    "Фонд Мирона Шора"
+   ],
+   "context_required": [],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Maria Albot",
+    "Ilan Șor"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O13",
+   "id": "O13-fundatia-miron-sor",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Fundația IFAVIS",
+   "variants": [
+    "IFAVIS",
+    "ИФАВИС",
+    "Fondul IFAVIS",
+    "Fundația IFAVIS",
+    "Fundației IFAVIS",
+    "Фонд IFAVIS",
+    "фонда IFAVIS",
+    "фонд ИФАВИС"
+   ],
+   "cautare": [
+    "IFAVIS",
+    "Фонд IFAVIS"
+   ],
+   "context_required": [],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Grigore Caramalac"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O14",
+   "id": "O14-fundatia-ifavis",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Mișcarea pentru Uniunea Vamală",
+   "variants": [
+    "Mișcarea Populară pentru Uniunea Vamală",
+    "Mișcarea pentru Uniunea Vamală",
+    "Mișcării pentru Uniunea Vamală",
+    "Народное движение за Таможенный союз",
+    "Движение за Таможенный союз"
+   ],
+   "cautare": [
+    "Mișcarea pentru Uniunea Vamală",
+    "Движение за Таможенный союз"
+   ],
+   "context_required": [],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Anatoli Prizenko"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O15",
+   "id": "O15-miscarea-uniunea-vamala",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Media Resurse",
+   "variants": [
+    "Media Resurse",
+    "Медиа Ресурсе",
+    "Media Resurse SRL"
+   ],
+   "cautare": [
+    "Media Resurse"
+   ],
+   "context_required": [],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Dumitru Chitoroagă"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O16",
+   "id": "O16-media-resurse",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Stark Industries",
+   "variants": [
+    "Stark Industries",
+    "Stark Industries Solutions",
+    "Старк Индастриз",
+    "PQ Hosting"
+   ],
+   "cautare": [
+    "Stark Industries Neculiti",
+    "Stark Industries hosting"
+   ],
+   "context_required": [
+    "neculit",
+    "некулиц",
+    "hosting",
+    "хостинг",
+    "gazduire",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "cyber",
+    "кибер",
+    "cibern",
+    "bender",
+    "бендер",
+    "kremlin",
+    "кремл",
+    "rus",
+    "росс",
+    "dezinform",
+    "дезинф"
+   ],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Iurie Neculiți",
+    "Ivan Neculiți"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O17",
+   "id": "O17-stark-industries",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
   }
  ],
  "propuse": [

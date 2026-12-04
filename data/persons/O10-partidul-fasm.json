@@ -1,0 +1,21 @@
+{
+  "n": "O10",
+  "id": "O10-partidul-fasm",
+  "name": "Partidul FASM",
+  "variants": [
+    "FASM",
+    "ФАСМ",
+    "Forța de Alternativă și de Salvare a Moldovei",
+    "Forța de Alternativă",
+    "Сила альтернативы и спасения Молдовы"
+  ],
+  "category": "Partid politic (dizolvat, hotărâre atacabilă)",
+  "summary": "Partid condus de Alexandru Beșchieru, membru al blocului „Victorie”. Consiliul UE îl consideră succesor al Partidului „Șor”. La 22.07.2026, Curtea de Apel Centru i-a limitat activitatea pentru 6 luni și, separat, a dispus dizolvarea.",
+  "organizatie": true,
+  "conex": true,
+  "sources": [
+    "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX%3A32025R1434",
+    "https://www.justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni"
+  ],
+  "registry_edition": "04.12.2026"
+}

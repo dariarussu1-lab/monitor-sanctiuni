@@ -589,6 +589,20 @@
    "tip": "sanctiuni",
    "model": "Decizi(?:a|ei) CIS|lista națională",
    "imagine": "coat:MD"
+  },
+  {
+   "id": "uniunea-vamala",
+   "nume": "Mișcarea Populară pentru Uniunea Vamală",
+   "tip": "organizatie",
+   "model": "Mișcar(?:ea|ii) (?:Popular[ăe] )?pentru Uniunea Vamală",
+   "imagine": "icon:org"
+  },
+  {
+   "id": "media-resurse",
+   "nume": "Media Resurse SRL",
+   "tip": "juridica",
+   "model": "Media Resurse",
+   "imagine": "icon:org"
   }
  ],
  "relatii": [

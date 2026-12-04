@@ -1,0 +1,22 @@
+{
+  "n": "O17",
+  "id": "O17-stark-industries",
+  "name": "Stark Industries",
+  "variants": [
+    "Stark Industries",
+    "Stark Industries Solutions",
+    "Старк Индастриз",
+    "PQ Hosting"
+  ],
+  "category": "Furnizor de găzduire web (Regatul Unit)",
+  "summary": "Furnizor de găzduire web înregistrat la Londra (nr. 13906017), fondat de frații Iurie și Ivan Neculiți, originari din Bender. Sancționat de UE la 20.05.2025 pentru că ar fi facilitat operațiuni cibernetice și de manipulare a informației sponsorizate de statul rus; motivarea a fost actualizată la 08.10.2026.",
+  "organizatie": true,
+  "conex": true,
+  "sources": [
+    "https://www.consilium.europa.eu/en/press/press-releases/2025/05/20/russian-hybrid-threats-eu-lists-further-21-individuals-and-6-entities-and-introduces-sectoral-measures-in-response-to-destabilising-activities-against-the-eu-its-member-states-and-international-partners/",
+    "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32025R0965",
+    "https://krebsonsecurity.com/2024/05/stark-industries-solutions-an-iron-hammer-in-the-cloud/",
+    "https://www.recordedfuture.com/research/one-step-ahead-stark-industries-solutions-preempts-eu-sanctions"
+  ],
+  "registry_edition": "04.12.2026"
+}

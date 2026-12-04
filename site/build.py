@@ -1228,6 +1228,7 @@ def adauga_conexe(date, conexiuni, persons, lista=None, tip="conex", tip_nume="P
     extra = conexiuni.build(CATALOG + [dict(c, n=baza + i) for i, c in enumerate(lista)], persons, os.path.join(CONT, "fise"), PORTRETE)
     ids_noduri = {n["id"] for n in date["noduri"]}
     ent = load(os.path.join(SITE, "entitati.json"), {}) or {}
+    alias = {}
     for c in lista:
         vechi = [e["id"] for e in ent.get("entitati", []) if norm(e["nume"]) == norm(c["nume"]) or e["id"] == c.get("entitate")]
         date["noduri"] = [n for n in date["noduri"] if n["id"] not in vechi]
@@ -1240,8 +1241,15 @@ def adauga_conexe(date, conexiuni, persons, lista=None, tip="conex", tip_nume="P
                                "img": ("/portrete/" + c["portret"]) if PORTRETE and c.get("portret") else "",
                                "var": [v for v in p.get("variants", []) if v != c["nume"]][:6]})
         ids_noduri.add(c["id"])
+        for v in vechi:
+            alias[v] = c["id"]
+    # legăturile după ce toate nodurile există: o organizație poate trimite la alta prin entitatea ei („sansa” → O06-…)
+    for c in lista:
         pereche = {tuple(sorted((l["s"], l["t"]))): l for l in date["legaturi"]}
         for x in c.get("legaturi", []):
+            x = dict(x, t=alias.get(x["t"], x["t"]))
+            if x["t"] == c["id"]:
+                continue
             if x["t"] not in ids_noduri:  # entitate nefolosită până acum în schemă (ex. o țară)
                 nod = next((n for n in extra["noduri"] if n["id"] == x["t"]), None)
                 if not nod:

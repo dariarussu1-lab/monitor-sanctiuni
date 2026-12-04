@@ -1,0 +1,24 @@
+{
+  "n": "O13",
+  "id": "O13-fundatia-miron-sor",
+  "name": "Fundația Miron Șor",
+  "variants": [
+    "Fundația Miron Șor",
+    "Fundației Miron Șor",
+    "Fundatia Miron Sor",
+    "Фонд Мирона Шора",
+    "Фонда Мирона Шора",
+    "Фонд Мирон Шор",
+    "Miron Shor Foundation"
+  ],
+  "category": "Fundație (Republica Moldova)",
+  "summary": "Fundație asociată familiei lui Ilan Șor. Consiliul UE o indică pe Maria Albot drept administratoare a fundației în motivarea sancțiunii (22.02.2024), menținută în 2026; Tribunalul UE a respins contestația ei (cauza T-343/24).",
+  "organizatie": true,
+  "conex": true,
+  "sources": [
+    "https://eur-lex.europa.eu/eli/reg_impl/2024/739/oj",
+    "https://eur-lex.europa.eu/eli/reg_impl/2026/898/oj/ron",
+    "https://oficial.md/politica/maria-albot-despre-renuntarea-la-mandatul-de-deputat-si-legatura-cu-liderul-formatiunii-sor"
+  ],
+  "registry_edition": "04.12.2026"
+}
