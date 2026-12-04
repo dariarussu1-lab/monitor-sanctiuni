@@ -175,51 +175,11 @@
     "https://t.me/gontagheorghe/4488"
    ],
    "context_required": []
-  },
-  {
-   "name": "Partid Politic",
-   "variants": [
-    "Partid Politic"
-   ],
-   "propus": "2026-12-04",
-   "linked_to": [
-    "Ilan Șor",
-    "Marina Tauber"
-   ],
-   "motiv": [
-    "Fostul lider al fostului Partid Politic „Șor” din Telenești, condamnat la patru ani de închisoare. Cum erau folosiți banii primiți ilegal",
-    "Președinta organizației teritoriale Telenești a fostului Partid „Șor”, condamnată la 4 ani de închisoare. Mărturiile în instanță, conflictul cu Marina Tauber și interacțiunea cu ZdG în 2022",
-    "⚡️ Judecătoria Chișinău, sediul Buiucani, la 1 decembrie curent, a recunoscut-o vinovată pe președinta organizației teritoriale Telenești a fostului Partid Politic „Șor” (declarat …"
-   ],
-   "articole": [
-    "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTWxrdV9JdnZ0RkN5R0U4LVFkZ09BUFRIeUNBZ0JFYmtQNXNmdUVLWkg5MVVkQ01WeE54Uzd1VlhFeklJeVJNMC1RRS1pZEVTOFplNTl2WmRib3lBXzNQTUpLYjFEa2JCSFhVdURwWVV1NloycFZ0QW05Q3MxMjRwRmFpRThpb293SmZEZGRweS0yalpNOHdKZUpRVTBFa3pLZXJmV2dkbk5XTncteXEtamE4QkpRYmNpanl4cE5TVVdNcUt6TC1RSFJQVzlSeDJTNVFxdmVBTDRoNFBrcjE1WDhJU05CcUJKY2ZsVTFaVlRmZi0zSjJIbkNSSkFDZkdtZkF4RUNHdG8?oc=5",
-    "https://www.zdg.md/stiri/stiri-justitie/presedinta-organizatiei-teritoriale-telenesti-a-fostului-partid-sor-condamnata-la-4-ani-de-inchisoare-marturiile-in-instanta-conflictul-cu-marina-tauber-si-interactiunea-cu-zdg-in/",
-    "https://t.me/tribunamd/39595"
-   ],
-   "context_required": []
-  },
-  {
-   "name": "Adunarea Populară",
-   "variants": [
-    "Adunarea Populară"
-   ],
-   "propus": "2026-12-04",
-   "linked_to": [
-    "Ilan Șor"
-   ],
-   "motiv": [
-    "INVESTIGAȚIE ZdG | Cel puțin 15 dintre cei 35 de deputați aleși în Adunarea Populară a Găgăuziei au avut presupuse legături cu rețeaua lui Ilan Șor. Printre aceștia, reprezentanți ai MAN și PSRM",
-    "Câți deputați care au colaborat cu rețeaua Șor au ajuns în Adunarea Populară a Găgăuziei? „Dacă nu mi-ați fi amintit, eu nici nu mi-aș fi adus aminte”",
-    "👤️ Cel puțin 15 deputați aleși în Adunarea Populară a Găgăuziei în urma alegerilor din luna noiembrie au avut conexiuni cu rețeaua Șor. Unii au fost amendați pentru că au primit ba…"
-   ],
-   "articole": [
-    "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQbVRsVXBDc2hLOGMyOWxBdWx5RjBrWV9rdjdfVURTN2c2NjI2b0Z3Nk1ZVVluZF82LWhfNXRaVFMwMlFKNTZ6dzV0M0JHZmt5b3RrQV8tTFZzTDVSajAzZV9FUGZPUGR3cHc2UGI3UURIT3JfalBNQXZBNTduM1dubjVNa1dpQkxJaExFUU0tampoNU9PN1M3ZF9IcTJfVHRjTE9DOENGQk9zNmpKZTZJYms4SWxhaVc1R0c4MEJjRE8tU0hYdHVRb3RlV1p4ZkgyLU9YbmtKLXUyVHdPRkYwOVdwbFQ4c19sVFg1bG1vZ2paYXVrWUtWUm1rX1lNd29KYVVjcy1mTXlINzVxRzdVWl9oTlI2cWo5RHlBR1ppZ0txSU1vT18xMC1taEtSXzE0Z3l3LTJXMjZROUhiSmZzeA?oc=5",
-    "https://www.zdg.md/investigatii/ancheta/cati-deputati-care-au-colaborat-cu-reteaua-sor-au-ajuns-in-adunarea-populara-a-gagauziei-daca-nu-mi-ati-fi-amintit-eu-nici-nu-mi-as-fi-adus-aminte/",
-    "https://t.me/zdgmd/25494"
-   ],
-   "context_required": []
   }
  ],
  "aprobate": [],
- "excluse": []
+ "excluse": [
+  "Partid Politic",
+  "Adunarea Populară"
+ ]
 }

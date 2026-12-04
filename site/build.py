@@ -550,7 +550,6 @@ def build_index():
                '<p>Ultima mențiune: %s</p>' % fmt_date(last) if last else ""))
     total30 = len({x["link"] for c in CATALOG for x in MENT[c["id"]] if x.get("data", "") >= LIMITA30})
     latest = all_news()[:8]
-    auto = load(os.path.join(DATA, "persoane_auto.json"), {}) or {}
     rapoarte = reports()
     body = ['<h1>Persoane sancționate · Republica Moldova 2026</h1>'
             '<p class="muted">Registrul OSINT 2026 (%d fișe), completat automat cu mențiunile găsite de monitorizare.</p>' % len(CATALOG),
@@ -569,11 +568,7 @@ def build_index():
         r = rapoarte[0]
         body.append('<h2>Ultimul sumar</h2><p><a href="/rapoarte/%s.html">%s</a> · <a href="/rapoarte/">toate sumarele</a></p>'
                     % (r["slug"], E(r["titlu"])))
-    if auto.get("propuse"):
-        body.append('<h2>Persoane propuse de monitorizare</h2><p class="muted small">Găsite automat în presă, '
-                    'încă neaprobate (se aprobă în <code>data/persoane_auto.json</code>).</p><ul class="plain">%s</ul>'
-                    % "".join("<li>%s</li>" % E(p if isinstance(p, str) else p.get("nume") or p.get("name") or json.dumps(p, ensure_ascii=False))
-                              for p in auto["propuse"]))
+    # propunerile de persoane noi NU apar pe site: merg doar în canalul de ciorne (Telegram)
     body.append("<script>%s</script>" % INDEX_JS)
     write("index.html", page("Persoane", "".join(body), "Catalogul persoanelor sancționate"))
 
