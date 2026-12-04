@@ -149,8 +149,28 @@
   "data": "2026-11-21",
   "corectat": "2026-12-04"
  },
+ "https://jurisora.ru/news/eks-sudya-espch-nazval-delo-gutsul-2026-11-19": {
+  "ton": "negativ",
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Strategia procesuală de apărare",
+   "Tactică de apărare bazată pe victimizare"
+  ],
+  "titlu": "Fostul judecător CEDO a numit cazul Huţul o problemă sistemică în Moldova",
+  "persoane": [
+   "Evghenia Guțul"
+  ],
+  "data": "2026-11-19",
+  "corectat": "2026-12-04",
+  "issue": 75
+ },
  "https://life.ru/p/izmuchena-i-toskuet-po-detyam-rodnye-raskryli-kak-gutsul-perenosit-zaklyuchenie": {
-  "ton": "pozitiv",
+  "ton": "neutru",
   "subiecte": [
    "Infracțiuni",
    "Social",
@@ -158,18 +178,18 @@
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău",
-   "Promovarea narativelor pro-Kremlin",
-   "Justificarea actelor de corupție prin invocarea persecuției etnice"
+   "Tactică de apărare bazată pe victimizare"
   ],
   "titlu": "Epuizată și dor de casă pentru copiii ei: Rudele dezvăluie cum îndură Huțul închisoarea",
   "persoane": [
    "Evghenia Guțul"
   ],
   "data": "2026-11-18",
-  "corectat": "2026-12-04"
+  "corectat": "2026-12-04",
+  "issue": 75
  },
  "https://news.ru/amp/cis/politolog-raskryl-prichiny-presledovaniya-gucul-v-moldavii": {
-  "ton": "pozitiv",
+  "ton": "negativ",
   "subiecte": [
    "Politic",
    "Infracțiuni",
@@ -186,7 +206,8 @@
    "Evghenia Guțul"
   ],
   "data": "2026-11-27",
-  "corectat": "2026-12-04"
+  "corectat": "2026-12-04",
+  "issue": 75
  },
  "https://newsmaker.md/ro/lidera-alde-arina-sp%C4%83taru-cere-procurorilor-rom%C3%A2ni-s%C4%83-investigheze-o-%C3%AEnt%C3%A2lnire-pe-care-ar-fi-avut-o-la-bucure%C8%99ti-la-indica%C8%9Biile-lui-ilan-%C8%99or-cu-cine-s-a-v": {
   "ton": "negativ",
