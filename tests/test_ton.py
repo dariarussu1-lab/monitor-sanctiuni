@@ -32,20 +32,31 @@ with open(ev, "w") as fh:
     json.dump({"issue": {"body": 'x\n```json\n[{"link":"A1","ton":"negativ"},{"link":"NU","ton":"pozitiv"},{"link":"L1","ton":"auto"}]\n```'}}, fh)
 cor = ti.corecturi_din_issue(ev)
 art = {"A1": {"titlu": "Miss Moldova a învins", "persoane": ["X"], "data": "2026-12-01", "publicatie": "p", "original": ""}}
-ap, nec = ti.aplica_corecturi(cor, art)
+ap, nec = ti.aplica_corecturi(cor, art, 70)
 m = json.load(open(ti.F_MANUAL))
-assert m["A1"]["ton"] == "negativ" and "L1" not in m and nec == ["NU"], m
+assert m["A1"]["ton"] == "negativ" and m["A1"]["issue"] == 70 and "L1" not in m and nec == ["NU"], m
 
-# 3. expresii învățate: doar din zile diferite, iar „neutru” anulează cuvintele-cheie, nu le înlocuiește orbește
-ex = [{"link": "E%d" % i, "ton": "neu", "titlu": t, "persoane": [], "corectat": ""} for i, t in enumerate([
-    "Concurs de frumusețe: Miss Moldova a fost arestată în inimile tuturor",
-    "Alt concurs de frumusețe, aceeași poveste: a fost arestată în inimile publicului",
-    "Concurs de frumusețe la Bălți"])]
+# 3. expresii învățate: prudente — cel puțin 3 știri (4 pentru un cuvânt), 3 zile, 2 persoane diferite, fără cuvinte generice
+titluri = ["Concurs de frumusețe: Miss Moldova a fost arestată în inimile tuturor",
+           "Alt concurs de frumusețe, aceeași poveste: a fost arestată în inimile publicului",
+           "Concurs de frumusețe la Bălți, arestată în glumă",
+           "Încă un concurs de frumusețe: arestată în inimile juriului"]
+ex = [{"link": "E%d" % i, "ton": "neu", "titlu": t, "persoane": ["P%d" % (i % 2)], "corectat": ""} for i, t in enumerate(titluri)]
 m = {e["link"]: {"ton": "neutru", "titlu": e["titlu"], "data": "2026-12-0%d" % (i + 1)} for i, e in enumerate(ex)}
 with open(ti.F_MANUAL, "w") as fh:
     json.dump(m, fh)
 inv = ti.invata_expresii(ex)
-assert any(e["expresie"] == "inimile" for e in inv["neu"]) or any("frumusete" in e["expresie"] for e in inv["neu"]), inv
+assert any("frumusete" in e["expresie"] for e in inv["neu"]), inv
+# aceeași poveste despre o singură persoană (licitația bunurilor lui Șor) nu învață „scoase”, „milioane”, „bunuri imobile”
+sor = ["Bunuri imobile ale lui Șor scoase la licitație, 31,5 milioane de lei",
+       "Apartamentele lui Șor, scoase la vânzare pentru 31,5 milioane",
+       "Bunuri imobile ale lui Șor scoase la licitație în decembrie",
+       "Moldova a scos la licitație proprietățile lui Șor: milioane de lei, bunuri imobile scoase la vânzare"]
+ex = [{"link": "S%d" % i, "ton": "poz", "titlu": t, "persoane": ["Ilan Șor"], "corectat": ""} for i, t in enumerate(sor)]
+with open(ti.F_MANUAL, "w") as fh:
+    json.dump({e["link"]: {"ton": "pozitiv", "data": "2026-12-0%d" % (i + 1)} for i, e in enumerate(ex)}, fh)
+inv = ti.invata_expresii(ex)
+assert not (inv["poz"] or inv["neg"] or inv["neu"]), inv
 ton.incarca_manual(T)
 ton.INVATAT = {"neu": ["concurs de frumusete"], "neg": [], "poz": []}
 assert ton.clasifica("Concurs de frumusețe: finalista arestată")[0] == "neu"
@@ -71,4 +82,9 @@ assert ti._potriveste(["politic", "Inexistent"], ["Politic", "Alegeri"]) == ["Po
 ex = ti.exemple(art)
 assert any(e["link"] == "A1" and e["ton"] is None and e["subiecte"] for e in ex)
 assert "Lista de narative: Narativ anti-UE" in ti._bloc_exemple(ex)
+# 5. expresiile învățate se încarcă efectiv din ton_invatat.json (înainte nu se încărcau deloc)
+with open(os.path.join(T, "ton_invatat.json"), "w") as fh:
+    json.dump({"neg": [{"expresie": "schema de spalare", "exemple": 3}], "neu": [], "poz": []}, fh)
+ton.incarca_manual(T)
+assert ton.INVATAT["neg"] == ["schema de spalare"], ton.INVATAT
 print("test_ton: OK")
