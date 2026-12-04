@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 04.12.2026 08:00. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 08:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -84,4 +84,5 @@ Actualizat automat: 04.12.2026 08:00. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-02 | stire | [Защита Плахотнюка попросила заменить прокурора на апелляции по делу о «краже миллиарда»»](https://nokta.md/zashhita-plahotnjuka-poprosila-zamenit-prokurora-na-apellyatsii-po-delu-o-krazhe-milliarda/) | Nokta.md | — |
 | 2026-11-02 | stire | [Очередное заседание по делу Плахотнюка: адвокаты потребовали снять арест с части активов и отстранить прокурора](https://tv8.md/ru/2026/11/02/ocherednoe-zasedanie-po-delu-plakhotnyuka-advokati-potrebovali-snyat-arest-s-chasti-aktivov-i-otstranit-prokurora/311889) | TV8.md | — |
 | 2026-01-06 | stire | [VIDEO Dosarul Plahotniuc, într-o fază avansată: procurorii speră la finalizarea cauzei în acest an](https://realitatea.md/video-dosarul-plahotniuc-intr-o-faza-avansata-procurorii-spera-la-finalizarea-cauzei-in-acest-an/?utm_source) | realitatea.md | — |
+| 2023-06-08 | stire | [Revine Plahotniuc în Moldova? Usatîi: Primari și președinți de raion fac pelerinaj la fostul președinte](http://realitatea.md/revine-plahotniuc-in-moldova-usatii-primari-si-presedinti-de-raion-fac-pelerinaj-la-fostul-presedinte?utm_source) | realitatea.md | — |
 | 2018-03-27 | stire | [Plahotniuc: Evaluăm constant, pentru ca fiecare om să simtă efectele pozitive ale proiectelor](https://www.ava.md/ru/stati/election/plahotnyuk-my-postoyanno-provodim-ocenku/) | AVA.MD | — |

@@ -1,22 +1,21 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 03.12.2026 22:17. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 08:26. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-03 | telegram (neverificat) | [Din 2021, PAS deține întreaga putere, însă singurul lucru la care s-a priceput este să găsească scuze pentru propriile eșecuri. INIMA MOLDOVEI propune o altă abordare a guvernării …](https://t.me/irinavlahofficial/4177) | Telegram · Irina Vlah | — |
 | 2026-12-02 | stire | [Irina Vlah își va prezenta în localitățile din țară cartea despre activitatea sa politică](https://ipn.md/irina-vlah-isi-va-prezenta-in-localitatile-din-tara-cartea-despre-activitatea-sa-politica/) | ipn.md | — |
 | 2026-12-02 | stire | [(video) Irina Vlah, lidera Partidului Republican „Inima Moldovei”, a lansat cartea „Direct în Inimă”: A venit timpul să vă povestesc totul](https://unimedia.info/ro/news/075672d2afb8f802/video-irina-vlah-lidera-partidului-republican-inima-moldovei-a-lansat-cartea-direct-in-inima-a-venit-timpul-sa-va-povestesc-totul.html) | Unimedia | — |
-| 2026-12-02 | stire | [Ирина Влах представит в населённых пунктах страны книгу о своей политической деятельности](https://ipn.md/ru/irina-vlah-predstavit-v-naselyonnyh-punktah-strany-knigu-o-svoej-politicheskoj-deyatelnosti/) | ipn.md | — |
+| 2026-12-02 | stire | [Irina Vlah va prezenta în localitățile țării cartea despre activitatea sa politică](https://ipn.md/ru/irina-vlah-predstavit-v-naselyonnyh-punktah-strany-knigu-o-svoej-politicheskoj-deyatelnosti/) | ipn.md | — |
 | 2026-12-01 | stire | [Conferință de presă / Irina Vlah](https://ipn.md/conferinta-de-presa-irina-vlah-2/) | ipn.md | — |
-| 2026-12-01 | stire | [Пресс-конференция / Ирина Влах](https://ipn.md/ru/press-konferencziya-irina-vlah/) | ipn.md | — |
 | 2026-12-01 | stire | [Irina Vlah: Restricţiile de activitate impuse Partidului ”Inima Moldovei” vor expira pe data de 25 septembrie](http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source) | realitatea.md | — |
 | 2026-11-30 | stire | [(video) Irina Vlah: Începe o nouă etapă pentru Autonomia Găgăuză](https://unimedia.info/ro/news/4ecfc1723e0a1973/video-irina-vlah-incepe-o-noua-etapa-pentru-autonomia-gagauza.html) | Unimedia | — |
-| 2026-11-30 | stire | [Ирина Влах: «Дружба и сотрудничество между Молдовой и Венгрией будут укрепляться»](https://noi.md/ru/politika/irina-vlah-druzhba-i-sotrudnichestvo-mezhdu-moldovoj-i-vengriej-budut-ukreplyatisya?%3Bysclid) | noi.md | — |
-| 2026-11-29 | stire | [Ирина Влах: «Молдове нужна другая модель развития»](https://noi.md/ru/politika/irina-vlah-moldove-nuzhna-drugaya-modeli-razvitiya) | noi.md | — |
+| 2026-11-30 | stire | [Irina Vlah: „Prietenia și cooperarea dintre Moldova și Ungaria vor fi consolidate”](https://noi.md/ru/politika/irina-vlah-druzhba-i-sotrudnichestvo-mezhdu-moldovoj-i-vengriej-budut-ukreplyatisya?%3Bysclid) | noi.md | — |
+| 2026-11-29 | stire | [Irina Vlah: „Moldovei îi trebuie un alt model de dezvoltare”](https://noi.md/ru/politika/irina-vlah-moldove-nuzhna-drugaya-modeli-razvitiya) | noi.md | — |
 | 2026-11-28 | stire | [(video) Partidul Republican „Inima Moldovei” își reia oficial activitatea. Irina Vlah: Rămânem fideli convingerilor noastre](https://unimedia.info/ro/news/d90f6b29387bc81d/video-partidul-republican-inima-moldovei-isi-reia-oficial-activitatea-irina-vlah-ramanem-fideli-convingerilor-noastre.html?utm_source) | Unimedia | — |
 | 2026-11-28 | stire | [Partidul ”Inima Moldovei” își reia activitatea! Irina Vlah: CNP a stabilit prioritățile pentru 2027](https://realitatea.md/partidul-inima-moldovei-isi-reia-activitatea-irina-vlah-cnp-a-stabilit-prioritatile-pentru-2027/) | Realitatea.md | — |
-| 2026-11-28 | stire | [Ирина Влах: Национальный политический совет определил приоритеты на 2027 год](https://www.md.kp.media/daily/277837.5/5335078/) | MD.KP.MEDIA | — |
+| 2026-11-28 | stire | [Irina Vlah: Consiliul Politic Național a stabilit prioritățile pentru anul 2027](https://www.md.kp.media/daily/277837.5/5335078/) | MD.KP.MEDIA | — |
 | 2026-11-27 | stire | [Irina Vlah: „Cetățenii sînt nevoiți să plătească de trei ori pentru una și aceeași greșeală a autorităților”](https://noi.md/md/politica/irina-vlah-cetatenii-sint-nevoiti-sa-plateasca-de-trei-ori-pentru-una-si-aceeasi-greseala-a-autoritatilor) | noi.md | — |
 | 2026-11-27 | stire | [(video) Irina Vlah: După ce a contractat credite la cele mai mari dobânzi, guvernarea PAS a pus ochii pe proprietatea de stat](https://unimedia.info/ro/news/001a96b666c64906/video-irina-vlah-dupa-ce-a-contractat-credite-la-cele-mai-mari-dobanzi-guvernarea-pas-a-pus-ochii-pe-proprietatea-de-stat.html) | Unimedia | — |
 | 2026-11-27 | stire | [«Положили глаз на последний ресурс»: Ирина Влах заявила о рисках приватизации госимущества Молдовы из-за рекордного дефицита бюджета](https://www.md.kp.media/daily/277837.5/5334697/) | MD.KP.MEDIA | — |
