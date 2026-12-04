@@ -151,6 +151,105 @@
    "since": "2026-12-04",
    "aprobat": true,
    "doar_dosar": true
+  },
+  {
+   "name": "Rețeaua A7",
+   "variants": [
+    "rețeaua A7",
+    "rețelei A7",
+    "compania A7",
+    "companiei A7",
+    "platforma A7",
+    "platformei A7",
+    "sistemul A7",
+    "A7 Agent",
+    "А7 Агент",
+    "A7 LLC",
+    "A7 Limited",
+    "ООО А7",
+    "компания А7",
+    "компании А7",
+    "компания A7",
+    "компании A7",
+    "сеть А7",
+    "сети А7",
+    "A7 network",
+    "A7 payment",
+    "stablecoin A7A5",
+    "stablecoinul A7A5",
+    "stablecoinului A7A5",
+    "A7A5 stablecoin",
+    "token A7A5",
+    "tokenul A7A5",
+    "стейблкоин A7A5",
+    "стейблкоина A7A5",
+    "токен A7A5",
+    "криптовалюта A7A5",
+    "криптовалюты A7A5",
+    "rubla digitală A7A5",
+    "Old Vector"
+   ],
+   "cautare": [
+    "A7A5",
+    "A7 Șor",
+    "rețeaua A7",
+    "компания А7",
+    "A7 Shor"
+   ],
+   "context_required": [],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Ilan Șor"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O03",
+   "id": "O03-retea-a7",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Organizația Evrazia",
+   "variants": [
+    "Evrazia",
+    "Evraziya",
+    "Organizația Evrazia",
+    "organizației Evrazia",
+    "ANO Evrazia",
+    "АНО Евразия",
+    "организация Евразия",
+    "организации Евразия",
+    "организацией Евразия",
+    "фонд Евразия",
+    "премия Евразия",
+    "Premiul Evrazia"
+   ],
+   "cautare": [
+    "Evrazia",
+    "АНО Евразия",
+    "организация Евразия"
+   ],
+   "context_required": [],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Nelli Parutenco",
+    "Ilan Șor",
+    "Natalia Parasca"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O04",
+   "id": "O04-evrazia",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
   }
  ],
  "propuse": [

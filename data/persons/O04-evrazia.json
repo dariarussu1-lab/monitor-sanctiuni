@@ -1,0 +1,32 @@
+{
+  "n": "O04",
+  "id": "O04-evrazia",
+  "name": "Organizația Evrazia",
+  "variants": [
+    "Evrazia",
+    "Evraziya",
+    "Organizația Evrazia",
+    "organizației Evrazia",
+    "ANO Evrazia",
+    "АНО Евразия",
+    "организация Евразия",
+    "организации Евразия",
+    "организацией Евразия",
+    "фонд Евразия",
+    "премия Евразия",
+    "Premiul Evrazia"
+  ],
+  "category": "Organizație necomercială autonomă (Rusia)",
+  "summary": "Organizație necomercială înregistrată la Moscova în aprilie 2024 (АНО «Евразия»), fondată și administrată de Nelli Parutenco, fostă contabilă a structurilor lui Ilan Șor. Sancționată de SUA (13.09.2024), UE (14.10.2024) și Regatul Unit (02.04.2025), inclusă în lista națională a Republicii Moldova (26.05.2025). Mai multe persoane din registru sunt legate de ea.",
+  "organizatie": true,
+  "conex": true,
+  "sources": [
+    "https://profiles.rise.md/mobile/profile.php?id=250728095320",
+    "https://www.consilium.europa.eu/en/press/press-releases/2024/10/14/republic-of-moldova-council-lists-further-5-individuals-and-1-entity-for-destabilising-actions/",
+    "https://ipn.md/en/u-s-sanctions-shors-former-accountant-and-evraziya-organization/",
+    "https://www.gov.uk/government/news/campaign-to-tackle-dirty-money-steps-up-with-new-sanctions",
+    "https://profiles.rise.md/upload/250928-Decizia%20CIS%2023%20evrazia%20parutenco%20din%2026.05.2025.pdf",
+    "https://www.occrp.org/en/feature/a-russian-non-profit-interferes-in-moldovas-eu-referendum-and-builds-an-anti-western-influence-machine"
+  ],
+  "registry_edition": "04.12.2026"
+}
