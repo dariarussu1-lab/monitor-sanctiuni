@@ -613,9 +613,30 @@ def ent_cautare(e):
     return lat, e.get("cautare_ru")
 
 
+def legaturi_interne(profil):
+    """Numele care devin linkuri pe profilurile organizațiilor și organizațiile afișate pe profilul fiecărei persoane."""
+    if profil.NUME_LINK:
+        return
+    nume = []
+    for c in CATALOG + CONEXE + ORGS:
+        nume.append((c["nume"], c["id"]))
+        if c["nume"].endswith("î"):  # „Iurie Neculițî” apare și ca „Iurie Neculiți”
+            nume.append((c["nume"][:-1] + "i", c["id"]))
+        if c in CATALOG + CONEXE:  # variantele românești ale numelui, cu prenume și nume
+            nume += [(v, c["id"]) for v in PERS.get(c["id"], {}).get("variants", []) if len(v.split()) >= 2 and not re.search("[а-яА-Я]", v)]
+    profil.NUME_LINK[:] = nume
+    ids = {c["id"] for c in CATALOG + CONEXE}
+    for o in ORGS:
+        rol = dict(o.get("roluri") or {}, **{x["t"]: x["r"] for x in o.get("legaturi", [])})
+        for pid in list(dict.fromkeys(o.get("legat_de", []) + [x["t"] for x in o.get("legaturi", [])])):
+            if pid in ids:
+                profil.ORG_LEG.setdefault(pid, []).append((o["id"], o["nume"], rol.get(pid, "legătură menționată în fișa organizației")))
+
+
 def build_person(i, c, conex=False, org=False):
     import profil
     profil.CONT_CSS = CONT_CSS % {"r": ".ct"}
+    legaturi_interne(profil)
     pid, p = c["id"], PERS.get(c["id"], {})
     cx = CX
     ms = MENT[pid]

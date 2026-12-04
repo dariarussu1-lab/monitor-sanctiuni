@@ -1439,7 +1439,21 @@
     "d": 1,
     "ev": "Canada Gazette, SOR/2025-163."
    }
-  ]
+  ],
+  "roluri": {
+   "01-ilan-sor": "Fondatorul blocului (21.04.2024)",
+   "05-evghenia-gutul": "Secretară executivă, potrivit Wikipedia",
+   "06-marina-tauber": "Secretară a comitetului executiv, potrivit Wikipedia",
+   "23-vadim-grozavu": "Președintele Partidului „Victorie”, membru al blocului",
+   "25-natalia-parasca": "Lidera Partidului „Renaștere”, membru al blocului",
+   "14-alexei-lungu": "Președintele Partidului „Șansă”, membru al blocului",
+   "22-alexandru-beschieru": "Președintele FASM; rol în bloc, potrivit Consiliului UE",
+   "24-irina-lozovan": "Participare la constituirea blocului, potrivit Consiliului UE",
+   "09-victoria-furtuna": "Sprijin din partea lui Ilan Șor și a blocului, potrivit Consiliului UE",
+   "30-iuri-vitneanski": "Activitate publică în cadrul blocului",
+   "31-ruslan-garbali": "Participare la lansarea blocului la Moscova",
+   "19-victor-petrov": "Platforma Gagauznews a promovat evenimentele blocului, potrivit CIJ"
+  }
  },
  {
   "n": "O06",
@@ -1588,7 +1602,11 @@
     "d": 1,
     "ev": "Curtea de Apel Centru dispune dizolvarea partidului (Ministerul Justiției)."
    }
-  ]
+  ],
+  "roluri": {
+   "14-alexei-lungu": "Președintele partidului; sancționat de UE pentru acest rol",
+   "01-ilan-sor": "Partidul este membru al blocului creat de el; considerat succesor al Partidului „Șor”"
+  }
  },
  {
   "n": "O07",
@@ -1737,7 +1755,15 @@
     "d": 1,
     "ev": "„Renaștere” este membru al blocului „Victorie/Pobeda” (Wikipedia)."
    }
-  ]
+  ],
+  "roluri": {
+   "25-natalia-parasca": "Președinta partidului; sancționată (Regatul Unit, UE, Elveția, Canada)",
+   "24-irina-lozovan": "Membră a Biroului Politic, potrivit Consiliului UE",
+   "16-alexandr-nesterovschi": "Fost deputat, a aderat la partid",
+   "30-iuri-vitneanski": "Membru, potrivit actului european",
+   "31-ruslan-garbali": "Șeful organizației teritoriale Vulcănești, potrivit actelor",
+   "19-victor-petrov": "Mișcarea pe care o conduce a fuzionat cu partidul, potrivit Consiliului UE"
+  }
  },
  {
   "n": "O08",
@@ -1851,7 +1877,10 @@
     "d": 1,
     "ev": "Curtea de Apel Centru și CSJ au limitat activitatea partidului (Ministerul Justiției; Moldova 1)."
    }
-  ]
+  ],
+  "roluri": {
+   "09-victoria-furtuna": "Președinta partidului; sancționată de UE (15.07.2025)"
+  }
  },
  {
   "n": "O09",
@@ -1969,7 +1998,10 @@
     "d": 1,
     "ev": "Curtea de Apel Centru și CSJ au limitat activitatea partidului (NewsMaker; Moldova 1)."
    }
-  ]
+  ],
+  "roluri": {
+   "07-irina-vlah": "Președinta partidului; sancționată (UE, Canada, Lituania)"
+  }
  },
  {
   "n": "O10",
@@ -2060,7 +2092,11 @@
     "d": 1,
     "ev": "Curtea de Apel Centru dispune dizolvarea partidului (Ministerul Justiției)."
    }
-  ]
+  ],
+  "roluri": {
+   "22-alexandru-beschieru": "Președintele partidului; sancționat de UE pentru acest rol",
+   "01-ilan-sor": "FASM este membru al blocului creat de el"
+  }
  },
  {
   "n": "O11",
@@ -2181,7 +2217,11 @@
     "d": 0,
     "ev": "PACE nu a fost admis la alegerile pentru Adunarea Populară; președintele Adunării a părăsit partidul (NewsMaker, ZdG)."
    }
-  ]
+  ],
+  "roluri": {
+   "15-gheorghe-cavcaliuc": "Fondator și președinte; sancționat de UE și Canada (30.05.2023)",
+   "18-chiril-guzun": "Sprijin pentru PACE, potrivit motivării UE"
+  }
  },
  {
   "n": "O12",
@@ -2269,7 +2309,10 @@
     "d": 0,
     "ev": "Consiliul UE: mișcarea a fuzionat cu Partidul „Renaștere”."
    }
-  ]
+  ],
+  "roluri": {
+   "19-victor-petrov": "Liderul mișcării; sancționat de UE (22.02.2024) și Canada"
+  }
  },
  {
   "n": "O13",
@@ -2373,7 +2416,11 @@
     "d": 0,
     "ev": "Consiliul UE leagă fundația de Ilan Șor în motivarea sancțiunii Mariei Albot."
    }
-  ]
+  ],
+  "roluri": {
+   "03-maria-albot": "Administratoare, potrivit Consiliului UE",
+   "01-ilan-sor": "Fundația poartă numele tatălui său; asociere invocată de UE"
+  }
  },
  {
   "n": "O14",
@@ -2444,7 +2491,10 @@
     "d": 1,
     "ev": "Actul UE din 2023 îl prezintă pe Grigore Caramalac drept președinte al Fundației IFAVIS (fișa 20)."
    }
-  ]
+  ],
+  "roluri": {
+   "20-grigore-caramalac": "Președintele fundației; sancționat de UE și Canada"
+  }
  },
  {
   "n": "O15",
@@ -2522,7 +2572,10 @@
     "d": 0,
     "ev": "Fișa 21 consemnează implicarea lui Anatoli Prizenko în mișcare, 2014–2015 (Moldova 1)."
    }
-  ]
+  ],
+  "roluri": {
+   "21-anatoli-prizenko": "Implicare relatată în 2014–2015; sancționat de UE (16.12.2024)"
+  }
  },
  {
   "n": "O16",
@@ -2626,7 +2679,11 @@
     "d": 0,
     "ev": "Autoritatea care a retras licențele a calificat compania drept afiliată grupării lui Ilan Șor (Anticoruptie.md)."
    }
-  ]
+  ],
+  "roluri": {
+   "12-dumitru-chitoroaga": "Asociat; participațiile lui au fost blocate",
+   "01-ilan-sor": "Posturile companiei sunt descrise de presă drept asociate lui"
+  }
  },
  {
   "n": "O17",
@@ -2752,6 +2809,10 @@
     "d": 1,
     "ev": "Consiliul UE listează compania la 20.05.2025."
    }
-  ]
+  ],
+  "roluri": {
+   "26-iurie-neculiti": "Director executiv; sancționat de UE (20.05.2025)",
+   "27-ivan-neculiti": "Proprietar; sancționat de UE (20.05.2025)"
+  }
  }
 ]

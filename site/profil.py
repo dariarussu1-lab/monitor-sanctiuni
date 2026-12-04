@@ -30,6 +30,23 @@ def ic(name, cls="ic"):
             'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>' % (cls, ICON[name]))
 
 
+# legături interne (completate de build.py): numele persoanelor/organizațiilor → profilul lor, și organizațiile fiecărei persoane
+NUME_LINK = []   # [(nume afișat, id profil)]
+ORG_LEG = {}     # id persoană → [(id organizație, nume organizație, rolul, potrivit fișei organizației)]
+
+
+def link_nume(h, sine=None):
+    """În textul deja escapat, pune link spre profil pe numele cunoscute (persoane din registru, conexe, organizații)."""
+    perechi = [(E(n), pid) for n, pid in NUME_LINK if pid != sine]
+    if not perechi:
+        return h
+    dict_ = {}
+    for n, pid in perechi:
+        dict_.setdefault(n, pid)
+    rx = re.compile("|".join(re.escape(n) for n in sorted(dict_, key=len, reverse=True)))
+    return rx.sub(lambda m: '<a class="in-link" href="/persoane/%s/">%s</a>' % (dict_[m.group(0)], m.group(0)), h)
+
+
 REGIM = {"ue": "UE", "sua": "SUA", "uk": "Regatul Unit", "canada": "Canada", "elvetia": "Elveția", "md-national": "R. Moldova"}
 
 
@@ -162,7 +179,11 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
         facts.append(("book", "Ediția registrului", p["registry_edition"]))
     if regimuri:
         facts.append(("shield", "Regimuri de sancțiuni", ", ".join(regimuri)))
-    cards = "".join('<div class="fc">%s<div><span>%s</span><b>%s</b></div></div>' % (ic(a), E(l), E(v)) for a, l, v in facts)
+    cards = "".join('<div class="fc">%s<div><span>%s</span><b>%s</b></div></div>' % (ic(a), E(l), link_nume(E(v), pid) if org else E(v)) for a, l, v in facts)
+    if not org and ORG_LEG.get(pid):  # organizațiile din meniul „Organizații” legate de persoană, cu rolul din fișa organizației
+        cards += ('<div class="fc wide">%s<div><span>Organizații asociate</span><b>%s</b></div></div>'
+                  % (ic("users"), "<br>".join('<a class="in-link" href="/persoane/%s/">%s</a> <small class="rol">— %s</small>' % (oid, E(on), E(r))
+                                              for oid, on, r in ORG_LEG[pid])))
     if conex and c.get("motiv_monitorizare"):  # protecția datelor: de ce e prelucrată o persoană nesancționată
         rev = c.get("revizuire", "")
         rev = ".".join(reversed(rev.split("-"))) if rev else ""
@@ -392,6 +413,7 @@ span.av.big{display:flex!important;align-items:center;justify-content:center;fon
 .card2:hover{border-color:#c7d2fe;box-shadow:0 1px 2px rgba(15,23,42,.05),0 16px 34px -18px rgba(79,70,229,.45)}
 .card2 h3{display:flex;align-items:center;gap:8px;margin:0 0 14px;font-size:15px}.card2 h3 .ic{color:var(--brand)}
 .fcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.fc small.rol{font-weight:400;color:#64748b;font-size:13px}.fc a.in-link{color:#4338ca;text-decoration:underline;text-underline-offset:2px}.fc a.in-link:hover{color:#6d28d9}
 .fc{display:flex;gap:10px;align-items:flex-start;padding:12px;border-radius:12px;background:#f8faff;border:1px solid var(--line2);transition:transform .15s,border-color .15s}
 .fc:hover{transform:translateY(-2px);border-color:#c7d2fe}.fc.wide{grid-column:1/-1}
 .fc>.ic{color:#fff;background:linear-gradient(135deg,var(--brand),var(--cyan));padding:6px;width:30px;height:30px;border-radius:9px}
