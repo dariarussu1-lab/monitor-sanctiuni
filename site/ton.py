@@ -321,6 +321,25 @@ button.tr-ed{font:600 12px var(--font,inherit);background:#fff;border:1.5px soli
 .tr-ant td.tr-etc{min-width:240px;max-width:420px;white-space:normal}.tr-ant .tr-edp{grid-template-columns:1fr}
 .tr-2col{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 @media (max-width:760px){.tr-edp,.tr-2col{grid-template-columns:1fr}.tr-top{flex-direction:column}}
+.tr-ton{display:inline-block;font:700 12px var(--font,inherit);border-radius:999px;padding:4px 11px;color:#fff}
+.tr-ton.neg{background:#d63c3d}.tr-ton.neu{background:#64748b}.tr-ton.poz{background:#2370cd}
+.tr-it.edit{background:#f8faff;margin:0 -10px;padding:10px;border-radius:12px;box-shadow:inset 0 0 0 1.5px #c7d2fe}
+.tr-tb .tr-save{padding:4px 12px;font-size:12px;border-radius:999px}
+td.tr-est b{font-size:13px;white-space:nowrap}
+.tr-err{color:#b42324;font-weight:600}
+.tr-mod{position:fixed;inset:0;z-index:100;background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;padding:16px}
+.tr-mod[hidden]{display:none}
+.tr-box{background:#fff;border-radius:18px;max-width:460px;width:100%;padding:22px;text-align:center;box-shadow:0 24px 60px -20px rgba(15,23,42,.7);max-height:92vh;overflow:auto}
+.tr-box h3{margin:12px 0 4px}.tr-box ol{text-align:left;padding-left:20px;line-height:1.6}.tr-box .tr-add{margin-top:8px}
+.tr-water{position:relative;width:160px;height:160px;margin:4px auto;border-radius:50%;overflow:hidden;border:4px solid #6366f1;
+ background:linear-gradient(180deg,#60a5fa,#2563eb);box-shadow:0 10px 30px -12px rgba(37,99,235,.8)}
+.tr-water i{position:absolute;left:50%;width:320px;height:320px;margin-left:-160px;border-radius:42%;transition:top 1.2s ease}
+.tr-water .w1{background:#eef2ff;animation:tr-val 6s linear infinite}
+.tr-water .w2{background:rgba(238,242,255,.55);border-radius:40%;animation:tr-val 9s linear infinite reverse}
+.tr-water span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 30px var(--font,inherit);color:#1e3a8a;mix-blend-mode:normal;text-shadow:0 1px 0 rgba(255,255,255,.6)}
+.tr-water.gata{border-color:#16a34a;background:linear-gradient(180deg,#4ade80,#16a34a)}.tr-water.gata span{color:#fff;text-shadow:none}
+@keyframes tr-val{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.tr-water i{animation:none}}
 .tr-idx{font-weight:700}.tr-idx.neg{color:#b42324}.tr-idx.poz{color:#1b5fb4}
 """
 

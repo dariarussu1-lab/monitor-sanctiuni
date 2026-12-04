@@ -32,7 +32,7 @@ F_AI = os.path.join(CONT, "ton_ai.json")
 F_INV = os.path.join(CONT, "ton_invatat.json")
 F_ET = os.path.join(CONT, "etichete.json")
 MODEL = "claude-haiku-5-5"
-VERSIUNE_PROMPT = "2"
+VERSIUNE_PROMPT = "3"
 LOT = 50          # titluri pe cerere
 MAX_EXEMPLE = 80  # cele mai recente corecturi, date ca exemple
 ZILE_AI = 200     # știrile mai vechi rămân pe cuvinte-cheie
@@ -253,7 +253,9 @@ titlu ambiguu, context lipsă).
 2. SUBIECTELE (1–3) despre care e știrea, DOAR din lista de subiecte de mai jos.
 
 3. NARATIVELE pe care textul le PROMOVEAZĂ (nu cele pe care le relatează critic sau le demontează), DOAR din lista de narative
-de mai jos. Presa care doar relatează faptele nu promovează niciun narativ: listă goală. Narativele apar mai ales în
+de mai jos. Narativele se judecă din perspectiva SOCIETĂȚII (ce rău îi fac societății și statului: neîncredere în instituții,
+panică, dezbinare, subminarea parcursului european), NU din perspectiva persoanei: persoana e prezumată nevinovată cât timp nu
+există o condamnare definitivă, deci a relata acuzații sau dosare împotriva ei nu e un narativ. Presa care doar relatează faptele nu promovează niciun narativ: listă goală. Narativele apar mai ales în
 postările de pe Telegram sau în presa de propagandă, ori în declarațiile redate fără distanță critică.
 
 Exemplele corectate de utilizatoare au întotdeauna dreptate: urmează-i judecata (și la ton, și la etichete).
