@@ -1,7 +1,8 @@
-# Analiza critică automată (cu 30 de minute înainte de fiecare postare)
+# Analiza critică automată (o dată pe zi, la 06:45, înainte de prima postare)
 
-Monitorul postează la **07:15, 12:15, 17:15 și 22:15** (ora Chișinăului). Cu 30 de minute înainte
-(**06:45, 11:45, 16:45, 21:45**) pornește o sarcină programată Claude care urmează instrucțiunile de mai jos.
+Monitorul postează la **07:15, 12:15, 17:15 și 22:15** (ora Chișinăului). O singură dată pe zi, la **06:45**
+(cu 30 de minute înainte de prima postare), pornește o sarcină programată Claude care urmează instrucțiunile de mai jos.
+Din 04.12.2026 rulează o dată pe zi în loc de 4 (decizia utilizatoarei, pentru cost); verifică tot ce s-a publicat în ultimele 24 de ore.
 Pe scurt: verifică proiectul, repară singură ce e clar stricat (printr-un PR îmbinat automat, doar dacă
 verificarea trece) și îți scrie în canalul privat de ciorne doar ce are nevoie de decizia ta.
 Dacă nu găsește nimic nou, nu trimite nimic.
@@ -25,7 +26,7 @@ Repo: `dariarussu1-lab/monitor-sanctiuni` (doar `gh api`, REST). Scrie totul în
 - **Termen: HH:05** din ora postării (ex. pentru postarea de 07:15, ultima îmbinare la 07:05; workflow-ul o refuză după).
   Dacă nu apuci, PR-ul rămâne deschis cu eticheta; analiza următoare repornește îmbinarea (pasul 3.4).
 
-### 1. Ce verifici (ultimele ~24 de ore, cu accent pe ce s-a schimbat de la analiza precedentă)
+### 1. Ce verifici (ultimele 24 de ore, adică toate cele 4 postări de la analiza precedentă)
 1. **Rulările GitHub Actions**: `gh api "repos/dariarussu1-lab/monitor-sanctiuni/actions/runs?per_page=15"`.
    Pentru orice rulare eșuată: joburile și jurnalul (`.../actions/runs/{id}/jobs`, `.../actions/jobs/{job_id}/logs`).
    Caută și avertismente din jurnalul ultimei monitorizări reușite (surse căzute, Traceback prinse, „expect_min”, traduceri eșuate).

@@ -1,4 +1,4 @@
-# Notificări din analiza critică automată (rulează cu 30 de minute înainte de fiecare monitorizare).
+# Notificări din analiza critică automată (rulează o dată pe zi, la 06:45 ora Chișinăului, înainte de prima monitorizare).
 # Analiza este făcută de o sarcină programată Claude (instrucțiunile: docs/ANALIZA_AUTOMATA.md);
 # ea pornește acest workflow doar când are ceva de spus: ce a reparat singură și ce îți cere aprobarea.
 # Mesajul ajunge în canalul privat de ciorne (admin_chat_id din config.json), prin botul monitorului.
