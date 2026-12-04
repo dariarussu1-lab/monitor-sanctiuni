@@ -165,12 +165,35 @@ def relevanta(x):
     return bool(de_ce(x)) or _mon.sanctions_related(x.get("titlu", ""))
 
 
+def _matcher():
+    try:
+        pers = load(os.path.join(ROOT, "persons.json"), []) or []
+        return _mon.Matcher(pers), {p["id"]: p for p in pers}
+    except Exception:  # noqa: BLE001
+        return None, {}
+
+
+_MT, _PJ = _matcher() if _mon else (None, {})
+
+
+def exclusa(pid, x):
+    """Mențiune găsită doar printr-o expresie exclusă de utilizatoare (persons.json „excluse_text”, ex. altă persoană cu același
+    nume de familie): nu se afișează, chiar dacă a fost salvată în dosar înainte de excludere."""
+    p = _PJ.get(pid) or {}
+    if not _MT or not p.get("excluse_text"):
+        return False
+    t = norm(x.get("titlu", ""))
+    if not any(norm(e) in t for e in p["excluse_text"]):
+        return False
+    return p["n"] not in _MT.in_text(x.get("titlu", ""))
+
+
 def mentions(pid):
     """Mențiunile unei persoane, fără repetări (același link sau același titlu în aceeași zi)."""
     seen, out = set(), []
     for x in sorted(load(os.path.join(DATA, "mentiuni", pid + ".json"), []) or [],
                     key=lambda x: x.get("data", ""), reverse=True):
-        if not relevanta(x):
+        if not relevanta(x) or exclusa(pid, x):
             continue
         k1 = x.get("link")
         k2 = (x.get("data", "")[:10], norm(x.get("titlu"))[:80])
