@@ -135,6 +135,8 @@ class Matcher:
         self.ctx = {p["n"]: [norm(c) for c in p.get("context_required", [])] for p in persons}
         # expresii care conțin numele dar nu sunt despre persoană (ex. „Eastern Shore” pentru Șor), aprobate de utilizatoare
         self.excl = {p["n"]: [norm(x) for x in p.get("excluse_text", []) if norm(x)] for p in persons}
+        # entități ale căror știri obișnuite rămân doar în dosar (config: „doar_dosar” în persoane_auto.json)
+        self.doar_dosar = {p["n"] for p in persons if p.get("doar_dosar")}
 
     def in_name(self, name):
         """Pentru câmpul de nume al unei liste de sancțiuni."""
@@ -502,7 +504,8 @@ def feed_urls(src, persons, state=None):
                 yield c, c.get("url") or "https://t.me/s/" + c["ch"]
     elif src.get("per_person"):
         for p in persons:
-            q = " OR ".join(f'"{v}"' for v in p["variants"][:3] + p.get("surnames", [])[:3])
+            # „cautare”: termenii pentru Google News când variantele nu sunt potrivite (organizațiile: formele declinate)
+            q = " OR ".join(f'"{v}"' for v in (p.get("cautare") or p["variants"][:3] + p.get("surnames", [])[:3]))
             yield p["n"], src["url"].format(q=urllib.parse.quote(q))
     else:
         yield None, src["url"]
@@ -689,6 +692,11 @@ def run_rss(src, matcher, state):
             elif pool_e is not None:
                 # canal descoperit automat, neaprobat: nu ajunge în canalul public, doar în dosar și în canalul de ciorne
                 quiet = "descoperit"
+            if (not quiet and hits and not (tg and pn.get("owner")) and all(n in matcher.doar_dosar for n in hits)
+                    and not sanctions_related(blob)):
+                # 04.12: entitate monitorizată doar pentru legături (ex. Adunarea Populară a Găgăuziei): activitatea ei
+                # obișnuită rămâne în dosar; în canal doar știrile despre sancțiuni/dosare sau cu o persoană din registru
+                quiet = True
             translate_item(state, it)
             if tg and pn.get("owner"):
                 it["tg_owner"] = pn["owner"]
@@ -1232,6 +1240,8 @@ def set_name_fix(persons):
     ro_tokens = {t for p in persons for t in p["name"].split()}
     simple = lambda w: norm(w).replace("k", "c").replace("y", "i").replace("sh", "s").replace("kh", "h")  # noqa: E731
     for p in persons:
+        if p.get("organizatie"):  # „Adunării Populare” nu e o grafie a lui „Adunarea Populară”: fără corecturi de nume
+            continue
         ro = p["name"].split()
         for v in p.get("variants", []):
             parts = v.split()
@@ -1860,7 +1870,9 @@ def apply_approvals(auto):
             auto["propuse"].remove(p)
         elif key in approved:
             auto["propuse"].remove(p)
-            pid = "A" + str(len(auto["persoane"]) + 1).zfill(2)
+            # A01, A02… doar pentru persoane; organizațiile monitorizate (O01, O02…) stau în aceeași listă, dar au alt prefix
+            nr = [int(x["n"][1:]) for x in auto["persoane"] if re.fullmatch(r"A\d+", str(x.get("n", "")))]
+            pid = "A" + str(max(nr, default=0) + 1).zfill(2)
             p.update({"n": pid, "id": f"{pid}-{re.sub(r'[^a-z0-9]+', '-', key).strip('-')}",
                       "auto": True, "since": local().strftime("%Y-%m-%d"), "aprobat": True})
             auto["persoane"].append(p)
@@ -2542,14 +2554,16 @@ def health_alerts(state, cfg, now=None):
 
 
 def review_alerts(state, now=None, path=None):
-    """Persoanele conexe (nesancționate) au o dată de revizuire (protecția datelor): de la acea dată, o dată pe
-    săptămână, un memento în chatul de administrare să se decidă dacă rămân monitorizate."""
+    """Persoanele conexe (nesancționate) și organizațiile monitorizate au o dată de revizuire (protecția datelor):
+    de la acea dată, o dată pe săptămână, un memento în chatul de administrare să se decidă dacă rămân monitorizate."""
     now = now or dt.datetime.now(dt.timezone.utc)
-    path = path or os.path.join(HERE, "site", "continut", "conexe.json")
-    try:
-        conexe = load_json(path, []) or []
-    except ValueError:
-        return []
+    paths = [path] if path else [os.path.join(HERE, "site", "continut", f) for f in ("conexe.json", "organizatii.json")]
+    conexe = []
+    for path in paths:
+        try:
+            conexe += load_json(path, []) or []
+        except ValueError:
+            continue
     today, out = local(now).date(), []
     warned = state.setdefault("review_warned", {})
     for c in conexe:
@@ -2561,9 +2575,12 @@ def review_alerts(state, now=None, path=None):
         last = warned.get(c.get("id"))
         if due and (not last or (today - dt.date.fromisoformat(last)).days >= 7):
             warned[c["id"]] = today.isoformat()
-            out.append(f"🗓 <b>Revizuire persoană conexă: {esc(c.get('nume', c.get('id')))}</b> (termen {esc(rev)}).\n"
-                       "Mai e justificată monitorizarea? Dacă legătura a dispărut sau persoana a fost achitată definitiv, "
-                       "spuneți-i lui Claude să o scoată; altfel, să mute data „revizuire” din site/continut/conexe.json cu 6 luni.")
+            org = bool(c.get("organizatie"))
+            out.append(f"🗓 <b>Revizuire {'organizație' if org else 'persoană conexă'}: {esc(c.get('nume', c.get('id')))}</b> (termen {esc(rev)}).\n"
+                       + ("Mai e justificată monitorizarea? Dacă legăturile cu persoanele din registru au dispărut, spuneți-i lui Claude să o scoată; "
+                          "altfel, să mute data „revizuire” din site/continut/organizatii.json cu 6 luni." if org else
+                          "Mai e justificată monitorizarea? Dacă legătura a dispărut sau persoana a fost achitată definitiv, "
+                          "spuneți-i lui Claude să o scoată; altfel, să mute data „revizuire” din site/continut/conexe.json cu 6 luni."))
     return out
 
 

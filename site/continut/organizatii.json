@@ -1,0 +1,700 @@
+[
+ {
+  "n": "O01",
+  "id": "O01-partidul-sor",
+  "nume": "Partidul Politic „Șor”",
+  "categorie": "Partid politic (declarat neconstituțional)",
+  "organizatie": true,
+  "statut": "Organizație sancționată (SUA, Canada) · partid declarat neconstituțional",
+  "insigne": [
+   "Declarat neconstituțional · CC, 19.06.2023"
+  ],
+  "regimuri": [
+   "SUA",
+   "Canada"
+  ],
+  "entitate": "partid-sor",
+  "rezumat": "Partid condus de Ilan Șor (din 2016), declarat neconstituțional de Curtea Constituțională la 19.06.2023. Sancționat de SUA (26.10.2022) și Canada (30.05.2023). Conducători și foști membri ai săi figurează în registru; mai multe formațiuni au fost declarate de autorități succesoare ale sale.",
+  "motiv_monitorizare": "Organizație sancționată de SUA și Canada, declarată neconstituțională în 2023. Monitorizată ca structură comună a mai multor persoane din registru (conducere, finanțare, formațiuni considerate succesoare). Se urmăresc doar evenimentele publice și procedurile oficiale; pentru persoanele fizice se aplică prezumția de nevinovăție.",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "legat_de": [
+   "01-ilan-sor",
+   "06-marina-tauber",
+   "03-maria-albot",
+   "05-evghenia-gutul",
+   "10-nelli-parutenco"
+  ],
+  "portret": "O01-partidul-sor.jpg",
+  "logo": true,
+  "date_identificare": [
+   [
+    "Denumire",
+    "Partidul Politic „Șor” (rusă: Политическая партия «Шор»; engleză: Shor Party)"
+   ],
+   [
+    "Înființare",
+    "13.06.1998, ca Mișcarea social-politică „Ravnopravie” (Egalitate)"
+   ],
+   [
+    "Redenumire",
+    "03.10.2016 — Partidul „Șor”, președinte Ilan Șor"
+   ],
+   [
+    "Sediu",
+    "Orhei, str. Vasile Lupu 36"
+   ],
+   [
+    "Statut",
+    "Declarat neconstituțional de Curtea Constituțională, 19.06.2023"
+   ],
+   [
+    "Sancțiuni",
+    "SUA (OFAC, 26.10.2022); Canada (30.05.2023)"
+   ]
+  ],
+  "legaturi": [
+   {
+    "t": "01-ilan-sor",
+    "r": "președinte al partidului (din 2016)",
+    "d": 1,
+    "ev": "Ilan Șor este ales președinte al partidului în octombrie 2016, când formațiunea este redenumită Partidul „Șor” (Wikipedia). OFAC sancționează partidul ca fiind deținut sau controlat de Ilan Șor (Trezoreria SUA, 26.10.2022)."
+   },
+   {
+    "t": "06-marina-tauber",
+    "r": "vicepreședintă a partidului",
+    "d": 1,
+    "ev": "Fostă vicepreședintă a Partidului „Șor” (Decizia PESC 2025/824, fișa 06). Condamnată la 30.09.2025 pentru finanțarea ilegală a partidului; condamnarea a fost menținută în apel (Procuratura Anticorupție)."
+   },
+   {
+    "t": "03-maria-albot",
+    "r": "fostă deputată a partidului",
+    "d": 1,
+    "ev": "Fostă deputată a Partidului Politic „Șor”; Wikipedia o indică drept secretară generală a partidului."
+   },
+   {
+    "t": "05-evghenia-gutul",
+    "r": "condamnată pentru finanțarea partidului (nedefinitiv)",
+    "d": 0,
+    "ev": "Condamnată la 05.08.2025 la 7 ani pentru finanțarea ilegală a Partidului „Șor”; condamnarea menținută în apel la 28.05.2026 și contestată cu recurs la CSJ (Procuratura Anticorupție, CRJM)."
+   },
+   {
+    "t": "10-nelli-parutenco",
+    "r": "fostă trezorieră a partidului",
+    "d": 1,
+    "ev": "Fostă trezorieră a Partidului Politic „Șor”; învinuită în cauza privind finanțarea ilegală a partidului și anunțată în căutare, potrivit RISE Moldova (august 2025)."
+   },
+   {
+    "t": "victorie",
+    "r": "succesor, potrivit UE și instanței (nedefinitiv)",
+    "d": 0,
+    "ev": "Consiliul UE identifică Partidul „Victorie” drept succesor al fostului Partid „Șor” (Decizia PESC 2025/1435). La 22.07.2026, Curtea de Apel Centru a constatat calitatea de succesor și a dispus dizolvarea (Ministerul Justiției)."
+   },
+   {
+    "t": "sansa",
+    "r": "succesor, potrivit UE",
+    "d": 0,
+    "ev": "Consiliul UE descrie Partidul „Șansă” drept succesor al fostului Partid „Șor” (fișa 14, Decizia PESC 2025/1435)."
+   },
+   {
+    "t": "renastere",
+    "r": "succesor, potrivit instanței (nedefinitiv)",
+    "d": 0,
+    "ev": "La 22.07.2026, Curtea de Apel Centru a constatat calitatea de partid succesor al fostului Partid „Șor” și a dispus dizolvarea „Renaștere” (Ministerul Justiției)."
+   },
+   {
+    "t": "fasm",
+    "r": "succesor, potrivit UE",
+    "d": 0,
+    "ev": "Consiliul UE consideră FASM partid succesor al Partidului „Șor” (fișa 22); Ministerul Justiției a cerut la 11.08.2025 constatarea acestei calități și dizolvarea."
+   },
+   {
+    "t": "sua",
+    "r": "sancționat (OFAC, 26.10.2022)",
+    "d": 1,
+    "ev": "OFAC desemnează Shor Party în temeiul E.O. 14024, ca entitate deținută sau controlată de Ilan Șor (Trezoreria SUA, 26.10.2022)."
+   },
+   {
+    "t": "canada",
+    "r": "sancționat (30.05.2023)",
+    "d": 1,
+    "ev": "Canada include „Shor Party” în lista de sancțiuni privind Moldova la 30.05.2023 (Guvernul Canadei)."
+   }
+  ],
+  "biografie": [
+   {
+    "data": "13.06.1998",
+    "text": "Valerii Klimenko înființează Mișcarea social-politică „Ravnopravie” (Egalitate), formațiunea din care va rezulta Partidul „Șor”.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — Șor Party",
+      "url": "https://en.wikipedia.org/wiki/%C8%98or_Party"
+     },
+     {
+      "titlu": "Europa Liberă — Mișcarea „Ravnopravie”, 03.11.2014",
+      "url": "https://moldova.europalibera.org/a/26672559.html"
+     }
+    ]
+   },
+   {
+    "data": "2005",
+    "text": "La alegerile parlamentare obține 2,83% din voturi, fără mandate.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — Șor Party",
+      "url": "https://en.wikipedia.org/wiki/%C8%98or_Party"
+     }
+    ]
+   },
+   {
+    "data": "2015",
+    "text": "Îl propune pe Ilan Șor la funcția de primar al orașului Orhei; Ilan Șor câștigă din primul tur și devine figura principală a formațiunii.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — Șor Party",
+      "url": "https://en.wikipedia.org/wiki/%C8%98or_Party"
+     }
+    ]
+   },
+   {
+    "data": "03.10.2016",
+    "text": "Ilan Șor este ales președinte, iar formațiunea este redenumită Partidul „Șor”.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — Șor Party",
+      "url": "https://en.wikipedia.org/wiki/%C8%98or_Party"
+     }
+    ]
+   },
+   {
+    "data": "24.02.2019",
+    "text": "La alegerile parlamentare obține 8,32% și 7 mandate de deputat, intrând pentru prima dată în Parlament.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — Șor Party",
+      "url": "https://en.wikipedia.org/wiki/%C8%98or_Party"
+     }
+    ]
+   },
+   {
+    "data": "11.07.2021",
+    "text": "La alegerile parlamentare anticipate obține 5,74% și 6 mandate.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — Șor Party",
+      "url": "https://en.wikipedia.org/wiki/%C8%98or_Party"
+     }
+    ]
+   },
+   {
+    "data": "2022–2023",
+    "text": "Organizează protestele antiguvernamentale din 2022–2023.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — Șor Party",
+      "url": "https://en.wikipedia.org/wiki/%C8%98or_Party"
+     }
+    ]
+   },
+   {
+    "data": "26.10.2022",
+    "text": "Trezoreria SUA (OFAC) sancționează partidul, ca entitate deținută sau controlată de Ilan Șor. Potrivit OFAC, partidul s-ar fi coordonat cu reprezentanții altor oligarhi pentru a crea tulburări politice în Moldova.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Trezoreria SUA (OFAC) — comunicat 26.10.2022",
+      "url": "https://home.treasury.gov/news/press-releases/jy1049"
+     },
+     {
+      "titlu": "OFAC — acțiunile din 26.10.2022",
+      "url": "https://ofac.treasury.gov/recent-actions/20221026"
+     }
+    ]
+   },
+   {
+    "data": "08.11.2022",
+    "text": "Guvernul cere Curții Constituționale să constate neconstituționalitatea partidului, invocând promovarea intereselor unui stat străin și afectarea suveranității țării.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "DW — Ministerul Justiției sesizează Curtea Constituțională, 08.11.2022",
+      "url": "https://p.dw.com/p/4JCka"
+     },
+     {
+      "titlu": "Wikipedia — Șor Party",
+      "url": "https://en.wikipedia.org/wiki/%C8%98or_Party"
+     }
+    ]
+   },
+   {
+    "data": "13.04.2023",
+    "text": "Curtea de Apel majorează la 15 ani pedeapsa președintelui partidului, Ilan Șor, în dosarul fraudei bancare (condamnare rămasă definitivă, potrivit fișei 01).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "RFE/RL — pedeapsa lui Ilan Șor majorată la 15 ani, 13.04.2023",
+      "url": "https://www.rferl.org/a/moldova-shor-15-years-prison/32363349.html"
+     }
+    ]
+   },
+   {
+    "data": "01.05.2023",
+    "text": "Vicepreședinta partidului, Marina Tauber, este reținută pe Aeroportul Chișinău, fiind acuzată de finanțarea ilegală a partidului.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "RFE/RL — Marina Tauber reținută la aeroport, 01.05.2023",
+      "url": "https://www.rferl.org/a/moldova-tauber-shor-official-arrested-airport/32386939.html"
+     }
+    ]
+   },
+   {
+    "data": "30.05.2023",
+    "text": "Canada include „Shor Party” în lista sancțiunilor privind Moldova.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Guvernul Canadei — sancțiunile privind Moldova",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/moldova.aspx?lang=eng"
+     }
+    ]
+   },
+   {
+    "data": "19.06.2023",
+    "text": "Curtea Constituțională declară Partidul „Șor” neconstituțional. Deputații aleși pe listele lui își continuă mandatul ca neafiliați.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Europa Liberă — Partidul Șor declarat neconstituțional, 19.06.2023",
+      "url": "https://romania.europalibera.org/a/moldova-partidul-sor-declarat-ilegal-de-curtea-constitutionala/32465871.html"
+     },
+     {
+      "titlu": "Unimedia — decizia Curții Constituționale, 19.06.2023",
+      "url": "https://unimedia.info/ro/news/c340c25e978ce8cc/ultima-ora-partidul-sor-declarat-neconstitutional-de-inalta-curte.html"
+     },
+     {
+      "titlu": "Wikipedia — Șor Party",
+      "url": "https://en.wikipedia.org/wiki/%C8%98or_Party"
+     }
+    ]
+   },
+   {
+    "data": "31.07.2023",
+    "text": "Parlamentul interzice conducătorilor partidului dizolvat să candideze timp de 5 ani; în octombrie 2023, Curtea Constituțională declară neconstituțională prevederea din Codul electoral.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "RFE/RL — interdicția de a candida, 31.07.2023",
+      "url": "https://www.rferl.org/a/moldova-shor-party-ban-elections/32527748.html"
+     },
+     {
+      "titlu": "Moldova Live — Curtea Constituțională, 04.10.2023",
+      "url": "https://moldovalive.md/constitutional-court-alows-former-sor-party-members-to-run-in-elections/"
+     }
+    ]
+   },
+   {
+    "data": "08.08.2023",
+    "text": "Fostul jurnalist Alexei Lungu preia conducerea Partidului „Șansă”, descris de presă ca aflat pe orbita lui Ilan Șor.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Europa Liberă — „Șansa” lui Șor, 08.08.2023",
+      "url": "https://moldova.europalibera.org/a/sansa-lui-sor-un-nou-vechi-partid-pe-orbita-oligarhului-/32539397.html"
+     }
+    ]
+   },
+   {
+    "data": "26.03.2024",
+    "text": "Curtea Constituțională stabilește că persoanele legate de partidul declarat neconstituțional nu pot fi oprite să candideze.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Reuters — Curtea Constituțională, 26.03.2024",
+      "url": "https://www.reuters.com/world/europe/moldovan-court-strikes-down-law-barring-pro-russian-party-polls-2024-03-26/"
+     }
+    ]
+   },
+   {
+    "data": "aprilie 2024",
+    "text": "La Moscova este constituit blocul „Victorie/Pobeda”, pe care Consiliul UE îl asociază cu Ilan Șor; partidele lui sunt descrise în actele UE ca succesoare ale fostului Partid „Șor”.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "EUR-Lex — Decizia (PESC) 2025/1435",
+      "url": "https://eur-lex.europa.eu/eli/dec/2025/1435/oj"
+     },
+     {
+      "titlu": "EUR-Lex — Regulamentul (UE) 2025/1434",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/ALL/?uri=CELEX%3A32025R1434"
+     }
+    ]
+   },
+   {
+    "data": "05.08.2025",
+    "text": "Judecătoria Chișinău (sediul Buiucani) le condamnă pe Evghenia Guțul (7 ani) și pe Svetlana Popan, fostă secretară a partidului (6 ani), pentru finanțarea ilegală a Partidului „Șor”. Pentru Guțul, condamnarea a fost menținută în apel la 28.05.2026 și contestată cu recurs.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Procuratura Anticorupție — condamnarea Evgheniei Guțul și a secretarei PP „Șor”",
+      "url": "https://procuratura.md/anticoruptie/en/comunicate/comunicate-de-presa/evghenia-gutul-si-o-secretara-pp-sor-condamnate-la-7-si-6-ani-de"
+     },
+     {
+      "titlu": "IPN — Svetlana Popan condamnată, 05.08.2025",
+      "url": "https://ipn.md/svetlana-popan-a-fost-condamnata-la-6-ani-de-inchisoare/"
+     },
+     {
+      "titlu": "CRJM — dosarul 1ra-767/26",
+      "url": "https://anticoruptie.crjm.org/en/cases/1ra-76726"
+     }
+    ]
+   },
+   {
+    "data": "30.09.2025",
+    "text": "Marina Tauber este condamnată la 7 ani și 6 luni de închisoare, inclusiv pentru acceptarea finanțării ilegale a partidului (aprox. 195,5 milioane lei, potrivit procurorilor); este anunțată în căutare.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Procuratura Anticorupție — sentința Marinei Tauber, 30.09.2025",
+      "url": "https://procuratura.md/anticoruptie/comunicate/comunicate-de-presa/marina-tauber-fost-condamnata-la-7-ani-si-6-luni-de-inchisoare-peste"
+     },
+     {
+      "titlu": "Europa Liberă — Marina Tauber condamnată, 30.09.2025",
+      "url": "https://moldova.europalibera.org/a/33544896.html"
+     }
+    ]
+   },
+   {
+    "data": "22.07.2026",
+    "text": "Curtea de Apel Centru constată calitatea de succesori ai fostului Partid „Șor” pentru partidele „Victorie” și „Renaștere” și dispune dizolvarea lor (hotărâri care pot fi contestate la CSJ).",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Ministerul Justiției — dizolvarea și limitarea activității, 22.07.2026",
+      "url": "https://www.justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": "O02",
+  "id": "O02-adunarea-populara-gagauzia",
+  "nume": "Adunarea Populară a Găgăuziei",
+  "categorie": "Organ reprezentativ al UTA Găgăuzia",
+  "organizatie": true,
+  "statut": "Instituție a autonomiei · nesancționată",
+  "insigne": [
+   "Nesancționată · instituție a autonomiei"
+  ],
+  "regimuri": [],
+  "entitate": "adunarea",
+  "rezumat": "Organul reprezentativ și legislativ al Unității Teritoriale Autonome Găgăuzia (Halk Topluşu), cu 35 de deputați, sediul la Comrat. Nu este sancționată. Monitorizată pentru legăturile documentate cu persoane din registru și pentru alegerile din autonomie.",
+  "motiv_monitorizare": "Instituție publică a autonomiei găgăuze, nesancționată. Monitorizată pentru că foști deputați ai ei figurează în registru, pentru deciziile care au privit echipa bașcanei sancționate Evghenia Guțul și pentru legăturile cu Partidul „Șor” relatate de presă despre unii membri. Includerea nu reprezintă o constatare privind instituția; știrile obișnuite despre activitatea ei rămân doar în dosar.",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "legat_de": [
+   "04-ilia-uzun",
+   "31-ruslan-garbali",
+   "08-mihail-vlah",
+   "15-gheorghe-cavcaliuc"
+  ],
+  "portret": "O02-adunarea-populara-gagauzia.jpg",
+  "logo": true,
+  "date_identificare": [
+   [
+    "Denumire",
+    "Adunarea Populară a Găgăuziei (găgăuză: Gagauziyanın Halk Topluşu; rusă: Народное собрание Гагаузии)"
+   ],
+   [
+    "Temei legal",
+    "Legea nr. 344/1994 privind statutul juridic special al Găgăuziei (Gagauz-Yeri)"
+   ],
+   [
+    "Sediu",
+    "Comrat"
+   ],
+   [
+    "Componență",
+    "35 de deputați aleși pe 4 ani, în circumscripții uninominale"
+   ],
+   [
+    "Ultimele alegeri",
+    "15 și 29.11.2026"
+   ],
+   [
+    "Site oficial",
+    "halktoplushu.md"
+   ]
+  ],
+  "legaturi": [
+   {
+    "t": "gagauzia",
+    "r": "organ reprezentativ al autonomiei",
+    "d": 1,
+    "ev": "Organul reprezentativ și legislativ al UTA Găgăuzia, potrivit Legii nr. 344/1994 (Wikipedia)."
+   },
+   {
+    "t": "04-ilia-uzun",
+    "r": "fost deputat (2012–2023)",
+    "d": 1,
+    "ev": "Ilia Uzun a exercitat trei mandate de deputat în Adunarea Populară a Găgăuziei, în 2012–2023 (RISE Moldova, fișa 04)."
+   },
+   {
+    "t": "31-ruslan-garbali",
+    "r": "fost deputat",
+    "d": 1,
+    "ev": "Ruslan Garbali a fost ales în Adunarea Populară în 2016, din partea PSRM (Moldova Curată, profil de candidat, fișa 31)."
+   },
+   {
+    "t": "08-mihail-vlah",
+    "r": "numire neaprobată de Adunare",
+    "d": 0,
+    "ev": "Consiliul UE consemnează că numirea lui Mihail Vlah ca adjunct al bașcanului nu a fost aprobată de Adunarea Populară a Găgăuziei (Regulamentul UE 2024/2700, poziția 16)."
+   },
+   {
+    "t": "15-gheorghe-cavcaliuc",
+    "r": "partidul PACE, exclus de la alegerile din 2026",
+    "d": 0,
+    "ev": "Președintele Adunării, Valentin Gaidarji, a candidat anterior cu sprijinul partidului PACE, condus de Gheorghe Cavcaliuc; PACE a fost exclus de la alegerile pentru Adunarea Populară, iar Gaidarji a părăsit partidul la 04.09.2026 (Moldova 1, NewsMaker, Ziarul de Gardă)."
+   },
+   {
+    "t": "pace",
+    "r": "partid exclus de la alegerile din 2026",
+    "d": 0,
+    "ev": "La 01.09.2026, NewsMaker relatează că PACE rămâne în afara cursei pentru Adunarea Populară și că va ataca decizia CEC în instanță."
+   },
+   {
+    "t": "01-ilan-sor",
+    "r": "legătură indirectă, potrivit presei",
+    "d": 0,
+    "ev": "Potrivit Nokta, citată de Moldova 1 (03.07.2026), compania „Zegor Grup”, fondată de președintele Adunării, Valentin Gaidarji, ar fi sponsorizat proiectul GagauziyaLand, în baza unui acord cu asociația „Oguz Land”, afiliată lui Ilan Șor."
+   },
+   {
+    "t": "comitet",
+    "r": "instituție a autonomiei",
+    "d": 1,
+    "ev": "Comitetul Executiv este organul executiv permanent al autonomiei, a cărui componență este aprobată de Adunarea Populară (Legea nr. 344/1994)."
+   },
+   {
+    "t": "psrm",
+    "r": "8 mandate în noua componență",
+    "d": 1,
+    "ev": "La alegerile din 15 și 29.11.2026, PSRM a obținut 8 din cele 35 de mandate (Cotidianul, Deschide.md)."
+   }
+  ],
+  "biografie": [
+   {
+    "data": "23.12.1994",
+    "text": "Parlamentul adoptă Legea nr. 344 privind statutul juridic special al Găgăuziei (Gagauz-Yeri), care instituie Adunarea Populară ca organ reprezentativ al autonomiei.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Legea nr. 344/1994 privind statutul juridic special al Găgăuziei (arhivă)",
+      "url": "https://web.archive.org/web/20190907002731/http://lex.justice.md/viewdoc.php?action=view&view=doc&id=311656&lang=1"
+     },
+     {
+      "titlu": "Wikipedia — People's Assembly of Gagauzia",
+      "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Gagauzia"
+     }
+    ]
+   },
+   {
+    "data": "octombrie 1995",
+    "text": "Prima legislatură; Petru Pașalî devine președintele Adunării.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — People's Assembly of Gagauzia",
+      "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Gagauzia"
+     }
+    ]
+   },
+   {
+    "data": "2012",
+    "text": "Valentin Gaidarji, antreprenor din satul Carbalia, raionul Vulcănești, devine deputat (reales ulterior).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Moldova 1 — APG și-a ales un nou președinte, 03.07.2026",
+      "url": "https://moldova1.md/p/79929/adunarea-populara-a-gagauziei-si-a-ales-un-nou-presedinte-legaturile-lui-valentin-gaidarji-cu-sor"
+     }
+    ]
+   },
+   {
+    "data": "2012–2023",
+    "text": "Ilia Uzun, persoană inclusă ulterior în registru, exercită trei mandate de deputat.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "RISE Moldova — profil Ilia Uzun",
+      "url": "https://profiles.rise.md/profile.php?id=260920110921"
+     }
+    ]
+   },
+   {
+    "data": "04.02.2022",
+    "text": "Dmitri Constantinov este ales președinte al Adunării (al doilea mandat, după 2012–2017).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — People's Assembly of Gagauzia",
+      "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Gagauzia"
+     }
+    ]
+   },
+   {
+    "data": "14.10.2024",
+    "text": "Consiliul UE consemnează, în motivarea sancționării lui Mihail Vlah, că numirea acestuia ca adjunct al bașcanului nu a fost aprobată de Adunarea Populară.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "EUR-Lex — Regulamentul de punere în aplicare (UE) 2024/2700",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2700/oj"
+     }
+    ]
+   },
+   {
+    "data": "noiembrie 2025",
+    "text": "Expiră mandatul legislaturii; alegerile nu pot fi organizate la timp, pe fondul disputei privind aplicarea noului Cod electoral.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Moldova 1 — APG și-a ales un nou președinte, 03.07.2026",
+      "url": "https://moldova1.md/p/79929/adunarea-populara-a-gagauziei-si-a-ales-un-nou-presedinte-legaturile-lui-valentin-gaidarji-cu-sor"
+     }
+    ]
+   },
+   {
+    "data": "27.11.2025",
+    "text": "Nicolai Ormanji devine președinte interimar, după plecarea lui Dmitri Constantinov.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — People's Assembly of Gagauzia",
+      "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Gagauzia"
+     },
+     {
+      "titlu": "Moldova 1 — APG și-a ales un nou președinte, 03.07.2026",
+      "url": "https://moldova1.md/p/79929/adunarea-populara-a-gagauziei-si-a-ales-un-nou-presedinte-legaturile-lui-valentin-gaidarji-cu-sor"
+     }
+    ]
+   },
+   {
+    "data": "2026",
+    "text": "Fostul președinte Dmitri Constantinov este condamnat de Judecătoria Comrat la 12 ani de închisoare pentru abuz de serviciu și delapidare (prejudiciu de peste 46 de milioane de lei) și este dat în urmărire, inclusiv prin Interpol.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Moldova 1 — APG și-a ales un nou președinte, 03.07.2026",
+      "url": "https://moldova1.md/p/79929/adunarea-populara-a-gagauziei-si-a-ales-un-nou-presedinte-legaturile-lui-valentin-gaidarji-cu-sor"
+     }
+    ]
+   },
+   {
+    "data": "22.03 și 21.06.2026",
+    "text": "Ambele date stabilite pentru alegerea noii Adunări sunt anulate succesiv de instanțe, pentru nerespectarea prevederilor privind autoritatea electorală.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Moldova 1 — APG și-a ales un nou președinte, 03.07.2026",
+      "url": "https://moldova1.md/p/79929/adunarea-populara-a-gagauziei-si-a-ales-un-nou-presedinte-legaturile-lui-valentin-gaidarji-cu-sor"
+     }
+    ]
+   },
+   {
+    "data": "03.07.2026",
+    "text": "Deputații aprobă demisia lui Nicolai Ormanji și îl aleg președinte pe Valentin Gaidarji, singurul candidat. Presa relatează că o companie fondată de el ar fi sponsorizat un proiect asociat lui Ilan Șor.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Moldova 1 — APG și-a ales un nou președinte, 03.07.2026",
+      "url": "https://moldova1.md/p/79929/adunarea-populara-a-gagauziei-si-a-ales-un-nou-presedinte-legaturile-lui-valentin-gaidarji-cu-sor"
+     },
+     {
+      "titlu": "Pro TV Chișinău — Valentin Gaidarji ales președinte",
+      "url": "https://protv.md/politic/valentin-gaidarji-ales-presedinte-al-adunarii-populare-a-gagauziei---2762163.html"
+     }
+    ]
+   },
+   {
+    "data": "01.09.2026",
+    "text": "Comisia Electorală Centrală fixează alegerile pentru bașcan și pentru Adunarea Populară la 15.11.2026; partidul PACE rămâne în afara cursei.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Moldova 1 — alegerile din Găgăuzia fixate pentru 15.11, 02.09.2026",
+      "url": "https://moldova1.md/p/84395/moldova-sets-gagauzia-governor-vote-for-nov-15-amid-local-deadlock"
+     },
+     {
+      "titlu": "NewsMaker — PACE rămâne în afara cursei pentru Adunarea Populară, 01.09.2026",
+      "url": "https://newsmaker.md/ro/gaidarji-r%C4%83m%C3%A2ne-%C3%AEn-afara-cursei-pentru-adunarea-popular%C4%83-partidul-lui-cavcaliuc-va-ataca-decizia-cec-%C3%AEn-instan%C8%9B%C4%83"
+     }
+    ]
+   },
+   {
+    "data": "04.09.2026",
+    "text": "Președintele Adunării, Valentin Gaidarji, anunță că părăsește partidul PACE al lui Gheorghe Cavcaliuc.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ziarul de Gardă — Gaidarji pleacă din partidul lui Cavcaliuc, 04.09.2026",
+      "url": "https://www.zdg.md/stiri/presedintele-adunarii-populare-a-gagauziei-pleaca-din-partidul-lui-cavcaliuc-dupa-ce-acesta-a-fost-exclus-de-pe-lista-formatiunilor-care-pot-participa-la-alegerile-din-gagauzia-si-vine-cu-acuzatii/"
+     }
+    ]
+   },
+   {
+    "data": "09.10.2026",
+    "text": "După ce Curtea Constituțională stabilește că legislația națională prevalează asupra celei regionale, directorul SIS declară că Rusia a pierdut capacitatea de a controla alegerile din autonomie.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Știri.md — Șeful SIS despre alegerile din Găgăuzia, 09.10.2026",
+      "url": "https://stiri.md/article/politica/seful-sis-rusia-a-pierdut-capacitatea-de-a-controla-alegerile-din-gagauzia"
+     }
+    ]
+   },
+   {
+    "data": "15.11.2026",
+    "text": "Primul tur: 13 din 35 de deputați aleși; Promo-LEX documentează 124 de incidente.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia — alegerile generale din Găgăuzia, 2026",
+      "url": "https://en.wikipedia.org/wiki/2026_Gagauz_general_election"
+     },
+     {
+      "titlu": "Radio Moldova — Promo-LEX: 124 de incidente, 16.11.2026",
+      "url": "https://radiomoldova.md/p/89866/alegerile-din-gagauzia-marcate-de-nereguli-promo-lex-a-documentat-124-de-incidente"
+     }
+    ]
+   },
+   {
+    "data": "29.11.2026",
+    "text": "Al doilea tur. Noua componență: 26 de deputați independenți, 8 PSRM și 1 MAN.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Cotidianul — noua componență a Adunării Populare",
+      "url": "https://cotidianul.md/43722/noua-componenta-a-adunarii-populare-a-gagauziei-26-de-independenti-opt-socialisti-si-un-reprezentant-al-man/"
+     },
+     {
+      "titlu": "Deschide.md — 26 de independenți, 8 socialiști, 1 MAN",
+      "url": "https://www.deschide.md/alegerile-in-adunarea-populara-a-gagauziei-26-de-independenti-opt-socialisti-si-un-reprezentant-man"
+     },
+     {
+      "titlu": "Wikipedia — People's Assembly of Gagauzia",
+      "url": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Gagauzia"
+     }
+    ]
+   }
+  ]
+ }
+]

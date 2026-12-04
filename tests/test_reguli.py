@@ -496,5 +496,30 @@ for _o, _u, _w in [("", "https://procuratura.gov.md/x", "A1"), ("", "https://eur
     check(f"nivel {_w}: {_o or _u}", m.source_level(_o, _u), _w)
 check("nivelul apare în mesaj", "<code>A4</code>" in m.fmt_news(ev, mt), True)
 
+# 30. 04.12.2026: organizațiile monitorizate (O01 Partidul Șor, O02 Adunarea Populară a Găgăuziei)
+_auto = json.load(open(os.path.join(os.path.dirname(m.__file__), "data", "persoane_auto.json"), encoding="utf-8"))
+_org = [p for p in _auto["persoane"] if str(p.get("n", "")).startswith("O")]
+mo = m.Matcher(persons + _org)
+for _t, _w in [("Partidului Șor i-au fost confiscate bunurile", [1, "O01"]), ("Fostul partid «Șor» a finanțat protestele", [1, "O01"]),
+               ("Бывшие члены партии «Шор» создали блок", [1, "O01"]), ("Shor Party sanctioned by Canada", ["O01"]),
+               ("Ilan Șor a vorbit la Moscova", [1]), ("Eastern Shore news", []),
+               ("Adunarea Populară a Găgăuziei a adoptat bugetul", ["O02"]), ("Deputații Adunării Populare au votat la Comrat", ["O02"]),
+               ("Народное собрание Гагаузии собралось на сессию", ["O02"]), ("Народное собрание Болгарии приняло закон", []),
+               ("Adunarea Populară Națională a Chinei", [])]:
+    check(f"organizații: „{_t}”", mo.in_text(_t), _w)
+check("Adunarea Populară: știrile obișnuite doar în dosar", mo.doar_dosar, {"O02"})
+m.NAME_FIX.clear()
+m.set_name_fix(persons + _org)
+check("organizațiile nu produc corecturi de nume (Adunării ≠ Adunarea)", [k for k in m.NAME_FIX if k.startswith(("Adun", "Partid"))], [])
+_q = dict(m.feed_urls({"per_person": True, "url": "x?q={q}"}, _org))
+check("Google News caută și forma „Partidului Șor”", "Partidului" in m.urllib.parse.unquote(_q["O01"]), True)
+_a = {"persoane": [{"n": "A01", "name": "a"}, {"n": "A02", "name": "b"}, {"n": "O01", "name": "c"}, {"n": "O02", "name": "d"}],
+      "propuse": [{"name": "Ion Popescu", "variants": ["Ion Popescu"]}], "aprobate": ["Ion Popescu"], "excluse": []}
+check("aprobarea unei persoane după organizații dă A03", m.apply_approvals(_a)[0]["n"], "A03")
+_f2 = os.path.join(tempfile.mkdtemp(), "organizatii.json")
+json.dump([{"id": "O09-x", "nume": "Org X", "organizatie": True, "revizuire": "2027-06-04"}], open(_f2, "w", encoding="utf-8"))
+_r = m.review_alerts({}, _d("2027-06-04"), _f2)
+check("memento de revizuire pentru organizații", len(_r) == 1 and "organizație" in _r[0] and "organizatii.json" in _r[0], True)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
