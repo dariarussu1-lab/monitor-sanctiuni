@@ -546,5 +546,70 @@ json.dump([{"id": "O09-x", "nume": "Org X", "organizatie": True, "revizuire": "2
 _r = m.review_alerts({}, _d("2027-06-04"), _f2)
 check("memento de revizuire pentru organizații", len(_r) == 1 and "organizație" in _r[0] and "organizatii.json" in _r[0], True)
 
+# 04.12.2026: listele oficiale nu publică prima citire a entităților noi și nici desemnările vechi;
+# blocurile sunt narative și grupate; stil „Onest Light”; sursa căzută → alternativă sau nepublicat
+check("Onest Light: litere bold unicode → text obișnuit, fără emoji",
+      m.onest_clean("⚖️ ⚖️ 𝗔𝘀𝘁𝗮𝘇𝗶, 𝟒 𝗱𝗲𝗰𝗲𝗺𝗯𝗿𝗶𝗲 🔥🔥 #urgent"), "Astazi, 4 decembrie")
+check("Onest Light: MAJUSCULELE devin text normal", m.onest_clean("ULTIMA ORĂ!!! ȘOR A FOST CONDAMNAT"),
+      "Ultima oră! șor a fost condamnat")
+_src = {"key": "ofac", "label": "SUA · OFAC SDN", "parser": "x", "url": ""}
+_today = m.dt.date.today()
+_recs = [{"id": "R1", "names": ["SHOR, Ilan"], "programme": "RUSSIA", "date": _today.isoformat(), "details": {}, "url": "https://o/1"},
+         {"id": "R2", "names": ["SHOR, Ilan Miron"], "programme": "RUSSIA", "date": "2022-10-26", "details": {}, "url": "https://o/2"}]
+m.PARSERS["x"] = lambda data, cfg: [dict(r) for r in _recs]
+_fetch = m.fetch
+m.fetch = lambda url, timeout=60, retries=3: b""
+_p_old = [p for p in persons if p["n"] != 1]
+_st = {}
+m.run_sanctions_list(_src, m.Matcher(_p_old), _st)  # instantaneu fără Ilan Șor
+_ev, _note = m.run_sanctions_list(_src, mt, _st)  # Ilan Șor abia adăugat în monitorizare
+check("prima citire a unei entități nou urmărite nu se publică", (_ev, "prima citire" in _note), ([], True))
+_recs.append({"id": "R3", "names": ["SHOR, Ilan M."], "programme": "RUSSIA", "date": _today.isoformat(), "details": {}, "url": "https://o/3"})
+_recs.append({"id": "R4", "names": ["SHOR, I."], "programme": "RUSSIA", "date": "2023-05-30", "details": {}, "url": "https://o/4"})
+_recs[3]["names"] = ["SHOR, Ilan Mironovich"]
+_ev, _note = m.run_sanctions_list(_src, mt, _st)
+check("desemnare veche apărută acum: nepublicată, cea de azi: publicată", (len(_ev), "R3" in str(_ev), "2023" in str(_ev)),
+      (1, False, False))
+check("bloc narativ cu steag, țară și link pe numele listei",
+      ("🇺🇸 <b>SUA a inclus Ilan Șor în lista SDN a OFAC</b>" in _ev[0]["text"], '<a href="https://o/3">lista SDN a OFAC</a>' in _ev[0]["text"],
+       "Data desemnării: " + _today.strftime("%d.%m.%Y") in _ev[0]["text"], "Sursa oficială" in _ev[0]["text"]),
+      (True, True, True, False))
+_recs += [{"id": f"G{i}", "names": [f"SHOR, Ilan Grup{i}"], "programme": "CYBER4", "date": _today.isoformat(), "details": {},
+           "url": "https://o/g"} for i in range(3)]
+_ev, _ = m.run_sanctions_list(_src, mt, _st)
+check("mai multe înregistrări ale aceleiași entități = un singur bloc", (len(_ev), "3 înregistrări" in _ev[0]["text"]), (1, True))
+_p_less = [p for p in persons if p["n"] != 1]
+_ev, _ = m.run_sanctions_list(_src, m.Matcher(_p_less), _st)
+check("o entitate scoasă din monitorizare nu apare ca „scoasă din listă”", _ev, [])
+m.fetch = _fetch
+
+_alive = m._alive
+m._alive = lambda u: u if "bun" in u else ""
+_e1 = {"type": "news", "persons": [1], "item": {"title": "t", "link": "https://mort.md/1", "primary": []},
+       "rec": {"also_links": [{"outlet": "Alt Site", "link": "https://bun.md/2"}]}}
+_e2 = {"type": "news", "persons": [1], "item": {"title": "t", "link": "https://mort.md/3", "primary": []}, "rec": {}}
+_e3 = {"type": "news", "persons": [1], "item": {"title": "t", "link": "https://t.me/x/1", "tg": "x"}, "rec": {}}
+_old_env = os.environ.pop("MONITOR_NO_LINKCHECK", None)
+_n = m.ensure_sources([_e1, _e2, _e3])
+if _old_env:
+    os.environ["MONITOR_NO_LINKCHECK"] = _old_env
+m._alive = _alive
+check("sursa căzută: se folosește altă publicație care a scris același lucru",
+      (_e1["item"].get("article"), _e1["item"].get("outlet"), _e1.get("quiet")), ("https://bun.md/2", "Alt Site", None))
+check("sursa căzută fără alternativă: nu se publică", (_e2.get("quiet"), _n), ("sursa", 1))
+check("postarea Telegram nu e verificată din nou", _e3.get("quiet"), None)
+
+_e = {"type": "news", "persons": [5], "rec": {}, "item": {"title": "𝗦𝗢𝗥𝗔 𝗘𝗩𝗚𝗛𝗘𝗡𝗜𝗘𝗜 🔥 a mulțumit", "link": "https://t.me/a/1",
+      "outlet": "Telegram · A", "tg": "a", "summary": "𝗦𝗢𝗥𝗔 𝗘𝗩𝗚𝗛𝗘𝗡𝗜𝗘𝗜 🔥 a mulțumit. Ea a scris că familia cere grațierea. Alte detalii."}}
+os.environ["MONITOR_NO_TRANSLATE"] = "1"
+_rav = m.onest_apply([_e], mt, {}, {})
+_line = m.fmt_tg_line(_e, mt)
+check("Telegram: titlu fără unicode bold/emoji și descriere narativă",
+      ("𝗦" in _line, "🔥" in _line, "familia cere grațierea" in _line, "scrie <a" in _line), (False, False, True, True))
+check("RAV: bloc cu Riscuri/Amenințări/Vulnerabilități bold",
+      m.rav_block({"riscuri": "r", "amenintari": "a", "vulnerabilitati": "v"}).count("<b>"), 4)
+_msg = m.digest_message([_e], "H", "", mt, tail=m.rav_block({"riscuri": "r", "amenintari": "a", "vulnerabilitati": "v"}))
+check("evaluarea RAV la finalul mesajului", _msg.rstrip().endswith("<b>Vulnerabilități:</b> v"), True)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

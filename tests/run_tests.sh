@@ -3,7 +3,7 @@
 set -e
 D=$(cd "$(dirname "$0")" && pwd); F=$D/fixtures; T=$(mktemp -d)
 # testul lucrează doar în folderul temporar: nu atinge dosarele reale (data/) și nici outbox/
-export MONITOR_DATA=$T/data MONITOR_OUTBOX=$T/outbox MONITOR_NO_TRANSLATE=1  # fără rețea: traducerea se testează separat
+export MONITOR_DATA=$T/data MONITOR_OUTBOX=$T/outbox MONITOR_NO_TRANSLATE=1 MONITOR_NO_LINKCHECK=1  # fără rețea: traducerea se testează separat
 
 mk() { sed "s#@V@#$1#g" > $T/config.json <<JSON
 {"mode":"digest","footer":"test","sources":[
