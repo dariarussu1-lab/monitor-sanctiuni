@@ -1,0 +1,52 @@
+# Corecturile de ton trimise din pagina „Trend știri” (butonul „Trimite spre învățare” deschide un issue GitHub).
+# Când DOAR proprietara repo-ului deschide un issue cu titlul „Corectură ton…”:
+#   1. corecturile intră în site/continut/ton_manual.json (au întotdeauna ultimul cuvânt);
+#   2. se învață expresii din toate corecturile (site/continut/ton_invatat.json);
+#   3. Claude Haiku recitește titlurile cu corecturile ca exemple (site/continut/ton_ai.json; cost: sub 1 cent);
+#   4. se salvează, Cloudflare reconstruiește site-ul, issue-ul primește un rezumat și se închide.
+# Manual (Actions → ton-corecturi → Run workflow): reînvață tot, fără corecturi noi.
+name: ton-corecturi
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: ton-corecturi
+jobs:
+  invata:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Corectură ton')) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      R: ${{ github.repository }}
+      N: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install --quiet "anthropic>=2.15,<3"
+      - name: Aplică și învață
+        run: |
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
+          if [ -n "$N" ]; then ARG="--issue $GITHUB_EVENT_PATH"; else ARG="--tot"; fi
+          # dacă între timp monitorizarea a salvat ceva, refacem pe versiunea nouă (corecturile vin din issue, nu se pierd)
+          for i in 1 2 3 4; do
+            git fetch --quiet origin "${GITHUB_REF_NAME:-main}" && git reset --hard --quiet FETCH_HEAD
+            python3 -I site/ton_invata.py $ARG --rezumat /tmp/rezumat.md
+            git add site/continut/ton_manual.json site/continut/ton_invatat.json site/continut/ton_ai.json 2>/dev/null || true
+            git diff --cached --quiet && break
+            git commit --quiet -m "ton: corecturi și învățare $(date -u +%F_%H%M)"
+            git push --quiet origin "HEAD:${GITHUB_REF_NAME:-main}" && break
+            sleep $((i * 10))
+          done
+      - name: Răspunde în issue și îl închide
+        if: ${{ always() && github.event_name == 'issues' }}
+        run: |
+          [ -s /tmp/rezumat.md ] || echo "Nu am putut aplica corecturile (vezi jurnalul rulării)." > /tmp/rezumat.md
+          gh api "repos/$R/issues/$N/comments" -F body=@/tmp/rezumat.md --silent
+          gh api -X PATCH "repos/$R/issues/$N" -f state=closed -f state_reason=completed --silent

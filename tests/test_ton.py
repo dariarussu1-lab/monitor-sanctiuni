@@ -1,0 +1,51 @@
+"""Teste offline pentru tonul știrilor (site/ton.py) și învățarea din corecturi (site/ton_invata.py)."""
+import json
+import os
+import sys
+import tempfile
+
+D = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(D, "..", "site"))
+import ton  # noqa: E402
+import ton_invata as ti  # noqa: E402
+
+T = tempfile.mkdtemp()
+ti.F_MANUAL, ti.F_AI, ti.F_INV = (os.path.join(T, f) for f in ("ton_manual.json", "ton_ai.json", "ton_invatat.json"))
+
+# 1. ordinea: corectura ta > Claude > cuvinte-cheie
+with open(ti.F_MANUAL, "w") as fh:
+    json.dump({"_cum": "x", "L1": "pozitiv", "L2": {"ton": "neutru"}}, fh)
+with open(ti.F_AI, "w") as fh:
+    json.dump({"_exemple": "a", "L1": {"ton": "neg", "incredere": 0.9}, "L3": {"ton": "poz", "incredere": 0.4}}, fh)
+ton.incarca_manual(T)
+assert ton.ton_det({"link": "L1", "titlu": "a fost reținut"})[::2] == ("poz", "m")
+assert ton.ton_det({"link": "L3", "titlu": "a fost reținut"})[::2] == ("poz", "a")
+assert ton.ton_det({"link": "X", "titlu": "nimic", "_alte": [{"link": "L2"}]})[::2] == ("neu", "m")
+assert ton.ton_det({"link": "X", "titlu": "Șor a fost reținut"})[::2] == ("neg", "k")
+assert abs(ton.incredere({"link": "L3"}) - 0.4) < 1e-9 and ton.incredere({"link": "L1"}) == 1.0
+
+# 2. corecturi din issue: doar linkuri cunoscute; „auto” șterge corectura
+ev = os.path.join(T, "ev.json")
+with open(ev, "w") as fh:
+    json.dump({"issue": {"body": 'x\n```json\n[{"link":"A1","ton":"negativ"},{"link":"NU","ton":"pozitiv"},{"link":"L1","ton":"auto"}]\n```'}}, fh)
+cor = ti.corecturi_din_issue(ev)
+art = {"A1": {"titlu": "Miss Moldova a învins", "persoane": ["X"], "data": "2026-12-01", "publicatie": "p", "original": ""}}
+ap, nec = ti.aplica_corecturi(cor, art)
+m = json.load(open(ti.F_MANUAL))
+assert m["A1"]["ton"] == "negativ" and "L1" not in m and nec == ["NU"], m
+
+# 3. expresii învățate: doar din zile diferite, iar „neutru” anulează cuvintele-cheie, nu le înlocuiește orbește
+ex = [{"link": "E%d" % i, "ton": "neu", "titlu": t, "persoane": [], "corectat": ""} for i, t in enumerate([
+    "Concurs de frumusețe: Miss Moldova a fost arestată în inimile tuturor",
+    "Alt concurs de frumusețe, aceeași poveste: a fost arestată în inimile publicului",
+    "Concurs de frumusețe la Bălți"])]
+m = {e["link"]: {"ton": "neutru", "titlu": e["titlu"], "data": "2026-12-0%d" % (i + 1)} for i, e in enumerate(ex)}
+with open(ti.F_MANUAL, "w") as fh:
+    json.dump(m, fh)
+inv = ti.invata_expresii(ex)
+assert any(e["expresie"] == "inimile" for e in inv["neu"]) or any("frumusete" in e["expresie"] for e in inv["neu"]), inv
+ton.incarca_manual(T)
+ton.INVATAT = {"neu": ["concurs de frumusete"], "neg": [], "poz": []}
+assert ton.clasifica("Concurs de frumusețe: finalista arestată")[0] == "neu"
+assert ton.clasifica("Șor a fost reținut, arestat și condamnat pentru fraude")[0] == "neg"
+print("test_ton: OK")
