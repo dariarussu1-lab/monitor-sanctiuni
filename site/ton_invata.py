@@ -433,7 +433,7 @@ def main():
     ton.incarca_manual(CONT)
     _, msg = clasifica_ai(art, ex, doar_noi=a.nou and not a.issue and not a.tot, persoane=None if a.tot else persoane)
     rez.append("🤖 " + msg + ".")
-    rez.append("Site-ul se actualizează singur în câteva minute.")
+    rez.append("Site-ul se actualizează automat în câteva minute.")
     text = "\n".join(rez)
     print(text)
     if a.rezumat:
