@@ -1,0 +1,31 @@
+{
+  "n": "O01",
+  "id": "O01-partidul-sor",
+  "name": "Partidul Șor",
+  "variants": [
+    "Partidul Șor",
+    "Partidului Șor",
+    "Partid Șor",
+    "Partidul Politic Șor",
+    "Partidului Politic Șor",
+    "Партия Шор",
+    "Политическая партия Шор",
+    "Shor Party",
+    "Șor Party"
+  ],
+  "category": "Partid politic (declarat neconstituțional)",
+  "summary": "Partid condus de Ilan Șor (din 2016), declarat neconstituțional de Curtea Constituțională la 19.06.2023. Sancționat de SUA (26.10.2022) și Canada (30.05.2023). Conducători și foști membri ai săi figurează în registru; mai multe formațiuni au fost declarate de autorități succesoare ale sale.",
+  "organizatie": true,
+  "conex": true,
+  "sources": [
+    "https://en.wikipedia.org/wiki/%C8%98or_Party",
+    "https://home.treasury.gov/news/press-releases/jy1049",
+    "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/moldova.aspx?lang=eng",
+    "https://romania.europalibera.org/a/moldova-partidul-sor-declarat-ilegal-de-curtea-constitutionala/32465871.html",
+    "https://www.justice.gov.md/ro/content/urma-cererilor-depuse-de-ministerul-justitiei-curtea-de-apel-centru-dispus-sanctiuni",
+    "https://procuratura.md/anticoruptie/en/comunicate/comunicate-de-presa/evghenia-gutul-si-o-secretara-pp-sor-condamnate-la-7-si-6-ani-de",
+    "https://procuratura.md/anticoruptie/comunicate/comunicate-de-presa/marina-tauber-fost-condamnata-la-7-ani-si-6-luni-de-inchisoare-peste",
+    "https://eur-lex.europa.eu/eli/dec/2025/1435/oj"
+  ],
+  "registry_edition": "04.12.2026"
+}

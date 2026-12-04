@@ -1,4 +1,4 @@
-"""Verifică linkurile surselor din site (biografii, persoane conexe, conturi, fișe) și semnalează sursele moarte.
+"""Verifică linkurile surselor din site (biografii, persoane conexe, organizații, conturi, fișe) și semnalează sursele moarte.
 
 Rulare: din GitHub Actions („verifica-linkuri”), pentru că doar acolo există acces la internet. Rezultatul:
 - data/rapoarte/linkuri.md (lista completă: moarte, blocate pentru roboți, funcționale);
@@ -48,7 +48,7 @@ def _walk(obj, where, out):
 def collect():
     """URL → locurile unde apare (ex. „biografie 05-evghenia-gutul”)."""
     out = {}
-    for name, label in (("biografii.json", "biografie"), ("conexe.json", "persoană conexă"), ("conturi.json", "conturi")):
+    for name, label in (("biografii.json", "biografie"), ("conexe.json", "persoană conexă"), ("organizatii.json", "organizație"), ("conturi.json", "conturi")):
         try:
             data = json.load(open(os.path.join(CONT, name), encoding="utf-8"))
         except (OSError, ValueError):

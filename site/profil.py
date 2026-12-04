@@ -104,7 +104,7 @@ def tl_item(k, e, noduri):
             % (e["d"][:4], k, d, _chip_sursa(k, e), corp))
 
 
-def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, registre_rows, disclaimer, azi, subiecte=None, conex=False, bio=None, conturi=None, regimuri_liste=None, presa_ev=None):
+def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, registre_rows, disclaimer, azi, subiecte=None, conex=False, bio=None, conturi=None, regimuri_liste=None, presa_ev=None, org=False):
     pid = c["id"]
     noduri = {n["id"]: n for n in cx.get("noduri", [])}
     tipuri = cx.get("tipuri", {})
@@ -113,7 +113,9 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
     regimuri = sorted({REGIM.get(other(l), noduri.get(other(l), {}).get("nume", ""))
                        for l in mine if noduri.get(other(l), {}).get("tip") == "sanctiuni"})
     regimuri = sorted(set(regimuri) | set(regimuri_liste or ()))  # + listele oficiale citite de monitor
-    if conex:  # o persoană conexă nu are regimuri de sancțiuni, chiar dacă fișa menționează UE
+    if org:  # organizație: doar sancțiunile ei înseși (din organizatii.json și din listele oficiale), nu ale membrilor din fișă
+        regimuri = sorted(set(c.get("regimuri") or ()) | set(regimuri_liste or ()))
+    elif conex:  # o persoană conexă nu are regimuri de sancțiuni, chiar dacă fișa menționează UE
         regimuri = []
     evs = sorted([e for e in cx.get("evenimente", []) if e.get("p") == pid], key=lambda e: e.get("d", ""), reverse=True)
     pev = presa_ev or []  # subiectele de presă ca evenimente datate (build.evenimente_presa), cele mai noi întâi
@@ -122,7 +124,9 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
 
     # ---------------- antet
     badges = "".join('<span class="bdg red">%s Sancțiuni %s</span>' % (ic("shield", "ic s"), E(r)) for r in regimuri)
-    if conex:  # persoană conexă: nu este sancționată
+    if org:  # organizație monitorizată: insignele ei (ex. „Declarat neconstituțional”) + sancțiunile proprii, dacă are
+        badges += "".join('<span class="bdg">%s</span>' % E(x) for x in c.get("insigne", []))
+    elif conex:  # persoană conexă: nu este sancționată
         badges = '<span class="bdg">Nesancționat · vizat indirect</span>'
     badges += '<span class="bdg">%s</span>' % E(c.get("categorie", ""))
     if n30:
@@ -147,6 +151,9 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
 
     # ---------------- prezentare: carduri cu date
     facts = [("id", "ID registru", str(c["n"]) if conex else "%02d" % i), ("tag", "Categorie", c.get("categorie", ""))]
+    for l, v in (c.get("date_identificare") or []) if org else ():  # organizații: înființare, sediu, statut…
+        if l not in ("Denumire", "Sancțiuni"):
+            facts.append(("book" if l in ("Temei legal", "Statut") else ("cal" if l in ("Înființare", "Redenumire", "Ultimele alegeri") else "tag"), l, v))
     if p.get("birth_date"):
         facts.append(("cal", "Data nașterii", p["birth_date"]))
     if p.get("citizenship"):
@@ -159,12 +166,13 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
     if conex and c.get("motiv_monitorizare"):  # protecția datelor: de ce e prelucrată o persoană nesancționată
         rev = c.get("revizuire", "")
         rev = ".".join(reversed(rev.split("-"))) if rev else ""
-        cards += ('<div class="fc wide">%s<div><span>De ce e monitorizat</span><b>%s</b>%s</div></div>'
-                  % (ic("id"), E(c["motiv_monitorizare"]),
-                     ('<span>Următoarea revizuire: %s (se scoate dacă legătura dispare sau e achitat definitiv)</span>' % E(rev)) if rev else ""))
+        cards += ('<div class="fc wide">%s<div><span>De ce e monitorizat%s</span><b>%s</b>%s</div></div>'
+                  % (ic("id"), "ă" if org else "", E(c["motiv_monitorizare"]),
+                     ('<span>Următoarea revizuire: %s (%s)</span>' % (E(rev), "se scoate dacă legăturile cu persoanele din registru dispar" if org
+                                                                     else "se scoate dacă legătura dispare sau e achitat definitiv")) if rev else ""))
     if p.get("variants"):
-        cards += '<div class="fc wide">%s<div><span>Variante ale numelui</span><b>%s</b></div></div>' % (
-            ic("users"), " ".join('<em class="var">%s</em>' % E(v) for v in p["variants"]))
+        cards += '<div class="fc wide">%s<div><span>%s</span><b>%s</b></div></div>' % (
+            ic("users"), "Denumiri căutate de monitorizare" if org else "Variante ale numelui", " ".join('<em class="var">%s</em>' % E(v) for v in p["variants"]))
     # trendul tonului știrilor pe săptămâni (ultimele 12): cât de vizată e persoana și în ce fel
     import ton
     pts = ton.puncte(subiecte if subiecte is not None else ms, c["nume"])
@@ -182,10 +190,10 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
           % (ic("id"), cards, ic("news"), ton.grafic(sapt), r30["neg"], r30["neu"], r30["poz"],
              "neg" if idx < 0 else ("poz" if idx > 0 else ""), idx))
     if bio:  # biografie cronologică, cu accent pe ce i se reproșează, fiecare punct cu sursele lui
-        ov += ('<div class="card2 bio"><h3>%s Biografie cronologică și acuzații</h3><div class="tl">%s</div>'
+        ov += ('<div class="card2 bio"><h3>%s %s</h3><div class="tl">%s</div>'
                '<p class="muted small">Punctele marcate „acuzare” redau afirmațiile procurorilor, hotărârile nedefinitive sau motivarea '
                'autorităților care au impus sancțiunile; până la o hotărâre definitivă persoana este prezumată nevinovată.</p></div>'
-               % (ic("clock"), "".join('<div class="tl-i"><div class="tl-d">%s</div><div class="tl-b">%s%s<div class="bio-src">%s</div></div></div>'
+               % (ic("clock"), "Istoric cronologic și acuzații" if org else "Biografie cronologică și acuzații", "".join('<div class="tl-i"><div class="tl-d">%s</div><div class="tl-b">%s%s<div class="bio-src">%s</div></div></div>'
                                        % (E(b.get("data", "")), '<span class="chip acz cd">condamnare definitivă</span> ' if b.get("condamnare")
                                           else ('<span class="chip acz">acuzare</span> ' if b.get("acuzare") else ""), E(b.get("text", "")),
                                           " · ".join('<a href="%s" rel="noopener" target="_blank">%s</a>' % (E(x["url"]), E(x["titlu"]))
@@ -220,7 +228,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
             if toate else '<p class="muted">Nu există încă evenimente datate: nici în fișă, nici în presă.</p>')
 
     # ---------------- rețea: mini-graf + listă
-    gn = [{"id": pid, "l": c["nume"], "t": "persoana" if conex else "sanctionat", "img": noduri.get(pid, {}).get("img", ""), "c": 1}]
+    gn = [{"id": pid, "l": c["nume"], "t": "orgm" if org else ("persoana" if conex else "sanctionat"), "img": noduri.get(pid, {}).get("img", ""), "c": 1}]
     ge, rows = [], []
     for l in sorted(mine, key=lambda l: (-int(bool(l.get("d"))), -l.get("n", 0)))[:40]:
         o = noduri.get(other(l), {})
@@ -228,7 +236,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
             continue
         gn.append({"id": o["id"], "l": o.get("nume", o["id"]), "t": o.get("tip"), "img": o.get("img", "")})
         ge.append({"s": pid, "t": o["id"], "r": l.get("r") or "", "d": 1 if l.get("d") else 0, "ev": (l.get("ev") or [""])[0][:400]})
-        link = ' <a href="/persoane/%s/">profil →</a>' % o["id"] if o.get("tip") in ("sanctionat", "conex") else ""
+        link = ' <a href="/persoane/%s/">profil →</a>' % o["id"] if o.get("tip") in ("sanctionat", "conex", "orgm") else ""
         rows.append('<div class="cx-r" data-t="%s"><i style="background:%s"></i><b>%s</b><span class="chip">%s</span>'
                     '<span class="muted small">%s · %d mențiuni</span>%s</div>'
                     % (E(o.get("tip", "")), tipuri.get(o.get("tip"), {}).get("culoare", "#64748b"), E(o.get("nume", "")),
@@ -277,12 +285,14 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
                   for k, t, _ in tabs)
     panes = "".join('<div class="pane%s" id="%s" role="tabpanel" aria-labelledby="t-%s" tabindex="0">%s</div>'
                     % (" on" if k == "prez" else "", k, k, body) for k, _, body in tabs)
-    if conex:
+    if org:
+        head = head.replace('<div class="dos-code">DOSAR %02d / %02d' % (i, n_total), '<div class="dos-code">ORGANIZAȚIE %s' % E(str(c["n"])), 1)
+    elif conex:
         head = head.replace('<div class="dos-code">DOSAR %02d / %02d' % (i, n_total), '<div class="dos-code">PERSOANĂ CONEXĂ %s' % E(str(c["n"])), 1)
     return ('<div class="dossier"><p class="small"><a href="%s">← %s</a></p>%s%s'
             '<div class="note">%s</div><div class="tabs" role="tablist">%s</div>%s</div>'
             '<script src="/js/cytoscape.min.js"></script><script>%s</script><script>%s</script>'
-            % ("/conexe/" if conex else "/", "Persoane conexe" if conex else "Toate persoanele", head, kpi, E(disclaimer), nav, panes, JS, ton.JS))
+            % ("/organizatii/" if org else ("/conexe/" if conex else "/"), "Organizații" if org else ("Persoane conexe" if conex else "Toate persoanele"), head, kpi, E(disclaimer), nav, panes, JS, ton.JS))
 
 
 JS = r"""

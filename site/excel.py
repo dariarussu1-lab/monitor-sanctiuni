@@ -205,7 +205,7 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
     leg = cx.get("legaturi", [])
     evs = cx.get("evenimente", [])
     pcs = sorted(catalog, key=lambda c: int(c["n"]))
-    # persoanele conexe (nesancționate) vin după cele sancționate, cu ID-urile lor (A01, A02…)
+    # persoanele conexe (nesancționate) vin după cele sancționate, cu ID-urile lor (A01, A02…), apoi organizațiile (O01, O02…)
     toate = [("%02d" % i, c, False) for i, c in enumerate(pcs, 1)] + [(str(c["n"]), c, True) for c in conexe]
     pcs = [c for _, c, _ in toate]
     names = {}
@@ -228,7 +228,7 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
         top = ", ".join("%s (%s)" % (noduri.get(other(l, pid), {}).get("nume", other(l, pid)), l.get("r") or "legătură")
                         for l in mine[:6])
         ev = [e for e in evs if e.get("p") == pid]
-        statut = "Persoană conexă (nesancționată)" if conex else "Sancționat"
+        statut = c.get("statut") if c.get("organizatie") else ("Persoană conexă (nesancționată)" if conex else "Sancționat")
         integ.add(nr, c["nume"], (names[pid], "#" + names[pid]), c.get("categorie", ""), c.get("rezumat", ""),
                   p.get("birth_date", ""), p.get("citizenship", ""), ", ".join(p.get("variants", [])),
                   p.get("registry_edition", ""), len(ms), count30(pid),
@@ -242,6 +242,8 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
                      ("Rezumat", c.get("rezumat", "")), ("Data nașterii", p.get("birth_date", "")),
                      ("Cetățenie", p.get("citizenship", "")), ("Variante ale numelui", ", ".join(p.get("variants", []))),
                      ("Ediția registrului", p.get("registry_edition", "")),
+                     *[(l, v) for l, v in (c.get("date_identificare") or [])],
+                     ("De ce e monitorizat" + ("ă" if c.get("organizatie") else ""), c.get("motiv_monitorizare", "")),
                      ("Articole în presă (total / 30 de zile)", "%d / %d" % (len(ms), count30(pid))),
                      ("Notă", disclaimer)]:
             if v:

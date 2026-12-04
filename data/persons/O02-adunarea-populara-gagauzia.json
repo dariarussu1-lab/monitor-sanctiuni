@@ -1,0 +1,33 @@
+{
+  "n": "O02",
+  "id": "O02-adunarea-populara-gagauzia",
+  "name": "Adunarea Populară a Găgăuziei",
+  "variants": [
+    "Adunarea Populară a Găgăuziei",
+    "Adunării Populare a Găgăuziei",
+    "Народное собрание Гагаузии",
+    "Народного собрания Гагаузии",
+    "Народном собрании Гагаузии",
+    "Gagauziya Halk Topluşu",
+    "Halk Topluşu",
+    "People's Assembly of Gagauzia",
+    "Adunarea Populară",
+    "Adunării Populare",
+    "Народное собрание",
+    "Народного собрания"
+  ],
+  "category": "Organ reprezentativ al UTA Găgăuzia",
+  "summary": "Organul reprezentativ și legislativ al Unității Teritoriale Autonome Găgăuzia (Halk Topluşu), cu 35 de deputați, sediul la Comrat. Nu este sancționată. Monitorizată pentru legăturile documentate cu persoane din registru și pentru alegerile din autonomie.",
+  "organizatie": true,
+  "conex": true,
+  "sources": [
+    "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Gagauzia",
+    "https://web.archive.org/web/20190907002731/http://lex.justice.md/viewdoc.php?action=view&view=doc&id=311656&lang=1",
+    "https://halktoplushu.md/",
+    "https://moldova1.md/p/79929/adunarea-populara-a-gagauziei-si-a-ales-un-nou-presedinte-legaturile-lui-valentin-gaidarji-cu-sor",
+    "https://moldova1.md/p/84395/moldova-sets-gagauzia-governor-vote-for-nov-15-amid-local-deadlock",
+    "https://cotidianul.md/43722/noua-componenta-a-adunarii-populare-a-gagauziei-26-de-independenti-opt-socialisti-si-un-reprezentant-al-man/",
+    "https://eur-lex.europa.eu/eli/reg_impl/2024/2700/oj"
+  ],
+  "registry_edition": "04.12.2026"
+}

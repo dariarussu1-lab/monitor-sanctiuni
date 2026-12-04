@@ -225,7 +225,8 @@ def invata_expresii(ex):
         for n in [p.get("name", "")] + list(p.get("aliases") or []):
             nume.update(re.findall(r"\w+", ton._norm(n)))
     conexe = _load(os.path.join(CONT, "conexe.json"), []) or []
-    for p in (conexe.get("persoane", []) if isinstance(conexe, dict) else conexe):
+    conexe = (conexe.get("persoane", []) if isinstance(conexe, dict) else conexe) + (_load(os.path.join(CONT, "organizatii.json"), []) or [])
+    for p in conexe:
         if isinstance(p, dict):
             nume.update(re.findall(r"\w+", ton._norm(p.get("nume", ""))))
     manual = _load(F_MANUAL, {}) or {}

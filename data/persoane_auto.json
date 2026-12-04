@@ -61,6 +61,96 @@
    "auto": true,
    "since": "2026-12-03",
    "aprobat": true
+  },
+  {
+   "name": "Partidul Șor",
+   "variants": [
+    "Partidul Șor",
+    "Partidului Șor",
+    "Partid Șor",
+    "Partidul Politic Șor",
+    "Partidului Politic Șor",
+    "Партия Шор",
+    "Политическая партия Шор",
+    "Shor Party",
+    "Șor Party"
+   ],
+   "cautare": [
+    "Partidul Șor",
+    "Partidului Șor",
+    "партия Шор",
+    "партии Шор"
+   ],
+   "context_required": [],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Ilan Șor",
+    "Marina Tauber",
+    "Evghenia Guțul"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O01",
+   "id": "O01-partidul-sor",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
+  },
+  {
+   "name": "Adunarea Populară a Găgăuziei",
+   "variants": [
+    "Adunarea Populară a Găgăuziei",
+    "Adunării Populare a Găgăuziei",
+    "Народное собрание Гагаузии",
+    "Народного собрания Гагаузии",
+    "Народном собрании Гагаузии",
+    "Gagauziya Halk Topluşu",
+    "Halk Topluşu",
+    "People's Assembly of Gagauzia",
+    "Adunarea Populară",
+    "Adunării Populare",
+    "Народное собрание",
+    "Народного собрания"
+   ],
+   "cautare": [
+    "Adunarea Populară a Găgăuziei",
+    "Adunării Populare a Găgăuziei",
+    "Народное собрание Гагаузии",
+    "Народного собрания Гагаузии"
+   ],
+   "context_required": [
+    "gagauz",
+    "гагауз",
+    "comrat",
+    "комрат",
+    "halk",
+    "bascan",
+    "башкан",
+    "utag",
+    "утаг",
+    "gagauzia",
+    "gagauziya"
+   ],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Ilia Uzun",
+    "Ruslan Garbali",
+    "Mihail Vlah"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O02",
+   "id": "O02-adunarea-populara-gagauzia",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true,
+   "doar_dosar": true
   }
  ],
  "propuse": [
