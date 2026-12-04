@@ -1,4 +1,102 @@
 {
-  "_cum": "Corecturi ale tonului unei știri: linkul articolului și „negativ”, „neutru” sau „pozitiv”. Câmpurile care încep cu _ sunt ignorate.",
-  "https://newsmaker.md/ro/stoianoglo-a-c%C3%A2%C8%99tigat-primul-tur-dar-poate-pierde-%C3%AEn-al-doilea-cine-ar-putea-conduce-g%C4%83g%C4%83uzia-%C8%99i-ce-influen%C8%9B%C4%83-mai-are-%C8%99or-analiz%C4%83": "neutru"
+ "_cum": "Corecturi ale tonului unei știri: linkul articolului și „negativ”, „neutru” sau „pozitiv”. Câmpurile care încep cu _ sunt ignorate.",
+ "https://ea.md/victorie-in-instanta-pentru-plahotniuc-sanctiunile-ue-impotriva-sa-au-fost-anulate/": {
+  "ton": "negativ",
+  "titlu": "Victorie în instanță pentru Plahotniuc: Sancțiunile UE împotriva sa au fost anulate",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-16",
+  "corectat": "2026-12-04"
+ },
+ "https://newsmaker.md/ro/stoianoglo-a-c%C3%A2%C8%99tigat-primul-tur-dar-poate-pierde-%C3%AEn-al-doilea-cine-ar-putea-conduce-g%C4%83g%C4%83uzia-%C8%99i-ce-influen%C8%9B%C4%83-mai-are-%C8%99or-analiz%C4%83": "neutru",
+ "https://newsmaker.md/ru/sovet-es-ne-smog-osporit-reshenie-v-polzu-plahotnyuka-v-sude-evrosoyuza": {
+  "ton": "negativ",
+  "titlu": "Совет ЕС не смог оспорить решение в пользу Плахотнюка",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-13",
+  "corectat": "2026-12-04"
+ },
+ "https://t.me/realmorarinews/28915": {
+  "ton": "neutru",
+  "subiecte": [
+   "Altele",
+   "corupție",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ],
+  "titlu": "💸 Să fie investigați toți banii",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-12-03",
+  "corectat": "2026-12-04"
+ },
+ "https://tv8.md/2026/11/13/plahotniuc-a-castigat-definitiv-procesul-privind-sanctiunile-ue-de-ce-ramane-pe-lista-neagra/312568": {
+  "ton": "negativ",
+  "titlu": "Plahotniuc a câștigat definitiv procesul privind sancțiunile UE: De ce rămâne pe lista neagră",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-13",
+  "corectat": "2026-12-04"
+ },
+ "https://tv8.md/2026/11/16/video-procesul-lui-plahotniuc-reluat-de-la-zero-avocatii-cer-rejudecarea-procurorii-o-pedeapsa-mai-aspra/312740": {
+  "ton": "negativ",
+  "titlu": "/VIDEO/ Procesul lui Plahotniuc, reluat de la zero? Avocații cer rejudecarea, procurorii - o pedeapsă mai aspră",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-16",
+  "corectat": "2026-12-04"
+ },
+ "https://tv8.md/2026/11/26/alerta-inaintea-turului-2-al-alegerilor-din-gagauzia-reteaua-lui-sor-s-ar-reactiva-pentru-a-mobiliza-votantii/313347": {
+  "ton": "negativ",
+  "titlu": "Alertă înaintea turului 2 al alegerilor din Găgăuzia: Rețeaua lui Șor s-ar reactiva pentru a mobiliza votanții",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-26",
+  "corectat": "2026-12-04"
+ },
+ "https://tv8.md/ru/2026/11/13/formalnaya-pobeda-v-sude-plakhotnyuk-dobilsya-otmeni-ogranichenii-es-no-ostalsya-v-sanktsionnom-spiske/312581": {
+  "ton": "negativ",
+  "titlu": "Формальная победа в суде? Плахотнюк добился отмены ограничений ЕС, но остался в санкционном списке",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-13",
+  "corectat": "2026-12-04"
+ },
+ "https://tv8.md/ru/2026/11/27/video-setka-shora-snova-vikhodit-na-vibori-tsik-soobshchila-o-riske-podkupa-izbiratelei-v-gagauzii/313361": {
+  "ton": "negativ",
+  "titlu": "/VIDEO/ „Plasa lui Șor” iese din nou la alegeri? CEC a anunțat despre riscul de cumpărare a alegătorilor în Găgăuzia",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-27",
+  "corectat": "2026-12-04"
+ },
+ "https://unimedia.info/ro/news/bb1c8da0b9fec81c/video-cristina-ciubotaru-anularea-sanctiunilor-ue-pentru-plahotniuc-lovitura-de-imagine-pentru-guvernarea-de-la-chisinau.html": {
+  "ton": "negativ",
+  "titlu": "(video) Cristina Ciubotaru: Anularea sancțiunilor UE pentru Plahotniuc, lovitură de imagine pentru guvernarea de la Chișinău",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-20",
+  "corectat": "2026-12-04"
+ },
+ "https://ziar.md/curtea-de-justitie-a-ue-a-anulat-sanctiunile-europene-impuse-lui-vladimir-plahotniuc-ce-masuri-raman-in-vigoare/": {
+  "ton": "negativ",
+  "titlu": "Curtea de Justiție a UE a anulat sancțiunile europene impuse lui Vladimir Plahotniuc. Ce măsuri rămân în vigoare",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-13",
+  "corectat": "2026-12-04"
+ }
 }

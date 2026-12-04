@@ -1,0 +1,11 @@
+{
+ "_cum": "Expresii învățate automat din corecturile tale (fișierul se rescrie la fiecare corectură). O expresie intră aici dacă apare în cel puțin 2 știri corectate de tine, aproape mereu cu același ton, și cuvintele-cheie le clasificaseră greșit. Se folosesc pentru știrile pe care Claude nu le-a citit.",
+ "neg": [
+  {
+   "expresie": "sanctiunile",
+   "exemple": 3
+  }
+ ],
+ "neu": [],
+ "poz": []
+}

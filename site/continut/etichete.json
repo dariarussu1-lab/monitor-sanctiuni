@@ -1,8 +1,26 @@
 {
  "_cum": "Listele de etichete pentru știri (pagina „Trend știri”). Subiecte = despre ce e știrea; narative = ce narativ de propagandă/dezinformare promovează textul (nu cele pe care le demontează). Se pot adăuga direct din site („Adaugă nou”) sau aici, câte un rând între ghilimele.",
  "subiecte": [
-  "Politic", "Alegeri", "Social", "Economic", "Energetic", "Militar", "Cibernetic", "Infracțiuni", "Sănătate", "Educație",
-  "Cultural", "Sport", "Agricultura", "Alimentație", "Droguri", "Servicii comunale", "Accidente/contravenții", "Meteo", "Altele"
+  "Politic",
+  "Alegeri",
+  "Social",
+  "Economic",
+  "Energetic",
+  "Militar",
+  "Cibernetic",
+  "Infracțiuni",
+  "Sănătate",
+  "Educație",
+  "Cultural",
+  "Sport",
+  "Agricultura",
+  "Alimentație",
+  "Droguri",
+  "Servicii comunale",
+  "Accidente/contravenții",
+  "Meteo",
+  "Altele",
+  "corupție"
  ],
  "narative": [
   "Discreditarea autorităților/instituțiilor de la Chișinău",
