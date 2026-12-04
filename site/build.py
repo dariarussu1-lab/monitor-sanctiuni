@@ -933,6 +933,8 @@ var pend=ld('tonCorecturi'),sent=ld('tonTrimise'),noi=ld('tonEticheteNoi'),now=D
 // trimise deja: dispar când ajung pe site sau după 3 zile
 for(var l in sent){var i=byL[l],q=sent[l],a=i!=null?A[i]:null,ok=!a?false:
  (!q.t||((q.t==='auto')?a.s!=='m':(a.s==='m'&&a.k===q.t)))&&(!(q.su||q.na)||a.es==='m');if(ok||now-q.ts>3*864e5)delete sent[l]}
+// trimise prin vechiul formular GitHub (fără număr de issue): nu au ajuns, revin la „netrimise”
+for(var l3 in sent){if(!sent[l3].iss&&byL[l3]!=null){var q3=sent[l3];pend[l3]={t:q3.t,su:q3.su,na:q3.na,ts:q3.ts};delete sent[l3]}}
 for(var l2 in pend){if(byL[l2]==null)delete pend[l2]}sv('tonTrimise',sent);sv('tonCorecturi',pend);
 function cor(a){return pend[a.l]||sent[a.l]}
 function eff(a){var p=cor(a);return p&&p.t&&p.t!=='auto'?p.t:a.k}
@@ -1051,7 +1053,7 @@ function api(met,url,body){var k=cheie();return fetch(url,{method:met,headers:{'
 function trimite(){if(!cheie()){cereCheie();return}var L=Object.keys(pend),lista=L.map(elem),t0=Date.now();
  apa(0.08,'Trimit corecturile…','Le trimit la GitHub ('+L.length+(L.length===1?' știre':' știri')+').');
  api('POST',GH+'/issues',{title:'Corectură ton ('+L.length+')',body:'Corecturi trimise din pagina „Trend știri”.\n\n```json\n'+JSON.stringify(lista)+'\n```'})
- .then(function(iss){L.forEach(function(l){var p=pend[l];sent[l]={t:p.t,su:p.su,na:p.na,ts:Date.now()};delete pend[l]});sv('tonCorecturi',pend);sv('tonTrimise',sent);run();
+ .then(function(iss){L.forEach(function(l){var p=pend[l];sent[l]={t:p.t,su:p.su,na:p.na,ts:Date.now(),iss:iss.number};delete pend[l]});sv('tonCorecturi',pend);sv('tonTrimise',sent);run();
   apa(0.3,'Învăț din corecturile tale…','Trimise. Acum Claude recitește știrile cu exemplele tale (1–3 minute). Poți închide fereastra: continuă singur.');
   var n=0;(function verif(){n++;var p=Math.min(0.92,0.3+0.62*(1-Math.exp(-(Date.now()-t0)/70000)));nivel(p);
    api('GET',GH+'/issues/'+iss.number+'/comments').then(function(c){if(c&&c.length){var txt=c[c.length-1].body||'';
