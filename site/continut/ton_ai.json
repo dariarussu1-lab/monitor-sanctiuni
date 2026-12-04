@@ -1,14 +1,13 @@
 {
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
- "_exemple": "4de5da6b2d49",
+ "_exemple": "e5075aadb8fb",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-04 11:40 UTC",
+ "_actualizat": "2026-12-04 11:43 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
-   "Politic",
-   "Alegeri"
+   "Politic"
   ],
   "narative": []
  },
@@ -96,10 +95,10 @@
  },
  "https://bloknot-moldova.ru/news/video-irina-vlakh-o-tom-kak-ozhidala-obyskov-u-seb-2031754": {
   "ton": "neu",
-  "incredere": 0.75,
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
-   "Infracțiuni"
+   "procesual-penal"
   ],
   "narative": []
  },
@@ -457,7 +456,7 @@
  },
  "https://ipn.md/irina-vlah-isi-va-prezenta-in-localitatile-din-tara-cartea-despre-activitatea-sa-politica/": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
    "Politic"
   ],
@@ -527,7 +526,7 @@
  },
  "https://ipn.md/ru/irina-vlah-kritikuet-reshenie-konstituczionnogo-suda-po-voprosu-politicheskih-partij/": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -537,7 +536,7 @@
  },
  "https://ipn.md/ru/irina-vlah-predstavit-v-naselyonnyh-punktah-strany-knigu-o-svoej-politicheskoj-deyatelnosti/": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
    "Politic"
   ],
@@ -1101,7 +1100,7 @@
  },
  "https://noi.md/md/politica/irina-vlah-a-votat-la-alegerile-din-gagauzia-o-zi-importanta-pentru-autonomie": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.9,
   "subiecte": [
    "Alegeri"
   ],
@@ -1109,16 +1108,17 @@
  },
  "https://noi.md/md/politica/irina-vlah-autoritatile-trebuie-sa-ia-masuri-si-sa-reduca-deficitul-bugetar-minimum-in-jumatate": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
-   "Economic",
-   "Politic"
+   "Economic"
   ],
-  "narative": []
+  "narative": [
+   "Lansarea narativului de panică pe spațiul RM"
+  ]
  },
  "https://noi.md/md/politica/irina-vlah-cetatenii-sint-nevoiti-sa-plateasca-de-trei-ori-pentru-una-si-aceeasi-greseala-a-autoritatilor": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
    "Economic",
    "Politic"
@@ -1195,7 +1195,7 @@
  },
  "https://noi.md/ru/politika/irina-vlah-druzhba-i-sotrudnichestvo-mezhdu-moldovoj-i-vengriej-budut-ukreplyatisya?%3Bysclid": {
   "ton": "neu",
-  "incredere": 0.75,
+  "incredere": 0.85,
   "subiecte": [
    "Politic"
   ],
@@ -1203,15 +1203,15 @@
  },
  "https://noi.md/ru/politika/irina-vlah-druzhba-mezhdu-narodami-bolishaya-cennosti-kotoruyu-vazhno-berechi": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.85,
   "subiecte": [
-   "Altele"
+   "Politic"
   ],
   "narative": []
  },
  "https://noi.md/ru/politika/irina-vlah-grazhdanam-prihoditsya-trizhdy-rasplachivatisya-za-odnu-i-tu-zhe-oshibku-vlastej": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
    "Economic",
    "Politic"
@@ -1222,7 +1222,7 @@
  },
  "https://noi.md/ru/politika/irina-vlah-kazhdyj-narod-dorozhit-svoim-suverenitetom-mirom-i-pravom-samomu-reshati-svoyo-budushhee": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -1230,7 +1230,7 @@
  },
  "https://noi.md/ru/politika/irina-vlah-moldove-nuzhna-drugaya-modeli-razvitiya": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.75,
   "subiecte": [
    "Politic",
    "Economic"
@@ -1239,7 +1239,7 @@
  },
  "https://noi.md/ru/politika/irina-vlah-partiya-serdce-moldovy-vozobnovlyaet-politicheskuyu-deyatelinosti": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
    "Politic"
   ],
@@ -1255,7 +1255,7 @@
  },
  "https://noi.md/ru/politika/irina-vlah-v-moldove-iskrenne-cenyat-vnimanie-i-podderzhku-turcii": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -1263,12 +1263,13 @@
  },
  "https://noi.md/ru/politika/irina-vlah-vlasti-dolzhny-prinyati-mery-i-sokratiti-byudzhetnyj-deficit-kak-minimum-vdvoe": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
-   "Economic",
-   "Politic"
+   "Economic"
   ],
-  "narative": []
+  "narative": [
+   "Lansarea narativului de panică pe spațiul RM"
+  ]
  },
  "https://noi.md/ru/politika/lozovan-nesterovskij-i-pynzari-nahodyatsya-na-levom-beregu-dnestra-raziyasneniya-ministra-vnutrennih-del": {
   "ton": "neu",
@@ -1618,7 +1619,7 @@
  },
  "https://realitatea.md/partidul-inima-moldovei-isi-reia-activitatea-irina-vlah-cnp-a-stabilit-prioritatile-pentru-2027/": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
    "Politic"
   ],
@@ -1861,8 +1862,8 @@
   "narative": []
  },
  "https://t.me/irinavlahofficial/4177": {
-  "ton": "poz",
-  "incredere": 0.65,
+  "ton": "neu",
+  "incredere": 0.75,
   "subiecte": [
    "Politic"
   ],
@@ -1872,21 +1873,20 @@
  },
  "https://t.me/irinavlahofficial/4179": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
  "https://t.me/irinavlahofficial/4180": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
    "Politic"
   ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
-  ]
+  "narative": []
  },
  "https://t.me/irinavlahofficial/4181": {
   "ton": "neu",
@@ -1896,8 +1896,7 @@
    "Alegeri"
   ],
   "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău",
-   "Tactică de apărare bazată pe victimizare"
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://t.me/latebuimistru/7114": {
@@ -1998,14 +1997,12 @@
  },
  "https://telegraph.md/irina-vlah-sustine-ca-gazele-naturale-ar-putea-fi-cu-6-lei-mai-ieftine-si-cere-publicarea-contractelor-de-achizitie-ale-energocom/": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
    "Energetic",
    "Economic"
   ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
-  ]
+  "narative": []
  },
  "https://telegraph.md/marina-tauber-acuza-guvernarea-ca-incearca-sa-distraga-atentia-de-la-propriile-esecuri-prin-mediatizarea-blocarii-bunurilor-sale-cui-ii-pasa-de-aceste-titluri-in-afara-de-cei-care-le-comand/": {
   "ton": "neu",
@@ -2332,27 +2329,26 @@
  },
  "https://unimedia.info/ro/news/01707590f8a3f978/video-irina-vlah-victoria-belous-promite-o-facilitate-fiscala-insa-exista-un-detaliu-despre-care-ministrul-prefera-sa-nu-vorbeasca.html": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.8,
   "subiecte": [
-   "Politic",
    "Economic"
   ],
   "narative": []
  },
  "https://unimedia.info/ro/news/075672d2afb8f802/video-irina-vlah-lidera-partidului-republican-inima-moldovei-a-lansat-cartea-direct-in-inima-a-venit-timpul-sa-va-povestesc-totul.html": {
   "ton": "neu",
-  "incredere": 0.75,
+  "incredere": 0.9,
   "subiecte": [
-   "Politic",
-   "Altele"
+   "Politic"
   ],
   "narative": []
  },
  "https://unimedia.info/ro/news/1196e990370dd885/video-irina-vlah-guvernarea-pas-are-sustinerea-europenilor-dar-de-ce-oamenii-traiesc-mai-rau": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Economic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -2360,14 +2356,12 @@
  },
  "https://unimedia.info/ro/news/322f0cd667496a58/irina-vlah-moldova-are-nevoie-de-un-alt-model-de-dezvoltare-neutralitate-o-politica-de-aparare-fara-inarmari-si-o-economie-puternica.html": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
    "Militar",
    "Politic"
   ],
-  "narative": [
-   "Narativ anti-NATO"
-  ]
+  "narative": []
  },
  "https://unimedia.info/ro/news/40a1d571bc5698d8/video-prima-coroana-miss-international-pentru-moldova-cine-este-elizaveta-cuznetova-care-a-invins-72-de-concurente-si-ce-o-leaga-de-vlad-plahotniuc.html": {
   "ton": "neu",
@@ -2400,8 +2394,7 @@
   "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "Militar"
+   "Politic"
   ],
   "narative": []
  },
@@ -2418,7 +2411,7 @@
  },
  "https://unimedia.info/ro/news/808233fc88553914/sondaj-favoritii-gagauzilor-igor-dodon-irina-vlah-si-partidele-pe-care-le-conduc-psrm-si-inima-moldovei.html": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Alegeri",
    "Politic"
@@ -2455,10 +2448,9 @@
  },
  "https://unimedia.info/ro/news/bc4d8fb52a7a7a17/video-irina-vlah-intr-o-singura-luna-au-disparut-cateva-sate-din-moldova-oamenii-au-plecat-parlamentul-e-obligat-sa-adopte-masuri-pentru-a-stopa-criza-demografica.html": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
-   "Social",
-   "Politic"
+   "Social"
   ],
   "narative": [
    "Lansarea narativului de panică pe spațiul RM"
@@ -2485,7 +2477,7 @@
  },
  "https://unimedia.info/ro/news/d90f6b29387bc81d/video-partidul-republican-inima-moldovei-isi-reia-oficial-activitatea-irina-vlah-ramanem-fideli-convingerilor-noastre.html?utm_source": {
   "ton": "neu",
-  "incredere": 0.75,
+  "incredere": 0.9,
   "subiecte": [
    "Politic"
   ],
@@ -2493,7 +2485,7 @@
  },
  "https://unimedia.info/ro/news/e08f885983e8f951/irina-vlah-gazul-poate-fi-cu-6-lei-mai-ieftin-cui-ii-convine-sa-platim-mai-mult.html": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.75,
   "subiecte": [
    "Energetic",
    "Economic"
@@ -2504,13 +2496,13 @@
  },
  "https://unimedia.info/ro/news/e23ce778798f199a/video-irina-vlah-cei-din-pas-sunt-pregatiti-sa-faca-fata-iernii-grele-dar-cum-ramane-cu-restul-cetatenilor.html": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "Social"
+   "Social",
+   "Economic"
   ],
   "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
+   "Lansarea narativului de panică pe spațiul RM"
   ]
  },
  "https://unimedia.info/ro/news/fc76873ad81b3839/doi-ani-de-puscarie-cu-executare-pentru-fosta-lidera-a-organizatiei-sor-din-telenesti-ar-fi-acceptat-finantari-ilegale-de-peste-2-5-mil-de-lei-banii-confiscati": {
@@ -2704,10 +2696,10 @@
  },
  "https://www.md.kp.media/daily/277830/5324282/": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
-   "Politic",
-   "Economic"
+   "Economic",
+   "Politic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -2715,30 +2707,19 @@
  },
  "https://www.md.kp.media/daily/277830/5324567/": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
    "Militar",
    "Politic"
   ],
   "narative": []
  },
- "https://www.md.kp.media/daily/277831/5326213/": {
-  "ton": "poz",
-  "incredere": 0.55,
-  "subiecte": [
-   "Economic",
-   "Politic"
-  ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău",
-   "Lansarea narativului de panică pe spațiul RM"
-  ]
- },
  "https://www.md.kp.media/daily/277832/5327163/": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
-   "Politic"
+   "Economic",
+   "Social"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -2758,9 +2739,8 @@
   "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "Economic",
-   "Energetic"
+   "Energetic",
+   "Economic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -2768,10 +2748,10 @@
  },
  "https://www.md.kp.media/daily/277833.5/5328312/": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
-   "Politic",
-   "Economic"
+   "Social",
+   "Politic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -2781,8 +2761,8 @@
   "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "Economic"
+   "Economic",
+   "Social"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -2790,10 +2770,9 @@
  },
  "https://www.md.kp.media/daily/277834/5330832/": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
    "Economic",
-   "Agricultura",
    "Militar"
   ],
   "narative": [
@@ -2802,7 +2781,7 @@
  },
  "https://www.md.kp.media/daily/277835.5/5331507/": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
    "Social",
    "Politic"
@@ -2815,9 +2794,8 @@
   "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "Economic",
-   "Militar"
+   "Militar",
+   "Politic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -2831,12 +2809,12 @@
    "Politic"
   ],
   "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
+   "Lansarea narativului de panică pe spațiul RM"
   ]
  },
  "https://www.md.kp.media/daily/277837.5/5335078/": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
    "Politic"
   ],
