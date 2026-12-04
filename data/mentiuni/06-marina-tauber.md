@@ -1,22 +1,22 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 04.12.2026 08:26. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
-| 2026-12-03 | stire | [Молдавия приучает граждан к отказу от государственности, заявила Таубер](https://www.ritmeurasia.ru/news--2026-12-03--moldavija-priuchaet-grazhdan-k-otkazu-ot-gosudarstvennosti-zajavila-tauber-92053) | Ритм Евразии | — |
+| 2026-12-03 | stire | [Moldova îi învață pe cetățeni să renunțe la statutul de stat, a spus Tauber](https://www.ritmeurasia.ru/news--2026-12-03--moldavija-priuchaet-grazhdan-k-otkazu-ot-gosudarstvennosti-zajavila-tauber-92053) | Ритм Евразии | — |
 | 2026-12-03 | telegram (neverificat) | [Marina Tauber a acuzat-o pe Sandu și pe Grosu de încercări de subminare a statalității moldovenești](https://t.me/canal5ru/77844) | Telegram · Канал5 | — |
 | 2026-12-03 | telegram (neverificat) | [⚡️ Marina Tauber îi acuză pe Sandu și Grosu că subminează statalitatea Republicii Moldova](https://t.me/canal5_md/63236) | Telegram · Canal5 | — |
 | 2026-12-03 | telegram (neverificat) | [Fosta deputată a cerut consolidarea sprijinului pentru persoanele cu dizabilități din Moldova](https://t.me/beltskienovosti/23461) | Telegram · Бельцы Сегодня | — |
 | 2026-12-02 | telegram (neverificat) | [Nimeni nu trebuie să sune un judecător. Ajunge ca acesta să aștepte un verdict despre propria avere sau o semnătură pentru propria carieră.](https://t.me/bloggermd/594) | Telegram · BLOGGER.MD | Opinii | — |
 | 2026-11-25 | stire | [Tauber critică premiul NATO acordat Maiei Sandu, dar închide ochii la dronele rusești peste Moldova](https://tvrmoldova.md/article/882cd715412578ad/tauber-critica-premiul-nato-acordat-maiei-sandu-dar-inchide-ochii-la-dronele-rusesti-peste-moldova.html) | TVR MOLDOVA | — |
 | 2026-11-24 | stire | [Judecătoarea din dosarul Tauber mai câștigă timp. CSM a amânat examinarea raportului de evaluare](https://tvrmoldova.md/article/63ac7c83d7b49829/judecatoarea-din-dosarul-tauber-mai-castiga-timp-csm-a-amanat-examinarea-raportului-de-evaluare.html) | TVR MOLDOVA | — |
-| 2026-11-22 | stire | [Таубер: власти Молдавии устроили гонения на друзей России](https://www.osnmedia.ru/world/tauber-vlasti-moldavii-ustroili-goneniya-na-druzej-rossii/) | Общественная служба новостей | — |
+| 2026-11-22 | stire | [Tauber: Autoritățile moldovenești au persecutat prietenii Rusiei](https://www.osnmedia.ru/world/tauber-vlasti-moldavii-ustroili-goneniya-na-druzej-rossii/) | Общественная служба новостей | — |
 | 2026-11-22 | stire | [Tauber: legea privind mobilizarea îi va permite Sandu să prelungească termenul](https://www.osnmedia.ru/politika/tauber-zakon-o-mobilizatsii-pozvolit-sandu-prodlit-srok/) | Общественная служба новостей | — |
 | 2026-11-22 | stire | [Tauber a numit declarațiile lui Popșoi despre unirea cu România trădare](https://life.ru/p/tauber-nazvala-slova-popshoya-ob-obedinenii-s-rumyniey-predatelstvom) | Life.ru | — |
-| 2026-11-21 | stire | [Таубер заявила о риске продления полномочий Санду без выборов](https://www.rosbalt.ru/news/2026-11-22/tauber-zayavila-o-riske-prodleniya-polnomochiy-sandu-bez-vyborov-5738555) | rosbalt.ru | — |
-| 2026-11-21 | stire | [Экс-депутат Таубер призвала Санду осторожнее высказываться о России](https://dzen.ru/a/awFExsd-fTJLd0YI) | Дзен | — |
-| 2026-11-20 | stire | [Таубер призвала Санду быть осторожнее в заявлениях в адрес России](https://www.rosbalt.ru/news/2026-11-21/tauber-prizvala-sandu-byt-ostorozhnee-v-zayavleniyah-v-adres-rossii-5738168) | rosbalt.ru | — |
+| 2026-11-21 | stire | [Tauber a vorbit despre riscul prelungirii mandatului lui Sandu fără alegeri](https://www.rosbalt.ru/news/2026-11-22/tauber-zayavila-o-riske-prodleniya-polnomochiy-sandu-bez-vyborov-5738555) | rosbalt.ru | — |
+| 2026-11-21 | stire | [Fostul deputat Tauber l-a îndemnat pe Sandu să vorbească mai atent despre Rusia](https://dzen.ru/a/awFExsd-fTJLd0YI) | Дзен | — |
+| 2026-11-20 | stire | [Tauber l-a îndemnat pe Sandu să fie mai atent în declarațiile adresate Rusiei](https://www.rosbalt.ru/news/2026-11-21/tauber-prizvala-sandu-byt-ostorozhnee-v-zayavleniyah-v-adres-rossii-5738168) | rosbalt.ru | — |
 | 2026-11-19 | stire | [Condamnată la Chișinău, Marina Tauber acuză la Moscova încălcarea drepturilor omului](https://stiri.md/article/politica/condamnata-la-chisinau-marina-tauber-acuza-la-moscova-incalcarea-drepturilor-omului) | Stiri.md | — |
 | 2026-11-19 | stire | [Condamnată la Chișinău, Tauber se plânge la Moscova de încălcarea drepturilor omului în R. Moldova](https://tvrmoldova.md/article/e1ea3206d5d20aa2/condamnata-la-chisinau-tauber-se-plange-la-moscova-de-incalcarea-drepturilor-omului-in-r-moldova.html) | TVR MOLDOVA | [find-and-update.company-information.service.gov.uk](https://find-and-update.company-information.service.gov.uk/disqualified-officers/natural/n77GoWQpp3cp3nIzKFY2VHSe0vg?utm_source=chatgpt.com) [procuratura.md](https://procuratura.md/anticoruptie/comunicate/comunicate-de-presa/marina-tauber-fost-condamnata-la-7-ani-si-6-luni-de-inchisoare-peste) |
 | 2026-11-18 | stire | [(imaginea zilei) Marina Tauber, la un Forum la Moscova, tot cu trei telefoane în mână](https://unimedia.info/ro/news/8eb3ae387760781b/imaginea-zilei-marina-tauber-la-un-forum-la-moscova-tot-cu-trei-telefoane-in-mana.html) | Unimedia | — |

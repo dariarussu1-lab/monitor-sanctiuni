@@ -1,5 +1,35 @@
 [
  {
+  "data": "2026-12-04",
+  "tip": "telegram",
+  "titlu": "Vă rugăm să fiți atenți! Moldova este acoperită de gheață 🥶",
+  "link": "https://t.me/latebuimistru/7116",
+  "publicatie": "Telegram · Вечерний Буймистру",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Dmitri Buimistru"
+  ],
+  "title": "Vă rugăm să fiți atenți! Moldova este acoperită de gheață 🥶",
+  "neverificat": true,
+  "titlu_original": "Пожалуйста, будьте осторожны!Молдову покрыл гололёд 🥶"
+ },
+ {
+  "data": "2026-12-04",
+  "tip": "telegram",
+  "titlu": "Stirlitz nu a fost niciodată atât de aproape de eșec",
+  "link": "https://t.me/latebuimistru/7117",
+  "publicatie": "Telegram · Вечерний Буймистру",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Dmitri Buimistru"
+  ],
+  "title": "Stirlitz nu a fost niciodată atât de aproape de eșec",
+  "neverificat": true,
+  "titlu_original": "Штирлиц ещё никогда не был так близко к провалу"
+ },
+ {
   "data": "2026-12-03",
   "tip": "telegram",
   "titlu": "В Молдове нашли идеального подрядчика для проектирования первой автомагистрали А8",

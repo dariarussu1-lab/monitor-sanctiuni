@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 04.12.2026 08:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -49,6 +49,7 @@ Actualizat automat: 04.12.2026 08:24. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-16 | stire | [Procurorii cer 25 de ani de închisoare pentru Plahotniuc și confiscarea a peste 39 de milioane de dolari](https://moldova1.md/p/90404/procurorii-cer-25-de-ani-de-inchisoare-pentru-plahotniuc-si-confiscarea-a-peste-39-de-milioane-de-dolari) | Moldova 1 | — |
 | 2026-11-16 | stire | [/VIDEO/ Procesul lui Plahotniuc, reluat de la zero? Avocații cer rejudecarea, procurorii - o pedeapsă mai aspră](https://tv8.md/2026/11/16/video-procesul-lui-plahotniuc-reluat-de-la-zero-avocatii-cer-rejudecarea-procurorii-o-pedeapsa-mai-aspra/312740) | TV8.md | — |
 | 2026-11-16 | stire | [Plahotniuc, prezent prin videoconferință la o nouă ședință de judecată în dosarul „Frauda bancară”](https://tvrmoldova.md/article/96b787187db36b88/plahotniuc-prezent-prin-teleconferinta-la-o-noua-sedinta-de-judecata-in-dosarul-frauda-bancara.html) | TVR MOLDOVA | — |
+| 2026-11-16 | stire | [Plahotniuc, din nou în fața judecătorilor în dosarul fraudei bancare](https://noi.md/md/societate/plahotniuc-din-nou-in-fata-judecatorilor-in-dosarul-fraudei-bancare?prev) | noi.md | — |
 | 2026-11-15 | stire | [Plahotniuc câștigă procesul cu UE, dar rămâne sancționat](https://www.stiripesurse.ro/plahotniuc-castiga-procesul-cu-ue-ramane-sanctionat_3936857) | Stiripesurse | — |
 | 2026-11-14 | stire | [Плахотнюк одержал окончательную победу в европейских судах](https://www.evedomosti.md/news/sovet-es-proigral-sud-plahotnyuku-sankcii-2023-goda-ostayuts) | Молдавские Ведомости | — |
 | 2026-11-14 | stire | [Суд ЕС встал на сторону Плахотнюка, но санкции против него всё ещё действуют: почему - СП](https://esp.md/ru/sobytiya/2026/11/14/sud-es-vstal-na-storonu-plahotnyuka-no-sankcii-protiv-nego-vsyo-eshchyo) | СП - Бельцкий независимый портал | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/dec/2026/897/oj/eng) [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023D0891-20260615) [op.europa.eu](https://op.europa.eu/en/publication-detail/-/publication/eab3dbf0-de7d-11f1-ba80-01aa75ed71a1/language-en) |
@@ -83,6 +84,7 @@ Actualizat automat: 04.12.2026 08:24. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-02 | stire | [Защита Плахотнюка настаивает на допросе Андронаки. Он может повлиять на приговор?](https://newsmaker.md/ru/zashita-plahotnyuka-nastaivaet-na-doprose-andronake-on-mojet-povliyat-na-prigovor) | NewsMaker.md | — |
 | 2026-11-02 | stire | [Защита Плахотнюка попросила заменить прокурора на апелляции по делу о «краже миллиарда»»](https://nokta.md/zashhita-plahotnjuka-poprosila-zamenit-prokurora-na-apellyatsii-po-delu-o-krazhe-milliarda/) | Nokta.md | — |
 | 2026-11-02 | stire | [Очередное заседание по делу Плахотнюка: адвокаты потребовали снять арест с части активов и отстранить прокурора](https://tv8.md/ru/2026/11/02/ocherednoe-zasedanie-po-delu-plakhotnyuka-advokati-potrebovali-snyat-arest-s-chasti-aktivov-i-otstranit-prokurora/311889) | TV8.md | — |
+| 2026-04-23 | stire | [Procurorul lui Plahotniuc a promovat vettingul după ce CSP a aprobat raportul Comisiei de evaluare](https://realitatea.md/procurorul-lui-plahotniuc-a-promovat-vettingul-dupa-ce-csp-a-aprobat-raportul-c) | realitatea.md | — |
 | 2026-01-06 | stire | [VIDEO Dosarul Plahotniuc, într-o fază avansată: procurorii speră la finalizarea cauzei în acest an](https://realitatea.md/video-dosarul-plahotniuc-intr-o-faza-avansata-procurorii-spera-la-finalizarea-cauzei-in-acest-an/?utm_source) | realitatea.md | — |
 | 2023-06-08 | stire | [Revine Plahotniuc în Moldova? Usatîi: Primari și președinți de raion fac pelerinaj la fostul președinte](http://realitatea.md/revine-plahotniuc-in-moldova-usatii-primari-si-presedinti-de-raion-fac-pelerinaj-la-fostul-presedinte?utm_source) | realitatea.md | — |
 | 2018-03-27 | stire | [Plahotniuc: Evaluăm constant, pentru ca fiecare om să simtă efectele pozitive ale proiectelor](https://www.ava.md/ru/stati/election/plahotnyuk-my-postoyanno-provodim-ocenku/) | AVA.MD | — |

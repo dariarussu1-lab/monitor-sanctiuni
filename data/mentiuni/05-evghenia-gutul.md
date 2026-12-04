@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 04.12.2026 08:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -71,7 +71,7 @@ Actualizat automat: 04.12.2026 08:25. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-03 | stire | [Dodon i-a cerut Sandei să-l graţieze pe Guțul. „Acesta ar putea deveni un gest de reconciliere al Chişinăului și Găgăuziei](https://newsmaker.md/ru/dodon-poprosil-sandu-pomilovat-evgeniyu-guczul-eto-moglo-by-stat-jestom-primireniya-kishineva-i-gagauzii) | NewsMaker.md | [particip.gov.md](https://particip.gov.md/ro/document/stages/proiectul-programului-de-dezvoltare-a-transporturilor-si-mobilitatii-pentru-anii-20262030/18096) |
 | 2026-11-03 | stire | [TikTok, banii fondurilor electorale și tema Guțul în campania candidaților la băscani — jurnalul campaniei din 2026](https://nokta.md/dnevnik-kampanii-bashkan-gagauzii-25-oktyabrya-2-noyabrya/) | Nokta.md | — |
 | 2026-11-03 | stire | [(VIDEO) Sandu așteaptă cererea lui Guțul pentru grațiere?/ La Chișinău „se aude vocea Moscovei”/ Belous a început cu un start fals](https://newsmaker.md/ru/video-sandu-jdet-zaprosa-guczul-o-pomilovanii-v-kishineve-slyshen-golos-moskvybelous-nachala-s-falstarta) | NewsMaker.md | — |
-| 2026-11-03 | stire | [В администрации Санду раскрыли условие помилования Гуцул](https://news.ru/europe/v-administracii-sandu-raskryli-uslovie-pomilovaniya-gucul) | NEWS.ru | — |
+| 2026-11-03 | stire | [Administrația Sandu a dezvăluit condițiile grațierii lui Huțul](https://news.ru/europe/v-administracii-sandu-raskryli-uslovie-pomilovaniya-gucul) | NEWS.ru | — |
 | 2026-11-03 | stire | [Sandu a găsit un motiv să-l lase în închisoare pe fostul șef al Găgăuziei, mama a doi copii Guțul](https://eadaily.com/ru/news/2026/11/03/sandu-nashla-povod-ostavit-eks-glavu-gagauzii-mat-dvoih-detey-gucul-v-tyurme) | EADaily | — |
 | 2026-11-03 | stire | [Administrația Sandu a explicat refuzul de a examina cererea lui Dodon privind eliberarea Guțul](https://life.ru/p/v-administratsii-sandu-obyasnili-otkaz-rassmatrivat-prosbu-dodona-ob) | Life.ru | — |
 | 2026-11-03 | stire | [Președinția nu va examina cererea de grațiere a ex-bașcanei Guțul](https://anticoruptie.md/ro/post_show/stiri/presedintia-nu-va-examina-cererea-de-gratiere-a-ex-bascanei) | ANTICORUPTIE.MD | — |

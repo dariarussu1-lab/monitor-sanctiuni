@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "97aee29d8479",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-04 09:37 UTC",
+ "_actualizat": "2026-12-04 10:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.8,
@@ -94,6 +94,15 @@
   ],
   "narative": []
  },
+ "https://bloknot-moldova.ru/news/video-irina-vlakh-o-tom-kak-ozhidala-obyskov-u-seb-2031754": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
  "https://cotidianul.md/41838/dodon-ii-cere-maiei-sandu-mila-crestineasca-pentru-gutul-socialistul-ii-cere-presedintei-sa-o-gratieze-pe-fosta-bascana-dar-sare-peste-motivele-pentru-care-aceasta-a-ajuns-dupa-gratii/": {
   "ton": "neu",
   "incredere": 0.7,
@@ -166,6 +175,16 @@
    "Politic",
    "corupție",
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://cotidianul.md/43992/investigatie-zdg-cel-putin-15-dintre-cei-35-de-deputati-alesi-in-adunarea-populara-a-gagauziei-au-avut-presupuse-legaturi-cu-reteaua-lui-ilan-sor-printre-acestia-reprezentanti-ai-man-si-psrm/": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Alegeri",
+   "corupție"
   ],
   "narative": []
  },
@@ -568,6 +587,14 @@
   ],
   "narative": []
  },
+ "https://ipn.md/vasile-tofan-trebuie-sa-depasim-episodul-gagauziei-lui-sor-si-sa-reluam-relatiile-de-la-zero/": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://jurisora.ru/news/advokat-gutsul-sprognozirovala-zatyagivanie-protsessa-v-2026-11-20": {
   "ton": "neu",
   "incredere": 0.7,
@@ -660,6 +687,15 @@
   "subiecte": [
    "Infracțiuni",
    "corupție",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://m.radiochisinau.md/presedinta-organizatiei-teritoriale-telenesti-a-fostului-partid-politic-sor-a-fost-condamnata-la-patru-ani-de-inchisoare---231746.html": {
+  "ton": "neg",
+  "incredere": 0.9,
+  "subiecte": [
+   "Infracțiuni",
    "Politic"
   ],
   "narative": []
@@ -1148,6 +1184,16 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://noi.md/md/societate/plahotniuc-din-nou-in-fata-judecatorilor-in-dosarul-fraudei-bancare?prev": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://noi.md/ru/obshhestvo/plahotnyuk-izbezhal-sankcij-es-sud-evropejskogo-soyuza-otklonil-apellyaciyu-soveta": {
   "ton": "neg",
   "incredere": 0.7,
@@ -1282,6 +1328,15 @@
   "incredere": 0.8,
   "subiecte": [
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://noi.md/ru/v-mire/advokat-yuriya-lyankje-byvshij-premier-ministr-dolzhen-soobshhiti-svoe-mestonahozhdenie-v-blizhajshie-dni": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
@@ -1562,6 +1617,22 @@
   ],
   "narative": []
  },
+ "https://realitatea.md/deputatii-alexandr-nesterovschi-si-irina-lozovan-adera-la-partidul-renastere-ce-planuri-de-viitor-au/?utm_source": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://realitatea.md/doc-hotararea-cc-privind-declararea-neconstitutionalitatii-partidului-sor-a-fost-publicata-in-monitorul-oficial/?utm_source": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://realitatea.md/gagauzia-evghenia-gutul-si-grigorii-uzun-vor-lupta-in-turul-doi/?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1688,6 +1759,15 @@
   ],
   "narative": []
  },
+ "https://t.me/Ungureanu112/50712": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://t.me/Victoria_Furtuna/2209": {
   "ton": "poz",
   "incredere": 0.7,
@@ -1703,6 +1783,14 @@
   "incredere": 0.6,
   "subiecte": [
    "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/alexeilungu/7614": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -1797,6 +1885,26 @@
    "Promovarea narativelor anti-România"
   ]
  },
+ "https://t.me/dragosgalbur/4664": {
+  "ton": "neg",
+  "incredere": 0.55,
+  "subiecte": [
+   "Politic",
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/gontagheorghe/4488": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/irinavlahofficial/4177": {
   "ton": "poz",
   "incredere": 0.65,
@@ -1805,6 +1913,36 @@
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/irinavlahofficial/4179": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4180": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/irinavlahofficial/4181": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Tactică de apărare bazată pe victimizare"
   ]
  },
  "https://t.me/latebuimistru/7114": {
@@ -1817,6 +1955,22 @@
  },
  "https://t.me/latebuimistru/7115": {
   "ton": "neu",
+  "incredere": 0.4,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7116": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Meteo"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7117": {
+  "ton": "neg",
   "incredere": 0.4,
   "subiecte": [
    "Altele"
@@ -2240,6 +2394,16 @@
   ],
   "narative": []
  },
+ "https://unimedia.info/ro/news/1196e990370dd885/video-irina-vlah-guvernarea-pas-are-sustinerea-europenilor-dar-de-ce-oamenii-traiesc-mai-rau": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://unimedia.info/ro/news/322f0cd667496a58/irina-vlah-moldova-are-nevoie-de-un-alt-model-de-dezvoltare-neutralitate-o-politica-de-aparare-fara-inarmari-si-o-economie-puternica.html": {
   "ton": "neu",
   "incredere": 0.6,
@@ -2393,6 +2557,16 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://unimedia.info/ro/news/fc76873ad81b3839/doi-ani-de-puscarie-cu-executare-pentru-fosta-lidera-a-organizatiei-sor-din-telenesti-ar-fi-acceptat-finantari-ilegale-de-peste-2-5-mil-de-lei-banii-confiscati": {
+  "ton": "neg",
+  "incredere": 0.9,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
  },
  "https://voceabasarabiei.md/afacerile-inamstro-in-romania-ce-spune-de-business-ul-din-rusia-relatiile-cu-platon-si-plahotniuc/": {
   "ton": "neu",

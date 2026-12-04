@@ -1,5 +1,18 @@
 [
  {
+  "data": "2026-12-04",
+  "tip": "stire",
+  "titlu": "Адвокат Юрия Лянкэ: «Бывший премьер-министр должен сообщить свое местонахождение в ближайшие дни»",
+  "link": "https://noi.md/ru/v-mire/advokat-yuriya-lyankje-byvshij-premier-ministr-dolzhen-soobshhiti-svoe-mestonahozhdenie-v-blizhajshie-dni",
+  "publicatie": "noi.md",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Iurie Leancă"
+  ],
+  "title": "Адвокат Юрия Лянкэ: «Бывший премьер-министр должен сообщить свое местонахождение в ближайшие дни» - noi.md"
+ },
+ {
   "data": "2026-12-03",
   "tip": "stire",
   "titlu": "„Maia Sandu votează”: video publicat de Iurie Leancă despre concesionarea aeroportului",
@@ -131,5 +144,23 @@
    "Iurie Leancă"
   ],
   "title": "Iurie Leancă, surprins la Beijing - Evenimentul Zilei"
+ },
+ {
+  "data": "2026-12-01",
+  "tip": "telegram",
+  "titlu": "Campania „Moldova pregătită” inițiată de guvern, chiar funcționează! 🔝",
+  "link": "https://t.me/dragosgalbur/4664",
+  "publicatie": "Telegram · Dragoș Galbur | PNM",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Iurie Leancă"
+  ],
+  "title": "Campania „Moldova pregătită” inițiată de guvern, chiar funcționează! 🔝",
+  "neverificat": true,
+  "interes_national": [
+   "aliniere la Rusia",
+   "separatism și autonomii"
+  ]
  }
 ]
