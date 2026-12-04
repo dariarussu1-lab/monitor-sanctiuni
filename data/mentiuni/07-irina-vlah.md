@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 04.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 22:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -9,6 +9,7 @@ Actualizat automat: 04.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-04 | telegram (neverificat) | [Dreptul la cetățenia Republicii Moldova trebuie stabilit conform prevederilor legii, nu în funcție de convingerile personale ale președintei despre cine merită să fie cetățean al ț…](https://t.me/irinavlahofficial/4180) | Telegram · Irina Vlah | — |
 | 2026-12-04 | telegram (neverificat) | [În Moldova există suficienți lideri care au obținut rezultate concrete în administrație. Venirea lor la putere este un coșmar pentru PAS. De aici și presiunile asupra opoziției, re…](https://t.me/irinavlahofficial/4181) | Telegram · Irina Vlah | — |
 | 2026-12-04 | telegram (neverificat) | [Această noapte o țin minte în cele mai mici detalii. Atunci nu știam încă ce încercare va fi 26 septembrie 2025.](https://t.me/irinavlahofficial/4179) | Telegram · Irina Vlah | — |
+| 2026-12-04 | telegram (neverificat) | [Prima prezentare a cărții „Direct în inimă” — pentru protagoniștii ei, echipa INIMA MOLDOVEI. Chiar și după încercările dramatice prin care am trecut, ne-am păstrat încrederea în n…](https://t.me/irinavlahofficial/4182) | Telegram · Irina Vlah | — |
 | 2026-12-03 | telegram (neverificat) | [Din 2021, PAS deține întreaga putere, însă singurul lucru la care s-a priceput este să găsească scuze pentru propriile eșecuri. INIMA MOLDOVEI propune o altă abordare a guvernării …](https://t.me/irinavlahofficial/4177) | Telegram · Irina Vlah | — |
 | 2026-12-02 | stire | [Irina Vlah își va prezenta în localitățile din țară cartea despre activitatea sa politică](https://ipn.md/irina-vlah-isi-va-prezenta-in-localitatile-din-tara-cartea-despre-activitatea-sa-politica/) | ipn.md | — |
 | 2026-12-02 | stire | [(video) Irina Vlah, lidera Partidului Republican „Inima Moldovei”, a lansat cartea „Direct în Inimă”: A venit timpul să vă povestesc totul](https://unimedia.info/ro/news/075672d2afb8f802/video-irina-vlah-lidera-partidului-republican-inima-moldovei-a-lansat-cartea-direct-in-inima-a-venit-timpul-sa-va-povestesc-totul.html) | Unimedia | — |
@@ -49,6 +50,7 @@ Actualizat automat: 04.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-10 | stire | [Irina Vlah: „Autoritățile trebuie să ia măsuri și să reducă deficitul bugetar la cel puțin jumătate”](https://noi.md/ru/politika/irina-vlah-vlasti-dolzhny-prinyati-mery-i-sokratiti-byudzhetnyj-deficit-kak-minimum-vdvoe) | noi.md | — |
 | 2026-11-09 | stire | [Irina Vlah: Tofan a recunoscut că am avut dreptate - Moldova se confruntă cu faliment](https://www.md.kp.media/daily/277831/5326213/) | MD.KP.MEDIA | — |
 | 2026-11-07 | stire | [Irina Vlah: „Fiecare națiune își prețuiește suveranitatea, pacea și dreptul de a-și decide propriul viitor”](https://noi.md/ru/politika/irina-vlah-kazhdyj-narod-dorozhit-svoim-suverenitetom-mirom-i-pravom-samomu-reshati-svoyo-budushhee) | noi.md | — |
+| 2026-11-07 | stire | [Irina Vlah: „Fiecare popor își prețuiește suveranitatea, pacea și dreptul de a-și decide singur viitorul”](https://noi.md/md/politica/irina-vlah-fiecare-popor-isi-pretuieste-suveranitatea-pacea-si-dreptul-de-a-si-decide-singur-viitorul?fbclid) | noi.md | — |
 | 2026-11-05 | stire | [Irina Vlah: Moldova are nevoie de pace și securitate, nu de o cursă a înarmărilor!](https://www.md.kp.media/daily/277830/5324567/) | MD.KP.MEDIA | — |
 | 2026-11-04 | stire | [46 de mii de lei: Irina Vlah a criticat dublarea salariilor deputaților pe fondul crizei](https://www.md.kp.media/daily/277830/5324282/) | MD.KP.MEDIA | — |
 | 2026-11-03 | stire | [Irina Vlah: „Partidul Inima Moldovei reia activitatea politică”](https://noi.md/ru/politika/irina-vlah-partiya-serdce-moldovy-vozobnovlyaet-politicheskuyu-deyatelinosti) | noi.md | — |

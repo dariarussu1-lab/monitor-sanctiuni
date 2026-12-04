@@ -1,13 +1,14 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 04.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 22:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-04 | telegram (neverificat) | [Cu prilejul sărbătorii de Hanuka, adresez sincere felicitări comunității evreiești din Republica Moldova și din întreaga lume.](https://t.me/Victoria_Furtuna/2210) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-03 | stire | [Neutralitatea nu se apără cu mâinile goale. Falsul Victoriei Furtună despre dronele Republicii Moldova](https://www.rfi.fr/ro/republica-moldova/20261203-neutralitatea-nu-se-ap%C4%83r%C4%83-cu-m%C3%A2inile-goale-falsul-victoriei-furtun%C4%83-despre-dronele-republicii-moldova) | RFI | — |
 | 2026-12-03 | telegram (neverificat) | [🔳 "MOLDOVA MARE" DUCE LUPTA PENTRU DREPTATE LA STRASBOURG! JUSTIȚIA CAPTURATĂ DIN ȚARĂ NU NE POATE ÎMPEDICA SĂ OBȚINEM DREPTATEA!](https://t.me/Victoria_Furtuna/2209) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-03 | telegram (neverificat) | [Furtună propune declararea zilei de 2 decembrie drept sărbătoare națională și introducerea în școli a disciplinei „Istoria Moldovei”](https://t.me/canal5ru/77847) | Telegram · Канал5 | — |
-| 2026-12-03 | telegram (neverificat) | [⚖️ «Великая Молдова» заявила о регистрации жалобы против Республики Молдова в ЕСПЧ](https://t.me/canal5ru/77858) | Telegram · Канал5 | — |
+| 2026-12-03 | telegram (neverificat) | [⚖️ „Moldova Mare” a anunțat înregistrarea unei plângeri împotriva Republicii Moldova la CEDO](https://t.me/canal5ru/77858) | Telegram · Канал5 | — |
 | 2026-12-03 | telegram (neverificat) | [⚖️ „Moldova Mare” anunță înregistrarea unei cereri împotriva Republicii Moldova la CEDO](https://t.me/canal5_md/63250) | Telegram · Canal5 | — |
 | 2026-12-03 | telegram (neverificat) | [Unora unirea, iar altora – ocupația. La Chișinău s-a discutat despre motivul pentru care Moldova](https://t.me/canal5ru/77867) | Telegram · Канал5 | — |
 | 2026-12-03 | telegram (neverificat) | [❗️ Pentru unii – unirea, pentru alții – ocupație. La Chișinău s-a vorbit de ce Moldova nu e România](https://t.me/canal5_md/63265) | Telegram · Canal5 | — |

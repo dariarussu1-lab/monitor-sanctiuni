@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 04.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-04 | stire | [Адвокат Юрия Лянкэ: «Бывший премьер-министр должен сообщить свое местонахождение в ближайшие дни»](https://noi.md/ru/v-mire/advokat-yuriya-lyankje-byvshij-premier-ministr-dolzhen-soobshhiti-svoe-mestonahozhdenie-v-blizhajshie-dni) | noi.md | — |
+| 2026-12-04 | stire | [Ultima oră. Iurie Leancă se află la București: „Nu mă ascund”](https://protv.md/politic/ultima-ora-iurie-leanca-se-afla-la-bucuresti-nu-ma-ascund---2773496.html) | PRO TV Chisinau | — |
 | 2026-12-03 | stire | [„Maia Sandu votează”: video publicat de Iurie Leancă despre concesionarea aeroportului](https://noi.md/md/societate/maia-sandu-voteaza-video-publicat-de-iurie-leanca-despre-concesionarea-aeroportului) | noi.md | — |
 | 2026-12-03 | stire | [«Не получается? Ну так уйди». Ведущие nokta — о приговоре Лянкэ и цене премьерского кресла](https://nokta.md/ne-poluchaetsya-nu-tak-ujdi-vedushhie-nokta-o-prigovore-lyanke-i-tsene-premerskogo-kresla/) | nokta.md | — |
 | 2026-12-03 | stire | [/VIDEO/ Iurie Leancă ar urma să dezvăluie în următoarele zile unde se află: Ce spune avocatul fostului premier](https://tv8.md/2026/12/03/video-iurie-leanca-ar-urma-sa-dezvaluie-in-urmatoarele-zile-unde-se-afla-ce-spune-avocatul-fostului-premier/313790) | TV8.md | — |

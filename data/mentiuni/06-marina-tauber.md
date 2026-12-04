@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 04.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 22:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -30,3 +30,4 @@ Actualizat automat: 04.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-04 | stire | [Marina Tauber acuză guvernarea că încearcă să distragă atenția de la propriile eșecuri prin mediatizarea blocării bunurilor sale: „Cui îi pasă de aceste titluri, în afară de cei care le comandă?”](https://telegraph.md/marina-tauber-acuza-guvernarea-ca-incearca-sa-distraga-atentia-de-la-propriile-esecuri-prin-mediatizarea-blocarii-bunurilor-sale-cui-ii-pasa-de-aceste-titluri-in-afara-de-cei-care-le-comand/) | telegraph.md | — |
 | 2025-05-02 | stire | [După Tauber, și Ulanov rămâne fără salariu de deputat. Are absențe nemotivate la ședințele Parlamentului](https://realitatea.md/dupa-tauber-si-ulanov-ramane-fara-salariu-de-deputat-are-absente-nemotivate-la-sedintele-parlamentului/?utm_source) | realitatea.md | — |
 | 2024-02-23 | stire | [Marina Tauber și încă un cetățean moldovean, în lista sancțiunilor SUA contra Rusiei](https://realitatea.md/marina-tauber-si-inca-un-cetatean-moldovean-in-lista-sanctiunilor-sua-contra-rusiei/?utm_source) | realitatea.md | — |
+| 2023-02-23 | stire | [Marina Tauber scapă de toate restricțiile! Decizia Curții de Apel Chișinău](https://realitatea.md/marina-tauber-scapa-de-toate-restrictiile-decizia-curtii-de-apel-chisinau/?utm_source) | realitatea.md | — |

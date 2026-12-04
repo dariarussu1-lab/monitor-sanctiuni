@@ -1,7 +1,9 @@
 # Mențiuni monitorizate: Partidul Șor
 
-Actualizat automat: 04.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 22:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-04 | sanctiune | [SUA · OFAC SDN: adăugare (SHOR PARTY)](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=39599) | SUA · OFAC SDN | [sanctionssearch.ofac.treas.gov](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=39599) |
+| 2025-06-05 | stire | [Secretara fostului partid Șor, Svetlana Popan, rămâne sub control judiciar](https://realitatea.md/secretara-fostului-partid-sor-svetlana-popan-ramane-sub-control-judiciar/?utm_source) | realitatea.md | — |
+| 2022-12-16 | stire | [Partidul Șor „dat pe mâna” Procuraturii Anticorupție de către CEC. Încălcările admise de formațiune](https://realitatea.md/partidul-sor-dat-pe-mana-procuraturii-anticoruptie-de-catre-cec-incalcarile-admise-de-formatiune/?utm_source) | realitatea.md | — |

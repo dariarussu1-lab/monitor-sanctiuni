@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "518481a3963e",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-04 15:22 UTC",
+ "_actualizat": "2026-12-04 20:19 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1129,6 +1129,14 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://noi.md/md/politica/irina-vlah-fiecare-popor-isi-pretuieste-suveranitatea-pacea-si-dreptul-de-a-si-decide-singur-viitorul?fbclid": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/politica/irina-vlah-moldova-are-nevoie-de-un-alt-model-de-dezvoltare?prev": {
   "ton": "neu",
   "incredere": 0.75,
@@ -1281,6 +1289,15 @@
   "narative": [
    "Lansarea narativului de panică pe spațiul RM"
   ]
+ },
+ "https://noi.md/ru/politika/kto-pretenduet-na-mesta-v-narodnom-sobranii-gagauzii-ot-aliyansa-moldavan?prev": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": []
  },
  "https://noi.md/ru/politika/lozovan-nesterovskij-i-pynzari-nahodyatsya-na-levom-beregu-dnestra-raziyasneniya-ministra-vnutrennih-del": {
   "ton": "neu",
@@ -1576,6 +1593,14 @@
   ],
   "narative": []
  },
+ "https://protv.md/politic/ultima-ora-iurie-leanca-se-afla-la-bucuresti-nu-ma-ascund---2773496.html": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://radiomoldova.md/p/88790/scrisoare-deschisa-catre-maia-sandu-igor-dodon-ii-cere-sa-o-gratieze-pe-evghenia-gutul": {
   "ton": "poz",
   "incredere": 0.6,
@@ -1801,6 +1826,14 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/Victoria_Furtuna/2210": {
+  "ton": "poz",
+  "incredere": 0.85,
+  "subiecte": [
+   "Cultural"
+  ],
+  "narative": []
+ },
  "https://t.me/alexeilungu/7613": {
   "ton": "neu",
   "incredere": 0.6,
@@ -1973,6 +2006,15 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/irinavlahofficial/4182": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Cultural",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
   "incredere": 0.5,
@@ -2020,6 +2062,31 @@
   "subiecte": [
    "Economic",
    "Sănătate"
+  ],
+  "narative": []
+ },
+ "https://t.me/mirgagauzia/22965": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/moldovatelegraph/188147": {
+  "ton": "poz",
+  "incredere": 0.65,
+  "subiecte": [
+   "Economic",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/moldovatelegraph/188155": {
+  "ton": "neg",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -2093,6 +2160,16 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/wtfmoldova/95838": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-UE"
+  ]
  },
  "https://telegraph.md/arina-spataru-anunta-un-denunt-la-diicot-privind-o-intalnire-la-bucuresti-cu-un-fost-deputat-pnl-la-indicatia-lui-ilan-sor/": {
   "ton": "neg",
