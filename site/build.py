@@ -1090,7 +1090,7 @@ function trimite(){if(!cheie()){cereCheie();return}var L=Object.keys(pend),lista
  apa(0.08,'Trimit corectările…','Le trimit la GitHub ('+L.length+(L.length===1?' știre':' știri')+').');
  api('POST',GH+'/issues',{title:'Corectură ton ('+L.length+')',body:'Corectări trimise din pagina „Trend știri”.\n\n```json\n'+JSON.stringify(lista)+'\n```'})
  .then(function(iss){L.forEach(function(l){var p=pend[l];sent[l]={t:p.t,su:p.su,na:p.na,nd:p.nd,ts:Date.now(),iss:iss.number};delete pend[l]});sv('tonCorecturi',pend);sv('tonTrimise',sent);run();
-  apa(0.3,'Învățăm din corectările tale…','Trimise. Acum unitatea de analiză recitește știrile cu exemplele tale (1–3 minute). Poți închide fereastra: continuă singur.');
+  apa(0.3,'Învățăm din corectările tale…','Trimise. Acum unitatea de analiză recitește știrile cu exemplele tale (1–3 minute). Poți închide fereastra: continuă automat.');
   var n=0;(function verif(){n++;var p=Math.min(0.92,0.3+0.62*(1-Math.exp(-(Date.now()-t0)/70000)));nivel(p);
    api('GET',GH+'/issues/'+iss.number+'/comments').then(function(c){if(c&&c.length){var txt=c[c.length-1].body||'';
      apa(1,'Am învățat ✓',esc(txt.split('\n').filter(function(r){return /^(✅|🧠|🤖|🏷|⚠️)/.test(r)}).join(' ')).slice(0,600)+'<br>Site-ul se actualizează în aproximativ 3 minute; reîncarcă pagina apoi.',1);return}

@@ -2547,7 +2547,7 @@ def health_alerts(state, cfg, now=None):
             state["key_warned"] = local(now).date().isoformat()
             when = "a expirat" if left < 0 else ("expiră azi" if left == 0 else f"expiră peste {left} {'zi' if left == 1 else 'zile'}")
             out.append(f"🔑 <b>Cheia GitHub pentru cron-job.org {when}</b> ({esc(exp)}).\nFără ea monitorizarea nu mai pornește "
-                       "singură. Faceți o cheie nouă (GHID_CRON.md, partea A), puneți-o în cron-job.org și scrieți noua dată "
+                       "automat. Faceți o cheie nouă (GHID_CRON.md, partea A), puneți-o în cron-job.org și scrieți noua dată "
                        "de expirare la „cron_key_expires” în config.json.")
     out += review_alerts(state, now)
     return out
