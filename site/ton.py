@@ -5,7 +5,10 @@ publicații care scriu despre același subiect).
   negativ = știre defavorabilă persoanei (sancțiuni, acuzații, dosare, rețineri, scheme, condamnări…)
   pozitiv = știre favorabilă (achitare, ridicarea sancțiunilor, eliberare, clasarea dosarului, felicitări…)
   neutru  = restul (declarații, interviuri, mențiuni fără judecată).
-Corecturi manuale: site/continut/ton_manual.json {"<link articol>": "negativ" | "neutru" | "pozitiv"}.
+Ordinea în care se decide tonul unui subiect:
+  1. corectura ta (site/continut/ton_manual.json, trimisă din pagina „Trend știri” cu butoanele de lângă fiecare știre);
+  2. Claude Haiku, care a citit titlul având ca exemple corecturile tale (site/continut/ton_ai.json, scris de site/ton_invata.py);
+  3. cuvintele-cheie de mai jos, plus expresiile învățate din corecturile tale (site/continut/ton_invatat.json).
 Postările din canalele Telegram ale persoanei însăși nu intră în trend (nu arată cum e vizată de alții).
 """
 import datetime as dt
@@ -61,25 +64,66 @@ def _rx(words):
 R_NEG, R_POZ_TARE, R_POZ = _rx(NEG), _rx(POZ_TARE), _rx(POZ)
 ETICHETA = {"neg": "negativ", "neu": "neutru", "poz": "pozitiv"}
 DIN_ETICHETA = {v: k for k, v in ETICHETA.items()}
-MANUAL = {}
+MANUAL = {}   # link -> ton, corecturile tale
+AI = {}       # link -> ton, după Claude Haiku (cu corecturile tale ca exemple)
+INVATAT = {}  # ton -> [expresii normalizate] învățate din corecturile tale
+INCREDERE = {}  # link -> încrederea lui Claude (0–1)
+
+
+def _json(path):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh) or {}
+    except (OSError, ValueError):
+        return {}
+
+
+def ton_din(v):
+    """„negativ” / {"ton": "negativ", …} / „neg” -> „neg”."""
+    if isinstance(v, dict):
+        v = v.get("ton", "")
+    v = str(v or "").strip().lower()
+    return v if v in ETICHETA else DIN_ETICHETA.get(v)
 
 
 def incarca_manual(cont_dir):
-    global MANUAL
-    try:
-        with open(os.path.join(cont_dir, "ton_manual.json"), encoding="utf-8") as fh:
-            MANUAL = {k: DIN_ETICHETA.get(str(v).lower(), "neu") for k, v in (json.load(fh) or {}).items() if not k.startswith("_")}
-    except (OSError, ValueError):
-        MANUAL = {}
+    """Corecturile tale, rezultatele lui Claude și expresiile învățate (fișierele lipsă = nimic)."""
+    global MANUAL, AI, INVATAT, INCREDERE
+    MANUAL = {k: t for k, t in ((k, ton_din(v)) for k, v in _json(os.path.join(cont_dir, "ton_manual.json")).items()
+                                 if not k.startswith("_")) if t}
+    ai = {k: v for k, v in _json(os.path.join(cont_dir, "ton_ai.json")).items() if not k.startswith("_")}
+    AI = {k: t for k, t in ((k, ton_din(v)) for k, v in ai.items()) if t}
+    INCREDERE = {k: float(v.get("incredere", 0.5)) for k, v in ai.items() if isinstance(v, dict)}
+    inv = _json(os.path.join(cont_dir, "ton_invatat.json"))
+    INVATAT = {t: [_norm(e.get("expresie", "") if isinstance(e, dict) else e) for e in (inv.get(t) or [])]
+               for t in ("neg", "neu", "poz")}
 
 
-def clasifica(text):
-    """Întoarce (ton, cuvintele găsite)."""
+def _invatate(t):
+    """Expresiile învățate găsite în textul normalizat, pe ton."""
+    out = {}
+    for k, lista in INVATAT.items():
+        g = [e for e in lista if e and re.search(r"(?<!\w)" + re.escape(e) + r"(?!\w)", t)]
+        if g:
+            out[k] = g
+    return out
+
+
+def clasifica(text, invatat=True):
+    """Întoarce (ton, cuvintele găsite). invatat=False = doar cuvintele-cheie de bază (pentru învățare)."""
     t = _norm(re.sub(r"\s+", " ", text or ""))
     tare = [m.group(0) for m in R_POZ_TARE.finditer(t)]  # cântăresc dublu (ex. „anularea sancțiunilor” conține și „sancțiuni”)
     neg = [m.group(0) for m in R_NEG.finditer(t)]
     poz = [m.group(0) for m in R_POZ.finditer(t)]
+    inv = _invatate(t) if invatat else {}
+    neg += ["învățat: " + e for e in inv.get("neg", [])] * 2  # o expresie învățată cântărește cât două cuvinte-cheie
+    poz += ["învățat: " + e for e in inv.get("poz", [])] * 2
     sn, sp = len(neg), len(poz) + 2 * len(tare)
+    if inv.get("neu"):  # expresie pe care ai corectat-o la neutru: anulează câte două cuvinte-cheie din fiecare parte
+        k = 2 * len(inv["neu"])
+        sn, sp = max(0, sn - k), max(0, sp - k)
+        if sn == sp:
+            return "neu", ["învățat: " + e for e in inv["neu"]] + neg + poz
     if sn > sp:
         return "neg", neg
     if sp > sn:
@@ -87,13 +131,38 @@ def clasifica(text):
     return "neu", neg + tare + poz
 
 
-def ton(x):
-    """Tonul unui subiect: link corectat manual, altfel titlul lui + titlurile celorlalte publicații despre același subiect."""
-    for y in [x] + list(x.get("_alte") or []):
+def ton_det(x):
+    """(ton, cuvinte, sursa deciziei): „m” = corectat de tine, „a” = Claude cu exemplele tale, „k” = cuvinte-cheie.
+    Se uită la toate articolele subiectului (aceeași știre în mai multe publicații)."""
+    grup = [x] + list(x.get("_alte") or [])
+    for y in grup:
         if y.get("link") in MANUAL:
-            return MANUAL[y["link"]], ["corectat manual"]
+            return MANUAL[y["link"]], ["corectat de tine"], "m"
+    for y in grup:
+        if y.get("link") in AI:
+            return AI[y["link"]], ["Claude, după exemplele tale"], "a"
     texte = [x.get("titlu", "")] + [y.get("titlu", "") for y in (x.get("_alte") or [])]
-    return clasifica(" . ".join(texte))
+    t, cuv = clasifica(" . ".join(texte))
+    return t, cuv, "k"
+
+
+def incredere(x):
+    """Cât de sigură e alegerea tonului (0–1): corectura ta = 1; Claude = încrederea lui;
+    cuvinte-cheie = 0.6 dacă au găsit ceva clar, 0.35 dacă nu au găsit nimic sau găsesc în ambele sensuri."""
+    t, cuv, src = ton_det(x)
+    if src == "m":
+        return 1.0
+    if src == "a":
+        for y in [x] + list(x.get("_alte") or []):
+            if y.get("link") in AI:
+                return INCREDERE.get(y["link"], 0.5)
+    return 0.6 if (cuv and t != "neu") else 0.35
+
+
+def ton(x):
+    """Tonul unui subiect: corectura ta, altfel Claude, altfel cuvintele-cheie (vezi ton_det)."""
+    t, cuv, _ = ton_det(x)
+    return t, cuv
 
 
 def propriu(x, nume):
@@ -193,6 +262,29 @@ table.tr-t{width:100%;border-collapse:collapse;font-size:14px}
 .tr-hm td.c{width:34px;min-width:34px;height:26px;padding:0;text-align:center;font-size:11.5px;font-variant-numeric:tabular-nums;border:2px solid #fff;border-radius:6px}
 .tr-hm th.c{font-size:10px;text-transform:none;letter-spacing:0;padding:8px 2px;text-align:center}
 @media (max-width:560px){.tr-t:not(.tr-hm) th:nth-child(3),.tr-t:not(.tr-hm) td:nth-child(3){display:none}.tr-t td,.tr-t th{padding:8px 6px}}
+/* știrile pe ton, reclasificare, de antrenat */
+button.tr-nb{font:inherit;font-weight:inherit;background:none;border:0;border-bottom:1px dashed currentColor;padding:0 1px;cursor:pointer;color:inherit}
+button.tr-nb:hover{color:var(--brand,#4f46e5)}button.tr-nb.neg{color:#b42324}button.tr-nb.poz{color:#1b5fb4}
+button.tr-barb{border:0;background:none;padding:0;cursor:pointer;width:100%}
+.tr-t tr.sel td{background:#eef2ff}
+.tr-det{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:14px 16px;margin:16px 0;scroll-margin-top:70px}
+.tr-dh{display:flex;align-items:baseline;gap:8px}.tr-dh b{font-size:16px}
+.tr-x{margin-left:auto;font-size:22px;line-height:1;background:none;border:0;cursor:pointer;color:var(--muted)}
+.tr-src{margin:2px 0 8px}.tr-src .chip{cursor:pointer;border:0}.tr-src .chip.on{background:#4f46e5!important;color:#fff!important}
+ul.tr-list{list-style:none;margin:0;padding:0}
+.tr-it{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line2)}
+.tr-it>div:first-child{min-width:0;flex:1}.tr-it a b{font-weight:600}
+.tr-tb{display:flex;gap:4px;flex-shrink:0;flex-wrap:wrap}
+.tr-tb button{font:600 12px var(--font,inherit);border:1.5px solid #cbd5e1;background:#fff;color:#334155;border-radius:999px;padding:4px 10px;cursor:pointer}
+.tr-tb button.neg.on{background:#d63c3d;border-color:#d63c3d;color:#fff}.tr-tb button.neu.on{background:#64748b;border-color:#64748b;color:#fff}
+.tr-tb button.poz.on{background:#2370cd;border-color:#2370cd;color:#fff}.tr-tb button.ux{border-style:dashed;color:#64748b}
+.tr-rus{color:#b45309;font-size:11.5px}span.chip.tr-rus{background:#fff7ed!important;color:#b45309!important;border-color:#fed7aa!important}
+.tr-ant td.tr-fr{min-width:260px;max-width:480px;white-space:normal}.tr-ant td.tr-fr a,.tr-det a{white-space:normal}.tr-ant td:first-child{min-width:110px}.tr-ant td{vertical-align:top}
+.tr-ant select{font:inherit;font-size:13px;border:1px solid #cbd5e1;border-radius:10px;padding:6px 8px;background:#fff}
+button.tr-save{font:700 13px var(--font,inherit);border:0;border-radius:10px;padding:7px 14px;color:#fff;cursor:pointer;background:linear-gradient(135deg,#6366f1,#8b5cf6)}
+.tr-bar2{position:sticky;bottom:10px;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:#0f172a;color:#fff;border-radius:14px;padding:10px 14px;margin:18px 0;box-shadow:0 12px 30px -12px rgba(15,23,42,.6)}
+.tr-bar2 .small{flex-basis:100%;color:#cbd5e1}.tr-bar2 .ux{background:none;border:1px solid #475569;color:#e2e8f0;border-radius:10px;padding:6px 12px;cursor:pointer;font:inherit;font-size:13px}
+@media (max-width:640px){.tr-it{flex-direction:column}.tr-ant th:nth-child(1),.tr-ant td:nth-child(1),.tr-ant th:nth-child(4),.tr-ant td:nth-child(4){display:none}}
 .tr-idx{font-weight:700}.tr-idx.neg{color:#b42324}.tr-idx.poz{color:#1b5fb4}
 """
 
