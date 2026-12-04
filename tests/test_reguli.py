@@ -432,6 +432,10 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import verifica_linkuri as vl  # noqa: E402
 check("facebook = rețea socială", vl.social("https://www.facebook.com/vlahmd"), True)
 check("petrov.md nu e rețea socială", vl.social("https://petrov.md"), False)
+# 26b. adresă cu litere chirilice în cale: se codează, nu mai dă UnicodeEncodeError
+check("URL chirilic codat", vl.ascii_url("https://stopfals.md/ro/article/prodviгаet-181582"),
+      "https://stopfals.md/ro/article/prodvi%D0%B3%D0%B0et-181582")
+check("URL deja codat rămâne neschimbat", vl.ascii_url("https://ex.md/a%20b?x=1&y=2"), "https://ex.md/a%20b?x=1&y=2")
 
 # 27. memento de revizuire pentru persoanele conexe (protecția datelor)
 import tempfile  # noqa: E402

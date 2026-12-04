@@ -16,6 +16,7 @@ import re
 import socket
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -73,7 +74,18 @@ def check(url):
     return st, det
 
 
+def ascii_url(url):
+    """Adresa cu litere ne-latine (ex. „prodviгаet”) codată %XX, ca urllib să o poată trimite (altfel UnicodeEncodeError)."""
+    p = urllib.parse.urlsplit(url)
+    host = p.hostname.encode("idna").decode() if p.hostname and not p.hostname.isascii() else p.netloc
+    if p.port and host != p.netloc:
+        host += f":{p.port}"
+    q = lambda x: urllib.parse.quote(x, safe="/:@!$&'()*+,;=%~-._")  # noqa: E731
+    return urllib.parse.urlunsplit((p.scheme, host, q(p.path), q(p.query), q(p.fragment)))
+
+
 def _check(url):
+    url = ascii_url(url)
     for method in ("HEAD", "GET"):
         req = urllib.request.Request(url, method=method, headers={"User-Agent": UA, "Accept": "*/*"})
         try:
