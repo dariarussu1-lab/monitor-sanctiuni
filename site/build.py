@@ -188,12 +188,22 @@ def exclusa(pid, x):
     return p["n"] not in _MT.in_text(x.get("titlu", ""))
 
 
+def _nu_despre():
+    """link -> numele persoanelor despre care știrea NU este (corectura „Nu e despre…” din pagina Trend știri)."""
+    m = load(os.path.join(CONT, "ton_manual.json"), {}) or {}
+    return {k: set(v["nu_despre"]) for k, v in m.items() if isinstance(v, dict) and v.get("nu_despre")}
+
+
+NU_DESPRE = _nu_despre()
+NUME_ID = {c["id"]: c["nume"] for c in CATALOG + CONEXE}
+
+
 def mentions(pid):
     """Mențiunile unei persoane, fără repetări (același link sau același titlu în aceeași zi)."""
     seen, out = set(), []
     for x in sorted(load(os.path.join(DATA, "mentiuni", pid + ".json"), []) or [],
                     key=lambda x: x.get("data", ""), reverse=True):
-        if not relevanta(x) or exclusa(pid, x):
+        if not relevanta(x) or exclusa(pid, x) or NUME_ID.get(pid) in NU_DESPRE.get(x.get("link"), ()):
             continue
         k1 = x.get("link")
         k2 = (x.get("data", "")[:10], norm(x.get("titlu"))[:80])
@@ -939,6 +949,7 @@ for(var l2 in pend){if(byL[l2]==null)delete pend[l2]}sv('tonTrimise',sent);sv('t
 function cor(a){return pend[a.l]||sent[a.l]}
 function eff(a){var p=cor(a);return p&&p.t&&p.t!=='auto'?p.t:a.k}
 function su(a){var p=cor(a);return p&&p.su?p.su:a.su}
+function nd(a){var p=cor(a);return p&&p.nd?p.nd:[]}
 function na(a){var p=cor(a);return p&&p.na?p.na:a.na}
 function lim(z){if(!z)return '';var d=new Date(T.azi+'T12:00:00');d.setDate(d.getDate()-z);return d.toISOString().slice(0,10)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
@@ -983,7 +994,7 @@ function motiv(a){var p=cor(a);if(p&&p.t)return pend[a.l]?'✎ ton corectat de t
  if(a.s==='m')return '✔ ton corectat de tine';if(a.s==='a')return 'Claude: '+estP(a.c);
  return 'automat, după cuvinte'+(a.w?' ('+a.w+')':' (niciun cuvânt-cheie găsit)')+': '+estP(a.c)}
 // ciorna unei știri în modul „Edit”: tonul și etichetele, salvate abia la „Save”
-function dr(i){var a=A[i];return ed[i]||(ed[i]={t:eff(a),su:su(a).slice(),na:na(a).slice()})}
+function dr(i){var a=A[i];return ed[i]||(ed[i]={t:eff(a),su:su(a).slice(),na:na(a).slice(),nd:nd(a).slice()})}
 function etRand(i,cuEdit){var a=A[i],e=ed[i],s=e?e.su:su(a),n=e?e.na:na(a),p=cor(a),src=p&&(p.su||p.na)?(pend[a.l]?'✎ netrimis':'⏳ trimis'):a.es==='m'?'✔ puse de tine':a.es==='a'?'propuse de Claude':'';
  return '<div class="tr-et">'+s.map(function(x){return '<span class="tr-su">'+esc(x)+'</span>'}).join('')+n.map(function(x){return '<span class="tr-na">'+esc(x)+'</span>'}).join('')+
   (!s.length&&!n.length?'<span class="muted small">fără subiecte și narative</span>':'')+(src&&!e?' <span class="muted small">'+src+'</span>':'')+
@@ -991,7 +1002,9 @@ function etRand(i,cuEdit){var a=A[i],e=ed[i],s=e?e.su:su(a),n=e?e.na:na(a),p=cor
 function editor(i){var e=dr(i);function grup(k,cur,cls,titlu){return '<div class="tr-eg"><b class="small">'+titlu+'</b><div>'+
   T.et[k].map(function(x){return '<button class="'+cls+(cur.indexOf(x)>=0?' on':'')+'" data-tg="'+i+'" data-k="'+k+'" data-e="'+esc(x)+'">'+esc(x)+'</button>'}).join('')+
   '</div><div class="tr-add"><input placeholder="Adaugă nou…" data-in="'+i+'" data-k="'+k+'" maxlength="80"><button data-add="'+i+'" data-k="'+k+'">+</button></div></div>'}
- return '<div class="tr-edp">'+grup('subiecte',e.su,'tr-su','Subiecte')+grup('narative',e.na,'tr-na','Narative promovate (judecate după răul adus societății, nu persoanei)')+'</div>'}
+ return '<div class="tr-edp"><div class="tr-eg"><b class="small">Nu e despre (știrea dispare din dosarul persoanei)</b><div>'+
+  A[i].n.map(function(x){return '<button class="tr-nd'+(e.nd.indexOf(x)>=0?' on':'')+'" data-nd="'+i+'" data-e="'+esc(x)+'">✕ '+esc(x)+'</button>'}).join('')+'</div></div>'+
+  grup('subiecte',e.su,'tr-su','Subiecte')+grup('narative',e.na,'tr-na','Narative promovate (judecate după răul adus societății, nu persoanei)')+'</div>'}
 function item(i){var a=A[i],t=eff(a),p=cor(a),e=ed[i];
  var pubs=a.u.map(function(u){return '<a href="'+href(u[1])+'" target="_blank" rel="noopener">'+esc(u[0])+'</a>'+(u[2]?' <span class="tr-rus">(presă de stat rusă)</span>':'')+nv(u[3])}).join(' · ');
  var tb=e?['neg','neu','poz'].map(function(v){return '<button data-i="'+i+'" data-dt="'+v+'" class="'+v+(e.t===v?' on':'')+'">'+ET[v]+'</button>'}).join('')+
@@ -1033,7 +1046,7 @@ function bara(){var n=Object.keys(pend).length,m=Object.keys(sent).length;
 // trimiterea: direct din site, prin GitHub (cheia ta, păstrată doar în acest browser); fereastra se umple ca apa
 var GH='https://api.github.com/repos/'+T.repo,mod=null,poll=null;
 function cheie(){try{return localStorage.getItem('ghCheieTrend')||''}catch(e){return ''}}
-function elem(l){var p=pend[l],o={link:l};if(p.t)o.ton=ETF[p.t];if(p.su)o.subiecte=p.su;if(p.na)o.narative=p.na;return o}
+function elem(l){var p=pend[l],o={link:l};if(p.t)o.ton=ETF[p.t];if(p.nd)o.nu_despre=p.nd;if(p.su)o.subiecte=p.su;if(p.na)o.narative=p.na;return o}
 function fereastra(html){if(!mod){mod=document.createElement('div');mod.className='tr-mod';mod.setAttribute('role','dialog');mod.setAttribute('aria-modal','true');document.body.appendChild(mod)}
  mod.innerHTML='<div class="tr-box">'+html+'</div>';mod.hidden=false}
 function inchide(){if(poll){clearTimeout(poll);poll=null}if(mod)mod.hidden=true}
@@ -1053,7 +1066,7 @@ function api(met,url,body){var k=cheie();return fetch(url,{method:met,headers:{'
 function trimite(){if(!cheie()){cereCheie();return}var L=Object.keys(pend),lista=L.map(elem),t0=Date.now();
  apa(0.08,'Trimit corecturile…','Le trimit la GitHub ('+L.length+(L.length===1?' știre':' știri')+').');
  api('POST',GH+'/issues',{title:'Corectură ton ('+L.length+')',body:'Corecturi trimise din pagina „Trend știri”.\n\n```json\n'+JSON.stringify(lista)+'\n```'})
- .then(function(iss){L.forEach(function(l){var p=pend[l];sent[l]={t:p.t,su:p.su,na:p.na,ts:Date.now(),iss:iss.number};delete pend[l]});sv('tonCorecturi',pend);sv('tonTrimise',sent);run();
+ .then(function(iss){L.forEach(function(l){var p=pend[l];sent[l]={t:p.t,su:p.su,na:p.na,nd:p.nd,ts:Date.now(),iss:iss.number};delete pend[l]});sv('tonCorecturi',pend);sv('tonTrimise',sent);run();
   apa(0.3,'Învăț din corecturile tale…','Trimise. Acum Claude recitește știrile cu exemplele tale (1–3 minute). Poți închide fereastra: continuă singur.');
   var n=0;(function verif(){n++;var p=Math.min(0.92,0.3+0.62*(1-Math.exp(-(Date.now()-t0)/70000)));nivel(p);
    api('GET',GH+'/issues/'+iss.number+'/comments').then(function(c){if(c&&c.length){var txt=c[c.length-1].body||'';
@@ -1062,7 +1075,7 @@ function trimite(){if(!cheie()){cereCheie();return}var L=Object.keys(pend),lista
    .catch(function(){if(n<45)poll=setTimeout(verif,8000)})})()})
  .catch(function(e){if(e.st===401||e.st===403||e.st===404){cereCheie(e.message)}else apa(0.05,'Nu am putut trimite',esc(e.message||'Fără conexiune la GitHub.')+' Corecturile au rămas salvate aici; încearcă din nou.',2)})}
 function salv(){sv('tonCorecturi',pend);run()}
-function save(i,t){var a=A[i],e=dr(i);if(t)e.t=t;pend[a.l]={t:e.t,su:e.su.slice(),na:e.na.slice(),ts:Date.now()};delete ed[i];salv()}
+function save(i,t){var a=A[i],e=dr(i);if(t)e.t=t;pend[a.l]={t:e.t,su:e.su.slice(),na:e.na.slice(),ts:Date.now()};if(e.nd.length||nd(a).length)pend[a.l].nd=e.nd.slice();delete ed[i];salv()}
 function toggle(i,k,x){var e=dr(i),cur=e[k==='subiecte'?'su':'na'],j=cur.indexOf(x);if(j>=0)cur.splice(j,1);else cur.push(x);run()}
 function adauga(i,k){var inp=document.querySelector('input[data-in="'+i+'"][data-k="'+k+'"]'),x=(inp&&inp.value||'').replace(/\s+/g,' ').trim().slice(0,80);if(!x)return;
  if(T.et[k].indexOf(x)<0){T.et[k].push(x);(noi[k]=noi[k]||[]).push(x);sv('tonEticheteNoi',noi)}
@@ -1080,6 +1093,7 @@ document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.targe
  if(b.hasAttribute('data-cheie')){var k=(document.getElementById('trck').value||'').trim();if(!/^(github_pat_|ghp_)\w{20,}$/.test(k)){cereCheie('Cheia nu arată ca o cheie GitHub (github_pat_…).');return}
   try{localStorage.setItem('ghCheieTrend',k)}catch(e){}api('GET',GH).then(function(){trimite()}).catch(function(e){try{localStorage.removeItem('ghCheieTrend')}catch(x){}cereCheie(e.message)});return}
  if(b.dataset.tg!=null){toggle(+b.dataset.tg,b.dataset.k,b.dataset.e);return}
+ if(b.dataset.nd!=null){var e_=dr(+b.dataset.nd),j_=e_.nd.indexOf(b.dataset.e);if(j_>=0)e_.nd.splice(j_,1);else e_.nd.push(b.dataset.e);run();return}
  if(b.dataset.add!=null){adauga(+b.dataset.add,b.dataset.k);return}
  if(b.dataset.save!=null){var s=document.querySelector('select[data-sel="'+b.dataset.save+'"]');save(+b.dataset.save,s.value);return}
  if(b.dataset.pid!=null||b.dataset.src!=null||b.dataset.na!=null||b.dataset.su!=null){F={pid:b.dataset.pid||'',src:b.dataset.src||'',na:b.dataset.na||'',su:b.dataset.su||'',t:b.dataset.t||''};run();det.scrollIntoView({behavior:'smooth',block:'start'});return}

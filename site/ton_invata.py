@@ -110,8 +110,9 @@ def corecturi_din_issue(path):
             continue
         t = str(c.get("ton", "") or "").strip().lower()
         d = {"link": c["link"].strip(), "ton": "auto" if t == "auto" else ton.ton_din(t),
-             "subiecte": _lista(c.get("subiecte")), "narative": _lista(c.get("narative"))}
-        if d["ton"] or d["subiecte"] is not None or d["narative"] is not None:
+             "subiecte": _lista(c.get("subiecte")), "narative": _lista(c.get("narative")),
+             "nu_despre": [str(n).strip() for n in c["nu_despre"] if str(n).strip()][:12] if isinstance(c.get("nu_despre"), list) else None}
+        if d["ton"] or d["subiecte"] is not None or d["narative"] is not None or d["nu_despre"] is not None:
             out.append(d)
     return out
 
@@ -153,13 +154,20 @@ def aplica_corecturi(cor, art):
         for k in ("subiecte", "narative"):
             if c[k] is not None:
                 v[k] = c[k]
+        if c.get("nu_despre") is not None:  # „nu e despre persoana asta”: știrea dispare din dosarul ei pe site
+            if c["nu_despre"]:
+                v["nu_despre"] = c["nu_despre"]
+            else:
+                v.pop("nu_despre", None)
         descr = []
         if c["ton"]:
             descr.append("ton " + ("automat" if c["ton"] == "auto" else ton.ETICHETA[c["ton"]]))
         for k in ("subiecte", "narative"):
             if c[k] is not None:
                 descr.append("%s: %s" % (k, ", ".join(c[k]) or "niciunul"))
-        if not any(k in v for k in ("ton", "subiecte", "narative")):
+        if c.get("nu_despre") is not None:
+            descr.append("nu e despre: %s" % (", ".join(c["nu_despre"]) or "anulat"))
+        if not any(k in v for k in ("ton", "subiecte", "narative", "nu_despre")):
             manual.pop(link, None)
         else:
             v.update({kk: vv for kk, vv in (("titlu", a.get("titlu") or v.get("titlu", "")), ("persoane", a.get("persoane") or v.get("persoane", [])),

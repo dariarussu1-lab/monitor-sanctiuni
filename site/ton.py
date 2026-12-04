@@ -313,6 +313,7 @@ button.tr-save{font:700 13px var(--font,inherit);border:0;border-radius:10px;pad
 .tr-su,.tr-na{display:inline-block;white-space:normal;text-align:left;font:600 11.5px var(--font,inherit);border-radius:999px;padding:3px 9px;border:1.5px solid transparent}
 span.tr-su{background:#eef2ff;color:#3730a3}span.tr-na{background:#fff1f2;color:#9f1239}
 button.tr-su,button.tr-na{background:#fff;border-color:#cbd5e1;color:#334155;cursor:pointer;margin:0 4px 4px 0}
+button.tr-nd{display:inline-block;font:600 11.5px var(--font,inherit);border-radius:999px;padding:3px 9px;background:#fff;border:1.5px solid #cbd5e1;color:#334155;cursor:pointer;margin:0 4px 4px 0}button.tr-nd.on{background:#475569;border-color:#475569;color:#fff;text-decoration:line-through}
 button.tr-su.on{background:#6366f1;border-color:#6366f1;color:#fff}button.tr-na.on{background:#e11d48;border-color:#e11d48;color:#fff}
 button.tr-ed{font:600 12px var(--font,inherit);background:#fff;border:1.5px solid #c7d2fe;color:#4338ca;border-radius:999px;padding:3px 10px;cursor:pointer}
 .tr-edp{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:#f8fafc;border:1px solid var(--line2);border-radius:12px;padding:10px 12px;margin-top:8px}
