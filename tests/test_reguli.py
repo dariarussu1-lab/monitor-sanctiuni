@@ -514,6 +514,10 @@ for _t, _w in [("Rețeaua A7 a fost desemnată organizație criminală transnaț
                ("Audi A7 Sportback review", []), ("Samsung Galaxy A7 price", []), ("Autostrada A7 închisă pentru reparații", [])]:
     check(f"A7: „{_t}”", mo.in_text(_t), _w)
 check("A7: numele din listele de sancțiuni", mo.in_name("A7 LIMITED LIABILITY COMPANY"), ["O03"])
+# O04 Evrazia: grafia „Evrazia” e specifică; „Евразия” singur (regiunea, Uniunea Eurasiatică) nu contează
+for _t, _w in [("Organizația Evrazia a organizat o excursie la Moscova", ["O04"]), ("АНО «Евразия» объявила новый конкурс", ["O04"]),
+               ("Евразия: экономический союз растет", []), ("Форум Евразия в Казани", [])]:
+    check(f"Evrazia: „{_t}”", mo.in_text(_t), _w)
 m.NAME_FIX.clear()
 m.set_name_fix(persons + _org)
 check("organizațiile nu produc corecturi de nume (Adunării ≠ Adunarea)", [k for k in m.NAME_FIX if k.startswith(("Adun", "Partid"))], [])

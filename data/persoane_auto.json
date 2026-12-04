@@ -211,6 +211,45 @@
    "auto": false,
    "since": "2026-12-04",
    "aprobat": true
+  },
+  {
+   "name": "Organizația Evrazia",
+   "variants": [
+    "Evrazia",
+    "Evraziya",
+    "Organizația Evrazia",
+    "organizației Evrazia",
+    "ANO Evrazia",
+    "АНО Евразия",
+    "организация Евразия",
+    "организации Евразия",
+    "организацией Евразия",
+    "фонд Евразия",
+    "премия Евразия",
+    "Premiul Evrazia"
+   ],
+   "cautare": [
+    "Evrazia",
+    "АНО Евразия",
+    "организация Евразия"
+   ],
+   "context_required": [],
+   "propus": "2026-12-04",
+   "linked_to": [
+    "Nelli Parutenco",
+    "Ilan Șor",
+    "Natalia Parasca"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 04.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O04",
+   "id": "O04-evrazia",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-04",
+   "aprobat": true
   }
  ],
  "propuse": [

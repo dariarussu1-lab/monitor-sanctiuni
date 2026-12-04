@@ -989,5 +989,243 @@
     ]
    }
   ]
+ },
+ {
+  "n": "O04",
+  "id": "O04-evrazia",
+  "nume": "Organizația „Evrazia”",
+  "categorie": "Organizație necomercială autonomă (Rusia)",
+  "organizatie": true,
+  "statut": "Organizație sancționată (SUA, UE, Regatul Unit) · lista națională a Republicii Moldova",
+  "insigne": [
+   "Lista națională RM · 26.05.2025"
+  ],
+  "regimuri": [
+   "SUA",
+   "UE",
+   "Regatul Unit"
+  ],
+  "entitate": "evrazia",
+  "sigla": "simbol neutru (organizația nu are în registru o siglă dintr-o sursă oficială)",
+  "rezumat": "Organizație necomercială înregistrată la Moscova în aprilie 2024 (АНО «Евразия»), fondată și administrată de Nelli Parutenco, fostă contabilă a structurilor lui Ilan Șor. Sancționată de SUA (13.09.2024), UE (14.10.2024) și Regatul Unit (02.04.2025), inclusă în lista națională a Republicii Moldova (26.05.2025). Mai multe persoane din registru sunt legate de ea.",
+  "motiv_monitorizare": "Organizație sancționată de SUA, UE și Regatul Unit, pe care Consiliul UE o descrie ca promovând interesele Rusiei în străinătate, inclusiv în Republica Moldova. Este legată de mai multe persoane din registru (fondatoare, membri ai conducerii, participanți la programele ei). Se urmăresc sancțiunile, procedurile oficiale și activitatea publică; afirmațiile autorităților sunt redate ca motivări.",
+  "adaugat": "2026-12-04",
+  "revizuire": "2027-06-04",
+  "legat_de": [
+   "10-nelli-parutenco",
+   "01-ilan-sor",
+   "25-natalia-parasca",
+   "28-alina-juc",
+   "30-iuri-vitneanski"
+  ],
+  "portret": "O04-evrazia.jpg",
+  "logo": true,
+  "date_identificare": [
+   [
+    "Denumire",
+    "Organizația necomercială autonomă „Evrazia” (АНО «Евразия»; Evraziya)"
+   ],
+   [
+    "Înființare",
+    "04.04.2024, Moscova (nr. de înregistrare 1247700291200; INN 9707028663)"
+   ],
+   [
+    "Sediu",
+    "Moscova, str. Krasnoproletarskaia 7"
+   ],
+   [
+    "Fondatoare și administratoare",
+    "Nelli Parutenco (fișa 10)"
+   ],
+   [
+    "Sancțiuni",
+    "SUA (13.09.2024); UE (14.10.2024); Regatul Unit (02.04.2025); lista națională a RM (26.05.2025)"
+   ],
+   [
+    "Site",
+    "evrazia.su"
+   ]
+  ],
+  "legaturi": [
+   {
+    "t": "10-nelli-parutenco",
+    "r": "fondatoare și administratoare",
+    "d": 1,
+    "ev": "Consiliul UE o sancționează pe Nelli Parutenco în calitate de directoare și fondatoare a Evrazia (14.10.2024). Decizia nr. 37 din 19.02.2026 a fondatoarei unice aprobă regulamentul Premiului Evrazia 2026 (fișa 10)."
+   },
+   {
+    "t": "01-ilan-sor",
+    "r": "membru al consiliului, prezentat ca mecenat",
+    "d": 1,
+    "ev": "Potrivit RISE Moldova, Ilan Șor este membru al Consiliului de administrație și este prezentat ca mecenat; în iulie 2024 a semnat cu Evrazia un acord privind alocarea a 250 de milioane de dolari pentru proiecte în Moldova. Regatul Unit afirmă că organizația operează în numele lui Ilan Șor (GOV.UK, 02.04.2025)."
+   },
+   {
+    "t": "25-natalia-parasca",
+    "r": "membră a consiliului",
+    "d": 1,
+    "ev": "Natalia Parasca, lidera Partidului „Renaștere”, este membră a consiliului Evrazia, potrivit actelor de desemnare (fișa 25) și RISE Moldova."
+   },
+   {
+    "t": "28-alina-juc",
+    "r": "implementarea programelor, potrivit UE",
+    "d": 0,
+    "ev": "Consiliul UE îi atribuie Alinei Juc implementarea programelor Evrazia (fișa 28; motivarea sancțiunii)."
+   },
+   {
+    "t": "30-iuri-vitneanski",
+    "r": "acțiuni publice coordonate de Evrazia, potrivit UE",
+    "d": 0,
+    "ev": "Consiliul UE îi atribuie lui Iuri Vitneanski participarea la acțiuni publice coordonate de Evrazia (fișa 30; motivarea sancțiunii)."
+   },
+   {
+    "t": "victorie",
+    "r": "transportul membrilor blocului la Moscova, potrivit SIS",
+    "d": 0,
+    "ev": "Potrivit SIS, citat de RISE Moldova, Evrazia a finanțat transportul la Moscova al simpatizanților și membrilor blocului „Victorie”, pentru instruiri."
+   },
+   {
+    "t": "rusia",
+    "r": "înregistrată la Moscova",
+    "d": 1,
+    "ev": "АНО «Евразия» este înregistrată la Moscova la 04.04.2024 (RISE Moldova, registrul SPARK)."
+   },
+   {
+    "t": "sua",
+    "r": "sancționată (13.09.2024)",
+    "d": 1,
+    "ev": "Trezoreria SUA sancționează Evrazia și pe fondatoarea ei, Nelli Parutenco (IPN, 14.09.2024)."
+   },
+   {
+    "t": "ue",
+    "r": "sancționată (14.10.2024)",
+    "d": 1,
+    "ev": "Consiliul UE listează Evrazia în regimul privind destabilizarea Republicii Moldova (Decizia PESC 2024/2701)."
+   },
+   {
+    "t": "uk",
+    "r": "sancționată (02.04.2025)",
+    "d": 1,
+    "ev": "Regatul Unit sancționează Evrazia și conducerea ei (GOV.UK, 02.04.2025)."
+   },
+   {
+    "t": "md-national",
+    "r": "lista națională (26.05.2025)",
+    "d": 1,
+    "ev": "Decizia Consiliului interinstituțional de supervizare nr. 23 din 26.05.2025 privește Evrazia și pe Nelli Parutenco (document publicat de RISE Moldova)."
+   }
+  ],
+  "biografie": [
+   {
+    "data": "04.04.2024",
+    "text": "Este înregistrată la Moscova organizația necomercială autonomă „Evrazia” (АНО «Евразия»), fondată de Nelli Parutenco, fostă contabilă la structuri ale lui Ilan Șor, inclusiv la Partidul „Șor”. Președinta Consiliului este Aliona Arșinova, deputată în Duma de Stat.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "RISE Moldova — profilul Evrazia",
+      "url": "https://profiles.rise.md/mobile/profile.php?id=250728095320"
+     },
+     {
+      "titlu": "RISE Moldova — conducerea Evrazia (document)",
+      "url": "https://profiles.rise.md/upload/250928-evrazia.su_boards.pdf"
+     }
+    ]
+   },
+   {
+    "data": "iulie 2024",
+    "text": "Ilan Șor semnează cu Evrazia un acord privind alocarea a 250 de milioane de dolari „pentru diverse proiecte de infrastructură din Moldova”; un raport privind proiectele realizate nu a fost publicat.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "RISE Moldova — profilul Evrazia",
+      "url": "https://profiles.rise.md/mobile/profile.php?id=250728095320"
+     }
+    ]
+   },
+   {
+    "data": "13.09.2024",
+    "text": "SUA sancționează organizația Evrazia și pe fondatoarea ei, Nelli Parutenco. Potrivit autorităților americane, organizația urmărește extinderea influenței ruse în Moldova, inclusiv prin excursii ale tinerilor moldoveni la Moscova.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "IPN — SUA sancționează fosta contabilă a lui Șor și organizația Evrazia, 14.09.2024",
+      "url": "https://ipn.md/en/u-s-sanctions-shors-former-accountant-and-evraziya-organization/"
+     }
+    ]
+   },
+   {
+    "data": "14.10.2024",
+    "text": "Consiliul UE sancționează Evrazia, descrisă drept „asociație neguvernamentală cu sediul în Rusia, al cărei scop este promovarea intereselor Rusiei în străinătate, inclusiv în Moldova”, și pe directoarea și fondatoarea ei (Decizia PESC 2024/2701).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Consiliul UE — comunicat 14.10.2024",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/10/14/republic-of-moldova-council-lists-further-5-individuals-and-1-entity-for-destabilising-actions/"
+     },
+     {
+      "titlu": "EUR-Lex — Decizia (PESC) 2024/2701",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402701"
+     }
+    ]
+   },
+   {
+    "data": "toamna 2024",
+    "text": "Potrivit unui raport SIS citat de RISE Moldova, Evrazia a fost una dintre principalele platforme de influență externă la alegerile prezidențiale și referendumul din 2024, finanțând transportul la Moscova al unor cetățeni (simpatizanți și membri ai blocului „Victorie”, preoți, tineri) pentru instruiri. OCCRP a relatat că organizația plătea alegători să voteze împotriva aderării la UE.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "RISE Moldova — profilul Evrazia",
+      "url": "https://profiles.rise.md/mobile/profile.php?id=250728095320"
+     },
+     {
+      "titlu": "OCCRP — o organizație rusă se amestecă în referendumul din Moldova",
+      "url": "https://www.occrp.org/en/feature/a-russian-non-profit-interferes-in-moldovas-eu-referendum-and-builds-an-anti-western-influence-machine"
+     }
+    ]
+   },
+   {
+    "data": "02.04.2025",
+    "text": "Regatul Unit sancționează Evrazia și persoane din conducerea ei, pentru că ar opera în numele lui Ilan Șor.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "GOV.UK — sancțiuni noi, 02.04.2025",
+      "url": "https://www.gov.uk/government/news/campaign-to-tackle-dirty-money-steps-up-with-new-sanctions"
+     }
+    ]
+   },
+   {
+    "data": "26.05.2025",
+    "text": "Consiliul interinstituțional de supervizare al Republicii Moldova adoptă decizia nr. 23 privind Evrazia și pe Nelli Parutenco (lista națională de sancțiuni).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Decizia Consiliului interinstituțional de supervizare nr. 23 din 26.05.2025 (document publicat de RISE Moldova)",
+      "url": "https://profiles.rise.md/upload/250928-Decizia%20CIS%2023%20evrazia%20parutenco%20din%2026.05.2025.pdf"
+     }
+    ]
+   },
+   {
+    "data": "2025",
+    "text": "În campania pentru alegerile parlamentare, Evrazia lansează proiectul „Info Lider”, prin care tineri ar fi plătiți să creeze și să distribuie clipuri antiguvernamentale, potrivit RISE Moldova.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "RISE Moldova — profilul Evrazia",
+      "url": "https://profiles.rise.md/mobile/profile.php?id=250728095320"
+     }
+    ]
+   },
+   {
+    "data": "19.02.2026",
+    "text": "Prin decizia nr. 37, fondatoarea unică Nelli Parutenco aprobă regulamentul Premiului Internațional Evrazia 2026 (document original).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Regulamentul Premiului Evrazia 2026 — document original, p. 1",
+      "url": "https://premiyaevrazia.su/%D0%9F%D0%9E%D0%9B%D0%9E%D0%96%D0%95%D0%9D%D0%98%D0%95_%D0%9F%D1%80%D0%B5%D0%BC%D0%B8%D1%8F_%D0%95%D0%B2%D1%80%D0%B0%D0%B7%D0%B8%D1%8F_2026.pdf#page=1"
+     }
+    ]
+   }
+  ]
  }
 ]
