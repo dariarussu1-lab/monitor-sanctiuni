@@ -1,5 +1,18 @@
 [
  {
+  "data": "2026-12-04",
+  "tip": "stire",
+  "titlu": "DOC Evghenia Guțul riscă să fie suspendată din funcție? Procuratura investighează acțiunile bașcanei",
+  "link": "https://realitatea.md/doc-evghenia-gutul-risca-sa-fie-suspendata-din-functie-procuratura-investigheaza-actiunile-bascanei/?utm_source",
+  "publicatie": "realitatea.md",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Evghenia Guțul"
+  ],
+  "title": "DOC Evghenia Guțul riscă să fie suspendată din funcție? Procuratura investighează acțiunile bașcanei - realitatea.md"
+ },
+ {
   "data": "2026-12-03",
   "tip": "telegram",
   "titlu": "Ei bine, și cu fostul bașcan Evghenia Guțul autoritățile centrale au „colaborat” destul de const",
@@ -60,7 +73,7 @@
  {
   "data": "2026-11-27",
   "tip": "stire",
-  "titlu": "Мнение/ Башкан пост-Гуцул",
+  "titlu": "Opinia / Fostul șef al Găgăuziei... \n\nWait, let me translate carefully: \"Мнение\" = \"Opinia\"; \"Башкан\" = Bașkan (Başkan, head/chief in Turkic, used for Gagauz governor); \"пост-Гуцул\" = \"post-Guțul\" (Guțul is surname Гуцул → Guțul, Evghenia Guțul, Governor of Găgăuzia). So: \"Opinia / Bașkan post-Guțul\" — \"post-\" prefix with a proper name, keep hyphen.\n\n**Opinia / Bașkan post-Guțul**",
   "link": "https://www.zdg.md/ru/mnenie-bashkan-post-guczul/",
   "publicatie": "Ziarul de Gardă",
   "sursa_primara": [],
@@ -69,12 +82,13 @@
    "Evghenia Guțul"
   ],
   "title": "Мнение/ Башкан пост-Гуцул - Ziarul de Gardă",
-  "link_google": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PVkE2Z0dWYnJjN3lmcm9EaE5aTUQyMTYxVFFiTUtBaVJXTC1hQTVvODNsY1YwclU4VkZ3dVdITnJ1WFl5SEpxUF90ZFNKWWFpODY1bG42U1Fma1lnSHc?oc=5"
+  "link_google": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PVkE2Z0dWYnJjN3lmcm9EaE5aTUQyMTYxVFFiTUtBaVJXTC1hQTVvODNsY1YwclU4VkZ3dVdITnJ1WFl5SEpxUF90ZFNKWWFpODY1bG42U1Fma1lnSHc?oc=5",
+  "titlu_original": "Мнение/ Башкан пост-Гуцул"
  },
  {
   "data": "2026-11-27",
   "tip": "stire",
-  "titlu": "Политолог раскрыл причины преследования Гуцул в Молдавии",
+  "titlu": "Politologul a dezvăluit cauzele persecutării Guțul în Moldova",
   "link": "https://news.ru/amp/cis/politolog-raskryl-prichiny-presledovaniya-gucul-v-moldavii",
   "publicatie": "NEWS.ru",
   "sursa_primara": [],
@@ -83,7 +97,8 @@
    "Evghenia Guțul"
   ],
   "title": "Политолог раскрыл причины преследования Гуцул в Молдавии - NEWS.ru",
-  "link_google": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0xDR3F3WndWTXlONGNpRnY1WmhvMk1EbVpmSU11STJ5dWM0S3RjV3VtQXNQNmNEc3NVWkdZS2l3SkJnR0lwS2h5VFFjd1FrcGthUXhwalhDUU5NMXh6U2JxSmVwNENvRjEtUUNJNE56RkZHejlXeTlVa2NGSTd5V3BBSkdPT195a3fSAYoBQVVfeXFMUFNMQ0dxd1p3Vk15TjRjaUZ2NVpobzJNRG1aZklNdUkyeXVjNEt0Y1d1bUFzUDZjRHNzVVpHWUtpd0pCZ0dJcEtoeVRRY3dRa3BrYVF4cGpYQ1FOTTF4elNicUplcDRDb0YxLVFDSTROekZGR3o5V3k5VWtjRkk3eVdwQUpHT09feWt3?oc=5"
+  "link_google": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0xDR3F3WndWTXlONGNpRnY1WmhvMk1EbVpmSU11STJ5dWM0S3RjV3VtQXNQNmNEc3NVWkdZS2l3SkJnR0lwS2h5VFFjd1FrcGthUXhwalhDUU5NMXh6U2JxSmVwNENvRjEtUUNJNE56RkZHejlXeTlVa2NGSTd5V3BBSkdPT195a3fSAYoBQVVfeXFMUFNMQ0dxd1p3Vk15TjRjaUZ2NVpobzJNRG1aZklNdUkyeXVjNEt0Y1d1bUFzUDZjRHNzVVpHWUtpd0pCZ0dJcEtoeVRRY3dRa3BrYVF4cGpYQ1FOTTF4elNicUplcDRDb0YxLVFDSTROekZGR3o5V3k5VWtjRkk3eVdwQUpHT09feWt3?oc=5",
+  "titlu_original": "Политолог раскрыл причины преследования Гуцул в Молдавии"
  },
  {
   "data": "2026-11-26",
@@ -101,7 +116,7 @@
  {
   "data": "2026-11-24",
   "tip": "stire",
-  "titlu": "Щедрая зарплата башкана и подарки “наличкой”. Гуцул отчиталась о доходах за 2024 год",
+  "titlu": "Salariul generos al bașcanului și cadourile „în numerar”. Guțul a raportat veniturile pentru anul 2024",
   "link": "https://ipn.md/ru/%D1%89%D0%B5%D0%B4%D1%80%D0%B0%D1%8F-%D0%B7%D0%B0%D1%80%D0%BF%D0%BB%D0%B0%D1%82%D0%B0-%D0%B1%D0%B0%D1%88%D0%BA%D0%B0%D0%BD%D0%B0-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8-%D0%BD%D0%B0/",
   "publicatie": "ipn.md",
   "sursa_primara": [],
@@ -110,12 +125,13 @@
    "Evghenia Guțul"
   ],
   "title": "Щедрая зарплата башкана и подарки “наличкой”. Гуцул отчиталась о доходах за 2024 год - ipn.md",
-  "link_google": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQV3AxQllDT1VMNkt3dERrMElkSHhMVjV2OE1wT2NJT2tuVVBjdGMxX1FGRjFwM3VScTdreHZTc21aM1FqcEljNGNPdV9VTF85RXlTVnlMUjZETTFGeDFZM2xNRFQyQUtqVDdZck44Zmp6ZjgtUmRyaXE2azhpRWM2LWVsbXRUMWg3MXZ0bDdmLTlid05OSU9CX1NVVlBBOFFjczV1MzBFclBUbjB6VF83VDYyWWJlcGE0Si1fMmczN2xaTG1IZ0tPVTUzTjk0RnRCcHhQUkhTR2dKb0pYeElYcUdKRzdIU2l6NFFUVHE4UHFHU1hLR0NKRjhOYkdyUkNMVmlBY2pUTE43QncxNWxsSWdqbU9MYWxYXzJYLTBvZVdnaUpaY1JNLWsycGxvNHpEczZ3NQ?oc=5"
+  "link_google": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQV3AxQllDT1VMNkt3dERrMElkSHhMVjV2OE1wT2NJT2tuVVBjdGMxX1FGRjFwM3VScTdreHZTc21aM1FqcEljNGNPdV9VTF85RXlTVnlMUjZETTFGeDFZM2xNRFQyQUtqVDdZck44Zmp6ZjgtUmRyaXE2azhpRWM2LWVsbXRUMWg3MXZ0bDdmLTlid05OSU9CX1NVVlBBOFFjczV1MzBFclBUbjB6VF83VDYyWWJlcGE0Si1fMmczN2xaTG1IZ0tPVTUzTjk0RnRCcHhQUkhTR2dKb0pYeElYcUdKRzdIU2l6NFFUVHE4UHFHU1hLR0NKRjhOYkdyUkNMVmlBY2pUTE43QncxNWxsSWdqbU9MYWxYXzJYLTBvZVdnaUpaY1JNLWsycGxvNHpEczZ3NQ?oc=5",
+  "titlu_original": "Щедрая зарплата башкана и подарки “наличкой”. Гуцул отчиталась о доходах за 2024 год"
  },
  {
   "data": "2026-11-20",
   "tip": "stire",
-  "titlu": "Адвокат Гуцул спрогнозировала затягивание процесса в Молдавии до 2029 года",
+  "titlu": "Avocata Guțul a prognozat tergiversarea procesului în Moldova până în 2029",
   "link": "https://jurisora.ru/news/advokat-gutsul-sprognozirovala-zatyagivanie-protsessa-v-2026-11-20",
   "publicatie": "https://jurisora.ru/",
   "sursa_primara": [],
@@ -124,7 +140,8 @@
    "Evghenia Guțul"
   ],
   "title": "Адвокат Гуцул спрогнозировала затягивание процесса в Молдавии до 2029 года - https://jurisora.ru/",
-  "link_google": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2ZoSlBzTWprU3VoeTRiaDNLRDRCOTdhTGMwT0gwbUo4WnNKR1IyRW14WUU3bTRwTUhFcWxERU9NYUpzeEpOSjB4ZWEwdDUybFRmRjQxQkItVEl4YlZoRlFVZWF3TmRzZkg0MVFpTThBb2JlMk5SU0JmQ09jUG5CdlgzeHd1LVkzVlEyZldhc3YybU1rMGc?oc=5"
+  "link_google": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2ZoSlBzTWprU3VoeTRiaDNLRDRCOTdhTGMwT0gwbUo4WnNKR1IyRW14WUU3bTRwTUhFcWxERU9NYUpzeEpOSjB4ZWEwdDUybFRmRjQxQkItVEl4YlZoRlFVZWF3TmRzZkg0MVFpTThBb2JlMk5SU0JmQ09jUG5CdlgzeHd1LVkzVlEyZldhc3YybU1rMGc?oc=5",
+  "titlu_original": "Адвокат Гуцул спрогнозировала затягивание процесса в Молдавии до 2029 года"
  },
  {
   "data": "2026-11-20",

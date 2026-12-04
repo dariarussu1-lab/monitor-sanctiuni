@@ -1,10 +1,12 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 03.12.2026 22:17. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-03 | stire | [„Nici Plahotniuc nu s-a gândit la asta”: Platon acuză o schemă de furt prin compensațiile la energie](https://mlive.md/2026/12/68408/) | Mlive.md | — |
+| 2026-12-03 | stire | [VIDEO Dosarul Plahotniuc, într-o fază avansată: procurorii speră la finalizarea cauzei în acest an](https://realitatea.md/video-dosarul-plahotniuc-intr-o-faza-avansata-procurorii-spera-la-finalizarea-cauzei-in-acest-an/?utm_source) | realitatea.md | — |
+| 2026-12-03 | stire | [Plahotniuc: Evaluăm constant, pentru ca fiecare om să simtă efectele pozitive ale proiectelor](https://www.ava.md/ru/stati/election/plahotnyuk-my-postoyanno-provodim-ocenku/) | AVA.MD | — |
 | 2026-12-02 | stire | [O nouă ședință de judecată a avut loc astăzi la Curtea de Apel Centru, în care este vizat fostul șef al PD, Vladimir Plahotniuc](https://www.jurnaltv.md/news/ada4a1764ca8ca39/o-noua-sedinta-de-judeca) | JurnalTV.md | — |
 | 2026-12-01 | stire | [Iurie Leancă, de la parteneriatul cu Victor Ponta la relația cu Plahotniuc. Fostul premier moldovean, condamnat la șase ani de închisoare](https://www.presshub.ro/iurie-leanca-de-la-parteneriatul-cu-victor-ponta-la-relatia-cu-plahotniuc-fostul-premier-moldovean-condamnat-la-sase-ani-de-inchisoare-425549/) | PRESShub | [zdg.md](https://www.zdg.md/stiri/stiri-justitie/relatia-lui-iurie-leanca-cu-ilan-sor-zboruri-cu-avioane-charter-bani-pentru-studiile-fiului-chiria-spatiilor-ambasadei-r-moldova-in-moscova-si-numere-diplomatice-pentru-artisti-rusi-marturii-din/?utm_source=chatgpt.com) |
 | 2026-12-01 | stire | [Fostul consilier pentru comunicare al lui Vladimir Plahotniuc, Adrian Radu, a fost audiat astăzi în dosarul „punga neagră”](https://www.jurnaltv.md/news/d5a7349033862beb/index.html) | JurnalTV.md | — |

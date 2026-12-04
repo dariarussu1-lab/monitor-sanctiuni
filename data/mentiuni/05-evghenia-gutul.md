@@ -1,18 +1,23 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 03.12.2026 23:09. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 07:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-04 | stire | [DOC Evghenia Guțul riscă să fie suspendată din funcție? Procuratura investighează acțiunile bașcanei](https://realitatea.md/doc-evghenia-gutul-risca-sa-fie-suspendata-din-functie-procuratura-investigheaza-actiunile-bascanei/?utm_source) | realitatea.md | — |
 | 2026-12-03 | telegram (neverificat) | [Ei bine, și cu fostul bașcan Evghenia Guțul autoritățile centrale au „colaborat” destul de const](https://t.me/rusputnikmd_2/52716) | Telegram · Sputnik Молдова 2.0🇲🇩 | — |
 | 2026-12-02 | stire | [Igor Dodon i-a cerut președintei Maia Sandu să o grațieze pe fosta guvernatoare a autonomiei găgăuze, Evghenia Guțul](https://www.jurnaltv.md/news/0bac2199694e4818/igor-dodon-i-a-cerut-presedintei-ma) | JurnalTV.md | — |
 | 2026-11-30 | stire | [Găgăuzia: Evghenia Guțul și Grigorii Uzun vor lupta în turul doi](https://realitatea.md/gagauzia-evghenia-gutul-si-grigorii-uzun-vor-lupta-in-turul-doi/?utm_source) | realitatea.md | — |
 | 2026-11-28 | stire | [După menținerea sentinței la Apel, Evghenia Guțul își pierde mandatul de bașcan al Găgăuziei](https://ipn.md/dup%C4%83-men%C8%9Binerea-sentin%C8%9Bei-la-apel-evghenia-gu%C8%9Bul-%C3%AE%C8%99i-pierde-mandatul-de-ba%C8%99can-al-g%C4%83g%C4%83uziei/) | ipn.md | — |
-| 2026-11-27 | stire | [Мнение/ Башкан пост-Гуцул](https://www.zdg.md/ru/mnenie-bashkan-post-guczul/) | Ziarul de Gardă | — |
-| 2026-11-27 | stire | [Политолог раскрыл причины преследования Гуцул в Молдавии](https://news.ru/amp/cis/politolog-raskryl-prichiny-presledovaniya-gucul-v-moldavii) | NEWS.ru | — |
+| 2026-11-27 | stire | [Opinia / Fostul șef al Găgăuziei... 
+
+Wait, let me translate carefully: "Мнение" = "Opinia"; "Башкан" = Bașkan (Başkan, head/chief in Turkic, used for Gagauz governor); "пост-Гуцул" = "post-Guțul" (Guțul is surname Гуцул → Guțul, Evghenia Guțul, Governor of Găgăuzia). So: "Opinia / Bașkan post-Guțul" — "post-" prefix with a proper name, keep hyphen.
+
+**Opinia / Bașkan post-Guțul**](https://www.zdg.md/ru/mnenie-bashkan-post-guczul/) | Ziarul de Gardă | — |
+| 2026-11-27 | stire | [Politologul a dezvăluit cauzele persecutării Guțul în Moldova](https://news.ru/amp/cis/politolog-raskryl-prichiny-presledovaniya-gucul-v-moldavii) | NEWS.ru | — |
 | 2026-11-26 | stire | [EDITORIAL/ Bașcanul post-Guțul](https://www.zdg.md/blog/editoriale/editorial-bascanul-post-gutul/) | Ziarul de Gardă | — |
-| 2026-11-24 | stire | [Щедрая зарплата башкана и подарки “наличкой”. Гуцул отчиталась о доходах за 2024 год](https://ipn.md/ru/%D1%89%D0%B5%D0%B4%D1%80%D0%B0%D1%8F-%D0%B7%D0%B0%D1%80%D0%BF%D0%BB%D0%B0%D1%82%D0%B0-%D0%B1%D0%B0%D1%88%D0%BA%D0%B0%D0%BD%D0%B0-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8-%D0%BD%D0%B0/) | ipn.md | — |
-| 2026-11-20 | stire | [Адвокат Гуцул спрогнозировала затягивание процесса в Молдавии до 2029 года](https://jurisora.ru/news/advokat-gutsul-sprognozirovala-zatyagivanie-protsessa-v-2026-11-20) | https://jurisora.ru/ | — |
+| 2026-11-24 | stire | [Salariul generos al bașcanului și cadourile „în numerar”. Guțul a raportat veniturile pentru anul 2024](https://ipn.md/ru/%D1%89%D0%B5%D0%B4%D1%80%D0%B0%D1%8F-%D0%B7%D0%B0%D1%80%D0%BF%D0%BB%D0%B0%D1%82%D0%B0-%D0%B1%D0%B0%D1%88%D0%BA%D0%B0%D0%BD%D0%B0-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8-%D0%BD%D0%B0/) | ipn.md | — |
+| 2026-11-20 | stire | [Avocata Guțul a prognozat tergiversarea procesului în Moldova până în 2029](https://jurisora.ru/news/advokat-gutsul-sprognozirovala-zatyagivanie-protsessa-v-2026-11-20) | https://jurisora.ru/ | — |
 | 2026-11-20 | stire | [Наталья Байрам: Я убеждена в невиновности Евгении Гуцул и считаю её политической заключённой](https://www.md.kp.media/daily/277835.5/5331648/) | MD.KP.MEDIA | — |
 | 2026-11-19 | stire | [Экс-судья ЕСПЧ назвал дело Гуцул системной проблемой Молдовы](https://jurisora.ru/news/eks-sudya-espch-nazval-delo-gutsul-2026-11-19) | https://jurisora.ru/ | — |
 | 2026-11-18 | stire | [«Бабушка, а когда мама придёт?»: сестра башкана Гагаузии Евгении Гуцул рассказала, как её дети переживают разлуку с матерью](https://www.md.kp.media/daily/277834/5330516/) | MD.KP.MEDIA | — |
