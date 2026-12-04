@@ -110,6 +110,22 @@
   "data": "2026-11-09",
   "corectat": "2026-12-04"
  },
+ "https://ipn.md/ru/%D0%B0%D0%B4%D0%B2%D0%BE%D0%BA%D0%B0%D1%82-%D0%BF%D0%BB%D0%B0%D1%85%D0%BE%D1%82%D0%BD%D1%8E%D0%BA%D0%B0-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D1%8F%D0%B5%D1%82-%D0%B2-%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8/": {
+  "ton": "negativ",
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ],
+  "titlu": "Адвокат Плахотнюка обвиняет в политизации экстрадиции: «Постановочное шоу»",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-28",
+  "corectat": "2026-12-04"
+ },
  "https://ipn.md/ru/ilan-shor-ostalsya-bez-parlamentskogo-immuniteta/": {
   "ton": "negativ",
   "subiecte": [
@@ -126,6 +142,45 @@
   "nu_despre": [
    "Ilan Șor"
   ]
+ },
+ "https://life.ru/p/izmuchena-i-toskuet-po-detyam-rodnye-raskryli-kak-gutsul-perenosit-zaklyuchenie": {
+  "ton": "pozitiv",
+  "subiecte": [
+   "Infracțiuni",
+   "Social",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Promovarea narativelor pro-Kremlin",
+   "Justificarea actelor de corupție prin invocarea persecuției etnice"
+  ],
+  "titlu": "Epuizată și dor de casă pentru copiii ei: Rudele dezvăluie cum îndură Huțul închisoarea",
+  "persoane": [
+   "Evghenia Guțul"
+  ],
+  "data": "2026-11-18",
+  "corectat": "2026-12-04"
+ },
+ "https://news.ru/amp/cis/politolog-raskryl-prichiny-presledovaniya-gucul-v-moldavii": {
+  "ton": "pozitiv",
+  "subiecte": [
+   "Politic",
+   "Infracțiuni",
+   "corupție",
+   "Alegeri"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Justificarea actelor de corupție prin invocarea persecuției etnice",
+   "Promovarea narativelor pro-Kremlin"
+  ],
+  "titlu": "Politologul a dezvăluit cauzele persecutării Guțul în Moldova",
+  "persoane": [
+   "Evghenia Guțul"
+  ],
+  "data": "2026-11-27",
+  "corectat": "2026-12-04"
  },
  "https://newsmaker.md/ro/lidera-alde-arina-sp%C4%83taru-cere-procurorilor-rom%C3%A2ni-s%C4%83-investigheze-o-%C3%AEnt%C3%A2lnire-pe-care-ar-fi-avut-o-la-bucure%C8%99ti-la-indica%C8%9Biile-lui-ilan-%C8%99or-cu-cine-s-a-v": {
   "ton": "negativ",
@@ -373,6 +428,56 @@
   "titlu": "(video) Cristina Ciubotaru: Anularea sancțiunilor UE pentru Plahotniuc, lovitură de imagine pentru guvernarea de la Chișinău",
   "persoane": [
    "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-20",
+  "corectat": "2026-12-04"
+ },
+ "https://www.jurnaltv.md/news/0bac2199694e4818/igor-dodon-i-a-cerut-presedintei-ma": {
+  "ton": "negativ",
+  "subiecte": [
+   "Politic",
+   "Infracțiuni",
+   "corupție"
+  ],
+  "narative": [],
+  "titlu": "Igor Dodon i-a cerut președintei Maia Sandu să o grațieze pe fosta guvernatoare a autonomiei găgăuze, Evghenia Guțul",
+  "persoane": [
+   "Evghenia Guțul"
+  ],
+  "data": "2026-12-02",
+  "corectat": "2026-12-04"
+ },
+ "https://www.md.kp.media/daily/277834/5330516/": {
+  "ton": "negativ",
+  "subiecte": [
+   "Social",
+   "Politic"
+  ],
+  "narative": [
+   "Justificarea actelor de corupție prin invocarea persecuției etnice",
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Promovarea narativelor pro-Kremlin"
+  ],
+  "titlu": "„Bunica, când va veni mama?”: sora bașcanului Găgăuziei, Evghenia Guțul, a povestit cum copiii ei se confruntă cu despărțirea de mama lor",
+  "persoane": [
+   "Evghenia Guțul"
+  ],
+  "data": "2026-11-18",
+  "corectat": "2026-12-04"
+ },
+ "https://www.md.kp.media/daily/277835.5/5331648/": {
+  "ton": "negativ",
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Justificarea actelor de corupție prin invocarea persecuției etnice"
+  ],
+  "titlu": "Natalia Bayram: Sunt convinsă de nevinovăția Evgeniei Guțul și o consider prizonieră politică",
+  "persoane": [
+   "Evghenia Guțul"
   ],
   "data": "2026-11-20",
   "corectat": "2026-12-04"
