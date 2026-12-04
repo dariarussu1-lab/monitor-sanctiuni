@@ -53,7 +53,50 @@ def ro(d):
 CONT_CSS = ""  # stilul tabelului de conturi, completat de build.py (același ca în fișă)
 
 
-def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, registre_rows, disclaimer, azi, subiecte=None, conex=False, bio=None, conturi=None, regimuri_liste=None):
+def _txt_fisa(e):
+    return re.sub(r"^\d\d\.\d\d\.\d{4}\s*[—–-]\s*", "", e["t"])
+
+
+RUS = ' <i title="Presă de stat a Federației Ruse">(presă de stat rusă)</i>'
+
+
+def presa_meta(e):
+    """Publicația (cu marcajele „presă de stat rusă” / „neverificat”) și „scriu și” pentru un eveniment din presă."""
+    m = E(e.get("pub", "")) + (RUS if e.get("rus") else "")
+    if e.get("tg"):
+        m += ' · <i title="Postare Telegram, neverificată editorial">neverificat</i>'
+    if e.get("alte"):
+        m += " · scriu și " + ", ".join('<a href="%s" rel="noopener" target="_blank">%s</a>%s' % (E(y["link"]), E(y["pub"]), RUS if y.get("rus") else "")
+                                       for y in e["alte"])
+    return m
+
+
+def _chip_sursa(k, e):
+    if k == "fisa":
+        return '<span class="chip src-f">fișă</span>'
+    return '<span class="chip src-p%s">%s</span>' % (" tg" if e.get("tg") else "", "Telegram" if e.get("tg") else "presă")
+
+
+def mini_ev(k, e):
+    d = E(e["d"] if len(e["d"]) == 4 else ro(e["d"]))
+    if k == "fisa":
+        return '<div class="mini-ev"><b>%s</b> %s %s</div>' % (d, _chip_sursa(k, e), E(_txt_fisa(e)))
+    return ('<div class="mini-ev"><b>%s</b> %s<i class="tr-dot %s"></i><a href="%s" rel="noopener" target="_blank">%s</a>'
+            '<span class="muted small"> · %s</span></div>' % (d, _chip_sursa(k, e), E(e.get("ton", "neu")), E(e["link"]), E(e["t"]), presa_meta(e)))
+
+
+def tl_item(k, e, noduri):
+    d = E(e["d"] if len(e["d"]) == 4 else ro(e["d"]))
+    if k == "fisa":
+        corp = E(_txt_fisa(e)) + "".join('<span class="chip">%s</span>' % E(noduri.get(x, {}).get("nume", x)) for x in e.get("m", [])[:6])
+    else:
+        corp = ('<i class="tr-dot %s"></i><a href="%s" rel="noopener" target="_blank">%s</a><div class="muted small">%s</div>'
+                % (E(e.get("ton", "neu")), E(e["link"]), E(e["t"]), presa_meta(e)))
+    return ('<div class="tl-i" data-y="%s" data-s="%s"><div class="tl-d">%s %s</div><div class="tl-b">%s</div></div>'
+            % (e["d"][:4], k, d, _chip_sursa(k, e), corp))
+
+
+def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, registre_rows, disclaimer, azi, subiecte=None, conex=False, bio=None, conturi=None, regimuri_liste=None, presa_ev=None):
     pid = c["id"]
     noduri = {n["id"]: n for n in cx.get("noduri", [])}
     tipuri = cx.get("tipuri", {})
@@ -65,6 +108,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
     if conex:  # o persoană conexă nu are regimuri de sancțiuni, chiar dacă fișa menționează UE
         regimuri = []
     evs = sorted([e for e in cx.get("evenimente", []) if e.get("p") == pid], key=lambda e: e.get("d", ""), reverse=True)
+    pev = presa_ev or []  # subiectele de presă ca evenimente datate (build.evenimente_presa), cele mai noi întâi
     secs = fisa_sectiuni(fisa_doc)
     surse = p.get("sources", [])
 
@@ -88,7 +132,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
     # ---------------- contoare
     last = ro(ms[0]["data"]) if ms else "—"
     kpis = [("news", len(ms), "mențiuni presă"), ("clock", n30, "ultimele 30 de zile"),
-            ("net", len(mine), "conexiuni în fișe"), ("cal", len(evs), "evenimente datate"), ("book", len(surse), "surse oficiale")]
+            ("net", len(mine), "conexiuni în fișe"), ("cal", len(evs) + len(pev), "evenimente datate"), ("book", len(surse), "surse oficiale")]
     kpi = '<div class="kpis">%s<div class="kpi"><span>%s ultima mențiune</span><b>%s</b></div></div>' % (
         "".join('<div class="kpi"><span>%s %s</span><b data-count="%d">%d</b></div>' % (ic(a), E(t), v, v) for a, v, t in kpis),
         ic("clock"), E(last))
@@ -145,20 +189,27 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
                '„Probabil”: canal public cu numele persoanei, fără confirmare independentă. Postările din canalele Telegram apar la Presă.</p></div>'
                % (ic("users"), conturi))
         ov += '<style>%s</style>' % CONT_CSS
-    if evs[:3]:
-        ov += '<div class="card2"><h3>%s Cele mai recente evenimente din fișă</h3>%s<button class="lnk" data-go="cron">Toată cronologia →</button></div>' % (
-            ic("clock"), "".join('<div class="mini-ev"><b>%s</b> %s</div>' % (E(e["d"] if len(e["d"]) == 4 else ro(e["d"])), E(re.sub(r"^\d\d\.\d\d\.\d{4}\s*[—–-]\s*", "", e["t"]))) for e in evs[:3]))
+    # cele mai recente evenimente: frazele datate din fișă + subiectele de presă găsite de monitorizare
+    toate = sorted([("fisa", e["d"], e) for e in evs] + [("presa", e["d"], e) for e in pev], key=lambda t: t[1], reverse=True)
+    if toate:
+        ov += ('<div class="card2"><h3>%s Cele mai recente evenimente</h3>%s'
+               '<p class="muted small">Din fișa OSINT și din presa găsită de monitorizare (se actualizează la fiecare rulare). '
+               'Titlurile de presă redau publicațiile; până la o hotărâre definitivă persoana este prezumată nevinovată.</p>'
+               '<button class="lnk" data-go="cron">Toată cronologia →</button></div>' % (
+                   ic("clock"), "".join(mini_ev(k, e) for k, _, e in toate[:5])))
 
     # ---------------- cronologie
-    years = sorted({e["d"][:4] for e in evs}, reverse=True)
-    tl = "".join('<div class="tl-i" data-y="%s"><div class="tl-d">%s</div><div class="tl-b">%s%s</div></div>'
-                 % (e["d"][:4], E(e["d"] if len(e["d"]) == 4 else ro(e["d"])), E(re.sub(r"^\d\d\.\d\d\.\d{4}\s*[—–-]\s*", "", e["t"])),
-                    "".join('<span class="chip">%s</span>' % E(noduri.get(x, {}).get("nume", x)) for x in e.get("m", [])[:6]))
-                 for e in evs)
-    cron = ('<div class="card2"><div class="flt"><button class="yr on" data-y="">Toți anii</button>%s</div>'
-            '<div class="tl">%s</div><p class="muted small">Fraze datate din fișa OSINT, cu entitățile pe care le leagă.</p></div>'
-            % ("".join('<button class="yr" data-y="%s">%s</button>' % (y_, y_) for y_ in years), tl)
-            if evs else '<p class="muted">Fișa nu conține fraze datate care să lege alte entități.</p>')
+    years = sorted({e["d"][:4] for _, _, e in toate}, reverse=True)
+    tl = "".join(tl_item(k, e, noduri) for k, _, e in toate)
+    surse_btn = ('<span class="flt-sep"></span><button class="sr on" data-s="">Toate sursele</button>'
+                 '<button class="sr" data-s="fisa">Fișa (%d)</button><button class="sr" data-s="presa">Presă (%d)</button>'
+                 % (len(evs), len(pev))) if evs and pev else ""
+    cron = ('<div class="card2"><div class="flt"><button class="yr on" data-y="">Toți anii</button>%s%s</div>'
+            '<div class="tl">%s</div><p class="muted small">Fraze datate din fișa OSINT, cu entitățile pe care le leagă, și subiectele de presă '
+            'găsite de monitorizare (același subiect din mai multe publicații o singură dată; punctul colorat arată tonul, ca la Trend). '
+            'Titlurile de presă redau publicațiile; până la o hotărâre definitivă persoana este prezumată nevinovată.</p></div>'
+            % ("".join('<button class="yr" data-y="%s">%s</button>' % (y_, y_) for y_ in years), surse_btn, tl)
+            if toate else '<p class="muted">Nu există încă evenimente datate: nici în fișă, nici în presă.</p>')
 
     # ---------------- rețea: mini-graf + listă
     gn = [{"id": pid, "l": c["nume"], "t": "persoana" if conex else "sanctionat", "img": noduri.get(pid, {}).get("img", ""), "c": 1}]
@@ -210,7 +261,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
                       % (E(u), ic("link"), E(re.sub(r"^https?://(www\.)?", "", u).split("/")[0]), E(u[:90]))
                       for u in surse) or '<p class="muted">—</p>'))
 
-    tabs = [("prez", "Prezentare", ov), ("cron", "Cronologie (%d)" % len(evs), cron), ("retea", "Rețea (%d)" % len(rows), retea),
+    tabs = [("prez", "Prezentare", ov), ("cron", "Cronologie (%d)" % len(toate), cron), ("retea", "Rețea (%d)" % len(rows), retea),
             ("presa", "Presă (%d)" % len(sub), presa), ("fisa", "Fișa (%d secțiuni)" % len(secs), fisa), ("ver", "Verificări", ver)]
     # file accesibile: cititoarele de ecran anunță fila deschisă; săgețile stânga/dreapta mută între file
     nav = "".join('<button class="tab%s" data-tab="%s" role="tab" id="t-%s" aria-controls="%s" aria-selected="%s" tabindex="%s">%s</button>'
@@ -244,8 +295,9 @@ $('[role=tablist]').addEventListener('keydown',function(e){var t=$$('.tab'),i=t.
 $$('[data-go]').forEach(function(b){b.onclick=function(){show(b.dataset.go);$('.tabs').scrollIntoView({behavior:red?'auto':'smooth'})}});
 if(/^#(stiri|presa)$/.test(location.hash))show('presa');
 // cronologie
-$$('.yr').forEach(function(b){b.onclick=function(){$$('.yr').forEach(function(x){x.classList.toggle('on',x===b)});
- $$('.tl-i').forEach(function(i){i.style.display=!b.dataset.y||i.dataset.y===b.dataset.y?'':'none'})}});
+var fy='',fs='';function cf(){$$('.pane .tl-i').forEach(function(i){i.style.display=(!fy||i.dataset.y===fy)&&(!fs||i.dataset.s===fs)?'':'none'})}
+$$('.yr').forEach(function(b){b.onclick=function(){$$('.yr').forEach(function(x){x.classList.toggle('on',x===b)});fy=b.dataset.y;cf()}});
+$$('.sr').forEach(function(b){b.onclick=function(){$$('.sr').forEach(function(x){x.classList.toggle('on',x===b)});fs=b.dataset.s;cf()}});
 // filtre text
 function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
 function filt(inp,items,info){var q=$(inp);if(!q)return;q.oninput=function(){var v=norm(q.value),n=0;$$(items).forEach(function(i){var ok=!v||norm(i.textContent).indexOf(v)>=0;i.style.display=ok?'':'none';if(ok)n++});
@@ -336,6 +388,8 @@ span.av.big{display:flex!important;align-items:center;justify-content:center;fon
 .lnk{background:none;border:0;padding:0;margin-top:10px;display:inline-block;color:var(--brand);font:600 13.5px var(--font);cursor:pointer}
 .flt{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:14px}.flt input{flex:1;min-width:220px}
 .yr{border:1px solid #e0e7ff;background:#eef2ff;color:#3730a3;border-radius:999px;padding:5px 12px;font:600 12.5px var(--font);cursor:pointer}
+.sr{border:1px solid #cffafe;background:#ecfeff;color:#155e75;border-radius:999px;padding:5px 12px;font:600 12.5px var(--font);cursor:pointer}.sr.on{background:#0e7490;color:#fff;border-color:transparent}.flt-sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.chip.src-f{background:#eef2ff;color:#3730a3}.chip.src-p{background:#ecfeff;color:#155e75}.chip.src-p.tg{background:#fef3c7;color:#92400e}.tl-d .chip{font-size:10.5px;padding:1px 7px;margin-left:6px;vertical-align:1px;letter-spacing:0}.mini-ev .chip{font-size:10.5px;padding:1px 7px;margin:0 6px 0 0}.mini-ev .tr-dot,.tl-b .tr-dot{margin-right:6px}
 .yr.on{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-color:transparent}
 .tl{position:relative;padding-left:22px}
 .ct table{width:100%;border-collapse:collapse;font-size:14px}.ct th{text-align:left;font:600 12px var(--font);color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line2)}.ct td{padding:8px;border-top:1px solid var(--line2);vertical-align:top}.ct .table-wrap{overflow-x:auto}.ct td a{word-break:break-all}

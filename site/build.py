@@ -233,6 +233,23 @@ def subiecte_p(pid):
     return _SUB[pid]
 
 
+def evenimente_presa(pid):
+    """Subiectele de presă ale persoanei (aceleași ca la Ultimele știri și la Presă: presa toată, Telegram doar dacă e relevant,
+    același subiect o singură dată) ca evenimente datate: alimentează „Cele mai recente evenimente”, Cronologia și fișa."""
+    out = []
+    for x in subiecte_p(pid):
+        d = (x.get("data") or "")[:10]
+        if not re.match(r"\d{4}-\d\d-\d\d$", d) or not x.get("titlu"):
+            continue
+        link = x.get("link", "")
+        out.append({"d": d, "t": x["titlu"], "link": link, "pub": x.get("publicatie") or domain(link),
+                    "tg": bool(x.get("neverificat") or x.get("tip") == "telegram"),
+                    "rus": bool(stat_rus(x.get("publicatie", ""), link)), "ton": ton.ton(x)[0],
+                    "alte": [{"pub": y.get("publicatie") or domain(y.get("link", "")), "link": y.get("link", ""),
+                              "rus": bool(stat_rus(y.get("publicatie", ""), y.get("link", "")))} for y in (x.get("_alte") or [])[:6]]})
+    return out
+
+
 AZI = now_chisinau()
 LIMITA30 = (AZI.date() - dt.timedelta(days=30)).isoformat()
 
@@ -545,7 +562,7 @@ def build_person(i, c, conex=False):
     body = profil.build(i, len(CONEXE if conex else CATALOG), c, p, ms, count30(pid), cx, doc, avatar(c, True), news_item, rows,
                         DISCLAIMER, AZI, subiecte=subiecte_p(pid), conex=conex,
                         bio=c.get("biografie"), conturi=conturi_html(c.get("conturi"), "ct-t"),
-                        regimuri_liste=REGIMURI_OFICIALE.get(pid))
+                        regimuri_liste=REGIMURI_OFICIALE.get(pid), presa_ev=evenimente_presa(pid))
     write("persoane/%s/index.html" % pid, page(c["nume"], body, c["rezumat"]))
 
 
@@ -643,12 +660,43 @@ def conturi_fisa(doc, rec):
                   lambda m: m.group(1) + '<a href="#conturi">Conturi Telegram și rețele sociale</a>', doc, count=1, flags=re.S)
 
 
+PRESA_FISA = 25  # câte subiecte de presă intră în fișă (toate sunt pe pagina persoanei, la Cronologie și Presă)
+PRESA_NOTA = ("Completat automat la fiecare actualizare a monitorizării, cu subiectele de presă care o menționează pe persoană "
+              "(același subiect din mai multe publicații apare o singură dată). Titlurile redau publicațiile, nu constatări ale registrului; "
+              "până la o hotărâre definitivă, persoana este prezumată nevinovată. Postările Telegram sunt marcate „neverificat”.")
+
+
+def presa_fisa(doc, c):
+    """Pune secțiunea „Evoluții recente din presă” în fișă, după biografie/conturi (sau după prima secțiune)."""
+    import profil
+    ev = evenimente_presa(c["id"])
+    if not ev or 'id="presa-recenta"' in doc:
+        return doc
+    rows = "".join('<div class="event"><strong>%s</strong> <a class="source-link" href="%s" rel="noopener noreferrer" target="_blank">%s</a>'
+                   '<p class="source">Sursa: %s</p></div>' % (fmt_date(e["d"]), E(e["link"]), E(e["t"]), profil.presa_meta(e))
+                   for e in ev[:PRESA_FISA])
+    mai = ('<p><a href="/persoane/%s/#presa">Toate cele %d subiecte de presă pe pagina persoanei →</a></p>' % (c["id"], len(ev))
+           if len(ev) > PRESA_FISA else "")
+    sec = ('<section class="panel" id="presa-recenta"><h2>Evoluții recente din presă</h2><p>%s Ultima actualizare: %s.</p>%s%s</section>'
+           % (E(PRESA_NOTA), AZI.strftime("%d.%m.%Y %H:%M"), rows, mai))
+    for ancora in ('id="conturi"', 'id="bio"', ""):
+        if not ancora or ancora in doc:
+            i = doc.find("</section>", doc.find(ancora) if ancora else 0)
+            break
+    if i < 0:
+        return doc
+    doc = doc[:i + 10] + sec + doc[i + 10:]
+    return re.sub(r"(<nav>\s*<a [^>]*>.*?</a>(?:<a href=\"#bio\">[^<]*</a>)?(?:<a href=\"#conturi\">[^<]*</a>)?)",
+                  lambda m: m.group(1) + '<a href="#presa-recenta">Evoluții recente din presă</a>', doc, count=1, flags=re.S)
+
+
 def build_fisa(c):
     src = os.path.join(CONT, "fise", c["id"] + ".html")
     with open(src, encoding="utf-8") as fh:
         doc = fh.read()
     doc = bio_fisa(doc, c.get("biografie"))
     doc = conturi_fisa(doc, c.get("conturi"))
+    doc = presa_fisa(doc, c)
     if not PORTRETE:
         doc = re.sub(r'<img data-portret[^>]*>',
                      '<div style="width:140px;height:140px;border-radius:12px;background:#dfe8f3;display:flex;'
@@ -1010,7 +1058,13 @@ def main():
     # Cloudflare: nimic nu se indexează, nimic nu se păstrează în cache-uri publice
     write("_headers", "/*\n  X-Robots-Tag: noindex, nofollow\n  Cache-Control: private, no-cache\n  Referrer-Policy: no-referrer\n")
     write("robots.txt", "User-agent: *\nDisallow: /\n")
-    shutil.copy(os.path.join(CONT, "cautare.json"), os.path.join(OUT, "cautare.json"))
+    # căutarea „în textul fișelor” găsește și titlurile de presă din fișe (secțiunea „Evoluții recente din presă”)
+    caut = load(os.path.join(CONT, "cautare.json"), {}) or {}
+    for c in CATALOG + CONEXE:
+        tit = " ".join(e["t"] for e in evenimente_presa(c["id"]))
+        if tit:
+            caut[c["id"]] = (caut.get(c["id"], "") + " " + tit).strip()
+    write("cautare.json", json.dumps(caut, ensure_ascii=False))
     if PORTRETE:
         shutil.copytree(os.path.join(CONT, "portrete"), os.path.join(OUT, "portrete"))
     xlsx = os.path.join(CONT, "registru_original.xlsx")
