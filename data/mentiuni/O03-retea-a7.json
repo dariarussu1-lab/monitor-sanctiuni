@@ -1,0 +1,90 @@
+[
+ {
+  "data": "2026-12-04",
+  "tip": "sanctiune",
+  "titlu": "UE · Lista consolidată (FSF): adăugare (Общество с ограниченной  ответственностью Олд Вектор)",
+  "link": "",
+  "publicatie": "UE · Lista consolidată (FSF)",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Rețeaua A7"
+  ],
+  "title": "UE · Lista consolidată (FSF): adăugare (Общество с ограниченной  ответственностью Олд Вектор)"
+ },
+ {
+  "data": "2026-12-04",
+  "tip": "sanctiune",
+  "titlu": "SUA · OFAC SDN: adăugare (A7 LIMITED LIABILITY COMPANY)",
+  "link": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54628",
+  "publicatie": "SUA · OFAC SDN",
+  "sursa_primara": [
+   "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54628"
+  ],
+  "alte_publicatii": [],
+  "persoane": [
+   "Rețeaua A7"
+  ],
+  "title": "SUA · OFAC SDN: adăugare (A7 LIMITED LIABILITY COMPANY)"
+ },
+ {
+  "data": "2026-12-04",
+  "tip": "sanctiune",
+  "titlu": "SUA · OFAC SDN: adăugare (A7 AGENT LIMITED LIABILITY COMPANY)",
+  "link": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54630",
+  "publicatie": "SUA · OFAC SDN",
+  "sursa_primara": [
+   "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54630"
+  ],
+  "alte_publicatii": [],
+  "persoane": [
+   "Rețeaua A7"
+  ],
+  "title": "SUA · OFAC SDN: adăugare (A7 AGENT LIMITED LIABILITY COMPANY)"
+ },
+ {
+  "data": "2026-12-04",
+  "tip": "sanctiune",
+  "titlu": "SUA · OFAC SDN: adăugare (OLD VECTOR LLC)",
+  "link": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55046",
+  "publicatie": "SUA · OFAC SDN",
+  "sursa_primara": [
+   "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55046"
+  ],
+  "alte_publicatii": [],
+  "persoane": [
+   "Rețeaua A7"
+  ],
+  "title": "SUA · OFAC SDN: adăugare (OLD VECTOR LLC)"
+ },
+ {
+  "data": "2026-12-04",
+  "tip": "sanctiune",
+  "titlu": "SUA · OFAC SDN: adăugare (A7 NETWORK)",
+  "link": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=58626",
+  "publicatie": "SUA · OFAC SDN",
+  "sursa_primara": [
+   "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=58626"
+  ],
+  "alte_publicatii": [],
+  "persoane": [
+   "Rețeaua A7"
+  ],
+  "title": "SUA · OFAC SDN: adăugare (A7 NETWORK)"
+ },
+ {
+  "data": "2026-12-04",
+  "tip": "sanctiune",
+  "titlu": "Regatul Unit · UK Sanctions List: adăugare (A7 Limited Liability Company)",
+  "link": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+  "publicatie": "Regatul Unit · UK Sanctions List",
+  "sursa_primara": [
+   "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+  ],
+  "alte_publicatii": [],
+  "persoane": [
+   "Rețeaua A7"
+  ],
+  "title": "Regatul Unit · UK Sanctions List: adăugare (A7 Limited Liability Company)"
+ }
+]

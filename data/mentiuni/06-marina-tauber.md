@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 04.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -28,4 +28,5 @@ Actualizat automat: 04.12.2026 12:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-11 | stire | [Avere nejustificată de peste 1.5 milioane de lei: Dosarul Marinei Tauber, în instanță](https://moldova1.md/p/89937/avere-nejustificata-de-peste-1-5-milioane-de-lei-dosarul-marinei-tauber-in-instanta) | Moldova 1 | — |
 | 2026-11-10 | stire | [ANI cere confiscarea a peste 1,5 milioane de lei de la Marina Tauber](https://tvrmoldova.md/article/101212808802e99b/ani-cere-confiscarea-a-peste-1-5-milioane-de-lei-de-la-marina-tauber.html) | TVR MOLDOVA | [instante.justice.md](https://instante.justice.md/ro/pigd_integration/pdf/generate/pending/2-26139779-12-2-03112026/88DDD2F6-2AA7-DD11-9299-001E0B8014EB) |
 | 2026-11-04 | stire | [Marina Tauber acuză guvernarea că încearcă să distragă atenția de la propriile eșecuri prin mediatizarea blocării bunurilor sale: „Cui îi pasă de aceste titluri, în afară de cei care le comandă?”](https://telegraph.md/marina-tauber-acuza-guvernarea-ca-incearca-sa-distraga-atentia-de-la-propriile-esecuri-prin-mediatizarea-blocarii-bunurilor-sale-cui-ii-pasa-de-aceste-titluri-in-afara-de-cei-care-le-comand/) | telegraph.md | — |
+| 2025-05-02 | stire | [După Tauber, și Ulanov rămâne fără salariu de deputat. Are absențe nemotivate la ședințele Parlamentului](https://realitatea.md/dupa-tauber-si-ulanov-ramane-fara-salariu-de-deputat-are-absente-nemotivate-la-sedintele-parlamentului/?utm_source) | realitatea.md | — |
 | 2024-02-23 | stire | [Marina Tauber și încă un cetățean moldovean, în lista sancțiunilor SUA contra Rusiei](https://realitatea.md/marina-tauber-si-inca-un-cetatean-moldovean-in-lista-sanctiunilor-sua-contra-rusiei/?utm_source) | realitatea.md | — |

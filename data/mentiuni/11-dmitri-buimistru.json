@@ -30,9 +30,39 @@
   "titlu_original": "Штирлиц ещё никогда не был так близко к провалу"
  },
  {
+  "data": "2026-12-04",
+  "tip": "telegram",
+  "titlu": "Ion Ceban s-a indignat de planurile autorităților de a transfera în mâini private șase hectare de plajă din Vadul lui Vodă",
+  "link": "https://t.me/latebuimistru/7119",
+  "publicatie": "Telegram · Вечерний Буймистру",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Dmitri Buimistru"
+  ],
+  "title": "Ion Ceban s-a indignat de planurile autorităților de a transfera în mâini private șase hectare de plajă din Vadul lui Vodă",
+  "neverificat": true,
+  "titlu_original": "Ион Чебан возмутился планами властей передать в частные руки шесть гектаров пляжа в Вадул-луй-Водэ"
+ },
+ {
+  "data": "2026-12-04",
+  "tip": "telegram",
+  "titlu": "Un pachet de țigări sau țigarillos în Moldova în 2027 nu va putea costa mai puțin de 60,13 lei 🥳",
+  "link": "https://t.me/latebuimistru/7120",
+  "publicatie": "Telegram · Вечерний Буймистру",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Dmitri Buimistru"
+  ],
+  "title": "Un pachet de țigări sau țigarillos în Moldova în 2027 nu va putea costa mai puțin de 60,13 lei 🥳",
+  "neverificat": true,
+  "titlu_original": "Пачка сигарет или сигарилл в Молдове в 2027 году не сможет стоить дешевле 60,13 лея 🥳"
+ },
+ {
   "data": "2026-12-03",
   "tip": "telegram",
-  "titlu": "В Молдове нашли идеального подрядчика для проектирования первой автомагистрали А8",
+  "titlu": "În Moldova a fost găsit antreprenorul ideal pentru proiectarea primei autostrăzi A8",
   "link": "https://t.me/latebuimistru/7114",
   "publicatie": "Telegram · Вечерний Буймистру",
   "sursa_primara": [],
@@ -41,12 +71,13 @@
    "Dmitri Buimistru"
   ],
   "title": "В Молдове нашли идеального подрядчика для проектирования первой автомагистрали А8",
-  "neverificat": true
+  "neverificat": true,
+  "titlu_original": "В Молдове нашли идеального подрядчика для проектирования первой автомагистрали А8"
  },
  {
   "data": "2026-12-03",
   "tip": "telegram",
-  "titlu": "Признавайтесь, кто не помолился?",
+  "titlu": "Recunoașteți, cine nu s-a rugat?",
   "link": "https://t.me/latebuimistru/7115",
   "publicatie": "Telegram · Вечерний Буймистру",
   "sursa_primara": [],
@@ -55,12 +86,13 @@
    "Dmitri Buimistru"
   ],
   "title": "Признавайтесь, кто не помолился?",
-  "neverificat": true
+  "neverificat": true,
+  "titlu_original": "Признавайтесь, кто не помолился?"
  },
  {
   "data": "2026-12-03",
   "tip": "telegram",
-  "titlu": "Матрица начала работать в обратную сторону))",
+  "titlu": "Matrix a început să funcționeze în sens invers))",
   "link": "https://t.me/mr_buimistr/2119",
   "publicatie": "Telegram · mr. Buimistr",
   "sursa_primara": [],
@@ -69,6 +101,7 @@
    "Dmitri Buimistru"
   ],
   "title": "Матрица начала работать в обратную сторону))",
-  "neverificat": true
+  "neverificat": true,
+  "titlu_original": "Матрица начала работать в обратную сторону))"
  }
 ]

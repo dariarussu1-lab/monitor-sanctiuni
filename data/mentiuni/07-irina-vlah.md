@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 04.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ Actualizat automat: 04.12.2026 12:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-27 | stire | [Irina Vlah: „Cetăţenii trebuie să plătească de trei ori pentru aceeaşi greşeală a autorităţilor”](https://noi.md/ru/politika/irina-vlah-grazhdanam-prihoditsya-trizhdy-rasplachivatisya-za-odnu-i-tu-zhe-oshibku-vlastej) | noi.md | — |
 | 2026-11-26 | stire | [Apărare în loc de pensii și salarii decente: Irina Vlah i-a sugerat premierului moldovean Tofan să facă un „test pentru europenitate”](https://www.md.kp.media/daily/277836/5333953/) | MD.KP.MEDIA | — |
 | 2026-11-26 | stire | [Irina Vlah critică decizia Curții Constituționale în problema partidelor politice](https://ipn.md/ru/irina-vlah-kritikuet-reshenie-konstituczionnogo-suda-po-voprosu-politicheskih-partij/) | ipn.md | — |
+| 2026-11-21 | stire | [Irina Vlah: „Moldova are nevoie de un alt model de dezvoltare”](https://noi.md/md/politica/irina-vlah-moldova-are-nevoie-de-un-alt-model-de-dezvoltare?prev) | noi.md | — |
 | 2026-11-20 | stire | [(video) Irina Vlah: Într-o singură lună, au dispărut câteva sate din Moldova - oamenii au plecat. Parlamentul e obligat să adopte măsuri pentru a stopa criza demografică](https://unimedia.info/ro/news/bc4d8fb52a7a7a17/video-irina-vlah-intr-o-singura-luna-au-disparut-cateva-sate-din-moldova-oamenii-au-plecat-parlamentul-e-obligat-sa-adopte-masuri-pentru-a-stopa-criza-demografica.html) | Unimedia | — |
 | 2026-11-20 | stire | [„Dacă nu mai sunt oameni în Moldova, dezbaterea își pierde sensul”: Irina Vlah a cerut parlamentului să facă față crizei demografice](https://www.md.kp.media/daily/277835.5/5331507/) | MD.KP.MEDIA | — |
 | 2026-11-19 | stire | [Irina Vlah: Moldova are nevoie de un alt model de dezvoltare - neutralitate, o politică de apărare fără înarmări și o economie puternică](https://unimedia.info/ro/news/322f0cd667496a58/irina-vlah-moldova-are-nevoie-de-un-alt-model-de-dezvoltare-neutralitate-o-politica-de-aparare-fara-inarmari-si-o-economie-puternica.html) | Unimedia | — |
@@ -51,4 +52,4 @@ Actualizat automat: 04.12.2026 12:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-05 | stire | [Irina Vlah: Moldova are nevoie de pace și securitate, nu de o cursă a înarmărilor!](https://www.md.kp.media/daily/277830/5324567/) | MD.KP.MEDIA | — |
 | 2026-11-04 | stire | [46 de mii de lei: Irina Vlah a criticat dublarea salariilor deputaților pe fondul crizei](https://www.md.kp.media/daily/277830/5324282/) | MD.KP.MEDIA | — |
 | 2026-11-03 | stire | [Irina Vlah: „Partidul Inima Moldovei reia activitatea politică”](https://noi.md/ru/politika/irina-vlah-partiya-serdce-moldovy-vozobnovlyaet-politicheskuyu-deyatelinosti) | noi.md | — |
-| 2026-11-02 | stire | [Ирина Влах: «В Молдове искренне ценят внимание и поддержку Турции»](https://noi.md/ru/politika/irina-vlah-v-moldove-iskrenne-cenyat-vnimanie-i-podderzhku-turcii) | noi.md | — |
+| 2026-11-02 | stire | [Irina Vlah: „În Moldova se apreciază sincer atenția și sprijinul Turciei”](https://noi.md/ru/politika/irina-vlah-v-moldove-iskrenne-cenyat-vnimanie-i-podderzhku-turcii) | noi.md | — |
