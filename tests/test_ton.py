@@ -1,4 +1,4 @@
-"""Teste offline pentru tonul știrilor (site/ton.py) și învățarea din corecturi (site/ton_invata.py)."""
+"""Teste offline pentru tonul știrilor (site/ton.py) și învățarea din corectări (site/ton_invata.py)."""
 import json
 import os
 import sys
@@ -14,7 +14,7 @@ ti.F_MANUAL, ti.F_AI, ti.F_INV, ti.F_ET = (os.path.join(T, f) for f in ("ton_man
 with open(ti.F_ET, "w") as fh:
     json.dump({"subiecte": ["Politic", "Alegeri"], "narative": ["Narativ anti-UE"]}, fh)
 
-# 1. ordinea: corectura ta > Claude > cuvinte-cheie
+# 1. ordinea: corectarea ta > Claude > cuvinte-cheie
 with open(ti.F_MANUAL, "w") as fh:
     json.dump({"_cum": "x", "L1": "pozitiv", "L2": {"ton": "neutru"}}, fh)
 with open(ti.F_AI, "w") as fh:
@@ -26,11 +26,11 @@ assert ton.ton_det({"link": "X", "titlu": "nimic", "_alte": [{"link": "L2"}]})[:
 assert ton.ton_det({"link": "X", "titlu": "Șor a fost reținut"})[::2] == ("neg", "k")
 assert abs(ton.incredere({"link": "L3"}) - 0.4) < 1e-9 and ton.incredere({"link": "L1"}) == 1.0
 
-# 2. corecturi din issue: doar linkuri cunoscute; „auto” șterge corectura
+# 2. corectări din issue: doar linkuri cunoscute; „auto” șterge corectarea
 ev = os.path.join(T, "ev.json")
 with open(ev, "w") as fh:
     json.dump({"issue": {"body": 'x\n```json\n[{"link":"A1","ton":"negativ"},{"link":"NU","ton":"pozitiv"},{"link":"L1","ton":"auto"}]\n```'}}, fh)
-cor = ti.corecturi_din_issue(ev)
+cor = ti.corectări_din_issue(ev)
 art = {"A1": {"titlu": "Miss Moldova a învins", "persoane": ["X"], "data": "2026-12-01", "publicatie": "p", "original": ""}}
 ap, nec = ti.aplica_corecturi(cor, art, 70)
 m = json.load(open(ti.F_MANUAL))
@@ -61,13 +61,13 @@ ton.incarca_manual(T)
 ton.INVATAT = {"neu": ["concurs de frumusete"], "neg": [], "poz": []}
 assert ton.clasifica("Concurs de frumusețe: finalista arestată")[0] == "neu"
 assert ton.clasifica("Șor a fost reținut, arestat și condamnat pentru fraude")[0] == "neg"
-# 4. subiecte și narative: corectura ta (fără ton) păstrează tonul automat; etichetele noi intră în liste
+# 4. subiecte și narative: corectarea ta (fără ton) păstrează tonul automat; etichetele noi intră în liste
 with open(ti.F_MANUAL, "w") as fh:
     json.dump({}, fh)
 with open(ev, "w") as fh:
     json.dump({"issue": {"body": '```json\n[{"link":"A1","subiecte":["Politic"," Economie  nouă "],"narative":[]},'
                                  '{"link":"B1","ton":"pozitiv","narative":["Narativ anti-UE"]}]\n```'}}, fh)
-cor = ti.corecturi_din_issue(ev)
+cor = ti.corectări_din_issue(ev)
 assert cor[0]["ton"] is None and cor[0]["subiecte"] == ["Politic", "Economie nouă"] and cor[0]["narative"] == [], cor
 assert ti.etichete_noi(cor) == ["Economie nouă"] and "Economie nouă" in json.load(open(ti.F_ET))["subiecte"]
 art["B1"] = dict(art["A1"], titlu="Alt titlu")

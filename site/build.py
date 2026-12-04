@@ -189,7 +189,7 @@ def exclusa(pid, x):
 
 
 def _nu_despre():
-    """link -> numele persoanelor despre care știrea NU este (corectura „Nu e despre…” din pagina Trend știri)."""
+    """link -> numele persoanelor despre care știrea NU este (corectarea „Nu e despre…” din pagina Trend știri)."""
     m = load(os.path.join(CONT, "ton_manual.json"), {}) or {}
     return {k: set(v["nu_despre"]) for k, v in m.items() if isinstance(v, dict) and v.get("nu_despre")}
 
@@ -198,8 +198,8 @@ NU_DESPRE = _nu_despre()
 
 
 def _manual_issue():
-    """link -> numărul trimiterii (issue) care a pus corectura pe site (0 = corectură mai veche, fără număr).
-    Pagina „Trend știri” șterge din bara „⏳ trimise” corecturile care au ajuns, inclusiv cele scoase din dosar."""
+    """link -> numărul trimiterii (issue) care a pus corectarea pe site (0 = corectare mai veche, fără număr).
+    Pagina „Trend știri” șterge din bara „⏳ trimise” corectările care au ajuns, inclusiv cele scoase din dosar."""
     m = load(os.path.join(CONT, "ton_manual.json"), {}) or {}
     return {k: (v.get("issue") or 0) if isinstance(v, dict) else 0 for k, v in m.items() if not k.startswith("_")}
 NUME_ID = {c["id"]: c["nume"] for c in CATALOG + CONEXE}
@@ -882,13 +882,13 @@ def build_trend():
     body = ('<h1>Trendul știrilor pe persoane</h1>'
             '<p class="muted">Cine este mai vizat de presă într-o anumită perioadă și în ce ton. Se numără <b>subiectele</b> găsite de monitorizare '
             '(același subiect în mai multe publicații sau în română și rusă o singură dată), fără postările din canalele proprii ale persoanei.</p>'
-            '<div class="note"><b>Cum se stabilește tonul:</b> întâi contează <b>corectura ta</b>; apoi <b>unitatea de analiză</b>, care citește titlurile '
-            'având corecturile tale ca exemple (prinde și ironia, sarcasmul); la știrile pe care nu le-a citit, <b>cuvintele-cheie</b> din titlu '
-            'și expresiile învățate din corecturile tale. Apasă pe un număr din tabel ca să vezi știrile și sursele; la o știre apeși <b>Edit</b>, '
-            'alegi tonul, subiectele și narativele, apoi <b>Save</b>. Corecturile se adună pe acest dispozitiv și pleacă spre învățare cu butonul '
+            '<div class="note"><b>Cum se stabilește tonul:</b> întâi contează <b>corectarea ta</b>; apoi <b>unitatea de analiză</b>, care citește titlurile '
+            'având corectările tale ca exemple (prinde și ironia, sarcasmul); la știrile pe care nu le-a citit, <b>cuvintele-cheie</b> din titlu '
+            'și expresiile învățate din corectările tale. Apasă pe un număr din tabel ca să vezi știrile și sursele; la o știre apeși <b>Edit</b>, '
+            'alegi tonul, subiectele și narativele, apoi <b>Save</b>. Corectările se adună pe acest dispozitiv și pleacă spre învățare cu butonul '
             '<b>„Trimite spre învățare”</b> de jos. Încrederea e spusă în cuvinte: aproape sigur (&gt;90%%), foarte probabil (75–90%%), '
             'probabil (55–75%%), șanse egale (45–55%%), puțin probabil (20–45%%), foarte puțin probabil (&lt;20%%). '
-            'Până acum: %d corecturi ale tale, %d știri citite de unitatea de analiză.</div>'
+            'Până acum: %d corectări ale tale, %d știri citite de unitatea de analiză.</div>'
             '<h2>Clasament pe perioadă</h2><div class="tr-per" role="group" aria-label="Perioada">'
             '<button class="yr" data-z="7">7 zile</button><button class="yr on" data-z="30">30 de zile</button>'
             '<button class="yr" data-z="90">90 de zile</button><button class="yr" data-z="0">Toată perioada</button>'
@@ -919,7 +919,7 @@ def build_trend():
             '<h2>Știri negative pe săptămâni · ultimele 12</h2>'
             '<p class="muted small">Fiecare celulă = numărul de subiecte negative din săptămâna respectivă (luni–duminică); cu cât mai închisă, cu atât mai multe. '
             '„·” = doar știri neutre sau pozitive. Ordonat după știrile negative din ultimele 5 săptămâni. (Tabelul acesta se actualizează după '
-            'ce corecturile trimise ajung pe site.)</p>'
+            'ce corectările trimise ajung pe site.)</p>'
             '<div class="tr-wrap"><table class="tr-t tr-hm"><thead><tr><th>Persoană</th>%s<th class="n">Total</th></tr></thead><tbody>%s</tbody></table></div>'
             '%s<div id="trbar" class="tr-bar2" hidden></div><script>window.__TR=%s;</script><script>%s</script><script>%s</script>'
             % (nm, na, "".join('<th class="c">%s</th>' % w.strftime("%d.%m") for w in sapt), hm,
@@ -947,7 +947,7 @@ function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 var pend=ld('tonCorecturi'),sent=ld('tonTrimise'),noi=ld('tonEticheteNoi'),now=Date.now(),byL={};A.forEach(function(a,i){byL[a.l]=i});
 // etichetele adăugate de tine („Adaugă nou”) apar în liste până ajung pe site
 ['subiecte','narative'].forEach(function(k){(noi[k]||[]).forEach(function(e){if(T.et[k].indexOf(e)<0)T.et[k].push(e)})});
-// trimise deja: dispar când ajung pe site (T.mk = corecturile de pe site, cu numărul trimiterii) sau după o zi
+// trimise deja: dispar când ajung pe site (T.mk = corectările de pe site, cu numărul trimiterii) sau după o zi
 var MK=T.mk||{};for(var l in sent){var i=byL[l],q=sent[l],a=i!=null?A[i]:null,m=MK[l],ok=m!=null&&(m>=(q.iss||0)||(!m&&now-q.ts>6e5));
  if(!ok&&a)ok=(!q.t||((q.t==='auto')?a.s!=='m':(a.s==='m'&&a.k===q.t)))&&(!(q.su||q.na)||a.es==='m');if(ok||now-q.ts>864e5)delete sent[l]}
 // trimise prin vechiul formular GitHub (fără număr de issue): nu au ajuns, revin la „netrimise”
@@ -1018,10 +1018,10 @@ function editor(i){var e=dr(i);function grup(k,cur,cls,titlu){return '<div class
 function item(i){var a=A[i],t=eff(a),p=cor(a),e=ed[i];
  var pubs=a.u.map(function(u){return '<a href="'+href(u[1])+'" target="_blank" rel="noopener">'+esc(u[0])+'</a>'+(u[2]?' <span class="tr-rus">(presă de stat rusă)</span>':'')+nv(u[3])}).join(' · ');
  var tb=e?['neg','neu','poz'].map(function(v){return '<button data-i="'+i+'" data-dt="'+v+'" class="'+v+(e.t===v?' on':'')+'">'+ET[v]+'</button>'}).join('')+
-   (a.s==='m'?'<button data-i="'+i+'" data-dt="auto" class="ux'+(e.t==='auto'?' on':'')+'" title="Renunță la corectura ta: tonul revine automat">Automat</button>':'')+
+   (a.s==='m'?'<button data-i="'+i+'" data-dt="auto" class="ux'+(e.t==='auto'?' on':'')+'" title="Renunță la corectarea ta: tonul revine automat">Automat</button>':'')+
    '<button class="tr-save" data-ok="'+i+'">Save</button><button class="ux" data-cancel="'+i+'">Renunță</button>'
   :'<span class="tr-ton '+t+'">'+ET[t]+'</span><button class="tr-ed" data-edit="'+i+'">✎ Edit</button>'+
-   (pend[a.l]?'<button data-undo="'+i+'" class="ux" title="Anulează corectura netrimisă">Anulează</button>':'');
+   (pend[a.l]?'<button data-undo="'+i+'" class="ux" title="Anulează corectarea netrimisă">Anulează</button>':'');
  return '<li class="tr-it'+(e?' edit':'')+'"><div class="tr-top"><div><span class="tr-dot '+t+'"></span><span class="muted small">'+dmy(a.d)+'</span> '+
   '<a href="'+href(a.l)+'" target="_blank" rel="noopener"><b>'+esc(a.t)+'</b></a>'+(a.tg?' <span class="muted small">(Telegram, neverificat)</span>':'')+
   (a.o&&a.o!==a.t?'<div class="small muted">Original: '+esc(a.o)+'</div>':'')+
@@ -1054,7 +1054,7 @@ function bara(){var n=Object.keys(pend).length,m=Object.keys(sent).length;
  if((!n&&!m)||(!n&&barAscuns)){bar.hidden=true;return}bar.hidden=false;
  bar.innerHTML=n?'<span><b>'+n+'</b> '+(n===1?'știre corectată':'știri corectate')+' pe acest dispozitiv, netrimise.</span>'+
   '<button class="tr-save" data-send>Trimite spre învățare</button><button class="ux" data-drop>Renunță</button>'
-  :'<span>⏳ '+m+' '+(m===1?'corectură trimisă':'corecturi trimise')+' se învață; apar pe site în 3–6 minute (reîncarcă pagina).</span><button class="ux" data-hidebar title="Ascunde">×</button>';
+  :'<span>⏳ '+m+' '+(m===1?'corectare trimisă':'corectări trimise')+' se învață; apar pe site în 3–6 minute (reîncarcă pagina).</span><button class="ux" data-hidebar title="Ascunde">×</button>';
  bar.classList.toggle('tr-bar-mic',!n)}
 // trimiterea: direct din site, prin GitHub (cheia ta, păstrată doar în acest browser); fereastra se umple ca apa
 var GH='https://api.github.com/repos/'+T.repo,mod=null,poll=null;
@@ -1068,7 +1068,7 @@ function apa(p,titlu,text,gata){var y=(1-p)*160-320;
   '<h3>'+titlu+'</h3><p class="small">'+text+'</p>'+(gata?'<button class="tr-save" data-close-mod>'+(gata===2?'Închide':'Gata')+'</button>':''))}
 function nivel(p){var w=mod&&mod.querySelector('.tr-water');if(!w)return;var y=(1-p)*160-320;w.querySelector('.w1').style.top=y+'px';w.querySelector('.w2').style.top=(y-6)+'px';w.querySelector('span').textContent=Math.round(100*p)+'%'}
 function cereCheie(err){fereastra('<h3>Cheia GitHub (o singură dată)</h3>'+(err?'<p class="tr-err">'+esc(err)+'</p>':'')+
- '<p class="small">Ca să trimit corecturile direct din site, fără pagina GitHub, am nevoie de o cheie care poate doar să deschidă „issues” în acest repo. Rămâne numai în acest browser.</p>'+
+ '<p class="small">Ca să trimit corectările direct din site, fără pagina GitHub, am nevoie de o cheie care poate doar să deschidă „issues” în acest repo. Rămâne numai în acest browser.</p>'+
  '<ol class="small"><li>Deschide <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → cheie nouă</a>.</li>'+
  '<li>Nume: <b>Trend știri</b>; Expiration: <b>366 days</b>.</li><li>Repository access: <b>Only select repositories</b> → <b>'+esc(T.repo.split('/')[1])+'</b>.</li>'+
  '<li>Permissions → Repository permissions → <b>Issues: Read and write</b>.</li><li><b>Generate token</b>, copiază cheia (începe cu github_pat_) și lipește-o aici:</li></ol>'+
@@ -1077,16 +1077,16 @@ function cereCheie(err){fereastra('<h3>Cheia GitHub (o singură dată)</h3>'+(er
 function api(met,url,body){var k=cheie();return fetch(url,{method:met,headers:{'Authorization':'Bearer '+k,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},body:body?JSON.stringify(body):undefined})
  .then(function(r){if(!r.ok)return r.text().then(function(t){var e=new Error(r.status===401?'Cheia nu mai e valabilă (expirată sau ștearsă).':r.status===403||r.status===404?'Cheia nu are dreptul „Issues: Read and write” pe acest repo.':'GitHub a răspuns '+r.status+'.');e.st=r.status;throw e});return r.json()})}
 function trimite(){if(!cheie()){cereCheie();return}var L=Object.keys(pend),lista=L.map(elem),t0=Date.now();
- apa(0.08,'Trimit corecturile…','Le trimit la GitHub ('+L.length+(L.length===1?' știre':' știri')+').');
- api('POST',GH+'/issues',{title:'Corectură ton ('+L.length+')',body:'Corecturi trimise din pagina „Trend știri”.\n\n```json\n'+JSON.stringify(lista)+'\n```'})
+ apa(0.08,'Trimit corectările…','Le trimit la GitHub ('+L.length+(L.length===1?' știre':' știri')+').');
+ api('POST',GH+'/issues',{title:'Corectură ton ('+L.length+')',body:'Corectări trimise din pagina „Trend știri”.\n\n```json\n'+JSON.stringify(lista)+'\n```'})
  .then(function(iss){L.forEach(function(l){var p=pend[l];sent[l]={t:p.t,su:p.su,na:p.na,nd:p.nd,ts:Date.now(),iss:iss.number};delete pend[l]});sv('tonCorecturi',pend);sv('tonTrimise',sent);run();
-  apa(0.3,'Învățăm din corecturile tale…','Trimise. Acum unitatea de analiză recitește știrile cu exemplele tale (1–3 minute). Poți închide fereastra: continuă singur.');
+  apa(0.3,'Învățăm din corectările tale…','Trimise. Acum unitatea de analiză recitește știrile cu exemplele tale (1–3 minute). Poți închide fereastra: continuă singur.');
   var n=0;(function verif(){n++;var p=Math.min(0.92,0.3+0.62*(1-Math.exp(-(Date.now()-t0)/70000)));nivel(p);
    api('GET',GH+'/issues/'+iss.number+'/comments').then(function(c){if(c&&c.length){var txt=c[c.length-1].body||'';
      apa(1,'Am învățat ✓',esc(txt.split('\n').filter(function(r){return /^(✅|🧠|🤖|🏷|⚠️)/.test(r)}).join(' ')).slice(0,600)+'<br>Site-ul se actualizează în aproximativ 3 minute; reîncarcă pagina apoi.',1);return}
     if(n<45)poll=setTimeout(verif,8000);else apa(p,'Încă lucrează…','Învățarea durează mai mult decât de obicei. Rezultatul apare oricum pe site; poți închide fereastra.',2)})
    .catch(function(){if(n<45)poll=setTimeout(verif,8000)})})()})
- .catch(function(e){if(e.st===401||e.st===403||e.st===404){cereCheie(e.message)}else apa(0.05,'Nu am putut trimite',esc(e.message||'Fără conexiune la GitHub.')+' Corecturile au rămas salvate aici; încearcă din nou.',2)})}
+ .catch(function(e){if(e.st===401||e.st===403||e.st===404){cereCheie(e.message)}else apa(0.05,'Nu am putut trimite',esc(e.message||'Fără conexiune la GitHub.')+' Corectările au rămas salvate aici; încearcă din nou.',2)})}
 function salv(){sv('tonCorecturi',pend);run()}
 function save(i,t){var a=A[i],e=dr(i);if(t)e.t=t;pend[a.l]={t:e.t,su:e.su.slice(),na:e.na.slice(),ts:Date.now()};if(e.nd.length||nd(a).length)pend[a.l].nd=e.nd.slice();delete ed[i];salv()}
 function toggle(i,k,x){var e=dr(i),cur=e[k==='subiecte'?'su':'na'],j=cur.indexOf(x);if(j>=0)cur.splice(j,1);else cur.push(x);ref()}
