@@ -10,7 +10,9 @@ import ton  # noqa: E402
 import ton_invata as ti  # noqa: E402
 
 T = tempfile.mkdtemp()
-ti.F_MANUAL, ti.F_AI, ti.F_INV = (os.path.join(T, f) for f in ("ton_manual.json", "ton_ai.json", "ton_invatat.json"))
+ti.F_MANUAL, ti.F_AI, ti.F_INV, ti.F_ET = (os.path.join(T, f) for f in ("ton_manual.json", "ton_ai.json", "ton_invatat.json", "etichete.json"))
+with open(ti.F_ET, "w") as fh:
+    json.dump({"subiecte": ["Politic", "Alegeri"], "narative": ["Narativ anti-UE"]}, fh)
 
 # 1. ordinea: corectura ta > Claude > cuvinte-cheie
 with open(ti.F_MANUAL, "w") as fh:
@@ -48,4 +50,25 @@ ton.incarca_manual(T)
 ton.INVATAT = {"neu": ["concurs de frumusete"], "neg": [], "poz": []}
 assert ton.clasifica("Concurs de frumusețe: finalista arestată")[0] == "neu"
 assert ton.clasifica("Șor a fost reținut, arestat și condamnat pentru fraude")[0] == "neg"
+# 4. subiecte și narative: corectura ta (fără ton) păstrează tonul automat; etichetele noi intră în liste
+with open(ti.F_MANUAL, "w") as fh:
+    json.dump({}, fh)
+with open(ev, "w") as fh:
+    json.dump({"issue": {"body": '```json\n[{"link":"A1","subiecte":["Politic"," Economie  nouă "],"narative":[]},'
+                                 '{"link":"B1","ton":"pozitiv","narative":["Narativ anti-UE"]}]\n```'}}, fh)
+cor = ti.corecturi_din_issue(ev)
+assert cor[0]["ton"] is None and cor[0]["subiecte"] == ["Politic", "Economie nouă"] and cor[0]["narative"] == [], cor
+assert ti.etichete_noi(cor) == ["Economie nouă"] and "Economie nouă" in json.load(open(ti.F_ET))["subiecte"]
+art["B1"] = dict(art["A1"], titlu="Alt titlu")
+ti.aplica_corecturi(cor, art)
+m = json.load(open(ti.F_MANUAL))
+assert "ton" not in m["A1"] and m["A1"]["subiecte"] == ["Politic", "Economie nouă"] and m["B1"]["ton"] == "pozitiv", m
+ton.incarca_manual(T)
+assert ton.ton_det({"link": "A1", "titlu": "Șor a fost reținut"})[::2] == ("neg", "k")  # tonul rămâne automat
+assert ton.etichete({"link": "A1"}) == (["Politic", "Economie nouă"], [], "m")
+assert ton.etichete({"link": "Z", "_alte": [{"link": "L3"}]})[2] == ""
+assert ti._potriveste(["politic", "Inexistent"], ["Politic", "Alegeri"]) == ["Politic"]
+ex = ti.exemple(art)
+assert any(e["link"] == "A1" and e["ton"] is None and e["subiecte"] for e in ex)
+assert "Lista de narative: Narativ anti-UE" in ti._bloc_exemple(ex)
 print("test_ton: OK")

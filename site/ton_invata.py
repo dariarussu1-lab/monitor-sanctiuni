@@ -30,8 +30,9 @@ import ton  # noqa: E402
 F_MANUAL = os.path.join(CONT, "ton_manual.json")
 F_AI = os.path.join(CONT, "ton_ai.json")
 F_INV = os.path.join(CONT, "ton_invatat.json")
+F_ET = os.path.join(CONT, "etichete.json")
 MODEL = "claude-haiku-5-5"
-VERSIUNE_PROMPT = "1"
+VERSIUNE_PROMPT = "2"
 LOT = 50          # titluri pe cerere
 MAX_EXEMPLE = 80  # cele mai recente corecturi, date ca exemple
 ZILE_AI = 200     # știrile mai vechi rămân pe cuvinte-cheie
@@ -76,7 +77,24 @@ def articole():
 
 
 # ------------------------------------------------------------------ 1. corecturile din issue
+def _eticheta(e):
+    e = re.sub(r"\s+", " ", str(e or "")).strip()
+    return e[:80] if e and not any(ord(ch) < 32 for ch in e) else ""
+
+
+def _lista(v):
+    if not isinstance(v, list):
+        return None
+    out = []
+    for e in v:
+        e = _eticheta(e)
+        if e and e not in out:
+            out.append(e)
+    return out[:12]
+
+
 def corecturi_din_issue(path):
+    """[{link, ton: neg/neu/poz/"auto"/None, subiecte: [...]/None, narative: [...]/None}]"""
     ev = _load(path, {}) or {}
     body = ((ev.get("issue") or {}).get("body") or "")
     m = re.search(r"```(?:json)?\s*(\[.*?\])\s*```", body, re.S)
@@ -88,47 +106,86 @@ def corecturi_din_issue(path):
         return []
     out = []
     for c in lista if isinstance(lista, list) else []:
-        if isinstance(c, dict) and isinstance(c.get("link"), str):
-            t = str(c.get("ton", "")).strip().lower()
-            out.append((c["link"].strip(), "auto" if t == "auto" else ton.ton_din(t)))
-    return [(l, t) for l, t in out if t]
+        if not (isinstance(c, dict) and isinstance(c.get("link"), str)):
+            continue
+        t = str(c.get("ton", "") or "").strip().lower()
+        d = {"link": c["link"].strip(), "ton": "auto" if t == "auto" else ton.ton_din(t),
+             "subiecte": _lista(c.get("subiecte")), "narative": _lista(c.get("narative"))}
+        if d["ton"] or d["subiecte"] is not None or d["narative"] is not None:
+            out.append(d)
+    return out
+
+
+def etichete_noi(cor):
+    """Etichetele adăugate de tine din site („Adaugă nou”) intră în listele din etichete.json."""
+    et = _load(F_ET, {}) or {}
+    noi = []
+    for k in ("subiecte", "narative"):
+        lista = et.setdefault(k, [])
+        cunoscute = set(e.casefold() for e in lista)
+        for c in cor:
+            for e in c.get(k) or []:
+                if e.casefold() not in cunoscute:
+                    lista.append(e)
+                    cunoscute.add(e.casefold())
+                    noi.append(e)
+    if noi:
+        _save(F_ET, et)
+    return noi
 
 
 def aplica_corecturi(cor, art):
     manual = _load(F_MANUAL, {}) or {}
     azi = dt.date.today().isoformat()
     aplicate, necunoscute = [], []
-    for link, t in cor:
-        if t == "auto":  # „lasă automat”: corectura veche dispare
-            if manual.pop(link, None) is not None:
-                aplicate.append((link, "auto"))
-            continue
-        if link not in art:
+    for c in cor:
+        link = c["link"]
+        v = manual.get(link)
+        v = dict(v) if isinstance(v, dict) else ({"ton": v} if isinstance(v, str) else {})
+        if link not in art and not (c["ton"] == "auto" and v):
             necunoscute.append(link)
             continue
-        a = art[link]
-        manual[link] = {"ton": ton.ETICHETA[t], "titlu": a["titlu"], "persoane": a["persoane"], "data": a["data"], "corectat": azi}
-        aplicate.append((link, t))
-    manual.setdefault("_cum", "Corecturi ale tonului: linkul articolului și „negativ”, „neutru” sau „pozitiv” (text simplu sau "
-                              "{\"ton\": …}). Se adaugă din pagina „Trend știri” → butoanele de lângă fiecare știre. "
-                              "Câmpurile care încep cu _ sunt ignorate.")
+        a = art.get(link) or {}
+        if c["ton"] == "auto":  # „Automat”: corectura de ton dispare (etichetele rămân)
+            v.pop("ton", None)
+        elif c["ton"]:
+            v["ton"] = ton.ETICHETA[c["ton"]]
+        for k in ("subiecte", "narative"):
+            if c[k] is not None:
+                v[k] = c[k]
+        descr = []
+        if c["ton"]:
+            descr.append("ton " + ("automat" if c["ton"] == "auto" else ton.ETICHETA[c["ton"]]))
+        for k in ("subiecte", "narative"):
+            if c[k] is not None:
+                descr.append("%s: %s" % (k, ", ".join(c[k]) or "niciunul"))
+        if not any(k in v for k in ("ton", "subiecte", "narative")):
+            manual.pop(link, None)
+        else:
+            v.update({kk: vv for kk, vv in (("titlu", a.get("titlu") or v.get("titlu", "")), ("persoane", a.get("persoane") or v.get("persoane", [])),
+                                             ("data", a.get("data") or v.get("data", "")), ("corectat", azi))})
+            manual[link] = v
+        aplicate.append((link, "; ".join(descr)))
+    manual.setdefault("_cum", "Corecturile tale: linkul articolului și tonul („negativ”, „neutru”, „pozitiv”), plus subiectele "
+                              "și narativele alese. Se adaugă din pagina „Trend știri”. Câmpurile care încep cu _ sunt ignorate.")
     _save(F_MANUAL, dict(sorted(manual.items(), key=lambda kv: (not kv[0].startswith("_"), kv[0]))))
     return aplicate, necunoscute
 
 
 def exemple(art):
-    """Corecturile tale cu titlu, cele mai recente primele."""
+    """Corecturile tale cu titlu (ton și/sau etichete), cele mai recente primele."""
     manual = _load(F_MANUAL, {}) or {}
     out = []
     for link, v in manual.items():
         if link.startswith("_"):
             continue
         t = ton.ton_din(v)
-        titlu = (v.get("titlu") if isinstance(v, dict) else "") or (art.get(link) or {}).get("titlu", "")
-        pers = (v.get("persoane") if isinstance(v, dict) else None) or (art.get(link) or {}).get("persoane", [])
-        if t and titlu:
-            out.append({"link": link, "ton": t, "titlu": titlu, "persoane": pers,
-                        "corectat": (v.get("corectat") if isinstance(v, dict) else "") or ""})
+        d = v if isinstance(v, dict) else {}
+        titlu = d.get("titlu") or (art.get(link) or {}).get("titlu", "")
+        pers = d.get("persoane") or (art.get(link) or {}).get("persoane", [])
+        if titlu and (t or "subiecte" in d or "narative" in d):
+            out.append({"link": link, "ton": t, "titlu": titlu, "persoane": pers, "corectat": d.get("corectat") or "",
+                        "subiecte": d.get("subiecte"), "narative": d.get("narative")})
     out.sort(key=lambda e: e["corectat"], reverse=True)
     return out
 
@@ -157,7 +214,7 @@ def invata_expresii(ex):
         if isinstance(p, dict):
             nume.update(re.findall(r"\w+", ton._norm(p.get("nume", ""))))
     tot, gresit, zile = {}, {}, {}
-    for e in ex:
+    for e in (e for e in ex if e["ton"]):
         baza = ton.clasifica(e["titlu"], invatat=False)[0]
         d = (_load(F_MANUAL, {}).get(e["link"]) or {})
         d = d.get("data", "") if isinstance(d, dict) else ""
@@ -182,30 +239,67 @@ def invata_expresii(ex):
 
 
 # ------------------------------------------------------------------ 3. Claude Haiku cu exemplele tale
-SISTEM = """Clasifici tonul unor știri despre persoane sancționate sau vizate de sancțiuni în Republica Moldova.
-Pentru fiecare titlu spui cum o prezintă știrea pe persoana (persoanele) dintre paranteze drepte:
+SISTEM = """Analizezi știri și postări despre persoane sancționate sau vizate de sancțiuni în Republica Moldova.
+Pentru fiecare titlu dai trei lucruri.
+
+1. TONUL față de persoana (persoanele) dintre paranteze drepte, adică cum o prezintă știrea:
 - neg = defavorabil: acuzații, sancțiuni, dosare, rețineri, condamnări, scheme, critică, ironie sau sarcasm la adresa ei;
 - poz = favorabil: o prezintă bine, achitare, ridicarea sancțiunilor, eliberare, laude, sprijin;
 - neu = informativ, fără judecată (declarații redate, anunțuri, mențiuni).
 Atenție la sarcasm și ironie: un titlu cu cuvinte „pozitive” poate fi o ironie defavorabilă, iar cuvinte ca „dosar” sau
-„sancțiuni” nu fac singure o știre negativă. Exemplele corectate de utilizatoare au întotdeauna dreptate: urmează-i judecata.
-Pentru fiecare titlu dă și încrederea ta, de la 0 la 1 (sub 0.7 = nesigur: ironie posibilă, titlu ambiguu, context lipsă).
-Răspunde DOAR cu JSON, fără alt text: {"r": [[număr, "neg"|"neu"|"poz", încredere], ...]} câte un element pentru fiecare titlu."""
+„sancțiuni” nu fac singure o știre negativă. Dă și încrederea ta, de la 0 la 1 (sub 0.7 = nesigur: ironie posibilă,
+titlu ambiguu, context lipsă).
+
+2. SUBIECTELE (1–3) despre care e știrea, DOAR din lista de subiecte de mai jos.
+
+3. NARATIVELE pe care textul le PROMOVEAZĂ (nu cele pe care le relatează critic sau le demontează), DOAR din lista de narative
+de mai jos. Presa care doar relatează faptele nu promovează niciun narativ: listă goală. Narativele apar mai ales în
+postările de pe Telegram sau în presa de propagandă, ori în declarațiile redate fără distanță critică.
+
+Exemplele corectate de utilizatoare au întotdeauna dreptate: urmează-i judecata (și la ton, și la etichete).
+Răspunde DOAR cu JSON, fără alt text:
+{"r": [[număr, "neg"|"neu"|"poz", încredere, ["subiect", ...], ["narativ", ...]], ...]} câte un element pentru fiecare titlu."""
+
+
+def _liste():
+    et = _load(F_ET, {}) or {}
+    return [str(e) for e in et.get("subiecte") or []], [str(e) for e in et.get("narative") or []]
 
 
 def _bloc_exemple(ex):
+    su, na = _liste()
+    linii = ["Lista de subiecte: " + "; ".join(su), "Lista de narative: " + "; ".join(na), ""]
     if not ex:
-        return "Nu există încă exemple corectate."
-    linii = ["Exemple corectate de utilizatoare (titlu → ton corect):"]
+        return "\n".join(linii + ["Nu există încă exemple corectate."])
+    linii.append("Exemple corectate de utilizatoare:")
     for e in ex[:MAX_EXEMPLE]:
-        linii.append("- [%s] %s → %s" % (", ".join(e["persoane"][:3]), e["titlu"][:220], e["ton"]))
+        parti = []
+        if e["ton"]:
+            parti.append("ton " + e["ton"])
+        if e.get("subiecte") is not None:
+            parti.append("subiecte: " + (", ".join(e["subiecte"]) or "—"))
+        if e.get("narative") is not None:
+            parti.append("narative: " + (", ".join(e["narative"]) or "niciunul"))
+        linii.append("- [%s] %s → %s" % (", ".join(e["persoane"][:3]), e["titlu"][:220], "; ".join(parti)))
     return "\n".join(linii)
 
 
+def _potriveste(v, lista):
+    """Etichetele întoarse de Claude, păstrate doar dacă sunt în listă (fără să conteze majusculele)."""
+    m = {e.casefold(): e for e in lista}
+    out = []
+    for e in v if isinstance(v, list) else []:
+        e = m.get(str(e).strip().casefold())
+        if e and e not in out:
+            out.append(e)
+    return out
+
+
 def _cere(client, ex_text, lot):
+    su, na = _liste()
     linii = "\n".join("%d. [%s] %s" % (i + 1, ", ".join(a["persoane"][:3]), a["titlu"][:240]) for i, (_, a) in enumerate(lot))
     r = client.messages.create(
-        model=MODEL, max_tokens=4000, output_config={"effort": "low"},
+        model=MODEL, max_tokens=8000, output_config={"effort": "low"},
         system=[{"type": "text", "text": SISTEM + "\n\n" + ex_text}],
         messages=[{"role": "user", "content": "Titluri:\n" + linii}])
     if r.stop_reason not in ("end_turn", "stop_sequence"):
@@ -216,7 +310,9 @@ def _cere(client, ex_text, lot):
     try:
         for el in (json.loads(m.group(0)).get("r") or []) if m else []:
             c = float(el[2]) if len(el) > 2 else 0.5
-            rez[int(el[0])] = {"ton": el[1], "incredere": round(min(1.0, max(0.0, c)), 2)}
+            rez[int(el[0])] = {"ton": el[1], "incredere": round(min(1.0, max(0.0, c)), 2),
+                               "subiecte": _potriveste(el[3] if len(el) > 3 else [], su),
+                               "narative": _potriveste(el[4] if len(el) > 4 else [], na)}
     except (ValueError, TypeError, IndexError, AttributeError):
         for i, t in re.findall(r"(\d+)\D{1,6}(neg|neu|poz)\b", text):
             rez[int(i)] = {"ton": t, "incredere": 0.5}
@@ -231,12 +327,14 @@ def clasifica_ai(art, ex, doar_noi):
     except ImportError:
         return None, "pachetul anthropic nu e instalat"
     ai = _load(F_AI, {}) or {}
-    amprenta = hashlib.sha1(json.dumps([VERSIUNE_PROMPT, MODEL] + [[e["link"], e["ton"]] for e in ex[:MAX_EXEMPLE]],
+    amprenta = hashlib.sha1(json.dumps([VERSIUNE_PROMPT, MODEL, _liste()] +
+                                       [[e["link"], e["ton"], e.get("subiecte"), e.get("narative")] for e in ex[:MAX_EXEMPLE]],
                                        ensure_ascii=False).encode()).hexdigest()[:12]
     lim = (dt.date.today() - dt.timedelta(days=ZILE_AI)).isoformat()
-    manual = set(e["link"] for e in ex)
+    # știrile la care ai pus deja și tonul, și subiectele, și narativele nu mai au nevoie de Claude
+    complete = set(e["link"] for e in ex if e["ton"] and e.get("subiecte") is not None and e.get("narative") is not None)
     candid = [(l, a) for l, a in sorted(art.items(), key=lambda kv: kv[1]["data"], reverse=True)
-              if a["data"] >= lim and l not in manual]
+              if a["data"] >= lim and l not in complete]
     if doar_noi and ai.get("_exemple") == amprenta:
         candid = [(l, a) for l, a in candid if l not in ai]
     # altfel (corecturi noi sau --tot): Claude recitește toate știrile cu exemplele noi
@@ -245,7 +343,7 @@ def clasifica_ai(art, ex, doar_noi):
     client = anthropic.Anthropic()
     ex_text = _bloc_exemple(ex)
     vechi = {k: v for k, v in ai.items() if not k.startswith("_")}
-    nou, schimbate = {}, 0
+    nou = {}
     for i in range(0, len(candid), LOT):
         try:
             nou.update(_cere(client, ex_text, candid[i:i + LOT]))
@@ -255,18 +353,20 @@ def clasifica_ai(art, ex, doar_noi):
     if not nou:
         return 0, "Claude nu a răspuns; rămân rezultatele de dinainte"
     schimbate = sum(1 for l, v in nou.items() if l in vechi and ton.ton_din(vechi[l]) != v["ton"])
+    cu_narativ = sum(1 for v in nou.values() if v.get("narative"))
     complet = len(nou) >= len(candid)
     ai_nou = dict(vechi)
     ai_nou.update(nou)
-    for l in manual:
+    for l in complete:
         ai_nou.pop(l, None)
-    meta = {"_cum": "Tonul dat de Claude Haiku cu corecturile tale ca exemple (scris automat de site/ton_invata.py). "
-                    "Corecturile tale din ton_manual.json au prioritate.",
+    meta = {"_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corecturile tale ca exemple (scris automat de "
+                    "site/ton_invata.py). Corecturile tale din ton_manual.json au prioritate.",
             # amprenta exemplelor se schimbă doar când toate știrile au fost recitite cu exemplele noi
             "_exemple": amprenta if complet else ai.get("_exemple", ""), "_model": MODEL,
             "_actualizat": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}
     _save(F_AI, dict(meta, **dict(sorted(ai_nou.items()))))
-    return len(nou), "%d știri citite de Claude, %d cu ton schimbat față de citirea anterioară" % (len(nou), schimbate)
+    return len(nou), "%d știri citite de Claude (%d cu ton schimbat față de citirea anterioară, %d cu narative)" % (
+        len(nou), schimbate, cu_narativ)
 
 
 def main():
@@ -281,10 +381,13 @@ def main():
     rez = []
     if a.issue:
         cor = corecturi_din_issue(a.issue)
+        noi = etichete_noi(cor)
         aplicate, necunoscute = aplica_corecturi(cor, art)
-        rez.append("✅ Am salvat %d corecturi de ton." % len(aplicate))
-        for l, t in aplicate[:30]:
-            rez.append("- %s → **%s** (%s)" % ((art.get(l) or {}).get("titlu", l)[:120], "automat" if t == "auto" else ton.ETICHETA[t], l))
+        rez.append("✅ Am salvat %d corecturi." % len(aplicate))
+        for l, d in aplicate[:30]:
+            rez.append("- %s → **%s** (%s)" % ((art.get(l) or {}).get("titlu", l)[:120], d, l))
+        if noi:
+            rez.append("🏷 Etichete noi adăugate în liste: " + ", ".join(noi))
         if necunoscute:
             rez.append("⚠️ %d linkuri nu sunt în dosarele de știri și au fost ignorate." % len(necunoscute))
     ex = exemple(art)
