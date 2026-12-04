@@ -485,6 +485,18 @@ def niv_html(publicatie, link=""):
     return ' <span class="niv n%s" title="%s">%s</span>' % (lvl, E("%s · %s: %s" % (lvl, nv.get("nume", ""), nv.get("descriere", ""))), lvl)
 
 
+def niv_legenda(titlu="Ce înseamnă nivelurile surselor", deschis=True):
+    """Legenda A1–A5: insigna, numele și ce înseamnă fiecare nivel (din niveluri_surse.json)."""
+    nivs = (_mon._niv_cfg()["cfg"].get("niveluri") or {}) if _mon else {}
+    if not nivs:
+        return ""
+    rows = "".join('<div class="nl-r"><span class="niv n%s">%s</span><div><b>%s</b><div class="small muted">%s</div></div></div>'
+                   % (k, k, E(v.get("nume", "")), E(v.get("descriere", ""))) for k, v in nivs.items())
+    return ('<details class="niv-leg"%s><summary>%s</summary><div class="nl">%s</div><p class="small muted nl-n">Nivelul arată de unde vine '
+            'informația, nu dacă o știre anume e adevărată. Presa de stat rusă e mereu A4; orice site nou e A3, orice canal Telegram nou e A5. '
+            '<a href="/registru/surse.html">Indexul surselor →</a></p></details>' % (" open" if deschis else "", E(titlu), rows))
+
+
 def stat_rus(publicatie, link):
     """Marcajul „presă de stat rusă” (aceeași listă ca în canalul Telegram, monitor.STATE_MEDIA_*)."""
     if _mon and _mon.state_media(publicatie, link):
@@ -657,7 +669,10 @@ CONT_NOTA = ("Conturile publice ale persoanei înseși (nu ale susținătorilor,
 # Același aspect în fișă și pe profil; pe telefon fiecare cont devine un card (fără tabel lat).
 NIV_CSS = (".niv{display:inline-block;font:700 10.5px/1.5 system-ui,sans-serif;padding:0 6px;border-radius:6px;color:#fff!important;"
            "vertical-align:1px;letter-spacing:.02em;cursor:help;text-decoration:none}.niv.nA1{background:#15803d}.niv.nA2{background:#1d4ed8}"
-           ".niv.nA3{background:#64748b}.niv.nA4{background:#b91c1c}.niv.nA5{background:#7c3aed}")
+           ".niv.nA3{background:#64748b}.niv.nA4{background:#b91c1c}.niv.nA5{background:#7c3aed}"
+           ".niv-leg{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:10px 14px;margin:10px 0 14px}"
+           ".niv-leg summary{cursor:pointer;font-weight:600;font-size:14px}.niv-leg .nl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 18px;margin-top:10px}"
+           ".nl-r{display:flex;gap:9px;align-items:flex-start;line-height:1.35}.nl-r .niv{flex:none;margin-top:2px;font-size:12px;padding:1px 7px}.nl-n{margin:10px 0 0}")
 CONT_CSS = ("%(r)s .cv{display:inline-block;white-space:nowrap;font:700 12px/1.4 system-ui,sans-serif;padding:2px 9px;border-radius:999px}"
             "%(r)s th{white-space:nowrap}%(r)s td:first-child{white-space:nowrap}%(r)s td a{word-break:break-word}"
             "%(r)s .small{font-size:12.5px}%(r)s .muted{color:#64748b}"
@@ -786,13 +801,13 @@ def build_news():
     if cur:
         groups.append("</ul>")
     body = ('<h1>Știri din ultimele 90 de zile</h1><p class="muted">%d articole găsite de monitorizare, fiecare o singură dată.</p>'
-            '<div class="tools"><select id="p"><option value="">Toate persoanele</option>%s</select></div>%s'
+            '<div class="tools"><select id="p"><option value="">Toate persoanele</option>%s</select></div>@@LEGENDA@@%s'
             '<script>document.getElementById("p").addEventListener("change",function(){var v=this.value;'
             'document.querySelectorAll("li[data-p]").forEach(function(li){li.classList.toggle("hidden",!!v&&(" "+li.dataset.p+" ").indexOf(" "+v+" ")<0)});'
             'document.querySelectorAll("main h2").forEach(function(h){var ul=h.nextElementSibling;'
             'h.classList.toggle("hidden",!ul.querySelector("li:not(.hidden)"))})});</script>'
             % (len(news), opts, "".join(groups) or '<p class="muted">Nicio știre încă.</p>'))
-    write("stiri.html", page("Știri", body))
+    write("stiri.html", page("Știri", body.replace("@@LEGENDA@@", niv_legenda("Ce înseamnă insignele A1–A5 de lângă surse", deschis=False))))
 
 
 def build_trend():
@@ -866,7 +881,7 @@ def build_trend():
             '<tbody id="trb"></tbody></table></div><p class="muted small" id="tri"></p>'
             '<div id="trd" class="tr-det" hidden></div>'
             '<h2>Surse pe ton</h2><p class="muted small">Câte subiecte a publicat fiecare sursă în perioada aleasă, pe ton (o știre preluată de mai multe '
-            'publicații contează la fiecare). Apasă pe un număr ca să vezi știrile.</p>'
+            'publicații contează la fiecare). Apasă pe un număr ca să vezi știrile.</p>@@LEGENDA@@'
             '<div class="tr-wrap"><table class="tr-t"><thead><tr><th>Sursă</th><th>Distribuție</th><th class="n">Negative</th><th class="n">Neutre</th>'
             '<th class="n">Pozitive</th><th class="n">Total</th></tr></thead><tbody id="trs"></tbody></table></div>'
             '<p class="small"><button class="yr" id="trsm" hidden>Arată toate sursele</button></p>'
@@ -894,7 +909,7 @@ def build_trend():
                            "nv": {k: "%s · %s" % (k, v.get("nume", "")) for k, v in ((_mon._niv_cfg()["cfg"].get("niveluri") or {}) if _mon else {}).items()}}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
                TREND_JS, ton.JS))
     nivs = ((_mon._niv_cfg()["cfg"].get("niveluri") or {}) if _mon else {})
-    body = body.replace("@@NIVELURI@@", ('<div class="tr-per" role="group" aria-label="Nivelul sursei"><span class="small muted">Nivelul sursei:</span>'
+    body = body.replace("@@LEGENDA@@", niv_legenda()).replace("@@NIVELURI@@", ('<div class="tr-per" role="group" aria-label="Nivelul sursei"><span class="small muted">Nivelul sursei:</span>'
                         + "".join('<button class="yr on" data-nv="%s" title="%s">%s · %s</button>' % (k, E(v.get("descriere", "")), k, E(v.get("nume", "")))
                                   for k, v in nivs.items())
                         + '<span class="small muted" style="margin-left:6px">O știre rămâne dacă cel puțin o publicație care o relatează '
@@ -1121,9 +1136,8 @@ def build_registru():
     oficiale = [x for x in cfg.get("sources", []) if x.get("type") in ("page", "sanctions_list") and x.get("enabled", True)]
     orows = "".join('<li><a href="%s" rel="noopener" target="_blank">%s</a>%s</li>' % (E(x.get("record_url") or x["url"]), E(x.get("label") or x["url"]), niv_html("", x.get("record_url") or x["url"])) for x in oficiale)
     nivs = (_mon._niv_cfg()["cfg"].get("niveluri") or {}) if _mon else {}
-    legenda = ('<h2>Nivelurile surselor</h2><p class="muted">Fiecare sursă are o insignă A1–A5 (pe site, în canalul Telegram și în Excel). '
-               'Nivelul arată de unde vine informația, nu dacă o știre anume e adevărată.</p><ul class="plain">%s</ul>'
-               % "".join('<li>%s <b>%s</b> — %s</li>' % (niv_html(k), E(v.get("nume", "")), E(v.get("descriere", ""))) for k, v in nivs.items())) if nivs else ""
+    legenda = ('<h2>Nivelurile surselor</h2><p class="muted">Fiecare sursă are o insignă A1–A5 (pe site, în canalul Telegram și în Excel).</p>'
+               + niv_legenda()) if nivs else ""
     write("registru/surse.html", page("Indexul surselor",
           '<h1>Indexul surselor</h1>' + legenda + '<h2>Surse oficiale verificate automat</h2><p class="muted">Monitorizarea le verifică de 4 ori pe zi și semnalează schimbările.</p>'
           '<ul class="plain">%s</ul><h2>Surse citate în fișe</h2><p class="muted">%d surse citate în fișe%s.</p><ul class="plain">%s</ul>' % (orows, len(surse), extra, rows)))
