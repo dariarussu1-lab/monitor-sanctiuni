@@ -14,8 +14,8 @@
    "Canada"
   ],
   "entitate": "partid-sor",
-  "rezumat": "Partid condus de Ilan Șor (din 2016), declarat neconstituțional de Curtea Constituțională la 19.06.2023. Sancționat de SUA (26.10.2022) și Canada (30.05.2023). Conducători și foști membri ai săi figurează în registru; mai multe formațiuni au fost declarate de autorități succesoare ale sale.",
-  "motiv_monitorizare": "Organizație sancționată de SUA și Canada, declarată neconstituțională în 2023. Monitorizată ca structură comună a mai multor persoane din registru (conducere, finanțare, formațiuni considerate succesoare). Se urmăresc doar evenimentele publice și procedurile oficiale; pentru persoanele fizice se aplică prezumția de nevinovăție.",
+  "rezumat": "Partid condus de Ilan Șor (din 2016), declarat neconstituțional de Curtea Constituțională la 19.06.2023. Sancționat de SUA (26.10.2022) și Canada (30.05.2023). Conducătorii săi, între care Ilan Șor și Marina Tauber, sunt sancționați; mai multe formațiuni au fost declarate de autorități succesoare ale sale.",
+  "motiv_monitorizare": "Organizație sancționată de SUA și Canada, declarată neconstituțională în 2023. Monitorizată ca structură comună a mai multor persoane sancționate, între care Ilan Șor și Marina Tauber (conducere, finanțare, formațiuni considerate succesoare). Se urmăresc doar evenimentele publice și procedurile oficiale; pentru persoanele fizice se aplică prezumția de nevinovăție.",
   "adaugat": "2026-12-04",
   "revizuire": "2027-06-04",
   "legat_de": [
@@ -396,8 +396,8 @@
   ],
   "regimuri": [],
   "entitate": "adunarea",
-  "rezumat": "Organul reprezentativ și legislativ al Unității Teritoriale Autonome Găgăuzia (Halk Topluşu), cu 35 de deputați, sediul la Comrat. Nu este sancționată. Monitorizată pentru legăturile documentate cu persoane din registru și pentru alegerile din autonomie.",
-  "motiv_monitorizare": "Instituție publică a autonomiei găgăuze, nesancționată. Monitorizată pentru că foști deputați ai ei figurează în registru, pentru deciziile care au privit echipa bașcanei sancționate Evghenia Guțul și pentru legăturile cu Partidul „Șor” relatate de presă despre unii membri. Includerea nu reprezintă o constatare privind instituția; știrile obișnuite despre activitatea ei rămân doar în dosar.",
+  "rezumat": "Organul reprezentativ și legislativ al Unității Teritoriale Autonome Găgăuzia (Halk Topluşu), cu 35 de deputați, sediul la Comrat. Nu este sancționată. Monitorizată pentru legăturile documentate cu persoane sancționate și pentru alegerile din autonomie.",
+  "motiv_monitorizare": "Instituție publică a autonomiei găgăuze, nesancționată. Monitorizată pentru că unii foști deputați ai ei sunt sancționați, pentru deciziile care au privit echipa bașcanei sancționate Evghenia Guțul și pentru legăturile cu Partidul „Șor” relatate de presă despre unii membri. Includerea nu reprezintă o constatare privind instituția; știrile obișnuite despre activitatea ei rămân doar în dosar.",
   "adaugat": "2026-12-04",
   "revizuire": "2027-06-04",
   "legat_de": [
@@ -530,7 +530,7 @@
    },
    {
     "data": "2012–2023",
-    "text": "Ilia Uzun, persoană inclusă ulterior în registru, exercită trei mandate de deputat.",
+    "text": "Ilia Uzun, sancționat ulterior, exercită trei mandate de deputat.",
     "acuzare": false,
     "surse": [
      {
@@ -1007,8 +1007,8 @@
   ],
   "entitate": "evrazia",
   "sigla": "sigla de pe site-ul oficial evrazia.su",
-  "rezumat": "Organizație necomercială înregistrată la Moscova în aprilie 2024 (АНО «Евразия»), fondată și administrată de Nelli Parutenco, fostă contabilă a structurilor lui Ilan Șor. Sancționată de SUA (13.09.2024), UE (14.10.2024) și Regatul Unit (02.04.2025), inclusă în lista națională a Republicii Moldova (26.05.2025). Mai multe persoane din registru sunt legate de ea.",
-  "motiv_monitorizare": "Organizație sancționată de SUA, UE și Regatul Unit, pe care Consiliul UE o descrie ca promovând interesele Rusiei în străinătate, inclusiv în Republica Moldova. Este legată de mai multe persoane din registru (fondatoare, membri ai conducerii, participanți la programele ei). Se urmăresc sancțiunile, procedurile oficiale și activitatea publică; afirmațiile autorităților sunt redate ca motivări.",
+  "rezumat": "Organizație necomercială înregistrată la Moscova în aprilie 2024 (АНО «Евразия»), fondată și administrată de Nelli Parutenco, fostă contabilă a structurilor lui Ilan Șor. Sancționată de SUA (13.09.2024), UE (14.10.2024) și Regatul Unit (02.04.2025), inclusă în lista națională a Republicii Moldova (26.05.2025). Sunt legați de ea Nelli Parutenco, Ilan Șor, Natalia Parasca, Alina Juc și Iuri Vitneanski.",
+  "motiv_monitorizare": "Organizație sancționată de SUA, UE și Regatul Unit, pe care Consiliul UE o descrie ca promovând interesele Rusiei în străinătate, inclusiv în Republica Moldova. Este legată de Nelli Parutenco (fondatoare), Ilan Șor și Natalia Parasca (conducere), Alina Juc și Iuri Vitneanski (programe și acțiuni publice). Se urmăresc sancțiunile, procedurile oficiale și activitatea publică; afirmațiile autorităților sunt redate ca motivări.",
   "adaugat": "2026-12-04",
   "revizuire": "2027-06-04",
   "legat_de": [
@@ -1247,7 +1247,7 @@
   "entitate": "victorie",
   "statut": "Organizație sancționată (UE, Canada) · partidele membre dizolvate sau cu activitatea limitată",
   "rezumat": "Bloc politic lansat la Moscova la 21.04.2024 de Ilan Șor, din partidele „Renaștere”, „Șansă”, FASM și „Victorie”. CEC a refuzat înregistrarea lui la alegerile din 2024 și 2025. Sancționat de UE (15.07.2025) și Canada (26.08.2025). La 22.07.2026, Curtea de Apel Centru a constatat că partidele membre sunt succesoare ale Partidului „Șor” și a dispus dizolvarea lor.",
-  "motiv_monitorizare": "Bloc sancționat de UE și Canada, creat de Ilan Șor, cu mai multe persoane din registru în conducere sau printre membri. Se urmăresc sancțiunile, deciziile instanțelor și ale CEC și activitatea publică; afirmațiile autorităților sunt redate ca motivări.",
+  "motiv_monitorizare": "Bloc sancționat de UE și Canada, creat de Ilan Șor, cu Evghenia Guțul și Marina Tauber în conducere și partidele lui Vadim Grozavu, Natalia Parasca, Alexei Lungu și Alexandru Beșchieru printre membri. Se urmăresc sancțiunile, deciziile instanțelor și ale CEC și activitatea publică; afirmațiile autorităților sunt redate ca motivări.",
   "legat_de": [
    "01-ilan-sor",
    "05-evghenia-gutul",
@@ -1356,7 +1356,7 @@
    },
    {
     "data": "22.07.2026",
-    "text": "Curtea de Apel Centru, la cererea Ministerului Justiției, constată că partidele „Renaștere”, „Șansă”, FASM și „Victorie” sunt succesoare ale Partidului „Șor” și dispune dizolvarea lor; hotărârile pot fi atacate la CSJ.",
+    "text": "Curtea de Apel Centru, la cererea Ministerului Justiției, constată că partidele „Renaștere”, „Șansă”, FASM și „Victorie” sunt succesoare ale Partidului „Șor” și dispune dizolvarea lor.",
     "acuzare": false,
     "surse": [
      {
@@ -1439,7 +1439,21 @@
     "d": 1,
     "ev": "Canada Gazette, SOR/2025-163."
    }
-  ]
+  ],
+  "roluri": {
+   "01-ilan-sor": "Fondatorul blocului (21.04.2024)",
+   "05-evghenia-gutul": "Secretară executivă, potrivit Wikipedia",
+   "06-marina-tauber": "Secretară a comitetului executiv, potrivit Wikipedia",
+   "23-vadim-grozavu": "Președintele Partidului „Victorie”, membru al blocului",
+   "25-natalia-parasca": "Lidera Partidului „Renaștere”, membru al blocului",
+   "14-alexei-lungu": "Președintele Partidului „Șansă”, membru al blocului",
+   "22-alexandru-beschieru": "Președintele FASM; rol în bloc, potrivit Consiliului UE",
+   "24-irina-lozovan": "Participare la constituirea blocului, potrivit Consiliului UE",
+   "09-victoria-furtuna": "Sprijin din partea lui Ilan Șor și a blocului, potrivit Consiliului UE",
+   "30-iuri-vitneanski": "Activitate publică în cadrul blocului",
+   "31-ruslan-garbali": "Participare la lansarea blocului la Moscova",
+   "19-victor-petrov": "Platforma Gagauznews a promovat evenimentele blocului, potrivit CIJ"
+  }
  },
  {
   "n": "O06",
@@ -1455,9 +1469,9 @@
   "logo": true,
   "categorie": "Partid politic (dizolvat)",
   "entitate": "sansa",
-  "statut": "Partid dizolvat de Curtea de Apel Centru (22.07.2026) · nesancționat ca organizație; liderul este sancționat",
-  "rezumat": "Partid politic condus de Alexei Lungu, fost „Ai Noștri”, membru al blocului „Victorie”. Exclus din alegerile locale din 2023 de Comisia pentru Situații Excepționale, decizie menținută de CSJ (28.06.2024). Consiliul UE îl consideră succesor al Partidului „Șor”. Dizolvat de Curtea de Apel Centru la 22.07.2026 (hotărâre atacabilă la CSJ).",
-  "motiv_monitorizare": "Partid condus de o persoană din registru (Alexei Lungu), considerat de Consiliul UE succesor al Partidului „Șor”. Se urmăresc deciziile instanțelor și ale autorităților electorale și activitatea publică.",
+  "statut": "Partid dizolvat de Curtea de Apel Centru (22.07.2026) · nesancționat ca organizație; Alexei Lungu este sancționat",
+  "rezumat": "Partid politic condus de Alexei Lungu, fost „Ai Noștri”, membru al blocului „Victorie”. Exclus din alegerile locale din 2023 de Comisia pentru Situații Excepționale, decizie menținută de CSJ (28.06.2024). Consiliul UE îl consideră succesor al Partidului „Șor”. Dizolvat de Curtea de Apel Centru la 22.07.2026.",
+  "motiv_monitorizare": "Partid condus de Alexei Lungu, considerat de Consiliul UE succesor al Partidului „Șor”. Se urmăresc deciziile instanțelor și ale autorităților electorale și activitatea publică.",
   "legat_de": [
    "14-alexei-lungu",
    "01-ilan-sor"
@@ -1545,7 +1559,7 @@
    },
    {
     "data": "22.07.2026",
-    "text": "Curtea de Apel Centru dispune dizolvarea partidului, ca succesor al Partidului „Șor” și pentru nedepunerea rapoartelor financiare; hotărârea poate fi atacată la CSJ.",
+    "text": "Curtea de Apel Centru dispune dizolvarea partidului, ca succesor al Partidului „Șor” și pentru nedepunerea rapoartelor financiare.",
     "acuzare": false,
     "surse": [
      {
@@ -1588,7 +1602,11 @@
     "d": 1,
     "ev": "Curtea de Apel Centru dispune dizolvarea partidului (Ministerul Justiției)."
    }
-  ]
+  ],
+  "roluri": {
+   "14-alexei-lungu": "Președintele partidului; sancționat de UE pentru acest rol",
+   "01-ilan-sor": "Partidul este membru al blocului creat de el; considerat succesor al Partidului „Șor”"
+  }
  },
  {
   "n": "O07",
@@ -1602,11 +1620,11 @@
   "revizuire": "2027-06-04",
   "portret": "O07-partidul-renastere.jpg",
   "logo": true,
-  "categorie": "Partid politic (dizolvat, hotărâre atacabilă)",
+  "categorie": "Partid politic (dizolvat)",
   "entitate": "renastere",
-  "statut": "Partid dizolvat de Curtea de Apel Centru (22.07.2026, atacabil la CSJ) · nesancționat ca organizație; lidera este sancționată",
+  "statut": "Partid dizolvat de Curtea de Apel Centru (22.07.2026) · nesancționat ca organizație; Natalia Parasca este sancționată",
   "rezumat": "Partid înființat la 29.10.2011 ca desprindere din PCRM, condus din 2023 de Natalia Parasca; membru al blocului „Victorie”, cu care a fuzionat mișcarea „Uniunea Populară a Găgăuziei”. Curtea de Apel Centru i-a limitat activitatea și a dispus dizolvarea (22.07.2026).",
-  "motiv_monitorizare": "Partid condus de o persoană din registru (Natalia Parasca), cu mai mulți membri sancționați, considerat de autorități succesor al Partidului „Șor”. Se urmăresc deciziile instanțelor și activitatea publică.",
+  "motiv_monitorizare": "Partid condus de Natalia Parasca, cu mai mulți membri sancționați, considerat de autorități succesor al Partidului „Șor”. Se urmăresc deciziile instanțelor și activitatea publică.",
   "legat_de": [
    "25-natalia-parasca",
    "24-irina-lozovan",
@@ -1630,7 +1648,7 @@
    ],
    [
     "Statut",
-    "Dizolvat de Curtea de Apel Centru (22.07.2026; atacabil la CSJ)"
+    "Dizolvat de Curtea de Apel Centru (22.07.2026)"
    ]
   ],
   "biografie": [
@@ -1684,7 +1702,7 @@
    },
    {
     "data": "22.07.2026",
-    "text": "Curtea de Apel Centru limitează activitatea partidului pentru 6 luni și, într-o procedură distinctă, constată că este succesor al Partidului „Șor” și dispune dizolvarea; hotărârile pot fi atacate la CSJ.",
+    "text": "Curtea de Apel Centru limitează activitatea partidului pentru 6 luni și, într-o procedură distinctă, constată că este succesor al Partidului „Șor” și dispune dizolvarea.",
     "acuzare": false,
     "surse": [
      {
@@ -1737,7 +1755,15 @@
     "d": 1,
     "ev": "„Renaștere” este membru al blocului „Victorie/Pobeda” (Wikipedia)."
    }
-  ]
+  ],
+  "roluri": {
+   "25-natalia-parasca": "Președinta partidului; sancționată (Regatul Unit, UE, Elveția, Canada)",
+   "24-irina-lozovan": "Membră a Biroului Politic, potrivit Consiliului UE",
+   "16-alexandr-nesterovschi": "Fost deputat, a aderat la partid",
+   "30-iuri-vitneanski": "Membru, potrivit actului european",
+   "31-ruslan-garbali": "Șeful organizației teritoriale Vulcănești, potrivit actelor",
+   "19-victor-petrov": "Mișcarea pe care o conduce a fuzionat cu partidul, potrivit Consiliului UE"
+  }
  },
  {
   "n": "O08",
@@ -1753,9 +1779,9 @@
   "logo": true,
   "categorie": "Partid politic",
   "entitate": "moldova-mare",
-  "statut": "Partid activ (restricțiile au expirat la 22.11.2026) · nesancționat ca organizație; lidera este sancționată",
+  "statut": "Partid activ (restricțiile au expirat la 22.11.2026) · nesancționat ca organizație; Victoria Furtună este sancționată",
   "rezumat": "Partid condus de fosta procuroare Victoria Furtună. Exclus de CEC din alegerile parlamentare din 28.09.2025 pentru suspiciuni de finanțare din Rusia și corupere a alegătorilor; activitatea i-a fost limitată de Curtea de Apel Centru, perioadă redusă de CSJ la patru luni. Și-a reluat activitatea la 22.11.2026.",
-  "motiv_monitorizare": "Partid condus de o persoană din registru (Victoria Furtună). Se urmăresc deciziile instanțelor și ale CEC și activitatea publică; acuzațiile sunt redate ca motivări ale autorităților.",
+  "motiv_monitorizare": "Partid condus de Victoria Furtună. Se urmăresc deciziile instanțelor și ale CEC și activitatea publică; acuzațiile sunt redate ca motivări ale autorităților.",
   "legat_de": [
    "09-victoria-furtuna"
   ],
@@ -1813,7 +1839,7 @@
    },
    {
     "data": "noiembrie 2026",
-    "text": "Curtea Supremă de Justiție reduce perioada de limitare la patru luni; decizia este irevocabilă.",
+    "text": "Curtea Supremă de Justiție reduce perioada de limitare la patru luni.",
     "acuzare": false,
     "surse": [
      {
@@ -1851,7 +1877,10 @@
     "d": 1,
     "ev": "Curtea de Apel Centru și CSJ au limitat activitatea partidului (Ministerul Justiției; Moldova 1)."
    }
-  ]
+  ],
+  "roluri": {
+   "09-victoria-furtuna": "Președinta partidului; sancționată de UE (15.07.2025)"
+  }
  },
  {
   "n": "O09",
@@ -1867,9 +1896,9 @@
   "logo": true,
   "categorie": "Partid politic",
   "entitate": "inima",
-  "statut": "Partid activ (după limitarea activității în 2025–2026) · nesancționat ca organizație; lidera este sancționată",
+  "statut": "Partid activ (după limitarea activității în 2025–2026) · nesancționat ca organizație; Irina Vlah este sancționată",
   "rezumat": "Partid condus de fosta bașcană a Găgăuziei Irina Vlah. În septembrie 2025, la sesizarea CEC privind finanțarea ilegală, Ministerul Justiției a cerut limitarea activității; Curtea de Apel Centru a limitat-o pentru 12 luni, iar CSJ a redus perioada la trei luni și 20 de zile. Și-a reluat activitatea.",
-  "motiv_monitorizare": "Partid condus de o persoană din registru (Irina Vlah). Se urmăresc deciziile instanțelor și activitatea publică; acuzațiile sunt redate ca motivări ale autorităților.",
+  "motiv_monitorizare": "Partid condus de Irina Vlah. Se urmăresc deciziile instanțelor și activitatea publică; acuzațiile sunt redate ca motivări ale autorităților.",
   "legat_de": [
    "07-irina-vlah"
   ],
@@ -1969,7 +1998,10 @@
     "d": 1,
     "ev": "Curtea de Apel Centru și CSJ au limitat activitatea partidului (NewsMaker; Moldova 1)."
    }
-  ]
+  ],
+  "roluri": {
+   "07-irina-vlah": "Președinta partidului; sancționată (UE, Canada, Lituania)"
+  }
  },
  {
   "n": "O10",
@@ -1983,11 +2015,11 @@
   "revizuire": "2027-06-04",
   "portret": "O10-partidul-fasm.jpg",
   "logo": true,
-  "categorie": "Partid politic (dizolvat, hotărâre atacabilă)",
+  "categorie": "Partid politic (dizolvat)",
   "entitate": "fasm",
-  "statut": "Partid dizolvat de Curtea de Apel Centru (22.07.2026, atacabil la CSJ) · nesancționat ca organizație; liderul este sancționat",
+  "statut": "Partid dizolvat de Curtea de Apel Centru (22.07.2026) · nesancționat ca organizație; Alexandru Beșchieru este sancționat",
   "rezumat": "Partid condus de Alexandru Beșchieru, membru al blocului „Victorie”. Consiliul UE îl consideră succesor al Partidului „Șor”. La 22.07.2026, Curtea de Apel Centru i-a limitat activitatea pentru 6 luni și, separat, a dispus dizolvarea.",
-  "motiv_monitorizare": "Partid condus de o persoană din registru (Alexandru Beșchieru), considerat de autorități succesor al Partidului „Șor”. Se urmăresc deciziile instanțelor și activitatea publică.",
+  "motiv_monitorizare": "Partid condus de Alexandru Beșchieru, considerat de autorități succesor al Partidului „Șor”. Se urmăresc deciziile instanțelor și activitatea publică.",
   "legat_de": [
    "22-alexandru-beschieru",
    "01-ilan-sor"
@@ -2003,7 +2035,7 @@
    ],
    [
     "Statut",
-    "Dizolvat de Curtea de Apel Centru (22.07.2026; atacabil la CSJ)"
+    "Dizolvat de Curtea de Apel Centru (22.07.2026)"
    ]
   ],
   "biografie": [
@@ -2031,7 +2063,7 @@
    },
    {
     "data": "22.07.2026",
-    "text": "Curtea de Apel Centru constată că FASM este succesor al Partidului „Șor” și dispune dizolvarea; în dosarul distinct 2-11/2025 limitează activitatea pentru 6 luni. Hotărârile pot fi atacate la CSJ.",
+    "text": "Curtea de Apel Centru constată că FASM este succesor al Partidului „Șor” și dispune dizolvarea; în dosarul distinct 2-11/2025 limitează activitatea pentru 6 luni.",
     "acuzare": false,
     "surse": [
      {
@@ -2060,7 +2092,11 @@
     "d": 1,
     "ev": "Curtea de Apel Centru dispune dizolvarea partidului (Ministerul Justiției)."
    }
-  ]
+  ],
+  "roluri": {
+   "22-alexandru-beschieru": "Președintele partidului; sancționat de UE pentru acest rol",
+   "01-ilan-sor": "FASM este membru al blocului creat de el"
+  }
  },
  {
   "n": "O11",
@@ -2076,9 +2112,9 @@
   "logo": true,
   "categorie": "Partid politic",
   "entitate": "pace",
-  "statut": "Partid înregistrat · nesancționat ca organizație; liderul este sancționat",
+  "statut": "Partid înregistrat · nesancționat ca organizație; Gheorghe Cavcaliuc este sancționat",
   "rezumat": "Partid înregistrat la 25.08.2020, condus de fostul șef adjunct al Poliției Gheorghe Cavcaliuc. A participat la alegerile parlamentare anticipate din 11.07.2021. În 2026 a fost exclus de pe lista formațiunilor admise la alegerile pentru Adunarea Populară a Găgăuziei.",
-  "motiv_monitorizare": "Partid condus de o persoană din registru (Gheorghe Cavcaliuc); Consiliul UE îl menționează și în motivarea sancțiunii lui Chiril Guzun. Se urmăresc deciziile oficiale și activitatea publică.",
+  "motiv_monitorizare": "Partid condus de Gheorghe Cavcaliuc; Consiliul UE îl menționează și în motivarea sancțiunii lui Chiril Guzun. Se urmăresc deciziile oficiale și activitatea publică.",
   "legat_de": [
    "15-gheorghe-cavcaliuc",
    "18-chiril-guzun"
@@ -2181,7 +2217,11 @@
     "d": 0,
     "ev": "PACE nu a fost admis la alegerile pentru Adunarea Populară; președintele Adunării a părăsit partidul (NewsMaker, ZdG)."
    }
-  ]
+  ],
+  "roluri": {
+   "15-gheorghe-cavcaliuc": "Fondator și președinte; sancționat de UE și Canada (30.05.2023)",
+   "18-chiril-guzun": "Sprijin pentru PACE, potrivit motivării UE"
+  }
  },
  {
   "n": "O12",
@@ -2190,16 +2230,16 @@
   "organizatie": true,
   "insigne": [],
   "regimuri": [],
-  "sigla": "simbol neutru (registrul nu are o siglă dintr-o sursă oficială)",
+  "sigla": "sigla „Gagauz Halk Birlii”, transmisă de utilizatoare la 04.12.2026",
   "adaugat": "2026-12-04",
   "revizuire": "2027-06-04",
   "portret": "O12-uniunea-populara-gagauziei.jpg",
   "logo": true,
   "categorie": "Mișcare politică (UTA Găgăuzia)",
   "entitate": "upg",
-  "statut": "Mișcare politică · nesancționată ca organizație; liderul este sancționat",
+  "statut": "Mișcare politică · nesancționată ca organizație; Victor Petrov este sancționat",
   "rezumat": "Mișcare politică din Găgăuzia condusă de Victor Petrov, care, potrivit Consiliului UE, a fuzionat cu Partidul „Renaștere”. Victor Petrov este sancționat de UE din 22.02.2024 și a fost suspendat din funcția de vicebașcan la 17.03.2026.",
-  "motiv_monitorizare": "Mișcare condusă de o persoană din registru (Victor Petrov), legată de Partidul „Renaștere”. Se urmăresc deciziile oficiale și activitatea publică.",
+  "motiv_monitorizare": "Mișcare condusă de Victor Petrov, legată de Partidul „Renaștere”. Se urmăresc deciziile oficiale și activitatea publică.",
   "legat_de": [
    "19-victor-petrov"
   ],
@@ -2269,7 +2309,10 @@
     "d": 0,
     "ev": "Consiliul UE: mișcarea a fuzionat cu Partidul „Renaștere”."
    }
-  ]
+  ],
+  "roluri": {
+   "19-victor-petrov": "Liderul mișcării; sancționat de UE (22.02.2024) și Canada"
+  }
  },
  {
   "n": "O13",
@@ -2285,9 +2328,9 @@
   "logo": true,
   "categorie": "Fundație (Republica Moldova)",
   "entitate": "fundatia-miron-sor",
-  "statut": "Fundație · nesancționată ca organizație; administratoarea este sancționată",
+  "statut": "Fundație · nesancționată ca organizație; Maria Albot este sancționată",
   "rezumat": "Fundație asociată familiei lui Ilan Șor. Consiliul UE o indică pe Maria Albot drept administratoare a fundației în motivarea sancțiunii (22.02.2024), menținută în 2026; Tribunalul UE a respins contestația ei (cauza T-343/24).",
-  "motiv_monitorizare": "Fundație menționată în motivarea sancțiunii unei persoane din registru (Maria Albot) și asociată lui Ilan Șor. Se urmăresc sancțiunile și activitatea publică.",
+  "motiv_monitorizare": "Fundație menționată în motivarea sancțiunii Mariei Albot și asociată lui Ilan Șor. Se urmăresc sancțiunile și activitatea publică.",
   "legat_de": [
    "03-maria-albot",
    "01-ilan-sor"
@@ -2373,7 +2416,11 @@
     "d": 0,
     "ev": "Consiliul UE leagă fundația de Ilan Șor în motivarea sancțiunii Mariei Albot."
    }
-  ]
+  ],
+  "roluri": {
+   "03-maria-albot": "Administratoare, potrivit Consiliului UE",
+   "01-ilan-sor": "Fundația poartă numele tatălui său; asociere invocată de UE"
+  }
  },
  {
   "n": "O14",
@@ -2389,9 +2436,9 @@
   "logo": true,
   "categorie": "Fundație internațională",
   "entitate": "ifavis",
-  "statut": "Fundație · nesancționată ca organizație; președintele este sancționat",
+  "statut": "Fundație · nesancționată ca organizație; Grigore Caramalac este sancționat",
   "rezumat": "Fond internațional condus de omul de afaceri Grigore Caramalac, prezentat ca președinte al IFAVIS în actele UE din 2023. În februarie 2023, fundația a anunțat prezența lui Caramalac la Melitopol, oraș ucrainean ocupat, pentru o „acțiune sportiv-patriotică”.",
-  "motiv_monitorizare": "Fundație condusă de o persoană din registru (Grigore Caramalac). Se urmăresc sancțiunile și activitatea publică.",
+  "motiv_monitorizare": "Fundație condusă de Grigore Caramalac. Se urmăresc sancțiunile și activitatea publică.",
   "legat_de": [
    "20-grigore-caramalac"
   ],
@@ -2444,7 +2491,10 @@
     "d": 1,
     "ev": "Actul UE din 2023 îl prezintă pe Grigore Caramalac drept președinte al Fundației IFAVIS (fișa 20)."
    }
-  ]
+  ],
+  "roluri": {
+   "20-grigore-caramalac": "Președintele fundației; sancționat de UE și Canada"
+  }
  },
  {
   "n": "O15",
@@ -2462,7 +2512,7 @@
   "entitate": "uniunea-vamala",
   "statut": "Mișcare sociopolitică (activitate relatată în 2014–2015) · nesancționată",
   "rezumat": "Mișcare sociopolitică ce promova aderarea Republicii Moldova la Uniunea Vamală Eurasiatică. Implicarea lui Anatoli Prizenko în 2014–2015 este relatată în fișa lui; Prizenko a fost sancționat de UE la 16.12.2024 pentru acțiuni destabilizatoare ale Rusiei.",
-  "motiv_monitorizare": "Mișcare legată de activitatea anterioară a unei persoane din registru (Anatoli Prizenko). Se urmăresc doar mențiunile documentate.",
+  "motiv_monitorizare": "Mișcare legată de activitatea anterioară a lui Anatoli Prizenko. Se urmăresc doar mențiunile documentate.",
   "legat_de": [
    "21-anatoli-prizenko"
   ],
@@ -2472,7 +2522,7 @@
     "Mișcarea Populară pentru Uniunea Vamală"
    ],
    [
-    "Persoană din registru",
+    "Persoană sancționată legată",
     "Anatoli Prizenko (fișa 21)"
    ]
   ],
@@ -2522,7 +2572,10 @@
     "d": 0,
     "ev": "Fișa 21 consemnează implicarea lui Anatoli Prizenko în mișcare, 2014–2015 (Moldova 1)."
    }
-  ]
+  ],
+  "roluri": {
+   "21-anatoli-prizenko": "Implicare relatată în 2014–2015; sancționat de UE (16.12.2024)"
+  }
  },
  {
   "n": "O16",
@@ -2538,9 +2591,9 @@
   "logo": true,
   "categorie": "Companie media (Republica Moldova)",
   "entitate": "media-resurse",
-  "statut": "Companie · fără licențe de emisie pentru Orhei TV și TV6 · nesancționată ca entitate; asociatul este sancționat",
+  "statut": "Companie · fără licențe de emisie pentru Orhei TV și TV6 · nesancționată ca entitate; Dumitru Chitoroagă este sancționat",
   "rezumat": "Companie fondatoare a posturilor Orhei TV și TV6, care a rămas fără licențele de emisie printr-o decizie a Consiliului pentru promovarea proiectelor investiționale de importanță națională, care a calificat-o drept afiliată grupării lui Ilan Șor. Dumitru Chitoroagă, sancționat de UE din 22.02.2024, deține participații în companie.",
-  "motiv_monitorizare": "Companie legată de o persoană din registru (Dumitru Chitoroagă) și de posturi TV asociate lui Ilan Șor. Se urmăresc deciziile oficiale.",
+  "motiv_monitorizare": "Companie legată de Dumitru Chitoroagă și de posturi TV asociate lui Ilan Șor. Se urmăresc deciziile oficiale.",
   "legat_de": [
    "12-dumitru-chitoroaga",
    "01-ilan-sor"
@@ -2555,7 +2608,7 @@
     "Orhei TV, TV6 (licențe retrase)"
    ],
    [
-    "Persoană din registru",
+    "Persoană sancționată legată",
     "Dumitru Chitoroagă (fișa 12)"
    ]
   ],
@@ -2626,7 +2679,11 @@
     "d": 0,
     "ev": "Autoritatea care a retras licențele a calificat compania drept afiliată grupării lui Ilan Șor (Anticoruptie.md)."
    }
-  ]
+  ],
+  "roluri": {
+   "12-dumitru-chitoroaga": "Asociat; participațiile lui au fost blocate",
+   "01-ilan-sor": "Posturile companiei sunt descrise de presă drept asociate lui"
+  }
  },
  {
   "n": "O17",
@@ -2646,7 +2703,7 @@
   "entitate": "stark",
   "statut": "Organizație sancționată (UE)",
   "rezumat": "Furnizor de găzduire web înregistrat la Londra (nr. 13906017), fondat de frații Iurie și Ivan Neculiți, originari din Bender. Sancționat de UE la 20.05.2025 pentru că ar fi facilitat operațiuni cibernetice și de manipulare a informației sponsorizate de statul rus; motivarea a fost actualizată la 08.10.2026.",
-  "motiv_monitorizare": "Companie sancționată de UE, condusă și deținută de două persoane din registru. Se urmăresc sancțiunile, procesele de la Tribunalul UE și relatările despre activitate; afirmațiile sunt redate ca motivări.",
+  "motiv_monitorizare": "Companie sancționată de UE, condusă și deținută de Iurie și Ivan Neculiți. Se urmăresc sancțiunile, procesele de la Tribunalul UE și relatările despre activitate; afirmațiile sunt redate ca motivări.",
   "legat_de": [
    "26-iurie-neculiti",
    "27-ivan-neculiti"
@@ -2752,6 +2809,10 @@
     "d": 1,
     "ev": "Consiliul UE listează compania la 20.05.2025."
    }
-  ]
+  ],
+  "roluri": {
+   "26-iurie-neculiti": "Director executiv; sancționat de UE (20.05.2025)",
+   "27-ivan-neculiti": "Proprietar; sancționat de UE (20.05.2025)"
+  }
  }
 ]
