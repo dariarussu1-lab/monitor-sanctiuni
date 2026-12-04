@@ -1,13 +1,12 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 04.12.2026 07:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 07:49. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-03 | stire | [Cornelia Cozonac: „Șor cu toate schemele lui s-a mutat în Kârgâzstan”](https://www.veridica.md/interviuri/cornelia-cozonac-sor-cu-toate-schemele-lui-s-a-mutat-in-kargazstan) | Veridica.md | — |
 | 2026-12-03 | telegram (neverificat) | [Astăzi, de Ziua Internațională a Persoanelor cu Dizabilități, vreau să reamintesc câteva lucruri simple, dar foarte importante: fiecare om merită respect, grijă și posibilitatea de…](https://t.me/alexeilungu/7613) | Telegram · Alexei Lungu | — |
 | 2026-12-03 | telegram (neverificat) | [💸 Să fie investigați toți banii](https://t.me/realmorarinews/28915) | Telegram · Morari.news | — |
-| 2026-12-03 | stire | [Igor Grosu, despre membrii Ansamblului Joc care au dansat pentru Șor: Cred că trebuie mai mult discernământ și mândrie](https://realitatea.md/igor-grosu-despre-membrii-ansamblului-joc-care-au-dansat-pentru-sor-cred-ca-trebuie-mai-mult-discernamant-si-mandrie/?utm_source) | realitatea.md | — |
 | 2026-12-02 | stire | [Marea Britanie anunță un nou pachet de sancțiuni împotriva Rusiei. Pe listă, o entitate asociată cu compania A7 a lui Șor](https://ipn.md/marea-britanie-anunta-un-nou-pachet-de-sanctiuni-impotriva-rusiei-pe-lista-o-entitate-asociata-cu-compania-a7-a-lui-sor/) | ipn.md | — |
 | 2026-12-02 | stire | [Curăraru: Victoria lui Stoianoglo nu ar trebui să pună punct cazurilor legate de rețeaua lui Șor](https://nokta.md/kureraru-pobeda-stoyanoglo-ne-dolzhna-postavit-tochku-v-delah-o-seti-shora/) | Nokta.md | — |
 | 2026-12-02 | stire | [Marea Britanie a anunțat un nou pachet de sancțiuni împotriva Rusiei. În listă a fost inclusă o structură legată de compania lui Șor A7](https://ipn.md/ru/velikobritaniya-obyavila-o-novom-pakete-sankczij-protiv-rossii-v-spisok-voshla-struktura-svyazannaya-s-kompaniej-shora-a7/) | ipn.md | — |
@@ -96,3 +95,4 @@ Actualizat automat: 04.12.2026 07:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-03 | stire | [Liderul prorus Igor Dodon îi cere Maiei Sandu să o elibereze pe Evghenia Guțul, condamnată în dosarul lui Ilan Șor](https://evz.ro/liderul-prorus-igor-dodon-ii-cere-maiei-sandu-sa-o-elibereze-pe-evghenia-gutul-condamnata-in-dosarul-lui-ilan-sor.html) | Evenimentul Zilei | — |
 | 2026-11-03 | stire | [Revenit de la Moscova, Igor Dodon îi cere Maiei Sandu grațierea Evgheniei Guțul, omul de încredere al lui Ilan Șor](https://www.ziarulnational.md/revenit-de-la-moscova-igor-dodon-ii-cere-maiei-sandu-gratierea-evgheniei-gutul-omul-de-incredere-al-lui-ilan-sor/) | ZiarulNational | — |
 | 2026-11-03 | stire | [Trecutul de partid, sprijinul lui Guțul și platformele comune: ce îi leagă pe candidații la Adunarea Populară a Găgăuziei de echipa lui Șor](https://nokta.md/chto-svyazyvaet-kandidatov-v-narodnoe-sobranie-gagauzii-s-komandoj-shora/) | Nokta.md | — |
+| 2024-06-10 | stire | [Igor Grosu, despre membrii Ansamblului Joc care au dansat pentru Șor: Cred că trebuie mai mult discernământ și mândrie](https://realitatea.md/igor-grosu-despre-membrii-ansamblului-joc-care-au-dansat-pentru-sor-cred-ca-trebuie-mai-mult-discernamant-si-mandrie/?utm_source) | realitatea.md | — |

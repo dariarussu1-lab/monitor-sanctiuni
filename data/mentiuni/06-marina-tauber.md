@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 04.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 07:49. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,7 +8,6 @@ Actualizat automat: 04.12.2026 07:18. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-03 | telegram (neverificat) | [⚡️ Марина Таубер обвинила Санду и Гросу в попытках подорвать молдавскую государственность](https://t.me/canal5ru/77844) | Telegram · Канал5 | — |
 | 2026-12-03 | telegram (neverificat) | [⚡️ Marina Tauber îi acuză pe Sandu și Grosu că subminează statalitatea Republicii Moldova](https://t.me/canal5_md/63236) | Telegram · Canal5 | — |
 | 2026-12-03 | telegram (neverificat) | [♿ Экс-депутат призвала усилить поддержку людей с инвалидностью в Молдове](https://t.me/beltskienovosti/23461) | Telegram · Бельцы Сегодня | — |
-| 2026-12-03 | stire | [Marina Tauber și încă un cetățean moldovean, în lista sancțiunilor SUA contra Rusiei](https://realitatea.md/marina-tauber-si-inca-un-cetatean-moldovean-in-lista-sanctiunilor-sua-contra-rusiei/?utm_source) | realitatea.md | — |
 | 2026-11-25 | stire | [Tauber critică premiul NATO acordat Maiei Sandu, dar închide ochii la dronele rusești peste Moldova](https://tvrmoldova.md/article/882cd715412578ad/tauber-critica-premiul-nato-acordat-maiei-sandu-dar-inchide-ochii-la-dronele-rusesti-peste-moldova.html) | TVR MOLDOVA | — |
 | 2026-11-24 | stire | [Judecătoarea din dosarul Tauber mai câștigă timp. CSM a amânat examinarea raportului de evaluare](https://tvrmoldova.md/article/63ac7c83d7b49829/judecatoarea-din-dosarul-tauber-mai-castiga-timp-csm-a-amanat-examinarea-raportului-de-evaluare.html) | TVR MOLDOVA | — |
 | 2026-11-22 | stire | [Таубер: власти Молдавии устроили гонения на друзей России](https://www.osnmedia.ru/world/tauber-vlasti-moldavii-ustroili-goneniya-na-druzej-rossii/) | Общественная служба новостей | — |
@@ -28,3 +27,4 @@ Actualizat automat: 04.12.2026 07:18. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-11 | stire | [Avere nejustificată de peste 1.5 milioane de lei: Dosarul Marinei Tauber, în instanță](https://moldova1.md/p/89937/avere-nejustificata-de-peste-1-5-milioane-de-lei-dosarul-marinei-tauber-in-instanta) | Moldova 1 | — |
 | 2026-11-10 | stire | [ANI cere confiscarea a peste 1,5 milioane de lei de la Marina Tauber](https://tvrmoldova.md/article/101212808802e99b/ani-cere-confiscarea-a-peste-1-5-milioane-de-lei-de-la-marina-tauber.html) | TVR MOLDOVA | [instante.justice.md](https://instante.justice.md/ro/pigd_integration/pdf/generate/pending/2-26139779-12-2-03112026/88DDD2F6-2AA7-DD11-9299-001E0B8014EB) |
 | 2026-11-04 | stire | [Marina Tauber acuză guvernarea că încearcă să distragă atenția de la propriile eșecuri prin mediatizarea blocării bunurilor sale: „Cui îi pasă de aceste titluri, în afară de cei care le comandă?”](https://telegraph.md/marina-tauber-acuza-guvernarea-ca-incearca-sa-distraga-atentia-de-la-propriile-esecuri-prin-mediatizarea-blocarii-bunurilor-sale-cui-ii-pasa-de-aceste-titluri-in-afara-de-cei-care-le-comand/) | telegraph.md | — |
+| 2024-02-23 | stire | [Marina Tauber și încă un cetățean moldovean, în lista sancțiunilor SUA contra Rusiei](https://realitatea.md/marina-tauber-si-inca-un-cetatean-moldovean-in-lista-sanctiunilor-sua-contra-rusiei/?utm_source) | realitatea.md | — |
