@@ -1,5 +1,21 @@
 {
  "_cum": "Corecturi ale tonului unei știri: linkul articolului și „negativ”, „neutru” sau „pozitiv”. Câmpurile care încep cu _ sunt ignorate.",
+ "https://cotidianul.md/42562/gagauzia-are-o-problema-mai-veche-decat-sor-rusificarea/": {
+  "ton": "neutru",
+  "subiecte": [
+   "Altele",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ],
+  "titlu": "Găgăuzia are o problemă mai veche decât Șor: rusificarea",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-13",
+  "corectat": "2026-12-04"
+ },
  "https://ea.md/victorie-in-instanta-pentru-plahotniuc-sanctiunile-ue-impotriva-sa-au-fost-anulate/": {
   "ton": "negativ",
   "titlu": "Victorie în instanță pentru Plahotniuc: Sancțiunile UE împotriva sa au fost anulate",
@@ -9,7 +25,96 @@
   "data": "2026-11-16",
   "corectat": "2026-12-04"
  },
- "https://newsmaker.md/ro/stoianoglo-a-c%C3%A2%C8%99tigat-primul-tur-dar-poate-pierde-%C3%AEn-al-doilea-cine-ar-putea-conduce-g%C4%83g%C4%83uzia-%C8%99i-ce-influen%C8%9B%C4%83-mai-are-%C8%99or-analiz%C4%83": "neutru",
+ "https://evz.ro/proprietatile-de-lux-ale-lui-ilan-sor-scoase-la-licitatie-cat-valoreaza-imobilele-din-chisinau.html": {
+  "ton": "negativ",
+  "subiecte": [
+   "Economic",
+   "corupție",
+   "Politic"
+  ],
+  "narative": [],
+  "titlu": "Proprietățile de lux ale lui Ilan Șor, scoase la licitație. Cât valorează imobilele din Chișinău",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-28",
+  "corectat": "2026-12-04"
+ },
+ "https://evz.ro/refuzul-moscovei-deschide-calea-procesului-in-lipsa-lui-ilan-sor-dosarul-finantarii-ilegale-a-partidului-alde-ajunge-in-instanta.html": {
+  "ton": "negativ",
+  "subiecte": [
+   "Infracțiuni",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ],
+  "titlu": "Rusia refuză să-i comunice lui Ilan Șor acuzațiile",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-09",
+  "corectat": "2026-12-04"
+ },
+ "https://ipn.md/ru/ilan-shor-ostalsya-bez-parlamentskogo-immuniteta/": {
+  "ton": "pozitiv",
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": [],
+  "titlu": "Ilan Șor a rămas fără imunitate parlamentară",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-21",
+  "corectat": "2026-12-04"
+ },
+ "https://newsmaker.md/ro/lidera-alde-arina-sp%C4%83taru-cere-procurorilor-rom%C3%A2ni-s%C4%83-investigheze-o-%C3%AEnt%C3%A2lnire-pe-care-ar-fi-avut-o-la-bucure%C8%99ti-la-indica%C8%9Biile-lui-ilan-%C8%99or-cu-cine-s-a-v": {
+  "ton": "negativ",
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": [],
+  "titlu": "Lidera ALDE, Arina Spătaru, cere procurorilor români să investigheze o întâlnire pe care ar fi avut-o la București, la indicațiile lui Ilan Șor. Cu cine s-a văzut și de ce",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-17",
+  "corectat": "2026-12-04"
+ },
+ "https://newsmaker.md/ro/stoianoglo-a-c%C3%A2%C8%99tigat-primul-tur-dar-poate-pierde-%C3%AEn-al-doilea-cine-ar-putea-conduce-g%C4%83g%C4%83uzia-%C8%99i-ce-influen%C8%9B%C4%83-mai-are-%C8%99or-analiz%C4%83": {
+  "ton": "neutru",
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": [],
+  "titlu": "Stoianoglo a câștigat primul tur, dar poate pierde în al doilea? Cine ar putea conduce Găgăuzia și ce influență mai are Șor (ANALIZĂ)",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-16",
+  "corectat": "2026-12-04"
+ },
+ "https://newsmaker.md/ro/video-ozerov-cu-ironii-despre-drone-moldova-se-preg%C4%83te%C8%99te-de-o-tragedie-bunurile-lui-%C8%99or-la-licita%C8%9Bie": {
+  "ton": "negativ",
+  "subiecte": [
+   "Politic",
+   "Militar",
+   "Economic"
+  ],
+  "narative": [
+   "Lansarea narativului de panică pe spațiul RM"
+  ],
+  "titlu": "(VIDEO) Ozerov, cu ironii despre drone/ Moldova se pregătește de o tragedie/ Bunurile lui Șor, la licitație",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-18",
+  "corectat": "2026-12-04"
+ },
  "https://newsmaker.md/ru/sovet-es-ne-smog-osporit-reshenie-v-polzu-plahotnyuka-v-sude-evrosoyuza": {
   "ton": "negativ",
   "titlu": "Совет ЕС не смог оспорить решение в пользу Плахотнюка",
@@ -19,8 +124,73 @@
   "data": "2026-11-13",
   "corectat": "2026-12-04"
  },
- "https://t.me/realmorarinews/28915": {
+ "https://newsmaker.md/ru/video-nato-nagradila-sandu-kostyuk-zashishaet-shora-krasnoselskii-smojet-uletet-iz-moldovy": {
+  "ton": "negativ",
+  "subiecte": [
+   "Politic",
+   "corupție",
+   "Altele",
+   "Economic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Promovarea narativelor pro-Kremlin",
+   "Promovarea narativelor anti-UE",
+   "Lansarea narativului de panică pe spațiul RM"
+  ],
+  "titlu": "(VIDEO) NATO a premiat-o pe Sandu / Costiuc o apără pe Șor? / Krasnoselski va putea pleca din Moldova?",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-23",
+  "corectat": "2026-12-04"
+ },
+ "https://noi.md/md/politica/marcel-dumbravan-despre-dosarul-lui-sor-sintem-pe-ultima-suta-de-metri?mibextid": {
+  "ton": "pozitiv",
+  "subiecte": [
+   "corupție",
+   "Infracțiuni",
+   "Politic",
+   "Economic"
+  ],
+  "narative": [],
+  "titlu": "Marcel Dumbravan, despre dosarul lui Șor: „Sîntem pe ultima sută de metri”",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-29",
+  "corectat": "2026-12-04"
+ },
+ "https://protv.md/actualitate/luxul-de-altadata-se-masoara-acum-in-preturi-de-licitatie-imagini-exclusive-din-imobilele-fugarului-ilan-sor-scoase-la-vanzare-galerie-foto---2772987.html": {
+  "ton": "pozitiv",
+  "subiecte": [
+   "Economic",
+   "corupție",
+   "Politic"
+  ],
+  "narative": [],
+  "titlu": "Luxul lui Șor, scos la licitație. Imagini EXCLUSIVE din interiorul imobilelor: cinci dormitoare, birou din lemn și garderobă uriașă - GALERIE FOTO",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-27",
+  "corectat": "2026-12-04"
+ },
+ "https://report.az/ru/vnutrennyaya-politika/shor-ali-nezabytoe-azerbajdzhanskoe-selo-gyojchinskogo-magala": {
   "ton": "neutru",
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": [],
+  "titlu": "Șor-Ali – satul azerbaidjan neuitat din mahalul Göyçə",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-17",
+  "corectat": "2026-12-04"
+ },
+ "https://t.me/realmorarinews/28915": {
+  "ton": "negativ",
   "subiecte": [
    "Altele",
    "corupție",
@@ -81,6 +251,21 @@
   "data": "2026-11-27",
   "corectat": "2026-12-04"
  },
+ "https://ua.news/ru/world/moldova-vistavila-na-auktsion-nerukhomist-oligarkha-ilana-shora": {
+  "ton": "pozitiv",
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [],
+  "titlu": "Moldova a scos la licitație proprietățile oligarhului Ilan Șor",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-18",
+  "corectat": "2026-12-04"
+ },
  "https://unimedia.info/ro/news/bb1c8da0b9fec81c/video-cristina-ciubotaru-anularea-sanctiunilor-ue-pentru-plahotniuc-lovitura-de-imagine-pentru-guvernarea-de-la-chisinau.html": {
   "ton": "negativ",
   "titlu": "(video) Cristina Ciubotaru: Anularea sancțiunilor UE pentru Plahotniuc, lovitură de imagine pentru guvernarea de la Chișinău",
@@ -88,6 +273,36 @@
    "Vladimir Plahotniuc"
   ],
   "data": "2026-11-20",
+  "corectat": "2026-12-04"
+ },
+ "https://www.veridica.md/opinii/gagauzii-il-schimba-pe-sor-cu-dodon-o-sinteza-a-saptamanii": {
+  "ton": "neutru",
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": [],
+  "titlu": "Găgăuzii îl schimbă pe Șor cu Dodon? (O sinteză a săptămânii)",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-13",
+  "corectat": "2026-12-04"
+ },
+ "https://www.zdg.md/stiri/doc-bunuri-imobile-care-apartin-lui-ilan-sor-in-valoare-de-31-5-milioane-de-lei-scoase-la-licitatie-in-luna-decembrie/": {
+  "ton": "pozitiv",
+  "subiecte": [
+   "Economic",
+   "corupție",
+   "Politic",
+   "Social"
+  ],
+  "narative": [],
+  "titlu": "DOC/ Bunuri imobile care aparțin lui Ilan Șor, în valoare de 31, 5 milioane de lei, scoase la licitație în luna decembrie",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-11-17",
   "corectat": "2026-12-04"
  },
  "https://ziar.md/curtea-de-justitie-a-ue-a-anulat-sanctiunile-europene-impuse-lui-vladimir-plahotniuc-ce-masuri-raman-in-vigoare/": {

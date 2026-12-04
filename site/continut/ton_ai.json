@@ -1,8 +1,8 @@
 {
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corecturile tale ca exemple (scris automat de site/ton_invata.py). Corecturile tale din ton_manual.json au prioritate.",
- "_exemple": "c41c6bcb280a",
+ "_exemple": "5b8d7380cf45",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-04 07:25 UTC",
+ "_actualizat": "2026-12-04 08:02 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.8,
@@ -13,39 +13,32 @@
  },
  "http://www.infotag.md/m9_populis/335490/": {
   "ton": "neg",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
-   "Social"
+   "Altele",
+   "Politic"
   ],
   "narative": []
  },
  "https://a1.ro/showbiz/vedete/cine-este-elizaveta-cuznetova-miss-international-2026-a-fost-surprinsa-alaturi-de-vladimir-plahotniuc-cand-a-fost-retinut-id1167922.html": {
-  "ton": "neu",
-  "incredere": 0.8,
+  "ton": "neg",
+  "incredere": 0.7,
   "subiecte": [
-   "Altele",
+   "Cultural",
    "Infracțiuni"
   ],
   "narative": []
  },
  "https://adevarul.ro/stiri-externe/republica-moldova/lidera-partidului-pro-rus-moldova-mare-sustinut-2574290.html": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Altele"
   ],
   "narative": []
  },
  "https://anticoruptie.md/ro/post_show/dosare/doc-a-vrut-sa-si-cumpere-un-aliat-cu-bani-grei-ilan-sor-din-nou-pe-banca-acuzatilor": {
-  "ton": "neg",
-  "incredere": 0.9,
-  "subiecte": [
-   "Politic",
-   "corupție"
-  ],
-  "narative": []
- },
- "https://anticoruptie.md/ro/post_show/dosare/legea-agentilor-straini-din-kirgizstan-functioneaza-doar-pe-hartie-in-timp-ce-reteaua-lui-ilan-sor-muta-miliarde-prin-biskek": {
   "ton": "neg",
   "incredere": 0.85,
   "subiecte": [
@@ -54,38 +47,50 @@
   ],
   "narative": []
  },
- "https://anticoruptie.md/ro/post_show/stiri/presedintia-nu-va-examina-cererea-de-gratiere-a-ex-bascanei": {
-  "ton": "neu",
-  "incredere": 0.9,
+ "https://anticoruptie.md/ro/post_show/dosare/legea-agentilor-straini-din-kirgizstan-functioneaza-doar-pe-hartie-in-timp-ce-reteaua-lui-ilan-sor-muta-miliarde-prin-biskek": {
+  "ton": "neg",
+  "incredere": 0.85,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "corupție",
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://anticoruptie.md/ro/post_show/stiri/presedintia-nu-va-examina-cererea-de-gratiere-a-ex-bascanei": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://anticoruptie.md/ro/post_show/stiri/reteaua-lui-ilan-sor-si-fundatia-evrazia-in-spatele-achizitiei-la-pret-redus-a-statiunii-unui-mafiot-din-kargazstan-2": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Economic",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
  "https://bloknot-moldova.ru/news/imushchestvo-shora-na-31-5-mln-leev-vystavyat-na-a-2027705": {
-  "ton": "neg",
-  "incredere": 0.7,
+  "ton": "poz",
+  "incredere": 0.75,
   "subiecte": [
    "Economic",
+   "Politic",
    "corupție"
   ],
   "narative": []
  },
  "https://bloknot-moldova.ru/news/nesterovskiy-lozovan-i-pynzar-ostayutsya-v-pridnes-2030589": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Altele"
   ],
   "narative": []
  },
@@ -98,74 +103,62 @@
   "narative": []
  },
  "https://cotidianul.md/41838/dodon-ii-cere-maiei-sandu-mila-crestineasca-pentru-gutul-socialistul-ii-cere-presedintei-sa-o-gratieze-pe-fosta-bascana-dar-sare-peste-motivele-pentru-care-aceasta-a-ajuns-dupa-gratii/": {
-  "ton": "neu",
-  "incredere": 0.9,
+  "ton": "neg",
+  "incredere": 0.6,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://cotidianul.md/41855/video-dodon-sustine-ca-plahotniuc-ar-fi-adus-asasini-platiti-de-la-odesa-pentru-a-l-intimida-in-2019-stiam-ca-o-sa-incerce-sa-ma-aresteze-dezvaluiri-in-contextul-dosarului-kuliok/": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
-   "Infracțiuni",
-   "corupție"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://cotidianul.md/41856/investigatie-caramalac-ar-fi-coordonat-la-indicatia-fsb-incendierea-a-doua-statii-electrice-din-ucraina-executantii-doi-interlopi-din-gagauzia/": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Infracțiuni",
-   "Militar",
-   "Energetic"
+   "Militar"
   ],
   "narative": []
  },
  "https://cotidianul.md/41896/maia-sandu-nu-va-examina-cererea-lui-dodon-privind-gratierea-evgheniei-gutul-nu-intruneste-conditiile/": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://cotidianul.md/42072/gutul-risca-sa-piarda-peste-12-milioane-de-lei-csj-a-stabilit-instanta-care-va-examina-cazul/": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
+   "Infracțiuni",
    "corupție",
    "Politic"
   ],
   "narative": []
  },
- "https://cotidianul.md/42562/gagauzia-are-o-problema-mai-veche-decat-sor-rusificarea/": {
-  "ton": "neu",
-  "incredere": 0.7,
-  "subiecte": [
-   "Altele",
-   "Politic"
-  ],
-  "narative": []
- },
  "https://cotidianul.md/42641/video-uzun-nervos-in-ziua-alegerilor-din-gagauzia-nu-recunoaste-scrutinul-o-considera-pe-maia-sandu-ilegitima-si-ameninta-jurnalistii-in-schimb-ar-renunta-imediat-la-functie-daca-gutul-ar-fi-el/": {
-  "ton": "neg",
-  "incredere": 0.85,
+  "ton": "neu",
+  "incredere": 0.6,
   "subiecte": [
    "Alegeri",
    "Politic"
   ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
-  ]
+  "narative": []
  },
  "https://cotidianul.md/42895/mai-multe-bunuri-imobile-ale-lui-sor-scoase-la-licitatie-in-decembrie-pretul-de-pornire-al-apartamentelor-a-crescut/": {
-  "ton": "neu",
+  "ton": "poz",
   "incredere": 0.7,
   "subiecte": [
    "Economic",
@@ -186,44 +179,46 @@
   "ton": "neg",
   "incredere": 0.8,
   "subiecte": [
-   "corupție",
-   "Politic"
-  ],
-  "narative": []
- },
- "https://cotidianul.md/ru/41856/%D0%9F%D0%BE-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D0%9A%D0%B0%D1%80%D0%B0%D0%BC%D0%B0%D0%BB%D0%B0%D0%BA%D0%B0--%D0%BF%D0%BE%D0%B4%D0%B6%D0%BE%D0%B3-%D0%B4%D0%B2%D1%83%D1%85-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B9-%D0%BD%D0%B0-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B5--%D1%81%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BF%D0%BE-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D1%8E-%D0%A4%D0%A1%D0%91-%D0%B4%D0%B2%D1%83%D0%BC%D1%8F-%D0%BF%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8-%D0%B8%D0%B7-%D0%93%D0%B0%D0%B3%D0%B0%D1%83%D0%B7%D0%B8%D0%B8--%D0%B1/": {
-  "ton": "neg",
-  "incredere": 0.9,
-  "subiecte": [
-   "Infracțiuni",
-   "Militar",
-   "Energetic"
-  ],
-  "narative": []
- },
- "https://cotidianul.md/ru/42393/%D0%98%D0%BB%D0%B0%D0%BD-%D0%A1%D0%BE%D1%80-%D1%81%D0%BD%D0%BE%D0%B2%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%BB-%D0%BF%D0%B5%D1%80%D0%B5%D0%B4-%D1%81%D1%83%D0%B4%D0%BE%D0%BC%3A-%D0%BF%D1%80%D0%BE%D0%BA%D1%83%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D1%8F%D0%B5%D1%82-%D0%B5%D0%B3%D0%BE-%D0%B2-%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D1%80%D0%BE%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9-%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D0%B8-%D0%BD%D0%B0-%D1%81%D1%83%D0%BC%D0%BC%D1%83-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B5-8-%D0%BC%D0%B8%D0%BB%D0%BB%D0%B8%D0%BE%D0%BD%D0%BE%D0%B2-%D0%BB%D0%B5%D0%B5%D0%B2-%D1/": {
-  "ton": "neg",
-  "incredere": 0.9,
-  "subiecte": [
    "Politic",
    "corupție"
   ],
   "narative": []
  },
+ "https://cotidianul.md/ru/41856/%D0%9F%D0%BE-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D0%9A%D0%B0%D1%80%D0%B0%D0%BC%D0%B0%D0%BB%D0%B0%D0%BA%D0%B0--%D0%BF%D0%BE%D0%B4%D0%B6%D0%BE%D0%B3-%D0%B4%D0%B2%D1%83%D1%85-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B9-%D0%BD%D0%B0-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B5--%D1%81%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BF%D0%BE-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D1%8E-%D0%A4%D0%A1%D0%91-%D0%B4%D0%B2%D1%83%D0%BC%D1%8F-%D0%BF%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8-%D0%B8%D0%B7-%D0%93%D0%B0%D0%B3%D0%B0%D1%83%D0%B7%D0%B8%D0%B8--%D0%B1/": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Infracțiuni",
+   "Militar"
+  ],
+  "narative": []
+ },
+ "https://cotidianul.md/ru/42393/%D0%98%D0%BB%D0%B0%D0%BD-%D0%A1%D0%BE%D1%80-%D1%81%D0%BD%D0%BE%D0%B2%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%BB-%D0%BF%D0%B5%D1%80%D0%B5%D0%B4-%D1%81%D1%83%D0%B4%D0%BE%D0%BC%3A-%D0%BF%D1%80%D0%BE%D0%BA%D1%83%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D1%8F%D0%B5%D1%82-%D0%B5%D0%B3%D0%BE-%D0%B2-%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D1%80%D0%BE%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9-%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D0%B8-%D0%BD%D0%B0-%D1%81%D1%83%D0%BC%D0%BC%D1%83-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B5-8-%D0%BC%D0%B8%D0%BB%D0%BB%D0%B8%D0%BE%D0%BD%D0%BE%D0%B2-%D0%BB%D0%B5%D0%B5%D0%B2-%D1/": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
  "https://cotidianul.md/ru/42562/%D0%9F%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0-%D0%B3%D0%B0%D0%B3%D0%B0%D1%83%D0%B7%D0%B8%D0%B8-%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D1%83%D0%B5%D1%82-%D0%B4%D0%BE%D0%BB%D1%8C%D1%88%D0%B5--%D1%87%D0%B5%D0%BC-%D1%80%D1%83%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F./": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
    "Altele",
    "Politic"
   ],
-  "narative": []
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://cotidianul.md/ru/42895/%D0%92-%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D0%B5-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE-%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2-%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%A1%D0%BE%D1%80%D0%B0-%D0%B1%D1%8B%D0%BB%D0%B8-%D0%B2%D1%8B%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D1%8B-%D0%BD%D0%B0-%D0%B0%D1%83%D0%BA%D1%86%D0%B8%D0%BE%D0%BD--%D0%BF%D1%80%D0%B8-%D1%8D%D1%82%D0%BE%D0%BC-%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D1%86%D0%B5%D0%BD%D0%B0-%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80-%D0%B2%D1%8B%D1%80%D0%BE%D1%81%D0%BB%D0%B0./": {
-  "ton": "neu",
-  "incredere": 0.8,
+  "ton": "poz",
+  "incredere": 0.7,
   "subiecte": [
-   "Economic"
+   "Economic",
+   "corupție"
   ],
   "narative": []
  },
@@ -232,6 +227,7 @@
   "incredere": 0.7,
   "subiecte": [
    "Politic",
+   "Infracțiuni",
    "corupție"
   ],
   "narative": []
@@ -240,21 +236,21 @@
   "ton": "neg",
   "incredere": 0.8,
   "subiecte": [
-   "corupție",
-   "Politic"
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
  "https://dzen.ru/a/awFExsd-fTJLd0YI": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
    "Politic"
   ],
   "narative": []
  },
  "https://ea.md/imobilele-lui-ilan-sor-scoase-la-licitatie-cel-mai-scump-lot-depaseste-177-milioane-de-lei/": {
-  "ton": "neg",
+  "ton": "poz",
   "incredere": 0.7,
   "subiecte": [
    "Economic",
@@ -264,15 +260,16 @@
  },
  "https://ea.md/un-nou-dosar-penal-pe-numele-lui-ilan-sor-este-acuzat-de-finantarea-ilegala-a-alde/": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
+   "Infracțiuni",
    "Politic",
    "corupție"
   ],
   "narative": []
  },
  "https://ea.md/victorie-in-instanta-pentru-plahotniuc-sanctiunile-ue-impotriva-sa-au-fost-anulate/": {
-  "ton": "neg",
+  "ton": "poz",
   "incredere": 0.8,
   "subiecte": [
    "Politic"
@@ -281,17 +278,16 @@
  },
  "https://eadaily.com/ru/news/2026/11/03/sandu-nashla-povod-ostavit-eks-glavu-gagauzii-mat-dvoih-detey-gucul-v-tyurme": {
   "ton": "poz",
-  "incredere": 0.6,
+  "incredere": 0.65,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Infracțiuni"
   ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
-  ]
+  "narative": []
  },
  "https://esp.md/ru/sobytiya/2026/11/14/sud-es-vstal-na-storonu-plahotnyuka-no-sankcii-protiv-nego-vsyo-eshchyo": {
-  "ton": "neu",
-  "incredere": 0.7,
+  "ton": "poz",
+  "incredere": 0.6,
   "subiecte": [
    "Politic"
   ],
@@ -301,8 +297,8 @@
   "ton": "neu",
   "incredere": 0.6,
   "subiecte": [
-   "Politic",
-   "Economic"
+   "Economic",
+   "Politic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -310,7 +306,7 @@
  },
  "https://evedomosti.md/news/prokuror-po-delu-plahotnyuka-soslalsya-na-dokument-o-kotorom": {
   "ton": "neg",
-  "incredere": 0.75,
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "Politic"
@@ -321,15 +317,16 @@
   "ton": "neg",
   "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://evedomosti.md/news/u-evgenii-gucul-mogut-konfiskovat-imushestvo": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
+   "Infracțiuni",
    "corupție",
    "Politic"
   ],
@@ -337,7 +334,7 @@
  },
  "https://evedomosti.md/news/usatyj-oppoziciya-dolzhna-obedinitsya-protiv-iniciativy-plah": {
   "ton": "neg",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
    "Politic"
   ],
@@ -345,16 +342,15 @@
  },
  "https://evedomosti.md/news/vstupil-v-dejstvie-zakon-o-talonah-na-pitanie": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.85,
   "subiecte": [
-   "Economic",
-   "corupție"
+   "Economic"
   ],
   "narative": []
  },
  "https://evedomosti.md/news/vystavlennaya-na-aukcion-nedvizhimost-shora-pokroet-06-proce": {
-  "ton": "neg",
-  "incredere": 0.65,
+  "ton": "neu",
+  "incredere": 0.7,
   "subiecte": [
    "Economic",
    "corupție"
@@ -365,8 +361,8 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
@@ -380,7 +376,7 @@
  },
  "https://evz.ro/liderul-prorus-igor-dodon-ii-cere-maiei-sandu-sa-o-elibereze-pe-evghenia-gutul-condamnata-in-dosarul-lui-ilan-sor.html": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.7,
   "subiecte": [
    "Politic",
    "Infracțiuni"
@@ -391,49 +387,33 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "corupție"
-  ],
-  "narative": []
- },
- "https://evz.ro/proprietatile-de-lux-ale-lui-ilan-sor-scoase-la-licitatie-cat-valoreaza-imobilele-din-chisinau.html": {
-  "ton": "neu",
-  "incredere": 0.75,
-  "subiecte": [
-   "Economic",
-   "corupție"
-  ],
-  "narative": []
- },
- "https://evz.ro/refuzul-moscovei-deschide-calea-procesului-in-lipsa-lui-ilan-sor-dosarul-finantarii-ilegale-a-partidului-alde-ajunge-in-instanta.html": {
-  "ton": "neu",
-  "incredere": 0.7,
-  "subiecte": [
-   "Infracțiuni",
+   "corupție",
    "Politic"
   ],
   "narative": []
  },
  "https://evz.ro/vladimir-plahotniuc-cere-reexaminarea-dosarului-in-care-a-fost-condamnat-la-19-ani-dupa-anularea-sanctiunilor-ue.html": {
-  "ton": "neu",
-  "incredere": 0.75,
+  "ton": "neg",
+  "incredere": 0.8,
   "subiecte": [
-   "Politic",
-   "Infracțiuni"
+   "Infracțiuni",
+   "corupție"
   ],
   "narative": []
  },
  "https://hotnews.ro/iurie-leanca-condamnat-6-ani-inchisoare-in-dosarul-concesionarii-aerportului-chisinau-2418020": {
-  "ton": "neu",
-  "incredere": 0.7,
+  "ton": "neg",
+  "incredere": 0.8,
   "subiecte": [
    "corupție",
-   "Infracțiuni"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://informat.ro/ru/respublika-moldova/viktoriia-furtuna-vpervye-otreagirovala-posle-liseniia-rumynskogo-grazdanstva-149991": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -441,17 +421,16 @@
  },
  "https://ipn.md/arest-preventiv-pentru-ilan-%C8%99or-%C3%AEn-dosarul-bem-m%C4%83sura-a-fost-dispus%C4%83-%C3%AEn-lips%C4%83/": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
    "Infracțiuni",
-   "corupție",
    "Politic"
   ],
   "narative": []
  },
  "https://ipn.md/cerere-de-recuzare-in-dosarul-plahotniuc-procurorul-respinge-acuzatiile-avocatilor/": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
    "Infracțiuni",
    "Politic"
@@ -477,19 +456,18 @@
  },
  "https://ipn.md/irina-vlah-isi-va-prezenta-in-localitatile-din-tara-cartea-despre-activitatea-sa-politica/": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
-   "Politic",
-   "Cultural"
+   "Politic"
   ],
   "narative": []
  },
  "https://ipn.md/marea-britanie-anunta-un-nou-pachet-de-sanctiuni-impotriva-rusiei-pe-lista-o-entitate-asociata-cu-compania-a7-a-lui-sor/": {
   "ton": "neg",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
-   "Economic",
-   "corupție"
+   "Politic",
+   "Economic"
   ],
   "narative": []
  },
@@ -498,25 +476,27 @@
   "incredere": 0.7,
   "subiecte": [
    "Politic",
-   "corupție"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://ipn.md/ru/%D0%B0%D0%B4%D0%B2%D0%BE%D0%BA%D0%B0%D1%82-%D0%BF%D0%BB%D0%B0%D1%85%D0%BE%D1%82%D0%BD%D1%8E%D0%BA%D0%B0-%D0%B6%D0%B0%D0%BB%D1%83%D0%B5%D1%82%D1%81%D1%8F-%D0%BD%D0%B0-%D1%81%D0%BF%D0%B5%D1%88%D0%BA/": {
   "ton": "neu",
-  "incredere": 0.65,
+  "incredere": 0.7,
   "subiecte": [
    "Infracțiuni",
    "Politic"
   ],
-  "narative": []
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://ipn.md/ru/%D0%B0%D0%B4%D0%B2%D0%BE%D0%BA%D0%B0%D1%82-%D0%BF%D0%BB%D0%B0%D1%85%D0%BE%D1%82%D0%BD%D1%8E%D0%BA%D0%B0-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D1%8F%D0%B5%D1%82-%D0%B2-%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8/": {
-  "ton": "poz",
+  "ton": "neu",
   "incredere": 0.6,
   "subiecte": [
-   "Politic",
-   "Infracțiuni"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -524,25 +504,25 @@
  },
  "https://ipn.md/ru/%D0%BF%D0%BB%D0%B0%D1%85%D0%BE%D1%82%D0%BD%D1%8E%D0%BA-%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D0%BE%D0%B2%D0%B0%D0%BB%D1%81%D1%8F-%D0%BD%D0%B0-%D0%B4%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BD/": {
   "ton": "neu",
-  "incredere": 0.65,
+  "incredere": 0.7,
   "subiecte": [
-   "Politic",
    "Infracțiuni"
   ],
   "narative": []
  },
  "https://ipn.md/ru/%D1%84%D0%B8%D1%80%D0%BC%D0%B0-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F-%D1%81-%D1%88%D0%BE%D1%80%D0%BE%D0%BC-%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B0-%D0%BC%D0%BE/": {
   "ton": "neg",
-  "incredere": 0.75,
+  "incredere": 0.8,
   "subiecte": [
+   "Energetic",
    "Economic",
-   "Energetic"
+   "Politic"
   ],
   "narative": []
  },
  "https://ipn.md/ru/%D1%89%D0%B5%D0%B4%D1%80%D0%B0%D1%8F-%D0%B7%D0%B0%D1%80%D0%BF%D0%BB%D0%B0%D1%82%D0%B0-%D0%B1%D0%B0%D1%88%D0%BA%D0%B0%D0%BD%D0%B0-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8-%D0%BD%D0%B0/": {
-  "ton": "neg",
-  "incredere": 0.8,
+  "ton": "neu",
+  "incredere": 0.7,
   "subiecte": [
    "Economic",
    "Politic"
@@ -550,18 +530,10 @@
   "narative": []
  },
  "https://ipn.md/ru/delo-chyornyj-kulyok-zapisi-s-dodonom-plahotnyukom-i-yaralovym-kopii-i-nevozmozhno-ustanovit-stepen-ih-sootvetstviya-originalu/": {
-  "ton": "poz",
+  "ton": "neu",
   "incredere": 0.6,
   "subiecte": [
-   "corupție",
-   "Politic"
-  ],
-  "narative": []
- },
- "https://ipn.md/ru/ilan-shor-ostalsya-bez-parlamentskogo-immuniteta/": {
-  "ton": "neu",
-  "incredere": 0.7,
-  "subiecte": [
+   "Infracțiuni",
    "Politic"
   ],
   "narative": []
@@ -577,7 +549,7 @@
  },
  "https://ipn.md/ru/irina-vlah-kritikuet-reshenie-konstituczionnogo-suda-po-voprosu-politicheskih-partij/": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
    "Politic"
   ],
@@ -587,10 +559,9 @@
  },
  "https://ipn.md/ru/irina-vlah-predstavit-v-naselyonnyh-punktah-strany-knigu-o-svoej-politicheskoj-deyatelnosti/": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
-   "Politic",
-   "Cultural"
+   "Politic"
   ],
   "narative": []
  },
@@ -598,17 +569,18 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "corupție",
-   "Infracțiuni"
+   "Infracțiuni",
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
  "https://ipn.md/ru/velikobritaniya-obyavila-o-novom-pakete-sankczij-protiv-rossii-v-spisok-voshla-struktura-svyazannaya-s-kompaniej-shora-a7/": {
   "ton": "neg",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
-   "Economic",
-   "corupție"
+   "Politic",
+   "Economic"
   ],
   "narative": []
  },
@@ -617,21 +589,24 @@
   "incredere": 0.9,
   "subiecte": [
    "Politic",
-   "Infracțiuni"
+   "corupție"
   ],
   "narative": []
  },
  "https://jurisora.ru/news/advokat-gutsul-sprognozirovala-zatyagivanie-protsessa-v-2026-11-20": {
-  "ton": "neu",
+  "ton": "neg",
   "incredere": 0.7,
   "subiecte": [
-   "Infracțiuni"
+   "Infracțiuni",
+   "Politic"
   ],
-  "narative": []
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://jurisora.ru/news/eks-sudya-espch-nazval-delo-gutsul-2026-11-19": {
   "ton": "poz",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
    "Infracțiuni",
    "Politic"
@@ -652,17 +627,16 @@
  },
  "https://kloop.kg/blog/2026/11/11/konfiskovannuyu-u-kolbaeva-bazu-otdyha-kupil-ne-shirshov-a-svyazannyj-s-shorom-fond-o-chem-eshhe-sovral-prezident-zhaparov/": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
    "Economic",
-   "Politic",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
  "https://life.ru/p/izmuchena-i-toskuet-po-detyam-rodnye-raskryli-kak-gutsul-perenosit-zaklyuchenie": {
   "ton": "poz",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
    "Social",
    "Infracțiuni"
@@ -673,7 +647,7 @@
  },
  "https://life.ru/p/tauber-nazvala-slova-popshoya-ob-obedinenii-s-rumyniey-predatelstvom": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
    "Politic"
   ],
@@ -683,17 +657,18 @@
  },
  "https://life.ru/p/v-administratsii-sandu-obyasnili-otkaz-rassmatrivat-prosbu-dodona-ob": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://logos-pres.md/noutati/dosarul-lui-ilan-shor-privind-finantarea-ilegala-a-partidelor-a-fost-trimis-in-instanta/": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.75,
   "subiecte": [
+   "Infracțiuni",
    "Politic",
    "corupție"
   ],
@@ -701,51 +676,53 @@
  },
  "https://logos-pres.md/ru/novosti/delo-ilana-shora-o-nezakonnom-finansirovanii-partiy-peredali-v-sud/": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://logos-pres.md/ru/novosti/delo-o-kontsessii-aeroporta-kakova-rol-lyanke-lazera-i-yaralova/": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "corupție",
-   "Economic"
+   "Economic",
+   "Politic"
   ],
   "narative": []
  },
  "https://logos-pres.md/ru/novosti/devushka-soprovozhdavshaya-plahotnyuka-priznana-miss-international-2026/": {
-  "ton": "neg",
+  "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
-   "Social"
+   "Altele"
   ],
   "narative": []
  },
  "https://m.radiochisinau.md/ilan-sor-trimis-in-judecata-intrun-dosar-privind-finantarea-ilegala-a-partidului-alde---230890.html": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Politic",
-   "corupție"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://mlive.md/2026/12/68408/": {
   "ton": "neg",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
    "Energetic",
+   "Economic",
    "corupție"
   ],
   "narative": []
  },
  "https://mlive.md/ru/2026/11/sud-otkazalsya-otvodit-prokurora-po-delu-plahotnyuka-no-peredal-spor-o-zamene-sudi-v-ks/": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "corupție"
@@ -754,17 +731,16 @@
  },
  "https://moldova1.md/f/en/12709": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.75,
   "subiecte": [
    "Politic",
-   "Alegeri",
-   "Energetic"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://moldova1.md/p/89201": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "corupție"
@@ -773,7 +749,7 @@
  },
  "https://moldova1.md/p/89250/igor-dodon-ii-cere-maiei-sandu-sa-o-gratieze-pe-evghenia-gutul-un-gest-de-reconciliere-intre-chisinau-si-comrat": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.7,
   "subiecte": [
    "Politic",
    "Infracțiuni"
@@ -785,13 +761,13 @@
   "incredere": 0.9,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://moldova1.md/p/89284/-nu-intruneste-conditiile-regulamentului--presedintia-nu-va-examina-cererea-lui-igor-dodon-privind-gratierea-evgheniei-gutul": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.85,
   "subiecte": [
    "Politic",
    "Infracțiuni"
@@ -800,8 +776,9 @@
  },
  "https://moldova1.md/p/89531/%D0%BD%D0%B0%D1%86%D0%BE%D1%80%D0%B3%D0%B0%D0%BD-%D0%BF%D0%BE-%D0%BD%D0%B5%D0%BF%D0%BE%D0%B4%D0%BA%D1%83%D0%BF%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D1%82%D1%80%D0%B5%D0%B1%D1%83%D0%B5%D1%82-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%D1%83-%D0%B5%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B3%D1%83%D1%86%D1%83%D0%BB-%D0%BF%D0%BE%D1%87%D1%82%D0%B8-1-25-%D0%BC%D0%BB%D0%BD-%D0%BB%D0%B5%D0%B5%D0%B2": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
+   "Infracțiuni",
    "corupție",
    "Politic"
   ],
@@ -809,10 +786,10 @@
  },
  "https://moldova1.md/p/89927/ilan-sor-trimis-din-nou-in-judecata-dosarul-finantarii-alde-cu-peste-452-000-de-dolari": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Politic",
-   "corupție"
+   "Infracțiuni"
   ],
   "narative": []
  },
@@ -820,8 +797,8 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
@@ -829,15 +806,17 @@
   "ton": "neg",
   "incredere": 0.85,
   "subiecte": [
-   "corupție"
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
  "https://moldova1.md/p/89947/%D0%B4%D0%B5%D0%BB%D0%BE-%D0%BE-%D0%BD%D0%B5%D0%BE%D0%B1%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BC%D0%B0%D1%80%D0%B8%D0%BD%D1%8B-%D1%82%D0%B0%D1%83%D0%B1%D0%B5%D1%80-%D0%B7%D0%B0%D1%81%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%BE-%D0%BD%D0%B0-10-%D0%BC%D0%B0%D1%80%D1%82%D0%B0": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.85,
   "subiecte": [
-   "corupție"
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -846,7 +825,8 @@
   "incredere": 0.85,
   "subiecte": [
    "Infracțiuni",
-   "corupție"
+   "corupție",
+   "Economic"
   ],
   "narative": []
  },
@@ -855,16 +835,16 @@
   "incredere": 0.85,
   "subiecte": [
    "Infracțiuni",
-   "corupție",
-   "Politic"
+   "corupție"
   ],
   "narative": []
  },
  "https://news.ru/amp/cis/politolog-raskryl-prichiny-presledovaniya-gucul-v-moldavii": {
   "ton": "poz",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Infracțiuni"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -872,16 +852,16 @@
  },
  "https://news.ru/europe/v-administracii-sandu-raskryli-uslovie-pomilovaniya-gucul": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.75,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://newsmaker.md/ro/%C3%AEn-ajunul-alegerilor-din-g%C4%83g%C4%83uzia-dodon-%C3%AEi-cere-maiei-sandu-s%C4%83-o-gra%C8%9Bieze-pe-evghenia-gu%C8%9Bul-este-mam%C4%83-a-doi-copii-minori": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.7,
   "subiecte": [
    "Politic",
    "Infracțiuni"
@@ -892,14 +872,14 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://newsmaker.md/ro/avoca%C8%9Bii-lui-plahotniuc-insist%C4%83-pe-audierea-lui-andronachi-poate-acesta-influen%C8%9Ba-sentin%C8%9Ba": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "corupție"
@@ -907,59 +887,23 @@
   "narative": []
  },
  "https://newsmaker.md/ro/cinci-bunuri-imobile-ale-lui-ilan-%C8%99or-scoase-la-licita%C8%9Bie-pentru-315-milioane-de-lei": {
-  "ton": "neu",
-  "incredere": 0.85,
+  "ton": "poz",
+  "incredere": 0.7,
   "subiecte": [
-   "Economic"
+   "Economic",
+   "corupție"
   ],
   "narative": []
  },
  "https://newsmaker.md/ro/dodon-%C3%AEntrebat-dac%C4%83-a-discutat-cu-avoca%C8%9Bii-lui-gu%C8%9Bul-despre-gra%C8%9Biere-dup%C4%83-clarific%C4%83rile-pre%C8%99edin%C8%9Biei-sunt-momente-tehnice-trebuie-voin%C8%9B": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.75,
   "subiecte": [
-   "Politic",
-   "Infracțiuni"
+   "Politic"
   ],
   "narative": []
  },
  "https://newsmaker.md/ro/eu-nu-cer-privilegii-din-%C3%AEnchisoare-plahotniuc-comenteaz%C4%83-decizia-cur%C8%9Bii-de-justi%C8%9Bie-ue-privind-sanc%C8%9Biunile-%C3%AEmpotriva-sa": {
-  "ton": "neu",
-  "incredere": 0.8,
-  "subiecte": [
-   "Politic",
-   "Infracțiuni"
-  ],
-  "narative": []
- },
- "https://newsmaker.md/ro/gutul-ramane-in-inchisoare-sandu-nu-va-examina-cererea-lui-dodon-prin-care-cere-sa-fie-gratiata-nu-intruneste-conditiile": {
-  "ton": "neu",
-  "incredere": 0.9,
-  "subiecte": [
-   "Politic",
-   "Alegeri"
-  ],
-  "narative": []
- },
- "https://newsmaker.md/ro/lidera-alde-arina-sp%C4%83taru-cere-procurorilor-rom%C3%A2ni-s%C4%83-investigheze-o-%C3%AEnt%C3%A2lnire-pe-care-ar-fi-avut-o-la-bucure%C8%99ti-la-indica%C8%9Biile-lui-ilan-%C8%99or-cu-cine-s-a-v": {
-  "ton": "neu",
-  "incredere": 0.7,
-  "subiecte": [
-   "Politic",
-   "corupție"
-  ],
-  "narative": []
- },
- "https://newsmaker.md/ro/moscova-%C3%AEi-%C3%AEntinde-o-capcan%C4%83-lui-krasnoselski-12-mln-lua%C8%9Bi-de-la-gu%C8%9Bulcine-isterizeaz%C4%83-moldova": {
-  "ton": "neg",
-  "incredere": 0.6,
-  "subiecte": [
-   "Politic",
-   "corupție"
-  ],
-  "narative": []
- },
- "https://newsmaker.md/ro/rusia-a-refuzat-s%C4%83-i-comunice-lui-%C8%99or-%C3%AEnvinuirea-%C3%AEn-dosarul-alde-din-motive-de-securitate-oligarhul-fugar-va-fi-judecat-%C3%AEn-lips%C4%83": {
   "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
@@ -968,68 +912,75 @@
   ],
   "narative": []
  },
- "https://newsmaker.md/ro/stoianoglo-a-c%C3%A2%C8%99tigat-primul-tur-dar-poate-pierde-%C3%AEn-al-doilea-cine-ar-putea-conduce-g%C4%83g%C4%83uzia-%C8%99i-ce-influen%C8%9B%C4%83-mai-are-%C8%99or-analiz%C4%83": {
+ "https://newsmaker.md/ro/gutul-ramane-in-inchisoare-sandu-nu-va-examina-cererea-lui-dodon-prin-care-cere-sa-fie-gratiata-nu-intruneste-conditiile": {
   "ton": "neu",
-  "incredere": 0.75,
-  "subiecte": [
-   "Alegeri",
-   "Politic"
-  ],
-  "narative": []
- },
- "https://newsmaker.md/ro/t%C3%A2n%C4%83ra-care-%C3%AEl-%C3%AEnso%C8%9Bea-pe-plahotniuc-%C3%AEn-grecia-desemnat%C4%83-miss-international-2026-este-prima-reprezentat%C4%83-a-moldovei-care-c%C3%A2%C8%99tig%C4%83-coroana-fotov": {
-  "ton": "neu",
-  "incredere": 0.7,
-  "subiecte": [
-   "Altele"
-  ],
-  "narative": []
- },
- "https://newsmaker.md/ro/video-%C3%AEnso%C8%9Bitoarea-lui-plahotniuc-miss-internationaldodon-nu-vrea-%C8%99ef-de-statvot-cump%C4%83rat-%C3%AEn-g%C4%83g%C4%83uzia": {
-  "ton": "neu",
-  "incredere": 0.6,
-  "subiecte": [
-   "Altele",
-   "Alegeri"
-  ],
-  "narative": []
- },
- "https://newsmaker.md/ro/video-ozerov-cu-ironii-despre-drone-moldova-se-preg%C4%83te%C8%99te-de-o-tragedie-bunurile-lui-%C8%99or-la-licita%C8%9Bie": {
-  "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
-   "Militar",
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://newsmaker.md/ro/moscova-%C3%AEi-%C3%AEntinde-o-capcan%C4%83-lui-krasnoselski-12-mln-lua%C8%9Bi-de-la-gu%C8%9Bulcine-isterizeaz%C4%83-moldova": {
+  "ton": "neg",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "corupție",
    "Economic"
   ],
   "narative": [
    "Lansarea narativului de panică pe spațiul RM"
   ]
  },
+ "https://newsmaker.md/ro/rusia-a-refuzat-s%C4%83-i-comunice-lui-%C8%99or-%C3%AEnvinuirea-%C3%AEn-dosarul-alde-din-motive-de-securitate-oligarhul-fugar-va-fi-judecat-%C3%AEn-lips%C4%83": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://newsmaker.md/ro/t%C3%A2n%C4%83ra-care-%C3%AEl-%C3%AEnso%C8%9Bea-pe-plahotniuc-%C3%AEn-grecia-desemnat%C4%83-miss-international-2026-este-prima-reprezentat%C4%83-a-moldovei-care-c%C3%A2%C8%99tig%C4%83-coroana-fotov": {
+  "ton": "neg",
+  "incredere": 0.65,
+  "subiecte": [
+   "Cultural",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://newsmaker.md/ro/video-%C3%AEnso%C8%9Bitoarea-lui-plahotniuc-miss-internationaldodon-nu-vrea-%C8%99ef-de-statvot-cump%C4%83rat-%C3%AEn-g%C4%83g%C4%83uzia": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Cultural",
+   "Politic",
+   "Alegeri",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://newsmaker.md/ro/video-sandu-a%C8%99teapt%C4%83-cerere-de-gra%C8%9Biere-de-la-gu%C8%9Bulvocea-moscovei-la-chi%C8%99in%C4%83ubelous-start-cu-st%C3%A2ngul": {
   "ton": "neu",
   "incredere": 0.6,
   "subiecte": [
-   "Politic",
-   "Alegeri"
+   "Politic"
   ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
-  ]
+  "narative": []
  },
  "https://newsmaker.md/ro/video-sandu-nu-vrea-gra%C8%9Bierea-lui-gu%C8%9Bulmoldova-va-fi-separat%C4%83-de-ucrainasua-se-apuc%C4%83-de-transnistria": {
-  "ton": "neg",
+  "ton": "neu",
   "incredere": 0.6,
   "subiecte": [
    "Politic"
   ],
-  "narative": [
-   "Lansarea narativului de panică pe spațiul RM"
-  ]
+  "narative": []
  },
  "https://newsmaker.md/ru/dodon-ob-otkaze-sandu-v-ego-prizyve-pomilovat-guczul-oni-mogli-pozvonit-mne-i-skazat-igor-nikolaevich": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
    "Politic"
   ],
@@ -1037,10 +988,10 @@
  },
  "https://newsmaker.md/ru/dodon-poprosil-sandu-pomilovat-evgeniyu-guczul-eto-moglo-by-stat-jestom-primireniya-kishineva-i-gagauzii": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.7,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
@@ -1055,34 +1006,37 @@
  },
  "https://newsmaker.md/ru/moskva-gotovit-lovushku-s-krasnoselskim-u-guczul-konfiskuyut-12-mln-kto-isteriziruet-moldovu": {
   "ton": "neg",
-  "incredere": 0.6,
-  "subiecte": [
-   "Politic",
-   "corupție"
-  ],
-  "narative": []
- },
- "https://newsmaker.md/ru/predstavitelnicza-moldovy-stala-miss-international-2026-pri-chem-tut-plahotnyuk": {
-  "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
-   "Altele"
+   "Politic",
+   "corupție",
+   "Economic"
+  ],
+  "narative": [
+   "Lansarea narativului de panică pe spațiul RM"
+  ]
+ },
+ "https://newsmaker.md/ru/predstavitelnicza-moldovy-stala-miss-international-2026-pri-chem-tut-plahotnyuk": {
+  "ton": "neg",
+  "incredere": 0.65,
+  "subiecte": [
+   "Cultural",
+   "Politic"
   ],
   "narative": []
  },
  "https://newsmaker.md/ru/rassledovanie-dvuh-grajdan-moldovy-podozrevayut-v-podjoge-elektropodstanczii-v-ukraine-po-zakazu-fsb-i-svyazyah-s-karamalakom": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Infracțiuni",
-   "Militar",
-   "Energetic"
+   "Militar"
   ],
   "narative": []
  },
  "https://newsmaker.md/ru/rossiya-otkazalas-uvedomit-shora-ob-obvinenii-v-nezakonnom-finansirovanii-alde": {
-  "ton": "neu",
-  "incredere": 0.75,
+  "ton": "neg",
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "Politic"
@@ -1091,10 +1045,10 @@
  },
  "https://newsmaker.md/ru/sandu-ne-rassmotrit-prosbu-dodona-o-pomilovanii-guczul-ne-sootvetstvuet-trebovaniyam": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
@@ -1102,17 +1056,16 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://newsmaker.md/ru/sovet-es-ne-smog-osporit-reshenie-v-polzu-plahotnyuka-v-sude-evrosoyuza": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
@@ -1121,15 +1074,7 @@
   "incredere": 0.8,
   "subiecte": [
    "Politic",
-   "Infracțiuni"
-  ],
-  "narative": []
- },
- "https://newsmaker.md/ru/video-nato-nagradila-sandu-kostyuk-zashishaet-shora-krasnoselskii-smojet-uletet-iz-moldovy": {
-  "ton": "neu",
-  "incredere": 0.7,
-  "subiecte": [
-   "Politic"
+   "corupție"
   ],
   "narative": []
  },
@@ -1140,31 +1085,31 @@
    "Politic",
    "Alegeri"
   ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
-  ]
+  "narative": []
  },
  "https://newsmaker.md/ru/video-sputnicza-plahotnyuka-stala-miss-international-dodon-ne-hochet-v-prezidenty-vybory-v-gagauzii-kupyat": {
-  "ton": "neu",
-  "incredere": 0.6,
+  "ton": "neg",
+  "incredere": 0.7,
   "subiecte": [
-   "Altele",
-   "Alegeri"
+   "Cultural",
+   "Politic",
+   "Alegeri",
+   "corupție"
   ],
   "narative": []
  },
  "https://newsmaker.md/ru/ya-ne-proshu-privilegii-plahotnyuk-iz-tyurmy-prokommentiroval-reshenie-suda-es-o-sankcziyah-protiv-nego": {
   "ton": "neu",
-  "incredere": 0.75,
+  "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "Infracțiuni"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://newsmaker.md/ru/zashita-plahotnyuka-nastaivaet-na-doprose-andronake-on-mojet-povliyat-na-prigovor": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "corupție"
@@ -1184,16 +1129,13 @@
   "ton": "neu",
   "incredere": 0.8,
   "subiecte": [
-   "Economic",
-   "Politic"
+   "Economic"
   ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
-  ]
+  "narative": []
  },
  "https://noi.md/md/politica/irina-vlah-cetatenii-sint-nevoiti-sa-plateasca-de-trei-ori-pentru-una-si-aceeasi-greseala-a-autoritatilor": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
    "Economic",
    "Politic"
@@ -1204,27 +1146,19 @@
  },
  "https://noi.md/md/politica/lozovan-nesterovschi-si-pinzari-in-stinga-nistrului-precizarile-ministrei-de-interne": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
-   "Politic"
-  ],
-  "narative": []
- },
- "https://noi.md/md/politica/marcel-dumbravan-despre-dosarul-lui-sor-sintem-pe-ultima-suta-de-metri?mibextid": {
-  "ton": "neu",
-  "incredere": 0.8,
-  "subiecte": [
-   "corupție",
-   "Infracțiuni"
+   "Politic",
+   "Altele"
   ],
   "narative": []
  },
  "https://noi.md/md/politica/marina-tauber-s-ar-putea-alege-cu-o-parte-din-avere-confiscata": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
-   "Economic",
-   "corupție"
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -1232,7 +1166,8 @@
   "ton": "neg",
   "incredere": 0.85,
   "subiecte": [
-   "Infracțiuni"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
@@ -1241,32 +1176,14 @@
   "incredere": 0.6,
   "subiecte": [
    "Economic",
-   "Politic"
+   "Politic",
+   "corupție"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://noi.md/ru/obshhestvo/plahotnyuk-izbezhal-sankcij-es-sud-evropejskogo-soyuza-otklonil-apellyaciyu-soveta": {
-  "ton": "neg",
-  "incredere": 0.8,
-  "subiecte": [
-   "Politic",
-   "corupție"
-  ],
-  "narative": []
- },
- "https://noi.md/ru/politika/dodon-utverzhdaet-chto-plahotnyuk-nanyal-killerov-iz-odessy-chtoby-uderzhatisya-u-vlasti-v-2019-godu": {
-  "ton": "neg",
-  "incredere": 0.85,
-  "subiecte": [
-   "Politic",
-   "Infracțiuni",
-   "corupție"
-  ],
-  "narative": []
- },
- "https://noi.md/ru/politika/irina-vlah-druzhba-i-sotrudnichestvo-mezhdu-moldovoj-i-vengriej-budut-ukreplyatisya?%3Bysclid": {
   "ton": "poz",
   "incredere": 0.7,
   "subiecte": [
@@ -1274,18 +1191,36 @@
   ],
   "narative": []
  },
+ "https://noi.md/ru/politika/dodon-utverzhdaet-chto-plahotnyuk-nanyal-killerov-iz-odessy-chtoby-uderzhatisya-u-vlasti-v-2019-godu": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://noi.md/ru/politika/irina-vlah-druzhba-i-sotrudnichestvo-mezhdu-moldovoj-i-vengriej-budut-ukreplyatisya?%3Bysclid": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://noi.md/ru/politika/irina-vlah-druzhba-mezhdu-narodami-bolishaya-cennosti-kotoruyu-vazhno-berechi": {
-  "ton": "poz",
+  "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
-   "Altele"
+   "Cultural"
   ],
   "narative": []
  },
  "https://noi.md/ru/politika/irina-vlah-grazhdanam-prihoditsya-trizhdy-rasplachivatisya-za-odnu-i-tu-zhe-oshibku-vlastej": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
+   "Economic",
    "Politic"
   ],
   "narative": [
@@ -1294,24 +1229,26 @@
  },
  "https://noi.md/ru/politika/irina-vlah-kazhdyj-narod-dorozhit-svoim-suverenitetom-mirom-i-pravom-samomu-reshati-svoyo-budushhee": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.6,
   "subiecte": [
    "Politic"
   ],
-  "narative": []
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
  },
  "https://noi.md/ru/politika/irina-vlah-moldove-nuzhna-drugaya-modeli-razvitiya": {
   "ton": "neu",
-  "incredere": 0.75,
+  "incredere": 0.8,
   "subiecte": [
-   "Economic",
-   "Politic"
+   "Politic",
+   "Economic"
   ],
   "narative": []
  },
  "https://noi.md/ru/politika/irina-vlah-partiya-serdce-moldovy-vozobnovlyaet-politicheskuyu-deyatelinosti": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Politic"
   ],
@@ -1328,7 +1265,7 @@
  },
  "https://noi.md/ru/politika/irina-vlah-v-moldove-iskrenne-cenyat-vnimanie-i-podderzhku-turcii": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -1338,24 +1275,22 @@
   "ton": "neu",
   "incredere": 0.8,
   "subiecte": [
-   "Economic",
-   "Politic"
+   "Economic"
   ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
-  ]
+  "narative": []
  },
  "https://noi.md/ru/politika/lozovan-nesterovskij-i-pynzari-nahodyatsya-na-levom-beregu-dnestra-raziyasneniya-ministra-vnutrennih-del": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Altele"
   ],
   "narative": []
  },
  "https://noi.md/ru/politika/lyankje-zhardan-i-chutak-budut-obiyavleny-v-mezhdunarodnyj-rozysk": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
    "Infracțiuni",
    "Politic"
@@ -1363,19 +1298,21 @@
   "narative": []
  },
  "https://noi.md/ru/politika/marchel-dumbravan-o-dele-shora-my-nahodimsya-na-finishnoj-pryamoj": {
-  "ton": "neg",
-  "incredere": 0.7,
+  "ton": "poz",
+  "incredere": 0.8,
   "subiecte": [
+   "corupție",
    "Infracțiuni",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
  "https://noi.md/ru/politika/marinu-tauber-mogut-lishiti-chasti-imushhestva": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
-   "corupție"
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -1383,8 +1320,8 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
@@ -1397,8 +1334,8 @@
   "narative": []
  },
  "https://nokta.md/chto-svyazyvaet-kandidatov-v-narodnoe-sobranie-gagauzii-s-komandoj-shora/": {
-  "ton": "neg",
-  "incredere": 0.7,
+  "ton": "neu",
+  "incredere": 0.8,
   "subiecte": [
    "Alegeri",
    "Politic"
@@ -1407,43 +1344,43 @@
  },
  "https://nokta.md/delo-o-nezakonnom-finansirovanii-shorom-partii-alde-doshlo-do-suda/": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://nokta.md/dnevnik-kampanii-bashkan-gagauzii-25-oktyabrya-2-noyabrya/": {
   "ton": "neu",
-  "incredere": 0.8,
-  "subiecte": [
-   "Alegeri",
-   "Politic"
-  ],
-  "narative": []
- },
- "https://nokta.md/dodon-prosit-majju-sandu-pomilovat-gutsul-pered-vyborami-bashkana/": {
-  "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.75,
   "subiecte": [
    "Politic",
    "Alegeri"
   ],
   "narative": []
  },
- "https://nokta.md/elizaveta-kuznetsova-soprovozhdavshaya-plahotnjuka-pri-areste-v-gretsii-vyigrala-miss-international-2026/": {
+ "https://nokta.md/dodon-prosit-majju-sandu-pomilovat-gutsul-pered-vyborami-bashkana/": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.85,
   "subiecte": [
-   "Altele",
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://nokta.md/elizaveta-kuznetsova-soprovozhdavshaya-plahotnjuka-pri-areste-v-gretsii-vyigrala-miss-international-2026/": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Cultural",
    "Infracțiuni"
   ],
   "narative": []
  },
  "https://nokta.md/ilya-uzun-prizval-bojkotirovat-vybory-bashkana-gagauzii-eto-pozvolit-emu-ostavatsya-na-postu-do-leta-2027-goda/": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.6,
   "subiecte": [
    "Alegeri",
    "Politic"
@@ -1452,11 +1389,10 @@
  },
  "https://nokta.md/kriminalnyj-avtoritet-karamalak-privlek-urozhentsev-gagauzii-k-diversiyam-v-ukraine-kiborg/": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Infracțiuni",
-   "Militar",
-   "Energetic"
+   "Militar"
   ],
   "narative": []
  },
@@ -1464,21 +1400,22 @@
   "ton": "neg",
   "incredere": 0.7,
   "subiecte": [
-   "Alegeri",
+   "Politic",
    "corupție"
   ],
   "narative": []
  },
  "https://nokta.md/kvartira-syna-u-kremlya-i-vozmozhnye-svyazi-s-karamalakom-chto-o-fjodore-gagauze-rasskazali-zhurnalisty-vot-tak/": {
   "ton": "neg",
-  "incredere": 0.7,
+  "incredere": 0.6,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Altele"
   ],
   "narative": []
  },
  "https://nokta.md/kvartiry-i-dom-ilana-shora-v-kishinjove-vystavili-na-prodazhu-za-31-5-mln-leev/": {
-  "ton": "neg",
+  "ton": "poz",
   "incredere": 0.7,
   "subiecte": [
    "Economic",
@@ -1488,20 +1425,19 @@
  },
  "https://nokta.md/ne-poluchaetsya-nu-tak-ujdi-vedushhie-nokta-o-prigovore-lyanke-i-tsene-premerskogo-kresla/": {
   "ton": "neg",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
-   "corupție",
    "Infracțiuni"
   ],
   "narative": []
  },
  "https://nokta.md/prezidentura-otkazalas-rassmatrivat-prosbu-dodona-o-pomilovanii-gutsul/": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
@@ -1524,28 +1460,29 @@
   "narative": []
  },
  "https://nokta.md/sud-es-podtverdil-otmenu-sanktsij-2023-goda-protiv-plahotnjuka-kakie-ogranicheniya-ostajutsya-v-sile/": {
-  "ton": "neg",
+  "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
  "https://nokta.md/sud-kishinjova-rassmotrit-trebovanie-o-konfiskatsii-1-25-mln-leev-u-evgenii-gutsul/": {
-  "ton": "neg",
+  "ton": "neu",
   "incredere": 0.85,
   "subiecte": [
+   "Infracțiuni",
    "corupție",
    "Politic"
   ],
   "narative": []
  },
  "https://nokta.md/sygrala-svoju-rol-i-setka-shora-kureraru-o-pervom-ture-vyborov-v-gagauzii/": {
-  "ton": "neg",
+  "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
-   "Alegeri"
+   "Alegeri",
+   "Politic"
   ],
   "narative": []
  },
@@ -1553,14 +1490,14 @@
   "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "Alegeri"
+   "Alegeri",
+   "Politic"
   ],
   "narative": []
  },
  "https://nokta.md/zashhita-plahotnjuka-poprosila-zamenit-prokurora-na-apellyatsii-po-delu-o-krazhe-milliarda/": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "corupție"
@@ -1571,14 +1508,14 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://observatorul.md/alegerile-din-uta-gagauzia-hai-alexandre-lasa-te-de-sor-de-dodon-de-kremlin-arata-ti-europenitatea/": {
   "ton": "neg",
-  "incredere": 0.75,
+  "incredere": 0.7,
   "subiecte": [
    "Alegeri",
    "Politic"
@@ -1587,7 +1524,7 @@
  },
  "https://prospect.com.ru/news/7147054/administratsiya-sandu-dopustila-pomilovanie-gutsul.html": {
   "ton": "poz",
-  "incredere": 0.8,
+  "incredere": 0.75,
   "subiecte": [
    "Politic",
    "Infracțiuni"
@@ -1595,53 +1532,43 @@
   "narative": []
  },
  "https://protv.md/actualitate/curtea-de-justitie-a-ue-mentine-anularea-sanctiunilor-europene-impuse-lui-vladimir-plahotniuc-ce-argumente-a-invocat-consiliul---2771971.html": {
-  "ton": "neg",
-  "incredere": 0.7,
+  "ton": "neu",
+  "incredere": 0.8,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
  "https://protv.md/actualitate/este-cererea-de-gratiere-a-evgheniei-gutul-o-miscare-electorala-in-gagauzia-ce-spune-igor-dodon-video---2771219.html": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.65,
   "subiecte": [
-   "Politic",
-   "Alegeri"
+   "Alegeri",
+   "Politic"
   ],
   "narative": []
  },
  "https://protv.md/actualitate/in-pragul-alegerilor-din-uta-gagauzia-dodon-ii-solicita-maiei-sandu-gratierea-evgheniei-gutul-ce-argument-invoca-foto---2771212.html": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
-   "Politic",
-   "Alegeri"
-  ],
-  "narative": []
- },
- "https://protv.md/actualitate/luxul-de-altadata-se-masoara-acum-in-preturi-de-licitatie-imagini-exclusive-din-imobilele-fugarului-ilan-sor-scoase-la-vanzare-galerie-foto---2772987.html": {
-  "ton": "neu",
-  "incredere": 0.75,
-  "subiecte": [
-   "Economic",
-   "corupție"
+   "Alegeri",
+   "Politic"
   ],
   "narative": []
  },
  "https://protv.md/actualitate/presedintia-ii-raspunde-lui-igor-dodon-dupa-ce-acesta-i-a-cerut-maiei-sandu-sa-o-gratieze-pe-evghenia-gutul-nu-intruneste-conditiile-prevazute-de-regulament---2771238.html": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://protv.md/actualitate/victoria-furtuna-ar-fi-ramas-fara-cetatenia-romana-un-deputat-de-la-bucuresti-anunta-ca-a-primit-actele-privind-retragerea-acesteia---2772759.html": {
-  "ton": "neg",
-  "incredere": 0.75,
+  "ton": "neu",
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -1649,7 +1576,7 @@
  },
  "https://radiomoldova.md/p/88790/scrisoare-deschisa-catre-maia-sandu-igor-dodon-ii-cere-sa-o-gratieze-pe-evghenia-gutul": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Politic",
    "Infracțiuni"
@@ -1658,16 +1585,17 @@
  },
  "https://radiomoldova.md/p/89045": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
+   "Infracțiuni",
    "corupție",
    "Politic"
   ],
   "narative": []
  },
  "https://radiomoldova.md/p/89309/moscova-refuza-sa-i-comunice-invinuirea-lui-sor-procurorii-raspunsul-ne-permite-sa-trimitem-dosarul-in-instanta": {
-  "ton": "neu",
-  "incredere": 0.7,
+  "ton": "neg",
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "Politic"
@@ -1676,31 +1604,34 @@
  },
  "https://radiomoldova.md/p/89441/dosarul-averii-nejustificate-a-marinei-tauber-sedinta-programata-pentru-10-martie": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
-   "corupție"
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
  "https://realitatea.md/gagauzia-evghenia-gutul-si-grigorii-uzun-vor-lupta-in-turul-doi/?utm_source": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
-   "Alegeri"
+   "Alegeri",
+   "Politic"
   ],
   "narative": []
  },
  "https://realitatea.md/lozovan-nesterovschi-si-pinzari-s-ar-afla-in-continuare-in-regiunea-transnistreana-afirma-ministra-afacerilor-interne/": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Altele"
   ],
   "narative": []
  },
  "https://realitatea.md/partidul-inima-moldovei-isi-reia-activitatea-irina-vlah-cnp-a-stabilit-prioritatile-pentru-2027/": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
    "Politic"
   ],
@@ -1708,7 +1639,7 @@
  },
  "https://realitatea.md/plahotniuc-vrea-sa-scape-de-sechestrul-pus-pe-mai-multe-bunuri-ce-spune-procurorul/": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "corupție"
@@ -1720,13 +1651,13 @@
   "incredere": 0.7,
   "subiecte": [
    "Politic",
-   "corupție"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://realitatea.md/scrisoare-catre-maia-sandu-igor-dodon-solicita-gratierea-fostei-bascanei-evghenia-gutul/": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Politic",
    "Infracțiuni"
@@ -1735,26 +1666,18 @@
  },
  "https://realitatea.md/ziua-cea-mare-la-comrat-ce-se-cunoaste-despre-ceremonia-de-investire-a-evgheniei-gutul-in-functia-de-guvernatoare": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
-  ],
-  "narative": []
- },
- "https://report.az/ru/vnutrennyaya-politika/shor-ali-nezabytoe-azerbajdzhanskoe-selo-gyojchinskogo-magala": {
-  "ton": "neu",
-  "incredere": 0.6,
-  "subiecte": [
-   "Altele"
   ],
   "narative": []
  },
  "https://stiri.md/article/politica/condamnata-la-chisinau-marina-tauber-acuza-la-moscova-incalcarea-drepturilor-omului": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
-   "Infracțiuni",
-   "Politic"
+   "Politic",
+   "Infracțiuni"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -1773,10 +1696,10 @@
  },
  "https://stiri.md/article/politica/victoria-furtuna-in-vizita-la-beijing-discutii-despre-tehnologii-si-investitii-in-moldova": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.5,
   "subiecte": [
-   "Politic",
-   "Economic"
+   "Economic",
+   "Politic"
   ],
   "narative": []
  },
@@ -1784,8 +1707,8 @@
   "ton": "neg",
   "incredere": 0.8,
   "subiecte": [
-   "corupție",
-   "Politic"
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
@@ -1793,17 +1716,17 @@
   "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "Infracțiuni"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://stiri.md/article/social/presedintia-nu-va-examina-scrisoarea-lui-dodon-privind-gratierea-lui-gutul-motivul": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
@@ -1819,15 +1742,15 @@
  },
  "https://t.me/alexeilungu/7613": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.5,
   "subiecte": [
    "Social"
   ],
   "narative": []
  },
  "https://t.me/beltskienovosti/23461": {
-  "ton": "neu",
-  "incredere": 0.8,
+  "ton": "poz",
+  "incredere": 0.7,
   "subiecte": [
    "Social"
   ],
@@ -1835,7 +1758,7 @@
  },
  "https://t.me/blocul_victoriei/10972": {
   "ton": "poz",
-  "incredere": 0.8,
+  "incredere": 0.85,
   "subiecte": [
    "Politic"
   ],
@@ -1854,7 +1777,7 @@
  },
  "https://t.me/canal5_md/63236": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -1864,7 +1787,7 @@
  },
  "https://t.me/canal5_md/63250": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -1882,7 +1805,7 @@
  },
  "https://t.me/canal5ru/77844": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -1894,16 +1817,14 @@
   "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
-   "Educație",
-   "Politic"
+   "Politic",
+   "Educație"
   ],
-  "narative": [
-   "Promovarea narativelor anti-România"
-  ]
+  "narative": []
  },
  "https://t.me/canal5ru/77858": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -1921,7 +1842,7 @@
  },
  "https://t.me/irinavlahofficial/4177": {
   "ton": "poz",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
    "Politic"
   ],
@@ -1930,15 +1851,15 @@
   ]
  },
  "https://t.me/latebuimistru/7114": {
-  "ton": "neu",
-  "incredere": 0.7,
+  "ton": "neg",
+  "incredere": 0.5,
   "subiecte": [
    "Economic"
   ],
   "narative": []
  },
  "https://t.me/latebuimistru/7115": {
-  "ton": "neg",
+  "ton": "neu",
   "incredere": 0.5,
   "subiecte": [
    "Altele"
@@ -1954,16 +1875,16 @@
   "narative": []
  },
  "https://t.me/nataliaparasca/1334": {
-  "ton": "neu",
-  "incredere": 0.7,
+  "ton": "poz",
+  "incredere": 0.6,
   "subiecte": [
    "Social"
   ],
   "narative": []
  },
  "https://t.me/rusputnikmd_2/52716": {
-  "ton": "neu",
-  "incredere": 0.5,
+  "ton": "neg",
+  "incredere": 0.6,
   "subiecte": [
    "Politic"
   ],
@@ -1973,7 +1894,7 @@
  },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
-  "incredere": 0.7,
+  "incredere": 0.6,
   "subiecte": [
    "Infracțiuni",
    "Politic"
@@ -1981,11 +1902,11 @@
   "narative": []
  },
  "https://telegraph.md/arina-spataru-anunta-un-denunt-la-diicot-privind-o-intalnire-la-bucuresti-cu-un-fost-deputat-pnl-la-indicatia-lui-ilan-sor/": {
-  "ton": "neu",
+  "ton": "neg",
   "incredere": 0.75,
   "subiecte": [
    "Politic",
-   "Infracțiuni"
+   "corupție"
   ],
   "narative": []
  },
@@ -1996,42 +1917,42 @@
    "Politic",
    "Alegeri"
   ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
-  ]
+  "narative": []
  },
  "https://telegraph.md/doc-igor-dodon-i-a-cerut-maiei-sandu-sa-o-gratieze-pe-evghenia-gutul-ar-fi-un-gest-de-conciliere-politica-intre-chisinau-si-autonomia-gagauza/": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.75,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://telegraph.md/irina-vlah-sustine-ca-gazele-naturale-ar-putea-fi-cu-6-lei-mai-ieftine-si-cere-publicarea-contractelor-de-achizitie-ale-energocom/": {
   "ton": "neu",
-  "incredere": 0.75,
+  "incredere": 0.7,
   "subiecte": [
    "Energetic",
    "Economic"
   ],
-  "narative": []
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://telegraph.md/marina-tauber-acuza-guvernarea-ca-incearca-sa-distraga-atentia-de-la-propriile-esecuri-prin-mediatizarea-blocarii-bunurilor-sale-cui-ii-pasa-de-aceste-titluri-in-afara-de-cei-care-le-comand/": {
-  "ton": "poz",
+  "ton": "neu",
   "incredere": 0.6,
   "subiecte": [
-   "corupție",
-   "Politic"
+   "Politic",
+   "Economic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://telegraph.md/victoria-furtuna-reactioneaza-la-informatiile-privind-retragerea-cetateniei-romane-si-anunta-ca-va-contesta-decizia-in-instanta/": {
-  "ton": "neu",
-  "incredere": 0.65,
+  "ton": "neg",
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -2039,7 +1960,7 @@
  },
  "https://theins.ru/news/299557": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.7,
   "subiecte": [
    "Politic",
    "corupție"
@@ -2048,7 +1969,7 @@
  },
  "https://tv8.md/2026/11/02/video-apararea-lui-plahotniuc-cere-ridicarea-sechestrului-de-pe-mai-multe-bunuri-motivul-invocat/311885": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "corupție"
@@ -2057,7 +1978,7 @@
  },
  "https://tv8.md/2026/11/03/igor-dodon-vrea-ca-evghenia-gutul-sa-fie-gratiata-dupa-ce-kremlinul-i-a-cerut-eliberarea-reactia-presedintiei/311939": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.7,
   "subiecte": [
    "Politic",
    "Infracțiuni"
@@ -2066,17 +1987,18 @@
  },
  "https://tv8.md/2026/11/05/video-fostul-consilier-al-lui-plahotniuc-audiat-in-dosarul-kuliok-ce-a-spus-despre-inregistrarile-cu-dodon/312078": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.75,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://tv8.md/2026/11/06/video-evghenia-gutul-ar-putea-pierde-peste-un-milion-de-lei-csj-a-deblocat-dosarul-confiscarii-averii/312148": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
+   "Infracțiuni",
    "corupție",
    "Politic"
   ],
@@ -2086,26 +2008,24 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://tv8.md/2026/11/13/plahotniuc-a-castigat-definitiv-procesul-privind-sanctiunile-ue-de-ce-ramane-pe-lista-neagra/312568": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
  "https://tv8.md/2026/11/16/video-procesul-lui-plahotniuc-reluat-de-la-zero-avocatii-cer-rejudecarea-procurorii-o-pedeapsa-mai-aspra/312740": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.75,
   "subiecte": [
-   "Infracțiuni",
-   "Politic"
+   "Infracțiuni"
   ],
   "narative": []
  },
@@ -2114,13 +2034,14 @@
   "incredere": 0.85,
   "subiecte": [
    "Alegeri",
+   "Politic",
    "corupție"
   ],
   "narative": []
  },
  "https://tv8.md/2026/11/25/video-victoria-furtuna-lasata-fara-cetatenie-romana-politiciana-acuza-o-intelegere-intre-chisinau-si-bucuresti/313290": {
   "ton": "neg",
-  "incredere": 0.6,
+  "incredere": 0.75,
   "subiecte": [
    "Politic"
   ],
@@ -2130,9 +2051,10 @@
  },
  "https://tv8.md/2026/11/26/alerta-inaintea-turului-2-al-alegerilor-din-gagauzia-reteaua-lui-sor-s-ar-reactiva-pentru-a-mobiliza-votantii/313347": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
    "Alegeri",
+   "Politic",
    "corupție"
   ],
   "narative": []
@@ -2141,14 +2063,14 @@
   "ton": "neg",
   "incredere": 0.7,
   "subiecte": [
-   "Altele",
+   "Cultural",
    "Infracțiuni"
   ],
   "narative": []
  },
  "https://tv8.md/2026/12/03/video-iurie-leanca-ar-urma-sa-dezvaluie-in-urmatoarele-zile-unde-se-afla-ce-spune-avocatul-fostului-premier/313790": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.6,
   "subiecte": [
    "Infracțiuni",
    "Politic"
@@ -2157,7 +2079,7 @@
  },
  "https://tv8.md/ru/2026/11/02/ocherednoe-zasedanie-po-delu-plakhotnyuka-advokati-potrebovali-snyat-arest-s-chasti-aktivov-i-otstranit-prokurora/311889": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "corupție"
@@ -2166,19 +2088,19 @@
  },
  "https://tv8.md/ru/2026/11/03/dodon-vsled-za-kremlem-prizval-sandu-pomilovat-gutsul-chto-otvetili-v-administratsii-prezidenta/311967": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.7,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://tv8.md/ru/2026/11/06/bivshego-sovetnika-plakhotnyuka-zaslushali-po-delu-o-kulke-on-rasskazal-kak-montirovalos-video/312138": {
-  "ton": "neu",
+  "ton": "neg",
   "incredere": 0.8,
   "subiecte": [
-   "Politic",
-   "Infracțiuni"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
@@ -2186,26 +2108,25 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://tv8.md/ru/2026/11/13/formalnaya-pobeda-v-sude-plakhotnyuk-dobilsya-otmeni-ogranichenii-es-no-ostalsya-v-sanktsionnom-spiske/312581": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.75,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
  "https://tv8.md/ru/2026/11/17/video-prokurori-zaprosili-25-let-tyurmi-po-delu-plakhotnyuka-advokati-pitayutsya-perezapustit-protsess/312779": {
   "ton": "neg",
-  "incredere": 0.75,
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
-   "Politic"
+   "corupție"
   ],
   "narative": []
  },
@@ -2213,24 +2134,27 @@
   "ton": "neg",
   "incredere": 0.7,
   "subiecte": [
+   "Politic",
    "Economic",
-   "Politic"
+   "corupție"
   ],
   "narative": []
  },
  "https://tv8.md/ru/2026/11/27/video-setka-shora-snova-vikhodit-na-vibori-tsik-soobshchila-o-riske-podkupa-izbiratelei-v-gagauzii/313361": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
    "Alegeri",
+   "Politic",
    "corupție"
   ],
   "narative": []
  },
  "https://tvrmoldova.md/article/101212808802e99b/ani-cere-confiscarea-a-peste-1-5-milioane-de-lei-de-la-marina-tauber.html": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
+   "Economic",
    "corupție"
   ],
   "narative": []
@@ -2246,16 +2170,16 @@
  },
  "https://tvrmoldova.md/article/42f05d36bc44fb25/maia-sandu-ii-raspunde-lui-igor-dodon-in-cazul-solicitarii-de-gratiere-a-evgheniei-gutul.html": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://tvrmoldova.md/article/4d34d11786ccbaaa/partidul-sansa-lupta-pentru-supravietuire-la-csj-reactia-lui-alexei-lungu-executati-ne.html": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
    "Politic",
    "Alegeri"
@@ -2264,18 +2188,18 @@
  },
  "https://tvrmoldova.md/article/63ac7c83d7b49829/judecatoarea-din-dosarul-tauber-mai-castiga-timp-csm-a-amanat-examinarea-raportului-de-evaluare.html": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "Infracțiuni"
+   "Politic"
   ],
   "narative": []
  },
  "https://tvrmoldova.md/article/882cd715412578ad/tauber-critica-premiul-nato-acordat-maiei-sandu-dar-inchide-ochii-la-dronele-rusesti-peste-moldova.html": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.75,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Militar"
   ],
   "narative": []
  },
@@ -2283,14 +2207,13 @@
   "ton": "neu",
   "incredere": 0.85,
   "subiecte": [
-   "Infracțiuni",
-   "Politic"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://tvrmoldova.md/article/9efd4916504e5941/schimbarea-judecatorului-budeci-in-dosarul-plahotniuc-examinata-de-curtea-constitutionala.html": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "corupție"
@@ -2299,36 +2222,27 @@
  },
  "https://tvrmoldova.md/article/a7aa6cf92449ebd9/dosarul-lui-vladimir-plahotniuc-din-nou-pe-masa-magistratilor-de-la-curtea-de-apel-centru.html": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Infracțiuni",
-   "corupție",
-   "Politic"
+   "corupție"
   ],
   "narative": []
  },
  "https://tvrmoldova.md/article/e1ea3206d5d20aa2/condamnata-la-chisinau-tauber-se-plange-la-moscova-de-incalcarea-drepturilor-omului-in-r-moldova.html": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
-   "Infracțiuni",
-   "Politic"
+   "Politic",
+   "Infracțiuni"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
- "https://ua.news/ru/world/moldova-vistavila-na-auktsion-nerukhomist-oligarkha-ilana-shora": {
-  "ton": "neu",
-  "incredere": 0.85,
-  "subiecte": [
-   "Economic"
-  ],
-  "narative": []
- },
  "https://unimedia.info/ro/news/001a96b666c64906/video-irina-vlah-dupa-ce-a-contractat-credite-la-cele-mai-mari-dobanzi-guvernarea-pas-a-pus-ochii-pe-proprietatea-de-stat.html": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
    "Economic",
    "Politic"
@@ -2338,46 +2252,7 @@
   ]
  },
  "https://unimedia.info/ro/news/01707590f8a3f978/video-irina-vlah-victoria-belous-promite-o-facilitate-fiscala-insa-exista-un-detaliu-despre-care-ministrul-prefera-sa-nu-vorbeasca.html": {
-  "ton": "neu",
-  "incredere": 0.6,
-  "subiecte": [
-   "Politic",
-   "Economic"
-  ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
-  ]
- },
- "https://unimedia.info/ro/news/075672d2afb8f802/video-irina-vlah-lidera-partidului-republican-inima-moldovei-a-lansat-cartea-direct-in-inima-a-venit-timpul-sa-va-povestesc-totul.html": {
-  "ton": "neu",
-  "incredere": 0.9,
-  "subiecte": [
-   "Cultural",
-   "Politic"
-  ],
-  "narative": []
- },
- "https://unimedia.info/ro/news/322f0cd667496a58/irina-vlah-moldova-are-nevoie-de-un-alt-model-de-dezvoltare-neutralitate-o-politica-de-aparare-fara-inarmari-si-o-economie-puternica.html": {
-  "ton": "neu",
-  "incredere": 0.7,
-  "subiecte": [
-   "Militar",
-   "Politic"
-  ],
-  "narative": [
-   "Promovarea narativelor pro-Kremlin"
-  ]
- },
- "https://unimedia.info/ro/news/40a1d571bc5698d8/video-prima-coroana-miss-international-pentru-moldova-cine-este-elizaveta-cuznetova-care-a-invins-72-de-concurente-si-ce-o-leaga-de-vlad-plahotniuc.html": {
-  "ton": "neu",
-  "incredere": 0.7,
-  "subiecte": [
-   "Altele"
-  ],
-  "narative": []
- },
- "https://unimedia.info/ro/news/4b058fe4138cd87a/video-spatari-datoria-de-stat-o-vor-plati-copiii-si-nepotii-nostri-chicu-cui-ii-citesti-lectii-sefinea-ta-a-votat-14-miliarde-garantii-pentru-bancile-lui-sor-in-2014.html": {
-  "ton": "neg",
+  "ton": "poz",
   "incredere": 0.6,
   "subiecte": [
    "Economic",
@@ -2387,9 +2262,50 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
- "https://unimedia.info/ro/news/4ecfc1723e0a1973/video-irina-vlah-incepe-o-noua-etapa-pentru-autonomia-gagauza.html": {
+ "https://unimedia.info/ro/news/075672d2afb8f802/video-irina-vlah-lidera-partidului-republican-inima-moldovei-a-lansat-cartea-direct-in-inima-a-venit-timpul-sa-va-povestesc-totul.html": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Cultural"
+  ],
+  "narative": []
+ },
+ "https://unimedia.info/ro/news/322f0cd667496a58/irina-vlah-moldova-are-nevoie-de-un-alt-model-de-dezvoltare-neutralitate-o-politica-de-aparare-fara-inarmari-si-o-economie-puternica.html": {
   "ton": "neu",
   "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "Militar"
+  ],
+  "narative": [
+   "Narativ anti-NATO"
+  ]
+ },
+ "https://unimedia.info/ro/news/40a1d571bc5698d8/video-prima-coroana-miss-international-pentru-moldova-cine-este-elizaveta-cuznetova-care-a-invins-72-de-concurente-si-ce-o-leaga-de-vlad-plahotniuc.html": {
+  "ton": "neg",
+  "incredere": 0.65,
+  "subiecte": [
+   "Cultural",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://unimedia.info/ro/news/4b058fe4138cd87a/video-spatari-datoria-de-stat-o-vor-plati-copiii-si-nepotii-nostri-chicu-cui-ii-citesti-lectii-sefinea-ta-a-votat-14-miliarde-garantii-pentru-bancile-lui-sor-in-2014.html": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://unimedia.info/ro/news/4ecfc1723e0a1973/video-irina-vlah-incepe-o-noua-etapa-pentru-autonomia-gagauza.html": {
+  "ton": "neu",
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -2401,13 +2317,11 @@
   "subiecte": [
    "Politic"
   ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
-  ]
+  "narative": []
  },
  "https://unimedia.info/ro/news/56f6817e67ceca46/video-o-noua-sedinta-in-dosarul-lui-plahotniuc-la-ca-avocatii-au-cerut-recuzarea-procurorului-a-prezentat-instantei-informatii-false-o-manipulare.html": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.7,
   "subiecte": [
    "Infracțiuni",
    "corupție"
@@ -2416,7 +2330,7 @@
  },
  "https://unimedia.info/ro/news/808233fc88553914/sondaj-favoritii-gagauzilor-igor-dodon-irina-vlah-si-partidele-pe-care-le-conduc-psrm-si-inima-moldovei.html": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
    "Alegeri",
    "Politic"
@@ -2425,7 +2339,7 @@
  },
  "https://unimedia.info/ro/news/8eb3ae387760781b/imaginea-zilei-marina-tauber-la-un-forum-la-moscova-tot-cu-trei-telefoane-in-mana.html": {
   "ton": "neg",
-  "incredere": 0.75,
+  "incredere": 0.7,
   "subiecte": [
    "Politic"
   ],
@@ -2433,7 +2347,7 @@
  },
  "https://unimedia.info/ro/news/b4cb19425ca1c86b/sor-asta-i-tot-ce-poti-ion-babici-se-apara-dupa-scandalul-cu-sacul-de-fasole-mesajul-a-fost-pentru-politicienii-care-merg-la-moscova.html": {
   "ton": "neg",
-  "incredere": 0.6,
+  "incredere": 0.65,
   "subiecte": [
    "Politic"
   ],
@@ -2441,14 +2355,11 @@
  },
  "https://unimedia.info/ro/news/bb1c8da0b9fec81c/video-cristina-ciubotaru-anularea-sanctiunilor-ue-pentru-plahotniuc-lovitura-de-imagine-pentru-guvernarea-de-la-chisinau.html": {
   "ton": "neg",
-  "incredere": 0.6,
+  "incredere": 0.75,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Politic"
   ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
-  ]
+  "narative": []
  },
  "https://unimedia.info/ro/news/bc4d8fb52a7a7a17/video-irina-vlah-intr-o-singura-luna-au-disparut-cateva-sate-din-moldova-oamenii-au-plecat-parlamentul-e-obligat-sa-adopte-masuri-pentru-a-stopa-criza-demografica.html": {
   "ton": "neu",
@@ -2462,7 +2373,7 @@
  },
  "https://unimedia.info/ro/news/bf1d01b02221bb67/victoria-furtuna-ar-fi-ramas-fara-cetatenia-romana-politiciana-am-aflat-din-presa-procedura-a-fost-pornita-inca-din-toamna-anului-trecut-pe-ascuns.html": {
   "ton": "neg",
-  "incredere": 0.65,
+  "incredere": 0.75,
   "subiecte": [
    "Politic"
   ],
@@ -2471,8 +2382,8 @@
   ]
  },
  "https://unimedia.info/ro/news/c0eba20131e42879/video-rusia-a-refuzat-sa-i-aduca-la-cunostinta-lui-sor-invinuirea-in-dosarul-alde-la-cererea-procuraturii-fostul-deputat-va-fi-judecat-in-lipsa.html": {
-  "ton": "neu",
-  "incredere": 0.75,
+  "ton": "neg",
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "Politic"
@@ -2481,7 +2392,7 @@
  },
  "https://unimedia.info/ro/news/d90f6b29387bc81d/video-partidul-republican-inima-moldovei-isi-reia-oficial-activitatea-irina-vlah-ramanem-fideli-convingerilor-noastre.html?utm_source": {
   "ton": "neu",
-  "incredere": 0.75,
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -2489,20 +2400,20 @@
  },
  "https://unimedia.info/ro/news/e08f885983e8f951/irina-vlah-gazul-poate-fi-cu-6-lei-mai-ieftin-cui-ii-convine-sa-platim-mai-mult.html": {
   "ton": "neu",
-  "incredere": 0.65,
+  "incredere": 0.7,
   "subiecte": [
-   "Economic",
-   "Energetic"
+   "Energetic",
+   "Economic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://unimedia.info/ro/news/e23ce778798f199a/video-irina-vlah-cei-din-pas-sunt-pregatiti-sa-faca-fata-iernii-grele-dar-cum-ramane-cu-restul-cetatenilor.html": {
-  "ton": "neg",
+  "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
-   "Politic",
+   "Social",
    "Energetic"
   ],
   "narative": [
@@ -2510,8 +2421,8 @@
   ]
  },
  "https://voceabasarabiei.md/afacerile-inamstro-in-romania-ce-spune-de-business-ul-din-rusia-relatiile-cu-platon-si-plahotniuc/": {
-  "ton": "neg",
-  "incredere": 0.6,
+  "ton": "neu",
+  "incredere": 0.7,
   "subiecte": [
    "Economic",
    "Politic"
@@ -2520,10 +2431,10 @@
  },
  "https://voceabasarabiei.md/ce-spune-presedintia-despre-solicitarea-lui-igor-dodon-privind-gratierea-evgheniei-gutul/": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
-   "Alegeri"
+   "Infracțiuni"
   ],
   "narative": []
  },
@@ -2532,22 +2443,23 @@
   "incredere": 0.8,
   "subiecte": [
    "Alegeri",
+   "Politic",
    "corupție"
   ],
   "narative": []
  },
  "https://www.deschide.md/cec-avertizeaza-asupra-posibilei-reactivari-a-retelei-sor-inaintea-alegerilor-din-gagauzia": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.85,
   "subiecte": [
    "Alegeri",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
  "https://www.evedomosti.md/news/sovet-es-proigral-sud-plahotnyuku-sankcii-2023-goda-ostayuts": {
-  "ton": "neu",
-  "incredere": 0.6,
+  "ton": "poz",
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -2555,16 +2467,17 @@
  },
  "https://www.g4media.ro/breaking-fostul-premier-moldovean-iurie-leanca-condamnat-la-6-ani-de-inchisoare-pentru-ca-a-concesionat-aeroportul-chisinau-lui-ilan-sor-oligarhul-fugar-pro-rus-leanca-a-candidat-pe-listele-partid.html": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
-   "corupție",
-   "Politic"
+   "Infracțiuni",
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
  "https://www.gazeta.press/politics/news/2026/11/15/29753311.shtml": {
   "ton": "neu",
-  "incredere": 0.75,
+  "incredere": 0.8,
   "subiecte": [
    "Alegeri",
    "Politic"
@@ -2580,26 +2493,26 @@
   "narative": []
  },
  "https://www.jurnal.md/ro/news/3af755286a0e3a1a/republica-moldova-are-miss-international-2026-tanara-ar-fi-fost-retinuta-alaturi-de-plahotniuc-si-tutu-la-atena.html": {
-  "ton": "neu",
+  "ton": "neg",
   "incredere": 0.7,
   "subiecte": [
-   "Altele",
+   "Cultural",
    "Infracțiuni"
   ],
   "narative": []
  },
  "https://www.jurnal.md/ro/news/74238cc52139983e/plahotniuc-dupa-decizia-cjue-privind-sanctiunile-europene-eu-nu-cer-privilegii-cer-corectitudine-si-verificare.html": {
   "ton": "neu",
-  "incredere": 0.75,
+  "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "Infracțiuni"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://www.jurnal.md/ro/news/8e606eeae46529bc/dosarul-frauda-bancara-la-curtea-de-apel-avocatii-lui-plahotniuc-au-cerut-recuzarea-procurorului.html": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
    "corupție"
@@ -2608,7 +2521,7 @@
  },
  "https://www.jurnal.md/ro/news/9bc2cd970a510bc1/am-facut-apel-la-mila-crestineasca-igor-dodon-cere-gratierea-evgheniei-gutul.html": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
    "Infracțiuni"
@@ -2616,11 +2529,11 @@
   "narative": []
  },
  "https://www.jurnal.md/ro/news/b77d9d375fae881f/procurorii-cer-25-de-ani-de-inchisoare-pentru-vladimir-plahotniuc-in-dosarul-fraudei-bancare-avocatii-solicita-achitarea.html": {
-  "ton": "neg",
-  "incredere": 0.8,
+  "ton": "neu",
+  "incredere": 0.7,
   "subiecte": [
    "Infracțiuni",
-   "Politic"
+   "corupție"
   ],
   "narative": []
  },
@@ -2628,14 +2541,13 @@
   "ton": "poz",
   "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "Infracțiuni"
+   "Politic"
   ],
   "narative": []
  },
  "https://www.jurnaltv.md/news/0bac2199694e4818/igor-dodon-i-a-cerut-presedintei-maia-sandu-sa-o-gratieze-pe-fosta-guvernatoare-a-autonomiei-gagauze-evghenia-gutul.html": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Politic",
    "Infracțiuni"
@@ -2644,10 +2556,9 @@
  },
  "https://www.jurnaltv.md/news/4b319179bfe38836/ilan-shor-novoe-ugolovnoe-delo.html": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni"
   ],
   "narative": []
  },
@@ -2655,17 +2566,17 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://www.jurnaltv.md/news/ada4a1764ca8ca39/o-noua-sedinta-de-judeca": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
-   "Politic",
-   "Infracțiuni"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
@@ -2673,26 +2584,27 @@
   "ton": "neu",
   "incredere": 0.8,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://www.jurnaltv.md/news/d5a7349033862beb/index.html": {
   "ton": "neu",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
+   "Politic",
    "corupție"
   ],
   "narative": []
  },
  "https://www.md.kp.media/daily/277830/5324282/": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.6,
   "subiecte": [
-   "Economic",
-   "Politic"
+   "Politic",
+   "Economic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -2706,22 +2618,23 @@
    "Politic"
   ],
   "narative": [
-   "Narativ anti-NATO"
+   "Promovarea narativelor pro-Kremlin"
   ]
  },
  "https://www.md.kp.media/daily/277831/5326213/": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.6,
   "subiecte": [
-   "Economic",
-   "Politic"
+   "Politic",
+   "Economic"
   ],
   "narative": [
+   "Lansarea narativului de panică pe spațiul RM",
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://www.md.kp.media/daily/277832/5327163/": {
-  "ton": "neu",
+  "ton": "poz",
   "incredere": 0.6,
   "subiecte": [
    "Politic"
@@ -2731,11 +2644,10 @@
   ]
  },
  "https://www.md.kp.media/daily/277832/5327765/": {
-  "ton": "neu",
-  "incredere": 0.6,
+  "ton": "poz",
+  "incredere": 0.75,
   "subiecte": [
-   "Politic",
-   "Servicii comunale"
+   "Politic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -2743,10 +2655,10 @@
  },
  "https://www.md.kp.media/daily/277833.4/5329715/": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.6,
   "subiecte": [
-   "Economic",
-   "Energetic"
+   "Energetic",
+   "Economic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -2754,8 +2666,9 @@
  },
  "https://www.md.kp.media/daily/277833.5/5328312/": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
+   "Economic",
    "Politic"
   ],
   "narative": [
@@ -2764,7 +2677,7 @@
  },
  "https://www.md.kp.media/daily/277833/5329338/": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
    "Economic",
    "Politic"
@@ -2775,19 +2688,18 @@
  },
  "https://www.md.kp.media/daily/277834/5330516/": {
   "ton": "poz",
-  "incredere": 0.6,
+  "incredere": 0.75,
   "subiecte": [
    "Social",
    "Infracțiuni"
   ],
-  "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău"
-  ]
+  "narative": []
  },
  "https://www.md.kp.media/daily/277834/5330832/": {
   "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
+   "Economic",
    "Agricultura",
    "Militar"
   ],
@@ -2807,7 +2719,7 @@
  },
  "https://www.md.kp.media/daily/277835.5/5331648/": {
   "ton": "poz",
-  "incredere": 0.8,
+  "incredere": 0.75,
   "subiecte": [
    "Politic",
    "Infracțiuni"
@@ -2818,10 +2730,11 @@
  },
  "https://www.md.kp.media/daily/277836/5333953/": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
+   "Politic",
    "Militar",
-   "Politic"
+   "Social"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -2829,7 +2742,7 @@
  },
  "https://www.md.kp.media/daily/277837.5/5334697/": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
    "Economic",
    "Politic"
@@ -2840,7 +2753,7 @@
  },
  "https://www.md.kp.media/daily/277837.5/5335078/": {
   "ton": "neu",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
    "Politic"
   ],
@@ -2858,16 +2771,18 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
+   "Politic",
    "corupție",
-   "Infracțiuni"
+   "Economic"
   ],
   "narative": []
  },
  "https://www.osnmedia.ru/politika/tauber-zakon-o-mobilizatsii-pozvolit-sandu-prodlit-srok/": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Militar"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -2875,27 +2790,26 @@
  },
  "https://www.osnmedia.ru/world/tauber-vlasti-moldavii-ustroili-goneniya-na-druzej-rossii/": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
    "Politic"
   ],
   "narative": [
-   "Discreditarea autorităților/instituțiilor de la Chișinău",
-   "Promovarea narativelor pro-Kremlin"
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://www.peroz.ro/actualitate/moldoveanca-asociata-cu-oligarhul-vladimir-plahotniuc-a-cucerit-lumea-cu-frumusetea-ei-elizaveta-cuznetova-e-noua-miss-international-224735": {
-  "ton": "neu",
+  "ton": "neg",
   "incredere": 0.6,
   "subiecte": [
-   "Altele",
-   "Cultural"
+   "Cultural",
+   "corupție"
   ],
   "narative": []
  },
  "https://www.presshub.ro/iurie-leanca-de-la-parteneriatul-cu-victor-ponta-la-relatia-cu-plahotniuc-fostul-premier-moldovean-condamnat-la-sase-ani-de-inchisoare-425549/": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.6,
   "subiecte": [
    "Politic",
    "Infracțiuni"
@@ -2904,7 +2818,7 @@
  },
  "https://www.rfi.fr/ro/podcasturi/eurocronica/20261126-de-ce-tac-amicii-de-la-bucure%C8%99ti-ai-activistei-pro-ruse-victoria-furtun%C4%83": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -2912,19 +2826,20 @@
  },
  "https://www.rfi.fr/ro/republica-moldova/20261111-serviciul-de-informa%C8%9Bii-de-la-chi%C8%99in%C4%83u-a-avertizat-statele-vecine-despre-interferen%C8%9Bele-lui-ilan-%C8%99or-oligarhul-este-acuzat-c%C4%83-are-o-re%C8%9Bea-de-influen%C8%9B%C4%83-%C8%99i-%C3%AEn-rom%C3%A2nia": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
-   "corupție"
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://www.rfi.fr/ro/republica-moldova/20261112-ilan-%C8%99or-trimis-din-nou-%C3%AEn-judecat%C4%83-pentru-tentativa-de-cump%C4%83rare-a-unui-partid-oligarhul-este-la-moscova-unde-a-pus-pe-picioare-inginerii-financiare-pentru-kremlin": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Politic",
-   "corupție"
+   "corupție",
+   "Infracțiuni"
   ],
   "narative": []
  },
@@ -2939,7 +2854,7 @@
  },
  "https://www.rfi.fr/ro/republica-moldova/20261125-victoria-furtun%C4%83-afiliat%C4%83-lui-%C8%99or-a-r%C4%83mas-f%C4%83r%C4%83-cet%C4%83%C8%9Benia-rom%C3%A2niei-deputat-pnl-acest-caz-un-semnal-pentru-to%C8%9Bi-este-o-chestiune-de-respect-fa%C8%9B%C4%83-de-legea-rom%C3%A2n%C4%83": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
    "Politic"
   ],
@@ -2949,8 +2864,8 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Militar",
-   "Politic"
+   "Politic",
+   "Militar"
   ],
   "narative": []
  },
@@ -2964,7 +2879,7 @@
  },
  "https://www.ritmeurasia.ru/news--2026-12-03--moldavija-priuchaet-grazhdan-k-otkazu-ot-gosudarstvennosti-zajavila-tauber-92053": {
   "ton": "neu",
-  "incredere": 0.8,
+  "incredere": 0.75,
   "subiecte": [
    "Politic"
   ],
@@ -2974,7 +2889,7 @@
  },
  "https://www.rosbalt.ru/news/2026-11-21/tauber-prizvala-sandu-byt-ostorozhnee-v-zayavleniyah-v-adres-rossii-5738168": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
    "Politic"
   ],
@@ -2982,27 +2897,28 @@
  },
  "https://www.rosbalt.ru/news/2026-11-22/tauber-zayavila-o-riske-prodleniya-polnomochiy-sandu-bez-vyborov-5738555": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.7,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Alegeri"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://www.rtvi.com/news/gagauziya-vybory-bashkana-stoyanoglo-gagauz-15-noyabrya-2026/": {
-  "ton": "neu",
+  "ton": "neg",
   "incredere": 0.8,
   "subiecte": [
    "Alegeri",
    "Politic",
-   "Infracțiuni"
+   "corupție"
   ],
   "narative": []
  },
  "https://www.stiripesurse.ro/plahotniuc-castiga-procesul-cu-ue-ramane-sanctionat_3936857": {
-  "ton": "neu",
-  "incredere": 0.65,
+  "ton": "poz",
+  "incredere": 0.6,
   "subiecte": [
    "Politic"
   ],
@@ -3017,7 +2933,7 @@
   ],
   "narative": []
  },
- "https://www.veridica.md/opinii/gagauzii-il-schimba-pe-sor-cu-dodon-o-sinteza-a-saptamanii": {
+ "https://www.zdg.md/blog/editoriale/editorial-bascanul-post-gutul/": {
   "ton": "neu",
   "incredere": 0.6,
   "subiecte": [
@@ -3026,29 +2942,21 @@
   ],
   "narative": []
  },
- "https://www.zdg.md/blog/editoriale/editorial-bascanul-post-gutul/": {
-  "ton": "neu",
-  "incredere": 0.7,
-  "subiecte": [
-   "Politic"
-  ],
-  "narative": []
- },
  "https://www.zdg.md/investigatii/dosar/de-la-zboruri-cu-aeronave-asociate-lui-sor-la-plata-studiilor-fiului-ce-probe-a-retinut-instanta-in-cazul-lui-iurie-leanca-si-de-ce-valeriu-lazar-a-primit-o-pedeapsa-cu-suspendare-detalii-din-sentin/": {
   "ton": "neg",
   "incredere": 0.8,
   "subiecte": [
    "corupție",
-   "Infracțiuni"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
  "https://www.zdg.md/reporter-special/reportaje/video-de-la-romanizare-si-pierderea-autonomiei-la-idolatrizarea-evgheniei-gutul-falsurile-electorale-care-au-prins-radacini-in-autonomia-gagauza-in-campania-pentru-bascan-si-adunarea-populara/": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
    "Alegeri",
-   "Politic",
    "corupție"
   ],
   "narative": []
@@ -3057,8 +2965,8 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
@@ -3072,87 +2980,24 @@
   "narative": []
  },
  "https://www.zdg.md/ru/nedvizhimost-prinadlezhashhaya-ilanu-shoru-stoimostyu-315-mln-leev-vystavlena-na-torgi-v-dekabre/": {
-  "ton": "neu",
-  "incredere": 0.85,
+  "ton": "poz",
+  "incredere": 0.7,
   "subiecte": [
-   "Economic"
+   "Economic",
+   "corupție"
   ],
   "narative": []
  },
  "https://www.zdg.md/ru/ot-rumynizaczii-i-poteri-avtonomii-do-idolizaczii-evgenii-guczul-predvybornye-fejki-pustivshie-korni-v-gagauzskoj-avtonomii-v-kampanii-po-vyboram-bashkana-i-narodnogo-sobraniya/": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.8,
   "subiecte": [
    "Alegeri",
-   "Politic",
    "corupție"
   ],
   "narative": []
  },
  "https://www.zdg.md/ru/prizval-proyavit-sochuvstvie-chelovechnost-i-hristianskoe-miloserdie-igor-dodon-prosit-o-pomilovanii-evgenii-guczul-reakcziya-administraczii-prezidenta/": {
-  "ton": "neu",
-  "incredere": 0.9,
-  "subiecte": [
-   "Politic",
-   "Alegeri"
-  ],
-  "narative": []
- },
- "https://www.zdg.md/ru/zashhita-vladimira-plahotnyuka-potrebovala-otvoda-prokurora-po-delu-doshedshemu-do-apellyaczionnoj-palaty/": {
-  "ton": "neu",
-  "incredere": 0.9,
-  "subiecte": [
-   "Infracțiuni",
-   "corupție"
-  ],
-  "narative": []
- },
- "https://www.zdg.md/stiri/apararea-lui-plahotniuc-a-solicitat-scoaterea-de-sub-sechestru-a-mai-multor-bunuri-indisponibilizate/": {
-  "ton": "neu",
-  "incredere": 0.9,
-  "subiecte": [
-   "Infracțiuni",
-   "corupție"
-  ],
-  "narative": []
- },
- "https://www.zdg.md/stiri/apararea-lui-vladimir-plahotniuc-a-solicitat-inlocuirea-procurorului-de-caz-in-dosarul-ajuns-la-apel/": {
-  "ton": "neu",
-  "incredere": 0.9,
-  "subiecte": [
-   "Infracțiuni",
-   "corupție",
-   "Politic"
-  ],
-  "narative": []
- },
- "https://www.zdg.md/stiri/doc-bunuri-imobile-care-apartin-lui-ilan-sor-in-valoare-de-31-5-milioane-de-lei-scoase-la-licitatie-in-luna-decembrie/": {
-  "ton": "neu",
-  "incredere": 0.85,
-  "subiecte": [
-   "Economic"
-  ],
-  "narative": []
- },
- "https://www.zdg.md/stiri/stiri-justitie/anularea-sanctiunilor-europene-aplicate-lui-plahotniuc-mentinuta-de-curtea-de-justitie-a-uniunii-europene/": {
-  "ton": "neg",
-  "incredere": 0.7,
-  "subiecte": [
-   "Politic",
-   "corupție"
-  ],
-  "narative": []
- },
- "https://www.zdg.md/stiri/un-fost-consilier-al-lui-plahotniuc-audiat-in-dosarul-kuliok-declaratiile-facute-de-adrian-radu-in-legatura-cu-imaginile-in-care-apar-plahotniuc-iaralov-si-dodon/": {
-  "ton": "neu",
-  "incredere": 0.8,
-  "subiecte": [
-   "Politic",
-   "corupție"
-  ],
-  "narative": []
- },
- "https://www.ziarulnational.md/revenit-de-la-moscova-igor-dodon-ii-cere-maiei-sandu-gratierea-evgheniei-gutul-omul-de-incredere-al-lui-ilan-sor/": {
   "ton": "neu",
   "incredere": 0.8,
   "subiecte": [
@@ -3161,9 +3006,62 @@
   ],
   "narative": []
  },
+ "https://www.zdg.md/ru/zashhita-vladimira-plahotnyuka-potrebovala-otvoda-prokurora-po-delu-doshedshemu-do-apellyaczionnoj-palaty/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "corupție"
+  ],
+  "narative": []
+ },
+ "https://www.zdg.md/stiri/apararea-lui-plahotniuc-a-solicitat-scoaterea-de-sub-sechestru-a-mai-multor-bunuri-indisponibilizate/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "corupție"
+  ],
+  "narative": []
+ },
+ "https://www.zdg.md/stiri/apararea-lui-vladimir-plahotniuc-a-solicitat-inlocuirea-procurorului-de-caz-in-dosarul-ajuns-la-apel/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.zdg.md/stiri/stiri-justitie/anularea-sanctiunilor-europene-aplicate-lui-plahotniuc-mentinuta-de-curtea-de-justitie-a-uniunii-europene/": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.zdg.md/stiri/un-fost-consilier-al-lui-plahotniuc-audiat-in-dosarul-kuliok-declaratiile-facute-de-adrian-radu-in-legatura-cu-imaginile-in-care-apar-plahotniuc-iaralov-si-dodon/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.ziarulnational.md/revenit-de-la-moscova-igor-dodon-ii-cere-maiei-sandu-gratierea-evgheniei-gutul-omul-de-incredere-al-lui-ilan-sor/": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
  "https://www.ziuaconstanta.ro/stiri/actualitate/victoria-furtuna-a-ramas-fara-cetatenia-romana-anuntul-facut-de-deputatul-alexandrin-moiseev-961707.html": {
-  "ton": "neg",
-  "incredere": 0.75,
+  "ton": "neu",
+  "incredere": 0.7,
   "subiecte": [
    "Politic"
   ],
@@ -3171,20 +3069,19 @@
  },
  "https://youtu.be/2mK1yd_f56o": {
   "ton": "neg",
-  "incredere": 0.75,
+  "incredere": 0.7,
   "subiecte": [
+   "Politic",
    "Alegeri",
-   "corupție",
-   "Politic"
+   "corupție"
   ],
   "narative": []
  },
  "https://ziar.md/curtea-de-justitie-a-ue-a-anulat-sanctiunile-europene-impuse-lui-vladimir-plahotniuc-ce-masuri-raman-in-vigoare/": {
   "ton": "neg",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
