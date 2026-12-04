@@ -2731,10 +2731,8 @@ def main():
         if proposed and admin:
             for p in proposed:
                 admin.send(fmt_proposed(p))
-        elif proposed:  # fără chat de administrare: în canal nu apar numele, doar un semnal
-            all_events.append({"type": "auto", "persons": [], "text":
-                               f"🔍 <b>{len(proposed)} {'propunere nouă' if len(proposed) == 1 else 'propuneri noi'} de monitorizare</b>\n"
-                               "Numele sunt în data/persoane_auto.json → „propuse”. Nimeni nu e adăugat fără aprobare."})
+        elif proposed:  # fără canal de ciorne: propunerile nu se publică nicăieri, rămân doar în fișier
+            print(f"{len(proposed)} propuneri noi în data/persoane_auto.json (fără admin_chat_id nu se trimit)")
     except Exception as e:  # noqa: BLE001
         report.append(f"⚠ Extinderea automată: {e}"[:300])
 
