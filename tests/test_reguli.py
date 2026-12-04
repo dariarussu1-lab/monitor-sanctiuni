@@ -450,5 +450,30 @@ check("după o săptămână: din nou", len(m.review_alerts(_st, _d("2027-06-10"
 check("conexe.json real are revizuire la A01/A02",
       all(c.get("revizuire") and c.get("motiv_monitorizare") for c in json.load(open(os.path.join(os.path.dirname(m.__file__), "site", "continut", "conexe.json"), encoding="utf-8"))), True)
 
+# 28. 04.12.2026: în canal doar știrile zilei; data reală din pagina articolului bate data din Google News
+_now = m.dt.datetime(2026, 12, 4, 5, 15, tzinfo=m.dt.timezone.utc)
+m.TZ = m.ZoneInfo("Europe/Chisinau")
+check("data din meta article:published_time",
+      m.article_date('<meta property="article:published_time" content="2024-04-11T10:20:00+03:00" />').date().isoformat(), "2024-04-11")
+check("data din meta cu content înaintea numelui",
+      m.article_date('<meta content="2023-06-02 08:00:00" itemprop="datePublished">').date().isoformat(), "2023-06-02")
+check("data din JSON-LD", m.article_date('{"@type":"NewsArticle","dateModified":"2026-12-03T10:00:00Z","datePublished":"2019-02-01T09:00:00Z"}').year, 2019)
+check("data din adresă", m.article_date("", "https://ex.md/2022/05/17/stire/").date().isoformat(), "2022-05-17")
+check("data afișată sub titlu (ava.md, fără etichete)",
+      m.article_date('<div class="side">04.12.2026</div><h1>Плахотнюк: Мы постоянно проводим оценку</h1><span class="date">27.03.2018 09:40</span>').date().isoformat(), "2018-03-27")
+check("fără dată", m.article_date("<html></html>", "https://ex.md/stire"), None)
+_vechi = {"pub": "2026-12-03T22:00:00+00:00", "real_pub": "2024-04-11T07:20:00+00:00"}
+check("știre veche readusă de Google: oprită", m.stale_reason(_vechi, 24, _now).startswith("publicată 11.04.2024"), True)
+check("știre de azi: trece", m.stale_reason({"pub": "2026-12-03T22:00:00+00:00", "real_pub": "2026-12-04T04:00:00+00:00"}, 24, _now), "")
+check("fără dată reală: contează data din flux", m.stale_reason({"pub": "2026-12-02T08:00:00+00:00"}, 24, _now) != "", True)
+_ev = [{"type": "news", "quiet": False, "item": dict(_vechi, title="Marina Tauber, în lista SUA")},
+       {"type": "news", "quiet": False, "item": {"title": "Azi", "pub": m.dt.datetime.now(m.dt.timezone.utc).isoformat()}}]
+check("mark_stale: una oprită", m.mark_stale(_ev, 24), 1)
+check("știrea veche: doar în dosar, cu data reală", (_ev[0]["quiet"], _ev[0]["item"]["pub"][:10], _ev[1]["quiet"]),
+      ("vechi", "2024-04-11", False))
+check("raționamentul Haiku nu e traducere",
+      m.looks_cut("Opinia / Fostul șef al Găgăuziei... \n\nWait, let me translate carefully: x", "Мнение/ Башкан пост-Гуцул"), True)
+check("traducere normală acceptată", m.looks_cut("Opinie / Bașcanul post-Guțul", "Мнение/ Башкан пост-Гуцул"), False)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

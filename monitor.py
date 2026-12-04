@@ -557,10 +557,14 @@ def _unclosed(s):
 def looks_cut(ro, orig):
     """Traducere vizibil incompletă: mult mai scurtă decât originalul sau cu o paranteză/ghilimea deschisă
     care în original e închisă (ex. „Maryland Eastern Shore Hawks (”)."""
+    raw = (orig or "").strip()  # clean_title scurtează uneori mult titlul (taie după „ – ”)
     ro, orig = (ro or "").strip(), clean_title(orig or "")
     if not ro:
         return False
     if len(orig) >= 30 and len(ro) < 0.4 * len(orig):
+        return True
+    # 04.12.2026: Haiku a întors o dată și raționamentul („Wait, let me translate carefully…”) în loc de titlu
+    if "\n" in ro or len(ro) > 4 * max(len(orig), len(raw)) + 80 or re.search(r"\b(let me|translat|wait,)", ro, re.I):
         return True
     return _unclosed(ro) and not _unclosed(orig.replace('"', "”"))
 
@@ -1333,15 +1337,74 @@ def google_news_url(link, timeout=15):
     return link
 
 
-def find_primary(article_url, timeout=20):
+def article_page(article_url, timeout=20):
+    """Textul paginii articolului ("" dacă nu se poate citi)."""
+    if not article_url or "news.google.com" in article_url:
+        return ""
+    try:
+        return fetch(article_url, timeout=timeout, retries=1)[:3_000_000].decode("utf-8", "replace")
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+# Data reală a publicării, din pagina articolului (nu data din Google News: Google readuce uneori articole
+# vechi de luni sau ani cu dată nouă, ca în postarea din 04.12.2026 de la 7:15). Doar data PUBLICĂRII,
+# nu a modificării (dateModified), fiindcă un articol vechi actualizat rămâne o știre veche.
+_PUB_KEYS = r"(?:article:published_time|og:published_time|og:article:published_time|datePublished|date_published|" \
+            r"pubdate|publishdate|publish[-_]date|publication_date|parsely-pub-date|sailthru\.date|dc\.date\.issued|dcterms\.created)"
+_PUB_META = [
+    re.compile(r'<meta[^>]+(?:property|name|itemprop)\s*=\s*["\']' + _PUB_KEYS + r'["\'][^>]*?content\s*=\s*["\']([^"\']+)', re.I),
+    re.compile(r'<meta[^>]+content\s*=\s*["\']([^"\']+)["\'][^>]*?(?:property|name|itemprop)\s*=\s*["\']' + _PUB_KEYS + r'["\']', re.I),
+    re.compile(r'"datePublished"\s*:\s*"([^"]+)"'),
+    re.compile(r'<time[^>]+itemprop\s*=\s*["\']datePublished["\'][^>]*datetime\s*=\s*["\']([^"\']+)', re.I),
+    re.compile(r'<time[^>]+datetime\s*=\s*["\']([^"\']+)["\'][^>]*itemprop\s*=\s*["\']datePublished', re.I),
+]
+_URL_DATE = re.compile(r"/(20\d\d)[/-](0[1-9]|1[0-2])[/-](0[1-9]|[12]\d|3[01])(?:/|-|$)")
+
+
+def article_date(page, url=""):
+    """Data publicării articolului (datetime UTC) din etichetele paginii sau din adresă; None dacă nu se știe."""
+    now = dt.datetime.now(dt.timezone.utc)
+    for rx in _PUB_META:
+        for v in rx.findall(page or "")[:3]:
+            v = html.unescape(v).strip()
+            d = parse_date(v) or parse_date(v.replace(" ", "T", 1))
+            if d and d.year >= 1995 and d <= now + dt.timedelta(days=1):
+                return d
+    # fără etichete (ex. ava.md): prima dată afișată imediat după titlul <h1> al articolului
+    h1 = re.search(r"<h1[\s>]", page or "", re.I)
+    if h1:
+        near = page[h1.start():h1.start() + 6000]
+        t = re.search(r'<time[^>]+datetime\s*=\s*["\']([^"\']+)', near, re.I)
+        d = parse_date(html.unescape(t.group(1)).strip()) if t else None
+        if d and d.year >= 1995 and d <= now + dt.timedelta(days=1):
+            return d
+        v = re.search(r"(?<!\d)(\d{1,2})[./](\d{1,2})[./](20\d\d)(?!\d)", re.sub(r"<[^>]+>", " ", near))
+        if v:
+            try:
+                d = dt.datetime(int(v.group(3)), int(v.group(2)), int(v.group(1)), 12, tzinfo=dt.timezone.utc)
+                if d <= now + dt.timedelta(days=1):
+                    return d
+            except ValueError:
+                pass
+    m = _URL_DATE.search(url or "")
+    if m:
+        try:
+            return dt.datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), 12, tzinfo=dt.timezone.utc)
+        except ValueError:
+            return None
+    return None
+
+
+def find_primary(article_url, timeout=20, page=None):
     """Caută în textul articolului trimiterile către documente oficiale (sursa primară)."""
     if not article_url or "news.google.com" in article_url:
         return []
     if any(domain(article_url).endswith(d) for d in OFFICIAL_DOMAINS):
         return [article_url]  # articolul însuși e o sursă oficială
-    try:
-        page = fetch(article_url, timeout=timeout, retries=1)[:3_000_000].decode("utf-8", "replace")
-    except Exception:  # noqa: BLE001
+    if page is None:
+        page = article_page(article_url, timeout)
+    if not page:
         return []
     found = []
     for u in re.findall(r'href="(https?://[^"#]+)"', page):
@@ -1363,8 +1426,40 @@ def enrich_primary(events, limit=25):
             continue
         it = e["item"]
         it["article"] = google_news_url(it["link"])
-        it["primary"] = find_primary(it["article"])
+        page = article_page(it["article"])
+        it["primary"] = find_primary(it["article"], page=page)
+        real = article_date(page, it["article"])
+        if real:
+            it["real_pub"] = real.isoformat()
         n += 1
+
+
+def stale_reason(it, max_hours, now=None):
+    """De ce NU se publică în canal o știre (sau "" dacă e din ultimele `max_hours` ore).
+    Contează data reală din pagina articolului; dacă nu se poate afla, data din flux."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    real = parse_date(it.get("real_pub") or "")
+    feed = parse_date(it.get("pub") or "")
+    when = real or feed
+    if when and now - when > dt.timedelta(hours=max_hours):
+        return f"publicată {when.astimezone(TZ).strftime('%d.%m.%Y')}" + ("" if real else " (data din flux)")
+    return ""
+
+
+def mark_stale(events, max_hours):
+    """Știrile vechi (publicate de fapt înainte de ultimele `max_hours` ore) nu mai ajung în canal:
+    rămân doar în dosarul persoanei, cu data reală. Întoarce câte au fost oprite."""
+    n = 0
+    for e in events:
+        if e["type"] != "news" or e.get("quiet") not in (False, None, "descoperit"):
+            continue
+        why = stale_reason(e["item"], max_hours)
+        if why:
+            e["quiet"], e["stale"] = "vechi", why
+            n += 1
+        if e["item"].get("real_pub"):
+            e["item"]["pub"] = e["item"]["real_pub"]  # în dosar și pe site: data reală a articolului
+    return n
 
 
 # ───────────────────────── dosarul de mențiuni al fiecărei persoane ─────────────────────────
@@ -2469,6 +2564,15 @@ def main():
             rec["also_links"] = [x for x in rec.get("also_links", []) if x.get("link") != alt["link"]] + [moved]
     news = [e for e in all_events if e["type"] == "news" and not e.get("quiet")]
     enrich_primary(news, limit=cfg.get("primary_lookups_per_run", 25))
+    # 04.12.2026: în canal doar știrile zilei (publicate în ultimele `publish_max_hours` ore, după data reală
+    # din pagina articolului); cele vechi readuse de Google merg doar în dosare
+    old_n = mark_stale(all_events, cfg.get("publish_max_hours", 24))
+    if old_n:
+        print(f"Știri vechi oprite (doar în dosare): {old_n}")
+        for e in all_events:
+            if e.get("stale"):
+                print(f"  · {e['stale']}: {e['item'].get('title', '')[:90]}")
+    news = [e for e in news if not e.get("quiet")]
     for e in news:
         e["text"] = fmt_news(e, matcher)
     try:

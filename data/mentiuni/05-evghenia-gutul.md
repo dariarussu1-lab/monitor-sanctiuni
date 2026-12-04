@@ -1,10 +1,9 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 04.12.2026 07:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 04.12.2026 07:49. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
-| 2026-12-04 | stire | [DOC Evghenia Guțul riscă să fie suspendată din funcție? Procuratura investighează acțiunile bașcanei](https://realitatea.md/doc-evghenia-gutul-risca-sa-fie-suspendata-din-functie-procuratura-investigheaza-actiunile-bascanei/?utm_source) | realitatea.md | — |
 | 2026-12-03 | telegram (neverificat) | [Ei bine, și cu fostul bașcan Evghenia Guțul autoritățile centrale au „colaborat” destul de const](https://t.me/rusputnikmd_2/52716) | Telegram · Sputnik Молдова 2.0🇲🇩 | — |
 | 2026-12-02 | stire | [Igor Dodon i-a cerut președintei Maia Sandu să o grațieze pe fosta guvernatoare a autonomiei găgăuze, Evghenia Guțul](https://www.jurnaltv.md/news/0bac2199694e4818/igor-dodon-i-a-cerut-presedintei-ma) | JurnalTV.md | — |
 | 2026-11-30 | stire | [Găgăuzia: Evghenia Guțul și Grigorii Uzun vor lupta în turul doi](https://realitatea.md/gagauzia-evghenia-gutul-si-grigorii-uzun-vor-lupta-in-turul-doi/?utm_source) | realitatea.md | — |
@@ -83,3 +82,4 @@ Wait, let me translate carefully: "Мнение" = "Opinia"; "Башкан" = Ba
 | 2026-11-03 | stire | [Ce spune Președinția despre solicitarea lui Igor Dodon privind grațierea Evgheniei Guțul](https://voceabasarabiei.md/ce-spune-presedintia-despre-solicitarea-lui-igor-dodon-privind-gratierea-evgheniei-gutul/) | Vocea Basarabiei | — |
 | 2026-11-03 | stire | [Președinția nu va examina scrisoarea lui Dodon privind grațierea lui Guțul. Motivul](https://stiri.md/article/social/presedintia-nu-va-examina-scrisoarea-lui-dodon-privind-gratierea-lui-gutul-motivul) | Stiri.md | — |
 | 2026-11-02 | stire | [Кырлан и политика / Кандидат за «Гагаузия-Лэнд» и свободу Гуцул / Кто следующий лишится паспорта РМ](https://nokta.md/program/kyrlan-i-politika-kandidat-za-gagauziya-lend-i-svobodu-gutsul-kto-sledujushhij-lishitsya-pasporta-rm/) | Nokta.md | — |
+| 2023-09-05 | stire | [DOC Evghenia Guțul riscă să fie suspendată din funcție? Procuratura investighează acțiunile bașcanei](https://realitatea.md/doc-evghenia-gutul-risca-sa-fie-suspendata-din-functie-procuratura-investigheaza-actiunile-bascanei/?utm_source) | realitatea.md | — |
