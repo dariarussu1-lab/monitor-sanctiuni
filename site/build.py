@@ -859,6 +859,7 @@ def build_trend():
             '<button class="yr" data-z="7">7 zile</button><button class="yr on" data-z="30">30 de zile</button>'
             '<button class="yr" data-z="90">90 de zile</button><button class="yr" data-z="0">Toată perioada</button>'
             '<label class="small muted" style="margin-left:8px"><input type="checkbox" id="trx" checked> include persoanele conexe</label></div>'
+            '@@NIVELURI@@'
             '<div class="tr-leg"><span><i class="tr-neg"></i>negative</span><span><i class="tr-neu"></i>neutre</span><span><i class="tr-poz"></i>pozitive</span></div>'
             '<div class="tr-wrap"><table class="tr-t"><thead><tr><th>#</th><th>Persoană</th><th>Distribuție</th><th class="n">Negative</th>'
             '<th class="n">Neutre</th><th class="n">Pozitive</th><th class="n">Total</th><th class="n" title="de la −100 (toate negative) la +100 (toate pozitive)">Indice ton</th></tr></thead>'
@@ -892,6 +893,12 @@ def build_trend():
                            "p": date, "a": art, "et": ton.ETICHETE,
                            "nv": {k: "%s · %s" % (k, v.get("nume", "")) for k, v in ((_mon._niv_cfg()["cfg"].get("niveluri") or {}) if _mon else {}).items()}}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
                TREND_JS, ton.JS))
+    nivs = ((_mon._niv_cfg()["cfg"].get("niveluri") or {}) if _mon else {})
+    body = body.replace("@@NIVELURI@@", ('<div class="tr-per" role="group" aria-label="Nivelul sursei"><span class="small muted">Nivelul sursei:</span>'
+                        + "".join('<button class="yr on" data-nv="%s" title="%s">%s · %s</button>' % (k, E(v.get("descriere", "")), k, E(v.get("nume", "")))
+                                  for k, v in nivs.items())
+                        + '<span class="small muted" style="margin-left:6px">O știre rămâne dacă cel puțin o publicație care o relatează '
+                          'e dintr-un nivel ales.</span></div>') if nivs else "")
     write("trend/index.html", page("Trend știri", body, "Trendul știrilor negative și pozitive pe persoane"))
 
 
@@ -918,13 +925,16 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){retur
 function href(u){return /^https?:\/\//i.test(u||'')?esc(u):'#'}
 function nv(v){return v?' <span class="niv n'+v+'" title="'+esc((T.nv&&T.nv[v])||v)+'">'+v+'</span>':''}
 function dmy(d){return d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(0,4)}
+var NVO={};[].forEach.call(document.querySelectorAll('[data-nv]'),function(b){NVO[b.dataset.nv]=1});
+function nvAll(){for(var k in NVO)if(!NVO[k])return false;return true}
+function nvOk(i){return nvAll()||A[i].u.some(function(u){return NVO[u[3]]})}
 function inPer(){var l=lim(z),seen={},out=[];for(var id in T.p){var p=T.p[id];if(p.x&&!cx.checked)continue;
- p.d.forEach(function(e){if(e[0]>=l&&!seen[e[2]]){seen[e[2]]=1;out.push(e[2])}})}return out}
+ p.d.forEach(function(e){if(e[0]>=l&&!seen[e[2]]&&nvOk(e[2])){seen[e[2]]=1;out.push(e[2])}})}return out}
 function bars(k,mx){return ['neg','neu','poz'].filter(function(t){return k[t]}).map(function(t){return '<i style="width:'+(100*k[t]/mx).toFixed(1)+'%;background:'+C[t]+'"></i>'}).join('')}
 function nb(n,attrs,t){return n?'<button class="tr-nb '+t+'" '+attrs+' data-t="'+t+'" title="Vezi știrile">'+n+'</button>':'<span class="muted">0</span>'}
 function run(){var l=lim(z),rows=[],mx=1;
  for(var id in T.p){var p=T.p[id];if(p.x&&!cx.checked)continue;var k={neg:0,neu:0,poz:0};
-  p.d.forEach(function(e){if(e[0]>=l)k[eff(A[e[2]])]++});k.t=k.neg+k.neu+k.poz;if(!k.t)continue;k.id=id;k.n=p.n;k.x=p.x;rows.push(k);if(k.t>mx)mx=k.t}
+  p.d.forEach(function(e){if(e[0]>=l&&nvOk(e[2]))k[eff(A[e[2]])]++});k.t=k.neg+k.neu+k.poz;if(!k.t)continue;k.id=id;k.n=p.n;k.x=p.x;rows.push(k);if(k.t>mx)mx=k.t}
  rows.sort(function(a,b){return b.neg-a.neg||b.t-a.t||a.n.localeCompare(b.n)});
  tb.innerHTML=rows.map(function(k,i){var ix=Math.round(100*(k.poz-k.neg)/k.t),at='data-pid="'+k.id+'"';
   var tip=esc(k.n)+': '+k.neg+' negative, '+k.neu+' neutre, '+k.poz+' pozitive';
@@ -933,7 +943,7 @@ function run(){var l=lim(z),rows=[],mx=1;
   '<td class="n"><span class="tr-idx '+(ix<0?'neg':ix>0?'poz':'')+'">'+(ix>0?'+':'')+ix+'</span></td></tr>'}).join('')||'<tr><td colspan="8" class="muted">Nicio știre în perioada aleasă.</td></tr>';
  info.textContent=rows.length+' persoane cu știri '+(z?'în ultimele '+z+' zile':'în toată perioada monitorizată')+'. Ordonat după numărul de știri negative. Apasă pe un număr ca să vezi știrile.';
  surse();etich();antrenat();detalii();bara()}
-function surse(){var S={},ix=inPer();ix.forEach(function(i){var a=A[i],t=eff(a),v={};a.u.forEach(function(u){if(v[u[0]])return;v[u[0]]=1;
+function surse(){var S={},ix=inPer();ix.forEach(function(i){var a=A[i],t=eff(a),v={};a.u.forEach(function(u){if(v[u[0]]||!(nvAll()||NVO[u[3]]))return;v[u[0]]=1;
   var s=S[u[0]]||(S[u[0]]={n:u[0],r:u[2],v:u[3],neg:0,neu:0,poz:0,t:0});s[t]++;s.t++})});
  var L=Object.keys(S).map(function(k){return S[k]}).sort(function(a,b){return b.neg-a.neg||b.t-a.t||a.n.localeCompare(b.n)}),mx=1;
  L.forEach(function(s){if(s.t>mx)mx=s.t});var more=document.getElementById('trsm');more.hidden=srcAll||L.length<=15;
@@ -1024,6 +1034,8 @@ document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.targe
  if(b.hasAttribute('data-drop')){if(b.dataset.sure){pend={};sv('tonCorecturi',pend);run()}else{b.dataset.sure=1;b.textContent='Sigur? Apasă din nou'}return}
  if(b.id==='tram'){antN+=20;antrenat();return}
  if(b.id==='trsm'){srcAll=true;surse();return}});
+[].forEach.call(document.querySelectorAll('[data-nv]'),function(b){b.onclick=function(){var k=b.dataset.nv,n=0;for(var x in NVO)n+=NVO[x];
+ if(NVO[k]&&n===1)return;NVO[k]=NVO[k]?0:1;b.classList.toggle('on',!!NVO[k]);run()}});
 [].forEach.call(document.querySelectorAll('[data-z]'),function(b){b.onclick=function(){z=+b.dataset.z;
  [].forEach.call(document.querySelectorAll('[data-z]'),function(o){o.classList.toggle('on',o===b)});run()}});
 cx.onchange=run;run();})();
