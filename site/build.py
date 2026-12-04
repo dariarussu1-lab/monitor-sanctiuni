@@ -622,6 +622,11 @@ def legaturi_interne(profil):
         nume.append((c["nume"], c["id"]))
         if c["nume"].endswith("î"):  # „Iurie Neculițî” apare și ca „Iurie Neculiți”
             nume.append((c["nume"][:-1] + "i", c["id"]))
+        m = re.search("„([^”/]+)(?:/[^”]*)?”", c["nume"]) if c in ORGS else None
+        if m:  # formele scurte din texte: Partidul „Renaștere”, blocul „Victorie”, mișcarea „Uniunea Populară a Găgăuziei”
+            for f in ("Partidul", "Partidului", "Blocul", "Blocului", "Mișcarea", "Mișcării", "Fundația", "Fundației"):
+                for g in (f, f.lower()):
+                    nume.append(("%s „%s”" % (g, m.group(1)), c["id"]))
         if c in CATALOG + CONEXE:  # variantele românești ale numelui, cu prenume și nume
             nume += [(v, c["id"]) for v in PERS.get(c["id"], {}).get("variants", []) if len(v.split()) >= 2 and not re.search("[а-яА-Я]", v)]
     profil.NUME_LINK[:] = nume

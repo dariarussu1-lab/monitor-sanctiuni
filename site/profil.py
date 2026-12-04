@@ -156,7 +156,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
             '<button class="btn ghost" data-go="presa">%s Mențiuni în presă (%d)</button>'
             '<button class="btn ghost" data-go="retea">%s Rețeaua de legături</button></div></div></section>'
             % (avatar_html, i, n_total, E(pid.split("-", 1)[1].replace("-", " ").upper()), E(c["nume"]), badges,
-               E(c.get("rezumat", "")), pid, ic("doc"), ic("news"), len(ms), ic("net")))
+               link_nume(E(c.get("rezumat", "")), pid), pid, ic("doc"), ic("news"), len(ms), ic("net")))
 
     # ---------------- contoare
     last = ro(ms[0]["data"]) if ms else "—"
@@ -179,7 +179,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
         facts.append(("book", "Ediția registrului", p["registry_edition"]))
     if regimuri:
         facts.append(("shield", "Regimuri de sancțiuni", ", ".join(regimuri)))
-    cards = "".join('<div class="fc">%s<div><span>%s</span><b>%s</b></div></div>' % (ic(a), E(l), link_nume(E(v), pid) if org else E(v)) for a, l, v in facts)
+    cards = "".join('<div class="fc">%s<div><span>%s</span><b>%s</b></div></div>' % (ic(a), E(l), link_nume(E(v), pid)) for a, l, v in facts)
     if not org and ORG_LEG.get(pid):  # organizațiile din meniul „Organizații” legate de persoană, cu rolul din fișa organizației
         cards += ('<div class="fc wide">%s<div><span>Organizații asociate</span><b>%s</b></div></div>'
                   % (ic("users"), "<br>".join('<a class="in-link" href="/persoane/%s/">%s</a> <small class="rol">— %s</small>' % (oid, E(on), E(r))
@@ -188,8 +188,8 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
         rev = c.get("revizuire", "")
         rev = ".".join(reversed(rev.split("-"))) if rev else ""
         cards += ('<div class="fc wide">%s<div><span>De ce e monitorizat%s</span><b>%s</b>%s</div></div>'
-                  % (ic("id"), "ă" if org else "", E(c["motiv_monitorizare"]),
-                     ('<span>Următoarea revizuire: %s (%s)</span>' % (E(rev), "se scoate dacă legăturile cu persoanele din registru dispar" if org
+                  % (ic("id"), "ă" if org else "", link_nume(E(c["motiv_monitorizare"]), pid),
+                     ('<span>Următoarea revizuire: %s (%s)</span>' % (E(rev), "se scoate dacă legăturile cu persoanele sancționate dispar" if org
                                                                      else "se scoate dacă legătura dispare sau e achitat definitiv")) if rev else ""))
     if p.get("variants"):
         cards += '<div class="fc wide">%s<div><span>%s</span><b>%s</b></div></div>' % (
@@ -216,7 +216,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
                'autorităților care au impus sancțiunile; până la o hotărâre definitivă persoana este prezumată nevinovată.</p></div>'
                % (ic("clock"), "Istoric cronologic și acuzații" if org else "Biografie cronologică și acuzații", "".join('<div class="tl-i"><div class="tl-d">%s</div><div class="tl-b">%s%s<div class="bio-src">%s</div></div></div>'
                                        % (E(b.get("data", "")), '<span class="chip acz cd">condamnare definitivă</span> ' if b.get("condamnare")
-                                          else ('<span class="chip acz">acuzare</span> ' if b.get("acuzare") else ""), E(b.get("text", "")),
+                                          else ('<span class="chip acz">acuzare</span> ' if b.get("acuzare") else ""), link_nume(E(b.get("text", "")), pid),
                                           " · ".join('<a href="%s" rel="noopener" target="_blank">%s</a>' % (E(x["url"]), E(x["titlu"]))
                                                      for x in b.get("surse", [])))
                                        for b in bio)))
@@ -413,7 +413,7 @@ span.av.big{display:flex!important;align-items:center;justify-content:center;fon
 .card2:hover{border-color:#c7d2fe;box-shadow:0 1px 2px rgba(15,23,42,.05),0 16px 34px -18px rgba(79,70,229,.45)}
 .card2 h3{display:flex;align-items:center;gap:8px;margin:0 0 14px;font-size:15px}.card2 h3 .ic{color:var(--brand)}
 .fcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
-.fc small.rol{font-weight:400;color:#64748b;font-size:13px}.fc a.in-link{color:#4338ca;text-decoration:underline;text-underline-offset:2px}.fc a.in-link:hover{color:#6d28d9}
+.fc small.rol{font-weight:400;color:#64748b;font-size:13px}a.in-link{color:#4338ca;text-decoration:underline;text-underline-offset:2px}a.in-link:hover{color:#6d28d9}.dos-lead a.in-link{color:#c7d2fe}.dos-lead a.in-link:hover{color:#fff}
 .fc{display:flex;gap:10px;align-items:flex-start;padding:12px;border-radius:12px;background:#f8faff;border:1px solid var(--line2);transition:transform .15s,border-color .15s}
 .fc:hover{transform:translateY(-2px);border-color:#c7d2fe}.fc.wide{grid-column:1/-1}
 .fc>.ic{color:#fff;background:linear-gradient(135deg,var(--brand),var(--cyan));padding:6px;width:30px;height:30px;border-radius:9px}
