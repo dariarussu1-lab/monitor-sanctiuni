@@ -2,7 +2,8 @@
 # Când DOAR proprietara repo-ului deschide un issue cu titlul „Corectură ton…”:
 #   1. corecturile intră în site/continut/ton_manual.json (au întotdeauna ultimul cuvânt);
 #   2. se învață expresii din toate corecturile (site/continut/ton_invatat.json);
-#   3. Claude Haiku recitește titlurile cu corecturile ca exemple (site/continut/ton_ai.json; cost: sub 1 cent);
+#   3. Claude Haiku recitește titlurile cu corecturile ca exemple: ton, subiecte, narative (site/continut/ton_ai.json; sub 1 cent);
+#      etichetele noi adăugate din site intră în site/continut/etichete.json;
 #   4. se salvează, Cloudflare reconstruiește site-ul, issue-ul primește un rezumat și se închide.
 # Manual (Actions → ton-corecturi → Run workflow): reînvață tot, fără corecturi noi.
 name: ton-corecturi
@@ -38,7 +39,7 @@ jobs:
           for i in 1 2 3 4; do
             git fetch --quiet origin "${GITHUB_REF_NAME:-main}" && git reset --hard --quiet FETCH_HEAD
             python3 -I site/ton_invata.py $ARG --rezumat /tmp/rezumat.md
-            git add site/continut/ton_manual.json site/continut/ton_invatat.json site/continut/ton_ai.json 2>/dev/null || true
+            git add site/continut/ton_manual.json site/continut/ton_invatat.json site/continut/ton_ai.json site/continut/etichete.json 2>/dev/null || true
             git diff --cached --quiet && break
             git commit --quiet -m "ton: corecturi și învățare $(date -u +%F_%H%M)"
             git push --quiet origin "HEAD:${GITHUB_REF_NAME:-main}" && break

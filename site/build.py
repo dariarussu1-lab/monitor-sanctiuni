@@ -796,9 +796,11 @@ def build_trend():
                 for y in (x.get("_alte") or [])[:8]:
                     pubs.append([y.get("publicatie") or domain(y.get("link", "")), y.get("link", ""),
                                  1 if stat_rus(y.get("publicatie", ""), y.get("link", "")) else 0])
+                su, na, es = ton.etichete(x)
                 art.append({"l": l, "t": x.get("titlu", ""), "o": x.get("titlu_original", ""), "d": x["data"][:10], "u": pubs,
                             "k": t, "s": src, "w": ", ".join(dict.fromkeys(cuv))[:90], "c": round(ton.incredere(x), 2),
-                            "tg": 1 if (x.get("neverificat") or x.get("tip") == "telegram") else 0, "n": []})
+                            "tg": 1 if (x.get("neverificat") or x.get("tip") == "telegram") else 0, "n": [],
+                            "su": su, "na": na, "es": es})
             a = art[idx[l]]
             if c["nume"] not in a["n"]:
                 a["n"].append(c["nume"])
@@ -849,11 +851,16 @@ def build_trend():
             '<div class="tr-wrap"><table class="tr-t"><thead><tr><th>Sursă</th><th>Distribuție</th><th class="n">Negative</th><th class="n">Neutre</th>'
             '<th class="n">Pozitive</th><th class="n">Total</th></tr></thead><tbody id="trs"></tbody></table></div>'
             '<p class="small"><button class="yr" id="trsm" hidden>Arată toate sursele</button></p>'
+            '<h2>Narative și subiecte</h2><p class="muted small">Narativele de propagandă promovate de știri și postări (nu cele relatate critic) '
+            'și subiectele lor, în perioada aleasă. Le propune Claude, după exemplele tale; le corectezi la fiecare știre, la „Subiecte și narative”. '
+            'Apasă pe un număr ca să vezi știrile.</p>'
+            '<div class="tr-2col"><div class="tr-wrap"><table class="tr-t"><thead><tr><th>Narativ</th><th class="n">Știri</th></tr></thead><tbody id="trn"></tbody></table></div>'
+            '<div class="tr-wrap"><table class="tr-t"><thead><tr><th>Subiect</th><th class="n">Neg.</th><th class="n">Neutre</th><th class="n">Poz.</th></tr></thead><tbody id="trsu"></tbody></table></div></div>'
             '<h2>De antrenat: știri cu încredere scăzută</h2><p class="muted small">Știrile la care alegerea tonului e cea mai nesigură, cele mai nesigure '
-            'primele (în perioada aleasă). Tonul cel mai probabil e preselectat: confirmă-l sau corectează-l și apasă <b>Salvează</b>. '
-            'Și confirmările ajută: devin exemple pentru Claude.</p>'
+            'primele (în perioada aleasă). Tonul cel mai probabil e preselectat: confirmă-l sau corectează-l, verifică subiectele și narativele '
+            'și apasă <b>Salvează</b>. Și confirmările ajută: devin exemple pentru Claude.</p>'
             '<div class="tr-wrap"><table class="tr-t tr-ant"><thead><tr><th>Persoană</th><th>Data</th><th class="n">Încredere</th><th>Cel mai probabil</th>'
-            '<th>Știre</th><th>Ton corect</th><th></th></tr></thead><tbody id="tra"></tbody></table></div>'
+            '<th>Știre</th><th>Ton corect</th><th>Subiecte și narative</th><th></th></tr></thead><tbody id="tra"></tbody></table></div>'
             '<p class="small"><button class="yr" id="tram" hidden>Arată mai multe</button></p>'
             '<h2>Știri negative pe săptămâni · ultimele 12</h2>'
             '<p class="muted small">Fiecare celulă = numărul de subiecte negative din săptămâna respectivă (luni–duminică); cu cât mai închisă, cu atât mai multe. '
@@ -864,24 +871,29 @@ def build_trend():
             % (nm, na, "".join('<th class="c">%s</th>' % w.strftime("%d.%m") for w in sapt), hm,
                '<p class="muted small">Fără știri în ultimele 12 săptămâni: %s.</p>' % E(", ".join(fara)) if fara else "",
                json.dumps({"azi": AZI.date().isoformat(), "repo": SET.get("repo") or "dariarussu1-lab/monitor-sanctiuni",
-                           "p": date, "a": art}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
+                           "p": date, "a": art, "et": ton.ETICHETE}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
                TREND_JS, ton.JS))
     write("trend/index.html", page("Trend știri", body, "Trendul știrilor negative și pozitive pe persoane"))
 
 
 TREND_JS = r"""
 (function(){var T=window.__TR,A=T.a,tb=document.getElementById('trb'),info=document.getElementById('tri'),cx=document.getElementById('trx'),z=30,
-det=document.getElementById('trd'),bar=document.getElementById('trbar'),F=null,antN=20,srcAll=false;
+det=document.getElementById('trd'),bar=document.getElementById('trbar'),F=null,antN=20,srcAll=false,deschise={};
 var C={neg:'#d63c3d',neu:'#b8bfca',poz:'#2370cd'},NM={neg:'negative',neu:'neutre',poz:'pozitive'},ET={neg:'Negativ',neu:'Neutru',poz:'Pozitiv'},
 ETF={neg:'negativ',neu:'neutru',poz:'pozitiv',auto:'auto'};
 function ld(k){try{return JSON.parse(localStorage.getItem(k)||'{}')||{}}catch(e){return {}}}
 function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
-var pend=ld('tonCorecturi'),sent=ld('tonTrimise'),now=Date.now(),byL={};A.forEach(function(a,i){byL[a.l]=i});
-// trimise deja: dispar când ajung pe site (corectura ta e în date) sau după 3 zile
-for(var l in sent){var i=byL[l];if((i!=null&&A[i].s==='m'&&(sent[l].t==='auto'||A[i].k===sent[l].t))||now-sent[l].ts>3*864e5||(sent[l].t==='auto'&&i!=null&&A[i].s!=='m'))delete sent[l]}
+var pend=ld('tonCorecturi'),sent=ld('tonTrimise'),noi=ld('tonEticheteNoi'),now=Date.now(),byL={};A.forEach(function(a,i){byL[a.l]=i});
+// etichetele adăugate de tine („Adaugă nou”) apar în liste până ajung pe site
+['subiecte','narative'].forEach(function(k){(noi[k]||[]).forEach(function(e){if(T.et[k].indexOf(e)<0)T.et[k].push(e)})});
+// trimise deja: dispar când ajung pe site sau după 3 zile
+for(var l in sent){var i=byL[l],q=sent[l],a=i!=null?A[i]:null,ok=!a?false:
+ (!q.t||((q.t==='auto')?a.s!=='m':(a.s==='m'&&a.k===q.t)))&&(!(q.su||q.na)||a.es==='m');if(ok||now-q.ts>3*864e5)delete sent[l]}
 for(var l2 in pend){if(byL[l2]==null)delete pend[l2]}sv('tonTrimise',sent);sv('tonCorecturi',pend);
 function cor(a){return pend[a.l]||sent[a.l]}
-function eff(a){var p=cor(a);return p&&p.t!=='auto'?p.t:a.k}
+function eff(a){var p=cor(a);return p&&p.t&&p.t!=='auto'?p.t:a.k}
+function su(a){var p=cor(a);return p&&p.su?p.su:a.su}
+function na(a){var p=cor(a);return p&&p.na?p.na:a.na}
 function lim(z){if(!z)return '';var d=new Date(T.azi+'T12:00:00');d.setDate(d.getDate()-z);return d.toISOString().slice(0,10)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function href(u){return /^https?:\/\//i.test(u||'')?esc(u):'#'}
@@ -900,7 +912,7 @@ function run(){var l=lim(z),rows=[],mx=1;
   '<td><button class="tr-bar tr-barb" data-tip="'+tip+' · apasă ca să vezi știrile" '+at+' data-t="">'+bars(k,mx)+'</button></td><td class="n"><b>'+nb(k.neg,at,'neg')+'</b></td><td class="n">'+nb(k.neu,at,'neu')+'</td><td class="n">'+nb(k.poz,at,'poz')+'</td><td class="n">'+nb(k.t,at,'')+'</td>'+
   '<td class="n"><span class="tr-idx '+(ix<0?'neg':ix>0?'poz':'')+'">'+(ix>0?'+':'')+ix+'</span></td></tr>'}).join('')||'<tr><td colspan="8" class="muted">Nicio știre în perioada aleasă.</td></tr>';
  info.textContent=rows.length+' persoane cu știri '+(z?'în ultimele '+z+' zile':'în toată perioada monitorizată')+'. Ordonat după numărul de știri negative. Apasă pe un număr ca să vezi știrile.';
- surse();antrenat();detalii();bara()}
+ surse();etich();antrenat();detalii();bara()}
 function surse(){var S={},ix=inPer();ix.forEach(function(i){var a=A[i],t=eff(a),v={};a.u.forEach(function(u){if(v[u[0]])return;v[u[0]]=1;
   var s=S[u[0]]||(S[u[0]]={n:u[0],r:u[2],neg:0,neu:0,poz:0,t:0});s[t]++;s.t++})});
  var L=Object.keys(S).map(function(k){return S[k]}).sort(function(a,b){return b.neg-a.neg||b.t-a.t||a.n.localeCompare(b.n)}),mx=1;
@@ -908,53 +920,83 @@ function surse(){var S={},ix=inPer();ix.forEach(function(i){var a=A[i],t=eff(a),
  document.getElementById('trs').innerHTML=(srcAll?L:L.slice(0,15)).map(function(s){var at='data-src="'+esc(s.n)+'"';
   return '<tr'+(F&&F.src===s.n&&!F.pid?' class="sel"':'')+'><td>'+esc(s.n)+(s.r?' <span class="chip tr-rus">presă de stat rusă</span>':'')+'</td><td><div class="tr-bar">'+bars(s,mx)+'</div></td>'+
   '<td class="n"><b>'+nb(s.neg,at,'neg')+'</b></td><td class="n">'+nb(s.neu,at,'neu')+'</td><td class="n">'+nb(s.poz,at,'poz')+'</td><td class="n">'+nb(s.t,at,'')+'</td></tr>'}).join('')||'<tr><td colspan="6" class="muted">Nicio știre în perioada aleasă.</td></tr>'}
-function motiv(a){var p=cor(a);if(p)return pend[a.l]?'✎ corectat de tine (netrimis)':'⏳ trimis spre învățare';
- if(a.s==='m')return '✔ corectat de tine';if(a.s==='a')return 'Claude · încredere '+String(a.c).replace('.',',');
+function etich(){var N={},S={},ix=inPer();ix.forEach(function(i){var a=A[i],t=eff(a);
+  na(a).forEach(function(e){N[e]=(N[e]||0)+1});su(a).forEach(function(e){var s=S[e]||(S[e]={neg:0,neu:0,poz:0});s[t]++})});
+ document.getElementById('trn').innerHTML=Object.keys(N).sort(function(a,b){return N[b]-N[a]||a.localeCompare(b)}).map(function(e){
+  return '<tr><td>'+esc(e)+'</td><td class="n">'+nb(N[e],'data-na="'+esc(e)+'"','')+'</td></tr>'}).join('')||'<tr><td colspan="2" class="muted">Niciun narativ în perioada aleasă.</td></tr>';
+ document.getElementById('trsu').innerHTML=Object.keys(S).sort(function(a,b){return (S[b].neg+S[b].neu+S[b].poz)-(S[a].neg+S[a].neu+S[a].poz)||a.localeCompare(b)}).map(function(e){var at='data-su="'+esc(e)+'"';
+  return '<tr><td>'+esc(e)+'</td><td class="n">'+nb(S[e].neg,at,'neg')+'</td><td class="n">'+nb(S[e].neu,at,'neu')+'</td><td class="n">'+nb(S[e].poz,at,'poz')+'</td></tr>'}).join('')||'<tr><td colspan="4" class="muted">Încă niciun subiect (le propune Claude la următoarea monitorizare).</td></tr>'}
+function motiv(a){var p=cor(a);if(p&&p.t)return pend[a.l]?'✎ ton corectat de tine (netrimis)':'⏳ trimis spre învățare';
+ if(a.s==='m')return '✔ ton corectat de tine';if(a.s==='a')return 'Claude · încredere '+String(a.c).replace('.',',');
  return 'automat, după cuvinte'+(a.w?': '+a.w:' (niciun cuvânt-cheie găsit)')}
+function etRand(i){var a=A[i],s=su(a),n=na(a),p=cor(a),src=p&&(p.su||p.na)?(pend[a.l]?'✎ netrimis':'⏳ trimis'):a.es==='m'?'✔ puse de tine':a.es==='a'?'propuse de Claude':'';
+ return '<div class="tr-et">'+s.map(function(e){return '<span class="tr-su">'+esc(e)+'</span>'}).join('')+n.map(function(e){return '<span class="tr-na">'+esc(e)+'</span>'}).join('')+
+  '<button class="tr-ed" data-ed="'+i+'">'+(s.length||n.length?'Subiecte ('+s.length+') · Narative ('+n.length+') ▾':'Subiecte și narative ▾')+'</button>'+(src?' <span class="muted small">'+src+'</span>':'')+'</div>'+
+  (deschise[i]?editor(i):'')}
+function editor(i){var a=A[i],s=su(a),n=na(a);function grup(k,cur,cls,titlu){return '<div class="tr-eg"><b class="small">'+titlu+'</b><div>'+
+  T.et[k].map(function(e){return '<button class="'+cls+(cur.indexOf(e)>=0?' on':'')+'" data-tg="'+i+'" data-k="'+k+'" data-e="'+esc(e)+'">'+esc(e)+'</button>'}).join('')+
+  '</div><div class="tr-add"><input placeholder="Adaugă nou…" data-in="'+i+'" data-k="'+k+'" maxlength="80"><button data-add="'+i+'" data-k="'+k+'">+</button></div></div>'}
+ return '<div class="tr-edp">'+grup('subiecte',s,'tr-su','Subiecte')+grup('narative',n,'tr-na','Narative (doar dacă textul le promovează)')+'</div>'}
 function item(i){var a=A[i],t=eff(a),p=cor(a);
  var pubs=a.u.map(function(u){return '<a href="'+href(u[1])+'" target="_blank" rel="noopener">'+esc(u[0])+'</a>'+(u[2]?' <span class="tr-rus">(presă de stat rusă)</span>':'')}).join(' · ');
- return '<li class="tr-it"><div><span class="tr-dot '+t+'"></span><span class="muted small">'+dmy(a.d)+'</span> '+
+ return '<li class="tr-it"><div class="tr-top"><div><span class="tr-dot '+t+'"></span><span class="muted small">'+dmy(a.d)+'</span> '+
   '<a href="'+href(a.l)+'" target="_blank" rel="noopener"><b>'+esc(a.t)+'</b></a>'+(a.tg?' <span class="muted small">(Telegram, neverificat)</span>':'')+
   (a.o&&a.o!==a.t?'<div class="small muted">Original: '+esc(a.o)+'</div>':'')+
   '<div class="small muted">'+pubs+' · despre '+esc(a.n.join(', '))+' · <i>'+esc(motiv(a))+'</i></div></div>'+
   '<div class="tr-tb" role="group" aria-label="Ton corect">'+['neg','neu','poz'].map(function(v){return '<button data-i="'+i+'" data-v="'+v+'" class="'+v+(t===v?' on':'')+'">'+ET[v]+'</button>'}).join('')+
-  (p||a.s==='m'?'<button data-i="'+i+'" data-v="'+(p?'undo':'auto')+'" class="ux" title="'+(p?'Anulează corectura netrimisă':'Renunță la corectura ta: tonul revine automat')+'">'+(p?'Anulează':'Automat')+'</button>':'')+'</div></li>'}
-function detalii(){if(!F){det.hidden=true;return}var ix=inPer().filter(function(i){var a=A[i];
-  if(F.pid&&!T.p[F.pid].d.some(function(e){return e[2]===i}))return false;
-  if(F.src&&!a.u.some(function(u){return u[0]===F.src}))return false;return true});
+  (pend[a.l]?'<button data-i="'+i+'" data-v="undo" class="ux" title="Anulează corecturile netrimise">Anulează</button>':a.s==='m'&&!p?'<button data-i="'+i+'" data-v="auto" class="ux" title="Renunță la corectura ta: tonul revine automat">Automat</button>':'')+'</div></div>'+
+  etRand(i)+'</li>'}
+function potriveste(i){var a=A[i];
+ if(F.pid&&!T.p[F.pid].d.some(function(e){return e[2]===i}))return false;
+ if(F.src&&!a.u.some(function(u){return u[0]===F.src}))return false;
+ if(F.na&&na(a).indexOf(F.na)<0)return false;if(F.su&&su(a).indexOf(F.su)<0)return false;return true}
+function detalii(){if(!F){det.hidden=true;return}var ix=inPer().filter(potriveste);
  var k={neg:0,neu:0,poz:0};ix.forEach(function(i){k[eff(A[i])]++});
  var L=ix.filter(function(i){return !F.t||eff(A[i])===F.t}).sort(function(x,y){return A[y].d.localeCompare(A[x].d)});
- var S={};if(F.pid)L.forEach(function(i){var v={};A[i].u.forEach(function(u){if(!v[u[0]]){v[u[0]]=1;S[u[0]]=(S[u[0]]||0)+1}})});
- var titlu=(F.pid?esc(T.p[F.pid].n):'')+(F.pid&&F.src?' · ':'')+(F.src?'sursa '+esc(F.src):'');
+ var S={};if(F.pid||F.na||F.su)L.forEach(function(i){var v={};A[i].u.forEach(function(u){if(!v[u[0]]){v[u[0]]=1;S[u[0]]=(S[u[0]]||0)+1}})});
+ var titlu=[F.pid?esc(T.p[F.pid].n):'',F.na?'narativ: '+esc(F.na):'',F.su?'subiect: '+esc(F.su):'',F.src?'sursa '+esc(F.src):''].filter(Boolean).join(' · ');
  det.innerHTML='<div class="tr-dh"><b>'+titlu+'</b> <span class="muted small">· '+(z?'ultimele '+z+' zile':'toată perioada')+'</span><button class="tr-x" data-close aria-label="Închide">×</button></div>'+
   '<div class="tr-per">'+['','neg','neu','poz'].map(function(t){return '<button class="yr'+(F.t===t?' on':'')+'" data-ft="'+t+'">'+(t?(t==='neg'?'Negative':t==='neu'?'Neutre':'Pozitive')+' ('+k[t]+')':'Toate ('+(k.neg+k.neu+k.poz)+')')+'</button>'}).join('')+'</div>'+
-  (F.pid&&Object.keys(S).length?'<div class="small tr-src">Surse'+(F.t?' ('+NM[F.t]+')':'')+': '+Object.keys(S).sort(function(a,b){return S[b]-S[a]||a.localeCompare(b)}).map(function(s){return '<button class="chip'+(F.src===s?' on':'')+'" data-fs="'+esc(s)+'">'+esc(s)+' · '+S[s]+'</button>'}).join('')+(F.src?' <button class="chip" data-fs="">toate sursele</button>':'')+'</div>':'')+
+  (Object.keys(S).length?'<div class="small tr-src">Surse'+(F.t?' ('+NM[F.t]+')':'')+': '+Object.keys(S).sort(function(a,b){return S[b]-S[a]||a.localeCompare(b)}).map(function(s){return '<button class="chip'+(F.src===s?' on':'')+'" data-fs="'+esc(s)+'">'+esc(s)+' · '+S[s]+'</button>'}).join('')+(F.src?' <button class="chip" data-fs="">toate sursele</button>':'')+'</div>':'')+
   '<ul class="tr-list">'+(L.map(item).join('')||'<li class="muted">Nicio știre.</li>')+'</ul>';det.hidden=false}
-function antrenat(){var ix=inPer().filter(function(i){return A[i].s!=='m'&&!cor(A[i])}).sort(function(x,y){return A[x].c-A[y].c||A[y].d.localeCompare(A[x].d)});
+function antrenat(){var ix=inPer().filter(function(i){var p=cor(A[i]);return A[i].s!=='m'&&!(p&&p.t)}).sort(function(x,y){return A[x].c-A[y].c||A[y].d.localeCompare(A[x].d)});
  document.getElementById('tram').hidden=ix.length<=antN;
  document.getElementById('tra').innerHTML=ix.slice(0,antN).map(function(i){var a=A[i],t=eff(a);
   return '<tr><td>'+esc(a.n.join(', '))+'</td><td class="n">'+dmy(a.d)+'</td><td class="n">'+String(a.c.toFixed(2)).replace('.',',')+'</td><td><span class="tr-dot '+t+'"></span>'+ET[t]+
   '<div class="small muted">'+(a.s==='a'?'Claude':'cuvinte-cheie')+'</div></td><td class="tr-fr"><a href="'+href(a.l)+'" target="_blank" rel="noopener">'+esc(a.t)+'</a>'+(a.o&&a.o!==a.t?'<div class="small muted">'+esc(a.o)+'</div>':'')+
   '<div class="small muted">'+esc(a.u[0][0])+(a.u[0][2]?' <span class="tr-rus">(presă de stat rusă)</span>':'')+(a.u.length>1?' și încă '+(a.u.length-1):'')+'</div></td>'+
   '<td><select data-sel="'+i+'" aria-label="Ton corect">'+['neg','neu','poz'].map(function(v){return '<option value="'+v+'"'+(v===t?' selected':'')+'>'+ET[v]+'</option>'}).join('')+'</select></td>'+
-  '<td><button class="tr-save" data-save="'+i+'">Salvează</button></td></tr>'}).join('')||'<tr><td colspan="7" class="muted">Nimic de antrenat în perioada aleasă.</td></tr>'}
+  '<td class="tr-etc">'+etRand(i)+'</td><td><button class="tr-save" data-save="'+i+'">Salvează</button></td></tr>'}).join('')||'<tr><td colspan="8" class="muted">Nimic de antrenat în perioada aleasă.</td></tr>'}
 function bara(){var n=Object.keys(pend).length,m=Object.keys(sent).length;
  if(!n&&!m){bar.hidden=true;return}bar.hidden=false;
- bar.innerHTML=n?'<span><b>'+n+'</b> '+(n===1?'corectură salvată':'corecturi salvate')+' pe acest dispozitiv, netrimise.</span>'+
+ bar.innerHTML=n?'<span><b>'+n+'</b> '+(n===1?'știre corectată':'știri corectate')+' pe acest dispozitiv, netrimise.</span>'+
   '<button class="tr-save" data-send>Trimite spre învățare ↗</button><button class="ux" data-drop>Renunță</button>'+
   '<div class="small">Se deschide GitHub cu mesajul pregătit: apasă acolo <b>Create</b> (sau „Submit new issue”). Restul se face singur; site-ul se actualizează în câteva minute.</div>'
   :'<span>⏳ '+m+' '+(m===1?'corectură trimisă':'corecturi trimise')+'; apar pe site după actualizare (câteva minute).</span>'}
 function trimite(){var L=Object.keys(pend),lot=[],url='',base='https://github.com/'+T.repo+'/issues/new?title='+encodeURIComponent('Corectură ton ('+L.length+')')+'&body=';
- function mk(x){return base+encodeURIComponent('Corecturi de ton trimise din pagina „Trend știri”. Apasă Create: restul se face singur.\n\n```json\n'+JSON.stringify(x,null,0)+'\n```')}
- for(var j=0;j<L.length;j++){var nx=lot.concat([{link:L[j],ton:ETF[pend[L[j]].t]}]),u=mk(nx);if(u.length>7000&&lot.length)break;lot=nx;url=u}
- window.open(url,'_blank','noopener');lot.forEach(function(c){sent[c.link]={t:pend[c.link].t,ts:Date.now()};delete pend[c.link]});
+ function mk(x){return base+encodeURIComponent('Corecturi trimise din pagina „Trend știri”. Apasă Create: restul se face singur.\n\n```json\n'+JSON.stringify(x,null,0)+'\n```')}
+ function el(l){var p=pend[l],o={link:l};if(p.t)o.ton=ETF[p.t];if(p.su)o.subiecte=p.su;if(p.na)o.narative=p.na;return o}
+ for(var j=0;j<L.length;j++){var nx=lot.concat([el(L[j])]),u=mk(nx);if(u.length>7000&&lot.length)break;lot=nx;url=u}
+ window.open(url,'_blank','noopener');lot.forEach(function(c){var p=pend[c.link];sent[c.link]={t:p.t,su:p.su,na:p.na,ts:Date.now()};delete pend[c.link]});
  sv('tonCorecturi',pend);sv('tonTrimise',sent);run();
  if(Object.keys(pend).length)bar.insertAdjacentHTML('beforeend','<div class="small"><b>Mai sunt '+Object.keys(pend).length+'</b> (prea multe pentru un singur mesaj): după ce apeși Create, apasă din nou „Trimite”.</div>')}
-function setc(i,v){var a=A[i];if(v==='undo'){delete pend[a.l]}else{pend[a.l]={t:v,ts:Date.now()}}sv('tonCorecturi',pend);run()}
+function pd(i){var a=A[i];return pend[a.l]||(pend[a.l]={ts:Date.now()})}
+function salv(){sv('tonCorecturi',pend);run()}
+function setc(i,v){var a=A[i];if(v==='undo'){delete pend[a.l]}else{pd(i).t=v}salv()}
+function toggle(i,k,e){var a=A[i],p=pd(i),key=k==='subiecte'?'su':'na',cur=(p[key]||(k==='subiecte'?su(a):na(a))).slice(),j=cur.indexOf(e);
+ if(j>=0)cur.splice(j,1);else cur.push(e);p[key]=cur;salv()}
+function adauga(i,k){var inp=document.querySelector('input[data-in="'+i+'"][data-k="'+k+'"]'),e=(inp&&inp.value||'').replace(/\s+/g,' ').trim().slice(0,80);if(!e)return;
+ if(T.et[k].indexOf(e)<0){T.et[k].push(e);(noi[k]=noi[k]||[]).push(e);sv('tonEticheteNoi',noi)}
+ var p=pd(i),key=k==='subiecte'?'su':'na',cur=(p[key]||(k==='subiecte'?su(A[i]):na(A[i]))).slice();if(cur.indexOf(e)<0)cur.push(e);p[key]=cur;salv()}
+document.addEventListener('keydown',function(ev){var t=ev.target;if(ev.key==='Enter'&&t.dataset&&t.dataset.in!=null){ev.preventDefault();adauga(+t.dataset.in,t.dataset.k)}});
 document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('button');if(!b)return;
  if(b.dataset.v){setc(+b.dataset.i,b.dataset.v);return}
- if(b.dataset.save!=null){var s=document.querySelector('select[data-sel="'+b.dataset.save+'"]');setc(+b.dataset.save,s.value);return}
- if(b.dataset.pid!=null||b.dataset.src!=null){F={pid:b.dataset.pid||'',src:b.dataset.src||'',t:b.dataset.t||''};run();det.scrollIntoView({behavior:'smooth',block:'start'});return}
+ if(b.dataset.ed!=null){deschise[b.dataset.ed]=!deschise[b.dataset.ed];run();return}
+ if(b.dataset.tg!=null){toggle(+b.dataset.tg,b.dataset.k,b.dataset.e);return}
+ if(b.dataset.add!=null){adauga(+b.dataset.add,b.dataset.k);return}
+ if(b.dataset.save!=null){var s=document.querySelector('select[data-sel="'+b.dataset.save+'"]'),i=+b.dataset.save,a=A[i],p=pd(i);
+  p.t=s.value;if(!p.su)p.su=su(a).slice();if(!p.na)p.na=na(a).slice();delete deschise[i];salv();return}
+ if(b.dataset.pid!=null||b.dataset.src!=null||b.dataset.na!=null||b.dataset.su!=null){F={pid:b.dataset.pid||'',src:b.dataset.src||'',na:b.dataset.na||'',su:b.dataset.su||'',t:b.dataset.t||''};run();det.scrollIntoView({behavior:'smooth',block:'start'});return}
  if(b.dataset.ft!=null){F.t=b.dataset.ft;detalii();return}
  if(b.dataset.fs!=null){F.src=b.dataset.fs;detalii();return}
  if(b.hasAttribute('data-close')){F=null;run();return}

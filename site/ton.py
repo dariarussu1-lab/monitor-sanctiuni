@@ -68,6 +68,9 @@ MANUAL = {}   # link -> ton, corecturile tale
 AI = {}       # link -> ton, după Claude Haiku (cu corecturile tale ca exemple)
 INVATAT = {}  # ton -> [expresii normalizate] învățate din corecturile tale
 INCREDERE = {}  # link -> încrederea lui Claude (0–1)
+ETICHETE = {"subiecte": [], "narative": []}  # listele din site/continut/etichete.json
+ET_MANUAL = {}  # link -> {"subiecte": […], "narative": […]} puse de tine
+ET_AI = {}      # link -> {"subiecte": […], "narative": […]} propuse de Claude
 
 
 def _json(path):
@@ -88,12 +91,32 @@ def ton_din(v):
 
 def incarca_manual(cont_dir):
     """Corecturile tale, rezultatele lui Claude și expresiile învățate (fișierele lipsă = nimic)."""
-    global MANUAL, AI, INVATAT, INCREDERE
+    global MANUAL, AI, INVATAT, INCREDERE, ETICHETE, ET_MANUAL, ET_AI
     MANUAL = {k: t for k, t in ((k, ton_din(v)) for k, v in _json(os.path.join(cont_dir, "ton_manual.json")).items()
                                  if not k.startswith("_")) if t}
     ai = {k: v for k, v in _json(os.path.join(cont_dir, "ton_ai.json")).items() if not k.startswith("_")}
     AI = {k: t for k, t in ((k, ton_din(v)) for k, v in ai.items()) if t}
     INCREDERE = {k: float(v.get("incredere", 0.5)) for k, v in ai.items() if isinstance(v, dict)}
+    et = _json(os.path.join(cont_dir, "etichete.json"))
+    ETICHETE = {k: [str(e) for e in (et.get(k) or [])] for k in ("subiecte", "narative")}
+    man = {k: v for k, v in _json(os.path.join(cont_dir, "ton_manual.json")).items() if not k.startswith("_")}
+    ET_MANUAL = {k: _et(v) for k, v in man.items() if isinstance(v, dict) and ("subiecte" in v or "narative" in v)}
+    ET_AI = {k: _et(v) for k, v in ai.items() if isinstance(v, dict) and ("subiecte" in v or "narative" in v)}
+
+
+def _et(v):
+    return {k: [str(e) for e in (v.get(k) or []) if isinstance(e, str)] for k in ("subiecte", "narative")}
+
+
+def etichete(x):
+    """(subiecte, narative, sursa): „m” = puse de tine, „a” = propuse de Claude, "" = niciuna."""
+    grup = [x] + list(x.get("_alte") or [])
+    for d, src in ((ET_MANUAL, "m"), (ET_AI, "a")):
+        for y in grup:
+            if y.get("link") in d:
+                e = d[y["link"]]
+                return e["subiecte"], e["narative"], src
+    return [], [], ""
     inv = _json(os.path.join(cont_dir, "ton_invatat.json"))
     INVATAT = {t: [_norm(e.get("expresie", "") if isinstance(e, dict) else e) for e in (inv.get(t) or [])]
                for t in ("neg", "neu", "poz")}
@@ -285,6 +308,19 @@ button.tr-save{font:700 13px var(--font,inherit);border:0;border-radius:10px;pad
 .tr-bar2{position:sticky;bottom:10px;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:#0f172a;color:#fff;border-radius:14px;padding:10px 14px;margin:18px 0;box-shadow:0 12px 30px -12px rgba(15,23,42,.6)}
 .tr-bar2 .small{flex-basis:100%;color:#cbd5e1}.tr-bar2 .ux{background:none;border:1px solid #475569;color:#e2e8f0;border-radius:10px;padding:6px 12px;cursor:pointer;font:inherit;font-size:13px}
 @media (max-width:640px){.tr-it{flex-direction:column}.tr-ant th:nth-child(1),.tr-ant td:nth-child(1),.tr-ant th:nth-child(4),.tr-ant td:nth-child(4){display:none}}
+.tr-it{display:block}.tr-top{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}.tr-top>div:first-child{min-width:0;flex:1}
+.tr-et{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:6px}
+.tr-su,.tr-na{display:inline-block;white-space:normal;text-align:left;font:600 11.5px var(--font,inherit);border-radius:999px;padding:3px 9px;border:1.5px solid transparent}
+span.tr-su{background:#eef2ff;color:#3730a3}span.tr-na{background:#fff1f2;color:#9f1239}
+button.tr-su,button.tr-na{background:#fff;border-color:#cbd5e1;color:#334155;cursor:pointer;margin:0 4px 4px 0}
+button.tr-su.on{background:#6366f1;border-color:#6366f1;color:#fff}button.tr-na.on{background:#e11d48;border-color:#e11d48;color:#fff}
+button.tr-ed{font:600 12px var(--font,inherit);background:#fff;border:1.5px solid #c7d2fe;color:#4338ca;border-radius:999px;padding:3px 10px;cursor:pointer}
+.tr-edp{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:#f8fafc;border:1px solid var(--line2);border-radius:12px;padding:10px 12px;margin-top:8px}
+.tr-eg>div{margin-top:6px}.tr-add{display:flex;gap:6px}.tr-add input{flex:1;min-width:0;font:inherit;font-size:13px;border:1px solid #cbd5e1;border-radius:10px;padding:5px 9px}
+.tr-add button{border:1px solid #c7d2fe;background:#fff;color:#4338ca;border-radius:10px;padding:0 11px;font-weight:700;cursor:pointer}
+.tr-ant td.tr-etc{min-width:240px;max-width:420px;white-space:normal}.tr-ant .tr-edp{grid-template-columns:1fr}
+.tr-2col{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
+@media (max-width:760px){.tr-edp,.tr-2col{grid-template-columns:1fr}.tr-top{flex-direction:column}}
 .tr-idx{font-weight:700}.tr-idx.neg{color:#b42324}.tr-idx.poz{color:#1b5fb4}
 """
 
