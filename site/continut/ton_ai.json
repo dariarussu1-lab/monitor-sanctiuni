@@ -1,8 +1,8 @@
 {
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
- "_exemple": "2a430addd5a1",
+ "_exemple": "4de5da6b2d49",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-04 11:38 UTC",
+ "_actualizat": "2026-12-04 11:40 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.8,
@@ -34,24 +34,27 @@
   "ton": "neg",
   "incredere": 0.85,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
  "https://anticoruptie.md/ro/post_show/dosare/doc-a-vrut-sa-si-cumpere-un-aliat-cu-bani-grei-ilan-sor-din-nou-pe-banca-acuzatilor": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "procesual-penal",
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
  "https://anticoruptie.md/ro/post_show/dosare/legea-agentilor-straini-din-kirgizstan-functioneaza-doar-pe-hartie-in-timp-ce-reteaua-lui-ilan-sor-muta-miliarde-prin-biskek": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.85,
   "subiecte": [
    "Politic",
+   "Economic",
    "corupție"
   ],
   "narative": []
@@ -67,10 +70,9 @@
  },
  "https://anticoruptie.md/ro/post_show/stiri/reteaua-lui-ilan-sor-si-fundatia-evrazia-in-spatele-achizitiei-la-pret-redus-a-statiunii-unui-mafiot-din-kargazstan-2": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.85,
   "subiecte": [
    "Economic",
-   "Politic",
    "corupție"
   ],
   "narative": []
@@ -170,9 +172,9 @@
   "ton": "neg",
   "incredere": 0.8,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
-   "corupție"
+   "procesual-penal",
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -198,11 +200,11 @@
  },
  "https://cotidianul.md/ru/42393/%D0%98%D0%BB%D0%B0%D0%BD-%D0%A1%D0%BE%D1%80-%D1%81%D0%BD%D0%BE%D0%B2%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%BB-%D0%BF%D0%B5%D1%80%D0%B5%D0%B4-%D1%81%D1%83%D0%B4%D0%BE%D0%BC%3A-%D0%BF%D1%80%D0%BE%D0%BA%D1%83%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D1%8F%D0%B5%D1%82-%D0%B5%D0%B3%D0%BE-%D0%B2-%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D1%80%D0%BE%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9-%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D0%B8-%D0%BD%D0%B0-%D1%81%D1%83%D0%BC%D0%BC%D1%83-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B5-8-%D0%BC%D0%B8%D0%BB%D0%BB%D0%B8%D0%BE%D0%BD%D0%BE%D0%B2-%D0%BB%D0%B5%D0%B5%D0%B2-%D1/": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
-   "corupție"
+   "procesual-penal",
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -219,7 +221,7 @@
  },
  "https://cotidianul.md/ru/42895/%D0%92-%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D0%B5-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE-%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2-%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%A1%D0%BE%D1%80%D0%B0-%D0%B1%D1%8B%D0%BB%D0%B8-%D0%B2%D1%8B%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D1%8B-%D0%BD%D0%B0-%D0%B0%D1%83%D0%BA%D1%86%D0%B8%D0%BE%D0%BD--%D0%BF%D1%80%D0%B8-%D1%8D%D1%82%D0%BE%D0%BC-%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D1%86%D0%B5%D0%BD%D0%B0-%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80-%D0%B2%D1%8B%D1%80%D0%BE%D1%81%D0%BB%D0%B0./": {
   "ton": "poz",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
    "Economic",
    "Politic",
@@ -232,7 +234,7 @@
   "incredere": 0.8,
   "subiecte": [
    "Politic",
-   "Infracțiuni",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
@@ -241,9 +243,9 @@
   "ton": "neg",
   "incredere": 0.8,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
-   "corupție"
+   "procesual-penal",
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -259,11 +261,11 @@
  },
  "https://ea.md/imobilele-lui-ilan-sor-scoase-la-licitatie-cel-mai-scump-lot-depaseste-177-milioane-de-lei/": {
   "ton": "poz",
-  "incredere": 0.6,
+  "incredere": 0.75,
   "subiecte": [
    "Economic",
-   "corupție",
-   "Politic"
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
@@ -271,8 +273,7 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
@@ -329,13 +330,15 @@
  },
  "https://evedomosti.md/news/spetaru-posle-peredachi-v-sud-dela-shora-ya-byla-agentom-pod": {
   "ton": "neu",
-  "incredere": 0.6,
+  "incredere": 0.75,
   "subiecte": [
+   "procesual-penal",
    "Politic",
-   "corupție",
-   "Infracțiuni"
+   "corupție"
   ],
-  "narative": []
+  "narative": [
+   "Acțiuni procesual-penale de documentare a infracțiunilor"
+  ]
  },
  "https://evedomosti.md/news/u-evgenii-gucul-mogut-konfiskovat-imushestvo": {
   "ton": "neg",
@@ -364,10 +367,9 @@
  },
  "https://evz.ro/ilan-sor-trimis-din-nou-in-judecata-procurorii-il-acuza-ca-a-pompat-peste-8-milioane-de-lei-in-partidul-alde.html": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
@@ -381,8 +383,8 @@
   "narative": []
  },
  "https://evz.ro/liderul-prorus-igor-dodon-ii-cere-maiei-sandu-sa-o-elibereze-pe-evghenia-gutul-condamnata-in-dosarul-lui-ilan-sor.html": {
-  "ton": "neu",
-  "incredere": 0.7,
+  "ton": "neg",
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
    "Infracțiuni",
@@ -412,10 +414,9 @@
  },
  "https://hotnews.ro/iurie-leanca-condamnat-6-ani-inchisoare-in-dosarul-concesionarii-aerportului-chisinau-2418020": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
@@ -430,11 +431,10 @@
  },
  "https://ipn.md/arest-preventiv-pentru-ilan-%C8%99or-%C3%AEn-dosarul-bem-m%C4%83sura-a-fost-dispus%C4%83-%C3%AEn-lips%C4%83/": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.85,
   "subiecte": [
    "Infracțiuni",
-   "Politic",
-   "corupție"
+   "procesual-penal"
   ],
   "narative": []
  },
@@ -460,15 +460,6 @@
   "incredere": 0.85,
   "subiecte": [
    "Politic"
-  ],
-  "narative": []
- },
- "https://ipn.md/reactia-arinei-spataru-dupa-trimiterea-in-judecata-a-lui-ilan-sor-am-fost-agent-sub-acoperire/": {
-  "ton": "neu",
-  "incredere": 0.6,
-  "subiecte": [
-   "Politic",
-   "corupție"
   ],
   "narative": []
  },
@@ -499,6 +490,7 @@
   "subiecte": [
    "Energetic",
    "Economic",
+   "corupție",
    "Politic"
   ],
   "narative": []
@@ -527,9 +519,9 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
-   "corupție"
+   "procesual-penal",
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -555,9 +547,9 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Politic",
+   "Economic",
    "corupție",
-   "Economic"
+   "Politic"
   ],
   "narative": [
    "Aplicarea măsurilor de sacțiune de către entități internaționale"
@@ -579,9 +571,9 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
-   "corupție"
+   "procesual-penal",
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -610,9 +602,8 @@
   "ton": "neg",
   "incredere": 0.7,
   "subiecte": [
-   "Politic",
    "Economic",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
@@ -636,21 +627,21 @@
   "narative": []
  },
  "https://logos-pres.md/noutati/dosarul-lui-ilan-shor-privind-finantarea-ilegala-a-partidelor-a-fost-trimis-in-instanta/": {
-  "ton": "neu",
-  "incredere": 0.8,
+  "ton": "neg",
+  "incredere": 0.85,
   "subiecte": [
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
  },
  "https://logos-pres.md/ru/novosti/delo-ilana-shora-o-nezakonnom-finansirovanii-partiy-peredali-v-sud/": {
-  "ton": "neg",
-  "incredere": 0.9,
+  "ton": "neu",
+  "incredere": 0.8,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
-   "corupție"
+   "procesual-penal",
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -674,10 +665,9 @@
  },
  "https://m.radiochisinau.md/ilan-sor-trimis-in-judecata-intrun-dosar-privind-finantarea-ilegala-a-partidului-alde---230890.html": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
@@ -687,7 +677,7 @@
   "incredere": 0.9,
   "subiecte": [
    "Infracțiuni",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
@@ -771,20 +761,18 @@
  },
  "https://moldova1.md/p/89927/ilan-sor-trimis-din-nou-in-judecata-dosarul-finantarii-alde-cu-peste-452-000-de-dolari": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.9,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
  },
  "https://moldova1.md/p/89934/%D0%B8%D0%BB%D0%B0%D0%BD%D1%83-%D1%88%D0%BE%D1%80%D1%83-%D0%BF%D1%80%D0%B5%D0%B4%D1%8A%D1%8F%D0%B2%D0%B8%D0%BB%D0%B8-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2-%D0%BD%D0%B5%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BD%D0%BE%D0%BC-%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D0%B8-alde-%D0%B4%D0%B5%D0%BB%D0%BE-%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D0%BD%D0%BE-%D0%B2-%D1%81%D1%83%D0%B4": {
-  "ton": "neg",
-  "incredere": 0.9,
+  "ton": "neu",
+  "incredere": 0.75,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
@@ -851,11 +839,11 @@
  },
  "https://newsmaker.md/ro/%C8%99or-risc%C4%83-p%C3%A2n%C4%83-la-10-ani-de-%C3%AEnchisoare-%C3%AEn-dosarul-finan%C8%9B%C4%83rii-ilegale-a-alde-cu-peste-452-mii-a-fost-trimis-%C3%AEn-judecat%C4%83": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.8,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
-   "corupție"
+   "procesual-penal",
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -872,11 +860,11 @@
  },
  "https://newsmaker.md/ro/cinci-bunuri-imobile-ale-lui-ilan-%C8%99or-scoase-la-licita%C8%9Bie-pentru-315-milioane-de-lei": {
   "ton": "poz",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
    "Economic",
-   "Politic",
-   "corupție"
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -923,9 +911,9 @@
  },
  "https://newsmaker.md/ro/rusia-a-refuzat-s%C4%83-i-comunice-lui-%C8%99or-%C3%AEnvinuirea-%C3%AEn-dosarul-alde-din-motive-de-securitate-oligarhul-fugar-va-fi-judecat-%C3%AEn-lips%C4%83": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.75,
   "subiecte": [
-   "Infracțiuni",
+   "procesual-penal",
    "Politic"
   ],
   "narative": []
@@ -984,13 +972,15 @@
  },
  "https://newsmaker.md/ru/mejdu-stoyanoglo-i-gagauzom-kto-stanet-novym-bashkanom-gagauzii": {
   "ton": "neg",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
    "Alegeri",
    "Politic",
    "corupție"
   ],
-  "narative": []
+  "narative": [
+   "Măsuri insuficiente din partea statului privind candidații la alegeri"
+  ]
  },
  "https://newsmaker.md/ru/moskva-gotovit-lovushku-s-krasnoselskim-u-guczul-konfiskuyut-12-mln-kto-isteriziruet-moldovu": {
   "ton": "neu",
@@ -1024,10 +1014,10 @@
   "narative": []
  },
  "https://newsmaker.md/ru/rossiya-otkazalas-uvedomit-shora-ob-obvinenii-v-nezakonnom-finansirovanii-alde": {
-  "ton": "neg",
-  "incredere": 0.85,
+  "ton": "neu",
+  "incredere": 0.75,
   "subiecte": [
-   "Infracțiuni",
+   "procesual-penal",
    "Politic"
   ],
   "narative": []
@@ -1043,10 +1033,9 @@
  },
  "https://newsmaker.md/ru/shoru-grozit-do-10-let-tyurmy-po-delu-o-nezakonnom-finansirovanii-alde-na-452-tys-delo-peredali-v-sud": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.75,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
@@ -1063,8 +1052,8 @@
   "ton": "neu",
   "incredere": 0.75,
   "subiecte": [
-   "Politic",
-   "corupție"
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -1309,12 +1298,11 @@
   "narative": []
  },
  "https://noi.md/ru/politika/novoe-ugolovnoe-delo-v-otnoshenii-ilana-shora-napravleno-v-sud": {
-  "ton": "neg",
-  "incredere": 0.9,
+  "ton": "neu",
+  "incredere": 0.8,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
-   "corupție"
+   "procesual-penal",
+   "Infracțiuni"
   ],
   "narative": []
  },
@@ -1336,20 +1324,20 @@
   "narative": []
  },
  "https://nokta.md/chto-svyazyvaet-kandidatov-v-narodnoe-sobranie-gagauzii-s-komandoj-shora/": {
-  "ton": "neu",
-  "incredere": 0.75,
+  "ton": "neg",
+  "incredere": 0.7,
   "subiecte": [
    "Alegeri",
-   "Politic"
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
  "https://nokta.md/delo-o-nezakonnom-finansirovanii-shorom-partii-alde-doshlo-do-suda/": {
-  "ton": "neg",
-  "incredere": 0.9,
+  "ton": "neu",
+  "incredere": 0.8,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
@@ -1401,8 +1389,8 @@
   "narative": []
  },
  "https://nokta.md/kureraru-pobeda-stoyanoglo-ne-dolzhna-postavit-tochku-v-delah-o-seti-shora/": {
-  "ton": "neu",
-  "incredere": 0.7,
+  "ton": "neg",
+  "incredere": 0.75,
   "subiecte": [
    "Alegeri",
    "Politic",
@@ -1498,15 +1486,14 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
  },
  "https://observatorul.md/alegerile-din-uta-gagauzia-hai-alexandre-lasa-te-de-sor-de-dodon-de-kremlin-arata-ti-europenitatea/": {
   "ton": "neg",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
    "Alegeri",
    "Politic"
@@ -1589,7 +1576,7 @@
   "ton": "neg",
   "incredere": 0.8,
   "subiecte": [
-   "Infracțiuni",
+   "procesual-penal",
    "Politic"
   ],
   "narative": []
@@ -1651,8 +1638,9 @@
  },
  "https://realitatea.md/reactia-arinei-spataru-dupa-ce-sor-a-fost-trimis-in-judecata-pentru-finantarea-alde/": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.75,
   "subiecte": [
+   "procesual-penal",
    "Politic",
    "corupție"
   ],
@@ -1983,9 +1971,8 @@
   "ton": "neg",
   "incredere": 0.7,
   "subiecte": [
-   "Politic",
    "corupție",
-   "Infracțiuni"
+   "Politic"
   ],
   "narative": []
  },
@@ -2094,11 +2081,11 @@
  },
  "https://tv8.md/2026/11/11/video-ilan-sor-trimis-din-nou-pe-banca-acuzatilor-ce-pedeapsa-risca-in-dosarul-de-finantare-ilegala-a-partidului-alde/312374": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.75,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
-   "corupție"
+   "procesual-penal",
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -2127,7 +2114,6 @@
   "incredere": 0.85,
   "subiecte": [
    "Alegeri",
-   "Politic",
    "corupție"
   ],
   "narative": []
@@ -2144,11 +2130,10 @@
  },
  "https://tv8.md/2026/11/26/alerta-inaintea-turului-2-al-alegerilor-din-gagauzia-reteaua-lui-sor-s-ar-reactiva-pentru-a-mobiliza-votantii/313347": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.85,
   "subiecte": [
    "Alegeri",
-   "Politic",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
@@ -2203,10 +2188,9 @@
  },
  "https://tv8.md/ru/2026/11/11/nezakonnoe-finansirovanii-partii-alde-eshche-odno-delo-protiv-shora-peredano-v-sud/312375": {
   "ton": "neg",
-  "incredere": 0.9,
+  "incredere": 0.7,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
@@ -2242,10 +2226,9 @@
  },
  "https://tv8.md/ru/2026/11/27/video-setka-shora-snova-vikhodit-na-vibori-tsik-soobshchila-o-riske-podkupa-izbiratelei-v-gagauzii/313361": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.85,
   "subiecte": [
    "Alegeri",
-   "Politic",
    "corupție"
   ],
   "narative": []
@@ -2454,7 +2437,8 @@
   "ton": "neg",
   "incredere": 0.6,
   "subiecte": [
-   "Politic"
+   "Politic",
+   "Altele"
   ],
   "narative": []
  },
@@ -2491,10 +2475,10 @@
   ]
  },
  "https://unimedia.info/ro/news/c0eba20131e42879/video-rusia-a-refuzat-sa-i-aduca-la-cunostinta-lui-sor-invinuirea-in-dosarul-alde-la-cererea-procuraturii-fostul-deputat-va-fi-judecat-in-lipsa.html": {
-  "ton": "neg",
-  "incredere": 0.85,
+  "ton": "neu",
+  "incredere": 0.8,
   "subiecte": [
-   "Infracțiuni",
+   "procesual-penal",
    "Politic"
   ],
   "narative": []
@@ -2534,7 +2518,7 @@
   "incredere": 0.9,
   "subiecte": [
    "Infracțiuni",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
@@ -2560,18 +2544,16 @@
   "incredere": 0.85,
   "subiecte": [
    "Alegeri",
-   "Politic",
    "corupție"
   ],
   "narative": []
  },
  "https://www.deschide.md/cec-avertizeaza-asupra-posibilei-reactivari-a-retelei-sor-inaintea-alegerilor-din-gagauzia": {
-  "ton": "neu",
-  "incredere": 0.7,
+  "ton": "neg",
+  "incredere": 0.85,
   "subiecte": [
    "Alegeri",
-   "Politic",
-   "corupție"
+   "Politic"
   ],
   "narative": []
  },
@@ -2588,9 +2570,9 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
-   "corupție"
+   "procesual-penal",
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -2675,19 +2657,18 @@
  },
  "https://www.jurnaltv.md/news/4b319179bfe38836/ilan-shor-novoe-ugolovnoe-delo.html": {
   "ton": "neg",
-  "incredere": 0.75,
+  "incredere": 0.8,
   "subiecte": [
-   "Infracțiuni",
-   "Politic"
+   "procesual-penal",
+   "Infracțiuni"
   ],
   "narative": []
  },
  "https://www.jurnaltv.md/news/849bc99e71f4a83e/fugarul-ilan-sor-este-vizat-de-un-nou-proces-de-judecata-finantarea-ilegala-a-partidului-alde-cu-peste-452-de-mii-de-dolari.html": {
   "ton": "neg",
-  "incredere": 0.85,
+  "incredere": 0.9,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
@@ -2862,11 +2843,10 @@
   "narative": []
  },
  "https://www.moldpres.md/rom/politica/chisinaul-este-deschis-pentru-un-dialog-constructiv-cu-autoritatile-din-autonomia-gagauza": {
-  "ton": "neu",
+  "ton": "neg",
   "incredere": 0.7,
   "subiecte": [
-   "Politic",
-   "Alegeri"
+   "Politic"
   ],
   "narative": []
  },
@@ -2874,9 +2854,9 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
-   "corupție"
+   "procesual-penal",
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -2935,7 +2915,7 @@
   "incredere": 0.85,
   "subiecte": [
    "Politic",
-   "Infracțiuni"
+   "corupție"
   ],
   "narative": []
  },
@@ -2943,7 +2923,7 @@
   "ton": "neg",
   "incredere": 0.9,
   "subiecte": [
-   "Infracțiuni",
+   "procesual-penal",
    "Politic",
    "corupție"
   ],
@@ -3036,7 +3016,7 @@
  },
  "https://www.veridica.md/interviuri/cornelia-cozonac-sor-cu-toate-schemele-lui-s-a-mutat-in-kargazstan": {
   "ton": "neg",
-  "incredere": 0.8,
+  "incredere": 0.85,
   "subiecte": [
    "Politic",
    "corupție"
@@ -3053,10 +3033,9 @@
  },
  "https://www.zdg.md/investigatii/dosar/de-la-zboruri-cu-aeronave-asociate-lui-sor-la-plata-studiilor-fiului-ce-probe-a-retinut-instanta-in-cazul-lui-iurie-leanca-si-de-ce-valeriu-lazar-a-primit-o-pedeapsa-cu-suspendare-detalii-din-sentin/": {
   "ton": "neu",
-  "incredere": 0.7,
+  "incredere": 0.8,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
@@ -3072,11 +3051,10 @@
   "narative": []
  },
  "https://www.zdg.md/ru/delo-v-kotorom-ilan-shor-obvinyaetsya-v-organizaczii-nezakonnogo-finansirovaniya-partii-alde-na-summu-bolee-452-tysyach-dollarov-peredano-v-sud/": {
-  "ton": "neg",
-  "incredere": 0.9,
+  "ton": "neu",
+  "incredere": 0.8,
   "subiecte": [
-   "Infracțiuni",
-   "Politic",
+   "procesual-penal",
    "corupție"
   ],
   "narative": []
@@ -3162,8 +3140,8 @@
   "narative": []
  },
  "https://www.ziarulnational.md/revenit-de-la-moscova-igor-dodon-ii-cere-maiei-sandu-gratierea-evgheniei-gutul-omul-de-incredere-al-lui-ilan-sor/": {
-  "ton": "neu",
-  "incredere": 0.6,
+  "ton": "neg",
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
    "Infracțiuni",
