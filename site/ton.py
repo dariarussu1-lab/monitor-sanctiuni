@@ -6,9 +6,9 @@ publicații care scriu despre același subiect).
   pozitiv = știre favorabilă (achitare, ridicarea sancțiunilor, eliberare, clasarea dosarului, felicitări…)
   neutru  = restul (declarații, interviuri, mențiuni fără judecată).
 Ordinea în care se decide tonul unui subiect:
-  1. corectura ta (site/continut/ton_manual.json, trimisă din pagina „Trend știri” cu butoanele de lângă fiecare știre);
-  2. Claude Haiku, care a citit titlul având ca exemple corecturile tale (site/continut/ton_ai.json, scris de site/ton_invata.py);
-  3. cuvintele-cheie de mai jos, plus expresiile învățate din corecturile tale (site/continut/ton_invatat.json).
+  1. corectarea ta (site/continut/ton_manual.json, trimisă din pagina „Trend știri” cu butoanele de lângă fiecare știre);
+  2. Claude Haiku, care a citit titlul având ca exemple corectările tale (site/continut/ton_ai.json, scris de site/ton_invata.py);
+  3. cuvintele-cheie de mai jos, plus expresiile învățate din corectările tale (site/continut/ton_invatat.json).
 Postările din canalele Telegram ale persoanei însăși nu intră în trend (nu arată cum e vizată de alții).
 """
 import datetime as dt
@@ -64,9 +64,9 @@ def _rx(words):
 R_NEG, R_POZ_TARE, R_POZ = _rx(NEG), _rx(POZ_TARE), _rx(POZ)
 ETICHETA = {"neg": "negativ", "neu": "neutru", "poz": "pozitiv"}
 DIN_ETICHETA = {v: k for k, v in ETICHETA.items()}
-MANUAL = {}   # link -> ton, corecturile tale
-AI = {}       # link -> ton, după Claude Haiku (cu corecturile tale ca exemple)
-INVATAT = {}  # ton -> [expresii normalizate] învățate din corecturile tale
+MANUAL = {}   # link -> ton, corectările tale
+AI = {}       # link -> ton, după Claude Haiku (cu corectările tale ca exemple)
+INVATAT = {}  # ton -> [expresii normalizate] învățate din corectările tale
 INCREDERE = {}  # link -> încrederea lui Claude (0–1)
 ETICHETE = {"subiecte": [], "narative": []}  # listele din site/continut/etichete.json
 ET_MANUAL = {}  # link -> {"subiecte": […], "narative": […]} puse de tine
@@ -90,7 +90,7 @@ def ton_din(v):
 
 
 def incarca_manual(cont_dir):
-    """Corecturile tale, rezultatele lui Claude și expresiile învățate (fișierele lipsă = nimic)."""
+    """Corectările tale, rezultatele lui Claude și expresiile învățate (fișierele lipsă = nimic)."""
     global MANUAL, AI, INVATAT, INCREDERE, ETICHETE, ET_MANUAL, ET_AI
     MANUAL = {k: t for k, t in ((k, ton_din(v)) for k, v in _json(os.path.join(cont_dir, "ton_manual.json")).items()
                                  if not k.startswith("_")) if t}
@@ -171,7 +171,7 @@ def ton_det(x):
 
 
 def incredere(x):
-    """Cât de sigură e alegerea tonului (0–1): corectura ta = 1; Claude = încrederea lui;
+    """Cât de sigură e alegerea tonului (0–1): corectarea ta = 1; Claude = încrederea lui;
     cuvinte-cheie = 0.6 dacă au găsit ceva clar, 0.35 dacă nu au găsit nimic sau găsesc în ambele sensuri."""
     t, cuv, src = ton_det(x)
     if src == "m":
@@ -184,7 +184,7 @@ def incredere(x):
 
 
 def ton(x):
-    """Tonul unui subiect: corectura ta, altfel Claude, altfel cuvintele-cheie (vezi ton_det)."""
+    """Tonul unui subiect: corectarea ta, altfel Claude, altfel cuvintele-cheie (vezi ton_det)."""
     t, cuv, _ = ton_det(x)
     return t, cuv
 
