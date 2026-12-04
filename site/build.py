@@ -267,9 +267,10 @@ def evenimente_presa(pid):
         link = x.get("link", "")
         out.append({"d": d, "t": x["titlu"], "link": link, "pub": x.get("publicatie") or domain(link),
                     "tg": bool(x.get("neverificat") or x.get("tip") == "telegram"),
-                    "rus": bool(stat_rus(x.get("publicatie", ""), link)), "ton": ton.ton(x)[0],
+                    "rus": bool(stat_rus(x.get("publicatie", ""), link)), "niv": nivel(x.get("publicatie", ""), link), "ton": ton.ton(x)[0],
                     "alte": [{"pub": y.get("publicatie") or domain(y.get("link", "")), "link": y.get("link", ""),
-                              "rus": bool(stat_rus(y.get("publicatie", ""), y.get("link", "")))} for y in (x.get("_alte") or [])[:6]]})
+                              "rus": bool(stat_rus(y.get("publicatie", ""), y.get("link", ""))),
+                              "niv": nivel(y.get("publicatie", ""), y.get("link", ""))} for y in (x.get("_alte") or [])[:6]]})
     return out
 
 
@@ -456,7 +457,7 @@ def news_item(x, show_person=None):
     if alte:
         extra += " · scriu și " + ", ".join('<a href="%s" rel="noopener" target="_blank">%s</a>'
                                            % (E(y.get("link", "")), E(y.get("publicatie") or domain(y.get("link", ""))))
-                                           + stat_rus(y.get("publicatie", ""), y.get("link", ""))
+                                           + stat_rus(y.get("publicatie", ""), y.get("link", "")) + niv_html(y.get("publicatie", ""), y.get("link", ""))
                                            for y in alte[:6])
     if x.get("neverificat") or x.get("tip") == "telegram":  # postare Telegram: neverificată editorial
         extra = ' · <i title="Postare Telegram, neverificată editorial">neverificat</i>' + extra
@@ -467,7 +468,21 @@ def news_item(x, show_person=None):
     dot = '<span class="tr-dot %s" title="Ton: %s%s"></span>' % (t, ton.ETICHETA[t], (" (" + ", ".join(dict.fromkeys(cuv))[:80] + ")") if cuv else "")
     return ('<li>%s<a href="%s" rel="noopener" target="_blank">%s</a><div class="meta">%s · %s%s%s</div></li>'
             % (dot, E(x.get("link", "")), E(x.get("titlu", "")), fmt_date(x.get("data", "")),
-               E(x.get("publicatie", "")) + stat_rus(x.get("publicatie", ""), x.get("link", "")), extra, who))
+               E(x.get("publicatie", "")) + stat_rus(x.get("publicatie", ""), x.get("link", "")) + niv_html(x.get("publicatie", ""), x.get("link", "")), extra, who))
+
+
+def nivel(publicatie, link):
+    """Nivelul sursei A1–A5 (site/continut/niveluri_surse.json, aceeași regulă ca în canalul Telegram)."""
+    return _mon.source_level(publicatie, link) if _mon else ""
+
+
+def niv_html(publicatie, link=""):
+    """Insigna nivelului sursei, ex. <span class="niv nA2">A2</span>; primește și direct nivelul („A2”)."""
+    lvl = publicatie if re.match(r"A[1-5]$", publicatie or "") and not link else nivel(publicatie, link)
+    if not lvl:
+        return ""
+    nv = (_mon._niv_cfg()["cfg"].get("niveluri") or {}).get(lvl, {}) if _mon else {}
+    return ' <span class="niv n%s" title="%s">%s</span>' % (lvl, E("%s · %s: %s" % (lvl, nv.get("nume", ""), nv.get("descriere", ""))), lvl)
 
 
 def stat_rus(publicatie, link):
@@ -640,6 +655,9 @@ CONT_NOTA = ("Conturile publice ale persoanei înseși (nu ale susținătorilor,
 
 
 # Același aspect în fișă și pe profil; pe telefon fiecare cont devine un card (fără tabel lat).
+NIV_CSS = (".niv{display:inline-block;font:700 10.5px/1.5 system-ui,sans-serif;padding:0 6px;border-radius:6px;color:#fff!important;"
+           "vertical-align:1px;letter-spacing:.02em;cursor:help;text-decoration:none}.niv.nA1{background:#15803d}.niv.nA2{background:#1d4ed8}"
+           ".niv.nA3{background:#64748b}.niv.nA4{background:#b91c1c}.niv.nA5{background:#7c3aed}")
 CONT_CSS = ("%(r)s .cv{display:inline-block;white-space:nowrap;font:700 12px/1.4 system-ui,sans-serif;padding:2px 9px;border-radius:999px}"
             "%(r)s th{white-space:nowrap}%(r)s td:first-child{white-space:nowrap}%(r)s td a{word-break:break-word}"
             "%(r)s .small{font-size:12.5px}%(r)s .muted{color:#64748b}"
@@ -700,8 +718,8 @@ def presa_fisa(doc, c):
                    for e in ev[:PRESA_FISA])
     mai = ('<p><a href="/persoane/%s/#presa">Toate cele %d subiecte de presă pe pagina persoanei →</a></p>' % (c["id"], len(ev))
            if len(ev) > PRESA_FISA else "")
-    sec = ('<section class="panel" id="presa-recenta"><h2>Evoluții recente din presă</h2><p>%s Ultima actualizare: %s.</p>%s%s</section>'
-           % (E(PRESA_NOTA), AZI.strftime("%d.%m.%Y %H:%M"), rows, mai))
+    sec = ('<section class="panel" id="presa-recenta"><h2>Evoluții recente din presă</h2><p>%s Ultima actualizare: %s.</p>%s%s<style>%s</style></section>'
+           % (E(PRESA_NOTA), AZI.strftime("%d.%m.%Y %H:%M"), rows, mai, NIV_CSS))
     for ancora in ('id="conturi"', 'id="bio"', ""):
         if not ancora or ancora in doc:
             i = doc.find("</section>", doc.find(ancora) if ancora else 0)
@@ -792,10 +810,10 @@ def build_trend():
             l = x["link"]
             if l not in idx:
                 idx[l] = len(art)
-                pubs = [[x.get("publicatie") or domain(l), l, 1 if stat_rus(x.get("publicatie", ""), l) else 0]]
+                pubs = [[x.get("publicatie") or domain(l), l, 1 if stat_rus(x.get("publicatie", ""), l) else 0, nivel(x.get("publicatie", ""), l)]]
                 for y in (x.get("_alte") or [])[:8]:
                     pubs.append([y.get("publicatie") or domain(y.get("link", "")), y.get("link", ""),
-                                 1 if stat_rus(y.get("publicatie", ""), y.get("link", "")) else 0])
+                                 1 if stat_rus(y.get("publicatie", ""), y.get("link", "")) else 0, nivel(y.get("publicatie", ""), y.get("link", ""))])
                 su, na, es = ton.etichete(x)
                 art.append({"l": l, "t": x.get("titlu", ""), "o": x.get("titlu_original", ""), "d": x["data"][:10], "u": pubs,
                             "k": t, "s": src, "w": ", ".join(dict.fromkeys(cuv))[:90], "c": round(ton.incredere(x), 2),
@@ -841,6 +859,7 @@ def build_trend():
             '<button class="yr" data-z="7">7 zile</button><button class="yr on" data-z="30">30 de zile</button>'
             '<button class="yr" data-z="90">90 de zile</button><button class="yr" data-z="0">Toată perioada</button>'
             '<label class="small muted" style="margin-left:8px"><input type="checkbox" id="trx" checked> include persoanele conexe</label></div>'
+            '@@NIVELURI@@'
             '<div class="tr-leg"><span><i class="tr-neg"></i>negative</span><span><i class="tr-neu"></i>neutre</span><span><i class="tr-poz"></i>pozitive</span></div>'
             '<div class="tr-wrap"><table class="tr-t"><thead><tr><th>#</th><th>Persoană</th><th>Distribuție</th><th class="n">Negative</th>'
             '<th class="n">Neutre</th><th class="n">Pozitive</th><th class="n">Total</th><th class="n" title="de la −100 (toate negative) la +100 (toate pozitive)">Indice ton</th></tr></thead>'
@@ -871,8 +890,15 @@ def build_trend():
             % (nm, na, "".join('<th class="c">%s</th>' % w.strftime("%d.%m") for w in sapt), hm,
                '<p class="muted small">Fără știri în ultimele 12 săptămâni: %s.</p>' % E(", ".join(fara)) if fara else "",
                json.dumps({"azi": AZI.date().isoformat(), "repo": SET.get("repo") or "dariarussu1-lab/monitor-sanctiuni",
-                           "p": date, "a": art, "et": ton.ETICHETE}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
+                           "p": date, "a": art, "et": ton.ETICHETE,
+                           "nv": {k: "%s · %s" % (k, v.get("nume", "")) for k, v in ((_mon._niv_cfg()["cfg"].get("niveluri") or {}) if _mon else {}).items()}}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
                TREND_JS, ton.JS))
+    nivs = ((_mon._niv_cfg()["cfg"].get("niveluri") or {}) if _mon else {})
+    body = body.replace("@@NIVELURI@@", ('<div class="tr-per" role="group" aria-label="Nivelul sursei"><span class="small muted">Nivelul sursei:</span>'
+                        + "".join('<button class="yr on" data-nv="%s" title="%s">%s · %s</button>' % (k, E(v.get("descriere", "")), k, E(v.get("nume", "")))
+                                  for k, v in nivs.items())
+                        + '<span class="small muted" style="margin-left:6px">O știre rămâne dacă cel puțin o publicație care o relatează '
+                          'e dintr-un nivel ales.</span></div>') if nivs else "")
     write("trend/index.html", page("Trend știri", body, "Trendul știrilor negative și pozitive pe persoane"))
 
 
@@ -897,14 +923,18 @@ function na(a){var p=cor(a);return p&&p.na?p.na:a.na}
 function lim(z){if(!z)return '';var d=new Date(T.azi+'T12:00:00');d.setDate(d.getDate()-z);return d.toISOString().slice(0,10)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function href(u){return /^https?:\/\//i.test(u||'')?esc(u):'#'}
+function nv(v){return v?' <span class="niv n'+v+'" title="'+esc((T.nv&&T.nv[v])||v)+'">'+v+'</span>':''}
 function dmy(d){return d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(0,4)}
+var NVO={};[].forEach.call(document.querySelectorAll('[data-nv]'),function(b){NVO[b.dataset.nv]=1});
+function nvAll(){for(var k in NVO)if(!NVO[k])return false;return true}
+function nvOk(i){return nvAll()||A[i].u.some(function(u){return NVO[u[3]]})}
 function inPer(){var l=lim(z),seen={},out=[];for(var id in T.p){var p=T.p[id];if(p.x&&!cx.checked)continue;
- p.d.forEach(function(e){if(e[0]>=l&&!seen[e[2]]){seen[e[2]]=1;out.push(e[2])}})}return out}
+ p.d.forEach(function(e){if(e[0]>=l&&!seen[e[2]]&&nvOk(e[2])){seen[e[2]]=1;out.push(e[2])}})}return out}
 function bars(k,mx){return ['neg','neu','poz'].filter(function(t){return k[t]}).map(function(t){return '<i style="width:'+(100*k[t]/mx).toFixed(1)+'%;background:'+C[t]+'"></i>'}).join('')}
 function nb(n,attrs,t){return n?'<button class="tr-nb '+t+'" '+attrs+' data-t="'+t+'" title="Vezi știrile">'+n+'</button>':'<span class="muted">0</span>'}
 function run(){var l=lim(z),rows=[],mx=1;
  for(var id in T.p){var p=T.p[id];if(p.x&&!cx.checked)continue;var k={neg:0,neu:0,poz:0};
-  p.d.forEach(function(e){if(e[0]>=l)k[eff(A[e[2]])]++});k.t=k.neg+k.neu+k.poz;if(!k.t)continue;k.id=id;k.n=p.n;k.x=p.x;rows.push(k);if(k.t>mx)mx=k.t}
+  p.d.forEach(function(e){if(e[0]>=l&&nvOk(e[2]))k[eff(A[e[2]])]++});k.t=k.neg+k.neu+k.poz;if(!k.t)continue;k.id=id;k.n=p.n;k.x=p.x;rows.push(k);if(k.t>mx)mx=k.t}
  rows.sort(function(a,b){return b.neg-a.neg||b.t-a.t||a.n.localeCompare(b.n)});
  tb.innerHTML=rows.map(function(k,i){var ix=Math.round(100*(k.poz-k.neg)/k.t),at='data-pid="'+k.id+'"';
   var tip=esc(k.n)+': '+k.neg+' negative, '+k.neu+' neutre, '+k.poz+' pozitive';
@@ -913,12 +943,12 @@ function run(){var l=lim(z),rows=[],mx=1;
   '<td class="n"><span class="tr-idx '+(ix<0?'neg':ix>0?'poz':'')+'">'+(ix>0?'+':'')+ix+'</span></td></tr>'}).join('')||'<tr><td colspan="8" class="muted">Nicio știre în perioada aleasă.</td></tr>';
  info.textContent=rows.length+' persoane cu știri '+(z?'în ultimele '+z+' zile':'în toată perioada monitorizată')+'. Ordonat după numărul de știri negative. Apasă pe un număr ca să vezi știrile.';
  surse();etich();antrenat();detalii();bara()}
-function surse(){var S={},ix=inPer();ix.forEach(function(i){var a=A[i],t=eff(a),v={};a.u.forEach(function(u){if(v[u[0]])return;v[u[0]]=1;
-  var s=S[u[0]]||(S[u[0]]={n:u[0],r:u[2],neg:0,neu:0,poz:0,t:0});s[t]++;s.t++})});
+function surse(){var S={},ix=inPer();ix.forEach(function(i){var a=A[i],t=eff(a),v={};a.u.forEach(function(u){if(v[u[0]]||!(nvAll()||NVO[u[3]]))return;v[u[0]]=1;
+  var s=S[u[0]]||(S[u[0]]={n:u[0],r:u[2],v:u[3],neg:0,neu:0,poz:0,t:0});s[t]++;s.t++})});
  var L=Object.keys(S).map(function(k){return S[k]}).sort(function(a,b){return b.neg-a.neg||b.t-a.t||a.n.localeCompare(b.n)}),mx=1;
  L.forEach(function(s){if(s.t>mx)mx=s.t});var more=document.getElementById('trsm');more.hidden=srcAll||L.length<=15;
  document.getElementById('trs').innerHTML=(srcAll?L:L.slice(0,15)).map(function(s){var at='data-src="'+esc(s.n)+'"';
-  return '<tr'+(F&&F.src===s.n&&!F.pid?' class="sel"':'')+'><td>'+esc(s.n)+(s.r?' <span class="chip tr-rus">presă de stat rusă</span>':'')+'</td><td><div class="tr-bar">'+bars(s,mx)+'</div></td>'+
+  return '<tr'+(F&&F.src===s.n&&!F.pid?' class="sel"':'')+'><td>'+esc(s.n)+(s.r?' <span class="chip tr-rus">presă de stat rusă</span>':'')+nv(s.v)+'</td><td><div class="tr-bar">'+bars(s,mx)+'</div></td>'+
   '<td class="n"><b>'+nb(s.neg,at,'neg')+'</b></td><td class="n">'+nb(s.neu,at,'neu')+'</td><td class="n">'+nb(s.poz,at,'poz')+'</td><td class="n">'+nb(s.t,at,'')+'</td></tr>'}).join('')||'<tr><td colspan="6" class="muted">Nicio știre în perioada aleasă.</td></tr>'}
 function etich(){var N={},S={},ix=inPer();ix.forEach(function(i){var a=A[i],t=eff(a);
   na(a).forEach(function(e){N[e]=(N[e]||0)+1});su(a).forEach(function(e){var s=S[e]||(S[e]={neg:0,neu:0,poz:0});s[t]++})});
@@ -938,7 +968,7 @@ function editor(i){var a=A[i],s=su(a),n=na(a);function grup(k,cur,cls,titlu){ret
   '</div><div class="tr-add"><input placeholder="Adaugă nou…" data-in="'+i+'" data-k="'+k+'" maxlength="80"><button data-add="'+i+'" data-k="'+k+'">+</button></div></div>'}
  return '<div class="tr-edp">'+grup('subiecte',s,'tr-su','Subiecte')+grup('narative',n,'tr-na','Narative (doar dacă textul le promovează)')+'</div>'}
 function item(i){var a=A[i],t=eff(a),p=cor(a);
- var pubs=a.u.map(function(u){return '<a href="'+href(u[1])+'" target="_blank" rel="noopener">'+esc(u[0])+'</a>'+(u[2]?' <span class="tr-rus">(presă de stat rusă)</span>':'')}).join(' · ');
+ var pubs=a.u.map(function(u){return '<a href="'+href(u[1])+'" target="_blank" rel="noopener">'+esc(u[0])+'</a>'+(u[2]?' <span class="tr-rus">(presă de stat rusă)</span>':'')+nv(u[3])}).join(' · ');
  return '<li class="tr-it"><div class="tr-top"><div><span class="tr-dot '+t+'"></span><span class="muted small">'+dmy(a.d)+'</span> '+
   '<a href="'+href(a.l)+'" target="_blank" rel="noopener"><b>'+esc(a.t)+'</b></a>'+(a.tg?' <span class="muted small">(Telegram, neverificat)</span>':'')+
   (a.o&&a.o!==a.t?'<div class="small muted">Original: '+esc(a.o)+'</div>':'')+
@@ -964,7 +994,7 @@ function antrenat(){var ix=inPer().filter(function(i){var p=cor(A[i]);return A[i
  document.getElementById('tra').innerHTML=ix.slice(0,antN).map(function(i){var a=A[i],t=eff(a);
   return '<tr><td>'+esc(a.n.join(', '))+'</td><td class="n">'+dmy(a.d)+'</td><td class="n">'+String(a.c.toFixed(2)).replace('.',',')+'</td><td><span class="tr-dot '+t+'"></span>'+ET[t]+
   '<div class="small muted">'+(a.s==='a'?'Claude':'cuvinte-cheie')+'</div></td><td class="tr-fr"><a href="'+href(a.l)+'" target="_blank" rel="noopener">'+esc(a.t)+'</a>'+(a.o&&a.o!==a.t?'<div class="small muted">'+esc(a.o)+'</div>':'')+
-  '<div class="small muted">'+esc(a.u[0][0])+(a.u[0][2]?' <span class="tr-rus">(presă de stat rusă)</span>':'')+(a.u.length>1?' și încă '+(a.u.length-1):'')+'</div></td>'+
+  '<div class="small muted">'+esc(a.u[0][0])+(a.u[0][2]?' <span class="tr-rus">(presă de stat rusă)</span>':'')+nv(a.u[0][3])+(a.u.length>1?' și încă '+(a.u.length-1):'')+'</div></td>'+
   '<td><select data-sel="'+i+'" aria-label="Ton corect">'+['neg','neu','poz'].map(function(v){return '<option value="'+v+'"'+(v===t?' selected':'')+'>'+ET[v]+'</option>'}).join('')+'</select></td>'+
   '<td class="tr-etc">'+etRand(i)+'</td><td><button class="tr-save" data-save="'+i+'">Salvează</button></td></tr>'}).join('')||'<tr><td colspan="8" class="muted">Nimic de antrenat în perioada aleasă.</td></tr>'}
 function bara(){var n=Object.keys(pend).length,m=Object.keys(sent).length;
@@ -1004,6 +1034,8 @@ document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.targe
  if(b.hasAttribute('data-drop')){if(b.dataset.sure){pend={};sv('tonCorecturi',pend);run()}else{b.dataset.sure=1;b.textContent='Sigur? Apasă din nou'}return}
  if(b.id==='tram'){antN+=20;antrenat();return}
  if(b.id==='trsm'){srcAll=true;surse();return}});
+[].forEach.call(document.querySelectorAll('[data-nv]'),function(b){b.onclick=function(){var k=b.dataset.nv,n=0;for(var x in NVO)n+=NVO[x];
+ if(NVO[k]&&n===1)return;NVO[k]=NVO[k]?0:1;b.classList.toggle('on',!!NVO[k]);run()}});
 [].forEach.call(document.querySelectorAll('[data-z]'),function(b){b.onclick=function(){z=+b.dataset.z;
  [].forEach.call(document.querySelectorAll('[data-z]'),function(o){o.classList.toggle('on',o===b)});run()}});
 cx.onchange=run;run();})();
@@ -1080,16 +1112,20 @@ def build_registru():
         write("registru/%s.html" % name, tema(doc))
     surse = load(os.path.join(CONT, "surse.json"), []) or []
     names = {c["id"]: c["nume"] for c in CATALOG + CONEXE}
-    rows = "".join('<li><a href="%s" rel="noopener" target="_blank">%s</a> <span class="muted small">%s</span></li>'
-                   % (E(s["url"]), E(s["url"]), ", ".join('<a href="/fise/%s.html">%s</a>' % (d, E(names[d])) if d in names else E(str(d)) for d in s["fise"]))
+    rows = "".join('<li><a href="%s" rel="noopener" target="_blank">%s</a>%s <span class="muted small">%s</span></li>'
+                   % (E(s["url"]), E(s["url"]), niv_html("", s["url"]), ", ".join('<a href="/fise/%s.html">%s</a>' % (d, E(names[d])) if d in names else E(str(d)) for d in s["fise"]))
                    for s in surse)
     extra = ' · <a href="/registru/registru_original.xlsx">descarcă registrul Excel original</a>' if os.path.exists(os.path.join(CONT, "registru_original.xlsx")) else ""
     # sursele oficiale verificate automat de monitorizare (din config.json), ex. gestionare-sanctiuni.gov.md
     cfg = load(os.path.join(ROOT, "config.json"), {}) or {}
     oficiale = [x for x in cfg.get("sources", []) if x.get("type") in ("page", "sanctions_list") and x.get("enabled", True)]
-    orows = "".join('<li><a href="%s" rel="noopener" target="_blank">%s</a></li>' % (E(x.get("record_url") or x["url"]), E(x.get("label") or x["url"])) for x in oficiale)
+    orows = "".join('<li><a href="%s" rel="noopener" target="_blank">%s</a>%s</li>' % (E(x.get("record_url") or x["url"]), E(x.get("label") or x["url"]), niv_html("", x.get("record_url") or x["url"])) for x in oficiale)
+    nivs = (_mon._niv_cfg()["cfg"].get("niveluri") or {}) if _mon else {}
+    legenda = ('<h2>Nivelurile surselor</h2><p class="muted">Fiecare sursă are o insignă A1–A5 (pe site, în canalul Telegram și în Excel). '
+               'Nivelul arată de unde vine informația, nu dacă o știre anume e adevărată.</p><ul class="plain">%s</ul>'
+               % "".join('<li>%s <b>%s</b> — %s</li>' % (niv_html(k), E(v.get("nume", "")), E(v.get("descriere", ""))) for k, v in nivs.items())) if nivs else ""
     write("registru/surse.html", page("Indexul surselor",
-          '<h1>Indexul surselor</h1><h2>Surse oficiale verificate automat</h2><p class="muted">Monitorizarea le verifică de 4 ori pe zi și semnalează schimbările.</p>'
+          '<h1>Indexul surselor</h1>' + legenda + '<h2>Surse oficiale verificate automat</h2><p class="muted">Monitorizarea le verifică de 4 ori pe zi și semnalează schimbările.</p>'
           '<ul class="plain">%s</ul><h2>Surse citate în fișe</h2><p class="muted">%d surse citate în fișe%s.</p><ul class="plain">%s</ul>' % (orows, len(surse), extra, rows)))
 
 
@@ -1219,7 +1255,8 @@ def build_excel():
     os.makedirs(os.path.join(OUT, "registru"), exist_ok=True)
     return excel.build(os.path.join(OUT, EXCEL.lstrip("/")), TITLU, ADRESA, CATALOG, PERS, MENT, count30, CX,
                        lambda pid: conexiuni.fisa_text(os.path.join(CONT, "fise", pid + ".html")), DISCLAIMER, conexe=CONEXE,
-                       publicatie=lambda x: x.get("publicatie", "") + (" (presă de stat rusă)" if stat_rus(x.get("publicatie", ""), x.get("link", "")) else ""))
+                       publicatie=lambda x: x.get("publicatie", "") + (" (presă de stat rusă)" if stat_rus(x.get("publicatie", ""), x.get("link", "")) else ""),
+                       nivel=lambda x: nivel(x.get("publicatie", ""), x.get("link", "")), niveluri=_mon._niv_cfg()["cfg"].get("niveluri") if _mon else {})
 
 
 def main():
@@ -1230,7 +1267,8 @@ def main():
     os.makedirs(OUT)
     sys.path.insert(0, SITE)
     import profil
-    write("stil.css", CSS + profil.CSS + ton.CSS)
+    profil.NIV_TITLU = {k: "%s · %s: %s" % (k, v.get("nume", ""), v.get("descriere", "")) for k, v in ((_mon._niv_cfg()["cfg"].get("niveluri") or {}) if _mon else {}).items()}
+    write("stil.css", CSS + profil.CSS + ton.CSS + NIV_CSS)
     shutil.copy(os.path.join(SITE, "fonturi.css"), os.path.join(OUT, "fonturi.css"))
     # Cloudflare: nimic nu se indexează, nimic nu se păstrează în cache-uri publice
     write("_headers", "/*\n  X-Robots-Tag: noindex, nofollow\n  Cache-Control: private, no-cache\n  Referrer-Policy: no-referrer\n")

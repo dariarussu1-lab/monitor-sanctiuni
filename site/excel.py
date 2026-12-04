@@ -194,10 +194,12 @@ def ro(d):
     return "%s.%s.%s" % (d[8:10], d[5:7], d[:4]) if re.match(r"\d{4}-\d\d-\d\d$", d) else d
 
 
-def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, disclaimer, conexe=(), publicatie=None):
-    pub = publicatie or (lambda x: x.get("publicatie", ""))
+def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, disclaimer, conexe=(), publicatie=None,
+          nivel=None, niveluri=None):
+    niv = nivel or (lambda x: "")
+    pub = (lambda x: (publicatie or (lambda y: y.get("publicatie", "")))(x) + ((" · " + niv(x)) if niv(x) else ""))
     """Construiește fișierul Excel al registrului. fisa_lines(pid) -> liniile de text ale fișei."""
-    used = {"integrator", "știri_toate", "conexiuni_toate"}
+    used = {"integrator", "știri_toate", "conexiuni_toate", "niveluri_surse"}
     noduri = {n["id"]: n for n in cx.get("noduri", [])}
     tipuri = cx.get("tipuri", {})
     leg = cx.get("legaturi", [])
@@ -274,17 +276,22 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
             sh.add("Sursă oficială", re.sub(r"^https?://(www\.)?", "", u).split("/")[0], "", u, "", "", ("link", u))
         sheets.append(sh)
 
-    stiri = Sheet("Știri_toate", ["Data", "Titlu", "Publicație", "Persoane", "Foi", "Link"], [12, 90, 20, 40, 30, 16], wrap=(1, 3))
+    stiri = Sheet("Știri_toate", ["Data", "Titlu", "Publicație", "Nivel_sursă", "Persoane", "Foi", "Link"], [12, 90, 20, 11, 40, 30, 16], wrap=(1, 4))
     by = {}
     for c in pcs:
         for x in ment.get(c["id"], []):
             k = x.get("link") or x.get("titlu")
             by.setdefault(k, (x, []))[1].append(c["id"])
     for x, pids in sorted(by.values(), key=lambda t: t[0].get("data", ""), reverse=True):
-        stiri.add(ro(x.get("data")), x.get("titlu", ""), pub(x),
+        stiri.add(ro(x.get("data")), x.get("titlu", ""), (publicatie or (lambda y: y.get("publicatie", "")))(x), niv(x),
                   ", ".join(next(c["nume"] for c in pcs if c["id"] == q) for q in pids),
                   (names[pids[0]], "#" + names[pids[0]]), ("link", x["link"]) if x.get("link") else "")
     sheets.append(stiri)
+    if niveluri:
+        nv = Sheet("Niveluri_surse", ["Nivel", "Nume", "Ce înseamnă"], [8, 24, 110], wrap=(2,))
+        for k, v in niveluri.items():
+            nv.add(k, v.get("nume", ""), v.get("descriere", ""))
+        sheets.append(nv)
 
     con = Sheet("Conexiuni_toate", ["De_la", "Către", "Tip_entitate", "Rol", "Directă", "Nr_mențiuni", "Dovadă_din_fișă"],
                 [26, 30, 22, 20, 9, 11, 90], wrap=(6,))

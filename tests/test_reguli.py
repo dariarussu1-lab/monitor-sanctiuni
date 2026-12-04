@@ -486,5 +486,15 @@ m._SITE_FEEDS["realitatea.md"] = [(m._bare("https://realitatea.md/stire-noua/"),
 check("data din fluxul publicației (pagina blocată)", m.feed_date("https://realitatea.md/stire-noua/?utm_source").day, 4)
 check("articol vechi: lipsește din fluxul publicației", m.feed_date("https://realitatea.md/membrii-partidului-sor/?utm_source"), None)
 
+
+# 30. (04.12) calificarea surselor A1–A5 (site/continut/niveluri_surse.json)
+for _o, _u, _w in [("", "https://procuratura.gov.md/x", "A1"), ("", "https://eur-lex.europa.eu/x", "A1"),
+                   ("", "https://sanctionssearch.ofac.treas.gov/x", "A1"), ("Ziarul de Gardă", "https://www.zdg.md/x", "A2"),
+                   ("IPN", "https://news.google.com/rss/articles/X", "A2"), ("", "https://exemplu-nou.ro/x", "A3"),
+                   ("Sputnik Moldova", "https://sputnik.md/x", "A4"), ("", "https://md.kp.media/x", "A4"),
+                   ("Telegram · TV8", "https://t.me/s/tv8md/1", "A2"), ("Telegram · x", "https://t.me/canal_anonim_nou/5", "A5")]:
+    check(f"nivel {_w}: {_o or _u}", m.source_level(_o, _u), _w)
+check("nivelul apare în mesaj", "<code>A4</code>" in m.fmt_news(ev, mt), True)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
