@@ -852,8 +852,10 @@ def build_trend():
             '(același subiect în mai multe publicații sau în română și rusă o singură dată), fără postările din canalele proprii ale persoanei.</p>'
             '<div class="note"><b>Cum se stabilește tonul:</b> întâi contează <b>corectura ta</b>; apoi <b>Claude</b>, care citește titlurile '
             'având corecturile tale ca exemple (prinde și ironia, sarcasmul); la știrile pe care nu le-a citit, <b>cuvintele-cheie</b> din titlu '
-            'și expresiile învățate din corecturile tale. Apasă pe un număr din tabel ca să vezi știrile și sursele, apoi alege tonul corect. '
-            'Corecturile se adună pe acest dispozitiv și pleacă spre învățare cu butonul <b>„Trimite spre învățare”</b> de jos. '
+            'și expresiile învățate din corecturile tale. Apasă pe un număr din tabel ca să vezi știrile și sursele; la o știre apeși <b>Edit</b>, '
+            'alegi tonul, subiectele și narativele, apoi <b>Save</b>. Corecturile se adună pe acest dispozitiv și pleacă spre învățare cu butonul '
+            '<b>„Trimite spre învățare”</b> de jos. Încrederea e spusă în cuvinte: aproape sigur (&gt;90%%), foarte probabil (75–90%%), '
+            'probabil (55–75%%), șanse egale (45–55%%), puțin probabil (20–45%%), foarte puțin probabil (&lt;20%%). '
             'Până acum: %d corecturi ale tale, %d știri citite de Claude.</div>'
             '<h2>Clasament pe perioadă</h2><div class="tr-per" role="group" aria-label="Perioada">'
             '<button class="yr" data-z="7">7 zile</button><button class="yr on" data-z="30">30 de zile</button>'
@@ -870,14 +872,15 @@ def build_trend():
             '<div class="tr-wrap"><table class="tr-t"><thead><tr><th>Sursă</th><th>Distribuție</th><th class="n">Negative</th><th class="n">Neutre</th>'
             '<th class="n">Pozitive</th><th class="n">Total</th></tr></thead><tbody id="trs"></tbody></table></div>'
             '<p class="small"><button class="yr" id="trsm" hidden>Arată toate sursele</button></p>'
-            '<h2>Narative și subiecte</h2><p class="muted small">Narativele de propagandă promovate de știri și postări (nu cele relatate critic) '
+            '<h2>Narative și subiecte</h2><p class="muted small">Narativele de propagandă promovate de știri și postări (nu cele relatate critic), '
+            'judecate din perspectiva <b>societății</b> (ce rău îi fac ei), nu a persoanei: persoana e prezumată nevinovată până la o condamnare definitivă. '
             'și subiectele lor, în perioada aleasă. Le propune Claude, după exemplele tale; le corectezi la fiecare știre, la „Subiecte și narative”. '
             'Apasă pe un număr ca să vezi știrile.</p>'
             '<div class="tr-2col"><div class="tr-wrap"><table class="tr-t"><thead><tr><th>Narativ</th><th class="n">Știri</th></tr></thead><tbody id="trn"></tbody></table></div>'
             '<div class="tr-wrap"><table class="tr-t"><thead><tr><th>Subiect</th><th class="n">Neg.</th><th class="n">Neutre</th><th class="n">Poz.</th></tr></thead><tbody id="trsu"></tbody></table></div></div>'
             '<h2>De antrenat: știri cu încredere scăzută</h2><p class="muted small">Știrile la care alegerea tonului e cea mai nesigură, cele mai nesigure '
             'primele (în perioada aleasă). Tonul cel mai probabil e preselectat: confirmă-l sau corectează-l, verifică subiectele și narativele '
-            'și apasă <b>Salvează</b>. Și confirmările ajută: devin exemple pentru Claude.</p>'
+            '(<b>Edit</b>) și apasă <b>Save</b>. Și confirmările ajută: devin exemple pentru Claude.</p>'
             '<div class="tr-wrap"><table class="tr-t tr-ant"><thead><tr><th>Persoană</th><th>Data</th><th class="n">Încredere</th><th>Cel mai probabil</th>'
             '<th>Știre</th><th>Ton corect</th><th>Subiecte și narative</th><th></th></tr></thead><tbody id="tra"></tbody></table></div>'
             '<p class="small"><button class="yr" id="tram" hidden>Arată mai multe</button></p>'
@@ -904,7 +907,7 @@ def build_trend():
 
 TREND_JS = r"""
 (function(){var T=window.__TR,A=T.a,tb=document.getElementById('trb'),info=document.getElementById('tri'),cx=document.getElementById('trx'),z=30,
-det=document.getElementById('trd'),bar=document.getElementById('trbar'),F=null,antN=20,srcAll=false,deschise={};
+det=document.getElementById('trd'),bar=document.getElementById('trbar'),F=null,antN=20,srcAll=false,ed={};
 var C={neg:'#d63c3d',neu:'#b8bfca',poz:'#2370cd'},NM={neg:'negative',neu:'neutre',poz:'pozitive'},ET={neg:'Negativ',neu:'Neutru',poz:'Pozitiv'},
 ETF={neg:'negativ',neu:'neutru',poz:'pozitiv',auto:'auto'};
 function ld(k){try{return JSON.parse(localStorage.getItem(k)||'{}')||{}}catch(e){return {}}}
@@ -956,26 +959,34 @@ function etich(){var N={},S={},ix=inPer();ix.forEach(function(i){var a=A[i],t=ef
   return '<tr><td>'+esc(e)+'</td><td class="n">'+nb(N[e],'data-na="'+esc(e)+'"','')+'</td></tr>'}).join('')||'<tr><td colspan="2" class="muted">Niciun narativ în perioada aleasă.</td></tr>';
  document.getElementById('trsu').innerHTML=Object.keys(S).sort(function(a,b){return (S[b].neg+S[b].neu+S[b].poz)-(S[a].neg+S[a].neu+S[a].poz)||a.localeCompare(b)}).map(function(e){var at='data-su="'+esc(e)+'"';
   return '<tr><td>'+esc(e)+'</td><td class="n">'+nb(S[e].neg,at,'neg')+'</td><td class="n">'+nb(S[e].neu,at,'neu')+'</td><td class="n">'+nb(S[e].poz,at,'poz')+'</td></tr>'}).join('')||'<tr><td colspan="4" class="muted">Încă niciun subiect (le propune Claude la următoarea monitorizare).</td></tr>'}
+// limbaj estimativ pentru încredere (probabilitatea ca tonul ales să fie cel corect)
+function est(c){return c>0.9?'aproape sigur':c>=0.75?'foarte probabil':c>=0.55?'probabil':c>=0.45?'șanse egale':c>=0.2?'puțin probabil':'foarte puțin probabil'}
+function estP(c){return est(c)+' ('+Math.round(100*c)+'%)'}
 function motiv(a){var p=cor(a);if(p&&p.t)return pend[a.l]?'✎ ton corectat de tine (netrimis)':'⏳ trimis spre învățare';
- if(a.s==='m')return '✔ ton corectat de tine';if(a.s==='a')return 'Claude · încredere '+String(a.c).replace('.',',');
- return 'automat, după cuvinte'+(a.w?': '+a.w:' (niciun cuvânt-cheie găsit)')}
-function etRand(i){var a=A[i],s=su(a),n=na(a),p=cor(a),src=p&&(p.su||p.na)?(pend[a.l]?'✎ netrimis':'⏳ trimis'):a.es==='m'?'✔ puse de tine':a.es==='a'?'propuse de Claude':'';
- return '<div class="tr-et">'+s.map(function(e){return '<span class="tr-su">'+esc(e)+'</span>'}).join('')+n.map(function(e){return '<span class="tr-na">'+esc(e)+'</span>'}).join('')+
-  '<button class="tr-ed" data-ed="'+i+'">'+(s.length||n.length?'Subiecte ('+s.length+') · Narative ('+n.length+') ▾':'Subiecte și narative ▾')+'</button>'+(src?' <span class="muted small">'+src+'</span>':'')+'</div>'+
-  (deschise[i]?editor(i):'')}
-function editor(i){var a=A[i],s=su(a),n=na(a);function grup(k,cur,cls,titlu){return '<div class="tr-eg"><b class="small">'+titlu+'</b><div>'+
-  T.et[k].map(function(e){return '<button class="'+cls+(cur.indexOf(e)>=0?' on':'')+'" data-tg="'+i+'" data-k="'+k+'" data-e="'+esc(e)+'">'+esc(e)+'</button>'}).join('')+
+ if(a.s==='m')return '✔ ton corectat de tine';if(a.s==='a')return 'Claude: '+estP(a.c);
+ return 'automat, după cuvinte'+(a.w?' ('+a.w+')':' (niciun cuvânt-cheie găsit)')+': '+estP(a.c)}
+// ciorna unei știri în modul „Edit”: tonul și etichetele, salvate abia la „Save”
+function dr(i){var a=A[i];return ed[i]||(ed[i]={t:eff(a),su:su(a).slice(),na:na(a).slice()})}
+function etRand(i,cuEdit){var a=A[i],e=ed[i],s=e?e.su:su(a),n=e?e.na:na(a),p=cor(a),src=p&&(p.su||p.na)?(pend[a.l]?'✎ netrimis':'⏳ trimis'):a.es==='m'?'✔ puse de tine':a.es==='a'?'propuse de Claude':'';
+ return '<div class="tr-et">'+s.map(function(x){return '<span class="tr-su">'+esc(x)+'</span>'}).join('')+n.map(function(x){return '<span class="tr-na">'+esc(x)+'</span>'}).join('')+
+  (!s.length&&!n.length?'<span class="muted small">fără subiecte și narative</span>':'')+(src&&!e?' <span class="muted small">'+src+'</span>':'')+
+  (cuEdit&&!e?'<button class="tr-ed" data-edit="'+i+'">✎ Edit</button>':'')+'</div>'+(e?editor(i):'')}
+function editor(i){var e=dr(i);function grup(k,cur,cls,titlu){return '<div class="tr-eg"><b class="small">'+titlu+'</b><div>'+
+  T.et[k].map(function(x){return '<button class="'+cls+(cur.indexOf(x)>=0?' on':'')+'" data-tg="'+i+'" data-k="'+k+'" data-e="'+esc(x)+'">'+esc(x)+'</button>'}).join('')+
   '</div><div class="tr-add"><input placeholder="Adaugă nou…" data-in="'+i+'" data-k="'+k+'" maxlength="80"><button data-add="'+i+'" data-k="'+k+'">+</button></div></div>'}
- return '<div class="tr-edp">'+grup('subiecte',s,'tr-su','Subiecte')+grup('narative',n,'tr-na','Narative (doar dacă textul le promovează)')+'</div>'}
-function item(i){var a=A[i],t=eff(a),p=cor(a);
+ return '<div class="tr-edp">'+grup('subiecte',e.su,'tr-su','Subiecte')+grup('narative',e.na,'tr-na','Narative promovate (judecate după răul adus societății, nu persoanei)')+'</div>'}
+function item(i){var a=A[i],t=eff(a),p=cor(a),e=ed[i];
  var pubs=a.u.map(function(u){return '<a href="'+href(u[1])+'" target="_blank" rel="noopener">'+esc(u[0])+'</a>'+(u[2]?' <span class="tr-rus">(presă de stat rusă)</span>':'')+nv(u[3])}).join(' · ');
- return '<li class="tr-it"><div class="tr-top"><div><span class="tr-dot '+t+'"></span><span class="muted small">'+dmy(a.d)+'</span> '+
+ var tb=e?['neg','neu','poz'].map(function(v){return '<button data-i="'+i+'" data-dt="'+v+'" class="'+v+(e.t===v?' on':'')+'">'+ET[v]+'</button>'}).join('')+
+   (a.s==='m'?'<button data-i="'+i+'" data-dt="auto" class="ux'+(e.t==='auto'?' on':'')+'" title="Renunță la corectura ta: tonul revine automat">Automat</button>':'')+
+   '<button class="tr-save" data-ok="'+i+'">Save</button><button class="ux" data-cancel="'+i+'">Renunță</button>'
+  :'<span class="tr-ton '+t+'">'+ET[t]+'</span><button class="tr-ed" data-edit="'+i+'">✎ Edit</button>'+
+   (pend[a.l]?'<button data-undo="'+i+'" class="ux" title="Anulează corectura netrimisă">Anulează</button>':'');
+ return '<li class="tr-it'+(e?' edit':'')+'"><div class="tr-top"><div><span class="tr-dot '+t+'"></span><span class="muted small">'+dmy(a.d)+'</span> '+
   '<a href="'+href(a.l)+'" target="_blank" rel="noopener"><b>'+esc(a.t)+'</b></a>'+(a.tg?' <span class="muted small">(Telegram, neverificat)</span>':'')+
   (a.o&&a.o!==a.t?'<div class="small muted">Original: '+esc(a.o)+'</div>':'')+
   '<div class="small muted">'+pubs+' · despre '+esc(a.n.join(', '))+' · <i>'+esc(motiv(a))+'</i></div></div>'+
-  '<div class="tr-tb" role="group" aria-label="Ton corect">'+['neg','neu','poz'].map(function(v){return '<button data-i="'+i+'" data-v="'+v+'" class="'+v+(t===v?' on':'')+'">'+ET[v]+'</button>'}).join('')+
-  (pend[a.l]?'<button data-i="'+i+'" data-v="undo" class="ux" title="Anulează corecturile netrimise">Anulează</button>':a.s==='m'&&!p?'<button data-i="'+i+'" data-v="auto" class="ux" title="Renunță la corectura ta: tonul revine automat">Automat</button>':'')+'</div></div>'+
-  etRand(i)+'</li>'}
+  '<div class="tr-tb" role="group" aria-label="Ton">'+tb+'</div></div>'+etRand(i,false)+'</li>'}
 function potriveste(i){var a=A[i];
  if(F.pid&&!T.p[F.pid].d.some(function(e){return e[2]===i}))return false;
  if(F.src&&!a.u.some(function(u){return u[0]===F.src}))return false;
@@ -992,40 +1003,68 @@ function detalii(){if(!F){det.hidden=true;return}var ix=inPer().filter(potrivest
 function antrenat(){var ix=inPer().filter(function(i){var p=cor(A[i]);return A[i].s!=='m'&&!(p&&p.t)}).sort(function(x,y){return A[x].c-A[y].c||A[y].d.localeCompare(A[x].d)});
  document.getElementById('tram').hidden=ix.length<=antN;
  document.getElementById('tra').innerHTML=ix.slice(0,antN).map(function(i){var a=A[i],t=eff(a);
-  return '<tr><td>'+esc(a.n.join(', '))+'</td><td class="n">'+dmy(a.d)+'</td><td class="n">'+String(a.c.toFixed(2)).replace('.',',')+'</td><td><span class="tr-dot '+t+'"></span>'+ET[t]+
+  return '<tr><td>'+esc(a.n.join(', '))+'</td><td class="n">'+dmy(a.d)+'</td><td class="tr-est"><b>'+est(a.c)+'</b><div class="small muted">'+Math.round(100*a.c)+'%</div></td><td><span class="tr-dot '+t+'"></span>'+ET[t]+
   '<div class="small muted">'+(a.s==='a'?'Claude':'cuvinte-cheie')+'</div></td><td class="tr-fr"><a href="'+href(a.l)+'" target="_blank" rel="noopener">'+esc(a.t)+'</a>'+(a.o&&a.o!==a.t?'<div class="small muted">'+esc(a.o)+'</div>':'')+
   '<div class="small muted">'+esc(a.u[0][0])+(a.u[0][2]?' <span class="tr-rus">(presă de stat rusă)</span>':'')+nv(a.u[0][3])+(a.u.length>1?' și încă '+(a.u.length-1):'')+'</div></td>'+
-  '<td><select data-sel="'+i+'" aria-label="Ton corect">'+['neg','neu','poz'].map(function(v){return '<option value="'+v+'"'+(v===t?' selected':'')+'>'+ET[v]+'</option>'}).join('')+'</select></td>'+
-  '<td class="tr-etc">'+etRand(i)+'</td><td><button class="tr-save" data-save="'+i+'">Salvează</button></td></tr>'}).join('')||'<tr><td colspan="8" class="muted">Nimic de antrenat în perioada aleasă.</td></tr>'}
+  '<td><select data-sel="'+i+'" aria-label="Ton corect">'+['neg','neu','poz'].map(function(v){return '<option value="'+v+'"'+((ed[i]?ed[i].t:t)===v?' selected':'')+'>'+ET[v]+'</option>'}).join('')+'</select></td>'+
+  '<td class="tr-etc">'+etRand(i,true)+'</td><td><button class="tr-save" data-save="'+i+'">Save</button></td></tr>'}).join('')||'<tr><td colspan="8" class="muted">Nimic de antrenat în perioada aleasă.</td></tr>'}
 function bara(){var n=Object.keys(pend).length,m=Object.keys(sent).length;
  if(!n&&!m){bar.hidden=true;return}bar.hidden=false;
  bar.innerHTML=n?'<span><b>'+n+'</b> '+(n===1?'știre corectată':'știri corectate')+' pe acest dispozitiv, netrimise.</span>'+
-  '<button class="tr-save" data-send>Trimite spre învățare ↗</button><button class="ux" data-drop>Renunță</button>'+
-  '<div class="small">Se deschide GitHub cu mesajul pregătit: apasă acolo <b>Create</b> (sau „Submit new issue”). Restul se face singur; site-ul se actualizează în câteva minute.</div>'
+  '<button class="tr-save" data-send>Trimite spre învățare</button><button class="ux" data-drop>Renunță</button>'
   :'<span>⏳ '+m+' '+(m===1?'corectură trimisă':'corecturi trimise')+'; apar pe site după actualizare (câteva minute).</span>'}
-function trimite(){var L=Object.keys(pend),lot=[],url='',base='https://github.com/'+T.repo+'/issues/new?title='+encodeURIComponent('Corectură ton ('+L.length+')')+'&body=';
- function mk(x){return base+encodeURIComponent('Corecturi trimise din pagina „Trend știri”. Apasă Create: restul se face singur.\n\n```json\n'+JSON.stringify(x,null,0)+'\n```')}
- function el(l){var p=pend[l],o={link:l};if(p.t)o.ton=ETF[p.t];if(p.su)o.subiecte=p.su;if(p.na)o.narative=p.na;return o}
- for(var j=0;j<L.length;j++){var nx=lot.concat([el(L[j])]),u=mk(nx);if(u.length>7000&&lot.length)break;lot=nx;url=u}
- window.open(url,'_blank','noopener');lot.forEach(function(c){var p=pend[c.link];sent[c.link]={t:p.t,su:p.su,na:p.na,ts:Date.now()};delete pend[c.link]});
- sv('tonCorecturi',pend);sv('tonTrimise',sent);run();
- if(Object.keys(pend).length)bar.insertAdjacentHTML('beforeend','<div class="small"><b>Mai sunt '+Object.keys(pend).length+'</b> (prea multe pentru un singur mesaj): după ce apeși Create, apasă din nou „Trimite”.</div>')}
-function pd(i){var a=A[i];return pend[a.l]||(pend[a.l]={ts:Date.now()})}
+// trimiterea: direct din site, prin GitHub (cheia ta, păstrată doar în acest browser); fereastra se umple ca apa
+var GH='https://api.github.com/repos/'+T.repo,mod=null,poll=null;
+function cheie(){try{return localStorage.getItem('ghCheieTrend')||''}catch(e){return ''}}
+function elem(l){var p=pend[l],o={link:l};if(p.t)o.ton=ETF[p.t];if(p.su)o.subiecte=p.su;if(p.na)o.narative=p.na;return o}
+function fereastra(html){if(!mod){mod=document.createElement('div');mod.className='tr-mod';mod.setAttribute('role','dialog');mod.setAttribute('aria-modal','true');document.body.appendChild(mod)}
+ mod.innerHTML='<div class="tr-box">'+html+'</div>';mod.hidden=false}
+function inchide(){if(poll){clearTimeout(poll);poll=null}if(mod)mod.hidden=true}
+function apa(p,titlu,text,gata){var y=(1-p)*160-320;
+ fereastra('<div class="tr-water'+(gata?' gata':'')+'"><i class="w1" style="top:'+y+'px"></i><i class="w2" style="top:'+(y-6)+'px"></i><span>'+Math.round(100*p)+'%</span></div>'+
+  '<h3>'+titlu+'</h3><p class="small">'+text+'</p>'+(gata?'<button class="tr-save" data-close-mod>'+(gata===2?'Închide':'Gata')+'</button>':''))}
+function nivel(p){var w=mod&&mod.querySelector('.tr-water');if(!w)return;var y=(1-p)*160-320;w.querySelector('.w1').style.top=y+'px';w.querySelector('.w2').style.top=(y-6)+'px';w.querySelector('span').textContent=Math.round(100*p)+'%'}
+function cereCheie(err){fereastra('<h3>Cheia GitHub (o singură dată)</h3>'+(err?'<p class="tr-err">'+esc(err)+'</p>':'')+
+ '<p class="small">Ca să trimit corecturile direct din site, fără pagina GitHub, am nevoie de o cheie care poate doar să deschidă „issues” în acest repo. Rămâne numai în acest browser.</p>'+
+ '<ol class="small"><li>Deschide <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → cheie nouă</a>.</li>'+
+ '<li>Nume: <b>Trend știri</b>; Expiration: <b>366 days</b>.</li><li>Repository access: <b>Only select repositories</b> → <b>'+esc(T.repo.split('/')[1])+'</b>.</li>'+
+ '<li>Permissions → Repository permissions → <b>Issues: Read and write</b>.</li><li><b>Generate token</b>, copiază cheia (începe cu github_pat_) și lipește-o aici:</li></ol>'+
+ '<div class="tr-add"><input type="password" id="trck" placeholder="github_pat_…" autocomplete="off"><button class="tr-save" data-cheie>Salvează cheia</button></div>'+
+ '<p class="small muted"><button class="ux" data-close-mod>Renunță</button></p>')}
+function api(met,url,body){var k=cheie();return fetch(url,{method:met,headers:{'Authorization':'Bearer '+k,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},body:body?JSON.stringify(body):undefined})
+ .then(function(r){if(!r.ok)return r.text().then(function(t){var e=new Error(r.status===401?'Cheia nu mai e valabilă (expirată sau ștearsă).':r.status===403||r.status===404?'Cheia nu are dreptul „Issues: Read and write” pe acest repo.':'GitHub a răspuns '+r.status+'.');e.st=r.status;throw e});return r.json()})}
+function trimite(){if(!cheie()){cereCheie();return}var L=Object.keys(pend),lista=L.map(elem),t0=Date.now();
+ apa(0.08,'Trimit corecturile…','Le trimit la GitHub ('+L.length+(L.length===1?' știre':' știri')+').');
+ api('POST',GH+'/issues',{title:'Corectură ton ('+L.length+')',body:'Corecturi trimise din pagina „Trend știri”.\n\n```json\n'+JSON.stringify(lista)+'\n```'})
+ .then(function(iss){L.forEach(function(l){var p=pend[l];sent[l]={t:p.t,su:p.su,na:p.na,ts:Date.now()};delete pend[l]});sv('tonCorecturi',pend);sv('tonTrimise',sent);run();
+  apa(0.3,'Învăț din corecturile tale…','Trimise. Acum Claude recitește știrile cu exemplele tale (1–3 minute). Poți închide fereastra: continuă singur.');
+  var n=0;(function verif(){n++;var p=Math.min(0.92,0.3+0.62*(1-Math.exp(-(Date.now()-t0)/70000)));nivel(p);
+   api('GET',GH+'/issues/'+iss.number+'/comments').then(function(c){if(c&&c.length){var txt=c[c.length-1].body||'';
+     apa(1,'Am învățat ✓',esc(txt.split('\n').filter(function(r){return /^(✅|🧠|🤖|🏷|⚠️)/.test(r)}).join(' ')).slice(0,600)+'<br>Site-ul se actualizează în aproximativ 3 minute; reîncarcă pagina apoi.',1);return}
+    if(n<45)poll=setTimeout(verif,8000);else apa(p,'Încă lucrează…','Învățarea durează mai mult decât de obicei. Rezultatul apare oricum pe site; poți închide fereastra.',2)})
+   .catch(function(){if(n<45)poll=setTimeout(verif,8000)})})()})
+ .catch(function(e){if(e.st===401||e.st===403||e.st===404){cereCheie(e.message)}else apa(0.05,'Nu am putut trimite',esc(e.message||'Fără conexiune la GitHub.')+' Corecturile au rămas salvate aici; încearcă din nou.',2)})}
 function salv(){sv('tonCorecturi',pend);run()}
-function setc(i,v){var a=A[i];if(v==='undo'){delete pend[a.l]}else{pd(i).t=v}salv()}
-function toggle(i,k,e){var a=A[i],p=pd(i),key=k==='subiecte'?'su':'na',cur=(p[key]||(k==='subiecte'?su(a):na(a))).slice(),j=cur.indexOf(e);
- if(j>=0)cur.splice(j,1);else cur.push(e);p[key]=cur;salv()}
-function adauga(i,k){var inp=document.querySelector('input[data-in="'+i+'"][data-k="'+k+'"]'),e=(inp&&inp.value||'').replace(/\s+/g,' ').trim().slice(0,80);if(!e)return;
- if(T.et[k].indexOf(e)<0){T.et[k].push(e);(noi[k]=noi[k]||[]).push(e);sv('tonEticheteNoi',noi)}
- var p=pd(i),key=k==='subiecte'?'su':'na',cur=(p[key]||(k==='subiecte'?su(A[i]):na(A[i]))).slice();if(cur.indexOf(e)<0)cur.push(e);p[key]=cur;salv()}
+function save(i,t){var a=A[i],e=dr(i);if(t)e.t=t;pend[a.l]={t:e.t,su:e.su.slice(),na:e.na.slice(),ts:Date.now()};delete ed[i];salv()}
+function toggle(i,k,x){var e=dr(i),cur=e[k==='subiecte'?'su':'na'],j=cur.indexOf(x);if(j>=0)cur.splice(j,1);else cur.push(x);run()}
+function adauga(i,k){var inp=document.querySelector('input[data-in="'+i+'"][data-k="'+k+'"]'),x=(inp&&inp.value||'').replace(/\s+/g,' ').trim().slice(0,80);if(!x)return;
+ if(T.et[k].indexOf(x)<0){T.et[k].push(x);(noi[k]=noi[k]||[]).push(x);sv('tonEticheteNoi',noi)}
+ var cur=dr(i)[k==='subiecte'?'su':'na'];if(cur.indexOf(x)<0)cur.push(x);run()}
+document.addEventListener('change',function(ev){var t=ev.target;if(t.dataset&&t.dataset.sel!=null&&ed[t.dataset.sel])ed[t.dataset.sel].t=t.value});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&mod&&!mod.hidden)inchide()});
 document.addEventListener('keydown',function(ev){var t=ev.target;if(ev.key==='Enter'&&t.dataset&&t.dataset.in!=null){ev.preventDefault();adauga(+t.dataset.in,t.dataset.k)}});
 document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('button');if(!b)return;
- if(b.dataset.v){setc(+b.dataset.i,b.dataset.v);return}
- if(b.dataset.ed!=null){deschise[b.dataset.ed]=!deschise[b.dataset.ed];run();return}
+ if(b.dataset.edit!=null){dr(+b.dataset.edit);run();return}
+ if(b.dataset.dt){dr(+b.dataset.i).t=b.dataset.dt;run();return}
+ if(b.dataset.ok!=null){save(+b.dataset.ok);return}
+ if(b.dataset.cancel!=null){delete ed[b.dataset.cancel];run();return}
+ if(b.dataset.undo!=null){delete pend[A[+b.dataset.undo].l];salv();return}
+ if(b.hasAttribute('data-close-mod')){inchide();return}
+ if(b.hasAttribute('data-cheie')){var k=(document.getElementById('trck').value||'').trim();if(!/^(github_pat_|ghp_)\w{20,}$/.test(k)){cereCheie('Cheia nu arată ca o cheie GitHub (github_pat_…).');return}
+  try{localStorage.setItem('ghCheieTrend',k)}catch(e){}api('GET',GH).then(function(){trimite()}).catch(function(e){try{localStorage.removeItem('ghCheieTrend')}catch(x){}cereCheie(e.message)});return}
  if(b.dataset.tg!=null){toggle(+b.dataset.tg,b.dataset.k,b.dataset.e);return}
  if(b.dataset.add!=null){adauga(+b.dataset.add,b.dataset.k);return}
- if(b.dataset.save!=null){var s=document.querySelector('select[data-sel="'+b.dataset.save+'"]'),i=+b.dataset.save,a=A[i],p=pd(i);
-  p.t=s.value;if(!p.su)p.su=su(a).slice();if(!p.na)p.na=na(a).slice();delete deschise[i];salv();return}
+ if(b.dataset.save!=null){var s=document.querySelector('select[data-sel="'+b.dataset.save+'"]');save(+b.dataset.save,s.value);return}
  if(b.dataset.pid!=null||b.dataset.src!=null||b.dataset.na!=null||b.dataset.su!=null){F={pid:b.dataset.pid||'',src:b.dataset.src||'',na:b.dataset.na||'',su:b.dataset.su||'',t:b.dataset.t||''};run();det.scrollIntoView({behavior:'smooth',block:'start'});return}
  if(b.dataset.ft!=null){F.t=b.dataset.ft;detalii();return}
  if(b.dataset.fs!=null){F.src=b.dataset.fs;detalii();return}
