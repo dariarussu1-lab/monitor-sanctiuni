@@ -56,6 +56,24 @@
   "data": "2026-11-16",
   "corectat": "2026-12-04"
  },
+ "https://evedomosti.md/news/prokuror-po-delu-plahotnyuka-soslalsya-na-dokument-o-kotorom": {
+  "ton": "neutru",
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ],
+  "titlu": "Прокурор по делу Плахотнюка сослался на документ, о котором ранее говорил, что его не существует",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-25",
+  "corectat": "2026-12-04",
+  "issue": 81
+ },
  "https://evedomosti.md/news/vystavlennaya-na-aukcion-nedvizhimost-shora-pokroet-06-proce": {
   "ton": "pozitiv",
   "subiecte": [
@@ -156,6 +174,24 @@
   "corectat": "2026-12-04",
   "issue": 78
  },
+ "https://ipn.md/ru/%D0%B0%D0%B4%D0%B2%D0%BE%D0%BA%D0%B0%D1%82-%D0%BF%D0%BB%D0%B0%D1%85%D0%BE%D1%82%D0%BD%D1%8E%D0%BA%D0%B0-%D0%B6%D0%B0%D0%BB%D1%83%D0%B5%D1%82%D1%81%D1%8F-%D0%BD%D0%B0-%D1%81%D0%BF%D0%B5%D1%88%D0%BA/": {
+  "ton": "neutru",
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ],
+  "titlu": "Адвокат Плахотнюка жалуется на спешку в ходе судебного процесса и давление на защиту",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-23",
+  "corectat": "2026-12-04",
+  "issue": 81
+ },
  "https://ipn.md/ru/%D0%B0%D0%B4%D0%B2%D0%BE%D0%BA%D0%B0%D1%82-%D0%BF%D0%BB%D0%B0%D1%85%D0%BE%D1%82%D0%BD%D1%8E%D0%BA%D0%B0-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D1%8F%D0%B5%D1%82-%D0%B2-%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8/": {
   "ton": "negativ",
   "subiecte": [
@@ -171,6 +207,24 @@
   ],
   "data": "2026-11-28",
   "corectat": "2026-12-04"
+ },
+ "https://ipn.md/ru/delo-chyornyj-kulyok-zapisi-s-dodonom-plahotnyukom-i-yaralovym-kopii-i-nevozmozhno-ustanovit-stepen-ih-sootvetstviya-originalu/": {
+  "ton": "neutru",
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Acțiuni procesual-penale de documentare a infracțiunilor"
+  ],
+  "titlu": "Дело «Чёрный кулёк»: записи с Додоном, Плахотнюком и Яраловым — копии, и невозможно установить степень их соответствия оригиналу",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-26",
+  "corectat": "2026-12-04",
+  "issue": 81
  },
  "https://ipn.md/ru/ilan-shor-ostalsya-bez-parlamentskogo-immuniteta/": {
   "ton": "negativ",
@@ -448,6 +502,23 @@
   "data": "2026-11-17",
   "corectat": "2026-12-04"
  },
+ "https://stiri.md/article/social/ex-ministrul-mai-valentin-mejinschi-ramane-in-lista-persoanelor-asociate-cu-vladimir-plahotniuc": {
+  "ton": "negativ",
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Acțiuni procesual-penale de documentare a infracțiunilor"
+  ],
+  "titlu": "Ex-ministrul Valentin Mejinschi rămâne în lista persoanelor asociate cu Plahotniuc",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-26",
+  "corectat": "2026-12-04",
+  "issue": 81
+ },
  "https://t.me/gontagheorghe/4488": {
   "ton": "pozitiv",
   "subiecte": [
@@ -571,6 +642,44 @@
   "data": "2026-11-20",
   "corectat": "2026-12-04"
  },
+ "https://www.jurnal.md/ro/news/74238cc52139983e/plahotniuc-dupa-decizia-cjue-privind-sanctiunile-europene-eu-nu-cer-privilegii-cer-corectitudine-si-verificare.html": {
+  "ton": "negativ",
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare",
+   "Aplicarea măsurilor de sacțiune de către entități internaționale"
+  ],
+  "titlu": "Plahotniuc, după decizia CJUE privind sancțiunile europene: „Eu nu cer privilegii. Cer corectitudine și verificare”",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-18",
+  "corectat": "2026-12-04",
+  "issue": 81
+ },
+ "https://www.jurnal.md/ro/news/b77d9d375fae881f/procurorii-cer-25-de-ani-de-inchisoare-pentru-vladimir-plahotniuc-in-dosarul-fraudei-bancare-avocatii-solicita-achitarea.html": {
+  "ton": "neutru",
+  "subiecte": [
+   "Infracțiuni",
+   "corupție",
+   "Politic"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare",
+   "Tactică de apărare bazată pe victimizare"
+  ],
+  "titlu": "Procurorii cer 25 de ani de închisoare pentru Vladimir Plahotniuc în dosarul fraudei bancare; Avocații solicită achitarea",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-16",
+  "corectat": "2026-12-04",
+  "issue": 81
+ },
  "https://www.jurnaltv.md/news/0bac2199694e4818/igor-dodon-i-a-cerut-presedintei-ma": {
   "ton": "negativ",
   "subiecte": [
@@ -585,6 +694,24 @@
   ],
   "data": "2026-12-02",
   "corectat": "2026-12-04"
+ },
+ "https://www.jurnaltv.md/news/d5a7349033862beb/fostul-consilier-pentru-comunicare-al-lui-vladimir-plahotniuc-adrian-radu-a-fost-audiat-astazi-in-dosarul-punga-neagra.html": {
+  "ton": "neutru",
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Acțiuni procesual-penale de documentare a infracțiunilor"
+  ],
+  "titlu": "Fostul consilier pentru comunicare al lui Vladimir Plahotniuc, Adrian Radu, a fost audiat astăzi în dosarul „punga neagră”",
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "data": "2026-11-05",
+  "corectat": "2026-12-04",
+  "issue": 81
  },
  "https://www.md.kp.media/daily/277831/5326213/": {
   "ton": "negativ",
