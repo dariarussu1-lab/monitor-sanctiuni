@@ -361,7 +361,7 @@ def clasifica_ai(art, ex, doar_noi):
             print("Claude: eroare", type(e).__name__, getattr(e, "message", ""))
             break
     if not nou:
-        return 0, "Claude nu a răspuns; rămân rezultatele de dinainte"
+        return 0, "Unitatea de analiză nu a răspuns; rămân rezultatele de dinainte"
     schimbate = sum(1 for l, v in nou.items() if l in vechi and ton.ton_din(vechi[l]) != v["ton"])
     cu_narativ = sum(1 for v in nou.values() if v.get("narative"))
     complet = len(nou) >= len(candid)
@@ -375,7 +375,7 @@ def clasifica_ai(art, ex, doar_noi):
             "_exemple": amprenta if complet else ai.get("_exemple", ""), "_model": MODEL,
             "_actualizat": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}
     _save(F_AI, dict(meta, **dict(sorted(ai_nou.items()))))
-    return len(nou), "%d știri citite de Claude (%d cu ton schimbat față de citirea anterioară, %d cu narative)" % (
+    return len(nou), "%d știri citite de unitatea de analiză (%d cu ton schimbat față de citirea anterioară, %d cu narative)" % (
         len(nou), schimbate, cu_narativ)
 
 

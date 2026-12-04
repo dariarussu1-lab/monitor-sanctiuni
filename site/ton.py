@@ -163,7 +163,7 @@ def ton_det(x):
             return MANUAL[y["link"]], ["corectat de tine"], "m"
     for y in grup:
         if y.get("link") in AI:
-            return AI[y["link"]], ["Claude, după exemplele tale"], "a"
+            return AI[y["link"]], ["unitatea de analiză, după exemplele tale"], "a"
     texte = [x.get("titlu", "")] + [y.get("titlu", "") for y in (x.get("_alte") or [])]
     t, cuv = clasifica(" . ".join(texte))
     return t, cuv, "k"

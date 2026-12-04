@@ -875,13 +875,13 @@ def build_trend():
     body = ('<h1>Trendul știrilor pe persoane</h1>'
             '<p class="muted">Cine este mai vizat de presă într-o anumită perioadă și în ce ton. Se numără <b>subiectele</b> găsite de monitorizare '
             '(același subiect în mai multe publicații sau în română și rusă o singură dată), fără postările din canalele proprii ale persoanei.</p>'
-            '<div class="note"><b>Cum se stabilește tonul:</b> întâi contează <b>corectura ta</b>; apoi <b>Claude</b>, care citește titlurile '
+            '<div class="note"><b>Cum se stabilește tonul:</b> întâi contează <b>corectura ta</b>; apoi <b>unitatea de analiză</b>, care citește titlurile '
             'având corecturile tale ca exemple (prinde și ironia, sarcasmul); la știrile pe care nu le-a citit, <b>cuvintele-cheie</b> din titlu '
             'și expresiile învățate din corecturile tale. Apasă pe un număr din tabel ca să vezi știrile și sursele; la o știre apeși <b>Edit</b>, '
             'alegi tonul, subiectele și narativele, apoi <b>Save</b>. Corecturile se adună pe acest dispozitiv și pleacă spre învățare cu butonul '
             '<b>„Trimite spre învățare”</b> de jos. Încrederea e spusă în cuvinte: aproape sigur (&gt;90%%), foarte probabil (75–90%%), '
             'probabil (55–75%%), șanse egale (45–55%%), puțin probabil (20–45%%), foarte puțin probabil (&lt;20%%). '
-            'Până acum: %d corecturi ale tale, %d știri citite de Claude.</div>'
+            'Până acum: %d corecturi ale tale, %d știri citite de unitatea de analiză.</div>'
             '<h2>Clasament pe perioadă</h2><div class="tr-per" role="group" aria-label="Perioada">'
             '<button class="yr" data-z="7">7 zile</button><button class="yr on" data-z="30">30 de zile</button>'
             '<button class="yr" data-z="90">90 de zile</button><button class="yr" data-z="0">Toată perioada</button>'
@@ -899,13 +899,13 @@ def build_trend():
             '<p class="small"><button class="yr" id="trsm" hidden>Arată toate sursele</button></p>'
             '<h2>Narative și subiecte</h2><p class="muted small">Narativele de propagandă promovate de știri și postări (nu cele relatate critic), '
             'judecate din perspectiva <b>societății</b> (ce rău îi fac ei), nu a persoanei: persoana e prezumată nevinovată până la o condamnare definitivă. '
-            'și subiectele lor, în perioada aleasă. Le propune Claude, după exemplele tale; le corectezi la fiecare știre, la „Subiecte și narative”. '
+            'și subiectele lor, în perioada aleasă. Le propune unitatea de analiză, după exemplele tale; le corectezi la fiecare știre, la „Subiecte și narative”. '
             'Apasă pe un număr ca să vezi știrile.</p>'
             '<div class="tr-2col"><div class="tr-wrap"><table class="tr-t"><thead><tr><th>Narativ</th><th class="n">Știri</th></tr></thead><tbody id="trn"></tbody></table></div>'
             '<div class="tr-wrap"><table class="tr-t"><thead><tr><th>Subiect</th><th class="n">Neg.</th><th class="n">Neutre</th><th class="n">Poz.</th></tr></thead><tbody id="trsu"></tbody></table></div></div>'
             '<h2>De antrenat: știri cu încredere scăzută</h2><p class="muted small">Știrile la care alegerea tonului e cea mai nesigură, cele mai nesigure '
             'primele (în perioada aleasă). Tonul cel mai probabil e preselectat: confirmă-l sau corectează-l, verifică subiectele și narativele '
-            '(<b>Edit</b>) și apasă <b>Save</b>. Și confirmările ajută: devin exemple pentru Claude.</p>'
+            '(<b>Edit</b>) și apasă <b>Save</b>. Și confirmările ajută: devin exemple pentru unitatea de analiză.</p>'
             '<div class="tr-wrap"><table class="tr-t tr-ant"><thead><tr><th>Persoană</th><th>Data</th><th class="n">Încredere</th><th>Cel mai probabil</th>'
             '<th>Știre</th><th>Ton corect</th><th>Subiecte și narative</th><th></th></tr></thead><tbody id="tra"></tbody></table></div>'
             '<p class="small"><button class="yr" id="tram" hidden>Arată mai multe</button></p>'
@@ -986,16 +986,16 @@ function etich(){var N={},S={},ix=inPer();ix.forEach(function(i){var a=A[i],t=ef
  document.getElementById('trn').innerHTML=Object.keys(N).sort(function(a,b){return N[b]-N[a]||a.localeCompare(b)}).map(function(e){
   return '<tr><td>'+esc(e)+'</td><td class="n">'+nb(N[e],'data-na="'+esc(e)+'"','')+'</td></tr>'}).join('')||'<tr><td colspan="2" class="muted">Niciun narativ în perioada aleasă.</td></tr>';
  document.getElementById('trsu').innerHTML=Object.keys(S).sort(function(a,b){return (S[b].neg+S[b].neu+S[b].poz)-(S[a].neg+S[a].neu+S[a].poz)||a.localeCompare(b)}).map(function(e){var at='data-su="'+esc(e)+'"';
-  return '<tr><td>'+esc(e)+'</td><td class="n">'+nb(S[e].neg,at,'neg')+'</td><td class="n">'+nb(S[e].neu,at,'neu')+'</td><td class="n">'+nb(S[e].poz,at,'poz')+'</td></tr>'}).join('')||'<tr><td colspan="4" class="muted">Încă niciun subiect (le propune Claude la următoarea monitorizare).</td></tr>'}
+  return '<tr><td>'+esc(e)+'</td><td class="n">'+nb(S[e].neg,at,'neg')+'</td><td class="n">'+nb(S[e].neu,at,'neu')+'</td><td class="n">'+nb(S[e].poz,at,'poz')+'</td></tr>'}).join('')||'<tr><td colspan="4" class="muted">Încă niciun subiect (le propune unitatea de analiză la următoarea monitorizare).</td></tr>'}
 // limbaj estimativ pentru încredere (probabilitatea ca tonul ales să fie cel corect)
 function est(c){return c>0.9?'aproape sigur':c>=0.75?'foarte probabil':c>=0.55?'probabil':c>=0.45?'șanse egale':c>=0.2?'puțin probabil':'foarte puțin probabil'}
 function estP(c){return est(c)+' ('+Math.round(100*c)+'%)'}
 function motiv(a){var p=cor(a);if(p&&p.t)return pend[a.l]?'✎ ton corectat de tine (netrimis)':'⏳ trimis spre învățare';
- if(a.s==='m')return '✔ ton corectat de tine';if(a.s==='a')return 'Claude: '+estP(a.c);
+ if(a.s==='m')return '✔ ton corectat de tine';if(a.s==='a')return 'unitatea de analiză: '+estP(a.c);
  return 'automat, după cuvinte'+(a.w?' ('+a.w+')':' (niciun cuvânt-cheie găsit)')+': '+estP(a.c)}
 // ciorna unei știri în modul „Edit”: tonul și etichetele, salvate abia la „Save”
 function dr(i){var a=A[i];return ed[i]||(ed[i]={t:eff(a),su:su(a).slice(),na:na(a).slice(),nd:nd(a).slice()})}
-function etRand(i,cuEdit){var a=A[i],e=ed[i],s=e?e.su:su(a),n=e?e.na:na(a),p=cor(a),src=p&&(p.su||p.na)?(pend[a.l]?'✎ netrimis':'⏳ trimis'):a.es==='m'?'✔ puse de tine':a.es==='a'?'propuse de Claude':'';
+function etRand(i,cuEdit){var a=A[i],e=ed[i],s=e?e.su:su(a),n=e?e.na:na(a),p=cor(a),src=p&&(p.su||p.na)?(pend[a.l]?'✎ netrimis':'⏳ trimis'):a.es==='m'?'✔ puse de tine':a.es==='a'?'propuse de unitatea de analiză':'';
  return '<div class="tr-et">'+s.map(function(x){return '<span class="tr-su">'+esc(x)+'</span>'}).join('')+n.map(function(x){return '<span class="tr-na">'+esc(x)+'</span>'}).join('')+
   (!s.length&&!n.length?'<span class="muted small">fără subiecte și narative</span>':'')+(src&&!e?' <span class="muted small">'+src+'</span>':'')+
   (cuEdit&&!e?'<button class="tr-ed" data-edit="'+i+'">✎ Edit</button>':'')+'</div>'+(e?editor(i):'')}
@@ -1034,7 +1034,7 @@ function antrenat(){var ix=inPer().filter(function(i){var p=cor(A[i]);return A[i
  document.getElementById('tram').hidden=ix.length<=antN;
  document.getElementById('tra').innerHTML=ix.slice(0,antN).map(function(i){var a=A[i],t=eff(a);
   return '<tr><td>'+esc(a.n.join(', '))+'</td><td class="n">'+dmy(a.d)+'</td><td class="tr-est"><b>'+est(a.c)+'</b><div class="small muted">'+Math.round(100*a.c)+'%</div></td><td><span class="tr-dot '+t+'"></span>'+ET[t]+
-  '<div class="small muted">'+(a.s==='a'?'Claude':'cuvinte-cheie')+'</div></td><td class="tr-fr"><a href="'+href(a.l)+'" target="_blank" rel="noopener">'+esc(a.t)+'</a>'+(a.o&&a.o!==a.t?'<div class="small muted">'+esc(a.o)+'</div>':'')+
+  '<div class="small muted">'+(a.s==='a'?'unitatea de analiză':'cuvinte-cheie')+'</div></td><td class="tr-fr"><a href="'+href(a.l)+'" target="_blank" rel="noopener">'+esc(a.t)+'</a>'+(a.o&&a.o!==a.t?'<div class="small muted">'+esc(a.o)+'</div>':'')+
   '<div class="small muted">'+esc(a.u[0][0])+(a.u[0][2]?' <span class="tr-rus">(presă de stat rusă)</span>':'')+nv(a.u[0][3])+(a.u.length>1?' și încă '+(a.u.length-1):'')+'</div></td>'+
   '<td><select data-sel="'+i+'" aria-label="Ton corect">'+['neg','neu','poz'].map(function(v){return '<option value="'+v+'"'+((ed[i]?ed[i].t:t)===v?' selected':'')+'>'+ET[v]+'</option>'}).join('')+'</select></td>'+
   '<td class="tr-etc">'+etRand(i,true)+'</td><td><button class="tr-save" data-save="'+i+'">Save</button></td></tr>'}).join('')||'<tr><td colspan="8" class="muted">Nimic de antrenat în perioada aleasă.</td></tr>'}
@@ -1067,7 +1067,7 @@ function trimite(){if(!cheie()){cereCheie();return}var L=Object.keys(pend),lista
  apa(0.08,'Trimit corecturile…','Le trimit la GitHub ('+L.length+(L.length===1?' știre':' știri')+').');
  api('POST',GH+'/issues',{title:'Corectură ton ('+L.length+')',body:'Corecturi trimise din pagina „Trend știri”.\n\n```json\n'+JSON.stringify(lista)+'\n```'})
  .then(function(iss){L.forEach(function(l){var p=pend[l];sent[l]={t:p.t,su:p.su,na:p.na,nd:p.nd,ts:Date.now(),iss:iss.number};delete pend[l]});sv('tonCorecturi',pend);sv('tonTrimise',sent);run();
-  apa(0.3,'Învăț din corecturile tale…','Trimise. Acum Claude recitește știrile cu exemplele tale (1–3 minute). Poți închide fereastra: continuă singur.');
+  apa(0.3,'Învățăm din corecturile tale…','Trimise. Acum unitatea de analiză recitește știrile cu exemplele tale (1–3 minute). Poți închide fereastra: continuă singur.');
   var n=0;(function verif(){n++;var p=Math.min(0.92,0.3+0.62*(1-Math.exp(-(Date.now()-t0)/70000)));nivel(p);
    api('GET',GH+'/issues/'+iss.number+'/comments').then(function(c){if(c&&c.length){var txt=c[c.length-1].body||'';
      apa(1,'Am învățat ✓',esc(txt.split('\n').filter(function(r){return /^(✅|🧠|🤖|🏷|⚠️)/.test(r)}).join(' ')).slice(0,600)+'<br>Site-ul se actualizează în aproximativ 3 minute; reîncarcă pagina apoi.',1);return}
