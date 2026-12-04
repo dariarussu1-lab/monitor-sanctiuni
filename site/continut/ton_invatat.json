@@ -7,5 +7,18 @@
   }
  ],
  "neu": [],
- "poz": []
+ "poz": [
+  {
+   "expresie": "scoase",
+   "exemple": 5
+  },
+  {
+   "expresie": "milioane",
+   "exemple": 3
+  },
+  {
+   "expresie": "bunuri imobile",
+   "exemple": 2
+  }
+ ]
 }
