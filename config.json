@@ -8,6 +8,11 @@
   "max_gap_hours": 11,
   "publish_max_hours": 24,
   "_nota_publish": "În canal intră doar știrile publicate în ultimele N ore (data reală din pagina articolului; dacă nu se poate afla, data din flux). Cele mai vechi, readuse de Google News, merg doar în dosare, cu data reală.",
+  "list_publish_max_days": 30,
+  "_nota_liste": "Listele oficiale (UE, OFAC, Regatul Unit, Canada): o desemnare apare în canal doar dacă e din ultimele N zile. Prima citire a unei persoane sau organizații abia adăugate în monitorizare nu se publică (desemnările ei existente intră doar în instantaneu).",
+  "daily_rav": true,
+  "onest_model": "claude-haiku-5-5",
+  "_nota_stil": "Stil „Onest Light” în canalul principal: titlu rescris neutru și 1-2 propoziții narative pentru fiecare noutate, scrise de Claude Haiku (secretul ANTHROPIC_API_KEY; câțiva cenți pe rulare), plus o scurtă „Evaluare RAV” la final (daily_rav: false o oprește). Fără cheie: titlul sursei curățat de emoji/litere decorative. O știre a cărei pagină nu răspunde se publică doar cu o altă publicație care a scris același lucru; altfel rămâne doar în dosar.",
   "link_repairs_per_run": 80,
   "primary_lookups_per_run": 25,
   "rav_model": "claude-opus-5-5",
@@ -29,7 +34,9 @@
       "type": "sanctions_list",
       "parser": "eu_fsf_xml",
       "url": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
-      "programme_filter": ["MDA"],
+      "programme_filter": [
+        "MDA"
+      ],
       "expect_min": 25,
       "timeout": 240
     },
@@ -49,10 +56,18 @@
       "url": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.csv",
       "skip_rows": 1,
       "id_column": "Unique ID",
-      "name_columns": ["Name 1", "Name 2", "Name 3", "Name 6"],
+      "name_columns": [
+        "Name 1",
+        "Name 2",
+        "Name 3",
+        "Name 6"
+      ],
       "programme_column": "Regime Name",
       "date_column": "Date Designated",
-      "detail_columns": ["UK Statement of Reasons", "Last Updated"],
+      "detail_columns": [
+        "UK Statement of Reasons",
+        "Last Updated"
+      ],
       "record_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
       "expect_min": 4,
       "_nota": "Coloanele trebuie verificate la prima rulare: dacă apare eroarea „minim așteptat”, ajustează name_columns după antetul CSV."
@@ -63,7 +78,10 @@
       "type": "sanctions_list",
       "parser": "canada_xml",
       "url": "https://www.international.gc.ca/world-monde/assets/office_docs/international_relations-relations_internationales/sanctions/sema-lmes.xml",
-      "programme_filter": ["Moldova", "Moldavie"],
+      "programme_filter": [
+        "Moldova",
+        "Moldavie"
+      ],
       "record_url": "",
       "expect_min": 30,
       "_nota": "Fișierul XML folosește etichete bilingve (Country-Pays etc.). La 01.12.2026 avea 41 de înregistrări relevante pentru Moldova. Pragul de 30 oprește alarmele false: dacă formatul se schimbă și scriptul găsește prea puține, sursa e marcată cu eroare, nu se anunță „eliminări”."
@@ -78,7 +96,11 @@
       "_nota_extract": "Lista actelor care modifică sau rectifică actul vine din serviciul oficial al Oficiului pentru Publicații al UE (Cellar/SPARQL, publications.europa.eu), făcut pentru programe; pagina EUR-Lex de la url blochează roboții și rămâne doar ca link în mesaj.",
       "min_lines": 5,
       "_nota_min_lines": "Actul are peste 9 modificări. Sub 5 rânduri = răspuns incomplet: se păstrează instantaneul vechi și se semnalează problema.",
-      "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"]
+      "ignore_regex": [
+        "\\d{2}:\\d{2}",
+        "cookie",
+        "Cookie"
+      ]
     },
     {
       "key": "eurlex-891",
@@ -90,14 +112,21 @@
       "_nota_extract": "Lista actelor care modifică sau rectifică actul vine din serviciul oficial al Oficiului pentru Publicații al UE (Cellar/SPARQL, publications.europa.eu), făcut pentru programe; pagina EUR-Lex de la url blochează roboții și rămâne doar ca link în mesaj.",
       "min_lines": 5,
       "_nota_min_lines": "Actul are peste 9 modificări. Sub 5 rânduri = răspuns incomplet: se păstrează instantaneul vechi și se semnalează problema.",
-      "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"]
+      "ignore_regex": [
+        "\\d{2}:\\d{2}",
+        "cookie",
+        "Cookie"
+      ]
     },
     {
       "key": "consilium",
       "label": "Consiliul UE · comunicate",
       "type": "rss",
       "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
-      "keywords": ["Moldova", "Republic of Moldova"]
+      "keywords": [
+        "Moldova",
+        "Republic of Moldova"
+      ]
     },
     {
       "key": "gnews-ro",
@@ -235,6 +264,21 @@
           "ch": "canal5ru",
           "title": "Канал5",
           "_nota": "Aprobat de utilizatoare 03.12.2026; varianta RU a Canal5 (aceeași știre RO/RU = o singură știre, chan_key)."
+        },
+        {
+          "ch": "gagauzreal",
+          "title": "Gagauz Real (ГРТ)",
+          "_nota": "Aprobat de utilizatoare 04.12.2026 (descoperit automat); sursă neverificată, postările poartă „(neverificat)”."
+        },
+        {
+          "ch": "observatorul",
+          "title": "Observatorul",
+          "_nota": "Aprobat de utilizatoare 04.12.2026 (descoperit automat); sursă neverificată, postările poartă „(neverificat)”."
+        },
+        {
+          "ch": "rusputnikmd_2",
+          "title": "Sputnik Moldova 2.0",
+          "_nota": "Aprobat de utilizatoare 04.12.2026 (descoperit automat); sursă neverificată, postările poartă „(neverificat)”."
         }
       ]
     },
@@ -244,7 +288,11 @@
       "type": "page",
       "url": "https://monitorul.gov.md/",
       "only_matching": true,
-      "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"],
+      "ignore_regex": [
+        "\\d{2}:\\d{2}",
+        "cookie",
+        "Cookie"
+      ],
       "_nota": "Adresă confirmată de utilizator la 01.12.2026. Pagina principală se schimbă des, de aceea se publică doar rândurile noi care conțin numele unei persoane urmărite (only_matching)."
     },
     {
@@ -253,7 +301,13 @@
       "type": "page",
       "url": "https://date.gov.md/open/sanctioned-subjects",
       "min_lines": 20,
-      "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie", "[Vv]izualiz", "[Dd]escărc"],
+      "ignore_regex": [
+        "\\d{2}:\\d{2}",
+        "cookie",
+        "Cookie",
+        "[Vv]izualiz",
+        "[Dd]escărc"
+      ],
       "_nota": "Adresă confirmată de utilizator la 01.12.2026. Orice rând nou e semnalat (lista privește Moldova). Dacă pagina are sub 20 de rânduri de text (se încarcă prin JavaScript), apare o alertă în canalul privat; atunci trebuie folosit linkul direct de descărcare (CSV/JSON) al setului de date."
     },
     {
@@ -262,7 +316,11 @@
       "type": "page",
       "url": "https://gestionare-sanctiuni.gov.md/",
       "min_lines": 20,
-      "ignore_regex": ["\\d{2}:\\d{2}", "cookie", "Cookie"],
+      "ignore_regex": [
+        "\\d{2}:\\d{2}",
+        "cookie",
+        "Cookie"
+      ],
       "_nota": "Adăugată la 02.12.2026 la cererea utilizatoarei. Sursă oficială a R. Moldova; orice rând nou e semnalat. Dacă pagina are sub 20 de rânduri de text (se încarcă prin JavaScript), apare o alertă în canalul privat și trebuie găsită adresa directă a listei."
     }
   ]

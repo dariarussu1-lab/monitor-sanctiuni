@@ -33,6 +33,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -327,45 +328,136 @@ def run_sanctions_list(src, matcher, state):
     key = "list:" + src["key"]
     prev = state.get(key)
     state[key] = keep
+    # 04.12.2026: persoanele/entitățile urmărite la instantaneul anterior. O entitate adăugată acum în
+    # monitorizare (ex. organizațiile din PR #83–85) are în liste desemnări vechi: prima lor citire e doar
+    # instantaneu, nu „adăugare” publicată în canal
+    pkey = "listp:" + src["key"]
+    cur_p = sorted({str(p["n"]) for p in matcher.persons})
+    seen_p = set(state.get(pkey) or cur_p)
+    state[pkey] = cur_p
     if prev is None:
         return [], f"{len(keep)} înregistrări relevante (instantaneu inițial, nimic publicat)"
 
-    events = []
+    max_days = src.get("publish_max_days") or LIST_PUBLISH_MAX_DAYS
+    events, first_read, old = [], 0, 0
     for rid, r in keep.items():
         if rid not in prev:
+            if r["persons"] and not any(str(n) in seen_p for n in r["persons"]):
+                first_read += 1  # entitate nou urmărită: desemnare existentă, nu noutate
+                continue
+            d = list_date(r.get("date"))
+            if d and (dt.date.today() - d).days > max_days:
+                old += 1  # desemnare veche apărută abia acum în potriviri: doar în instantaneu
+                continue
             events.append(("ADĂUGARE", src, r, None))
         elif prev[rid].get("hash") != r["hash"]:
             events.append(("MODIFICARE", src, r, prev[rid]))
     for rid, r in prev.items():
         if rid not in keep:
+            if r.get("persons") and not any(str(n) in cur_p for n in r["persons"]):
+                continue  # persoana nu mai e urmărită (sau expresie exclusă): nu e o radiere din listă
             events.append(("ELIMINARE", src, r, None))
-    return [fmt_list_event(e, matcher) for e in events], f"{len(keep)} relevante, {len(events)} schimbări"
+    note = f"{len(keep)} relevante, {len(events)} schimbări"
+    if first_read or old:
+        note += f" ({first_read} la prima citire a unor entități noi, {old} desemnări mai vechi de {max_days} zile: nepublicate)"
+    return fmt_list_events(events, matcher), note
 
 
-def fmt_list_event(ev, matcher):
-    kind, src, r, old = ev
-    icon = {"ADĂUGARE": "🆕", "MODIFICARE": "✏️", "ELIMINARE": "❌"}[kind]
+LIST_PUBLISH_MAX_DAYS = 30
+# Steag, țară și denumirea listei, pentru textul narativ (se pot schimba din config: flag, country, authority, list_name)
+LIST_META = {
+    "eu": ("🇪🇺", "UE", "Consiliul UE", "lista consolidată a sancțiunilor financiare a UE", "lista de sancțiuni a UE"),
+    "ofac": ("🇺🇸", "SUA", "Oficiul pentru Controlul Activelor Străine (OFAC) al Trezoreriei SUA", "lista SDN a OFAC",
+             "lista SDN a OFAC"),
+    "uk": ("🇬🇧", "Regatul Unit", "Guvernul Regatului Unit", "lista britanică de sancțiuni (UK Sanctions List)",
+           "lista britanică de sancțiuni"),
+    "canada": ("🇨🇦", "Canada", "Guvernul Canadei", "lista canadiană de sancțiuni (SEMA)", "lista canadiană de sancțiuni"),
+}
+
+
+def list_date(v):
+    """Data desemnării din liste (2025-05-20, 20/05/2025, 20.05.2025) → date, sau None."""
+    v = (v or "").strip()[:10]
+    for f in ("%Y-%m-%d", "%d/%m/%Y", "%d.%m.%Y"):
+        try:
+            return dt.datetime.strptime(v, f).date()
+        except ValueError:
+            pass
+    return None
+
+
+def list_meta(src):
+    flag, country, auth, lname, short = LIST_META.get(src["key"], ("📋", src["label"].split(" · ")[0], "", src["label"],
+                                                                  src["label"]))
+    lname = src.get("list_name", lname)
+    return (src.get("flag", flag), src.get("country", country), src.get("authority", auth), lname,
+            src.get("list_short", short if "list_name" not in src else lname))
+
+
+def _clean_name(n):
+    return re.sub(r"\s+", " ", n or "").strip()
+
+
+def fmt_list_events(events, matcher):
+    """Schimbările unei liste, grupate pe (tip, entitate): un bloc narativ pentru fiecare grup."""
+    groups = {}
+    for ev in events:
+        kind, src, r, old = ev
+        groups.setdefault((kind, tuple(r.get("persons", []))), []).append(ev)
+    return [fmt_list_event(g, matcher) for g in groups.values()]
+
+
+def fmt_list_event(evs, matcher):
+    if isinstance(evs, tuple):
+        evs = [evs]
+    kind, src, r, _ = evs[0]
+    flag, country, auth, lname, short = list_meta(src)
     who = ", ".join(matcher.name_of(n) for n in r.get("persons", []))
-    title = f"{icon} <b>{esc(src['label'])}: {kind.lower()}" + (f" · {esc(who)}</b>" if who else "</b>")
-    sent = ("Persoană din regim, <b>neinclusă încă în registru</b>. " if not who else "")
-    sent += f"În listă: {esc('; '.join(r['names'][:3]))}"
-    extra = [x for x in (f"regim {esc(r['programme'])}" if r.get("programme") else "",
-                         f"desemnare {esc(r['date'])}" if r.get("date") else "") if x]
-    sent += f" ({', '.join(extra)})." if extra else "."
-    lines = [title, sent]
-    if old:
-        changed = [k for k in ("names", "programme", "date", "details") if old.get(k) != r.get(k)]
+    whom = who or ("o persoană nouă" if len(evs) == 1 else "persoane noi")
+    verb = {"ADĂUGARE": f"a inclus {whom} în {short}", "MODIFICARE": f"a actualizat datele despre {whom} în {short}",
+            "ELIMINARE": f"a scos {whom} din {short}"}[kind]
+    title = f"{flag} <b>{esc(country)} {esc(verb)}</b>"
+    url = next((e[2].get("url") for e in evs if e[2].get("url")), "")
+    names = [_clean_name(e[2]["names"][0]) for e in evs if e[2].get("names")]
+    progs = sorted({e[2]["programme"] for e in evs if e[2].get("programme")})
+    dates = sorted({d for d in (list_date(e[2].get("date")) for e in evs) if d})
+    lst = f'<a href="{esc(url)}">{esc(lname)}</a>' if url else esc(lname)
+    if len(evs) == 1:
+        alias = [_clean_name(x) for x in r["names"][1:3] if _clean_name(x) != names[0]]
+        what = f"înregistrarea „{esc(names[0])}”" + (f" (alias {esc('; '.join(alias))})" if alias else "")
+    else:
+        shown = names[:4]
+        what = f"{len(evs)} înregistrări: " + "; ".join(f"„{esc(n)}”" for n in shown) + (
+            f" și încă {len(names) - len(shown)}" if len(names) > len(shown) else "")
+    act = {"ADĂUGARE": "apare", "MODIFICARE": "a fost actualizată", "ELIMINARE": "nu mai apare"}[kind]
+    if len(evs) > 1:
+        act = {"ADĂUGARE": "apar", "MODIFICARE": "au fost actualizate", "ELIMINARE": "nu mai apar"}[kind]
+    sent = f"În {lst}" + (f", publicată de {esc(auth)}," if auth else "") + f" {act} {what}."
+    extra = []
+    if progs:
+        extra.append(("Regimul" if len(progs) == 1 else "Regimurile") + ": " + esc(", ".join(progs)))
+    if dates:
+        extra.append(("Data desemnării" if len(dates) == 1 else "Datele desemnării") + ": "
+                     + ", ".join(d.strftime("%d.%m.%Y") for d in dates))
+    if extra:
+        sent += " " + ". ".join(extra) + "."
+    if not who:
+        sent += " Nu este încă în registru (regim urmărit pentru Republica Moldova)."
+    for e in evs:
+        old = e[3]
+        if not old:
+            continue
+        changed = [k for k in ("names", "programme", "date", "details") if old.get(k) != e[2].get(k)]
         diff = []
         if "details" in changed:
-            diff = [f"{esc(dk)}: {esc(str(dv))[:400]}" for dk, dv in (r.get("details") or {}).items()
+            diff = [f"{esc(dk)}: {esc(str(dv))[:300]}" for dk, dv in (e[2].get("details") or {}).items()
                     if (old.get("details") or {}).get(dk) != dv]
-        lines.append(("S-a schimbat " + ("; ".join(diff) if diff else esc(", ".join(changed)))).rstrip(".") + ".")
-    if r.get("url"):
-        lines[-1] += f' <a href="{esc(r["url"])}">Sursa oficială</a>.'
-    return {"type": "list", "persons": r.get("persons", []), "text": "\n".join(lines),
-            "item": {"title": f"{src['label']}: {kind.lower()} ({'; '.join(r['names'][:1])})",
-                     "link": r.get("url", ""), "outlet": src["label"], "names": r["names"][:3],
-                     "pub": dt.datetime.now(dt.timezone.utc).isoformat(), "primary": [r["url"]] if r.get("url") else []}}
+        label = {"names": "numele", "programme": "regimul", "date": "data", "details": "detaliile"}
+        sent += " S-a schimbat " + ("; ".join(diff) if diff else ", ".join(label[k] for k in changed)).rstrip(".") + "."
+    return {"type": "list", "persons": r.get("persons", []), "text": f"{title}\n{sent}",
+            "item": {"title": f"{src['label']}: {kind.lower()} ({'; '.join(names[:1])})",
+                     "link": url, "outlet": src["label"], "names": names[:3],
+                     "pub": dt.datetime.now(dt.timezone.utc).isoformat(), "primary": [url] if url else []}}
 
 
 def parse_feed(data):
@@ -420,7 +512,8 @@ def parse_tg(data, ch, title=""):
     """Postările din pagina publică t.me/s/<canal>: text, link permanent, ora."""
     s = data.decode("utf-8", errors="replace")
     m = re.search(r'<meta property="og:title" content="([^"]*)"', s)
-    name = html.unescape(m.group(1)) if m else (title or ch)
+    # 04.12: numele dat în config are prioritate (titlurile canalelor sunt adesea lungi sau pline de emoji)
+    name = title or (onest_clean(html.unescape(m.group(1)), 40) if m else ch)
     items = []
     for block in s.split('data-post="')[1:]:
         post = block.split('"', 1)[0]
@@ -894,7 +987,7 @@ def short_title(title, limit=None):
     return t
 
 
-def fmt_tg_line(ev, matcher, title_max=None):
+def fmt_tg_line(ev, matcher, title_max=None, with_desc=True):
     """Postare Telegram în varianta compactă (în secțiunea „Din canale Telegram”): titlu + un rând scurt."""
     it, hits = ev["item"], ev["persons"]
     url = it.get("article") or it["link"]
@@ -902,18 +995,33 @@ def fmt_tg_line(ev, matcher, title_max=None):
     when = local(dt.datetime.fromisoformat(it["pub"])).strftime("%d.%m %H:%M") if it.get("pub") else ""
     if it.get("tg_owner"):
         rest = [matcher.name_of(n) for n in hits if n != it["tg_owner"]]
-        src = (f'<b>{esc(matcher.name_of(it["tg_owner"]))}</b>, pe <a href="{esc(url)}">canalul propriu</a>' + lvl_tag(chan, url)
+        src = (f'<b>{esc(matcher.name_of(it["tg_owner"]))}</b> a scris pe <a href="{esc(url)}">canalul propriu</a>' + lvl_tag(chan, url)
                + (f", despre {esc(', '.join(rest))}" if rest else ""))
     else:
         who = ", ".join(matcher.name_of(n) for n in hits)
-        src = (f"<b>{esc(who)}</b> · " if who else "") + f'<a href="{esc(url)}">{esc(chan)}</a>' + src_tags(chan, url)
+        src = ((f"Despre <b>{esc(who)}</b>, scrie " if who else "Scrie ") + f'<a href="{esc(url)}">{esc(chan)}</a>'
+               + src_tags(chan, url))
     also = [x for x in (ev.get("rec") or {}).get("also_links", []) if x.get("link")][:2]
     if also:
         src += " (și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"].replace("Telegram · ", ""))}</a>'
                                    for x in also) + ")"
     tmax = min(title_max or 140, 140)  # postările Telegram n-au titlu: primele rânduri, scurtate
-    return (f"{news_icon(it['title'])} <b>{esc(short_title(it['title'], tmax))}</b>\n{src}" + (f", {when}" if when else "")
+    desc = (esc(end_dot(it["onest_desc"])) + " ") if with_desc and it.get("onest_desc") else ""
+    return (f"{news_icon(it['title'])} <b>{esc(onest_title(it, tmax))}</b>\n{desc}{src}" + (f", {when}." if when else ".")
             + sna_tag(it))
+
+
+def end_dot(t):
+    t = (t or "").strip()
+    return t if not t or t[-1] in ".!?…" else t + "."
+
+
+def onest_title(it, limit=None):
+    """Titlul de afișat: cel rescris „Onest Light” sau, în lipsă, titlul sursei curățat de emoji/unicode bold."""
+    t = it.get("onest_title") or onest_clean(clean_title(it.get("title", "")))
+    if limit and len(t) > limit:
+        t = t[:limit].rsplit(" ", 1)[0].rstrip(" ,.;:–-") + "…"
+    return t
 
 
 def sna_tag(it):
@@ -926,7 +1034,7 @@ def post_relevant(text):
     return sanctions_related(text) or bool(national_threats(text))
 
 
-def fmt_news(ev, matcher, title_max=None):
+def fmt_news(ev, matcher, title_max=None, with_desc=True):
     """O știre = un bloc scurt: titlu bold, apoi o frază cu hyperlinkul pe numele publicației."""
     it, hits = ev["item"], ev["persons"]
     who = ", ".join(matcher.name_of(n) for n in hits)
@@ -952,7 +1060,222 @@ def fmt_news(ev, matcher, title_max=None):
     if it.get("primary"):
         sent += " Sursa primară: " + ", ".join(f'<a href="{esc(u)}">{esc(domain(u))}</a>' for u in it["primary"][:3]) + "."
     unv = " <i>(neverificat)</i>" if it.get("tg") else ""  # postările Telegram nu sunt verificate editorial
-    return f"{news_icon(it['title'])} <b>{esc(short_title(it['title'], title_max))}</b>{unv}\n{sent}{sna_tag(it)}"
+    desc = (esc(end_dot(it["onest_desc"])) + " ") if with_desc and it.get("onest_desc") else ""
+    return f"{news_icon(it['title'])} <b>{esc(onest_title(it, title_max))}</b>{unv}\n{desc}{sent}{sna_tag(it)}"
+
+
+# ───────────────────────── stil „Onest Light” și verificarea sursei ─────────────────────────
+# 04.12.2026 (utilizatoarea): în canalul principal fiecare noutate are titlu rescris neutru și o descriere
+# narativă scurtă; nu se preia stilul canalului-sursă (litere „bold” unicode, emoji în șir, MAJUSCULE).
+# Dacă pagina sursei nu răspunde, se caută o altă publicație care a scris același lucru; dacă nu există, nu se publică.
+
+_EMOJI = re.compile("[\U0001F000-\U0001FAFF\U00002600-\U000027BF\U0001F1E6-\U0001F1FF⬀-⯿️‍⃣]")
+
+
+def onest_clean(text, limit=None):
+    """Text sobru: litere „bold/italic” unicode → litere obișnuite, fără emoji, hashtaguri și MAJUSCULE."""
+    t = unicodedata.normalize("NFKC", text or "")
+    t = _EMOJI.sub(" ", t)
+    t = "".join(ch for ch in t if unicodedata.category(ch) not in ("So", "Sk", "Co", "Cs", "Cf"))
+    t = re.sub(r"(?<!\w)#\w+", " ", t)
+    t = re.sub(r"([!?])\1+", r"\1", t)
+    t = re.sub(r"\s+", " ", t).strip(" |·•—–-:,;")
+    letters = [c for c in t if c.isalpha()]
+    if len(letters) >= 12 and sum(c.isupper() for c in letters) > 0.7 * len(letters):
+        t = t[:1].upper() + t[1:].lower()
+    if limit and len(t) > limit:
+        t = t[:limit].rsplit(" ", 1)[0].rstrip(" ,.;:–-") + "…"
+    return t
+
+
+def meta_description(page):
+    """Descrierea articolului din pagina lui (og:description / description)."""
+    for rx in (r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']{20,})',
+               r'<meta[^>]+content=["\']([^"\']{20,})["\'][^>]+property=["\']og:description',
+               r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']{20,})'):
+        m = re.search(rx, page or "", re.I)
+        if m:
+            return re.sub(r"\s+", " ", html.unescape(m.group(1))).strip()[:800]
+    return ""
+
+
+def item_text(it):
+    """Textul din care se scrie descrierea: postarea Telegram întreagă, descrierea paginii sau rezumatul din flux."""
+    if it.get("tg"):
+        return (it.get("summary") or "")[:1200]
+    for t in (it.get("desc"), it.get("summary")):
+        t = re.sub(r"\s+", " ", t or "").strip()
+        # rezumatul Google News repetă doar titlul și publicația
+        if len(t) >= 40 and similar(title_tokens(t), title_tokens(it.get("title_orig") or it.get("title", ""))) < 0.8:
+            return t[:1200]
+    return ""
+
+
+ONEST_SYSTEM = """Redactezi în limba română pentru un canal Telegram de monitorizare a sancțiunilor din Republica Moldova, citit pe telefon. Stilul este „Onest Light”: neutru, clar, sobru, fără adjective evaluative, fără emoji, fără majuscule de efect, fără ghilimele inutile și fără să preiei tonul sau formulările sursei.
+Pentru fiecare noutate primești titlul, textul disponibil, sursa și persoanele vizate. Întoarce:
+- „titlu”: titlul rescris, factual, maximum 90 de caractere, fără punct la final;
+- „descriere”: 1-2 propoziții (maximum 260 de caractere) care spun ce s-a întâmplat, folosind DOAR informația primită. Afirmațiile sursei se atribuie („potrivit sursei”, „scrie canalul”). Pentru persoanele fără condamnare definitivă folosește „acuzat”, „inculpat”, nu „vinovat”. Nu numi publicația (numele ei se adaugă automat). Dacă textul nu spune mai mult decât titlul, descrierea e un șir gol.
+Numele proprii în grafia românească (Шор → Șor, Гуцул → Guțul, Плахотнюк → Plahotniuc).
+La final, „rav”: evaluare de o propoziție pentru fiecare câmp (riscuri, amenințări, vulnerabilități), doar pe baza noutăților primite, prudentă, fără concluzii neconfirmate de surse."""
+
+ONEST_SCHEMA = {
+    "type": "object", "additionalProperties": False, "required": ["stiri", "rav"],
+    "properties": {
+        "stiri": {"type": "array", "items": {"type": "object", "additionalProperties": False,
+                                             "required": ["i", "titlu", "descriere"],
+                                             "properties": {"i": {"type": "integer"}, "titlu": {"type": "string"},
+                                                            "descriere": {"type": "string"}}}},
+        "rav": {"type": "object", "additionalProperties": False,
+                "required": ["riscuri", "amenintari", "vulnerabilitati"],
+                "properties": {"riscuri": {"type": "string"}, "amenintari": {"type": "string"},
+                               "vulnerabilitati": {"type": "string"}}},
+    },
+}
+
+
+def _claude_json(system, content, schema, model, max_tokens=8000, timeout=90):
+    key = os.environ.get("ANTHROPIC_API_KEY")
+    if not key:
+        return None
+    base = {"model": model, "max_tokens": max_tokens, "system": system,
+            "messages": [{"role": "user", "content": content}]}
+    for oc in ({"effort": "low", "format": {"type": "json_schema", "schema": schema}}, {"effort": "low"}):
+        req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=json.dumps(dict(base, output_config=oc)).encode(),
+                                     headers={"x-api-key": key, "anthropic-version": "2023-06-01",
+                                              "content-type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                out = json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 400:
+                continue  # fără ieșire structurată: încercăm o dată fără schemă
+            return None
+        except Exception:  # noqa: BLE001
+            return None
+        if out.get("stop_reason") not in (None, "end_turn", "stop_sequence"):
+            return None
+        raw = "".join(b.get("text", "") for b in out.get("content", []) if b.get("type") == "text")
+        try:
+            return json.loads(raw[raw.index("{"):raw.rindex("}") + 1])
+        except ValueError:
+            return None
+    return None
+
+
+def onest_apply(events, matcher, state, cfg):
+    """Titlu rescris + descriere narativă pentru fiecare știre publicată (Claude Haiku, cu memorie în stare);
+    fără cheie API sau la eroare: titlul curățat și primele propoziții din textul sursei.
+    Întoarce evaluarea RAV a rulării (dict) sau None."""
+    news = [e for e in events if e["type"] == "news"]
+    if not news and not events:
+        return None
+    cache = state.setdefault("onest_cache", {})
+    todo, material = [], []
+    for i, e in enumerate(news):
+        it = e["item"]
+        k = hashlib.sha1((it.get("link") or it.get("title", "")).encode()).hexdigest()[:16]
+        e["_ok"] = k
+        if k in cache:
+            it["onest_title"], it["onest_desc"] = cache[k]
+            continue
+        todo.append(e)
+        who = ", ".join(matcher.name_of(n) for n in e["persons"]) if matcher else ""
+        material.append(f"[{i}] Titlu: {onest_clean(it.get('title_orig') or it.get('title', ''), 300)}\n"
+                        f"Titlu în română: {onest_clean(it.get('title', ''), 300)}\n"
+                        f"Persoane: {who}\nSursa: {'canal Telegram' if it.get('tg') else 'presă'}\n"
+                        f"Text: {onest_clean(item_text(it), 1200)}")
+    lists = [re.sub(r"<[^>]+>", "", e["text"]) for e in events if e["type"] != "news"]
+    rav = None
+    want_rav = cfg.get("daily_rav", True) and (news or lists)
+    if (material or want_rav) and not os.environ.get("MONITOR_NO_TRANSLATE"):
+        content = ("NOUTĂȚI DE RESCRIS:\n\n" + ("\n\n".join(material) or "(niciuna, doar evaluarea RAV)")
+                   + "\n\nALTE NOUTĂȚI ALE RULĂRII (doar pentru RAV):\n"
+                   + "\n".join(f"- {onest_clean(it['item'].get('onest_title') or it['item'].get('title', ''), 200)}"
+                               for it in news if not any(it is t for t in todo))
+                   + "\n" + "\n".join(f"- {x[:400]}" for x in lists))
+        out = _claude_json(ONEST_SYSTEM, content, ONEST_SCHEMA, cfg.get("onest_model", "claude-haiku-5-5"))
+        if isinstance(out, dict):
+            for x in out.get("stiri") or []:
+                try:
+                    e = news[int(x.get("i"))]
+                except (TypeError, ValueError, IndexError):
+                    continue
+                t = onest_clean(x.get("titlu", ""), 120)
+                d = onest_clean(x.get("descriere", ""), 320)
+                if t and not looks_cut(t, ""):
+                    e["item"]["onest_title"], e["item"]["onest_desc"] = fix_names(t), fix_names(d)
+            r = out.get("rav") or {}
+            if all(isinstance(r.get(k), str) and r.get(k).strip() for k in ("riscuri", "amenintari", "vulnerabilitati")):
+                rav = {k: onest_clean(r[k], 300) for k in ("riscuri", "amenintari", "vulnerabilitati")}
+    for e in news:
+        it = e["item"]
+        if not it.get("onest_title"):  # rezerva fără Claude: textul sursei, curățat
+            it["onest_title"] = onest_clean(clean_title(it.get("title", "")), 140)
+            txt = onest_clean(item_text(it))
+            if txt and it.get("tg"):
+                txt = txt[len(onest_clean(clean_title(it.get("title_orig") or it.get("title", "")))):].strip(" .:—–-")
+            d = first_sentences(txt, 2)[:300] if txt else ""
+            if d and needs_ro(d):
+                d = to_ro(state, d)
+            it["onest_desc"] = d if d and similar(title_tokens(d), title_tokens(it["onest_title"])) < 0.7 else ""
+        else:
+            cache[e["_ok"]] = [it["onest_title"], it.get("onest_desc", "")]
+        e.pop("_ok", None)
+    if len(cache) > 3000:
+        for old in list(cache)[:1000]:
+            del cache[old]
+    return rav
+
+
+def rav_block(rav):
+    if not rav:
+        return ""
+    return ("📊 <b>Evaluare RAV</b>\n"
+            f"<b>Riscuri:</b> {esc(rav['riscuri'])}\n"
+            f"<b>Amenințări:</b> {esc(rav['amenintari'])}\n"
+            f"<b>Vulnerabilități:</b> {esc(rav['vulnerabilitati'])}")
+
+
+def _alive(url):
+    if not url or not url.startswith("http"):
+        return url if url.startswith("file:") else ""
+    if "news.google." in url:
+        url = google_news_url(url)
+        if "news.google." in url:
+            return ""
+    page = article_page(url, timeout=15)
+    return url if page else ""
+
+
+def ensure_sources(events):
+    """Știrea se publică doar dacă pagina sursei răspunde. Dacă nu: altă publicație care a scris același lucru
+    (sau sursa primară); dacă nici aceea nu răspunde, știrea rămâne doar în dosar (quiet="sursa").
+    Întoarce câte au fost oprite."""
+    if os.environ.get("MONITOR_NO_LINKCHECK"):
+        return 0
+    n = 0
+    for e in events:
+        it = e.get("item") or {}
+        if e["type"] != "news" or e.get("quiet") or it.get("tg") or it.get("page_ok"):
+            continue  # postările Telegram vin din pagina canalului citită chiar acum
+        url = it.get("article") or it.get("link", "")
+        if _alive(url):
+            it["page_ok"] = True
+            continue
+        rec = e.get("rec") or {}
+        alts = [(x.get("outlet", ""), x.get("link", "")) for x in rec.get("also_links", []) if x.get("link")]
+        alts += [(domain(u), u) for u in it.get("primary", [])]
+        for outlet, link in alts[:4]:
+            ok = _alive(link)
+            if ok:
+                it.update({"article": ok, "outlet": outlet or domain(ok), "page_ok": True, "source_swapped": url})
+                rec["also_links"] = [x for x in rec.get("also_links", []) if x.get("link") != link]
+                it["primary"] = [u for u in it.get("primary", []) if u != link]
+                break
+        else:
+            e["quiet"], e["stale"] = "sursa", "sursa nu răspunde și nu există alternativă"
+            n += 1
+    return n
 
 
 def page_text(data, cfg):
@@ -1552,6 +1875,7 @@ def enrich_primary(events, limit=25):
         it["primary"] = find_primary(it["article"], page=page)
         real = article_date(page, it["article"]) or feed_date(it["article"])
         it["page_ok"] = bool(page)
+        it["desc"] = meta_description(page)
         if real:
             it["real_pub"] = real.isoformat()
         n += 1
@@ -2431,17 +2755,18 @@ class Telegram:
         return False
 
 
-def digest_message(events, header, footer, matcher, limit=None):
+def digest_message(events, header, footer, matcher, limit=None, tail=""):
     """Toate noutățile unei rulări într-un SINGUR mesaj Telegram (limita: 4096 caractere vizibile).
-    Știrile din presă rămân blocuri scurte; postările Telegram (neverificate) sunt adunate într-o secțiune
-    compactă (titlu + sursă, fără frazele repetate). Dacă tot nu încape: titluri mai scurte, apoi ultimele noutăți sunt înlocuite
-    cu „… și încă N” (ele rămân în dosarele persoanelor, pe site)."""
+    Fiecare noutate e un bloc narativ scurt (titlu bold + descriere + sursa cu hyperlink); postările Telegram
+    (neverificate) sunt adunate într-o secțiune separată. `tail` = evaluarea RAV, la final.
+    Dacă nu încape: titluri mai scurte, apoi fără descrieri, apoi fără RAV, apoi ultimele noutăți sunt
+    înlocuite cu „… și încă N” (ele rămân în dosarele persoanelor, pe site)."""
     limit = limit or TG_VISIBLE_LIMIT
     other = [e for e in events if e["type"] != "news"]
     press = [e for e in events if e["type"] == "news" and not e["item"].get("tg")]
     tgs = [e for e in events if e["type"] == "news" and e["item"].get("tg")]
 
-    def render(n_keep, tmax):
+    def render(n_keep, tmax, desc=True, rav=True):
         kept, n = [], n_keep
         for e in other + press + tgs:
             if n <= 0:
@@ -2449,26 +2774,31 @@ def digest_message(events, header, footer, matcher, limit=None):
             kept.append(e)
             n -= 1
         blocks = [e["text"] for e in kept if e["type"] != "news"]
-        blocks += [fmt_news(e, matcher, tmax) if matcher else e["text"] for e in kept if e["type"] == "news"
+        blocks += [fmt_news(e, matcher, tmax, desc) if matcher else e["text"] for e in kept if e["type"] == "news"
                    and not e["item"].get("tg")]
-        lines = [fmt_tg_line(e, matcher, tmax) for e in kept if e["type"] == "news" and e["item"].get("tg")]
+        lines = [fmt_tg_line(e, matcher, tmax, desc) for e in kept if e["type"] == "news" and e["item"].get("tg")]
         if lines:
             blocks.append("📲 <b>Din canale Telegram</b> <i>(neverificat)</i>\n\n" + "\n\n".join(lines))
         left = len(events) - len(kept)
         if left:
             blocks.append(f"➕ <i>… și încă {left} {'noutate' if left == 1 else 'noutăți'}, "
                           "păstrate în dosarele persoanelor de pe site.</i>")
+        if tail and rav:
+            blocks.append(tail)
         return header + "".join("\n\n" + b for b in blocks) + footer
 
-    for tmax in (None, 110, 80, 60):
-        msg = render(len(events), tmax)
+    for desc, tmax in ((True, None), (True, 110), (False, None), (False, 110), (False, 80), (False, 60)):
+        msg = render(len(events), tmax, desc)
         if visible_len(msg) <= limit:
             return msg
+    msg = render(len(events), 60, False, False)
+    if visible_len(msg) <= limit:
+        return msg
     for k in range(len(events) - 1, 0, -1):
-        msg = render(k, 60)
+        msg = render(k, 60, False, False)
         if visible_len(msg) <= limit:
             return msg
-    return render(1, 60)
+    return render(1, 60, False, False)
 
 
 def discovered_message(events, matcher):
@@ -2630,6 +2960,8 @@ def main():
     cfg = load_json(a.config, {})
     global TZ
     TZ = ZoneInfo(cfg.get("timezone", "Europe/Chisinau"))
+    global LIST_PUBLISH_MAX_DAYS
+    LIST_PUBLISH_MAX_DAYS = cfg.get("list_publish_max_days", LIST_PUBLISH_MAX_DAYS)
     persons = load_json(a.persons, [])
     auto = load_auto()
     activated = apply_approvals(auto)
@@ -2706,7 +3038,16 @@ def main():
         for e in all_events:
             if e.get("stale"):
                 print(f"  · {e['stale']}: {e['item'].get('title', '')[:90]}")
+    # 04.12.2026: sursa trebuie să răspundă; altfel altă publicație cu aceeași știre, altfel doar în dosar
+    gone = ensure_sources(all_events)
+    if gone:
+        print(f"Știri oprite (sursa nu răspunde, fără alternativă): {gone}")
     news = [e for e in news if not e.get("quiet")]
+    try:  # titluri rescrise neutru + descriere narativă (stil „Onest Light”) și evaluarea RAV a rulării
+        run_rav = onest_apply([e for e in all_events if not e.get("quiet")], matcher, state, cfg)
+    except Exception as e:  # noqa: BLE001
+        run_rav = None
+        report.append(f"⚠ Rescrierea titlurilor: {e}"[:300])
     for e in news:
         e["text"] = fmt_news(e, matcher)
     try:
@@ -2755,7 +3096,7 @@ def main():
             header = f"🔔 <b>Sancțiuni RM: {len(all_events)} {'noutate' if len(all_events) == 1 else 'noutăți'}</b> · {stamp}"
             img = image_page([e["item"].get("article") or e["item"].get("link") for e in all_events if e["type"] == "news"])
             # un singur mesaj pe rulare (fără „(cont.)”): vezi digest_message
-            sent_ok &= tg.send(digest_message(all_events, header, footer, matcher), image_url=img)
+            sent_ok &= tg.send(digest_message(all_events, header, footer, matcher, tail=rav_block(run_rav)), image_url=img)
     errors = [r for r in report if r.startswith("⚠")]
     for msg in health_alerts(state, cfg):
         (admin or tg).send(msg)
