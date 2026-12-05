@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 04.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -71,6 +71,7 @@ Actualizat automat: 04.12.2026 22:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-05 | stire | [Un fost consilier al lui Plahotniuc, audiat în dosarul „Kuliok”. Declarațiile făcute de Adrian Radu în legătură cu imaginile în care apar Plahotniuc, Iaralov și Dodon](https://www.zdg.md/stiri/un-fost-consilier-al-lui-plahotniuc-audiat-in-dosarul-kuliok-declaratiile-facute-de-adrian-radu-in-legatura-cu-imaginile-in-care-apar-plahotniuc-iaralov-si-dodon/) | Ziarul de Gardă | — |
 | 2026-11-03 | stire | [VIDEO / Dodon susține că Plahotniuc ar fi adus asasini plătiți de la Odesa pentru a-l intimida în 2019: „Știam că o să încerce să mă aresteze”. Dezvăluiri în contextul dosarului „Kuliok”](https://cotidianul.md/41855/video-dodon-sustine-ca-plahotniuc-ar-fi-adus-asasini-platiti-de-la-odesa-pentru-a-l-intimida-in-2019-stiam-ca-o-sa-incerce-sa-ma-aresteze-dezvaluiri-in-contextul-dosarului-kuliok/) | cotidianul.md | — |
 | 2026-11-03 | stire | [Dodon susține că Plahotniuc a angajat ucigași din Odesa pentru a rămâne la putere în 2019](https://noi.md/ru/politika/dodon-utverzhdaet-chto-plahotnyuk-nanyal-killerov-iz-odessy-chtoby-uderzhatisya-u-vlasti-v-2019-godu) | noi.md | — |
+| 2026-11-03 | stire | [Dodon susține că Plahotniuc ar fi angajat asasini din Odesa pentru a se menține la putere în 2019](https://noi.md/md/politica/dodon-sustine-ca-plahotniuc-ar-fi-angajat-asasini-din-odesa-pentru-a-se-mentine-la-putere-in-2019?prev) | noi.md | — |
 | 2026-11-02 | stire | [Apărarea lui Vladimir Plahotniuc a solicitat înlocuirea procurorului de caz în dosarul ajuns la Apel](https://www.zdg.md/stiri/apararea-lui-vladimir-plahotniuc-a-solicitat-inlocuirea-procurorului-de-caz-in-dosarul-ajuns-la-apel/) | Ziarul de Gardă | — |
 | 2026-11-02 | stire | [Dosarul lui Vladimir Plahotniuc, o nouă ședință la Curtea de Apel Centru](https://tvrmoldova.md/article/a7aa6cf92449ebd9/dosarul-lui-vladimir-plahotniuc-din-nou-pe-masa-magistratilor-de-la-curtea-de-apel-centru.html) | TVR MOLDOVA | — |
 | 2026-11-02 | stire | [Apărarea lui Plahotniuc a solicitat scoaterea de sub sechestru a mai multor bunuri indisponibilizate](https://www.zdg.md/stiri/apararea-lui-plahotniuc-a-solicitat-scoaterea-de-sub-sechestru-a-mai-multor-bunuri-indisponibilizate/) | Ziarul de Gardă | — |
@@ -90,5 +91,6 @@ Actualizat automat: 04.12.2026 22:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-04-14 | stire | [Avocatul lui Plahotniuc cere recuzarea a două judecătoare din dosarul fostului lider democrat. MOTIVUL](https://realitatea.md/avocatul-lui-plahotniuc-cere-recuzarea-a-doua-judecatoare-din-dosarul-fostului-lider-democrat-motivul/?utm_source) | realitatea.md | — |
 | 2026-01-06 | stire | [VIDEO Dosarul Plahotniuc, într-o fază avansată: procurorii speră la finalizarea cauzei în acest an](https://realitatea.md/video-dosarul-plahotniuc-intr-o-faza-avansata-procurorii-spera-la-finalizarea-cauzei-in-acest-an/?utm_source) | realitatea.md | — |
 | 2025-09-12 | stire | [OFICIAL! Ministerul Justiției a recepționat decizia autorităților din Grecia privind extrădarea lui Vladimir Plahotniuc](https://realitatea.md/oficial-ministerul-justitiei-a-receptionat-decizia-autoritatilor-din-grecia-privind-extradarea-lui-vladimir-plahotniuc/?utm_source) | realitatea.md | — |
+| 2025-07-24 | stire | [Identitățile lui Plahotniuc și Țuțu, dezvăluite de Poliție. LISTA actelor ridicate de autoritățile elene](https://realitatea.md/identitatile-lui-plahotniuc-si-tutu-dezvaluite-de-politie-lista-actelor-ridicate-de-autoritatile-elene/?utm_source) | realitatea.md | — |
 | 2023-06-08 | stire | [Revine Plahotniuc în Moldova? Usatîi: Primari și președinți de raion fac pelerinaj la fostul președinte](http://realitatea.md/revine-plahotniuc-in-moldova-usatii-primari-si-presedinti-de-raion-fac-pelerinaj-la-fostul-presedinte?utm_source) | realitatea.md | — |
 | 2018-03-27 | stire | [Plahotniuc: Evaluăm constant, pentru ca fiecare om să simtă efectele pozitive ale proiectelor](https://www.ava.md/ru/stati/election/plahotnyuk-my-postoyanno-provodim-ocenku/) | AVA.MD | — |

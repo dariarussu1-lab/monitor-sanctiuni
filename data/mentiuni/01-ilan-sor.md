@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 04.12.2026 22:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -9,6 +9,7 @@ Actualizat automat: 04.12.2026 22:18. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-04 | stire | [Vasile Tofan: Trebuie să depășim episodul Găgăuziei lui Șor și să reluăm relațiile de la zero](https://ipn.md/vasile-tofan-trebuie-sa-depasim-episodul-gagauziei-lui-sor-si-sa-reluam-relatiile-de-la-zero/) | ipn.md | — |
 | 2026-12-04 | stire | [Doi ani de pușcărie cu executare pentru fosta lideră a organizației „Șor” din Telenești: Ar fi acceptat finanțări ilegale de peste 2,5 mil. de lei. Banii, confiscați](https://unimedia.info/ro/news/fc76873ad81b3839/doi-ani-de-puscarie-cu-executare-pentru-fosta-lidera-a-organizatiei-sor-din-telenesti-ar-fi-acceptat-finantari-ilegale-de-peste-2-5-mil-de-lei-banii-confiscati) | Unimedia | — |
 | 2026-12-04 | telegram (neverificat) | [⚖️ 𝗔𝘀𝘁𝗮𝘇𝗶, 𝟒 𝗱𝗲𝗰𝗲𝗺𝗯𝗿𝗶𝗲 𝟐𝟎𝟐𝟔, 𝗶𝗻𝗰𝗲𝗽𝗮𝗻𝗱 𝗰𝘂 𝗼𝗿𝗮 𝟏𝟐:𝟎𝟎, 𝗹𝗮 𝗝𝘂𝗱𝗲𝗰𝗮𝘁𝗼𝗿𝗶𝗮 𝗖𝗵𝗶𝘀𝗶𝗻𝗮𝘂, 𝘀𝗲𝗱𝗶𝘂𝗹 𝗕𝘂𝗶𝘂𝗰𝗮𝗻𝗶, 𝗲𝘀𝘁𝗲 𝗽𝗿𝗼𝗴𝗿𝗮𝗺𝗮𝘁𝗮 𝗼 𝘀𝗲𝗱𝗶𝗻𝘁𝗮 𝗱𝗲 𝗷𝘂𝗱𝗲𝗰𝗮𝘁𝗮 𝗶𝗻 𝗱𝗼𝘀𝗮𝗿𝘂𝗹 𝗳𝗼𝘀𝘁𝘂𝗹𝘂𝗶 𝗱𝗲𝗽𝘂𝘁𝗮𝘁 𝗦𝗲𝗿𝗴𝗶𝘂 𝗦𝗶𝗿𝗯𝘂 𝘀𝗶 𝗮𝗹 𝗳…](https://t.me/observatorul/17459) | Telegram · OBSERVATORUL | — |
+| 2026-12-04 | telegram (neverificat) | [❗️ Este Bașcanul nostru! Apelul surorii lui Guțul către Sandu a stârnit reacții în rețele](https://t.me/canal5_md/63367) | Telegram · Canal5 | — |
 | 2026-12-03 | stire | [Cornelia Cozonac: „Șor cu toate schemele lui s-a mutat în Kârgâzstan”](https://www.veridica.md/interviuri/cornelia-cozonac-sor-cu-toate-schemele-lui-s-a-mutat-in-kargazstan) | Veridica.md | — |
 | 2026-12-03 | telegram (neverificat) | [Astăzi, de Ziua Internațională a Persoanelor cu Dizabilități, vreau să reamintesc câteva lucruri simple, dar foarte importante: fiecare om merită respect, grijă și posibilitatea de…](https://t.me/alexeilungu/7613) | Telegram · Alexei Lungu | — |
 | 2026-12-03 | telegram (neverificat) | [💸 Să fie investigați toți banii](https://t.me/realmorarinews/28915) | Telegram · Morari.news | — |
@@ -110,5 +111,6 @@ Actualizat automat: 04.12.2026 22:18. Mențiunea într-o sursă nu înseamnă co
 | 2024-06-10 | stire | [Igor Grosu, despre membrii Ansamblului Joc care au dansat pentru Șor: Cred că trebuie mai mult discernământ și mândrie](https://realitatea.md/igor-grosu-despre-membrii-ansamblului-joc-care-au-dansat-pentru-sor-cred-ca-trebuie-mai-mult-discernamant-si-mandrie/?utm_source) | realitatea.md | — |
 | 2024-03-04 | stire | [O nouă încercare! AIC lansează licitația pentru spațiile comerciale din aerogară, controlate anterior de Șor](https://realitatea.md/o-noua-incercare-aic-lanseaza-licitatia-pentru-spatiile-comerciale-din-aerogara-controlate-anterior-de-sor/?utm_source) | realitatea.md | — |
 | 2023-07-31 | stire | [Membrii Partidului ȘOR, scos în afara legii, nu pot candida la următoarele alegeri. Reacția lui Grosu: Tumoare coruptă](https://realitatea.md/membrii-partidului-sor-scos-in-afara-legii-nu-pot-candida-la-urmatoarele-alegeri-reactia-lui-grosu-tumoare-corupta/?utm_source) | realitatea.md | — |
+| 2023-04-25 | stire | [Șor: Am obținut confirmarea unui tarif special la gaz și energie electrică, pentru Orhei, Găgăuzia și Taraclia](https://realitatea.md/sor-am-obtinut-confirmarea-unui-tarif-special-la-gaz-si-energie-electrica-pentru-orhei-gagauzia-si-taraclia/?utm_source) | realitatea.md | — |
 | 2022-12-16 | stire | [Partidul Șor „dat pe mâna” Procuraturii Anticorupție de către CEC. Încălcările admise de formațiune](https://realitatea.md/partidul-sor-dat-pe-mana-procuraturii-anticoruptie-de-catre-cec-incalcarile-admise-de-formatiune/?utm_source) | realitatea.md | — |
 | 2022-07-22 | stire | [VIDEO Maia Sandu face dezvăluiri scandaloase despre ancheta în dosarul ȘOR](https://realitatea.md/video-maia-sandu-face) | realitatea.md | — |

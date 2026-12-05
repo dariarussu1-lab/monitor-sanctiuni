@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "518481a3963e",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-04 20:19 UTC",
+ "_actualizat": "2026-12-05 05:19 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1100,6 +1100,15 @@
    "Strategia procesuală de apărare"
   ]
  },
+ "https://noi.md/md/politica/dodon-sustine-ca-plahotniuc-ar-fi-angajat-asasini-din-odesa-pentru-a-se-mentine-la-putere-in-2019?prev": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/politica/irina-vlah-a-votat-la-alegerile-din-gagauzia-o-zi-importanta-pentru-autonomie": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1161,6 +1170,15 @@
   "subiecte": [
    "Politic",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://noi.md/md/politica/primele-mandate-in-adunarea-populara-a-gagauziei-au-fost-adjudecate-cine-sint-candidatii-alesi?prev": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
   ],
   "narative": []
  },
@@ -1913,6 +1931,15 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/canal5_md/63367": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": []
  },
  "https://t.me/canal5ru/77844": {
   "ton": "neu",

@@ -1,10 +1,10 @@
 # Mențiuni monitorizate: Rețeaua A7
 
-Actualizat automat: 04.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
-| 2026-12-04 | sanctiune | [UE · Lista consolidată (FSF): adăugare (Общество с ограниченной  ответственностью Олд Вектор)]() | UE · Lista consolidată (FSF) | — |
+| 2026-12-04 | sanctiune | [UE · Lista consolidată (FSF): adăugare (Societate cu răspundere limitată Old Vector)]() | UE · Lista consolidată (FSF) | — |
 | 2026-12-04 | sanctiune | [SUA · OFAC SDN: adăugare (A7 LIMITED LIABILITY COMPANY)](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54628) | SUA · OFAC SDN | [sanctionssearch.ofac.treas.gov](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54628) |
 | 2026-12-04 | sanctiune | [SUA · OFAC SDN: adăugare (A7 AGENT LIMITED LIABILITY COMPANY)](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54630) | SUA · OFAC SDN | [sanctionssearch.ofac.treas.gov](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54630) |
 | 2026-12-04 | sanctiune | [SUA · OFAC SDN: adăugare (OLD VECTOR LLC)](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55046) | SUA · OFAC SDN | [sanctionssearch.ofac.treas.gov](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55046) |

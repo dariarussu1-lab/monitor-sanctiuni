@@ -1,7 +1,7 @@
 # Mențiuni monitorizate: Organizația Evrazia
 
-Actualizat automat: 04.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
-| 2026-12-04 | stire | [АНО «Евразия» планирует открыть Центры русского языка и культуры в Оше и Караколе](https://kg.akipress.org/news:2577004/?from) | АКИpress | — |
+| 2026-12-04 | stire | [ANO „Eurasia” plănuiește să deschidă Centre de limbă și cultură rusă la Osh și Karakol](https://kg.akipress.org/news:2577004/?from) | АКИpress | — |
