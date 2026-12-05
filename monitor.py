@@ -541,6 +541,57 @@ def parse_tg(data, ch, title=""):
 TG_SKIP = re.compile(r"(bot|^joinchat|^share|^addstickers|^iv|^proxy|^socks|^setlanguage|^addtheme|^contact)$|^(s|c|c/\d+)$", re.I)
 
 
+# 05.12.2026: postările-rezumat („ГЛАВНОЕ НА УТРО”, „Principalul … pe scurt”) au multe știri diferite, câte una pe rând,
+# marcate cu același simbol (🔹, •, ▪️). O astfel de postare NU e despre persoana numită într-un singur rând: păstrăm doar
+# rândurile care numesc o persoană urmărită (sau, pe canalul propriu, cele despre sancțiuni), iar restul se ignoră.
+# Altfel știrea despre decesul Liubei Babuțchi ajungea atribuită Evgheniei Guțul, numită doar în primul rând.
+DIGEST_HEAD = re.compile(r"главное|главные новости|итоги дня|коротко|кратко|дайджест|principal(ul|ele)|pe scurt|rezumat|"
+                         r"știrile zilei|stirile zilei|digest", re.I)
+
+
+def _bullet(line):
+    m = re.match(r"\s*([^\w\s«„\"'(\[]{1,4})\s*(?=\w|[«„\"'])", line)
+    return m.group(1).replace("\ufe0f", "") if m else ""
+
+
+def digest_lines(text):
+    """Rândurile-știre ale unei postări-rezumat, sau [] dacă postarea nu e un rezumat.
+    Rezumat = cel puțin 3 rânduri care încep cu același simbol (ori 3+ rânduri cu simbol și un antet de tip „Главное”)."""
+    lines = [x.strip() for x in (text or "").split("\n") if len(x.strip()) >= 15]
+    marks = [(_bullet(x), x) for x in lines]
+    bul = [(b, x) for b, x in marks if b]
+    if len(bul) < 3:
+        return []
+    top = max({b for b, _ in bul}, key=lambda b: sum(1 for c, _ in bul if c == b))
+    same = [x for b, x in bul if b == top]
+    head = " ".join(lines[:2])
+    if len(same) >= 3 and (len(same) >= 4 or DIGEST_HEAD.search(head)):
+        # rândurile lungi (paragrafe) nu fac un rezumat: o postare obișnuită cu 3 paragrafe marcate rămâne întreagă
+        if sum(len(x) for x in same) / len(same) <= 260:
+            return [re.sub(r"^\s*[^\w\s«„\"'(\[]{1,4}\s*", "", x) for x in same]
+    return []
+
+
+def digest_focus(it, matcher, owner=None, keywords=None):
+    """Postare-rezumat: titlul și textul devin doar rândurile relevante (o persoană urmărită o numește;
+    pe canalul propriu: rândurile despre sancțiuni). Întoarce True dacă postarea era un rezumat."""
+    parts = digest_lines(it.get("summary") or "")
+    if not parts:
+        return False
+    keep = [x for x in parts if matcher.in_text(x)]
+    if owner:
+        keep += [x for x in parts if x not in keep and sanctions_related(x, keywords)]
+    it["digest"] = len(parts)
+    it["digest_all"], it["digest_title"] = it.get("summary", ""), it.get("title", "")
+    if keep:
+        it["title"] = keep[0][:180] + ("…" if len(keep[0]) > 180 else "")
+        it["summary"] = "\n".join(keep[:3])
+    else:
+        it["title"], it["summary"] = parts[0][:180], ""  # nimic relevant: nu va fi reținută
+        it["digest_irelevant"] = True
+    return True
+
+
 def tg_discover(state, items, known):
     """Adaugă în rezervă canalele citate de postări (fără cele deja urmărite)."""
     pool = state.setdefault("tg_pool", {})
@@ -761,8 +812,16 @@ def run_rss(src, matcher, state):
             pub = parse_date(it["date"])
             if pub and now - pub > max_age:
                 continue
+            if tg:
+                digest_focus(it, matcher, pn.get("owner"), src.get("keywords"))
             blob = it["title"] + " " + it["summary"]
             hits = matcher.in_text(blob)
+            if it.get("digest_irelevant"):
+                hits = []
+                if pn.get("owner"):
+                    # rezumat de pe canalul propriu fără niciun rând relevant: rămâne întreg, doar în dosar
+                    it["title"], it["summary"] = it.pop("digest_title"), it["digest_all"]
+                    blob = it["title"] + " " + it["summary"]
             threats = national_threats(blob) if tg else []  # 03.12: eticheta 🛡 doar pe postările Telegram, nu pe presă
             if threats:
                 it["sna"] = threats
@@ -770,7 +829,9 @@ def run_rss(src, matcher, state):
                       else any(norm(k) in norm(blob) for k in src.get("keywords", [])))
             observe_candidates(state, it, hits, matcher, pub)
             quiet = False
-            if tg and pn.get("owner"):
+            if tg and pn.get("owner") and it.get("digest_irelevant"):
+                hits, quiet = [pn["owner"]], True
+            elif tg and pn.get("owner"):
                 # canalul propriu al unei persoane urmărite: postarea intră în dosarul ei (Presă pe profil);
                 # în canalul de alerte apare doar dacă e despre sancțiuni/dosare sau numește altă persoană urmărită
                 # în canalul de alerte apare DOAR dacă e despre sancțiuni, dosare, procese sau restricții
@@ -1113,11 +1174,19 @@ def item_text(it):
 
 
 ONEST_SYSTEM = """Redactezi în limba română pentru un canal Telegram de monitorizare a sancțiunilor din Republica Moldova, citit pe telefon. Stilul este „Onest Light”: neutru, clar, sobru, fără adjective evaluative, fără emoji, fără majuscule de efect, fără ghilimele inutile și fără să preiei tonul sau formulările sursei.
-Pentru fiecare noutate primești titlul, textul disponibil, sursa și persoanele vizate. Întoarce:
+Pentru fiecare noutate primești titlul original (adesea în rusă), textul disponibil, sursa și persoanele urmărite pe care le vizează. Întoarce:
 - „titlu”: titlul rescris, factual, maximum 90 de caractere, fără punct la final;
 - „descriere”: 1-2 propoziții (maximum 260 de caractere) care spun ce s-a întâmplat, folosind DOAR informația primită. Afirmațiile sursei se atribuie („potrivit sursei”, „scrie canalul”). Pentru persoanele fără condamnare definitivă folosește „acuzat”, „inculpat”, nu „vinovat”. Nu numi publicația (numele ei se adaugă automat). Dacă textul nu spune mai mult decât titlul, descrierea e un șir gol.
-Numele proprii în grafia românească (Шор → Șor, Гуцул → Guțul, Плахотнюк → Plahotniuc).
+Limba: traduci tu din original, ca un traducător profesionist, în română literară corectă. Verifică acordul gramatical (ex. „Новое руководство Гагаузии” = „Noua conducere a Găgăuziei”, nu „Noi conducere”), diacriticele (ș, ț, ă, â, î) și majuscula la numele proprii și geografice (Găgăuzia, Comrat, Chișinău, Moldova). Numele proprii în grafia românească (Шор → Șor, Гуцул → Guțul, Плахотнюк → Plahotniuc, Бабуцкий → Babuțchi).
+Fiecare noutate e despre UN singur subiect. Dacă textul e un rând dintr-un rezumat cu mai multe știri, scrie doar despre acel rând; nu amesteca alte știri și nu atribui persoanei urmărite fapte care, în text, privesc pe altcineva.
 La final, „rav”: evaluare de o propoziție pentru fiecare câmp (riscuri, amenințări, vulnerabilități), doar pe baza noutăților primite, prudentă, fără concluzii neconfirmate de surse."""
+
+ONEST_CHECK_SYSTEM = """Ești corector și verificator de fapte pentru un canal Telegram în limba română despre sancțiunile din Republica Moldova. Primești, pentru fiecare noutate, textul sursei (original, adesea în rusă) și o ciornă în română (titlu și descriere).
+Verifică și corectează ciorna:
+1. gramatica, acordul, diacriticele și majusculele (nume proprii și geografice: Găgăuzia, Comrat, Chișinău); traducerea trebuie să redea exact sensul originalului;
+2. faptele: ciorna nu are voie să spună nimic ce nu e în textul sursei și nu are voie să atribuie unei persoane fapte care, în sursă, privesc pe altcineva; dacă textul sursei conține mai multe știri, ciorna trebuie să rămână doar la cea despre persoanele indicate;
+3. stilul: neutru, fără emoji și fără adjective evaluative; titlul maximum 90 de caractere, fără punct final; descrierea maximum 260 de caractere.
+Întoarce pentru fiecare noutate titlul și descrierea finale (identice cu ciorna dacă sunt corecte) și „corectat”: true dacă ai schimbat ceva."""
 
 ONEST_SCHEMA = {
     "type": "object", "additionalProperties": False, "required": ["stiri", "rav"],
@@ -1132,6 +1201,43 @@ ONEST_SCHEMA = {
                                "vulnerabilitati": {"type": "string"}}},
     },
 }
+
+
+ONEST_CHECK_SCHEMA = {
+    "type": "object", "additionalProperties": False, "required": ["stiri"],
+    "properties": {"stiri": {"type": "array", "items": {
+        "type": "object", "additionalProperties": False, "required": ["i", "titlu", "descriere", "corectat"],
+        "properties": {"i": {"type": "integer"}, "titlu": {"type": "string"}, "descriere": {"type": "string"},
+                       "corectat": {"type": "boolean"}}}}},
+}
+
+# Prețuri Claude în dolari pe milion de tokeni (intrare, ieșire), pentru bugetul lunar al cheii API (cont mic).
+CLAUDE_PRICES = {"claude-haiku-5-5": (0.10, 0.50), "claude-sonnet-5-5": (2.0, 10.0), "claude-opus-5-5": (4.0, 20.0)}
+CLAUDE_USE = []  # (model, tokeni intrare, tokeni ieșire) în rularea curentă
+
+
+def claude_cost(model, tin, tout):
+    pin, pout = CLAUDE_PRICES.get(model, (4.0, 20.0))
+    return (tin * pin + tout * pout) / 1e6
+
+
+def claude_spent(state, month=None):
+    month = month or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m")
+    return float((state.get("claude_cost") or {}).get(month, 0.0))
+
+
+def claude_record(state):
+    """Adaugă în stare costul estimat al apelurilor Claude din rularea curentă (pe luni, ultimele 12)."""
+    if not CLAUDE_USE:
+        return 0.0
+    cost = sum(claude_cost(*u) for u in CLAUDE_USE)
+    CLAUDE_USE.clear()
+    book = state.setdefault("claude_cost", {})
+    month = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m")
+    book[month] = round(book.get(month, 0.0) + cost, 4)
+    for old in sorted(book)[:-12]:
+        del book[old]
+    return cost
 
 
 def _claude_json(system, content, schema, model, max_tokens=8000, timeout=90):
@@ -1153,6 +1259,9 @@ def _claude_json(system, content, schema, model, max_tokens=8000, timeout=90):
             return None
         except Exception:  # noqa: BLE001
             return None
+        u = out.get("usage") or {}
+        CLAUDE_USE.append((model, u.get("input_tokens", 0) + u.get("cache_creation_input_tokens", 0),
+                           u.get("output_tokens", 0)))
         if out.get("stop_reason") not in (None, "end_turn", "stop_sequence"):
             return None
         raw = "".join(b.get("text", "") for b in out.get("content", []) if b.get("type") == "text")
@@ -1161,6 +1270,44 @@ def _claude_json(system, content, schema, model, max_tokens=8000, timeout=90):
         except ValueError:
             return None
     return None
+
+
+ONEST_MODEL = "claude-sonnet-5-5"     # traducere + redactare pentru canal (05.12.2026: Sonnet în loc de Haiku)
+ONEST_FALLBACK = "claude-haiku-5-5"   # când bugetul lunar e consumat sau Sonnet nu răspunde
+
+
+def onest_models(state, cfg):
+    """(modelul de redactare, dacă se face și verificarea). Peste bugetul lunar al cheii API: Haiku, fără verificare."""
+    budget = float(cfg.get("claude_buget_lunar_usd", 3.0))
+    if claude_spent(state) >= budget:
+        return ONEST_FALLBACK, False
+    return cfg.get("onest_model", ONEST_MODEL), bool(cfg.get("onest_verificare", True))
+
+
+def onest_verify(out, news, model, matcher=None):
+    """A doua trecere: corectură (gramatică, majuscule, sens) și verificarea faptelor față de textul sursei.
+    Modifică „out” pe loc; la eroare ciorna rămâne cum e."""
+    drafts = []
+    for x in out.get("stiri") or []:
+        try:
+            it = news[int(x.get("i"))]["item"]
+        except (TypeError, ValueError, IndexError):
+            continue
+        drafts.append(f"[{x['i']}] Text sursă: {onest_clean(it.get('title_orig') or it.get('title', ''), 300)}. "
+                      f"{onest_clean(item_text(it), 1200)}\n"
+                      f"Persoane vizate: {', '.join(matcher.name_of(n) if matcher else str(n) for n in news[int(x['i'])]['persons'])}\n"
+                      f"Ciornă titlu: {x.get('titlu', '')}\nCiornă descriere: {x.get('descriere', '')}")
+    if not drafts:
+        return
+    chk = _claude_json(ONEST_CHECK_SYSTEM, "\n\n".join(drafts), ONEST_CHECK_SCHEMA, model)
+    fixed = {}
+    for y in (chk or {}).get("stiri") or []:
+        if isinstance(y.get("i"), int) and (y.get("titlu") or "").strip():
+            fixed[y["i"]] = y
+    for x in out.get("stiri") or []:
+        y = fixed.get(x.get("i"))
+        if y and not looks_cut(y["titlu"], x.get("titlu", "")):
+            x["titlu"], x["descriere"] = y["titlu"], y.get("descriere", "")
 
 
 def onest_apply(events, matcher, state, cfg):
@@ -1181,9 +1328,11 @@ def onest_apply(events, matcher, state, cfg):
             continue
         todo.append(e)
         who = ", ".join(matcher.name_of(n) for n in e["persons"]) if matcher else ""
-        material.append(f"[{i}] Titlu: {onest_clean(it.get('title_orig') or it.get('title', ''), 300)}\n"
-                        f"Titlu în română: {onest_clean(it.get('title', ''), 300)}\n"
-                        f"Persoane: {who}\nSursa: {'canal Telegram' if it.get('tg') else 'presă'}\n"
+        # 05.12: doar originalul; traducerea automată Google dată ca „Titlu în română” trăgea în jos calitatea
+        material.append(f"[{i}] Titlu original: {onest_clean(it.get('title_orig') or it.get('title', ''), 300)}\n"
+                        f"Persoane urmărite vizate: {who}\n"
+                        f"Sursa: {'canal Telegram' if it.get('tg') else 'presă'}"
+                        f"{' (un rând dintr-o postare-rezumat cu mai multe știri)' if it.get('digest') else ''}\n"
                         f"Text: {onest_clean(item_text(it), 1200)}")
     lists = [re.sub(r"<[^>]+>", "", e["text"]) for e in events if e["type"] != "news"]
     rav = None
@@ -1194,7 +1343,13 @@ def onest_apply(events, matcher, state, cfg):
                    + "\n".join(f"- {onest_clean(it['item'].get('onest_title') or it['item'].get('title', ''), 200)}"
                                for it in news if not any(it is t for t in todo))
                    + "\n" + "\n".join(f"- {x[:400]}" for x in lists))
-        out = _claude_json(ONEST_SYSTEM, content, ONEST_SCHEMA, cfg.get("onest_model", "claude-haiku-5-5"))
+        model, check = onest_models(state, cfg)
+        out = _claude_json(ONEST_SYSTEM, content, ONEST_SCHEMA, model)
+        if out is None and model != ONEST_FALLBACK:
+            out = _claude_json(ONEST_SYSTEM, content, ONEST_SCHEMA, ONEST_FALLBACK)  # Sonnet indisponibil: Haiku
+            check = False
+        if isinstance(out, dict) and check and material:
+            onest_verify(out, news, model, matcher)
         if isinstance(out, dict):
             for x in out.get("stiri") or []:
                 try:
@@ -3281,6 +3436,7 @@ def main():
     except Exception as e:  # noqa: BLE001
         run_rav = None
         report.append(f"⚠ Rescrierea titlurilor: {e}"[:300])
+    claude_record(state)  # costul estimat al apelurilor Claude, pentru bugetul lunar (claude_buget_lunar_usd)
     for e in news:
         e["text"] = fmt_news(e, matcher)
     try:
