@@ -691,6 +691,33 @@ _n = len(_adm.edited)
 m.apply_presses(_adm, _st, _auto, _cfg, _cfgp, _nivp, {_tok["rau"]: ("A1", "D")})
 check("o propunere decisă nu se mai schimbă", (len(_adm.edited), json.load(open(_cfgp))["sources"][0]["respinse"]), (_n, ["rau"]))
 
+
+# 05.12.2026: postări-rezumat Telegram (multe știri, câte una pe rând) și bugetul Claude
+_dg = """🔵 ГЛАВНОЕ НА УТРО 5 ДЕКАБРЯ
+
+🔹Сестра Евгении Гуцул обратилась к руководству Молдовы и лично к Майе Санду: Никакие политические разногласия не должны становиться причиной человеческих страданий
+🔹Настоятель храма из Бешгиоза награжден орденом «Mihail Çakir»
+🔹На железной дороге Джурджулешты - Кагул произошёл сход вагонов
+🔹Экономика Молдовы будет расти, но каждый пятый житель останется за чертой бедности
+🔹Смерть Любы Бабуцки осталась безнаказанной: Бородкина продолжает работать под другим именем
+
+✔️Подпишись на ГРТ"""
+check("rezumat recunoscut (5 rânduri-știre)", len(m.digest_lines(_dg)), 5)
+_it = {"title": "🔵 ГЛАВНОЕ НА УТРО 5 ДЕКАБРЯ", "summary": _dg}
+m.digest_focus(_it, mt)
+check("rezumat: rămâne doar rândul cu Guțul", _it["summary"].startswith("Сестра Евгении Гуцул") and "Бабуцки" not in _it["summary"], True)
+check("rezumat: titlul e rândul cu Guțul", _it["title"].startswith("Сестра Евгении Гуцул"), True)
+_it2 = {"title": "x", "summary": _dg.replace("Евгении Гуцул", "актрисы")}
+m.digest_focus(_it2, mt)
+check("rezumat fără persoană urmărită: nimic de publicat", (_it2.get("digest_irelevant"), mt.in_text(_it2["title"] + _it2["summary"])), (True, []))
+_normal = "Илан Шор заявил о новых санкциях.\n\nПо его словам, решение суда незаконно.\n🔹Подробнее на сайте партии и в нашем канале сегодня"
+check("postare obișnuită: nu e rezumat", m.digest_lines(_normal), [])
+_st = {"claude_cost": {m.dt.datetime.now(m.dt.timezone.utc).strftime("%Y-%m"): 9.0}}
+check("peste bugetul lunar: Haiku, fără verificare", m.onest_models(_st, {"claude_buget_lunar_usd": 2.5}), ("claude-haiku-5-5", False))
+check("sub buget: Sonnet cu verificare", m.onest_models({}, {}), ("claude-sonnet-5-5", True))
+m.CLAUDE_USE.append(("claude-sonnet-5-5", 3000, 1500))
+_st2 = {}
+check("cost estimat înregistrat", round(m.claude_record(_st2), 3), 0.021)
 # deciziile venite imediat prin programul Cloudflare (workflow „aprobare” → state/decizii/<propunere>.json)
 _dd = os.path.join(_T, "decizii")
 os.makedirs(_dd, exist_ok=True)
