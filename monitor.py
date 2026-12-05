@@ -587,7 +587,7 @@ def feed_urls(src, persons, state=None):
         if src.get("own_channels", True):
             chans = tg_own_channels(persons) + chans
         if state is not None and src.get("discover", True):
-            known = {c["ch"].lower() for c in chans}
+            known = {c["ch"].lower() for c in chans} | {x.lower() for x in src.get("respinse", [])}
             chans += [{"ch": e["ch"], "owner": None, "found": True}
                       for e in tg_pick(state, src.get("discover_per_run", 40)) if e["ch"].lower() not in known]
         seen = set()
@@ -721,7 +721,8 @@ def run_rss(src, matcher, state):
     tg = src.get("type") == "telegram"
     known = set()
     if tg:
-        known = {c["ch"].lower() for c in src.get("channels", [])} | {c["ch"].lower() for c in tg_own_channels(matcher.persons)}
+        known = ({c["ch"].lower() for c in src.get("channels", [])} | {c["ch"].lower() for c in tg_own_channels(matcher.persons)}
+                 | {x.lower() for x in src.get("respinse", [])})  # canalele respinse din canalul de ciorne nu mai sunt propuse
     found_n = 0
     fixed_ok = False  # cel puțin un canal urmărit (nu descoperit) a răspuns la rularea asta
     for pn, url in feed_urls(src, matcher.persons, state if tg else None):
@@ -2258,12 +2259,14 @@ def promote_candidates(state, matcher, cfg):
     return new
 
 
-def fmt_proposed(p):
+def fmt_proposed(p, buttons=False):
     ex = "; ".join(f"„{esc(t)}”" for t in p["motiv"][:2])
-    return (f"🔍 <b>Propunere de monitorizare: {esc(p['name'])}</b>\n"
-            f"Apare în mai multe articole alături de {esc(', '.join(p['linked_to']))}, de exemplu {ex}.\n"
-            "<i>Nu este adăugată automat. Pentru a o urmări, scrieți numele la „aprobate” în data/persoane_auto.json; "
-            "pentru a nu mai fi propusă, la „excluse”.</i>")
+    head = (f"🔍 <b>Propunere de monitorizare: {esc(p['name'])}</b>\n"
+            f"Apare în mai multe articole alături de {esc(', '.join(p['linked_to']))}, de exemplu {ex}.\n")
+    if buttons:
+        return head + "Nu este adăugată automat. O urmărim?\n" + NOTA_BUTOANE
+    return head + ("<i>Nu este adăugată automat. Pentru a o urmări, scrieți numele la „aprobate” în data/persoane_auto.json; "
+                   "pentru a nu mai fi propusă, la „excluse”.</i>")
 
 
 def fmt_activated(p):
@@ -2728,6 +2731,41 @@ class Telegram:
         self.dry = dry_run or not (token and chat_id)
         self.outbox = outbox
 
+    def api(self, method, params):
+        """Apel simplu la Bot API; întoarce câmpul „result” sau None (eroarea e afișată în jurnal)."""
+        data = urllib.parse.urlencode({k: (json.dumps(v) if isinstance(v, (dict, list)) else v)
+                                       for k, v in params.items()}).encode()
+        try:
+            with urllib.request.urlopen(urllib.request.Request(
+                    f"https://api.telegram.org/bot{self.token}/{method}", data=data), timeout=30) as r:
+                return json.load(r).get("result")
+        except urllib.error.HTTPError as e:
+            self.last_error = f"{e.code}: {e.read().decode(errors='replace')[:200]}"
+        except Exception as e:  # noqa: BLE001
+            self.last_error = str(e)[:200]
+        print(f"Telegram {method}: {self.last_error}", file=sys.stderr)
+        return None
+
+    def ask(self, text, rows):
+        """Mesaj cu butoane sub el (rows = rânduri de (eticheta, valoare)); întoarce numărul mesajului sau None."""
+        if self.dry:
+            self.send(text + "\n" + "\n".join(" ".join(f"[{t}]" for t, _ in r) for r in rows))
+            return 0
+        res = self.api("sendMessage", {"chat_id": self.chat_id, "text": text, "parse_mode": "HTML",
+                                       "link_preview_options": {"is_disabled": True},
+                                       "reply_markup": {"inline_keyboard": [[{"text": t, "callback_data": v} for t, v in r]
+                                                                            for r in rows]}})
+        time.sleep(1.1)
+        return res.get("message_id") if res else None
+
+    def edit(self, msg_id, text):
+        """Înlocuiește textul unui mesaj trimis de bot și îi scoate butoanele."""
+        if self.dry or not msg_id:
+            return bool(self.dry)
+        return self.api("editMessageText", {"chat_id": self.chat_id, "message_id": msg_id, "text": text,
+                                            "parse_mode": "HTML", "link_preview_options": {"is_disabled": True},
+                                            "reply_markup": {"inline_keyboard": []}}) is not None
+
     def send(self, text, image_url=None):
         """image_url: pagina (articolul) a cărei imagine apare mare, deasupra textului, prin previzualizarea linkului."""
         if self.dry:
@@ -2817,8 +2855,8 @@ def discovered_message(events, matcher):
     """Mesaj pentru canalul de ciorne: postările relevante din canalele descoperite automat (neaprobate)."""
     chans = sorted({(e["item"].get("tg") or "") for e in events if e["item"].get("tg")})
     head = (f"📡 <b>Canale Telegram descoperite (neaprobate): {len(events)} "
-            f"{'postare' if len(events) == 1 else 'postări'}</b>\nNu au apărut în canalul public. Ca să intre și acolo, "
-            "spuneți-i lui Claude ce canal aprobați (sau adăugați-l în config.json, la Telegram → channels).")
+            f"{'postare' if len(events) == 1 else 'postări'}</b>\nNu au apărut în canalul public. Fiecare canal nou primește "
+            "mai jos un mesaj separat cu butoane: aprobare cu nivelul A1–A5 sau respingere.")
     foot = "\n\nCanale: " + ", ".join(f'<a href="https://t.me/{esc(c)}">@{esc(c)}</a>' for c in chans[:15])
     return digest_message(events, head, foot, matcher)
 
@@ -2835,6 +2873,180 @@ def chunk(messages, header, footer):
     if cur.strip() != header.strip():
         out.append(cur + footer)
     return out
+
+
+# ───────────────────────── aprobări prin butoane (canalul de ciorne) ─────────────────────────
+# 05.12.2026, cerut de utilizatoare: fiecare propunere (sursă Telegram nouă sau persoană nouă) vine în canalul de
+# ciorne ca mesaj separat, cu butoane. Nu există server pornit tot timpul, așa că apăsările sunt citite de rularea
+# următoare (getUpdates, păstrate de Telegram 24 de ore; butoanele rămân pe mesaj până la aplicare, deci o apăsare
+# poate fi refăcută oricând). Rularea aplică alegerea (config.json, niveluri_surse.json, data/persoane_auto.json)
+# și schimbă mesajul: butoanele dispar și apare decizia. Dacă au fost mai multe apăsări pe același mesaj, contează ultima.
+NIVEL_SCURT = {"A1": "oficial", "A2": "presă independentă", "A3": "site de știri", "A4": "propagandă",
+               "A5": "Telegram neconfirmat"}
+NOTA_BUTOANE = ("<i>Alegerea se aplică la următoarea rulare (7:15, 12:15, 17:15, 22:15); atunci butoanele dispar "
+                "și aici apare decizia. Până atunci o puteți schimba apăsând alt buton.</i>")
+
+
+def _ask_token(state, kind):
+    state["aprobari_n"] = state.get("aprobari_n", 0) + 1
+    return f"{kind}{state['aprobari_n']}"
+
+
+def ask_person(admin, state, p):
+    """Propunerea unei persoane noi: mesaj cu Aprobă / Respinge. Întoarce True dacă a fost trimis."""
+    tok = _ask_token(state, "p")
+    text = fmt_proposed(p, buttons=True)
+    mid = admin.ask(text, [[("✅ Aprobă monitorizarea", f"a:{tok}"), ("❌ Respinge", f"r:{tok}")]])
+    if mid is None:
+        return False
+    state.setdefault("aprobari", {})[tok] = {"tip": "persoana", "nume": p["name"], "msg": mid, "text": text,
+                                             "stare": "asteapta", "trimis": local().isoformat(timespec="minutes")}
+    return True
+
+
+def channel_card(ch, title, events):
+    ex = "; ".join(f'<a href="{esc(e["item"].get("link", ""))}">„{esc(e["item"].get("title", "")[:110])}”</a>'
+                   for e in events[:2])
+    lv = " · ".join(f"<b>{k}</b> {v}" for k, v in NIVEL_SCURT.items())
+    return (f"📡 <b>Sursă nouă propusă: <a href=\"https://t.me/{esc(ch)}\">@{esc(ch)}</a></b>"
+            + (f" ({esc(title)})" if title and title.lower() != ch.lower() else "") + "\n"
+            f"Canal găsit automat, cu {len(events)} {'postare relevantă' if len(events) == 1 else 'postări relevante'}"
+            f"{': ' + ex if ex else ''}.\n"
+            f"Îl aprobați ca sursă fixă? Dacă da, apăsați direct nivelul lui:\n{lv}\n" + NOTA_BUTOANE)
+
+
+def ask_channels(admin, state, found):
+    """Câte un mesaj cu butoane pentru fiecare canal descoperit care n-a mai fost propus."""
+    asked = {e.get("ch", "").lower() for e in state.get("aprobari", {}).values() if e["tip"] == "sursa"}
+    by_ch = {}
+    for e in found:
+        ch = e["item"].get("tg") or ""
+        if ch and ch.lower() not in asked:
+            by_ch.setdefault(ch, []).append(e)
+    n = 0
+    for ch, evs in by_ch.items():
+        title = (evs[0]["item"].get("outlet") or "").removeprefix("Telegram · ")
+        tok = _ask_token(state, "s")
+        text = channel_card(ch, title, evs)
+        mid = admin.ask(text, [[(f"✅ {k}", f"{k}:{tok}") for k in NIVEL_SCURT], [("❌ Respinge", f"r:{tok}")]])
+        if mid is not None:
+            state.setdefault("aprobari", {})[tok] = {"tip": "sursa", "ch": ch, "titlu": title, "msg": mid, "text": text,
+                                                     "stare": "asteapta", "trimis": local().isoformat(timespec="minutes")}
+            n += 1
+    return n
+
+
+def ask_pending_persons(admin, state, auto):
+    """Persoanele propuse care încă nu au mesaj cu butoane (inclusiv cele propuse înainte de 05.12.2026)."""
+    asked = {norm(e.get("nume", "")) for e in state.get("aprobari", {}).values() if e["tip"] == "persoana"}
+    return sum(ask_person(admin, state, p) for p in auto["propuse"] if norm(p["name"]) not in asked)
+
+
+def _save_pretty(path, data):
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    os.replace(tmp, path)
+
+
+def approve_channel(cfg, cfg_path, niv_path, state, ch, title, level):
+    """Canalul devine sursă fixă (config.json → Telegram → channels) cu nivelul ales (niveluri_surse.json)."""
+    global _NIV
+    for c in (cfg, load_json(cfg_path, {})):
+        src = next((s for s in c.get("sources", []) if s.get("type") == "telegram"), None)
+        if src is None:
+            continue
+        if ch.lower() not in {x["ch"].lower() for x in src.setdefault("channels", [])}:
+            src["channels"].append({"ch": ch, "title": title or ch, "aprobat": local().strftime("%Y-%m-%d")})
+        if "respinse" in src:
+            src["respinse"] = [x for x in src["respinse"] if x.lower() != ch.lower()]
+        if c is not cfg:
+            _save_pretty(cfg_path, c)
+    niv = load_json(niv_path, None)
+    if niv is not None:
+        tg = niv.setdefault("telegram", {})
+        for lvl in list(tg):
+            tg[lvl] = [x for x in tg[lvl] if x.lower() != ch.lower()]
+        tg.setdefault(level, []).append(ch)
+        _save_pretty(niv_path, niv)
+        _NIV = None
+    state.get("tg_pool", {}).pop(ch.lower(), None)
+
+
+def reject_channel(cfg, cfg_path, state, ch):
+    """Canalul respins nu mai e citit și nu mai e propus (config.json → Telegram → respinse)."""
+    for c in (cfg, load_json(cfg_path, {})):
+        src = next((s for s in c.get("sources", []) if s.get("type") == "telegram"), None)
+        if src is None:
+            continue
+        if ch.lower() not in {x.lower() for x in src.setdefault("respinse", [])}:
+            src["respinse"].append(ch)
+        if c is not cfg:
+            _save_pretty(cfg_path, c)
+    state.get("tg_pool", {}).pop(ch.lower(), None)
+
+
+def read_presses(admin, state):
+    """Apăsările de butoane din canalul de ciorne, de la rularea precedentă: {token: (alegere, cine)}."""
+    if admin is None or admin.dry:
+        return {}
+    ups = admin.api("getUpdates", {"offset": state.get("tg_offset", 0), "timeout": 0,
+                                   "allowed_updates": ["callback_query"]})
+    if ups is None:
+        if "409" in getattr(admin, "last_error", ""):
+            print("Butoanele nu pot fi citite: botul are un webhook setat (getUpdates refuzat).", file=sys.stderr)
+        return {}
+    out = {}
+    for u in ups:
+        state["tg_offset"] = max(state.get("tg_offset", 0), u["update_id"] + 1)
+        cq = u.get("callback_query") or {}
+        chat = str(((cq.get("message") or {}).get("chat") or {}).get("id", ""))
+        if chat != str(admin.chat_id) or ":" not in (cq.get("data") or ""):
+            continue  # doar butoanele din canalul de ciorne
+        choice, tok = cq["data"].split(":", 1)
+        who = (cq.get("from") or {}).get("first_name") or ""
+        out[tok] = (choice, who)  # ultima apăsare câștigă
+    return out
+
+
+def apply_presses(admin, state, auto, cfg, cfg_path, niv_path, presses):
+    """Aplică alegerile și schimbă mesajele (fără butoane, cu decizia). Întoarce rândurile pentru jurnal."""
+    log = []
+    pending = state.setdefault("aprobari", {})
+    stamp = local().strftime("%d.%m.%Y %H:%M")
+    for tok, (choice, who) in presses.items():
+        e = pending.get(tok)
+        if not e or e["stare"] != "asteapta":
+            continue
+        if e["tip"] == "persoana":
+            name = e["nume"]
+            if choice == "a":
+                if norm(name) not in {norm(x) for x in auto["aprobate"]}:
+                    auto["aprobate"].append(name)
+                verdict = "✅ <b>Aprobată</b>: intră în monitorizare de la această rulare"
+            elif choice == "r":
+                if norm(name) not in {norm(x) for x in auto["excluse"]}:
+                    auto["excluse"].append(name)
+                verdict = "❌ <b>Respinsă</b>: nu va mai fi propusă"
+            else:
+                continue
+            save_json(os.path.join(DATA, "persoane_auto.json"), auto)
+        else:
+            ch = e["ch"]
+            if choice in NIVEL_SCURT:
+                approve_channel(cfg, cfg_path, niv_path, state, ch, e.get("titlu", ""), choice)
+                verdict = f"✅ <b>Aprobată ca {choice}</b> ({NIVEL_SCURT[choice]}): sursă fixă de la această rulare"
+            elif choice == "r":
+                reject_channel(cfg, cfg_path, state, ch)
+                verdict = "❌ <b>Respinsă</b>: canalul nu mai este citit și nu mai e propus"
+            else:
+                continue
+        e.update({"stare": choice, "decis": local().isoformat(timespec="minutes"), "de": who})
+        base = e["text"].replace("\n" + NOTA_BUTOANE, "")
+        admin.edit(e["msg"], base + f"\n\n{verdict} · {stamp}" + (f" ({esc(who)})" if who else ""))
+        log.append(f"{e.get('nume') or '@' + e['ch']}: {choice}")
+    return log
 
 
 # ───────────────────────── program principal ─────────────────────────
@@ -2975,7 +3187,20 @@ def main():
     global LIST_PUBLISH_MAX_DAYS
     LIST_PUBLISH_MAX_DAYS = cfg.get("list_publish_max_days", LIST_PUBLISH_MAX_DAYS)
     persons = load_json(a.persons, [])
+    state = load_json(a.state, {})
+    admin_id = fix_chat_id(os.environ.get("TELEGRAM_ADMIN_CHAT_ID") or cfg.get("admin_chat_id"))
+    outbox = os.environ.get("MONITOR_OUTBOX") or os.path.join(HERE, "outbox")
+    admin = Telegram(os.environ.get("TELEGRAM_BOT_TOKEN"), admin_id, a.dry_run, outbox) if admin_id else None
     auto = load_auto()
+    decided = []
+    if not (a.test_telegram or a.publish or a.monthly):
+        # butoanele Aprobă / Respinge / A1–A5 apăsate în canalul de ciorne de la rularea precedentă
+        try:
+            decided = apply_presses(admin, state, auto, cfg, a.config, NIVELURI, read_presses(admin, state))
+        except Exception as e:  # noqa: BLE001
+            print(f"⚠ Aprobările prin butoane: {e}", file=sys.stderr)
+        if decided:
+            print("Aprobări din canalul de ciorne: " + "; ".join(decided))
     activated = apply_approvals(auto)
     if activated:
         save_json(os.path.join(DATA, "persoane_auto.json"), auto)
@@ -2983,12 +3208,8 @@ def main():
     persons += [p for p in auto["persoane"] if norm(p["name"]) not in excluded]
     matcher = Matcher(persons)
     set_name_tokens(persons)
-    state = load_json(a.state, {})
     chat_id = fix_chat_id(os.environ.get("TELEGRAM_CHAT_ID") or cfg.get("telegram_chat_id"))
-    outbox = os.environ.get("MONITOR_OUTBOX") or os.path.join(HERE, "outbox")
     tg = Telegram(os.environ.get("TELEGRAM_BOT_TOKEN"), chat_id, a.dry_run, outbox)
-    admin_id = fix_chat_id(os.environ.get("TELEGRAM_ADMIN_CHAT_ID") or cfg.get("admin_chat_id"))
-    admin = Telegram(os.environ.get("TELEGRAM_BOT_TOKEN"), admin_id, a.dry_run, outbox) if admin_id else None
 
     if a.test_telegram:
         ok = tg.send("✅ Monitorizare sancțiuni RM: conexiune la canal verificată.")
@@ -3081,9 +3302,8 @@ def main():
         for p in activated:
             all_events.append({"type": "auto", "persons": [], "text": fmt_activated(p)})
         proposed = promote_candidates(state, matcher, cfg)
-        if proposed and admin:
-            for p in proposed:
-                admin.send(fmt_proposed(p))
+        if admin:  # fiecare persoană propusă: mesaj separat cu Aprobă / Respinge (o singură dată)
+            ask_pending_persons(admin, state, load_auto())
         elif proposed:  # fără canal de ciorne: propunerile nu se publică nicăieri, rămân doar în fișier
             print(f"{len(proposed)} propuneri noi în data/persoane_auto.json (fără admin_chat_id nu se trimit)")
     except Exception as e:  # noqa: BLE001
@@ -3095,6 +3315,7 @@ def main():
     found = [e for e in all_events if e.get("quiet") == "descoperit"]
     if found and admin:  # canalele descoperite automat: doar în canalul de ciorne, până le aprobați
         admin.send(discovered_message(found, matcher))
+        ask_channels(admin, state, found)  # câte un mesaj cu butoane pentru fiecare canal nou
     all_events = [e for e in all_events if not e.get("quiet")]  # postările din canale proprii fără legătură cu sancțiunile: doar în dosare
     all_events.sort(key=lambda e: order.get(e["type"], 9))
     sent_ok = True

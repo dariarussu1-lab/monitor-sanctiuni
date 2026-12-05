@@ -639,5 +639,57 @@ check("RAV: bloc cu Riscuri/Amenințări/Vulnerabilități bold",
 _msg = m.digest_message([_e], "H", "", mt, tail=m.rav_block({"riscuri": "r", "amenintari": "a", "vulnerabilitati": "v"}))
 check("evaluarea RAV la finalul mesajului", _msg.rstrip().endswith("<b>Vulnerabilități:</b> v"), True)
 
+# 05.12.2026: aprobări prin butoane în canalul de ciorne (persoană: Aprobă/Respinge; sursă: A1–A5 sau Respinge)
+class FakeAdmin:
+    chat_id, dry = "-100", False
+
+    def __init__(self):
+        self.asked, self.edited = [], {}
+
+    def ask(self, text, rows):
+        self.asked.append((text, rows))
+        return len(self.asked)
+
+    def edit(self, mid, text):
+        self.edited[mid] = text
+        return True
+
+
+_T = os.environ["MONITOR_DATA"]
+_cfgp, _nivp = os.path.join(_T, "cfg_btn.json"), os.path.join(_T, "niv_btn.json")
+_cfg = {"sources": [{"key": "telegram", "type": "telegram", "channels": [{"ch": "vechi"}]}]}
+json.dump(_cfg, open(_cfgp, "w"))
+json.dump({"telegram": {"A3": ["noulcanal"], "A5": []}}, open(_nivp, "w"))
+_adm, _st = FakeAdmin(), {"tg_pool": {"noulcanal": {"ch": "NoulCanal"}, "rau": {"ch": "rau"}}}
+_ev = lambda ch: {"type": "news", "item": {"tg": ch, "title": "Postare despre sancțiuni", "link": "https://t.me/" + ch + "/1",
+                                         "outlet": "Telegram · Canal " + ch}}
+m.ask_channels(_adm, _st, [_ev("NoulCanal"), _ev("NoulCanal"), _ev("rau")])
+check("câte un mesaj cu butoane pe canal nou", [len(r[1]) for r in _adm.asked], [2, 2])
+check("butoanele unui canal: A1–A5 și Respinge", [t for t, _ in _adm.asked[0][1][0]] + [_adm.asked[0][1][1][0][0]],
+      ["✅ A1", "✅ A2", "✅ A3", "✅ A4", "✅ A5", "❌ Respinge"])
+m.ask_channels(_adm, _st, [_ev("NoulCanal")])
+check("canalul deja propus nu e propus din nou", len(_adm.asked), 2)
+_auto = m.load_auto()
+m.ask_pending_persons(_adm, _st, _auto)  # propunerile rămase din testele de mai sus
+_k = len(_adm.asked)
+_auto["propuse"].append({"name": "Ana Test", "motiv": ["x"], "linked_to": ["Ilan Șor"]})
+m.ask_pending_persons(_adm, _st, _auto)
+m.ask_pending_persons(_adm, _st, _auto)
+check("persoana propusă primește un singur mesaj", len(_adm.asked), _k + 1)
+_tok = {e.get("ch") or e.get("nume"): k for k, e in _st["aprobari"].items()}
+_log = m.apply_presses(_adm, _st, _auto, _cfg, _cfgp, _nivp,
+                       {_tok["NoulCanal"]: ("A2", "D"), _tok["rau"]: ("r", "D"), _tok["Ana Test"]: ("a", "D")})
+_c = json.load(open(_cfgp))["sources"][0]
+check("canal aprobat: sursă fixă în config", [x["ch"] for x in _c["channels"]], ["vechi", "NoulCanal"])
+check("canal respins: în „respinse”", _c["respinse"], ["rau"])
+check("nivelul ales mutat în niveluri_surse", json.load(open(_nivp))["telegram"], {"A3": [], "A5": [], "A2": ["NoulCanal"]})
+check("canalele decise ies din rezervă", _st["tg_pool"], {})
+check("persoana aprobată ajunge la „aprobate”", m.load_auto()["aprobate"][-1], "Ana Test")
+check("mesajele sunt schimbate, cu decizia", sorted(_adm.edited), [1, 2, _k + 1])
+check("decizia apare în mesaj", "Aprobată ca A2" in _adm.edited[1] and "Alegerea se aplică" not in _adm.edited[1], True)
+_n = len(_adm.edited)
+m.apply_presses(_adm, _st, _auto, _cfg, _cfgp, _nivp, {_tok["rau"]: ("A1", "D")})
+check("o propunere decisă nu se mai schimbă", (len(_adm.edited), json.load(open(_cfgp))["sources"][0]["respinse"]), (_n, ["rau"]))
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
