@@ -270,7 +270,8 @@
       "nokta_live",
       "pointnews",
       "unimedia_info",
-      "noimd"
+      "noimd",
+      "moldovatelegraph"
     ],
     "A4": [
       "blocul_victoriei",
@@ -298,6 +299,12 @@
   },
   "_nota_stat_rus": "Presa de stat rusă (lista STATE_MEDIA_* din monitor.py: Sputnik, TASS, RIA, RT, RG, Вести.ru, 1tv, Ритм Евразии) e întotdeauna A4, oricum ar fi scrisă aici.",
   "decise_04_12_2026": [
+    {
+      "sursa": "Telegraph Moldova (moldovatelegraph), Мир Гагаузии (mirgagauzia), WTF Moldova?! (wtfmoldova)",
+      "propus": "A3 / A5 / A5",
+      "motiv": "Canale Telegram descoperite automat, aprobate ca surse fixe 04.12 (PR #87). Telegraph Moldova = același nivel ca site-ul telegraph.md; celelalte fără autor cunoscut (implicit Telegram).",
+      "decis": "A3 / A5 / A5"
+    },
     {
       "sursa": "Canal5 (canal5_md, canal5ru)",
       "propus": "A3",
