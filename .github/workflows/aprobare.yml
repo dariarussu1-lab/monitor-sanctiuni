@@ -1,0 +1,46 @@
+# Aplică imediat o apăsare de buton din canalul de ciorne (Aprobă / Respinge / A1–A5).
+# Pornit de programul Cloudflare (cloudflare/aprobari-worker.js), cu cheia „cron monitor”.
+# Se poate porni și manual din Actions, de exemplu propunere=s2, alegere=A3 (sau a = aprobă persoana, r = respinge).
+name: aprobare
+on:
+  workflow_dispatch:
+    inputs:
+      propunere:
+        description: "Propunerea (ex. p1, s2)"
+        required: true
+      alegere:
+        description: "a = aprobă persoana · r = respinge · A1–A5 = aprobă sursa cu nivelul"
+        required: true
+      cine:
+        description: "Cine a apăsat"
+        required: false
+        default: ""
+permissions:
+  contents: write
+jobs:
+  aplica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Aplică alegerea și salvează
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          PROPUNERE: ${{ inputs.propunere }}
+          ALEGERE: ${{ inputs.alegere }}
+          CINE: ${{ inputs.cine }}
+        run: |
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
+          # fiecare încercare pornește de la ultima versiune (o monitorizare sau altă apăsare poate fi salvată între timp)
+          for i in 1 2 3 4; do
+            git fetch --quiet origin main && git reset --quiet --hard origin/main
+            python3 -I monitor.py --aplica "$PROPUNERE" "$ALEGERE" "$CINE"
+            git add -A state/decizii data/persoane_auto.json config.json site/continut/niveluri_surse.json
+            git diff --cached --quiet && exit 0
+            git commit --quiet -m "aprobare $PROPUNERE: $ALEGERE" && git push --quiet origin HEAD:main && exit 0
+            sleep $((i * 8))
+          done
+          exit 1
