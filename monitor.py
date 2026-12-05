@@ -1953,31 +1953,43 @@ def record_mentions(events, matcher):
 
 def translate_mentions(state, matcher, limit=25):
     """Dosarele (și site-ul) doar în română: titlurile vechi în rusă/engleză sunt traduse treptat, câte `limit` pe rulare;
-    originalul rămâne în „titlu_original”. Întoarce câte au fost traduse."""
+    originalul rămâne în „titlu_original”. Întoarce câte au fost traduse.
+    05.12.2026: se iau întâi cele mai vechi titluri din TOATE dosarele (înainte, ordinea alfabetică a fișierelor
+    consuma tot bugetul pe 01–31, iar dosarele A0x/O0x rămâneau în rusă); un titlu care nu se poate traduce
+    (de ex. e deja în română, fără diacritice) e încercat de cel mult 3 ori, ca să nu blocheze coada."""
     folder = os.path.join(DATA, "mentiuni")
     if not os.path.isdir(folder) or os.environ.get("MONITOR_NO_TRANSLATE"):
         return 0
-    done = 0
+    files, todo = {}, []
     for f in sorted(os.listdir(folder)):
-        if not f.endswith(".json") or done >= limit:
+        if not f.endswith(".json"):
             continue
-        path = os.path.join(folder, f)
-        lst, changed = load_json(path, []), False
+        lst = load_json(os.path.join(folder, f), [])
+        files[f] = [lst, False]
         for x in lst:
-            if done >= limit:
-                break
             if x.get("titlu_original") and looks_cut(x.get("titlu", ""), x["titlu_original"]):
                 # traducere tăiată dintr-o rulare anterioară: revine titlul original și se traduce din nou
                 x["titlu"] = x.pop("titlu_original")
-                changed = True
-            if x.get("titlu_original") or not needs_ro(x.get("titlu", "")):
+                files[f][1] = True
+            if x.get("titlu_original") or x.get("tr_incercari", 0) >= 3 or not needs_ro(x.get("titlu", "")):
                 continue
-            ro = to_ro(state, x["titlu"])
+            todo.append((str(x.get("data", "")), f, x))
+    todo.sort(key=lambda t: t[0])
+    done = 0
+    for _, f, x in todo[:limit]:
+        if _TR_COUNT[0] >= TR_PER_RUN:
+            break  # limita de traduceri a rulării: restul rămân pentru rularea următoare, fără să fie numărate
+        ro = to_ro(state, x["titlu"])
+        if ro:
+            x["titlu_original"], x["titlu"] = x["titlu"], ro
+            x.pop("tr_incercari", None)
             done += 1
-            if ro:
-                x["titlu_original"], x["titlu"], changed = x["titlu"], ro, True
+        else:
+            x["tr_incercari"] = x.get("tr_incercari", 0) + 1
+        files[f][1] = True
+    for f, (lst, changed) in files.items():
         if changed:
-            save_json(path, lst)
+            save_json(os.path.join(folder, f), lst)
             pid = f[:-5]
             name = next((p["name"] for p in matcher.persons if person_id(matcher, p["n"]) == pid), pid)
             write_mentions_md(pid, name, lst)

@@ -388,6 +388,34 @@ os.remove(_p)
 os.remove(_p[:-5] + ".md") if os.path.exists(_p[:-5] + ".md") else None
 os.environ["MONITOR_NO_TRANSLATE"] = "1"
 
+# 23b2. (05.12) traducerea dosarelor: cele mai vechi titluri întâi, din toate dosarele (A0x/O0x nu mai rămân în rusă)
+os.environ.pop("MONITOR_NO_TRANSLATE", None)
+m._tr_google = lambda text: ("RO " + text, "ru") if m.is_cyrillic(text) else (text, "ro")
+m._TR_COUNT[0] = 0
+_pa = os.path.join(m.DATA, "mentiuni", "01-test.json")
+_pb = os.path.join(m.DATA, "mentiuni", "A99-test.json")
+m.save_json(_pa, [{"data": "2026-12-04", "tip": "stire", "titlu": f"Новость номер {i} о санкциях", "link": f"https://x.md/{i}",
+                   "publicatie": "x"} for i in range(30)] +
+            [{"data": "2026-11-01", "tip": "stire", "titlu": "Dragi prieteni!", "link": "https://x.md/dp", "publicatie": "x"}])
+m.save_json(_pb, [{"data": "2026-12-03", "tip": "stire", "titlu": "Лянкэ заметили в аэропорту Пекина", "link": "https://x.md/b",
+                   "publicatie": "x"}])
+_st = {}
+_n = m.translate_mentions(_st, type("M", (), {"persons": []})())
+check("dosarul A99 (mai vechi) e tradus chiar dacă 01 are 30 de titluri noi", m.load_json(_pb, [])[0]["titlu"].startswith("RO "), True)
+check("se numără doar traducerile reușite", _n, 24)
+_dp = [x for x in m.load_json(_pa, []) if x["link"] == "https://x.md/dp"][0]
+check("titlul deja în română: încercare numărată", _dp.get("tr_incercari"), 1)
+for _ in range(4):
+    m._TR_COUNT[0] = 0
+    m.translate_mentions(_st, type("M", (), {"persons": []})())
+_dp = [x for x in m.load_json(_pa, []) if x["link"] == "https://x.md/dp"][0]
+check("după 3 încercări nu mai ocupă locul altor titluri", _dp.get("tr_incercari"), 3)
+check("toate titlurile rusești ajung traduse", sum(1 for x in m.load_json(_pa, []) if not x["titlu"].startswith("RO ") and x["link"] != "https://x.md/dp"), 0)
+for _p in (_pa, _pb):
+    os.remove(_p)
+    os.remove(_p[:-5] + ".md") if os.path.exists(_p[:-5] + ".md") else None
+os.environ["MONITOR_NO_TRANSLATE"] = "1"
+
 # 23c. (04.12, aprobat de utilizatoare) „Eastern Shore”/„Истерн Шор” nu e Șor
 _pers = json.load(open(os.path.join(os.path.dirname(m.__file__), "persons.json"), encoding="utf-8"))
 _mt = m.Matcher(_pers)
