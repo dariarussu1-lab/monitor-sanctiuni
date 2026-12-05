@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 05.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Actualizat automat: 05.12.2026 07:18. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-04 | stire | [Doi ani de pușcărie cu executare pentru fosta lideră a organizației „Șor” din Telenești: Ar fi acceptat finanțări ilegale de peste 2,5 mil. de lei. Banii, confiscați](https://unimedia.info/ro/news/fc76873ad81b3839/doi-ani-de-puscarie-cu-executare-pentru-fosta-lidera-a-organizatiei-sor-din-telenesti-ar-fi-acceptat-finantari-ilegale-de-peste-2-5-mil-de-lei-banii-confiscati) | Unimedia | — |
 | 2026-12-04 | telegram (neverificat) | [⚖️ 𝗔𝘀𝘁𝗮𝘇𝗶, 𝟒 𝗱𝗲𝗰𝗲𝗺𝗯𝗿𝗶𝗲 𝟐𝟎𝟐𝟔, 𝗶𝗻𝗰𝗲𝗽𝗮𝗻𝗱 𝗰𝘂 𝗼𝗿𝗮 𝟏𝟐:𝟎𝟎, 𝗹𝗮 𝗝𝘂𝗱𝗲𝗰𝗮𝘁𝗼𝗿𝗶𝗮 𝗖𝗵𝗶𝘀𝗶𝗻𝗮𝘂, 𝘀𝗲𝗱𝗶𝘂𝗹 𝗕𝘂𝗶𝘂𝗰𝗮𝗻𝗶, 𝗲𝘀𝘁𝗲 𝗽𝗿𝗼𝗴𝗿𝗮𝗺𝗮𝘁𝗮 𝗼 𝘀𝗲𝗱𝗶𝗻𝘁𝗮 𝗱𝗲 𝗷𝘂𝗱𝗲𝗰𝗮𝘁𝗮 𝗶𝗻 𝗱𝗼𝘀𝗮𝗿𝘂𝗹 𝗳𝗼𝘀𝘁𝘂𝗹𝘂𝗶 𝗱𝗲𝗽𝘂𝘁𝗮𝘁 𝗦𝗲𝗿𝗴𝗶𝘂 𝗦𝗶𝗿𝗯𝘂 𝘀𝗶 𝗮𝗹 𝗳…](https://t.me/observatorul/17459) | Telegram · OBSERVATORUL | — |
 | 2026-12-04 | telegram (neverificat) | [❗️ Este Bașcanul nostru! Apelul surorii lui Guțul către Sandu a stârnit reacții în rețele](https://t.me/canal5_md/63367) | Telegram · Canal5 | — |
+| 2026-12-04 | stire | [Nu doar USAID și banii lui Șor: Morari cere verificarea celor 270 de milioane de euro acordate de UE înaintea alegerilor parlamentare](https://mlive.md/2026/12/nu-doar-usaid-si-banii-lui-sor-morari-cere-verificarea-celor-270-de-milioane-de-euro-acordate-de-ue-inaintea-alegerilor-parlamentare/) | Mlive.md | [enlargement.ec.europa.eu](https://enlargement.ec.europa.eu/funding-technical-assistance/reform-and-growth-facility-moldova_en) |
 | 2026-12-03 | stire | [Cornelia Cozonac: „Șor cu toate schemele lui s-a mutat în Kârgâzstan”](https://www.veridica.md/interviuri/cornelia-cozonac-sor-cu-toate-schemele-lui-s-a-mutat-in-kargazstan) | Veridica.md | — |
 | 2026-12-03 | telegram (neverificat) | [Astăzi, de Ziua Internațională a Persoanelor cu Dizabilități, vreau să reamintesc câteva lucruri simple, dar foarte importante: fiecare om merită respect, grijă și posibilitatea de…](https://t.me/alexeilungu/7613) | Telegram · Alexei Lungu | — |
 | 2026-12-03 | telegram (neverificat) | [💸 Să fie investigați toți banii](https://t.me/realmorarinews/28915) | Telegram · Morari.news | — |

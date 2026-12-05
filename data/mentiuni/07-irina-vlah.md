@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 04.12.2026 22:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-05 | telegram (neverificat) | [Cât de important este să ai timp să faci binele... Îmi voi aminti povestea bătrânului Ivan Mihailovici până la sfârșitul vieții mele.](https://t.me/irinavlahofficial/4192) | Telegram · Irina Vlah | — |
+| 2026-12-05 | telegram (neverificat) | [🔴 În această seară, la „7 zile cu Rodica Cravcenco”!](https://t.me/rodicacravcenco7zile/5524) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-04 | stire | [(video) Irina Vlah: Guvernarea PAS are susținerea europenilor, dar de ce oamenii trăiesc mai rău?](https://unimedia.info/ro/news/1196e990370dd885/video-irina-vlah-guvernarea-pas-are-sustinerea-europenilor-dar-de-ce-oamenii-traiesc-mai-rau) | Unimedia | — |
 | 2026-12-04 | stire | [VIDEO / Irina Vlah despre cum se aștepta la percheziții acasă: revelații din cartea „Direct în inimă”](https://bloknot-moldova.ru/news/video-irina-vlakh-o-tom-kak-ozhidala-obyskov-u-seb-2031754) | Блокнот Молдова | — |
 | 2026-12-04 | telegram (neverificat) | [Dreptul la cetățenia Republicii Moldova trebuie stabilit conform prevederilor legii, nu în funcție de convingerile personale ale președintei despre cine merită să fie cetățean al ț…](https://t.me/irinavlahofficial/4180) | Telegram · Irina Vlah | — |

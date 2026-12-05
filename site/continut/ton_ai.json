@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "518481a3963e",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-05 05:19 UTC",
+ "_actualizat": "2026-12-05 10:18 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -403,6 +403,15 @@
   ],
   "narative": []
  },
+ "https://evz.ro/urie-leanca-la-bucuresti-dupa-condamnarea-la-sase-ani-de-inchisoare-mesajul-transmis-autoritatilor-romane.html": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://evz.ro/vladimir-plahotniuc-cere-reexaminarea-dosarului-in-care-a-fost-condamnat-la-19-ani-dupa-anularea-sanctiunilor-ue.html": {
   "ton": "neg",
   "incredere": 0.8,
@@ -684,6 +693,16 @@
   "subiecte": [
    "Economic",
    "Energetic"
+  ],
+  "narative": []
+ },
+ "https://mlive.md/2026/12/nu-doar-usaid-si-banii-lui-sor-morari-cere-verificarea-celor-270-de-milioane-de-euro-acordate-de-ue-inaintea-alegerilor-parlamentare/": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Economic",
+   "corupție"
   ],
   "narative": []
  },
@@ -1978,6 +1997,14 @@
    "Promovarea narativelor anti-România"
   ]
  },
+ "https://t.me/canal5ru/78000": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/dragosgalbur/4664": {
   "ton": "neg",
   "incredere": 0.55,
@@ -1992,6 +2019,14 @@
   "incredere": 0.75,
   "subiecte": [
    "Cultural"
+  ],
+  "narative": []
+ },
+ "https://t.me/gagauzreal/45865": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -2039,6 +2074,14 @@
   "subiecte": [
    "Cultural",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4192": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -2141,6 +2184,15 @@
   ],
   "narative": []
  },
+ "https://t.me/newsmakerlive/75357": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://t.me/nokta_live/57456": {
   "ton": "neu",
   "incredere": 0.7,
@@ -2155,6 +2207,14 @@
   "subiecte": [
    "procesual-penal",
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://t.me/rodicacravcenco7zile/5524": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -2185,6 +2245,14 @@
   "subiecte": [
    "Infracțiuni",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/stirimd/46892": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
