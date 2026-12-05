@@ -691,5 +691,18 @@ _n = len(_adm.edited)
 m.apply_presses(_adm, _st, _auto, _cfg, _cfgp, _nivp, {_tok["rau"]: ("A1", "D")})
 check("o propunere decisă nu se mai schimbă", (len(_adm.edited), json.load(open(_cfgp))["sources"][0]["respinse"]), (_n, ["rau"]))
 
+# deciziile venite imediat prin programul Cloudflare (workflow „aprobare” → state/decizii/<propunere>.json)
+_dd = os.path.join(_T, "decizii")
+os.makedirs(_dd, exist_ok=True)
+_st2 = {"aprobari": {"s9": {"tip": "sursa", "ch": "x", "stare": "asteapta"}}}
+json.dump({"token": "s9", "stare": "A4", "decis": "2026-12-05T13:00", "de": "D"}, open(os.path.join(_dd, "s9.json"), "w"))
+m.merge_decisions(_st2, _dd, remove=False)
+check("decizia instant intră în memorie", (_st2["aprobari"]["s9"]["stare"], os.listdir(_dd)), ("A4", ["s9.json"]))
+m.merge_decisions(_st2, _dd)
+check("fișierul deciziei e șters la salvare", os.listdir(_dd), [])
+m.INSTANT[0] = True
+check("cu Cloudflare, nota spune că se aplică imediat", "imediat" in m.channel_card("x", "", []), True)
+m.INSTANT[0] = False
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

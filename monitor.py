@@ -2264,7 +2264,7 @@ def fmt_proposed(p, buttons=False):
     head = (f"🔍 <b>Propunere de monitorizare: {esc(p['name'])}</b>\n"
             f"Apare în mai multe articole alături de {esc(', '.join(p['linked_to']))}, de exemplu {ex}.\n")
     if buttons:
-        return head + "Nu este adăugată automat. O urmărim?\n" + NOTA_BUTOANE
+        return head + "Nu este adăugată automat. O urmărim?\n" + nota_butoane()
     return head + ("<i>Nu este adăugată automat. Pentru a o urmări, scrieți numele la „aprobate” în data/persoane_auto.json; "
                    "pentru a nu mai fi propusă, la „excluse”.</i>")
 
@@ -2885,6 +2885,40 @@ NIVEL_SCURT = {"A1": "oficial", "A2": "presă independentă", "A3": "site de șt
                "A5": "Telegram neconfirmat"}
 NOTA_BUTOANE = ("<i>Alegerea se aplică la următoarea rulare (7:15, 12:15, 17:15, 22:15); atunci butoanele dispar "
                 "și aici apare decizia. Până atunci o puteți schimba apăsând alt buton.</i>")
+# 05.12.2026: cu programul Cloudflare (cloudflare/aprobari-worker.js, webhook setat) butoanele răspund imediat, iar
+# alegerea e aplicată în ~1 minut de workflow-ul „aprobare” (monitor.py --aplica). INSTANT se află la fiecare rulare.
+NOTA_INSTANT = "<i>După apăsare, butoanele dispar imediat; alegerea se aplică în aproximativ un minut.</i>"
+INSTANT = [False]
+
+
+def nota_butoane():
+    return NOTA_INSTANT if INSTANT[0] else NOTA_BUTOANE
+
+
+def detect_instant(admin):
+    """Webhook setat = programul Cloudflare primește apăsările (getUpdates nu mai merge)."""
+    if admin is not None and not admin.dry:
+        info = admin.api("getWebhookInfo", {}) or {}
+        INSTANT[0] = bool(info.get("url"))
+    return INSTANT[0]
+
+
+def merge_decisions(state, folder, remove=True):
+    """Deciziile aplicate de workflow-ul „aprobare” (câte un fișier pe propunere) trec în memoria rulării."""
+    if not os.path.isdir(folder):
+        return 0
+    n = 0
+    for fn in sorted(os.listdir(folder)):
+        if not fn.endswith(".json"):
+            continue
+        d = load_json(os.path.join(folder, fn), {}) or {}
+        e = state.setdefault("aprobari", {}).get(d.get("token"))
+        if e is not None:
+            e.update({k: d[k] for k in ("stare", "decis", "de") if k in d})
+            n += 1
+        if remove:
+            os.remove(os.path.join(folder, fn))
+    return n
 
 
 def _ask_token(state, kind):
@@ -2912,7 +2946,7 @@ def channel_card(ch, title, events):
             + (f" ({esc(title)})" if title and title.lower() != ch.lower() else "") + "\n"
             f"Canal găsit automat, cu {len(events)} {'postare relevantă' if len(events) == 1 else 'postări relevante'}"
             f"{': ' + ex if ex else ''}.\n"
-            f"Îl aprobați ca sursă fixă? Dacă da, apăsați direct nivelul lui:\n{lv}\n" + NOTA_BUTOANE)
+            f"Îl aprobați ca sursă fixă? Dacă da, apăsați direct nivelul lui:\n{lv}\n" + nota_butoane())
 
 
 def ask_channels(admin, state, found):
@@ -2989,8 +3023,8 @@ def reject_channel(cfg, cfg_path, state, ch):
 
 def read_presses(admin, state):
     """Apăsările de butoane din canalul de ciorne, de la rularea precedentă: {token: (alegere, cine)}."""
-    if admin is None or admin.dry:
-        return {}
+    if admin is None or admin.dry or INSTANT[0]:
+        return {}  # cu webhook (Cloudflare) apăsările nu mai vin prin getUpdates
     ups = admin.api("getUpdates", {"offset": state.get("tg_offset", 0), "timeout": 0,
                                    "allowed_updates": ["callback_query"]})
     if ups is None:
@@ -3024,7 +3058,7 @@ def apply_presses(admin, state, auto, cfg, cfg_path, niv_path, presses):
             if choice == "a":
                 if norm(name) not in {norm(x) for x in auto["aprobate"]}:
                     auto["aprobate"].append(name)
-                verdict = "✅ <b>Aprobată</b>: intră în monitorizare de la această rulare"
+                verdict = "✅ <b>Aprobată</b>: intră în monitorizare"
             elif choice == "r":
                 if norm(name) not in {norm(x) for x in auto["excluse"]}:
                     auto["excluse"].append(name)
@@ -3036,14 +3070,14 @@ def apply_presses(admin, state, auto, cfg, cfg_path, niv_path, presses):
             ch = e["ch"]
             if choice in NIVEL_SCURT:
                 approve_channel(cfg, cfg_path, niv_path, state, ch, e.get("titlu", ""), choice)
-                verdict = f"✅ <b>Aprobată ca {choice}</b> ({NIVEL_SCURT[choice]}): sursă fixă de la această rulare"
+                verdict = f"✅ <b>Aprobată ca {choice}</b> ({NIVEL_SCURT[choice]}): devine sursă fixă"
             elif choice == "r":
                 reject_channel(cfg, cfg_path, state, ch)
                 verdict = "❌ <b>Respinsă</b>: canalul nu mai este citit și nu mai e propus"
             else:
                 continue
         e.update({"stare": choice, "decis": local().isoformat(timespec="minutes"), "de": who})
-        base = e["text"].replace("\n" + NOTA_BUTOANE, "")
+        base = e["text"].split("\n<i>Alegerea se aplică")[0].split("\n<i>După apăsare")[0]
         admin.edit(e["msg"], base + f"\n\n{verdict} · {stamp}" + (f" ({esc(who)})" if who else ""))
         log.append(f"{e.get('nume') or '@' + e['ch']}: {choice}")
     return log
@@ -3178,6 +3212,8 @@ def main():
     ap.add_argument("--monthly", nargs="?", const="auto", help="sumarul lunar: implicit luna precedentă; AAAA-LL = o lună anume; 30z = ultimele 30 de zile")
     ap.add_argument("--publish", action="store_true", help="publică în canal ultima ciornă de sumar nepublicată")
     ap.add_argument("--force", action="store_true", help="cu --publish: publică și dacă perioada a mai fost publicată")
+    ap.add_argument("--aplica", nargs=3, metavar=("PROPUNERE", "ALEGERE", "CINE"),
+                    help="aplică o apăsare de buton (workflow-ul „aprobare”, pornit de programul Cloudflare)")
     ap.add_argument("--no-backfill", action="store_true", help="sumarul nu mai caută știrile lipsă din perioadă")
     a = ap.parse_args()
 
@@ -3193,7 +3229,27 @@ def main():
     admin = Telegram(os.environ.get("TELEGRAM_BOT_TOKEN"), admin_id, a.dry_run, outbox) if admin_id else None
     auto = load_auto()
     decided = []
+    dec_dir = os.path.join(os.path.dirname(os.path.abspath(a.state)), "decizii")
+    if a.aplica:  # workflow-ul „aprobare”: o singură apăsare, primită imediat prin programul Cloudflare
+        tok, choice, who = a.aplica
+        if not (re.fullmatch(r"[ps]\d{1,6}", tok) and re.fullmatch(r"a|r|A[1-5]", choice)):
+            sys.exit(f"Apăsare necunoscută: {tok} {choice}")
+        merge_decisions(state, dec_dir, remove=False)
+        INSTANT[0] = True
+        log = apply_presses(admin, state, auto, cfg, a.config, NIVELURI, {tok: (choice, who[:60])})
+        if log:
+            os.makedirs(dec_dir, exist_ok=True)
+            e = state["aprobari"][tok]
+            save_json(os.path.join(dec_dir, tok + ".json"),
+                      {"token": tok, "stare": e["stare"], "decis": e["decis"], "de": e.get("de", "")})
+        print("Aplicat: " + ("; ".join(log) or "nimic (propunere necunoscută sau deja decisă)"))
+        sys.exit(0)
     if not (a.test_telegram or a.publish or a.monthly):
+        try:
+            merge_decisions(state, dec_dir, remove=False)  # fișierele se șterg doar odată cu salvarea memoriei
+            detect_instant(admin)
+        except Exception as e:  # noqa: BLE001
+            print(f"⚠ Deciziile din butoane: {e}", file=sys.stderr)
         # butoanele Aprobă / Respinge / A1–A5 apăsate în canalul de ciorne de la rularea precedentă
         try:
             decided = apply_presses(admin, state, auto, cfg, a.config, NIVELURI, read_presses(admin, state))
@@ -3339,6 +3395,10 @@ def main():
             (admin or tg).send(alerts)
 
     if sent_ok:  # dacă trimiterea a eșuat, nu salvăm starea, ca să reîncercăm data viitoare
+        try:
+            merge_decisions(state, dec_dir)  # deciziile venite între timp intră și ele, apoi fișierele se șterg
+        except Exception as e:  # noqa: BLE001
+            print(f"⚠ Deciziile din butoane: {e}", file=sys.stderr)
         os.makedirs(os.path.dirname(a.state), exist_ok=True)
         tmp = a.state + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
