@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 05.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-05 | stire | [Dincolo de Știri / Leancă, al doilea premier trimis la pușcărie de Șor](https://www.europalibera.md/a/dincolo-de-stiri-leanca-al-doilea-premier-trimis-la-puscarie-de-sor/33913527.html) | Europa Liberă Moldova | — |
 | 2026-12-04 | stire | [Președinta organizației teritoriale Telenești a fostului Partid Politic „Șor” a fost condamnată la patru ani de închisoare](https://m.radiochisinau.md/presedinta-organizatiei-teritoriale-telenesti-a-fostului-partid-politic-sor-a-fost-condamnata-la-patru-ani-de-inchisoare---231746.html) | Radio Chișinău | — |
 | 2026-12-04 | stire | [INVESTIGAȚIE ZdG / Cel puțin 15 dintre cei 35 de deputați aleși în Adunarea Populară a Găgăuziei au avut presupuse legături cu rețeaua lui Ilan Șor. Printre aceștia, reprezentanți ai MAN și PSRM](https://cotidianul.md/43992/investigatie-zdg-cel-putin-15-dintre-cei-35-de-deputati-alesi-in-adunarea-populara-a-gagauziei-au-avut-presupuse-legaturi-cu-reteaua-lui-ilan-sor-printre-acestia-reprezentanti-ai-man-si-psrm/) | cotidianul.md | [cece.cec.md](https://cece.cec.md/ro/consiliul-electoral-central-al-gagauziei-prezentat-comisiei-electorale-centrale-procesele-verbale) [zdg.md](https://www.zdg.md/investigatii/ancheta/cati-deputati-care-au-colaborat-cu-reteaua-sor-au-ajuns-in-adunarea-populara-a-gagauziei-daca-nu-mi-ati-fi-amintit-eu-nici-nu-mi-as-fi-adus-aminte/) |
 | 2026-12-04 | stire | [Vasile Tofan: Trebuie să depășim episodul Găgăuziei lui Șor și să reluăm relațiile de la zero](https://ipn.md/vasile-tofan-trebuie-sa-depasim-episodul-gagauziei-lui-sor-si-sa-reluam-relatiile-de-la-zero/) | ipn.md | — |

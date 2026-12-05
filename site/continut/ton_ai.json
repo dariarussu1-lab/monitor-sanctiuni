@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "518481a3963e",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-05 10:18 UTC",
+ "_actualizat": "2026-12-05 15:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1174,6 +1174,24 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/politica/irina-vlah-partidul-inima-moldovei-isi-reia-activitatea-politica?prev": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://noi.md/md/politica/irina-vlah-prietenia-dintre-popoare-este-o-mare-valoare-pe-care-trebuie-sa-o-pretuim?prev": {
+  "ton": "poz",
+  "incredere": 0.75,
+  "subiecte": [
+   "Social",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/politica/lozovan-nesterovschi-si-pinzari-in-stinga-nistrului-precizarile-ministrei-de-interne": {
   "ton": "neu",
   "incredere": 0.8,
@@ -1201,11 +1219,31 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/societate/bunuri-de-milioane-in-centrul-disputei-din-dosarul-lui-plahotniuc-ce-cere-apararea?prev": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ]
+ },
  "https://noi.md/md/societate/iurie-leanca-a-plecat-din-tara-cu-aproape-doua-saptamini-inainte-de-condamnare?prev": {
   "ton": "neg",
   "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://noi.md/md/societate/iurie-leanca-anunta-ca-este-in-romania": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
    "Politic"
   ],
   "narative": []
@@ -1227,6 +1265,15 @@
   "incredere": 0.9,
   "subiecte": [
    "procesual-penal",
+   "corupție"
+  ],
+  "narative": []
+ },
+ "https://noi.md/md/societate/plahotniuc-scapa-de-sanctiunile-ue-curtea-de-justitie-a-respins-recursul-consiliului?prev": {
+  "ton": "poz",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic",
    "corupție"
   ],
   "narative": []
@@ -1369,6 +1416,16 @@
   "subiecte": [
    "procesual-penal",
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://noi.md/ru/politika/prokuratura-utochnila-informaciyu-po-delu-o-poddelinyh-dokumentah-na-imena-yaralova-i-plahotnyuka?prev": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Infracțiuni",
+   "corupție",
+   "procesual-penal"
   ],
   "narative": []
  },
@@ -1674,6 +1731,15 @@
   ],
   "narative": []
  },
+ "https://radiomoldova.md/p/91340/gagauzia-isi-formeaza-noua-conducere-dupa-alegerile-simultane-pentru-functia-de-bascan-si-adunarea-populara": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://realitatea.md/deputatii-alexandr-nesterovschi-si-irina-lozovan-adera-la-partidul-renastere-ce-planuri-de-viitor-au/?utm_source": {
   "ton": "neu",
   "incredere": 0.85,
@@ -1841,6 +1907,14 @@
   "subiecte": [
    "Politic",
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://t.me/Omniapres/32687": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -2085,6 +2159,23 @@
   ],
   "narative": []
  },
+ "https://t.me/irinavlahofficial/4193": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4207": {
+  "ton": "poz",
+  "incredere": 0.9,
+  "subiecte": [
+   "Social"
+  ],
+  "narative": []
+ },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
   "incredere": 0.5,
@@ -2165,6 +2256,15 @@
   "incredere": 0.4,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/mr_buimistr/2120": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic",
+   "Social"
   ],
   "narative": []
  },
@@ -2856,6 +2956,15 @@
   "subiecte": [
    "Alegeri",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.europalibera.md/a/dincolo-de-stiri-leanca-al-doilea-premier-trimis-la-puscarie-de-sor/33913527.html": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
   ],
   "narative": []
  },

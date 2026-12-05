@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 04.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-05 | telegram (neverificat) | [Despre "metcă". Stigmatizare. Despre coaserea dosarelor.](https://t.me/mr_buimistr/2120) | Telegram · mr. Buimistr | — |
 | 2026-12-04 | telegram (neverificat) | [Vă rugăm să fiți atenți! Moldova este acoperită de gheață 🥶](https://t.me/latebuimistru/7116) | Telegram · Вечерний Буймистру | — |
 | 2026-12-04 | telegram (neverificat) | [Stirlitz nu a fost niciodată atât de aproape de eșec](https://t.me/latebuimistru/7117) | Telegram · Вечерний Буймистру | — |
 | 2026-12-04 | telegram (neverificat) | [Ion Ceban s-a indignat de planurile autorităților de a transfera în mâini private șase hectare de plajă din Vadul lui Vodă](https://t.me/latebuimistru/7119) | Telegram · Вечерний Буймистру | — |

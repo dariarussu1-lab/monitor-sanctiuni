@@ -1,17 +1,20 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 05.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-05 | telegram (neverificat) | [Cât de important este să ai timp să faci binele... Îmi voi aminti povestea bătrânului Ivan Mihailovici până la sfârșitul vieții mele.](https://t.me/irinavlahofficial/4192) | Telegram · Irina Vlah | — |
 | 2026-12-05 | telegram (neverificat) | [🔴 În această seară, la „7 zile cu Rodica Cravcenco”!](https://t.me/rodicacravcenco7zile/5524) | Telegram · Rodica Cravcenco (7zile) | — |
+| 2026-12-05 | telegram (neverificat) | [Ne întâlnim astăzi, la ora 22:30, în emisiunea „7 zile”, la Cinema1. Voi vorbi despre planurile INIMA MOLDOVEI pentru alegerile locale și voi împărtăși câteva dezvăluiri din noua m…](https://t.me/irinavlahofficial/4193) | Telegram · Irina Vlah | — |
+| 2026-12-05 | telegram (neverificat) | [O inimă deschisă și dorința de a ajuta pot schimba viața cuiva. Mulțumesc comunității diplomatice și Clubului Internațional al Femeilor din Moldova pentru această tradiție de ani d…](https://t.me/irinavlahofficial/4207) | Telegram · Irina Vlah | — |
 | 2026-12-04 | stire | [(video) Irina Vlah: Guvernarea PAS are susținerea europenilor, dar de ce oamenii trăiesc mai rău?](https://unimedia.info/ro/news/1196e990370dd885/video-irina-vlah-guvernarea-pas-are-sustinerea-europenilor-dar-de-ce-oamenii-traiesc-mai-rau) | Unimedia | — |
 | 2026-12-04 | stire | [VIDEO / Irina Vlah despre cum se aștepta la percheziții acasă: revelații din cartea „Direct în inimă”](https://bloknot-moldova.ru/news/video-irina-vlakh-o-tom-kak-ozhidala-obyskov-u-seb-2031754) | Блокнот Молдова | — |
 | 2026-12-04 | telegram (neverificat) | [Dreptul la cetățenia Republicii Moldova trebuie stabilit conform prevederilor legii, nu în funcție de convingerile personale ale președintei despre cine merită să fie cetățean al ț…](https://t.me/irinavlahofficial/4180) | Telegram · Irina Vlah | — |
 | 2026-12-04 | telegram (neverificat) | [În Moldova există suficienți lideri care au obținut rezultate concrete în administrație. Venirea lor la putere este un coșmar pentru PAS. De aici și presiunile asupra opoziției, re…](https://t.me/irinavlahofficial/4181) | Telegram · Irina Vlah | — |
 | 2026-12-04 | telegram (neverificat) | [Această noapte o țin minte în cele mai mici detalii. Atunci nu știam încă ce încercare va fi 26 septembrie 2025.](https://t.me/irinavlahofficial/4179) | Telegram · Irina Vlah | — |
 | 2026-12-04 | telegram (neverificat) | [Prima prezentare a cărții „Direct în inimă” — pentru protagoniștii ei, echipa INIMA MOLDOVEI. Chiar și după încercările dramatice prin care am trecut, ne-am păstrat încrederea în n…](https://t.me/irinavlahofficial/4182) | Telegram · Irina Vlah | — |
+| 2026-12-04 | telegram (neverificat) | [Irina Vlah: Nu am avut niciodată conflicte cu Maia Sandu](https://t.me/Omniapres/32687) | Telegram · Omniapres.md | — |
 | 2026-12-03 | telegram (neverificat) | [Din 2021, PAS deține întreaga putere, însă singurul lucru la care s-a priceput este să găsească scuze pentru propriile eșecuri. INIMA MOLDOVEI propune o altă abordare a guvernării …](https://t.me/irinavlahofficial/4177) | Telegram · Irina Vlah | — |
 | 2026-12-02 | stire | [Irina Vlah își va prezenta în localitățile din țară cartea despre activitatea sa politică](https://ipn.md/irina-vlah-isi-va-prezenta-in-localitatile-din-tara-cartea-despre-activitatea-sa-politica/) | ipn.md | — |
 | 2026-12-02 | stire | [(video) Irina Vlah, lidera Partidului Republican „Inima Moldovei”, a lansat cartea „Direct în Inimă”: A venit timpul să vă povestesc totul](https://unimedia.info/ro/news/075672d2afb8f802/video-irina-vlah-lidera-partidului-republican-inima-moldovei-a-lansat-cartea-direct-in-inima-a-venit-timpul-sa-va-povestesc-totul.html) | Unimedia | — |
@@ -39,6 +42,7 @@ Actualizat automat: 05.12.2026 12:18. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-17 | stire | [Irina Vlah susține că gazele naturale ar putea fi cu 6 lei mai ieftine și cere publicarea contractelor de achiziție ale Energocom](https://telegraph.md/irina-vlah-sustine-ca-gazele-naturale-ar-putea-fi-cu-6-lei-mai-ieftine-si-cere-publicarea-contractelor-de-achizitie-ale-energocom/) | telegraph.md | — |
 | 2026-11-17 | stire | [Irina Vlah: „Prietenia dintre popoare este o mare valoare pe care este important să o protejezi”](https://noi.md/ru/politika/irina-vlah-druzhba-mezhdu-narodami-bolishaya-cennosti-kotoruyu-vazhno-berechi) | noi.md | — |
 | 2026-11-17 | stire | [„Diferenta se stabilește undeva”: Irina Vlah s-a îndoit de valabilitatea tarifelor mari la gaze în Moldova](https://www.md.kp.media/daily/277833.4/5329715/) | MD.KP.MEDIA | — |
+| 2026-11-17 | stire | [Irina Vlah: „Prietenia dintre popoare este o mare valoare pe care trebuie să o prețuim”](https://noi.md/md/politica/irina-vlah-prietenia-dintre-popoare-este-o-mare-valoare-pe-care-trebuie-sa-o-pretuim?prev) | noi.md | — |
 | 2026-11-16 | stire | [Autoritățile moldovenești se pregătesc să-și majoreze salariile cu 100 la sută, în timp ce angajații din sectorul public rămân cu o creștere sub inflație: De ce au „galbenii” astfel de privilegii? - Irina Vlah](https://www.md.kp.media/daily/277833/5329338/) | MD.KP.MEDIA | — |
 | 2026-11-15 | stire | [Irina Vlah a votat la alegerile din Găgăuzia: „O zi importantă pentru autonomie”](https://noi.md/md/politica/irina-vlah-a-votat-la-alegerile-din-gagauzia-o-zi-importanta-pentru-autonomie) | noi.md | — |
 | 2026-11-13 | stire | [(video) Irina Vlah: Cei din PAS sunt pregătiţi să facă faţă iernii grele. Dar cum rămâne cu restul cetăţenilor?!](https://unimedia.info/ro/news/e23ce778798f199a/video-irina-vlah-cei-din-pas-sunt-pregatiti-sa-faca-fata-iernii-grele-dar-cum-ramane-cu-restul-cetatenilor.html) | Unimedia | — |
@@ -56,4 +60,5 @@ Actualizat automat: 05.12.2026 12:18. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-05 | stire | [Irina Vlah: Moldova are nevoie de pace și securitate, nu de o cursă a înarmărilor!](https://www.md.kp.media/daily/277830/5324567/) | MD.KP.MEDIA | — |
 | 2026-11-04 | stire | [46 de mii de lei: Irina Vlah a criticat dublarea salariilor deputaților pe fondul crizei](https://www.md.kp.media/daily/277830/5324282/) | MD.KP.MEDIA | — |
 | 2026-11-03 | stire | [Irina Vlah: „Partidul Inima Moldovei reia activitatea politică”](https://noi.md/ru/politika/irina-vlah-partiya-serdce-moldovy-vozobnovlyaet-politicheskuyu-deyatelinosti) | noi.md | — |
+| 2026-11-03 | stire | [Irina Vlah: „Partidul «Inima Moldovei» își reia activitatea politică”](https://noi.md/md/politica/irina-vlah-partidul-inima-moldovei-isi-reia-activitatea-politica?prev) | noi.md | — |
 | 2026-11-02 | stire | [Irina Vlah: „În Moldova se apreciază sincer atenția și sprijinul Turciei”](https://noi.md/ru/politika/irina-vlah-v-moldove-iskrenne-cenyat-vnimanie-i-podderzhku-turcii) | noi.md | — |

@@ -1,12 +1,13 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 05.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-05 | stire | [Iurie Leancă, la București după condamnarea la închisoare](https://evz.ro/urie-leanca-la-bucuresti-dupa-condamnarea-la-sase-ani-de-inchisoare-mesajul-transmis-autoritatilor-romane.html) | Evenimentul Zilei | — |
 | 2026-12-05 | telegram (neverificat) | [🧑‍💼 Există un nou șef în Găgăuzia, iar între timp primul scrie cărți.](https://t.me/newsmakerlive/75357) | Telegram · NewsMaker | — |
 | 2026-12-05 | telegram (neverificat) | [🌧️ Bună dimineața!](https://t.me/stirimd/46892) | Telegram · ȘTIRI.MD | — |
+| 2026-12-05 | stire | [Iurie Leancă anunță că este în România](https://noi.md/md/societate/iurie-leanca-anunta-ca-este-in-romania) | noi.md | — |
 | 2026-12-04 | stire | [Avocatul lui Iurie Lianke: „Fostul prim-ministru trebuie să-și comunice locul aflării în zilele următoare”](https://noi.md/ru/v-mire/advokat-yuriya-lyankje-byvshij-premier-ministr-dolzhen-soobshhiti-svoe-mestonahozhdenie-v-blizhajshie-dni) | noi.md | — |
 | 2026-12-04 | stire | [Ultima oră. Iurie Leancă se află la București: „Nu mă ascund”](https://protv.md/politic/ultima-ora-iurie-leanca-se-afla-la-bucuresti-nu-ma-ascund---2773496.html) | PRO TV Chisinau | — |
 | 2026-12-03 | stire | [„Maia Sandu votează”: video publicat de Iurie Leancă despre concesionarea aeroportului](https://noi.md/md/societate/maia-sandu-voteaza-video-publicat-de-iurie-leanca-despre-concesionarea-aeroportului) | noi.md | — |

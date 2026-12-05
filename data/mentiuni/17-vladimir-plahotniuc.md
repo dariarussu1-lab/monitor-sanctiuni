@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 05.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -64,6 +64,7 @@ Actualizat automat: 05.12.2026 07:18. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-13 | stire | [Plahotniuc a scăpat de sancțiunile UE: Curtea de Justiție a Uniunii Europene a respins recursul Consiliului](https://noi.md/ru/obshhestvo/plahotnyuk-izbezhal-sankcij-es-sud-evropejskogo-soyuza-otklonil-apellyaciyu-soveta) | noi.md | — |
 | 2026-11-13 | stire | [Curtea de Justiție a UE a confirmat ridicarea sancțiunilor din 2023 împotriva lui Plahotniuc - restricții care rămân în vigoare](https://nokta.md/sud-es-podtverdil-otmenu-sanktsij-2023-goda-protiv-plahotnjuka-kakie-ogranicheniya-ostajutsya-v-sile/) | Nokta.md | — |
 | 2026-11-13 | stire | [Consiliul UE nu a putut contesta decizia în favoarea lui Plahotniuc](https://newsmaker.md/ru/sovet-es-ne-smog-osporit-reshenie-v-polzu-plahotnyuka-v-sude-evrosoyuza) | NewsMaker.md | [zdg.md](https://www.zdg.md/stiri/stiri-justitie/anularea-sanctiunilor-europene-aplicate-lui-plahotniuc-mentinuta-de-curtea-de-justitie-a-uniunii-europene/) |
+| 2026-11-13 | stire | [Plahotniuc scapă de sancțiunile UE: Curtea de Justiție a respins recursul Consiliului](https://noi.md/md/societate/plahotniuc-scapa-de-sanctiunile-ue-curtea-de-justitie-a-respins-recursul-consiliului?prev) | noi.md | — |
 | 2026-11-08 | stire | [În cazul Dodon din Moldova, martorul a afirmat despre instalarea pe instrucțiunile lui Plahotniuc](https://jurisora.ru/news/po-delu-dodona-v-moldove-svidetel-2026-11-08) | https://jurisora.ru/ | — |
 | 2026-11-06 | stire | [Fostul consilier al lui Plahotniuc a fost audiat în dosarul „pungă”: a povestit cum a fost editat videoclipul](https://tv8.md/ru/2026/11/06/bivshego-sovetnika-plakhotnyuka-zaslushali-po-delu-o-kulke-on-rasskazal-kak-montirovalos-video/312138) | TV8.md | — |
 | 2026-11-05 | stire | [Fostul consilier pentru comunicare al lui Vladimir Plahotniuc, Adrian Radu, a fost audiat astăzi în dosarul „punga neagră”](https://www.jurnaltv.md/news/d5a7349033862beb/fostul-consilier-pentru-comunicare-al-lui-vladimir-plahotniuc-adrian-radu-a-fost-audiat-astazi-in-dosarul-punga-neagra.html) | JurnalTV | — |
@@ -87,6 +88,8 @@ Actualizat automat: 05.12.2026 07:18. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-02 | stire | [Apărarea lui Plahotniuc insistă să-l interogheze pe Andronachi. Poate influența verdictul?](https://newsmaker.md/ru/zashita-plahotnyuka-nastaivaet-na-doprose-andronake-on-mojet-povliyat-na-prigovor) | NewsMaker.md | — |
 | 2026-11-02 | stire | [Apărarea lui Plahotniuc a cerut înlocuirea procurorului în dosarul de apel „furtul unui miliard”.](https://nokta.md/zashhita-plahotnjuka-poprosila-zamenit-prokurora-na-apellyatsii-po-delu-o-krazhe-milliarda/) | Nokta.md | — |
 | 2026-11-02 | stire | [Următoarea întâlnire în dosarul Plahotniuc: avocații au cerut ridicarea sechestrului unei părți din bunuri și îndepărtarea procurorului](https://tv8.md/ru/2026/11/02/ocherednoe-zasedanie-po-delu-plakhotnyuka-advokati-potrebovali-snyat-arest-s-chasti-aktivov-i-otstranit-prokurora/311889) | TV8.md | — |
+| 2026-11-02 | stire | [Bunuri de milioane, în centrul disputei din dosarul lui Plahotniuc. Ce cere apărarea](https://noi.md/md/societate/bunuri-de-milioane-in-centrul-disputei-din-dosarul-lui-plahotniuc-ce-cere-apararea?prev) | noi.md | — |
+| 2026-10-30 | stire | [Parchetul a clarificat informații despre cazul documentelor false pe numele lui Yaralov și Plahotniuc](https://noi.md/ru/politika/prokuratura-utochnila-informaciyu-po-delu-o-poddelinyh-dokumentah-na-imena-yaralova-i-plahotnyuka?prev) | noi.md | — |
 | 2026-04-23 | stire | [Procurorul lui Plahotniuc a promovat vettingul după ce CSP a aprobat raportul Comisiei de evaluare](https://realitatea.md/procurorul-lui-plahotniuc-a-promovat-vettingul-dupa-ce-csp-a-aprobat-raportul-c) | realitatea.md | — |
 | 2026-04-14 | stire | [Avocatul lui Plahotniuc cere recuzarea a două judecătoare din dosarul fostului lider democrat. MOTIVUL](https://realitatea.md/avocatul-lui-plahotniuc-cere-recuzarea-a-doua-judecatoare-din-dosarul-fostului-lider-democrat-motivul/?utm_source) | realitatea.md | — |
 | 2026-01-06 | stire | [VIDEO Dosarul Plahotniuc, într-o fază avansată: procurorii speră la finalizarea cauzei în acest an](https://realitatea.md/video-dosarul-plahotniuc-intr-o-faza-avansata-procurorii-spera-la-finalizarea-cauzei-in-acest-an/?utm_source) | realitatea.md | — |
