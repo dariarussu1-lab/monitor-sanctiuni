@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "518481a3963e",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-05 15:21 UTC",
+ "_actualizat": "2026-12-05 20:19 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1165,6 +1165,14 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/politica/irina-vlah-moldova-apreciaza-sprijinul-acordat-de-turcia?prev": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/politica/irina-vlah-moldova-are-nevoie-de-un-alt-model-de-dezvoltare?prev": {
   "ton": "neu",
   "incredere": 0.75,
@@ -1201,6 +1209,15 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/politica/lupta-pentru-adunarea-populara-a-gagauziei-continua-unde-va-fi-nevoie-de-un-nou-scrutin?fbclid": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/politica/marina-tauber-s-ar-putea-alege-cu-o-parte-din-avere-confiscata": {
   "ton": "neg",
   "incredere": 0.8,
@@ -1218,6 +1235,19 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://noi.md/md/societate/apararea-lui-vladimir-plahotniuc-a-serut-inlocuirea-procurorului-de-caz?prev": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ]
  },
  "https://noi.md/md/societate/bunuri-de-milioane-in-centrul-disputei-din-dosarul-lui-plahotniuc-ce-cere-apararea?prev": {
   "ton": "neu",
@@ -1961,6 +1991,15 @@
   ],
   "narative": []
  },
+ "https://t.me/alexeilungu/7615": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Servicii comunale",
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/beltskienovosti/23461": {
   "ton": "poz",
   "incredere": 0.7,
@@ -2031,6 +2070,14 @@
   "subiecte": [
    "Politic",
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://t.me/canal5_md/63416": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -2226,6 +2273,14 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7121": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Cultural"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -2365,6 +2420,15 @@
   "narative": [
    "Promovarea narativelor anti-UE"
   ]
+ },
+ "https://t.me/wtfmoldova/95892": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": []
  },
  "https://telegraph.md/arina-spataru-anunta-un-denunt-la-diicot-privind-o-intalnire-la-bucuresti-cu-un-fost-deputat-pnl-la-indicatia-lui-ilan-sor/": {
   "ton": "neg",

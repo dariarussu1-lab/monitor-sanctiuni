@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 05.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 22:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -89,6 +89,7 @@ Actualizat automat: 05.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-02 | stire | [Apărarea lui Plahotniuc a cerut înlocuirea procurorului în dosarul de apel „furtul unui miliard”.](https://nokta.md/zashhita-plahotnjuka-poprosila-zamenit-prokurora-na-apellyatsii-po-delu-o-krazhe-milliarda/) | Nokta.md | — |
 | 2026-11-02 | stire | [Următoarea întâlnire în dosarul Plahotniuc: avocații au cerut ridicarea sechestrului unei părți din bunuri și îndepărtarea procurorului](https://tv8.md/ru/2026/11/02/ocherednoe-zasedanie-po-delu-plakhotnyuka-advokati-potrebovali-snyat-arest-s-chasti-aktivov-i-otstranit-prokurora/311889) | TV8.md | — |
 | 2026-11-02 | stire | [Bunuri de milioane, în centrul disputei din dosarul lui Plahotniuc. Ce cere apărarea](https://noi.md/md/societate/bunuri-de-milioane-in-centrul-disputei-din-dosarul-lui-plahotniuc-ce-cere-apararea?prev) | noi.md | — |
+| 2026-11-02 | stire | [Apărarea lui Vladimir Plahotniuc a сerut înlocuirea procurorului de caz](https://noi.md/md/societate/apararea-lui-vladimir-plahotniuc-a-serut-inlocuirea-procurorului-de-caz?prev) | noi.md | [zdg.md](https://www.zdg.md/stiri/apararea-lui-vladimir-plahotniuc-a-solicitat-inlocuirea-procurorului-de-caz-in-dosarul-ajuns-la-apel/) |
 | 2026-10-30 | stire | [Parchetul a clarificat informații despre cazul documentelor false pe numele lui Yaralov și Plahotniuc](https://noi.md/ru/politika/prokuratura-utochnila-informaciyu-po-delu-o-poddelinyh-dokumentah-na-imena-yaralova-i-plahotnyuka?prev) | noi.md | — |
 | 2026-04-23 | stire | [Procurorul lui Plahotniuc a promovat vettingul după ce CSP a aprobat raportul Comisiei de evaluare](https://realitatea.md/procurorul-lui-plahotniuc-a-promovat-vettingul-dupa-ce-csp-a-aprobat-raportul-c) | realitatea.md | — |
 | 2026-04-14 | stire | [Avocatul lui Plahotniuc cere recuzarea a două judecătoare din dosarul fostului lider democrat. MOTIVUL](https://realitatea.md/avocatul-lui-plahotniuc-cere-recuzarea-a-doua-judecatoare-din-dosarul-fostului-lider-democrat-motivul/?utm_source) | realitatea.md | — |

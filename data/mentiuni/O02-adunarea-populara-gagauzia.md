@@ -1,11 +1,13 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 05.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 22:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-05 | stire | [Primele mandate în Adunarea Populară a Găgăuziei au fost adjudecate. Cine sînt candidații aleși](https://noi.md/md/politica/primele-mandate-in-adunarea-populara-a-gagauziei-au-fost-adjudecate-cine-sint-candidatii-alesi?prev) | noi.md | — |
 | 2026-12-05 | stire | [Găgăuzia își formează noua conducere după alegerile simultane pentru funcția de bașcan și Adunarea Populară](https://radiomoldova.md/p/91340/gagauzia-isi-formeaza-noua-conducere-dupa-alegerile-simultane-pentru-functia-de-bascan-si-adunarea-populara) | Radio Moldova | — |
+| 2026-12-05 | stire | [Lupta pentru Adunarea Populară a Găgăuziei continuă. Unde va fi nevoie de un nou scrutin](https://noi.md/md/politica/lupta-pentru-adunarea-populara-a-gagauziei-continua-unde-va-fi-nevoie-de-un-nou-scrutin?fbclid) | noi.md | — |
+| 2026-12-05 | telegram (neverificat) | [⚡️ Stoianoglo a raportat că rezultatele alegerilor pentru Bașkanul Găgăuziei au fost aprobate oficial](https://t.me/wtfmoldova/95892) | Telegram · WTF Moldova?! | — |
 | 2026-12-04 | telegram (neverificat) | [Chișinăului îi e prea devreme să se relaxeze. Ce să aștepte de la noul NSG](https://t.me/nokta_live/57456) | Telegram · Nokta | — |
 | 2026-12-04 | stire | [Cine concurează pentru locuri în Adunarea Populară a Găgăuziei din „Alianța Moldovenilor”](https://noi.md/ru/politika/kto-pretenduet-na-mesta-v-narodnom-sobranii-gagauzii-ot-aliyansa-moldavan?prev) | noi.md | — |
 | 2026-12-04 | telegram (neverificat) | [⚡️ Securitate, anulați! Găgăuzia nu va urma calea europeană.](https://t.me/wtfmoldova/95838) | Telegram · WTF Moldova?! | — |

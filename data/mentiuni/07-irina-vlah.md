@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 05.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 05.12.2026 22:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@ Actualizat automat: 05.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-05 | telegram (neverificat) | [🔴 În această seară, la „7 zile cu Rodica Cravcenco”!](https://t.me/rodicacravcenco7zile/5524) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-05 | telegram (neverificat) | [Ne întâlnim astăzi, la ora 22:30, în emisiunea „7 zile”, la Cinema1. Voi vorbi despre planurile INIMA MOLDOVEI pentru alegerile locale și voi împărtăși câteva dezvăluiri din noua m…](https://t.me/irinavlahofficial/4193) | Telegram · Irina Vlah | — |
 | 2026-12-05 | telegram (neverificat) | [O inimă deschisă și dorința de a ajuta pot schimba viața cuiva. Mulțumesc comunității diplomatice și Clubului Internațional al Femeilor din Moldova pentru această tradiție de ani d…](https://t.me/irinavlahofficial/4207) | Telegram · Irina Vlah | — |
+| 2026-12-05 | stire | [Irina Vlah: „Moldova apreciază sprijinul acordat de Turcia”](https://noi.md/md/politica/irina-vlah-moldova-apreciaza-sprijinul-acordat-de-turcia?prev) | noi.md | — |
 | 2026-12-04 | stire | [(video) Irina Vlah: Guvernarea PAS are susținerea europenilor, dar de ce oamenii trăiesc mai rău?](https://unimedia.info/ro/news/1196e990370dd885/video-irina-vlah-guvernarea-pas-are-sustinerea-europenilor-dar-de-ce-oamenii-traiesc-mai-rau) | Unimedia | — |
 | 2026-12-04 | stire | [VIDEO / Irina Vlah despre cum se aștepta la percheziții acasă: revelații din cartea „Direct în inimă”](https://bloknot-moldova.ru/news/video-irina-vlakh-o-tom-kak-ozhidala-obyskov-u-seb-2031754) | Блокнот Молдова | — |
 | 2026-12-04 | telegram (neverificat) | [Dreptul la cetățenia Republicii Moldova trebuie stabilit conform prevederilor legii, nu în funcție de convingerile personale ale președintei despre cine merită să fie cetățean al ț…](https://t.me/irinavlahofficial/4180) | Telegram · Irina Vlah | — |
