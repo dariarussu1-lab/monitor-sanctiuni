@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 05.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 06.12.2026 22:17. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-06 | stire | [Avioane, mașini de lux și aproape 41 de mii de dolari pentru studiile fiului. Ce favoruri și-ar fi făcut reciproc Iurie Leancă și Ilan Șor - VIDEO](https://protv.md/politic/avioane-masini-de-lux-si-aproape-41-de-mii-de-dolari-pentru-studiile-fiului-ce-favoruri-si-ar-fi-facut-reciproc-iurie-leanca-si-ilan-sor-video---2773609.html) | PRO TV Chisinau | — |
 | 2026-12-05 | stire | [Iurie Leancă, la București după condamnarea la închisoare](https://evz.ro/urie-leanca-la-bucuresti-dupa-condamnarea-la-sase-ani-de-inchisoare-mesajul-transmis-autoritatilor-romane.html) | Evenimentul Zilei | — |
 | 2026-12-05 | telegram (neverificat) | [🧑‍💼 Există un nou șef în Găgăuzia, iar între timp primul scrie cărți.](https://t.me/newsmakerlive/75357) | Telegram · NewsMaker | — |
 | 2026-12-05 | telegram (neverificat) | [🌧️ Bună dimineața!](https://t.me/stirimd/46892) | Telegram · ȘTIRI.MD | — |

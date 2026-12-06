@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "518481a3963e",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-06 15:19 UTC",
+ "_actualizat": "2026-12-06 20:18 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1725,6 +1725,16 @@
   "incredere": 0.75,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://protv.md/politic/avioane-masini-de-lux-si-aproape-41-de-mii-de-dolari-pentru-studiile-fiului-ce-favoruri-si-ar-fi-facut-reciproc-iurie-leanca-si-ilan-sor-video---2773609.html": {
+  "ton": "neg",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic",
+   "corupție",
+   "Economic"
   ],
   "narative": []
  },
