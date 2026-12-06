@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 05.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 06.12.2026 07:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-05 | telegram (neverificat) | [🔵 RECLAMAȚII PENTRU DIMINEAȚA DE 5 DECEMBRIE](https://t.me/gagauzreal/45865) | Telegram · Gagauz Real (ГРТ) | — |
+| 2026-12-05 | telegram (neverificat) | [❗️ Vlah: Stoianoglo a renunțat să candideze la funcția de bașcan în 2023, chiar înainte de startul campaniei electorale](https://t.me/Omniapres/32707) | Telegram · Omniapres.md | — |
 | 2026-12-04 | stire | [Rudele Evgheniei Guțul s-au adresat președintei Sandu cu o cerere de eliberare](https://eadaily.com/ru/news/2026/12/04/rodstvenniki-evgenii-gucul-obratilis-k-prezidentke-sandu-s-prosboy-ob-osvobozhdenii) | EADaily | — |
 | 2026-12-04 | telegram (neverificat) | [‼️ Sora Evgheniei Guțul i s-a adresat Maiei Sandu: „Lăsați deoparte ambițiile politice. Evghenia merită un proces echitabil” Aliona Buiucli, sora Evgheniei Guțul, le-a mulțumit tut…](https://t.me/canal5_md/63326) | Telegram · Canal5 | — |
 | 2026-12-04 | telegram (neverificat) | [Sora Evgeniei Guțul a mulțumit tuturor celor care nu i-au întors spatele fostului bașcan în dizgrație al Găgăuziei.](https://t.me/rusputnikmd_2/52794) | Telegram · Sputnik Молдова 2.0🇲🇩 | — |
