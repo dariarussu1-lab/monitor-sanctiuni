@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 05.12.2026 22:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 06.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-06 | telegram (neverificat) | [1600 de meciuri în sezonul regulat, 1008 goluri. Și acesta nu este încă sfârșitul!](https://t.me/mr_buimistr/2121) | Telegram · mr. Buimistr | — |
 | 2026-12-05 | telegram (neverificat) | [Despre "metcă". Stigmatizare. Despre coaserea dosarelor.](https://t.me/mr_buimistr/2120) | Telegram · mr. Buimistr | — |
 | 2026-12-05 | telegram (neverificat) | [Principalul brad de Crăciun al țării și-a aprins luminile 🍾](https://t.me/latebuimistru/7121) | Telegram · Вечерний Буймистру | — |
 | 2026-12-04 | telegram (neverificat) | [Vă rugăm să fiți atenți! Moldova este acoperită de gheață 🥶](https://t.me/latebuimistru/7116) | Telegram · Вечерний Буймистру | — |

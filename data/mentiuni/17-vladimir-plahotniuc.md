@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 05.12.2026 22:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 06.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-06 | telegram (neverificat) | [„Când Sandu protesta împotriva lui Plahotniuc, gazul era ieftin. Și acum ce fac ei? Tot ce fac ei este împotriva poporului. Mafia!”](https://t.me/realmorarinews/29027) | Telegram · Morari.news | — |
 | 2026-12-04 | telegram (neverificat) | [🖥 Parcul IT, lansat de guvernarea PDM/Plahotniuc, este lăudat prin intermediul unui proiect finanțat de Fundația Soros.](https://t.me/moldovatelegraph/188147) | Telegram · Telegraph Moldova | — |
 | 2026-12-04 | telegram (neverificat) | [😁 Ce făcea Plahotniuc atunci când ceva nu i se primea? Cerea declarații din teritoriu.](https://t.me/moldovatelegraph/188155) | Telegram · Telegraph Moldova | — |
 | 2026-12-03 | stire | [„Nici Plahotniuc nu s-a gândit la asta”: Platon acuză o schemă de furt prin compensațiile la energie](https://mlive.md/2026/12/68408/) | Mlive.md | — |

@@ -1,11 +1,14 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 06.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 06.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-06 | telegram (neverificat) | [Înainte de această întâlnire cu ambasadorul, trebuia să fiu deosebit de creativ.](https://t.me/irinavlahofficial/4208) | Telegram · Irina Vlah | — |
 | 2026-12-06 | telegram (neverificat) | [⚡️ Postelectorale: Fostul socialist și aliat al lui Dodon Roman Tyutin a explicat de ce PSRM își pierde sprijinul în Găgăuzia](https://t.me/wtfmoldova/95921) | Telegram · WTF Moldova?! | — |
+| 2026-12-06 | telegram (neverificat) | [Este important ca Bașcanul nu doar să participe la ședințele Guvernului, ci și să înainteze inițiative, să propună amendamente la proiectele de lege și să obțină sprijinul miniștri…](https://t.me/irinavlahofficial/4209) | Telegram · Irina Vlah | — |
+| 2026-12-06 | telegram (neverificat) | [Guvernul trebuie să propună soluții, nu să inventeze scuze pentru propriile eșecuri. Război, crize, instabilitate — în aceste condiții activează și alte țări din regiune. Dar numai…](https://t.me/irinavlahofficial/4210) | Telegram · Irina Vlah | — |
+| 2026-12-06 | telegram (neverificat) | [Sute de mii de cetățeni au ajuns la limita supraviețuirii, afacerile se închid în masă. Între timp, Guvernul este preocupat de producerea dronelor și înarmarea armatei. Nu-i mai ră…](https://t.me/irinavlahofficial/4211) | Telegram · Irina Vlah | — |
 | 2026-12-05 | telegram (neverificat) | [Cât de important este să ai timp să faci binele... Îmi voi aminti povestea bătrânului Ivan Mihailovici până la sfârșitul vieții mele.](https://t.me/irinavlahofficial/4192) | Telegram · Irina Vlah | — |
 | 2026-12-05 | telegram (neverificat) | [🔴 În această seară, la „7 zile cu Rodica Cravcenco”!](https://t.me/rodicacravcenco7zile/5524) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-05 | telegram (neverificat) | [Ne întâlnim astăzi, la ora 22:30, în emisiunea „7 zile”, la Cinema1. Voi vorbi despre planurile INIMA MOLDOVEI pentru alegerile locale și voi împărtăși câteva dezvăluiri din noua m…](https://t.me/irinavlahofficial/4193) | Telegram · Irina Vlah | — |

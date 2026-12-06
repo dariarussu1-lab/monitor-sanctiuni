@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 04.12.2026 22:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 06.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-06 | telegram (neverificat) | [🔴 PENTRU FIECARE LEU ȘI FIECARE DOLAR VOR TREBUI SĂ RĂSPUNDĂ!](https://t.me/Victoria_Furtuna/2211) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-04 | telegram (neverificat) | [Cu prilejul sărbătorii de Hanuka, adresez sincere felicitări comunității evreiești din Republica Moldova și din întreaga lume.](https://t.me/Victoria_Furtuna/2210) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-03 | stire | [Neutralitatea nu se apără cu mâinile goale. Falsul Victoriei Furtună despre dronele Republicii Moldova](https://www.rfi.fr/ro/republica-moldova/20261203-neutralitatea-nu-se-ap%C4%83r%C4%83-cu-m%C3%A2inile-goale-falsul-victoriei-furtun%C4%83-despre-dronele-republicii-moldova) | RFI | — |
 | 2026-12-03 | telegram (neverificat) | [🔳 "MOLDOVA MARE" DUCE LUPTA PENTRU DREPTATE LA STRASBOURG! JUSTIȚIA CAPTURATĂ DIN ȚARĂ NU NE POATE ÎMPEDICA SĂ OBȚINEM DREPTATEA!](https://t.me/Victoria_Furtuna/2209) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |

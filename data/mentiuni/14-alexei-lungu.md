@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Alexei Lungu
 
-Actualizat automat: 05.12.2026 22:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 06.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-06 | telegram (neverificat) | [În timp ce Maia Sandu primește premiu după premiu „pentru promovarea democrației, a statului de drept, a integrării europene, pentru leadership în domeniul păcii și securității”, R…](https://t.me/alexeilungu/7621) | Telegram · Alexei Lungu | — |
 | 2026-12-05 | telegram (neverificat) | [Tofan a anunțat cu satisfacție acordarea unor compensații lunare în valoare de 500 până la 1.000 de lei, în funcție de sursa de încălzire, pentru perioada noiembrie 2026](https://t.me/alexeilungu/7615) | Telegram · Alexei Lungu | — |
 | 2026-12-05 | telegram (neverificat) | [❗️ Alexei Lungu, liderul Partidului „Șansă”:](https://t.me/canal5_md/63416) | Telegram · Canal5 | — |
 | 2026-12-04 | telegram (neverificat) | [Dragi prieteni!](https://t.me/alexeilungu/7614) | Telegram · Alexei Lungu | — |

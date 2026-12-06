@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 06.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 06.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-06 | telegram (neverificat) | [⚡️ Autoritățile vor să folosească ideea partidului „ȘOR”? Acum este bună?](https://t.me/canal5_md/63432) | Telegram · Canal5 | — |
+| 2026-12-06 | telegram (neverificat) | [🎅 Există Moș Crăciun, dar nu există basme: de ce pierde Chișinăul de Revelion în fața Orheiului?](https://t.me/mirgagauzia/23022) | Telegram · Мир Гагаузии | — |
 | 2026-12-05 | stire | [Dincolo de Știri / Leancă, al doilea premier trimis la pușcărie de Șor](https://www.europalibera.md/a/dincolo-de-stiri-leanca-al-doilea-premier-trimis-la-puscarie-de-sor/33913527.html) | Europa Liberă Moldova | — |
 | 2026-12-05 | telegram (neverificat) | [❗️ Vlah: Stoianoglo a renunțat să candideze la funcția de bașcan în 2023, chiar înainte de startul campaniei electorale](https://t.me/Omniapres/32707) | Telegram · Omniapres.md | — |
 | 2026-12-04 | stire | [Președinta organizației teritoriale Telenești a fostului Partid Politic „Șor” a fost condamnată la patru ani de închisoare](https://m.radiochisinau.md/presedinta-organizatiei-teritoriale-telenesti-a-fostului-partid-politic-sor-a-fost-condamnata-la-patru-ani-de-inchisoare---231746.html) | Radio Chișinău | — |
