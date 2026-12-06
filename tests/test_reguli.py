@@ -731,5 +731,16 @@ m.INSTANT[0] = True
 check("cu Cloudflare, nota spune că se aplică imediat", "imediat" in m.channel_card("x", "", []), True)
 m.INSTANT[0] = False
 
+# 06.12.2026: rulare fără nimic pentru canalul principal → notă în canalul de ciorne, cu motivele
+_ev = [{"type": "news", "quiet": "vechi", "stale": "publicată 09.11.2026", "item": {"title": "Dosarul lui Șor - noi.md"}},
+       {"type": "news", "quiet": "descoperit", "item": {"title": "x"}},
+       {"type": "news", "quiet": True, "item": {"title": "y"}}]
+_rep = ["✓ Știri (RO): 34 articole noi văzute, 1 relevante, 21 repetate omise",
+        "✓ Telegram · canale publice: 87 postări noi văzute, 3 relevante, 3 repetate omise; canale descoperite: 1"]
+_q = m.quiet_run_message(_ev, _rep, "06.12.2026 07:20")
+check("nota „nimic nou”: citite, repetări, vechi, neaprobate, doar dosare",
+      all(x in _q for x in ("citite: 121", "omise): 24", "vechi readuse de fluxuri (doar în dosare): 1", "09.11.2026",
+                            "neaprobate: 1", "doar pentru dosare: 1")), True)
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

@@ -3016,6 +3016,32 @@ def discovered_message(events, matcher):
     return digest_message(events, head, foot, matcher)
 
 
+def quiet_run_message(events, report, stamp):
+    """06.12.2026: când rularea nu are nimic pentru canalul principal, canalul tace; ca să nu pară că monitorizarea
+    s-a oprit, canalul de ciorne primește o notă scurtă: de ce nu s-a publicat nimic."""
+    news = [e for e in events if e["type"] == "news"]
+    dup = sum(int(x) for r in report for x in re.findall(r"(\d+) repetate omise", r))
+    seen = sum(int(x) for r in report for x in re.findall(r"(\d+) (?:articole|postări) noi văzute", r))
+    stale = [e for e in news if e.get("quiet") == "vechi"]
+    lines = [f"ℹ️ <b>Monitorizarea de {esc(stamp)}: nimic nou pentru canalul principal</b>",
+             "Rularea a mers normal; nu a fost nicio știre nouă care să treacă filtrele, deci canalul nu a primit mesaj.",
+             f"• articole și postări noi citite: {seen}",
+             f"• aceeași știre deja publicată (repetări omise): {dup}"]
+    if stale:
+        lines.append(f"• știri vechi readuse de fluxuri (doar în dosare): {len(stale)}")
+        lines += [f"   – {esc(clean_title(e['item'].get('title', ''))[:90])} ({esc(e.get('stale', ''))})" for e in stale[:5]]
+    n = sum(1 for e in news if e.get("quiet") == "sursa")
+    if n:
+        lines.append(f"• sursa nu răspunde, fără altă publicație (doar în dosare): {n}")
+    n = sum(1 for e in news if e.get("quiet") == "descoperit")
+    if n:
+        lines.append(f"• din canale Telegram încă neaprobate: {n}")
+    n = sum(1 for e in news if e.get("quiet") is True)
+    if n:
+        lines.append(f"• fără legătură cu sancțiunile sau doar pentru dosare: {n}")
+    return "\n".join(lines)
+
+
 def chunk(messages, header, footer):
     """Grupează mesajele în blocuri sub limita Telegram."""
     out, cur = [], header
@@ -3528,6 +3554,7 @@ def main():
     if found and admin:  # canalele descoperite automat: doar în canalul de ciorne, până le aprobați
         admin.send(discovered_message(found, matcher))
         ask_channels(admin, state, found)  # câte un mesaj cu butoane pentru fiecare canal nou
+    before_filter = all_events
     all_events = [e for e in all_events if not e.get("quiet")]  # postările din canale proprii fără legătură cu sancțiunile: doar în dosare
     all_events.sort(key=lambda e: order.get(e["type"], 9))
     sent_ok = True
@@ -3542,6 +3569,8 @@ def main():
             img = image_page([e["item"].get("article") or e["item"].get("link") for e in all_events if e["type"] == "news"])
             # un singur mesaj pe rulare (fără „(cont.)”): vezi digest_message
             sent_ok &= tg.send(digest_message(all_events, header, footer, matcher, tail=rav_block(run_rav)), image_url=img)
+    elif admin and cfg.get("nota_fara_noutati", True):
+        admin.send(quiet_run_message(before_filter, report, stamp))
     errors = [r for r in report if r.startswith("⚠")]
     for msg in health_alerts(state, cfg):
         (admin or tg).send(msg)
