@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "518481a3963e",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-06 05:20 UTC",
+ "_actualizat": "2026-12-06 10:18 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -2121,6 +2121,14 @@
   ],
   "narative": []
  },
+ "https://t.me/canal5_md/63432": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/canal5ru/77844": {
   "ton": "neu",
   "incredere": 0.75,
@@ -2260,6 +2268,14 @@
   "incredere": 0.9,
   "subiecte": [
    "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4208": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -2467,6 +2483,15 @@
   "subiecte": [
    "Alegeri",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/wtfmoldova/95921": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
@@ -3044,6 +3069,18 @@
    "Infracțiuni"
   ],
   "narative": []
+ },
+ "https://worldinform.ru/articles/id-vyborami-v-moldavii-v-2025-godu-dirizhiroval-bryussel-zajavila-tauber.html": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-UE",
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://www.deschide.md/audio-oamenii-lui-sor-asteapta-banii-pentru-campanie-inaintea-turului-doi-al-alegerilor-din-gagauzia": {
   "ton": "neg",

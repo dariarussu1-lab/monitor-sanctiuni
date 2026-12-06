@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Partidul Șor
 
-Actualizat automat: 05.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 06.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-06 | telegram (neverificat) | [⚡️ Autoritățile vor să folosească ideea partidului „ȘOR”? Acum este bună?](https://t.me/canal5_md/63432) | Telegram · Canal5 | — |
 | 2026-12-04 | sanctiune | [SUA · OFAC SDN: adăugare (SHOR PARTY)](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=39599) | SUA · OFAC SDN | [sanctionssearch.ofac.treas.gov](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=39599) |
 | 2026-12-04 | telegram (neverificat) | [❗️ Este Bașcanul nostru! Apelul surorii lui Guțul către Sandu a stârnit reacții în rețele](https://t.me/canal5_md/63367) | Telegram · Canal5 | — |
 | 2025-06-05 | stire | [Secretara fostului partid Șor, Svetlana Popan, rămâne sub control judiciar](https://realitatea.md/secretara-fostului-partid-sor-svetlana-popan-ramane-sub-control-judiciar/?utm_source) | realitatea.md | — |
