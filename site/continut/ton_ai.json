@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "518481a3963e",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-07 15:29 UTC",
+ "_actualizat": "2026-12-07 20:20 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -295,6 +295,16 @@
   ],
   "narative": []
  },
+ "https://eadaily.com/ru/ampnews/2026/12/07/gucul-v-tyurmu-stoyanoglo-v-kabmin-novyy-glava-gagauzii-gotov-prinyat-prisyagu": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri",
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
  "https://eadaily.com/ru/news/2026/11/03/sandu-nashla-povod-ostavit-eks-glavu-gagauzii-mat-dvoih-detey-gucul-v-tyurme": {
   "ton": "neg",
   "incredere": 0.75,
@@ -482,6 +492,16 @@
   "subiecte": [
    "Politic",
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://ipn.md/financial-times-ilan-sor-intentiona-sa-extinda-activitatea-sistemului-de-plati-a7-in-ghana/": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
@@ -1933,6 +1953,17 @@
   ],
   "narative": []
  },
+ "https://repost.news/news/149905-zoloto_v_obmen_na_neftj_na_5_milliardov_dollarov_moskva_cherez_kompaniju_a7_ilana_shora_predlohila_gane_shemu_obhoda_sanktsij": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "Energetic",
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=39599": {
   "ton": "neg",
   "incredere": 0.85,
@@ -2224,6 +2255,16 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/alexeilungu/7637": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/beltskienovosti/23461": {
   "ton": "poz",
   "incredere": 0.7,
@@ -2366,6 +2407,18 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/canal5ru/78196": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Educație",
+   "Politic"
+  ],
+  "narative": [
+   "Identitate națională",
+   "Promovarea narativelor anti-România"
+  ]
  },
  "https://t.me/dragosgalbur/4664": {
   "ton": "neg",
@@ -2512,6 +2565,17 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/irinavlahofficial/4213": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Social",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
@@ -2892,6 +2956,14 @@
   "subiecte": [
    "Politic",
    "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/zdgmd/25514": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },

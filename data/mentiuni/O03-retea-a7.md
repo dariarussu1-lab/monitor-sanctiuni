@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Rețeaua A7
 
-Actualizat automat: 05.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 07.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-07 | stire | [Aur în schimbul petrolului în valoare de 5 miliarde de dolari: Moscova, prin compania A7 a lui Ilan Șor, a propus Ghanei o schemă de ocolire a sancțiunilor](https://repost.news/news/149905-zoloto_v_obmen_na_neftj_na_5_milliardov_dollarov_moskva_cherez_kompaniju_a7_ilana_shora_predlohila_gane_shemu_obhoda_sanktsij) | Портал РЕПОСТ | — |
 | 2026-12-04 | sanctiune | [UE · Lista consolidată (FSF): adăugare (Societate cu răspundere limitată Old Vector)]() | UE · Lista consolidată (FSF) | — |
 | 2026-12-04 | sanctiune | [SUA · OFAC SDN: adăugare (A7 LIMITED LIABILITY COMPANY)](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54628) | SUA · OFAC SDN | [sanctionssearch.ofac.treas.gov](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54628) |
 | 2026-12-04 | sanctiune | [SUA · OFAC SDN: adăugare (A7 AGENT LIMITED LIABILITY COMPANY)](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54630) | SUA · OFAC SDN | [sanctionssearch.ofac.treas.gov](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54630) |
