@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "518481a3963e",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-07 10:20 UTC",
+ "_actualizat": "2026-12-07 15:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -870,6 +870,18 @@
   ],
   "narative": []
  },
+ "https://moldova1.md/p/92084/plahotniuc-contesta-documentele-care-il-leaga-de-banii-din-frauda-bancara-procurorii-spun-ca-actele-au-fost-obtinute-prin-comisii-rogatorii": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "corupție",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ]
+ },
  "https://news.ru/europe/v-administracii-sandu-raskryli-uslovie-pomilovaniya-gucul": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1312,6 +1324,15 @@
    "Strategia procesuală de apărare"
   ]
  },
+ "https://noi.md/md/societate/ce-cere-procurorul-care-instrumenteaza-dosarul-lui-vladimir-plahotniuc": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "procesual-penal",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/societate/iurie-leanca-a-plecat-din-tara-cu-aproape-doua-saptamini-inainte-de-condamnare?prev": {
   "ton": "neg",
   "incredere": 0.8,
@@ -1675,6 +1696,14 @@
   ],
   "narative": []
  },
+ "https://nokta.md/uhodyashhij-sostav-narodnogo-sobraniya-gagauzii-soberjotsya-na-poslednee-zasedanie-9-dekabrya/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://nokta.md/zachem-kandidatam-v-bashkany-gutsul-nokta-live-text/": {
   "ton": "neu",
   "incredere": 0.75,
@@ -1949,6 +1978,15 @@
   ],
   "narative": []
  },
+ "https://stiri.md/article/politica/cernei-confirma-ca-a-autentificat-actele-contestate-de-plahotniuc-si-critica-mediatizarea": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "procesual-penal",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://stiri.md/article/politica/condamnata-la-chisinau-marina-tauber-acuza-la-moscova-incalcarea-drepturilor-omului": {
   "ton": "neg",
   "incredere": 0.75,
@@ -2038,12 +2076,57 @@
   ],
   "narative": []
  },
+ "https://t.me/Omniapres/32744": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/Omniapres/32746": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Alegeri",
+   "corupție"
+  ],
+  "narative": []
+ },
+ "https://t.me/PointNews/98174": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "procesual-penal",
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://t.me/RadarPolitic/31906": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/Ungureanu112/50712": {
   "ton": "neg",
   "incredere": 0.6,
   "subiecte": [
    "Politic",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://t.me/Ungureanu112/50837": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "corupție",
+   "Economic",
+   "procesual-penal"
   ],
   "narative": []
  },
@@ -2082,6 +2165,18 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/Victoria_Furtuna/2214": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/agoramd/42870": {
   "ton": "neu",
@@ -2492,6 +2587,22 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7124": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7125": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Meteo"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -2632,6 +2743,16 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/realmorarinews/29071": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/rodicacravcenco7zile/5524": {
   "ton": "neu",
   "incredere": 0.9,
@@ -2660,6 +2781,16 @@
   ],
   "narative": []
  },
+ "https://t.me/rodicacravcenco7zile/5540": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/rusputnikmd_2/52716": {
   "ton": "neg",
   "incredere": 0.6,
@@ -2680,6 +2811,23 @@
   "narative": [
    "Tactică de apărare bazată pe victimizare"
   ]
+ },
+ "https://t.me/rusputnikmd_2/53043": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Educație",
+   "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/rusputnikmd_2/53045": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
  },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
@@ -3005,6 +3153,16 @@
   "subiecte": [
    "Alegeri",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://tvrinfo.ro/fostul-premier-moldovean-iurie-leanca-condamnat-la-inchisoare-cu-executare-pentru-abuz-in-serviciu-a-fost-dat-in-cautare-la-nivel-national/": {
+  "ton": "neg",
+  "incredere": 0.9,
+  "subiecte": [
+   "Infracțiuni",
+   "corupție",
+   "procesual-penal"
   ],
   "narative": []
  },
@@ -3794,6 +3952,15 @@
   "subiecte": [
    "procesual-penal",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.ukr.net/ru/news/details/world/120869963.html": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },

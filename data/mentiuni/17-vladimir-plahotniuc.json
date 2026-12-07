@@ -64,7 +64,7 @@
   ],
   "title": "⚖️ По делу Плахотнюка проходит очередное судебное заседание Сегодня в 10:00 в Апелляционной палате проходит очередное заседание по делу Владимира Плахотнюка. Бывший лидер Демократи…",
   "neverificat": true,
-  "tr_incercari": 1
+  "tr_incercari": 2
  },
  {
   "data": "2026-12-07",
@@ -107,6 +107,93 @@
   ],
   "title": "JUDECATĂ. Azi, la Curtea de Apel, are loc o nouă ședință de judecată în cazul lui Vladimir Plahotniuc. Aacesta este conectat prin videoconferință. Sursa: realitatea.md",
   "neverificat": true
+ },
+ {
+  "data": "2026-12-07",
+  "tip": "sanctiune",
+  "titlu": "UE · Lista consolidată (FSF): modificare (Vladislav Vladimir NOVAK)",
+  "link": "",
+  "publicatie": "UE · Lista consolidată (FSF)",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "title": "UE · Lista consolidată (FSF): modificare (Vladislav Vladimir NOVAK)"
+ },
+ {
+  "data": "2026-12-07",
+  "tip": "stire",
+  "titlu": "Plahotniuc contestă documentele care îl leagă de banii din frauda bancară. Procurorii spun că actele au fost obținute prin comisii rogatorii",
+  "link": "https://moldova1.md/p/92084/plahotniuc-contesta-documentele-care-il-leaga-de-banii-din-frauda-bancara-procurorii-spun-ca-actele-au-fost-obtinute-prin-comisii-rogatorii",
+  "publicatie": "Moldova 1",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "title": "Plahotniuc contestă documentele care îl leagă de banii din frauda bancară. Procurorii spun că actele au fost obținute prin comisii rogatorii - Moldova 1"
+ },
+ {
+  "data": "2026-12-07",
+  "tip": "stire",
+  "titlu": "Ce cere procurorul care instrumentează dosarul lui Vladimir Plahotniuc",
+  "link": "https://noi.md/md/societate/ce-cere-procurorul-care-instrumenteaza-dosarul-lui-vladimir-plahotniuc",
+  "publicatie": "noi.md",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "title": "Ce cere procurorul care instrumentează dosarul lui Vladimir Plahotniuc - noi.md"
+ },
+ {
+  "data": "2026-12-07",
+  "tip": "stire",
+  "titlu": "Cernei a autentificat actele contestate de Plahotniuc și critică mediatizarea",
+  "link": "https://stiri.md/article/politica/cernei-confirma-ca-a-autentificat-actele-contestate-de-plahotniuc-si-critica-mediatizarea",
+  "publicatie": "Stiri.md",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "title": "Cernei a autentificat actele contestate de Plahotniuc și critică mediatizarea - Stiri.md"
+ },
+ {
+  "data": "2026-12-07",
+  "tip": "telegram",
+  "titlu": "😏 Șefa CA: „Suspendarea licențelor televiziunilor lui Șor și Plahotniuc este un precedent periculos. Statul poate utiliza acest precedent în scopuri neortodoxe“",
+  "link": "https://t.me/realmorarinews/29071",
+  "publicatie": "Telegram · Morari.news",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Ilan Șor",
+   "Vladimir Plahotniuc"
+  ],
+  "title": "😏 Șefa CA: „Suspendarea licențelor televiziunilor lui Șor și Plahotniuc este un precedent periculos. Statul poate utiliza acest precedent în scopuri neortodoxe“",
+  "neverificat": true
+ },
+ {
+  "data": "2026-12-07",
+  "tip": "telegram",
+  "titlu": "📌 Plîngău cere Guvernului să revizuiască decizia privind numirea lui Zapșa : „O fi talentat, dar nu pentru lucrul la stat”",
+  "link": "https://t.me/RadarPolitic/31906",
+  "publicatie": "Telegram · Radar Politic",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Vladimir Plahotniuc",
+   "Iurie Leancă"
+  ],
+  "title": "📌 Plîngău cere Guvernului să revizuiască decizia privind numirea lui Zapșa : „O fi talentat, dar nu pentru lucrul la stat”",
+  "neverificat": true,
+  "interes_national": [
+   "separatism și autonomii",
+   "guvernare și parcurs european",
+   "propuneri și solicitări tendențioase"
+  ]
  },
  {
   "data": "2026-12-06",

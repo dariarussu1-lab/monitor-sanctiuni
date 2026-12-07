@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 06.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 07.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-07 | stire | [Componența plecată a Adunării Populare a Găgăuziei se va reuni în ședința finală pe 9 decembrie](https://nokta.md/uhodyashhij-sostav-narodnogo-sobraniya-gagauzii-soberjotsya-na-poslednee-zasedanie-9-dekabrya/) | Nokta.md | — |
+| 2026-12-07 | telegram (neverificat) | [Învestitura bașcanului Găgăuziei, Alexandru Stoianoglo, va avea loc pe 11 decembrie.](https://t.me/rusputnikmd_2/53045) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-05 | stire | [Primele mandate în Adunarea Populară a Găgăuziei au fost adjudecate. Cine sînt candidații aleși](https://noi.md/md/politica/primele-mandate-in-adunarea-populara-a-gagauziei-au-fost-adjudecate-cine-sint-candidatii-alesi?prev) | noi.md | — |
 | 2026-12-05 | stire | [Găgăuzia își formează noua conducere după alegerile simultane pentru funcția de bașcan și Adunarea Populară](https://radiomoldova.md/p/91340/gagauzia-isi-formeaza-noua-conducere-dupa-alegerile-simultane-pentru-functia-de-bascan-si-adunarea-populara) | Radio Moldova | — |
 | 2026-12-05 | stire | [Lupta pentru Adunarea Populară a Găgăuziei continuă. Unde va fi nevoie de un nou scrutin](https://noi.md/md/politica/lupta-pentru-adunarea-populara-a-gagauziei-continua-unde-va-fi-nevoie-de-un-nou-scrutin?fbclid) | noi.md | — |

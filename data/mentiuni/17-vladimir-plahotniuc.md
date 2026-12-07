@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 07.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 07.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -12,6 +12,12 @@ Actualizat automat: 07.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-07 | telegram (neverificat) | [🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥](https://t.me/observatorul/17480) | Telegram · Observatorul | — |
 | 2026-12-07 | telegram (neverificat) | [🔥 Interesante lucruri se petrec azi la Curtea de Apel Centru, în dosarul lui Plahotniuc.](https://t.me/observatorul/17488) | Telegram · Observatorul | — |
 | 2026-12-07 | telegram (neverificat) | [JUDECATĂ. Azi, la Curtea de Apel, are loc o nouă ședință de judecată în cazul lui Vladimir Plahotniuc. Aacesta este conectat prin videoconferință. Sursa: realitatea.md](https://t.me/rodicacravcenco7zile/5534) | Telegram · Rodica Cravcenco (7zile) | — |
+| 2026-12-07 | sanctiune | [UE · Lista consolidată (FSF): modificare (Vladislav Vladimir NOVAK)]() | UE · Lista consolidată (FSF) | — |
+| 2026-12-07 | stire | [Plahotniuc contestă documentele care îl leagă de banii din frauda bancară. Procurorii spun că actele au fost obținute prin comisii rogatorii](https://moldova1.md/p/92084/plahotniuc-contesta-documentele-care-il-leaga-de-banii-din-frauda-bancara-procurorii-spun-ca-actele-au-fost-obtinute-prin-comisii-rogatorii) | Moldova 1 | — |
+| 2026-12-07 | stire | [Ce cere procurorul care instrumentează dosarul lui Vladimir Plahotniuc](https://noi.md/md/societate/ce-cere-procurorul-care-instrumenteaza-dosarul-lui-vladimir-plahotniuc) | noi.md | — |
+| 2026-12-07 | stire | [Cernei a autentificat actele contestate de Plahotniuc și critică mediatizarea](https://stiri.md/article/politica/cernei-confirma-ca-a-autentificat-actele-contestate-de-plahotniuc-si-critica-mediatizarea) | Stiri.md | — |
+| 2026-12-07 | telegram (neverificat) | [😏 Șefa CA: „Suspendarea licențelor televiziunilor lui Șor și Plahotniuc este un precedent periculos. Statul poate utiliza acest precedent în scopuri neortodoxe“](https://t.me/realmorarinews/29071) | Telegram · Morari.news | — |
+| 2026-12-07 | telegram (neverificat) | [📌 Plîngău cere Guvernului să revizuiască decizia privind numirea lui Zapșa : „O fi talentat, dar nu pentru lucrul la stat”](https://t.me/RadarPolitic/31906) | Telegram · Radar Politic | — |
 | 2026-12-06 | telegram (neverificat) | [„Când Sandu protesta împotriva lui Plahotniuc, gazul era ieftin. Și acum ce fac ei? Tot ce fac ei este împotriva poporului. Mafia!”](https://t.me/realmorarinews/29027) | Telegram · Morari.news | — |
 | 2026-12-04 | telegram (neverificat) | [🖥 Parcul IT, lansat de guvernarea PDM/Plahotniuc, este lăudat prin intermediul unui proiect finanțat de Fundația Soros.](https://t.me/moldovatelegraph/188147) | Telegram · Telegraph Moldova | — |
 | 2026-12-04 | telegram (neverificat) | [😁 Ce făcea Plahotniuc atunci când ceva nu i se primea? Cerea declarații din teritoriu.](https://t.me/moldovatelegraph/188155) | Telegram · Telegraph Moldova | — |

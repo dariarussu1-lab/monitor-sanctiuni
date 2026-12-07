@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Grigore Caramalac
 
-Actualizat automat: 05.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 07.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-07 | sanctiune | [UE · Lista consolidată (FSF): modificare (Grigore CARAMALAC)]() | UE · Lista consolidată (FSF) | — |
 | 2026-11-13 | stire | [Vedere la Kremlin și umbra Caramalac: ce a aflat Vot Tak despre Fyodor Gagauz](https://nokta.md/kvartira-syna-u-kremlya-i-vozmozhnye-svyazi-s-karamalakom-chto-o-fjodore-gagauze-rasskazali-zhurnalisty-vot-tak/) | Nokta.md | — |
 | 2026-11-03 | stire | [Investigație / Caramalac ar fi coordonat, la indicația FSB, incendierea a două stații electrice din Ucraina. Executanții – doi interlopi din Găgăuzia](https://cotidianul.md/41856/investigatie-caramalac-ar-fi-coordonat-la-indicatia-fsb-incendierea-a-doua-statii-electrice-din-ucraina-executantii-doi-interlopi-din-gagauzia/) | cotidianul.md | — |
 | 2026-11-03 | stire | [Autoritatea criminală Caramalac a atras băștinașii din Găgăuzia să saboteze în Ucraina - KibOrg](https://nokta.md/kriminalnyj-avtoritet-karamalak-privlek-urozhentsev-gagauzii-k-diversiyam-v-ukraine-kiborg/) | Nokta.md | — |

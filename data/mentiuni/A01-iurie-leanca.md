@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 07.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 07.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -9,6 +9,10 @@ Actualizat automat: 07.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-07 | stire | [„Nu mă ascund nici acum”. Iurie Leancă dezvăluie unde se află](https://ea.md/nu-ma-ascund-nici-acum-iurie-leanca-dezvaluie-unde-se-afla/) | EA.md | — |
 | 2026-12-07 | telegram (neverificat) | [🌳 Vlad Filat, prim-ministru al Republicii Moldova în perioada 2009-2013, președintele PLDM:](https://t.me/moldovatelegraph/188238) | Telegram · Telegraph Moldova | — |
 | 2026-12-07 | telegram (neverificat) | [Dragoș Galbur: „Leancă nu se mai întoarce în țară”. Liderul PNM îl numește „țap ispășitor”](https://t.me/rodicacravcenco7zile/5530) | Telegram · Rodica Cravcenco (7zile) | — |
+| 2026-12-07 | stire | [Fostul premier moldovean Iurie Leancă, condamnat la închisoare cu executare pentru abuz în serviciu, a fost dat în căutare la nivel național](https://tvrinfo.ro/fostul-premier-moldovean-iurie-leanca-condamnat-la-inchisoare-cu-executare-pentru-abuz-in-serviciu-a-fost-dat-in-cautare-la-nivel-national/) | tvrinfo.ro | — |
+| 2026-12-07 | telegram (neverificat) | [Moldova a transmis Interpolului documentele necesare pentru emiterea unui mandat internațional de arestare împotriva lui Lianca](https://t.me/PointNews/98174) | Telegram · Point.md | — |
+| 2026-12-07 | telegram (neverificat) | [Despre Dosarul concesionării aeroportului](https://t.me/Ungureanu112/50837) | Telegram · Ungureanu 112 | — |
+| 2026-12-07 | telegram (neverificat) | [📌 Plîngău cere Guvernului să revizuiască decizia privind numirea lui Zapșa : „O fi talentat, dar nu pentru lucrul la stat”](https://t.me/RadarPolitic/31906) | Telegram · Radar Politic | — |
 | 2026-12-06 | stire | [Avioane, mașini de lux și aproape 41 de mii de dolari pentru studiile fiului. Ce favoruri și-ar fi făcut reciproc Iurie Leancă și Ilan Șor - VIDEO](https://protv.md/politic/avioane-masini-de-lux-si-aproape-41-de-mii-de-dolari-pentru-studiile-fiului-ce-favoruri-si-ar-fi-facut-reciproc-iurie-leanca-si-ilan-sor-video---2773609.html) | PRO TV Chisinau | — |
 | 2026-12-05 | stire | [Iurie Leancă, la București după condamnarea la închisoare](https://evz.ro/urie-leanca-la-bucuresti-dupa-condamnarea-la-sase-ani-de-inchisoare-mesajul-transmis-autoritatilor-romane.html) | Evenimentul Zilei | — |
 | 2026-12-05 | telegram (neverificat) | [🧑‍💼 Există un nou șef în Găgăuzia, iar între timp primul scrie cărți.](https://t.me/newsmakerlive/75357) | Telegram · NewsMaker | — |

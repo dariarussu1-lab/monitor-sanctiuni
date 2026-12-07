@@ -1,9 +1,14 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 06.12.2026 22:17. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 07.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-07 | sanctiune | [UE · Lista consolidată (FSF): modificare (Ilan Mironovich SHOR)]() | UE · Lista consolidată (FSF) | — |
+| 2026-12-07 | stire | [Oligarhul moldovean fugar Șor a discutat cu autoritățile din Ghana schimbul de petrol rusesc pe aur,](https://www.ukr.net/ru/news/details/world/120869963.html) | Ukr.net | — |
+| 2026-12-07 | telegram (neverificat) | [Eliberați-o pe Eugenia Guțul, dacă nu există temeiuri legale pentru detenție!](https://t.me/Victoria_Furtuna/2214) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
+| 2026-12-07 | telegram (neverificat) | [❔ De ce Ilan Șor nu este lipsit de cetățenia Republicii Moldova? Răspunsul fostului director al ASP](https://t.me/Omniapres/32744) | Telegram · Omniapres.md | — |
+| 2026-12-07 | telegram (neverificat) | [😏 Șefa CA: „Suspendarea licențelor televiziunilor lui Șor și Plahotniuc este un precedent periculos. Statul poate utiliza acest precedent în scopuri neortodoxe“](https://t.me/realmorarinews/29071) | Telegram · Morari.news | — |
 | 2026-12-06 | telegram (neverificat) | [⚡️ Autoritățile vor să folosească ideea partidului „ȘOR”? Acum este bună?](https://t.me/canal5_md/63432) | Telegram · Canal5 | — |
 | 2026-12-06 | telegram (neverificat) | [🎅 Există Moș Crăciun, dar nu există basme: de ce pierde Chișinăul de Revelion în fața Orheiului?](https://t.me/mirgagauzia/23022) | Telegram · Мир Гагаузии | — |
 | 2026-12-06 | stire | [Avioane, mașini de lux și aproape 41 de mii de dolari pentru studiile fiului. Ce favoruri și-ar fi făcut reciproc Iurie Leancă și Ilan Șor - VIDEO](https://protv.md/politic/avioane-masini-de-lux-si-aproape-41-de-mii-de-dolari-pentru-studiile-fiului-ce-favoruri-si-ar-fi-facut-reciproc-iurie-leanca-si-ilan-sor-video---2773609.html) | PRO TV Chisinau | — |

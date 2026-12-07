@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 07.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 07.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-07 | telegram (neverificat) | [Vara anului 2025. Împreună cu partenerii din bloc discutăm lista comună pentru alegerile parlamentare. Fiecare partid avea propria viziune despre cum ar trebui să arate aceasta.](https://t.me/irinavlahofficial/4212) | Telegram · Irina Vlah | — |
+| 2026-12-07 | telegram (neverificat) | [🇲🇩 Irina Vlah: Partenerii internaționali ar fi cerut Chișinăului să-și schimbe atitudinea față de Găgăuzia](https://t.me/rodicacravcenco7zile/5540) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-06 | telegram (neverificat) | [Înainte de această întâlnire cu ambasadorul, trebuia să fiu deosebit de creativ.](https://t.me/irinavlahofficial/4208) | Telegram · Irina Vlah | — |
 | 2026-12-06 | telegram (neverificat) | [⚡️ Postelectorale: Fostul socialist și aliat al lui Dodon Roman Tyutin a explicat de ce PSRM își pierde sprijinul în Găgăuzia](https://t.me/wtfmoldova/95921) | Telegram · WTF Moldova?! | — |
 | 2026-12-06 | telegram (neverificat) | [Este important ca Bașcanul nu doar să participe la ședințele Guvernului, ci și să înainteze inițiative, să propună amendamente la proiectele de lege și să obțină sprijinul miniștri…](https://t.me/irinavlahofficial/4209) | Telegram · Irina Vlah | — |
