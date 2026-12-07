@@ -522,7 +522,7 @@ for _o, _u, _w in [("", "https://procuratura.gov.md/x", "A1"), ("", "https://eur
                    ("Sputnik Moldova", "https://sputnik.md/x", "A4"), ("", "https://md.kp.media/x", "A4"),
                    ("Telegram · TV8", "https://t.me/s/tv8md/1", "A2"), ("Telegram · x", "https://t.me/canal_anonim_nou/5", "A5")]:
     check(f"nivel {_w}: {_o or _u}", m.source_level(_o, _u), _w)
-check("nivelul apare în mesaj", "<code>A4</code>" in m.fmt_news(ev, mt), True)
+check("nivelul NU apare în mesaj (07.12)", "<code>A" in m.fmt_news(ev, mt), False)
 
 # 30. 04.12.2026: organizațiile monitorizate (O01 Partidul Șor, O02 Adunarea Populară a Găgăuziei)
 _auto = json.load(open(os.path.join(os.path.dirname(m.__file__), "data", "persoane_auto.json"), encoding="utf-8"))
