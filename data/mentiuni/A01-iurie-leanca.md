@@ -1,9 +1,14 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 06.12.2026 22:17. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 07.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-07 | stire | [Chișinăul cere Interpolului să-l dea în căutare internațională pe Iurie Leancă](https://mlive.md/2026/12/chisinaul-cere-interpolului-sa-l-dea-in-cautare-internationala-pe-iurie-leanca/) | Mlive.md | — |
+| 2026-12-07 | stire | [Dosarul lui Iurie Leancă, transmis către Interpol pentru emiterea unei notificări roșii](https://ipn.md/dosarul-lui-iurie-leanca-transmis-catre-interpol-pentru-emiterea-unei-notificari-rosii/) | ipn.md | — |
+| 2026-12-07 | stire | [„Nu mă ascund nici acum”. Iurie Leancă dezvăluie unde se află](https://ea.md/nu-ma-ascund-nici-acum-iurie-leanca-dezvaluie-unde-se-afla/) | EA.md | — |
+| 2026-12-07 | telegram (neverificat) | [🌳 Vlad Filat, prim-ministru al Republicii Moldova în perioada 2009-2013, președintele PLDM:](https://t.me/moldovatelegraph/188238) | Telegram · Telegraph Moldova | — |
+| 2026-12-07 | telegram (neverificat) | [Dragoș Galbur: „Leancă nu se mai întoarce în țară”. Liderul PNM îl numește „țap ispășitor”](https://t.me/rodicacravcenco7zile/5530) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-06 | stire | [Avioane, mașini de lux și aproape 41 de mii de dolari pentru studiile fiului. Ce favoruri și-ar fi făcut reciproc Iurie Leancă și Ilan Șor - VIDEO](https://protv.md/politic/avioane-masini-de-lux-si-aproape-41-de-mii-de-dolari-pentru-studiile-fiului-ce-favoruri-si-ar-fi-facut-reciproc-iurie-leanca-si-ilan-sor-video---2773609.html) | PRO TV Chisinau | — |
 | 2026-12-05 | stire | [Iurie Leancă, la București după condamnarea la închisoare](https://evz.ro/urie-leanca-la-bucuresti-dupa-condamnarea-la-sase-ani-de-inchisoare-mesajul-transmis-autoritatilor-romane.html) | Evenimentul Zilei | — |
 | 2026-12-05 | telegram (neverificat) | [🧑‍💼 Există un nou șef în Găgăuzia, iar între timp primul scrie cărți.](https://t.me/newsmakerlive/75357) | Telegram · NewsMaker | — |

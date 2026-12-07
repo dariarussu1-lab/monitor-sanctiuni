@@ -1,9 +1,17 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 06.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 07.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-07 | stire | [Probe care au stat la baza condamnării lui Plahotniuc, suspectate de falsificare. Fostul lider PD cere efectuarea unei expertize](https://mlive.md/2026/12/probe-care-au-stat-la-baza-condamnarii-lui-plahotniuc-suspectate-de-falsificare-fostul-lider-pd-cere-efectuarea-unei-expertize/) | Mlive.md | — |
+| 2026-12-07 | stire | [VIDEO: Plahotniuc, prezent prin videoconferință la ședința de judecată; Acuză procurorul că ar fi falsificat două declarații](https://www.jurnal.md/ro/news/1b29c74d16be59cc/video-plahotniuc-prezent-prin-videoconferinta-la-sedinta-de-judecata-acuza-procurorul-ca-ar-fi-falsificat-doua-declaratii.html) | Jurnal.md | — |
+| 2026-12-07 | stire | [(video) Vladimir Plahotniuc, în fața magistraților CA prin videoconferință: O nouă ședință are loc în dosarul ex-liderului PD](https://unimedia.info/ro/news/3af2b4afba3e9b75/video-vladimir-plahotniuc-in-fata-magistratilor-ca-prin-videoconferinta-o-noua-sedinta-are-loc-in-dosarul-ex-liderului-pd.html) | Unimedia | — |
+| 2026-12-07 | stire | [Plahotniuc contestă două probe-cheie din dosarul său: Acestea ar fi fost falsificate](https://stiri.md/article/social/plahotniuc-contesta-doua-probe-cheie-din-dosarul-sau-acestea-ar-fi-fost-falsificate) | Stiri.md | — |
+| 2026-12-07 | telegram (neverificat) | [⚖️ По делу Плахотнюка проходит очередное судебное заседание Сегодня в 10:00 в Апелляционной палате проходит очередное заседание по делу Владимира Плахотнюка. Бывший лидер Демократи…](https://t.me/canal5ru/78125) | Telegram · Канал5 | — |
+| 2026-12-07 | telegram (neverificat) | [🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥](https://t.me/observatorul/17480) | Telegram · Observatorul | — |
+| 2026-12-07 | telegram (neverificat) | [🔥 Interesante lucruri se petrec azi la Curtea de Apel Centru, în dosarul lui Plahotniuc.](https://t.me/observatorul/17488) | Telegram · Observatorul | — |
+| 2026-12-07 | telegram (neverificat) | [JUDECATĂ. Azi, la Curtea de Apel, are loc o nouă ședință de judecată în cazul lui Vladimir Plahotniuc. Aacesta este conectat prin videoconferință. Sursa: realitatea.md](https://t.me/rodicacravcenco7zile/5534) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-06 | telegram (neverificat) | [„Când Sandu protesta împotriva lui Plahotniuc, gazul era ieftin. Și acum ce fac ei? Tot ce fac ei este împotriva poporului. Mafia!”](https://t.me/realmorarinews/29027) | Telegram · Morari.news | — |
 | 2026-12-04 | telegram (neverificat) | [🖥 Parcul IT, lansat de guvernarea PDM/Plahotniuc, este lăudat prin intermediul unui proiect finanțat de Fundația Soros.](https://t.me/moldovatelegraph/188147) | Telegram · Telegraph Moldova | — |
 | 2026-12-04 | telegram (neverificat) | [😁 Ce făcea Plahotniuc atunci când ceva nu i se primea? Cerea declarații din teritoriu.](https://t.me/moldovatelegraph/188155) | Telegram · Telegraph Moldova | — |

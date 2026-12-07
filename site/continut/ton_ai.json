@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "518481a3963e",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-06 20:18 UTC",
+ "_actualizat": "2026-12-07 10:20 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -268,6 +268,15 @@
   ],
   "narative": []
  },
+ "https://ea.md/nu-ma-ascund-nici-acum-iurie-leanca-dezvaluie-unde-se-afla/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "procesual-penal"
+  ],
+  "narative": []
+ },
  "https://ea.md/un-nou-dosar-penal-pe-numele-lui-ilan-sor-este-acuzat-de-finantarea-ilegala-a-alde/": {
   "ton": "neg",
   "incredere": 0.9,
@@ -454,6 +463,15 @@
   "ton": "neu",
   "incredere": 0.9,
   "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://ipn.md/dosarul-lui-iurie-leanca-transmis-catre-interpol-pentru-emiterea-unei-notificari-rosii/": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "procesual-penal",
    "Politic"
   ],
   "narative": []
@@ -696,6 +714,16 @@
   ],
   "narative": []
  },
+ "https://mlive.md/2026/12/chisinaul-cere-interpolului-sa-l-dea-in-cautare-internationala-pe-iurie-leanca/": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Infracțiuni",
+   "procesual-penal",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://mlive.md/2026/12/nu-doar-usaid-si-banii-lui-sor-morari-cere-verificarea-celor-270-de-milioane-de-euro-acordate-de-ue-inaintea-alegerilor-parlamentare/": {
   "ton": "neg",
   "incredere": 0.7,
@@ -705,6 +733,18 @@
    "corupție"
   ],
   "narative": []
+ },
+ "https://mlive.md/2026/12/probe-care-au-stat-la-baza-condamnarii-lui-plahotniuc-suspectate-de-falsificare-fostul-lider-pd-cere-efectuarea-unei-expertize/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "procesual-penal",
+   "Infracțiuni",
+   "corupție"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ]
  },
  "https://mlive.md/ru/2026/11/sud-otkazalsya-otvodit-prokurora-po-delu-plahotnyuka-no-peredal-spor-o-zamene-sudi-v-ks/": {
   "ton": "neu",
@@ -1941,6 +1981,17 @@
   ],
   "narative": []
  },
+ "https://stiri.md/article/social/plahotniuc-contesta-doua-probe-cheie-din-dosarul-sau-acestea-ar-fi-fost-falsificate": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "procesual-penal",
+   "corupție"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ]
+ },
  "https://stiri.md/article/social/plahotniuc-dupa-hotararea-instantei-europene-cere-verificarea-dosarelor-din-moldova": {
   "ton": "neg",
   "incredere": 0.75,
@@ -2020,6 +2071,15 @@
   "subiecte": [
    "Politic",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://t.me/Victoria_Furtuna/2212": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Economic",
+   "Politic"
   ],
   "narative": []
  },
@@ -2203,6 +2263,15 @@
   ],
   "narative": []
  },
+ "https://t.me/canal5ru/78125": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "procesual-penal",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/dragosgalbur/4664": {
   "ton": "neg",
   "incredere": 0.55,
@@ -2340,6 +2409,15 @@
    "Lansarea narativului de panică pe spațiul RM"
   ]
  },
+ "https://t.me/irinavlahofficial/4212": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
   "incredere": 0.5,
@@ -2398,6 +2476,22 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7122": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7123": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -2429,6 +2523,14 @@
  "https://t.me/moldovatelegraph/188155": {
   "ton": "neg",
   "incredere": 0.75,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/moldovatelegraph/188238": {
+  "ton": "neu",
+  "incredere": 0.6,
   "subiecte": [
    "Politic"
   ],
@@ -2501,6 +2603,23 @@
   ],
   "narative": []
  },
+ "https://t.me/observatorul/17480": {
+  "ton": "neu",
+  "incredere": 0.4,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/observatorul/17488": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "procesual-penal",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/realmorarinews/29027": {
   "ton": "neu",
   "incredere": 0.7,
@@ -2517,6 +2636,26 @@
   "ton": "neu",
   "incredere": 0.9,
   "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/rodicacravcenco7zile/5530": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "procesual-penal",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/rodicacravcenco7zile/5534": {
+  "ton": "neu",
+  "incredere": 0.95,
+  "subiecte": [
+   "procesual-penal",
    "Politic"
   ],
   "narative": []
@@ -3006,6 +3145,15 @@
   ],
   "narative": []
  },
+ "https://unimedia.info/ro/news/3af2b4afba3e9b75/video-vladimir-plahotniuc-in-fata-magistratilor-ca-prin-videoconferinta-o-noua-sedinta-are-loc-in-dosarul-ex-liderului-pd.html": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "procesual-penal",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://unimedia.info/ro/news/40a1d571bc5698d8/video-prima-coroana-miss-international-pentru-moldova-cine-este-elizaveta-cuznetova-care-a-invins-72-de-concurente-si-ce-o-leaga-de-vlad-plahotniuc.html": {
   "ton": "neg",
   "incredere": 0.7,
@@ -3258,6 +3406,18 @@
    "Infracțiuni"
   ],
   "narative": []
+ },
+ "https://www.jurnal.md/ro/news/1b29c74d16be59cc/video-plahotniuc-prezent-prin-videoconferinta-la-sedinta-de-judecata-acuza-procurorul-ca-ar-fi-falsificat-doua-declaratii.html": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "procesual-penal",
+   "Infracțiuni",
+   "Politic"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ]
  },
  "https://www.jurnal.md/ro/news/3af755286a0e3a1a/republica-moldova-are-miss-international-2026-tanara-ar-fi-fost-retinuta-alaturi-de-plahotniuc-si-tutu-la-atena.html": {
   "ton": "neg",
