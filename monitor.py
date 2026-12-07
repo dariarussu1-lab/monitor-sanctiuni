@@ -1652,9 +1652,9 @@ def src_tags(outlet="", url=""):
 
 
 def lvl_tag(outlet="", url=""):
-    """Insigna nivelului în mesajele Telegram, ex. „ [A2]”."""
-    lvl = source_level(outlet, url)
-    return f" <code>{lvl}</code>" if lvl else ""
+    """Nivelul sursei NU se mai afișează în canal (cerut de utilizatoare 07.12.2026).
+    Rămâne pe site (Trend, legendă, Excel) și la butoanele A1–A5 din canalul de ciorne."""
+    return ""
 
 
 def source_outlet(title):
