@@ -318,7 +318,7 @@ def run_sanctions_list(src, matcher, state):
         prog_hit = any(pf in (r["programme"] or "").lower() for pf in prog_filter)
         if hits or prog_hit:
             r["persons"] = hits
-            r["hash"] = digest({k: r[k] for k in ("names", "programme", "date", "details")})
+            r["hash"] = list_fingerprint(r)
             keep[r["id"]] = r
 
     if len(keep) < src.get("expect_min", 0):
@@ -350,7 +350,7 @@ def run_sanctions_list(src, matcher, state):
                 old += 1  # desemnare veche apărută abia acum în potriviri: doar în instantaneu
                 continue
             events.append(("ADĂUGARE", src, r, None))
-        elif prev[rid].get("hash") != r["hash"]:
+        elif list_fingerprint(prev[rid]) != r["hash"]:
             events.append(("MODIFICARE", src, r, prev[rid]))
     for rid, r in prev.items():
         if rid not in keep:
@@ -361,6 +361,18 @@ def run_sanctions_list(src, matcher, state):
     if first_read or old:
         note += f" ({first_read} la prima citire a unor entități noi, {old} desemnări mai vechi de {max_days} zile: nepublicate)"
     return fmt_list_events(events, matcher), note
+
+
+def _norm_names(names):
+    return sorted({_clean_name(x) for x in names or [] if _clean_name(x)})
+
+
+def list_fingerprint(r):
+    """Amprenta unei înregistrări din listă. 07.12.2026: UE a reordonat variantele de nume (aliasurile) la 13
+    înregistrări fără să schimbe nimic; ordinea numelor și a listelor din detalii nu mai contează."""
+    det = {k: (sorted(map(str, v)) if isinstance(v, list) else v) for k, v in (r.get("details") or {}).items()}
+    return digest({"names": _norm_names(r.get("names")), "programme": r.get("programme") or "",
+                   "date": r.get("date") or "", "details": det})
 
 
 LIST_PUBLISH_MAX_DAYS = 30
@@ -407,54 +419,67 @@ def fmt_list_events(events, matcher):
     return [fmt_list_event(g, matcher) for g in groups.values()]
 
 
+LIST_DETAIL_LABEL = {"acte": "actele juridice", "nașteri": "data nașterii", "motivare": "motivarea",
+                     "anexă": "anexa", "poziție": "poziția"}
+
+
+def list_change(old, new):
+    """Ce s-a schimbat la o înregistrare, în cuvinte simple (fără a copia textul listei)."""
+    parts = []
+    on, nn = set(_norm_names(old.get("names"))), set(_norm_names(new.get("names")))
+    if nn - on:
+        parts.append("s-a adăugat " + ("o variantă nouă a numelui" if len(nn - on) == 1 else "variante noi ale numelui")
+                     + ": " + "; ".join(f"„{esc(x)}”" for x in sorted(nn - on)[:2]))
+    if on - nn:
+        parts.append("s-a scos " + ("o variantă a numelui" if len(on - nn) == 1 else "unele variante ale numelui"))
+    if (old.get("programme") or "") != (new.get("programme") or ""):
+        parts.append("s-a schimbat regimul de sancțiuni")
+    if (old.get("date") or "") != (new.get("date") or ""):
+        parts.append("s-a schimbat data desemnării")
+    od, nd = old.get("details") or {}, new.get("details") or {}
+    for k in sorted(set(od) | set(nd)):
+        a, b = od.get(k), nd.get(k)
+        if isinstance(a, list) and isinstance(b, list):
+            a, b = sorted(map(str, a)), sorted(map(str, b))
+        if a != b:
+            parts.append(f"s-a actualizat {LIST_DETAIL_LABEL.get(k, k)}")
+    return parts
+
+
 def fmt_list_event(evs, matcher):
+    """Un bloc scurt (07.12.2026, cerut de utilizatoare): iconiță, titlu, descriere scurtă, sursa cu hyperlink.
+    Aliasurile, regimul, data desemnării etc. sunt pe site."""
     if isinstance(evs, tuple):
         evs = [evs]
     kind, src, r, _ = evs[0]
     flag, country, auth, lname, short = list_meta(src)
     who = ", ".join(matcher.name_of(n) for n in r.get("persons", []))
-    whom = who or ("o persoană nouă" if len(evs) == 1 else "persoane noi")
+    names = [_clean_name(e[2]["names"][0]) for e in evs if e[2].get("names")]
+    if who:
+        whom = who
+    elif len(names) == 1:
+        whom = f"„{names[0]}”"
+    else:
+        whom = f"{len(evs)} entități noi"
     verb = {"ADĂUGARE": f"a inclus {whom} în {short}", "MODIFICARE": f"a actualizat datele despre {whom} în {short}",
             "ELIMINARE": f"a scos {whom} din {short}"}[kind]
     title = f"{flag} <b>{esc(country)} {esc(verb)}</b>"
-    url = next((e[2].get("url") for e in evs if e[2].get("url")), "")
-    names = [_clean_name(e[2]["names"][0]) for e in evs if e[2].get("names")]
-    progs = sorted({e[2]["programme"] for e in evs if e[2].get("programme")})
-    dates = sorted({d for d in (list_date(e[2].get("date")) for e in evs) if d})
-    lst = f'<a href="{esc(url)}">{esc(lname)}</a>' if url else esc(lname)
-    if len(evs) == 1:
-        alias = [_clean_name(x) for x in r["names"][1:3] if _clean_name(x) != names[0]]
-        what = f"înregistrarea „{esc(names[0])}”" + (f" (alias {esc('; '.join(alias))})" if alias else "")
+    url = next((e[2].get("url") for e in evs if e[2].get("url")), "") or src.get("page_url", "")
+    if kind == "MODIFICARE":
+        parts = []
+        for e in evs:
+            for x in list_change(e[3] or {}, e[2]):
+                if x not in parts:
+                    parts.append(x)
+        desc = ("În înregistrare " + ", ".join(parts[:3]) + ".") if parts else "Înregistrarea a fost actualizată."
+    elif kind == "ADĂUGARE":
+        desc = ("Este o desemnare nouă" if len(evs) == 1 else f"Sunt {len(evs)} desemnări noi") + (
+            "." if who else " într-un regim urmărit pentru Republica Moldova; nu este încă în registru.")
     else:
-        shown = names[:4]
-        what = f"{len(evs)} înregistrări: " + "; ".join(f"„{esc(n)}”" for n in shown) + (
-            f" și încă {len(names) - len(shown)}" if len(names) > len(shown) else "")
-    act = {"ADĂUGARE": "apare", "MODIFICARE": "a fost actualizată", "ELIMINARE": "nu mai apare"}[kind]
-    if len(evs) > 1:
-        act = {"ADĂUGARE": "apar", "MODIFICARE": "au fost actualizate", "ELIMINARE": "nu mai apar"}[kind]
-    sent = f"În {lst}" + (f", publicată de {esc(auth)}," if auth else "") + f" {act} {what}."
-    extra = []
-    if progs:
-        extra.append(("Regimul" if len(progs) == 1 else "Regimurile") + ": " + esc(", ".join(progs)))
-    if dates:
-        extra.append(("Data desemnării" if len(dates) == 1 else "Datele desemnării") + ": "
-                     + ", ".join(d.strftime("%d.%m.%Y") for d in dates))
-    if extra:
-        sent += " " + ". ".join(extra) + "."
-    if not who:
-        sent += " Nu este încă în registru (regim urmărit pentru Republica Moldova)."
-    for e in evs:
-        old = e[3]
-        if not old:
-            continue
-        changed = [k for k in ("names", "programme", "date", "details") if old.get(k) != e[2].get(k)]
-        diff = []
-        if "details" in changed:
-            diff = [f"{esc(dk)}: {esc(str(dv))[:300]}" for dk, dv in (e[2].get("details") or {}).items()
-                    if (old.get("details") or {}).get(dk) != dv]
-        label = {"names": "numele", "programme": "regimul", "date": "data", "details": "detaliile"}
-        sent += " S-a schimbat " + ("; ".join(diff) if diff else ", ".join(label[k] for k in changed)).rstrip(".") + "."
-    return {"type": "list", "persons": r.get("persons", []), "text": f"{title}\n{sent}",
+        desc = "Înregistrarea nu mai figurează în listă." if len(evs) == 1 else f"{len(evs)} înregistrări nu mai figurează în listă."
+    srcname = esc(auth or lname)
+    srcl = f'Sursa: <a href="{esc(url)}">{srcname}</a>.' if url else f"Sursa: {srcname}."
+    return {"type": "list", "persons": r.get("persons", []), "text": f"{title}\n{desc} {srcl}",
             "item": {"title": f"{src['label']}: {kind.lower()} ({'; '.join(names[:1])})",
                      "link": url, "outlet": src["label"], "names": names[:3],
                      "pub": dt.datetime.now(dt.timezone.utc).isoformat(), "primary": [url] if url else []}}
@@ -1050,27 +1075,11 @@ def short_title(title, limit=None):
 
 
 def fmt_tg_line(ev, matcher, title_max=None, with_desc=True):
-    """Postare Telegram în varianta compactă (în secțiunea „Din canale Telegram”): titlu + un rând scurt."""
-    it, hits = ev["item"], ev["persons"]
-    url = it.get("article") or it["link"]
-    chan = (it.get("outlet") or domain(url)).replace("Telegram · ", "")
-    when = local(dt.datetime.fromisoformat(it["pub"])).strftime("%d.%m %H:%M") if it.get("pub") else ""
-    if it.get("tg_owner"):
-        rest = [matcher.name_of(n) for n in hits if n != it["tg_owner"]]
-        src = (f'<b>{esc(matcher.name_of(it["tg_owner"]))}</b> a scris pe <a href="{esc(url)}">canalul propriu</a>' + lvl_tag(chan, url)
-               + (f", despre {esc(', '.join(rest))}" if rest else ""))
-    else:
-        who = ", ".join(matcher.name_of(n) for n in hits)
-        src = ((f"Despre <b>{esc(who)}</b>, scrie " if who else "Scrie ") + f'<a href="{esc(url)}">{esc(chan)}</a>'
-               + src_tags(chan, url))
-    also = [x for x in (ev.get("rec") or {}).get("also_links", []) if x.get("link")][:2]
-    if also:
-        src += " (și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"].replace("Telegram · ", ""))}</a>'
-                                   for x in also) + ")"
+    """Postare Telegram în secțiunea „Din canale Telegram”: iconiță, titlu, descriere scurtă, sursa cu hyperlink."""
+    it = ev["item"]
     tmax = min(title_max or 140, 140)  # postările Telegram n-au titlu: primele rânduri, scurtate
     desc = (esc(end_dot(it["onest_desc"])) + " ") if with_desc and it.get("onest_desc") else ""
-    return (f"{news_icon(it['title'])} <b>{esc(onest_title(it, tmax))}</b>\n{desc}{src}" + (f", {when}." if when else ".")
-            + sna_tag(it))
+    return f"{news_icon(it['title'])} <b>{esc(onest_title(it, tmax))}</b>\n{desc}{news_source(ev, matcher)}"
 
 
 def end_dot(t):
@@ -1096,34 +1105,23 @@ def post_relevant(text):
     return sanctions_related(text) or bool(national_threats(text))
 
 
-def fmt_news(ev, matcher, title_max=None, with_desc=True):
-    """O știre = un bloc scurt: titlu bold, apoi o frază cu hyperlinkul pe numele publicației."""
-    it, hits = ev["item"], ev["persons"]
-    who = ", ".join(matcher.name_of(n) for n in hits)
-    outlet = it.get("outlet") or source_outlet(it["title"]) or domain(it.get("article") or it["link"])
+def news_source(ev, matcher):
+    """„Sursa: <link>” — singura informație despre sursă din canal (07.12.2026, cerut de utilizatoare)."""
+    it = ev["item"]
     url = it.get("article") or it["link"]
-    when = local(dt.datetime.fromisoformat(it["pub"])).strftime("%d.%m, ora %H:%M") if it.get("pub") else ""
-    sent = ((f"Despre <b>{esc(who)}</b>, relatează " if who else "Relatează ") + f'<a href="{esc(url)}">{esc(outlet)}</a>'
-            + src_tags(outlet, url))
-    if it.get("tg"):  # postare dintr-un canal Telegram public
-        chan = outlet.replace("Telegram · ", "")
-        if it.get("tg_owner"):
-            sent = f'<b>{esc(matcher.name_of(it["tg_owner"]))}</b> a scris pe <a href="{esc(url)}">canalul său de Telegram</a>' + lvl_tag(chan, url)
-            rest = [matcher.name_of(n) for n in hits if n != it["tg_owner"]]
-            sent += f", despre <b>{esc(', '.join(rest))}</b>" if rest else ""
-        else:
-            sent = ((f"Despre <b>{esc(who)}</b>, scrie pe Telegram " if who else "Scrie pe Telegram ")
-                    + f'<a href="{esc(url)}">{esc(chan)}</a>' + src_tags(chan, url))
-    sent += f", {when}." if when else "."
-    also = [x for x in (ev.get("rec") or {}).get("also_links", []) if x.get("link")][:3]
-    if also:
-        sent += " Scriu și " + ", ".join(f'<a href="{esc(x["link"])}">{esc(x["outlet"])}</a>' + src_tags(x["outlet"], x["link"])
-                                         for x in also) + "."
-    if it.get("primary"):
-        sent += " Sursa primară: " + ", ".join(f'<a href="{esc(u)}">{esc(domain(u))}</a>' for u in it["primary"][:3]) + "."
+    outlet = (it.get("outlet") or source_outlet(it["title"]) or domain(url)).replace("Telegram · ", "")
+    if it.get("tg_owner") and matcher:
+        return f'Sursa: <a href="{esc(url)}">{esc(matcher.name_of(it["tg_owner"]))}</a> (canalul propriu de Telegram).'
+    return f'Sursa: <a href="{esc(url)}">{esc(outlet)}</a>' + sm_tag(outlet, url) + "."
+
+
+def fmt_news(ev, matcher, title_max=None, with_desc=True):
+    """O știre = iconiță, titlu scurt bold, descriere scurtă, sursa cu hyperlink. Restul (alte publicații, sursa
+    primară, persoane, ora, marcaje) e pe site — cerut de utilizatoare 07.12.2026."""
+    it = ev["item"]
     unv = " <i>(neverificat)</i>" if it.get("tg") else ""  # postările Telegram nu sunt verificate editorial
     desc = (esc(end_dot(it["onest_desc"])) + " ") if with_desc and it.get("onest_desc") else ""
-    return f"{news_icon(it['title'])} <b>{esc(onest_title(it, title_max))}</b>{unv}\n{desc}{sent}{sna_tag(it)}"
+    return f"{news_icon(it['title'])} <b>{esc(onest_title(it, title_max))}</b>{unv}\n{desc}{news_source(ev, matcher)}"
 
 
 # ───────────────────────── stil „Onest Light” și verificarea sursei ─────────────────────────

@@ -299,7 +299,7 @@ for title, want in [("Марина Таубер обвинила Санду и �
     check(f"interes național „{title[:45]}”", m.national_threats(title), want)
 ev = {"item": {"title": "Таубер: режим Санду уничтожает государственность", "link": "https://t.me/x/1", "outlet": "Telegram · x",
                "tg": "x", "sna": m.national_threats("Таубер: режим Санду уничтожает государственность")}, "persons": [6], "rec": {}}
-check("marcajul 🛡 apare în mesaj", "🛡" in m.fmt_tg_line(ev, mt), True)
+check("marcajul 🛡 NU mai apare în canal (07.12, doar pe site)", "🛡" in m.fmt_tg_line(ev, mt), False)
 
 # 21. filtrul lărgit (03.12): propuneri tendențioase, asocierea cu partidul/blocul sancționat, critica guvernării
 for title, want in [("Фуртунэ предлагает объявить 2 декабря национальным праздником и ввести в школах предмет «История Молдовы»", True),
@@ -600,15 +600,30 @@ check("desemnare veche apărută acum: nepublicată, cea de azi: publicată", (l
       (1, False, False))
 check("bloc narativ cu steag, țară și link pe numele listei",
       ("🇺🇸 <b>SUA a inclus Ilan Șor în lista SDN a OFAC</b>" in _ev[0]["text"], '<a href="https://o/3">lista SDN a OFAC</a>' in _ev[0]["text"],
-       "Data desemnării: " + _today.strftime("%d.%m.%Y") in _ev[0]["text"], "Sursa oficială" in _ev[0]["text"]),
-      (True, True, True, False))
+       "Data desemnării" in _ev[0]["text"], "alias" in _ev[0]["text"]),
+      (True, False, False, False))
+check("lista: sursa cu hyperlink pe autoritate", 'Sursa: <a href="https://o/3">' in _ev[0]["text"], True)
 _recs += [{"id": f"G{i}", "names": [f"SHOR, Ilan Grup{i}"], "programme": "CYBER4", "date": _today.isoformat(), "details": {},
            "url": "https://o/g"} for i in range(3)]
 _ev, _ = m.run_sanctions_list(_src, mt, _st)
-check("mai multe înregistrări ale aceleiași entități = un singur bloc", (len(_ev), "3 înregistrări" in _ev[0]["text"]), (1, True))
+check("mai multe înregistrări ale aceleiași entități = un singur bloc", (len(_ev), "3 desemnări noi" in _ev[0]["text"]), (1, True))
 _p_less = [p for p in persons if p["n"] != 1]
 _ev, _ = m.run_sanctions_list(_src, m.Matcher(_p_less), _st)
 check("o entitate scoasă din monitorizare nu apare ca „scoasă din listă”", _ev, [])
+# 07.12.2026: UE a reordonat aliasurile la 13 înregistrări (nimic schimbat) → nu e „modificare”
+_recs[:] = [{"id": "E1", "names": ["Marina TAUBER", "Marina Tauberová"], "programme": "MDA", "date": "2023-05-30",
+             "details": {"acte": ["a", "b"]}, "url": "https://eu/1"}]
+_st = {}
+m.run_sanctions_list(_src, mt, _st)
+_st["list:ofac"]["E1"]["hash"] = "vechi"  # amprenta veche (calculată cu ordinea numelor)
+_recs[0] = dict(_recs[0], names=["Marina Tauberová", "Marina TAUBER"], details={"acte": ["b", "a"]})
+_ev, _ = m.run_sanctions_list(_src, mt, _st)
+check("aliasuri doar reordonate: nicio noutate", _ev, [])
+_recs[0] = dict(_recs[0], names=["Marina Tauberová", "Marina TAUBER", "Marina TAUBEROVA"])
+_ev, _ = m.run_sanctions_list(_src, mt, _st)
+check("nume nou real: noutate scurtă, fără alias/regim/dată", (len(_ev), "variantă nouă a numelui" in _ev[0]["text"],
+      "Regimul" in _ev[0]["text"], "S-a schimbat numele" in _ev[0]["text"], "Sursa: <a" in _ev[0]["text"]),
+      (1, True, False, False, True))
 m.fetch = _fetch
 
 _alive = m._alive
@@ -633,7 +648,7 @@ os.environ["MONITOR_NO_TRANSLATE"] = "1"
 _rav = m.onest_apply([_e], mt, {}, {})
 _line = m.fmt_tg_line(_e, mt)
 check("Telegram: titlu fără unicode bold/emoji și descriere narativă",
-      ("𝗦" in _line, "🔥" in _line, "familia cere grațierea" in _line, "scrie <a" in _line), (False, False, True, True))
+      ("𝗦" in _line, "🔥" in _line, "familia cere grațierea" in _line, "Sursa: <a" in _line), (False, False, True, True))
 check("RAV: bloc cu Riscuri/Amenințări/Vulnerabilități bold",
       m.rav_block({"riscuri": "r", "amenintari": "a", "vulnerabilitati": "v"}).count("<b>"), 4)
 _msg = m.digest_message([_e], "H", "", mt, tail=m.rav_block({"riscuri": "r", "amenintari": "a", "vulnerabilitati": "v"}))
