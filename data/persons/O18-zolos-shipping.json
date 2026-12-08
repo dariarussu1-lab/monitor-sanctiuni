@@ -1,0 +1,20 @@
+{
+  "n": "O18",
+  "id": "O18-zolos-shipping",
+  "name": "Zolos Shipping SRL",
+  "variants": [
+    "Zolos Shipping",
+    "Zolos Maritime",
+    "Золос Шиппинг",
+    "Золос"
+  ],
+  "category": "Administrare de nave (Republica Moldova)",
+  "summary": "Firmă din Chișinău (IDNO 1023600020550, înființată la 27.04.2023), sancționată de SUA la 08.12.2026 în regimul privind Iranul. Potrivit Trezoreriei SUA, a operat petrolierul BELLA 1, sechestrat de Garda de Coastă a SUA în ianuarie 2026.",
+  "organizatie": true,
+  "conex": true,
+  "sources": [
+    "https://home.treasury.gov/news/press-releases/sb0706",
+    "https://ofac.treasury.gov/recent-actions/20261208"
+  ],
+  "registry_edition": "08.12.2026"
+}

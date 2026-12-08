@@ -455,5 +455,34 @@
     "surnames": [
       "Valico"
     ]
+  },
+  {
+    "n": 33,
+    "id": "33-alina-samson",
+    "name": "Alina Samson",
+    "variants": [
+      "Alina Samson",
+      "Алина Самсон",
+      "Alina Romanovscaia",
+      "Alina Romanovskaya",
+      "Алина Романовская"
+    ],
+    "context_required": [],
+    "surnames": [],
+    "context_moldova": true
+  },
+  {
+    "n": 34,
+    "id": "34-ludmila-romanovscaia",
+    "name": "Ludmila Romanovscaia",
+    "variants": [
+      "Ludmila Romanovscaia",
+      "Ludmila Romanovskaya",
+      "Liudmila Romanovscaia",
+      "Людмила Романовская"
+    ],
+    "context_required": [],
+    "surnames": [],
+    "context_moldova": true
   }
 ]

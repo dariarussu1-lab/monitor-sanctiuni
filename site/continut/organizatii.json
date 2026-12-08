@@ -2814,5 +2814,334 @@
    "26-iurie-neculiti": "Director executiv; sancționat de UE (20.05.2025)",
    "27-ivan-neculiti": "Proprietar; sancționat de UE (20.05.2025)"
   }
+ },
+ {
+  "n": "O18",
+  "id": "O18-zolos-shipping",
+  "nume": "Zolos Shipping SRL",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "SUA"
+  ],
+  "adaugat": "2026-12-08",
+  "revizuire": "2027-06-08",
+  "categorie": "Administrare de nave (Republica Moldova)",
+  "statut": "Organizație sancționată (SUA)",
+  "rezumat": "Firmă din Chișinău (IDNO 1023600020550, înființată la 27.04.2023), sancționată de SUA la 08.12.2026 în regimul privind Iranul. Potrivit Trezoreriei SUA, a operat petrolierul BELLA 1, sechestrat de Garda de Coastă a SUA în ianuarie 2026.",
+  "motiv_monitorizare": "Firmă moldovenească sancționată de SUA, legată de Alina Samson și de rețeaua lui Viktor Baranskyi. Se urmăresc sancțiunile, lichidarea și relatările despre petroliere; afirmațiile sunt redate ca motivări.",
+  "legat_de": [
+   "33-alina-samson"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Societatea cu Răspundere Limitată Zolos Shipping (alias: Zolos Maritime)"
+   ],
+   [
+    "Înregistrare",
+    "Republica Moldova, IDNO 1023600020550, 27.04.2023"
+   ],
+   [
+    "Adresa (OFAC)",
+    "str. Gh. Asachi 44, of. 2, Chișinău, MD-2028"
+   ],
+   [
+    "Sancțiuni",
+    "SUA, IRAN-EO13902 (08.12.2026)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "27.04.2023",
+    "text": "Firma este înregistrată la Chișinău; potrivit Verstka, fondatoarea și administratoarea este Alina Samson.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "date.gov.md — Zolos Shipping SRL (IDNO 1023600020550)",
+      "url": "https://date.gov.md/open/company-details?idno=1023600020550"
+     },
+     {
+      "titlu": "Verstka — „Cum funcționează flota din umbră”, 23.12.2024",
+      "url": "https://verstka.media/kak-ustroen-tenevoy-flot-vezuschiy-neft-v-obhod-sankciy"
+     }
+    ]
+   },
+   {
+    "data": "07.08.2024",
+    "text": "Consiliul pentru promovarea proiectelor investiționale de importanță națională cere Agenției Servicii Publice să notifice 12 firme ale grupului despre consecințele juridice și să le ceară actele beneficiarilor efectivi.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Guvernul RM — Consiliul pentru proiecte investiționale de importanță națională, 07.08.2024",
+      "url": "https://gov.md/sites/default/files/media/documents/2025-03/image_1748_1.pdf"
+     },
+     {
+      "titlu": "RISE Moldova — „Imperiul «cumătrelor» din Moldova și «flota din umbră» a Rusiei”, 17.02.2026",
+      "url": "https://www.rise.md/articol/imperiul-cumatrelor-din-moldova-si-flota-din-umbra-a-rusiei/"
+     }
+    ]
+   },
+   {
+    "data": "sfârșitul anului 2025",
+    "text": "Zolos Shipping inițiază lichidarea, potrivit RISE Moldova.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "RISE Moldova — „Imperiul «cumătrelor» din Moldova și «flota din umbră» a Rusiei”, 17.02.2026",
+      "url": "https://www.rise.md/articol/imperiul-cumatrelor-din-moldova-si-flota-din-umbra-a-rusiei/"
+     },
+     {
+      "titlu": "Agenția Servicii Publice — avize de inițiere a lichidării",
+      "url": "https://www.asp.gov.md/sites/default/files/date-deschise/avizele-agentilor-economici/total/Init_lichid_2014_2025_MO.pdf"
+     }
+    ]
+   },
+   {
+    "data": "decembrie 2025 – ianuarie 2026",
+    "text": "Petrolierul BELLA 1, operat de Zolos potrivit Trezoreriei SUA, este urmărit și sechestrat de Garda de Coastă a SUA în Atlanticul de Nord.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Trezoreria SUA — comunicatul din 08.12.2026 (rețeaua Baranskyi)",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706"
+     }
+    ]
+   },
+   {
+    "data": "08.12.2026",
+    "text": "Trezoreria SUA sancționează firma (E.O. 13902), ca deținută sau controlată de Viktor Baranskyi.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Trezoreria SUA — comunicatul din 08.12.2026 (rețeaua Baranskyi)",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706"
+     },
+     {
+      "titlu": "OFAC — modificările listei SDN din 08.12.2026",
+      "url": "https://ofac.treasury.gov/recent-actions/20261208"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "33-alina-samson",
+    "r": "fondatoare și administratoare",
+    "d": 1,
+    "ev": "Verstka (23.12.2024) și Trezoreria SUA (08.12.2026) o leagă pe Alina Samson de Zolos Shipping."
+   },
+   {
+    "t": "sua",
+    "r": "sancționată (08.12.2026)",
+    "d": 1,
+    "ev": "OFAC o include în lista SDN la 08.12.2026."
+   }
+  ],
+  "roluri": {
+   "33-alina-samson": "Fondatoare și administratoare, potrivit Verstka; sancționată de SUA (08.12.2026)"
+  }
+ },
+ {
+  "n": "O19",
+  "id": "O19-mrk-shipmanagement",
+  "nume": "MRK Shipmanagement SRL",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "SUA"
+  ],
+  "adaugat": "2026-12-08",
+  "revizuire": "2027-06-08",
+  "categorie": "Administrare de nave (Republica Moldova)",
+  "statut": "Organizație sancționată (SUA)",
+  "rezumat": "Firmă din Chișinău (IDNO 1022600029578, înființată la 13.07.2022), sancționată de SUA la 08.12.2026 în regimul privind Iranul, ca firmă deținută sau controlată de Alina Samson.",
+  "motiv_monitorizare": "Firmă moldovenească sancționată de SUA, controlată de Alina Samson potrivit Trezoreriei SUA. Se urmăresc sancțiunile și lichidarea; afirmațiile sunt redate ca motivări.",
+  "legat_de": [
+   "33-alina-samson"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Societatea cu Răspundere Limitată MRK Shipmanagement"
+   ],
+   [
+    "Înregistrare",
+    "Republica Moldova, IDNO 1022600029578, 13.07.2022"
+   ],
+   [
+    "Adresa (OFAC)",
+    "str. Târgoviște 5A, sectorul Ciocana, Chișinău, MD-2044"
+   ],
+   [
+    "Sancțiuni",
+    "SUA, IRAN-EO13902 (08.12.2026)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "13.07.2022",
+    "text": "Firma este înregistrată la Chișinău; potrivit RISE Moldova (care citează Verstka), Alina Samson este fondatoarea și administratoarea ei.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "date.gov.md — MRK Shipmanagement SRL (IDNO 1022600029578)",
+      "url": "https://date.gov.md/open/company-details?idno=1022600029578"
+     },
+     {
+      "titlu": "RISE Moldova — „Imperiul «cumătrelor» din Moldova și «flota din umbră» a Rusiei”, 17.02.2026",
+      "url": "https://www.rise.md/articol/imperiul-cumatrelor-din-moldova-si-flota-din-umbra-a-rusiei/"
+     }
+    ]
+   },
+   {
+    "data": "19.12.2024",
+    "text": "Consiliul pentru promovarea proiectelor investiționale de importanță națională refuză să aprobe investiția și obligă proprietarii să-și înstrăineze părțile sociale în 60 de zile.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Guvernul RM — procesul-verbal nr. 15 al Consiliului, 19.12.2024",
+      "url": "https://gov.md/sites/default/files/media/documents/2025-03/proces-_verbal_nr.15.pdf"
+     },
+     {
+      "titlu": "RISE Moldova — „Imperiul «cumătrelor» din Moldova și «flota din umbră» a Rusiei”, 17.02.2026",
+      "url": "https://www.rise.md/articol/imperiul-cumatrelor-din-moldova-si-flota-din-umbra-a-rusiei/"
+     }
+    ]
+   },
+   {
+    "data": "sfârșitul anului 2025",
+    "text": "MRK Shipmanagement inițiază lichidarea, potrivit RISE Moldova.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "RISE Moldova — „Imperiul «cumătrelor» din Moldova și «flota din umbră» a Rusiei”, 17.02.2026",
+      "url": "https://www.rise.md/articol/imperiul-cumatrelor-din-moldova-si-flota-din-umbra-a-rusiei/"
+     },
+     {
+      "titlu": "Agenția Servicii Publice — avize de inițiere a lichidării",
+      "url": "https://www.asp.gov.md/sites/default/files/date-deschise/avizele-agentilor-economici/total/Init_lichid_2014_2025_MO.pdf"
+     }
+    ]
+   },
+   {
+    "data": "08.12.2026",
+    "text": "Trezoreria SUA sancționează firma (E.O. 13902), ca deținută sau controlată de Alina Samson.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Trezoreria SUA — comunicatul din 08.12.2026 (rețeaua Baranskyi)",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706"
+     },
+     {
+      "titlu": "OFAC — modificările listei SDN din 08.12.2026",
+      "url": "https://ofac.treasury.gov/recent-actions/20261208"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "33-alina-samson",
+    "r": "controlată de",
+    "d": 1,
+    "ev": "Trezoreria SUA (08.12.2026): firmă deținută sau controlată de Alina Samson."
+   },
+   {
+    "t": "sua",
+    "r": "sancționată (08.12.2026)",
+    "d": 1,
+    "ev": "OFAC o include în lista SDN la 08.12.2026."
+   }
+  ],
+  "roluri": {
+   "33-alina-samson": "Fondatoare și administratoare; sancționată de SUA (08.12.2026)"
+  }
+ },
+ {
+  "n": "O20",
+  "id": "O20-sync-solution",
+  "nume": "Sync Solution SRL",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "SUA"
+  ],
+  "adaugat": "2026-12-08",
+  "revizuire": "2027-06-08",
+  "categorie": "Firmă din Republica Moldova",
+  "statut": "Organizație sancționată (SUA)",
+  "rezumat": "Firmă din Chișinău (IDNO 1026600002656, înființată la 23.01.2020), sancționată de SUA la 08.12.2026 în regimul privind Iranul, ca firmă deținută sau controlată de Alina Samson.",
+  "motiv_monitorizare": "Firmă moldovenească sancționată de SUA, controlată de Alina Samson potrivit Trezoreriei SUA. Denumirea e generică: se urmăresc doar știrile care o leagă de Moldova sau de sancțiuni.",
+  "legat_de": [
+   "33-alina-samson"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Societatea cu Răspundere Limitată Sync Solution"
+   ],
+   [
+    "Înregistrare",
+    "Republica Moldova, IDNO 1026600002656, 23.01.2020"
+   ],
+   [
+    "Adresa (OFAC)",
+    "șos. Balcani 2/2, of. 43, sectorul Buiucani, Chișinău, MD-2071"
+   ],
+   [
+    "Sancțiuni",
+    "SUA, IRAN-EO13902 (08.12.2026)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "23.01.2020",
+    "text": "Firma este înregistrată la Chișinău.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "OFAC — modificările listei SDN din 08.12.2026",
+      "url": "https://ofac.treasury.gov/recent-actions/20261208"
+     },
+     {
+      "titlu": "date.gov.md — Sync Solution SRL (IDNO 1026600002656)",
+      "url": "https://date.gov.md/open/company-details?idno=1026600002656"
+     }
+    ]
+   },
+   {
+    "data": "08.12.2026",
+    "text": "Trezoreria SUA sancționează firma (E.O. 13902), ca deținută sau controlată de Alina Samson.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Trezoreria SUA — comunicatul din 08.12.2026 (rețeaua Baranskyi)",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706"
+     },
+     {
+      "titlu": "OFAC — modificările listei SDN din 08.12.2026",
+      "url": "https://ofac.treasury.gov/recent-actions/20261208"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "33-alina-samson",
+    "r": "controlată de",
+    "d": 1,
+    "ev": "Trezoreria SUA (08.12.2026): firmă deținută sau controlată de Alina Samson."
+   },
+   {
+    "t": "sua",
+    "r": "sancționată (08.12.2026)",
+    "d": 1,
+    "ev": "OFAC o include în lista SDN la 08.12.2026."
+   }
+  ],
+  "roluri": {
+   "33-alina-samson": "Controlează firma, potrivit Trezoreriei SUA; sancționată de SUA (08.12.2026)"
+  }
  }
 ]

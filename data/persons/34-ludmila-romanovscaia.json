@@ -1,0 +1,25 @@
+{
+  "n": 34,
+  "id": "34-ludmila-romanovscaia",
+  "name": "Ludmila Romanovscaia",
+  "variants": [
+    "Ludmila Romanovscaia",
+    "Ludmila Romanovskaya",
+    "Liudmila Romanovscaia",
+    "Людмила Романовская"
+  ],
+  "category": "Desemnare SUA (Iran)",
+  "summary": "Sancționată de SUA (OFAC) la 08.12.2026 în regimul privind Iranul. Potrivit Trezoreriei SUA, mătușa lui Viktor Baranskyi și mama Alinei Samson, figura ca proprietară a mai multor nave ale rețelei. Nicio condamnare.",
+  "birth_date": "07.01.1958",
+  "citizenship": "Republica Moldova",
+  "stats": {
+    "links": 0,
+    "sections": 0,
+    "images": 0
+  },
+  "sources": [
+    "https://home.treasury.gov/news/press-releases/sb0706",
+    "https://ofac.treasury.gov/recent-actions/20261208"
+  ],
+  "registry_edition": "08.12.2026"
+}

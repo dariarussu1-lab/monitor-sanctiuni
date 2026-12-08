@@ -3403,5 +3403,113 @@
     }
    ]
   }
+ ],
+ "33-alina-samson": [
+  {
+   "data": "04.05.2017",
+   "text": "Firmele britanice Porto Shipping LP, Selma Shipping LP și Amstrad Maritime LP sunt înregistrate în aceeași zi; potrivit RISE Moldova, toate trei au fost legate de Alina Samson între 2017 și 2021.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — „Imperiul «cumătrelor» din Moldova și «flota din umbră» a Rusiei”, 17.02.2026",
+     "url": "https://www.rise.md/articol/imperiul-cumatrelor-din-moldova-si-flota-din-umbra-a-rusiei/"
+    }
+   ]
+  },
+  {
+   "data": "27.04.2023",
+   "text": "Este înregistrată la Chișinău Zolos Shipping SRL; potrivit Verstka, fondatoarea este Alina Samson.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "date.gov.md — Zolos Shipping SRL (IDNO 1023600020550)",
+     "url": "https://date.gov.md/open/company-details?idno=1023600020550"
+    },
+    {
+     "titlu": "Verstka — „Cum funcționează flota din umbră”, 23.12.2024",
+     "url": "https://verstka.media/kak-ustroen-tenevoy-flot-vezuschiy-neft-v-obhod-sankciy"
+    }
+   ]
+  },
+  {
+   "data": "23.12.2024",
+   "text": "Verstka o descrie ca principala persoană interpusă a lui Viktor Baranskyi în firmele rețelei care recrutează echipaje pentru „flota din umbră”.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Verstka — „Cum funcționează flota din umbră”, 23.12.2024",
+     "url": "https://verstka.media/kak-ustroen-tenevoy-flot-vezuschiy-neft-v-obhod-sankciy"
+    }
+   ]
+  },
+  {
+   "data": "17.02.2026",
+   "text": "RISE Moldova publică ancheta despre firmele ei din Estonia și Marea Britanie; ea refuză să comenteze.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "RISE Moldova — „Imperiul «cumătrelor» din Moldova și «flota din umbră» a Rusiei”, 17.02.2026",
+     "url": "https://www.rise.md/articol/imperiul-cumatrelor-din-moldova-si-flota-din-umbra-a-rusiei/"
+    }
+   ]
+  },
+  {
+   "data": "08.12.2026",
+   "text": "Trezoreria SUA o sancționează (E.O. 13902) pentru sprijin acordat lui Viktor Baranskyi; 11 firme pe care le-ar controla sunt sancționate în aceeași zi.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Trezoreria SUA — comunicatul din 08.12.2026 (rețeaua Baranskyi)",
+     "url": "https://home.treasury.gov/news/press-releases/sb0706"
+    },
+    {
+     "titlu": "OFAC — modificările listei SDN din 08.12.2026",
+     "url": "https://ofac.treasury.gov/recent-actions/20261208"
+    }
+   ]
+  }
+ ],
+ "34-ludmila-romanovscaia": [
+  {
+   "data": "până în 2023",
+   "text": "Deține firma Dagna SRL din Republica Moldova, potrivit Verstka; a fost și fondatoare a agenției ucrainene de recrutare a echipajelor „Eurobalk”.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Verstka — „Cum funcționează flota din umbră”, 23.12.2024",
+     "url": "https://verstka.media/kak-ustroen-tenevoy-flot-vezuschiy-neft-v-obhod-sankciy"
+    },
+    {
+     "titlu": "Clarity Project — istoricul fondatorilor „Eurobalk” (Ucraina)",
+     "url": "https://clarity-project.info/edr/36850019/history/edrpou"
+    }
+   ]
+  },
+  {
+   "data": "23.12.2024",
+   "text": "Verstka o numește printre rudele prin care Viktor Baranskyi ar controla firmele rețelei sale.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Verstka — „Cum funcționează flota din umbră”, 23.12.2024",
+     "url": "https://verstka.media/kak-ustroen-tenevoy-flot-vezuschiy-neft-v-obhod-sankciy"
+    }
+   ]
+  },
+  {
+   "data": "08.12.2026",
+   "text": "Trezoreria SUA o sancționează (E.O. 13902): ar fi acționat în numele lui Viktor Baranskyi, ca proprietară nominală a unor nave ale rețelei.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Trezoreria SUA — comunicatul din 08.12.2026 (rețeaua Baranskyi)",
+     "url": "https://home.treasury.gov/news/press-releases/sb0706"
+    },
+    {
+     "titlu": "OFAC — modificările listei SDN din 08.12.2026",
+     "url": "https://ofac.treasury.gov/recent-actions/20261208"
+    }
+   ]
+  }
  ]
 }
