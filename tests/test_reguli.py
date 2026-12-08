@@ -784,5 +784,25 @@ check("nota „nimic nou”: citite, repetări, vechi, neaprobate, doar dosare",
       all(x in _q for x in ("citite: 121", "omise): 24", "vechi readuse de fluxuri (doar în dosare): 1", "09.11.2026",
                             "neaprobate: 1", "doar pentru dosare: 1")), True)
 
+# 08.12.2026: Google News găsește articolul după nume (în text), dar titlul nu numește persoana
+_now = m.dt.datetime.now(m.dt.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+_rss = ("<rss><channel>"
+        "<item><title>Două moldovence și trei companii din Moldova, sancționate de SUA - NewsMaker</title>"
+        "<link>https://nm.md/1</link><guid>g1</guid><pubDate>%s</pubDate><description>NewsMaker</description></item>"
+        "<item><title>Două moldovence au câștigat un concurs de dans - NewsMaker</title>"
+        "<link>https://nm.md/2</link><guid>g2</guid><pubDate>%s</pubDate><description>NewsMaker</description></item>"
+        "<item><title>US sanctions oil network - Reuters</title>"
+        "<link>https://r.com/3</link><guid>g3</guid><pubDate>%s</pubDate><description>Reuters</description></item>"
+        "</channel></rss>") % (_now, _now, _now)
+_fetch2 = m.fetch
+m.fetch = lambda url, timeout=60, retries=3: _rss.encode()
+_ps = [p for p in persons if p["n"] == 33]
+_srcg = {"key": "gn", "label": "Știri", "type": "rss", "per_person": True, "url": "https://news.google.com/rss/search?q={q}"}
+_stg = {"rss:gn": {"init": True, "ids": []}}
+_evg = m.run_rss(_srcg, m.Matcher(_ps), _stg)[0]
+m.fetch = _fetch2
+check("Google News după nume: articol despre Moldova și sancțiuni atribuit persoanei căutate",
+      sorted(e["item"]["link"] for e in _evg if e.get("persons") == [33]), ["https://nm.md/1"])
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
