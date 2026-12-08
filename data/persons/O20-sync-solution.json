@@ -1,0 +1,19 @@
+{
+  "n": "O20",
+  "id": "O20-sync-solution",
+  "name": "Sync Solution SRL",
+  "variants": [
+    "Sync Solution SRL",
+    "Sync Solution, SRL",
+    "Sync Solution"
+  ],
+  "category": "Firmă din Republica Moldova",
+  "summary": "Firmă din Chișinău (IDNO 1026600002656, înființată la 23.01.2020), sancționată de SUA la 08.12.2026 în regimul privind Iranul, ca firmă deținută sau controlată de Alina Samson.",
+  "organizatie": true,
+  "conex": true,
+  "sources": [
+    "https://home.treasury.gov/news/press-releases/sb0706",
+    "https://ofac.treasury.gov/recent-actions/20261208"
+  ],
+  "registry_edition": "08.12.2026"
+}

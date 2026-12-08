@@ -339,5 +339,25 @@
   "sectiuni": 16,
   "imagini": 1,
   "portret": "32-veaceslav-valico.jpg"
+ },
+ {
+  "n": 33,
+  "id": "33-alina-samson",
+  "nume": "Alina Samson",
+  "categorie": "Desemnare SUA (Iran)",
+  "rezumat": "Sancționată de SUA (OFAC) la 08.12.2026 în regimul privind Iranul. Potrivit Trezoreriei SUA, verișoară a lui Viktor Baranskyi, a înființat firme-paravan de administrare a navelor și de recrutare a echipajelor. Nicio condamnare.",
+  "linkuri": 27,
+  "sectiuni": 9,
+  "imagini": 0
+ },
+ {
+  "n": 34,
+  "id": "34-ludmila-romanovscaia",
+  "nume": "Ludmila Romanovscaia",
+  "categorie": "Desemnare SUA (Iran)",
+  "rezumat": "Sancționată de SUA (OFAC) la 08.12.2026 în regimul privind Iranul. Potrivit Trezoreriei SUA, mătușa lui Viktor Baranskyi și mama Alinei Samson, figura ca proprietară a mai multor nave ale rețelei. Nicio condamnare.",
+  "linkuri": 21,
+  "sectiuni": 8,
+  "imagini": 0
  }
 ]

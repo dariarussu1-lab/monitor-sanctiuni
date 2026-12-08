@@ -635,6 +635,22 @@ _ev, _ = m.run_sanctions_list(_src, mt, _st)
 check("nume nou real: noutate scurtă, fără alias/regim/dată", (len(_ev), "variantă nouă a numelui" in _ev[0]["text"],
       "Regimul" in _ev[0]["text"], "S-a schimbat numele" in _ev[0]["text"], "Sursa: <a" in _ev[0]["text"]),
       (1, True, False, False, True))
+# 08.12.2026: filtrul „legat de Moldova” (OFAC pe Iran: Alina Samson, Zolos Shipping) — la pornire doar instantaneu,
+# apoi orice desemnare nouă cu cetățenie/act/sediu moldovenesc se publică, chiar dacă persoana nu e în registru
+_srcm = dict(_src, text_filter=["nationality Moldova", r"\(Moldova\)"])
+_recs[:] = [{"id": "M1", "names": ["POPESCU, Ion"], "programme": "IRAN-EO13902", "date": "", "url": "https://o/m1",
+             "details": {"observații": "DOB 1970; nationality Moldova; Gender Male"}},
+            {"id": "X1", "names": ["SMITH, John"], "programme": "SDGT", "date": "", "url": "https://o/x1",
+             "details": {"observații": "nationality Greece"}}]
+_st = {}
+m.run_sanctions_list(_src, mt, _st)  # instantaneu fără filtru
+_ev, _note = m.run_sanctions_list(_srcm, mt, _st)  # filtrul abia pornit: desemnarea existentă nu se publică
+check("filtru Moldova la pornire: doar instantaneu", (_ev, "M1" in _st["list:ofac"], "X1" in _st["list:ofac"]), ([], True, False))
+_recs.append({"id": "M2", "names": ["ZOLOS SHIPPING SRL"], "programme": "IRAN-EO13902", "date": "", "url": "https://o/m2",
+              "details": {"observații": "Registration Number 1023600020550 (Moldova)"}})
+_ev, _ = m.run_sanctions_list(_srcm, mt, _st)
+check("filtru Moldova: firmă moldovenească nouă publicată", (len(_ev), "ZOLOS SHIPPING SRL" in _ev[0]["text"],
+      "legată de Republica Moldova" in _ev[0]["text"]), (1, True, True))
 m.fetch = _fetch
 
 _alive = m._alive

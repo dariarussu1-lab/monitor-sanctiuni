@@ -49,7 +49,13 @@
       "type": "sanctions_list",
       "parser": "ofac_csv",
       "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
-      "expect_min": 3
+      "expect_min": 3,
+      "text_filter": [
+        "nationality Moldova",
+        "\\(Moldova\\)",
+        "Moldova;"
+      ],
+      "_nota_filtru": "08.12.2026: prinde orice persoană sau firmă legată de Republica Moldova (cetățenie, act de identitate sau sediu), în orice regim."
     },
     {
       "key": "uk",

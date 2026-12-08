@@ -312,14 +312,22 @@ def run_sanctions_list(src, matcher, state):
     data = fetch(src["url"], timeout=src.get("timeout", 180))
     records = PARSERS[src["parser"]](data, src)
     prog_filter = [p.lower() for p in src.get("programme_filter", [])]
-    keep = {}
+    # 08.12.2026 (cerut de utilizatoare): orice înregistrare legată de Republica Moldova (cetățenie, sediu, act de
+    # identitate moldovenesc), în orice regim, ex. desemnările OFAC pe Iran din 08.12.2026 (Alina Samson, Zolos Shipping)
+    text_filter = [re.compile(t, re.I) for t in src.get("text_filter", [])]
+    keep, by_text = {}, set()
     for r in records:
         hits = sorted({n for nm in r["names"] for n in matcher.in_name(nm)}, key=nkey)
         prog_hit = any(pf in (r["programme"] or "").lower() for pf in prog_filter)
-        if hits or prog_hit:
+        hay = " ".join(str(v) for v in (r.get("details") or {}).values())
+        text_hit = any(t.search(hay) for t in text_filter)
+        if hits or prog_hit or text_hit:
             r["persons"] = hits
             r["hash"] = list_fingerprint(r)
             keep[r["id"]] = r
+            if text_hit and not hits and not prog_hit:
+                by_text.add(r["id"])
+                r["md"] = True
 
     if len(keep) < src.get("expect_min", 0):
         # Protecție: prea puține potriviri înseamnă aproape sigur format schimbat sau descărcare ratată.
@@ -335,6 +343,11 @@ def run_sanctions_list(src, matcher, state):
     cur_p = sorted({str(p["n"]) for p in matcher.persons})
     seen_p = set(state.get(pkey) or cur_p)
     state[pkey] = cur_p
+    # prima rulare cu un filtru de text nou: desemnările moldovenești deja existente intră doar în instantaneu
+    fkey = "listf:" + src["key"]
+    fsig = "|".join(src.get("text_filter", []))
+    filtru_nou = state.get(fkey, "") != fsig
+    state[fkey] = fsig
     if prev is None:
         return [], f"{len(keep)} înregistrări relevante (instantaneu inițial, nimic publicat)"
 
@@ -344,6 +357,9 @@ def run_sanctions_list(src, matcher, state):
         if rid not in prev:
             if r["persons"] and not any(str(n) in seen_p for n in r["persons"]):
                 first_read += 1  # entitate nou urmărită: desemnare existentă, nu noutate
+                continue
+            if rid in by_text and filtru_nou:
+                first_read += 1  # filtru de text abia pornit: desemnare existentă, nu noutate
                 continue
             d = list_date(r.get("date"))
             if d and (dt.date.today() - d).days > max_days:
@@ -356,6 +372,8 @@ def run_sanctions_list(src, matcher, state):
         if rid not in keep:
             if r.get("persons") and not any(str(n) in cur_p for n in r["persons"]):
                 continue  # persoana nu mai e urmărită (sau expresie exclusă): nu e o radiere din listă
+            if filtru_nou and not r.get("persons"):
+                continue  # filtrul s-a schimbat: înregistrarea nu mai e selectată, nu e o radiere din listă
             events.append(("ELIMINARE", src, r, None))
     note = f"{len(keep)} relevante, {len(events)} schimbări"
     if first_read or old:
@@ -474,7 +492,8 @@ def fmt_list_event(evs, matcher):
         desc = ("În înregistrare " + ", ".join(parts[:3]) + ".") if parts else "Înregistrarea a fost actualizată."
     elif kind == "ADĂUGARE":
         desc = ("Este o desemnare nouă" if len(evs) == 1 else f"Sunt {len(evs)} desemnări noi") + (
-            "." if who else " într-un regim urmărit pentru Republica Moldova; nu este încă în registru.")
+            "." if who else (" legată de Republica Moldova; nu este încă în registru." if any(e[2].get("md") for e in evs)
+                             else " într-un regim urmărit pentru Republica Moldova; nu este încă în registru."))
     else:
         desc = "Înregistrarea nu mai figurează în listă." if len(evs) == 1 else f"{len(evs)} înregistrări nu mai figurează în listă."
     srcname = esc(auth or lname)

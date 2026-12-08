@@ -896,6 +896,88 @@
    "auto": false,
    "since": "2026-12-04",
    "aprobat": true
+  },
+  {
+   "name": "Zolos Shipping SRL",
+   "variants": [
+    "Zolos Shipping",
+    "Zolos Maritime",
+    "Золос Шиппинг",
+    "Золос"
+   ],
+   "context_required": [],
+   "propus": "2026-12-08",
+   "linked_to": [
+    "Alina Samson"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 08.12.2026: firmă sancționată de SUA, monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O18",
+   "id": "O18-zolos-shipping",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-08",
+   "aprobat": true
+  },
+  {
+   "name": "MRK Shipmanagement SRL",
+   "variants": [
+    "MRK Shipmanagement",
+    "MRK Ship Management",
+    "МРК Шипменеджмент"
+   ],
+   "context_required": [],
+   "propus": "2026-12-08",
+   "linked_to": [
+    "Alina Samson"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 08.12.2026: firmă sancționată de SUA, monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O19",
+   "id": "O19-mrk-shipmanagement",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-08",
+   "aprobat": true
+  },
+  {
+   "name": "Sync Solution SRL",
+   "variants": [
+    "Sync Solution SRL",
+    "Sync Solution, SRL",
+    "Sync Solution"
+   ],
+   "context_required": [
+    "srl",
+    "samson",
+    "ofac",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "baransk",
+    "баранск"
+   ],
+   "propus": "2026-12-08",
+   "linked_to": [
+    "Alina Samson"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 08.12.2026: firmă sancționată de SUA, monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O20",
+   "id": "O20-sync-solution",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-08",
+   "aprobat": true
   }
  ],
  "propuse": [
