@@ -5,6 +5,8 @@
 # - manual: sumar-lunar (luna trecută) sau sumar-30-zile (ultimele 30 de zile, inclusiv azi)
 # - manual: publica-sumar = trimite în canal ciorna de sumar verificată (dacă admin_chat_id e completat în config.json)
 # - manual: publica-sumar-din-nou = doar pentru o versiune corectată a unui sumar deja publicat
+# - pe 1 ale lunii, după sumar: buletinul lunar OSINT „Radar Sancțiuni RM” (PDF, uz intern) DOAR în canalul de ciorne
+# - manual: buletin-lunar = refă buletinul pentru luna trecută (tot doar în canalul de ciorne)
 # - manual: verifica-linkuri = verifică sursele din biografii, fișe, conturi (raport în data/rapoarte/linkuri.md + canalul de ciorne)
 # Plasă de siguranță: dacă testele pică, rulează codul din eticheta „stabil” (ultima monitorizare reușită) și anunță în ciorne.
 # Secrete (Settings → Secrets and variables → Actions):
@@ -20,7 +22,7 @@ on:
       actiune:
         description: "Ce rulează"
         type: choice
-        options: [monitorizare, test-telegram, sumar-lunar, sumar-30-zile, publica-sumar, publica-sumar-din-nou, verifica-linkuri]
+        options: [monitorizare, test-telegram, sumar-lunar, sumar-30-zile, publica-sumar, publica-sumar-din-nou, buletin-lunar, verifica-linkuri]
         default: monitorizare
 permissions:
   contents: write
@@ -78,6 +80,18 @@ jobs:
         run: |
           pip install --quiet "anthropic>=2.15,<3"
           cd "$APP" && python3 -I monitor.py --monthly
+      - name: Buletin lunar OSINT (PDF în canalul de ciorne; dacă eșuează, sumarul rămâne valabil)
+        if: ${{ env.RUN == 'sumar' || env.RUN == 'sumar-lunar' || env.RUN == 'buletin-lunar' }}
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          sudo apt-get install -y -qq libpango-1.0-0 libpangoft2-1.0-0 > /dev/null 2>&1 || true
+          pip install --quiet "anthropic>=2.15,<3" "weasyprint>=62"
+          cd "$APP" && python3 -I buletin.py || {
+            MESAJ="⚠️ Buletinul lunar OSINT nu a putut fi generat (vezi jurnalul rulării în GitHub Actions). Sumarul lunar nu e afectat; îl puteți reface cu „buletin-lunar”." \
+              python3 -I analiza/notifica.py; exit 1; }
       - name: Sumar pe ultimele 30 de zile
         if: ${{ env.RUN == 'sumar-30-zile' }}
         env:
