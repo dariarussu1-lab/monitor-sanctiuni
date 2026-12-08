@@ -44,7 +44,7 @@ jobs:
           [ "$OK" = "true" ] || { echo "Verificarea nu e verde pe $SHA."; exit 0; }
           gh api "repos/$R/pulls/$N/files?per_page=100" --jq '.[].filename' > /tmp/files.txt
           cat /tmp/files.txt
-          if grep -Ev '^(monitor\.py|verifica_linkuri\.py|extract_registry\.py|site/[^/]+\.py|analiza/[^/]+\.py|tests/.*)$' /tmp/files.txt; then
+          if grep -Ev '^(monitor\.py|verifica_linkuri\.py|extract_registry\.py|site/[^/]+\.py|analiza/[^/]+\.py|tests/.*|santinela/santinela\.py|santinela/tests/.*)$' /tmp/files.txt; then
             echo "PR #$N atinge fișiere care cer aprobarea ta (mai sus): nu îl îmbin."; exit 0
           fi
           H=$(TZ=Europe/Chisinau date +%H); M=$(TZ=Europe/Chisinau date +%M)

@@ -2,6 +2,8 @@
 
 Script care verifică periodic listele oficiale de sancțiuni, presa și paginile de acte normative pentru cele 31 de persoane din registrul OSINT 2026 și publică noutățile într-un canal Telegram închis.
 
+> **Santinela Moldovei** (din 08.12.2026): buletinul zilnic de securitate națională, doar în Telegram, stă în folderul [`santinela/`](santinela/README.md). Folosește același bot, aceleași canale și aceleași instrumente.
+
 ## Fișiere
 
 | Fișier | Rol |

@@ -1,0 +1,36 @@
+{
+  "_despre": "Setările Santinelei Moldovei (buletin zilnic de securitate națională, doar Telegram, fără site). Se pot edita direct pe GitHub; testele rulează la fiecare modificare.",
+  "titlu": "Santinela Moldovei",
+  "telegram_chat_id": "-1004449657286",
+  "admin_chat_id": "-1005878797474",
+  "_nota_canale": "telegram_chat_id = canalul principal (doar buletinul aprobat). admin_chat_id = canalul privat de ciorne (ciorne cu butoane, alerte, surse noi). Trebuie să fie diferite.",
+  "bot_id": "9234223161",
+  "_nota_bot": "Partea dinaintea „:” din tokenul botului (secretul TELEGRAM_BOT_TOKEN, același ca la monitorul de sancțiuni). Dacă tokenul nu începe cu acest număr, rularea se oprește.",
+  "model": "claude-sonnet-5-5",
+  "fereastra_ore": 24,
+  "max_articole": 30,
+  "max_rezumat": 700,
+  "max_subiecte": 3,
+  "max_caractere": 900,
+  "max_surse_noi": 5,
+  "ciorna_expira_ore": 30,
+  "_nota_expira": "O ciornă neaprobată în acest interval nu mai poate fi publicată (ar repeta știrile din buletinul de a doua zi).",
+  "termeni_moldova": [
+    "Republica Moldova", "R. Moldova", "Moldova", "Moldovei", "moldovean",
+    "Chișinău", "Tiraspol", "Transnistria", "Găgăuzia", "Comrat", "Bălți",
+    "Bender", "Tighina", "Maia Sandu", "Igor Grosu", "Krasnoselski",
+    "Nistru", "Prut"
+  ],
+  "termeni_securitate": [
+    "securitate națională", "securitatea statului", "securitate cibernetică",
+    "atac cibernetic", "infrastructură critică", "serviciul de informații și securitate",
+    "servicii de informații", "spionaj", "contrainformații", "ingerință externă",
+    "interferență externă", "dezinformare", "război hibrid", "amenințare hibridă",
+    "dronă", "drone", "spațiul aerian", "rachetă", "rachete", "armament", "muniție",
+    "forțe armate", "armata națională", "ministerul apărării", "apărare națională",
+    "trecere ilegală a frontierei", "încălcarea frontierei", "incident la frontieră",
+    "poliția de frontieră", "terorism", "sabotaj", "criminalitate organizată",
+    "separatist", "securitate energetică", "reziliență societală", "militar"
+  ],
+  "_nota_termeni": "Un articol intră în analiză doar dacă titlul sau rezumatul conține cel puțin un termen din fiecare listă (fără diferențe de diacritice sau majuscule, doar cuvinte întregi)."
+}
