@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 08.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 08.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-08 | stire | [Iurie Leancă este la București. Îl poate aduce Chișinăul înapoi?](https://www.rfi.fr/ro/republica-moldova/20261208-iurie-leanc%C4%83-este-la-bucure%C8%99ti-%C3%AEl-poate-aduce-chi%C8%99in%C4%83ul-%C3%AEnapoi) | RFI | — |
+| 2026-12-08 | telegram (neverificat) | [🧐️ Despre cine a fost cu adevărat Iurie Leancă în aventurile sale politice.](https://t.me/observatorul/17529) | Telegram · Observatorul | — |
 | 2026-12-07 | stire | [Chișinăul cere Interpolului să-l dea în căutare internațională pe Iurie Leancă](https://mlive.md/2026/12/chisinaul-cere-interpolului-sa-l-dea-in-cautare-internationala-pe-iurie-leanca/) | Mlive.md | — |
 | 2026-12-07 | stire | [Dosarul lui Iurie Leancă, transmis către Interpol pentru emiterea unei notificări roșii](https://ipn.md/dosarul-lui-iurie-leanca-transmis-catre-interpol-pentru-emiterea-unei-notificari-rosii/) | ipn.md | — |
 | 2026-12-07 | stire | [„Nu mă ascund nici acum”. Iurie Leancă dezvăluie unde se află](https://ea.md/nu-ma-ascund-nici-acum-iurie-leanca-dezvaluie-unde-se-afla/) | EA.md | — |

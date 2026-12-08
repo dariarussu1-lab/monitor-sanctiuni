@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 08.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 08.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-08 | telegram (neverificat) | [Evghenia Guțul — a fost și rămâne singurul Bașcan legitim al Găgăuziei. „Victoria” nu recunoaștem rezultatele alegerilor care au avut loc.](https://t.me/salutmd/39561) | Telegram · Salut Молдова! | — |
 | 2026-12-07 | sanctiune | [UE · Lista consolidată (FSF): modificare (Marina Tauberová)]() | UE · Lista consolidată (FSF) | — |
 | 2026-12-07 | telegram (neverificat) | [Marina Tauber, fosta deputată a parlamentului:](https://t.me/canal5_md/63567) | Telegram · Canal5 | — |
 | 2026-12-06 | stire | [Alegerile din Moldova din 2025 au fost organizate de Bruxelles, a spus Tauber](https://worldinform.ru/articles/id-vyborami-v-moldavii-v-2025-godu-dirizhiroval-bryussel-zajavila-tauber.html) | The World Inform | — |
