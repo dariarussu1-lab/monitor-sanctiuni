@@ -686,6 +686,7 @@ def feed_urls(src, persons, state=None):
 # se țin minte în stare, ca același titlu să nu fie tradus de două ori.
 RO_MARKERS = re.compile(r"[ăâîșțşţ]|\b(și|si|de|la|în|in|cu|pe|din|pentru|despre|că|nu|este|a fost)\b", re.I)
 TR_PER_RUN = 60
+TR_MAX_CYR = 12  # încercări pentru un titlu din dosar în chirilică (~3 zile de rulări), apoi renunță
 _TR_COUNT = [0]
 
 
@@ -2125,7 +2126,11 @@ def translate_mentions(state, matcher, limit=25):
                 # traducere tăiată dintr-o rulare anterioară: revine titlul original și se traduce din nou
                 x["titlu"] = x.pop("titlu_original")
                 files[f][1] = True
-            if x.get("titlu_original") or x.get("tr_incercari", 0) >= 3 or not needs_ro(x.get("titlu", "")):
+            # 08.12.2026: un titlu în chirilică are sigur nevoie de traducere: după 3 eșecuri trecătoare (Google/Haiku)
+            # rămânea definitiv în rusă (ex. Canal5 despre Plahotniuc, 07.12). Limita mică rămâne doar pentru
+            # titlurile fără chirilică (de obicei deja în română, fără diacritice).
+            cap = TR_MAX_CYR if is_cyrillic(x.get("titlu", "")) else 3
+            if x.get("titlu_original") or x.get("tr_incercari", 0) >= cap or not needs_ro(x.get("titlu", "")):
                 continue
             todo.append((str(x.get("data", "")), f, x))
     todo.sort(key=lambda t: t[0])

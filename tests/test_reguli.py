@@ -411,6 +411,17 @@ for _ in range(4):
 _dp = [x for x in m.load_json(_pa, []) if x["link"] == "https://x.md/dp"][0]
 check("după 3 încercări nu mai ocupă locul altor titluri", _dp.get("tr_incercari"), 3)
 check("toate titlurile rusești ajung traduse", sum(1 for x in m.load_json(_pa, []) if not x["titlu"].startswith("RO ") and x["link"] != "https://x.md/dp"), 0)
+# (08.12) un titlu rusesc cu 3 eșecuri trecătoare nu rămâne definitiv netradus
+m.save_json(_pb, [{"data": "2026-12-07", "tip": "telegram", "titlu": "По делу Плахотнюка проходит заседание",
+                   "link": "https://t.me/canal5ru/78125", "publicatie": "x", "tr_incercari": 3}])
+m._TR_COUNT[0] = 0
+m.translate_mentions(_st, type("M", (), {"persons": []})())
+check("titlul rusesc cu 3 eșecuri trecătoare e reîncercat și tradus", m.load_json(_pb, [])[0]["titlu"].startswith("RO "), True)
+m.save_json(_pb, [{"data": "2026-12-07", "tip": "telegram", "titlu": "По делу Плахотнюка проходит заседание",
+                   "link": "https://t.me/canal5ru/78125", "publicatie": "x", "tr_incercari": m.TR_MAX_CYR}])
+m._TR_COUNT[0] = 0
+m.translate_mentions(_st, type("M", (), {"persons": []})())
+check("după limita pentru chirilică nu mai e reîncercat", m.load_json(_pb, [])[0].get("tr_incercari"), m.TR_MAX_CYR)
 for _p in (_pa, _pb):
     os.remove(_p)
     os.remove(_p[:-5] + ".md") if os.path.exists(_p[:-5] + ".md") else None
