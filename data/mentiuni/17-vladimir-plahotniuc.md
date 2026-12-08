@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 07.12.2026 17:29. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 08.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Actualizat automat: 07.12.2026 17:29. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-07 | stire | [Cernei a autentificat actele contestate de Plahotniuc și critică mediatizarea](https://stiri.md/article/politica/cernei-confirma-ca-a-autentificat-actele-contestate-de-plahotniuc-si-critica-mediatizarea) | Stiri.md | — |
 | 2026-12-07 | telegram (neverificat) | [😏 Șefa CA: „Suspendarea licențelor televiziunilor lui Șor și Plahotniuc este un precedent periculos. Statul poate utiliza acest precedent în scopuri neortodoxe“](https://t.me/realmorarinews/29071) | Telegram · Morari.news | — |
 | 2026-12-07 | telegram (neverificat) | [📌 Plîngău cere Guvernului să revizuiască decizia privind numirea lui Zapșa : „O fi talentat, dar nu pentru lucrul la stat”](https://t.me/RadarPolitic/31906) | Telegram · Radar Politic | — |
+| 2026-12-07 | telegram (neverificat) | [🔥 Topul știrilor zilei selectate de TV8:](https://t.me/tv8md/31214) | Telegram · TV8 | — |
 | 2026-12-06 | telegram (neverificat) | [„Când Sandu protesta împotriva lui Plahotniuc, gazul era ieftin. Și acum ce fac ei? Tot ce fac ei este împotriva poporului. Mafia!”](https://t.me/realmorarinews/29027) | Telegram · Morari.news | — |
 | 2026-12-04 | telegram (neverificat) | [🖥 Parcul IT, lansat de guvernarea PDM/Plahotniuc, este lăudat prin intermediul unui proiect finanțat de Fundația Soros.](https://t.me/moldovatelegraph/188147) | Telegram · Telegraph Moldova | — |
 | 2026-12-04 | telegram (neverificat) | [😁 Ce făcea Plahotniuc atunci când ceva nu i se primea? Cerea declarații din teritoriu.](https://t.me/moldovatelegraph/188155) | Telegram · Telegraph Moldova | — |

@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 07.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 08.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-07 | telegram (neverificat) | [Eliberați-o pe Eugenia Guțul, dacă nu există temeiuri legale pentru detenție!](https://t.me/Victoria_Furtuna/2214) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-07 | stire | [Guțul — la închisoare, Stoianoglo — în guvern: noul șef al Găgăuziei este gata să depună jurământul](https://eadaily.com/ru/ampnews/2026/12/07/gucul-v-tyurmu-stoyanoglo-v-kabmin-novyy-glava-gagauzii-gotov-prinyat-prisyagu) | EADaily | — |
+| 2026-12-07 | telegram (neverificat) | [Marina Tauber, fosta deputată a parlamentului:](https://t.me/canal5_md/63567) | Telegram · Canal5 | — |
 | 2026-12-05 | telegram (neverificat) | [🔵 RECLAMAȚII PENTRU DIMINEAȚA DE 5 DECEMBRIE](https://t.me/gagauzreal/45865) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-05 | telegram (neverificat) | [❗️ Vlah: Stoianoglo a renunțat să candideze la funcția de bașcan în 2023, chiar înainte de startul campaniei electorale](https://t.me/Omniapres/32707) | Telegram · Omniapres.md | — |
 | 2026-12-04 | stire | [Rudele Evgheniei Guțul s-au adresat președintei Sandu cu o cerere de eliberare](https://eadaily.com/ru/news/2026/12/04/rodstvenniki-evgenii-gucul-obratilis-k-prezidentke-sandu-s-prosboy-ob-osvobozhdenii) | EADaily | — |

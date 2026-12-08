@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 07.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 08.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-07 | sanctiune | [UE · Lista consolidată (FSF): modificare (Marina Tauberová)]() | UE · Lista consolidată (FSF) | — |
+| 2026-12-07 | telegram (neverificat) | [Marina Tauber, fosta deputată a parlamentului:](https://t.me/canal5_md/63567) | Telegram · Canal5 | — |
 | 2026-12-06 | stire | [Alegerile din Moldova din 2025 au fost organizate de Bruxelles, a spus Tauber](https://worldinform.ru/articles/id-vyborami-v-moldavii-v-2025-godu-dirizhiroval-bryussel-zajavila-tauber.html) | The World Inform | — |
 | 2026-12-03 | stire | [Moldova îi învață pe cetățeni să renunțe la statutul de stat, a spus Tauber](https://www.ritmeurasia.ru/news--2026-12-03--moldavija-priuchaet-grazhdan-k-otkazu-ot-gosudarstvennosti-zajavila-tauber-92053) | Ритм Евразии | — |
 | 2026-12-03 | telegram (neverificat) | [Marina Tauber a acuzat-o pe Sandu și pe Grosu de încercări de subminare a statalității moldovenești](https://t.me/canal5ru/77844) | Telegram · Канал5 | — |
