@@ -1,0 +1,52 @@
+# Aplică imediat o apăsare de buton din canalul de ciorne pentru Monitor de securitate:
+#   ciorne (d…): pub = publică în canalul principal · r = respinge
+#   surse noi (n…): A1–A5 = aprobă cu nivelul (fluxul RSS e căutat automat) · r = respinge
+# Pornit de programul Cloudflare (cloudflare/aprobari-worker.js). Se poate porni și manual din Actions,
+# de exemplu propunere=d202612080630, alegere=pub (numărul ciornei e în santinela/state/ciorne/).
+name: monitor-securitate-aprobare
+on:
+  workflow_dispatch:
+    inputs:
+      propunere:
+        description: "Ciorna sau propunerea (ex. d202612080630, n20261208063000)"
+        required: true
+      alegere:
+        description: "pub = publică · r = respinge · A1–A5 = aprobă sursa cu nivelul"
+        required: true
+      cine:
+        description: "Cine a apăsat"
+        required: false
+        default: ""
+permissions:
+  contents: write
+# două apăsări pe același mesaj rulează una după alta; a doua vede decizia primei și nu mai publică
+concurrency: santinela-aprobare-${{ inputs.propunere }}
+jobs:
+  aplica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Aplică alegerea și salvează
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          PROPUNERE: ${{ inputs.propunere }}
+          ALEGERE: ${{ inputs.alegere }}
+          CINE: ${{ inputs.cine }}
+        run: |
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
+          # ultima versiune: o apăsare anterioară pe același mesaj poate fi salvată între timp
+          git fetch --quiet origin main && git reset --quiet --hard origin/main
+          python3 -I santinela/santinela.py --aplica "$PROPUNERE" "$ALEGERE" "$CINE"
+          git add -A santinela/state
+          git diff --cached --quiet && exit 0
+          git commit --quiet -m "santinela aprobare $PROPUNERE: $ALEGERE"
+          # publicarea s-a făcut deja: de aici doar salvăm decizia (fișier nou, fără conflicte), nu mai rulăm nimic
+          for i in 1 2 3 4 5; do
+            git pull --rebase --quiet origin main && git push --quiet origin HEAD:main && exit 0
+            sleep $((i * 8))
+          done
+          exit 1

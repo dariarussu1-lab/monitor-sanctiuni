@@ -9,11 +9,23 @@
 //   TELEGRAM_BOT_TOKEN  tokenul botului (același ca în GitHub)
 //   GITHUB_TOKEN        cheia „cron monitor” (github_pat_…, permisiunea Actions: Read and write)
 // Pornire: deschideți o dată în browser adresa programului + /porneste.
+// 08.12.2026: același bot și același canal de ciorne servesc și Monitorul de securitate națională (folderul santinela/). Butoanele ei
+// (ciorne d…: pub / r; surse noi n…: A1–A5 / r) pornesc workflow-ul „santinela-aprobare” în loc de „aprobare”.
+// După ce înlocuiți codul în Cloudflare, nu e nevoie de /porneste din nou.
 // Oprire (revenire la aplicarea la rularea următoare): adresa + /opreste?cheie=<primele 12 caractere din tokenul botului>.
 
 const REPO = "dariarussu1-lab/monitor-sanctiuni";
 const ADMIN_CHAT = "-1005878797474"; // canalul privat de ciorne (admin_chat_id din config.json)
-const LABEL = { a: "✅ Aprobată", r: "❌ Respinsă", A1: "✅ A1", A2: "✅ A2", A3: "✅ A3", A4: "✅ A4", A5: "✅ A5" };
+const LABEL = { a: "✅ Aprobată", r: "❌ Respinsă", A1: "✅ A1", A2: "✅ A2", A3: "✅ A3", A4: "✅ A4", A5: "✅ A5",
+                pub: "✅ Publicare" };
+
+// propunere → workflow-ul care o aplică (null = apăsare necunoscută)
+function workflowFor(choice, tok) {
+  if (/^[ps]\d{1,6}$/.test(tok) && choice !== "pub") return "aprobare.yml";       // monitorul de sancțiuni
+  if (/^d\d{12,14}$/.test(tok) && (choice === "pub" || choice === "r")) return "santinela-aprobare.yml";
+  if (/^n\d{12,14}$/.test(tok) && choice !== "pub" && choice !== "a") return "santinela-aprobare.yml";
+  return null;
+}
 
 async function secretOf(token) {
   const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("aprobari:" + token));
@@ -75,12 +87,13 @@ export default {
       await answer("Alegerea a fost deja trimisă și se aplică în aproximativ un minut.");
       return new Response("ok");
     }
-    if (!LABEL[choice] || !/^[ps]\d{1,6}$/.test(tok || "")) {
+    const wf = LABEL[choice] ? workflowFor(choice, tok || "") : null;
+    if (!wf) {
       await answer("");
       return new Response("ok");
     }
     const who = ((cq.from || {}).first_name || "").slice(0, 60);
-    const d = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/aprobare.yml/dispatches`, {
+    const d = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${wf}/dispatches`, {
       method: "POST",
       headers: {
         Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json",
