@@ -38,9 +38,6 @@ Repo: `dariarussu1-lab/monitor-sanctiuni` (doar `gh api`, REST). Scrie totul în
 4. **Starea surselor** în `state/state.json`: fluxuri care nu răspund de mai multe rulări, EUR-Lex/Cellar, liste oficiale goale.
 5. **PR-uri deschise** (`.../pulls?state=open`): nu dubla o reparație deja propusă; un PR cu eticheta `reparatie-automata` rămas neîmbinat (termen depășit) se repornește cu pasul 3.4, dacă e încă înainte de termen.
 6. Raportul `data/rapoarte/linkuri.md`, dacă e mai nou decât analiza precedentă.
-7. **Monitorul de securitate** (`santinela/`, workflow-urile `santinela` și `santinela-aprobare`): rulările eșuate, `python3 -I santinela/tests/test_santinela.py`,
-   ciorne rămase nedecise, fluxuri din `santinela/feeds.txt` care nu răspund de mai multe zile (vezi `santinela/state/stare.json`).
-   Reparațiile automate sunt permise doar în `santinela/santinela.py` și `santinela/tests/`; `santinela/config.json` și `feeds.txt` cer aprobarea ei.
 
 Notă: containerul nu are acces la site-urile surselor (proxy 403). Nu concluziona că o sursă e căzută doar pentru că nu
 o poți deschide tu; folosește jurnalele Actions și `state/`.
