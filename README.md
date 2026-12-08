@@ -85,6 +85,13 @@ Un singur mesaj-sinteză per rulare (`"mode": "digest"`), sau câte un mesaj per
 - Dacă trimiterea în Telegram eșuează, starea nu se salvează, deci noutățile se retrimit la rularea următoare.
 - Pentru nume frecvente (Victor Petrov, Iurii Cuznețov) știrile trebuie să conțină și un cuvânt de context (Găgăuzia, Comrat, „Renaștere” etc.), configurabil în `persons.json` → `context_required`.
 
+## Buletinul lunar OSINT „Buletin Informativ: Monitorul Sancțiunilor RM” (din 08.12.2026)
+- Pe 1 ale lunii, după sumarul lunar, `buletin.py` face un PDF de uz intern pentru luna precedentă, în stilul buletinului model „The Feed”, și îl trimite **doar în canalul de ciorne**, cu o fișă de verificare automată. Nu ajunge în canalul public.
+- Structura: Pe scurt (Nou/Actualizare), Evaluare RAV cu probabilități și încredere, subiecte numerotate pe secțiuni (liste, justiție, politic, bunuri și rețele, spațiul informațional, internațional), calendar, puncte deschise, anexe (atenția presei, legenda A1–A5, toate materialele lunii).
+- Textul îl scrie Claude (rav_model) doar din știrile lunii; tabelele (liste oficiale, desemnări datate, Telegram, presa de stat rusă) sunt calculate fără AI. Verificarea semnalează trimiteri greșite, cifre care nu apar în sursă, „condamnat” fără sursă, căi de atac la dizolvări, calificări ale persoanelor.
+- Modificările din liste nu se iau din dosare (acolo apar și prima citire a entităților nou monitorizate și reordonări tehnice), ci din datele de desemnare din listele oficiale.
+- Manual: Actions → monitor-sanctiuni → Run workflow → „buletin-lunar”. Setări în config.json → „buletin”. Fișierele: data/rapoarte/buletin/.
+
 ## Analiza critică automată (din 03.12.2026)
 O dată pe zi, la 06:45 ora Chișinăului (cu 30 de minute înainte de prima postare), o sarcină programată Claude
 verifică proiectul, repară singură bugurile clare printr-un PR îmbinat automat de workflow-ul **auto-imbinare** (doar cod și teste, doar dacă workflow-ul **verificare** trece)

@@ -25,4 +25,6 @@ echo "=== a doua rulare ==="
 mk v2; python3 -I $D/../monitor.py --config $T/config.json --state $T/state.json --dry-run
 echo "=== reguli: nume, propuneri, ciornă ==="
 python3 -I $D/test_reguli.py
+echo "=== buletin lunar: verificarea automată ==="
+python3 -I $D/test_buletin.py
 rm -rf $T

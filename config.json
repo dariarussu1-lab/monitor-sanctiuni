@@ -376,5 +376,11 @@
       ],
       "_nota": "Adăugată la 02.12.2026 la cererea utilizatoarei. Sursă oficială a R. Moldova; orice rând nou e semnalat. Dacă pagina are sub 20 de rânduri de text (se încarcă prin JavaScript), apare o alertă în canalul privat și trebuie găsită adresa directă a listei."
     }
-  ]
+  ],
+  "buletin": {
+    "_ce_este": "Buletinul lunar OSINT (PDF, uz intern), trimis pe 1 ale lunii DOAR în canalul de ciorne. titlu = numele buletinului; descrieri_max = câte articole își descarcă descrierea (mai multe = analiză mai bogată). Modelul Claude = rav_model.",
+    "titlu": "Monitorul Sancțiunilor RM",
+    "descrieri_max": 150,
+    "adresa_site": "https://monitor-sanctiuni.pages.dev"
+  }
 }
