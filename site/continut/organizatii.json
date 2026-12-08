@@ -2831,7 +2831,8 @@
   "rezumat": "Firmă din Chișinău (IDNO 1023600020550, înființată la 27.04.2023), sancționată de SUA la 08.12.2026 în regimul privind Iranul. Potrivit Trezoreriei SUA, a operat petrolierul BELLA 1, sechestrat de Garda de Coastă a SUA în ianuarie 2026.",
   "motiv_monitorizare": "Firmă moldovenească sancționată de SUA, legată de Alina Samson și de rețeaua lui Viktor Baranskyi. Se urmăresc sancțiunile, lichidarea și relatările despre petroliere; afirmațiile sunt redate ca motivări.",
   "legat_de": [
-   "33-alina-samson"
+   "33-alina-samson",
+   "35-viktor-baranskyi"
   ],
   "date_identificare": [
    [
@@ -2932,6 +2933,12 @@
     "ev": "Verstka (23.12.2024) și Trezoreria SUA (08.12.2026) o leagă pe Alina Samson de Zolos Shipping."
    },
    {
+    "t": "35-viktor-baranskyi",
+    "r": "deținută sau controlată de",
+    "d": 1,
+    "ev": "Trezoreria SUA (08.12.2026): Zolos Shipping este deținută sau controlată de Viktor Baranskyi ori a acționat în numele lui."
+   },
+   {
     "t": "sua",
     "r": "sancționată (08.12.2026)",
     "d": 1,
@@ -2939,7 +2946,8 @@
    }
   ],
   "roluri": {
-   "33-alina-samson": "Fondatoare și administratoare, potrivit Verstka; sancționată de SUA (08.12.2026)"
+   "33-alina-samson": "Fondatoare și administratoare, potrivit Verstka; sancționată de SUA (08.12.2026)",
+   "35-viktor-baranskyi": "Deținătorul sau controlorul firmei, potrivit Trezoreriei SUA; sancționat de SUA (08.12.2026)"
   }
  },
  {

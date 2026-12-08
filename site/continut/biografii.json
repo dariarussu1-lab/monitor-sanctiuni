@@ -3511,5 +3511,119 @@
     }
    ]
   }
+ ],
+ "35-viktor-baranskyi": [
+  {
+   "data": "07.05.1985",
+   "text": "Se naște la Odesa, potrivit listei OFAC.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "OFAC — modificările listei SDN din 08.12.2026",
+     "url": "https://ofac.treasury.gov/recent-actions/20261208"
+    }
+   ]
+  },
+  {
+   "data": "2005–2008",
+   "text": "Lucrează într-o filială a Industrial Carriers, firma tatălui său; potrivit unei instanțe din SUA citate de Verstka, în 2008 controla activitatea zilnică a companiei, care a intrat în faliment în octombrie 2008.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Verstka — „Cum funcționează flota din umbră”, 23.12.2024",
+     "url": "https://verstka.media/kak-ustroen-tenevoy-flot-vezuschiy-neft-v-obhod-sankciy"
+    },
+    {
+     "titlu": "PlainSite — dosarul de faliment Industrial Carriers (SUA)",
+     "url": "https://www.plainsite.org/dockets/download.html?id=184272057&z=9b70ffb5"
+    }
+   ]
+  },
+  {
+   "data": "2019",
+   "text": "Candidează la Rada Supremă a Ucrainei din partea partidului „Platforma de opoziție — Pentru viață”, potrivit Verstka.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Verstka — „Cum funcționează flota din umbră”, 23.12.2024",
+     "url": "https://verstka.media/kak-ustroen-tenevoy-flot-vezuschiy-neft-v-obhod-sankciy"
+    },
+    {
+     "titlu": "RBC Ucraina — candidații la Rada Supremă, 2019",
+     "url": "https://www.rbc.ua/rus/news/shvatka-okruga-poydet-radu-mazhoritarke-harkove-1559583646.html"
+    }
+   ]
+  },
+  {
+   "data": "2021",
+   "text": "Firma ucraineană Fides Ship Management, legată de el potrivit Verstka, este sancționată de SUA pentru exportul de petrol venezuelean.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Verstka — „Cum funcționează flota din umbră”, 23.12.2024",
+     "url": "https://verstka.media/kak-ustroen-tenevoy-flot-vezuschiy-neft-v-obhod-sankciy"
+    },
+    {
+     "titlu": "TradeWinds — SUA sancționează nave pentru petrolul venezuelean (2021)",
+     "url": "https://www.tradewindsnews.com/tankers/us-hits-out-at-venezuela-again-with-six-ships-caught-in-its-sights/2-1-947645"
+    }
+   ]
+  },
+  {
+   "data": "februarie 2023",
+   "text": "Presa ucraineană relatează că președintele Ucrainei i-a retras cetățenia; motivul formal ar fi pașaportul rusesc.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "UNIAN (Telegram) — retragerea cetățeniei ucrainene, februarie 2023",
+     "url": "https://t.me/uniannet/88610"
+    },
+    {
+     "titlu": "Verstka — „Cum funcționează flota din umbră”, 23.12.2024",
+     "url": "https://verstka.media/kak-ustroen-tenevoy-flot-vezuschiy-neft-v-obhod-sankciy"
+    }
+   ]
+  },
+  {
+   "data": "mai 2023",
+   "text": "Ucraina sancționează cel puțin nouă firme offshore și rusești din rețeaua lui, potrivit Verstka.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Verstka — „Cum funcționează flota din umbră”, 23.12.2024",
+     "url": "https://verstka.media/kak-ustroen-tenevoy-flot-vezuschiy-neft-v-obhod-sankciy"
+    },
+    {
+     "titlu": "Președinția Ucrainei — decretul de sancțiuni, mai 2023",
+     "url": "https://www.president.gov.ua/storage/j-files-storage/01/18/93/60a92840f96336718786519e0f9bc2c9_1683913869.doc"
+    }
+   ]
+  },
+  {
+   "data": "decembrie 2025 – ianuarie 2026",
+   "text": "Petrolierul BELLA 1, legat de rețeaua lui potrivit Trezoreriei SUA, este urmărit și sechestrat de Garda de Coastă a SUA în Atlanticul de Nord.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Trezoreria SUA — comunicatul din 08.12.2026 (rețeaua Baranskyi)",
+     "url": "https://home.treasury.gov/news/press-releases/sb0706"
+    }
+   ]
+  },
+  {
+   "data": "08.12.2026",
+   "text": "Trezoreria SUA îl sancționează (E.O. 13902) pentru operațiuni în sectorul petrolier al Iranului, împreună cu rudele și firmele rețelei.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Trezoreria SUA — comunicatul din 08.12.2026 (rețeaua Baranskyi)",
+     "url": "https://home.treasury.gov/news/press-releases/sb0706"
+    },
+    {
+     "titlu": "OFAC — modificările listei SDN din 08.12.2026",
+     "url": "https://ofac.treasury.gov/recent-actions/20261208"
+    }
+   ]
+  }
  ]
 }
