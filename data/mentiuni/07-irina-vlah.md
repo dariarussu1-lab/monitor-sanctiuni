@@ -1,10 +1,15 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 08.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 08.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-08 | telegram (neverificat) | [Ani de zile am vorbit despre achiziţii publice netransparente şi inutile la Ministerul Apărării. Iată că percheziţiile de astăzi vin să confirme că am avut dreptate. O bună parte d…](https://t.me/irinavlahofficial/4215) | Telegram · Irina Vlah | — |
+| 2026-12-08 | stire | [VIDEO Irina Vlah califică drept scandaloasă decizia CSJ privind dreptul de folosință asupra lăcașurilor de cult](https://telegraph.md/video-irina-vlah-califica-drept-scandaloasa-decizia-csj-privind-dreptul-de-folosinta-asupra-lacasurilor-de-cult/) | telegraph.md | — |
+| 2026-12-08 | stire | [Irina Vlah: Conducerea Ministerului Apărării trebuie demisă in corpore şi demarate ample investigaţii](https://realitatea.md/irina-vlah-conducerea-ministerului-apararii-trebuie-demisa-in-corpore-si-demarate-ample-investigatii/) | Realitatea.md | — |
+| 2026-12-08 | stire | [Irina Vlah: Soarta bisericilor trebuie să fie hotărâtă de credincioșii înșiși. Referendumurile locale sunt singurul mod de a evita conflictele](https://www.md.kp.media/daily/277839.4/5339559/) | MD.KP.MEDIA | — |
+| 2026-12-08 | telegram (neverificat) | [Curtea Supremă de Justiție a luat o decizie scandaloasă împotriva Bisericii. Acum, Mitropolia Moldovei este lipsită de dreptul exclusiv de folosință asupra bisericilor care au stat…](https://t.me/irinavlahofficial/4217) | Telegram · Irina Vlah | — |
+| 2026-12-08 | telegram (neverificat) | [Câțiva funcționari vor fi făcuți ispășitori, adevărații vinovați vor scăpa de răspundere, iar schemele de corupție vor continua să funcționeze](https://t.me/rusputnikmd_2/53174) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-07 | telegram (neverificat) | [Vara anului 2025. Împreună cu partenerii din bloc discutăm lista comună pentru alegerile parlamentare. Fiecare partid avea propria viziune despre cum ar trebui să arate aceasta.](https://t.me/irinavlahofficial/4212) | Telegram · Irina Vlah | — |
 | 2026-12-07 | telegram (neverificat) | [🇲🇩 Irina Vlah: Partenerii internaționali ar fi cerut Chișinăului să-și schimbe atitudinea față de Găgăuzia](https://t.me/rodicacravcenco7zile/5540) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-07 | telegram (neverificat) | [M-am obișnuit cu loviturile politice. Mult mai greu este să vezi cum josenia și nedreptatea îi rănesc copilul.](https://t.me/irinavlahofficial/4213) | Telegram · Irina Vlah | — |

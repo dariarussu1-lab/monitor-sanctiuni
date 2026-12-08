@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "518481a3963e",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-08 15:21 UTC",
+ "_actualizat": "2026-12-08 20:19 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1924,6 +1924,17 @@
   ],
   "narative": []
  },
+ "https://realitatea.md/irina-vlah-conducerea-ministerului-apararii-trebuie-demisa-in-corpore-si-demarate-ample-investigatii/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://realitatea.md/lozovan-nesterovschi-si-pinzari-s-ar-afla-in-continuare-in-regiunea-transnistreana-afirma-ministra-afacerilor-interne/": {
   "ton": "neu",
   "incredere": 0.8,
@@ -2180,6 +2191,14 @@
   ],
   "narative": []
  },
+ "https://t.me/RadarPolitic/31925": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/Ungureanu112/50712": {
   "ton": "neg",
   "incredere": 0.6,
@@ -2399,6 +2418,18 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/canal5_md/63637": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "corupție",
+   "Militar",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/canal5ru/77844": {
   "ton": "neu",
@@ -2658,6 +2689,17 @@
   "subiecte": [
    "Militar",
    "corupție",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/irinavlahofficial/4217": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Altele",
    "Politic"
   ],
   "narative": [
@@ -3044,6 +3086,29 @@
   ],
   "narative": []
  },
+ "https://t.me/rusputnikmd_2/53173": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "corupție",
+   "Militar",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/rusputnikmd_2/53174": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "corupție",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
   "incredere": 0.8,
@@ -3185,6 +3250,17 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://telegraph.md/video-irina-vlah-califica-drept-scandaloasa-decizia-csj-privind-dreptul-de-folosinta-asupra-lacasurilor-de-cult/": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Altele",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://theins.ru/news/299557": {
   "ton": "neg",
@@ -4030,6 +4106,15 @@
   "ton": "neu",
   "incredere": 0.9,
   "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.md.kp.media/daily/277839.4/5339559/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Altele",
    "Politic"
   ],
   "narative": []

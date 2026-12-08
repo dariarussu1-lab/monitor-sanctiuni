@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 08.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 08.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-08 | stire | [Aur contra petrol rusesc: Rețeaua lui Șor, folosită de Moscova pentru a-și extinde influența în Africa](http://tv8.md/2026/12/08/aur-contra-petrol-rusesc-reteaua-lui-sor-folosita-de-moscova-pentru-a-si-extinde-influenta-in-africa/314028) | TV8.md | — |
 | 2026-12-08 | stire | [Sistemul A7, gestionat de Ilan Șor, ar fi fost utilizat de Kremlin pentru eludarea sancțiunilor și extinderea relațiilor comerciale](https://www.jurnaltv.md/news/f43025de46c28a5e/sistemul-a7-gestionat-de-ilan-sor-ar-fi-fost-utilizat-de-kremlin-pentru-eludarea-sanctiunilor-si-extinderea-relatiilor-comerciale.html) | JurnalTV | — |
+| 2026-12-08 | telegram (neverificat) | [🇲🇩 🇱🇹 🇪🇺 Guvernul de la Chișinău ridică ștacheta în negocierile de aderare la UE: 10 capitole închise în prima jumătate a anului 2027 și până la 25 până la sfârșitul anului. Tofan,…](https://t.me/RadarPolitic/31925) | Telegram · Radar Politic | — |
 | 2026-12-07 | sanctiune | [UE · Lista consolidată (FSF): modificare (Ilan Mironovich SHOR)]() | UE · Lista consolidată (FSF) | — |
 | 2026-12-07 | stire | [Oligarhul moldovean fugar Șor a discutat cu autoritățile din Ghana schimbul de petrol rusesc pe aur,](https://www.ukr.net/ru/news/details/world/120869963.html) | Ukr.net | — |
 | 2026-12-07 | telegram (neverificat) | [Eliberați-o pe Eugenia Guțul, dacă nu există temeiuri legale pentru detenție!](https://t.me/Victoria_Furtuna/2214) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |

@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Rețeaua A7
 
-Actualizat automat: 08.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 08.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-08 | stire | [Sistemul A7, gestionat de Ilan Șor, ar fi fost utilizat de Kremlin pentru eludarea sancțiunilor și extinderea relațiilor comerciale](https://www.jurnaltv.md/news/f43025de46c28a5e/sistemul-a7-gestionat-de-ilan-sor-ar-fi-fost-utilizat-de-kremlin-pentru-eludarea-sanctiunilor-si-extinderea-relatiilor-comerciale.html) | JurnalTV | — |
+| 2026-12-08 | telegram (neverificat) | [🇲🇩 🇱🇹 🇪🇺 Guvernul de la Chișinău ridică ștacheta în negocierile de aderare la UE: 10 capitole închise în prima jumătate a anului 2027 și până la 25 până la sfârșitul anului. Tofan,…](https://t.me/RadarPolitic/31925) | Telegram · Radar Politic | — |
 | 2026-12-07 | stire | [Aur în schimbul petrolului în valoare de 5 miliarde de dolari: Moscova, prin compania A7 a lui Ilan Șor, a propus Ghanei o schemă de ocolire a sancțiunilor](https://repost.news/news/149905-zoloto_v_obmen_na_neftj_na_5_milliardov_dollarov_moskva_cherez_kompaniju_a7_ilana_shora_predlohila_gane_shemu_obhoda_sanktsij) | Портал РЕПОСТ | — |
 | 2026-12-04 | sanctiune | [UE · Lista consolidată (FSF): adăugare (Societate cu răspundere limitată Old Vector)]() | UE · Lista consolidată (FSF) | — |
 | 2026-12-04 | sanctiune | [SUA · OFAC SDN: adăugare (A7 LIMITED LIABILITY COMPANY)](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54628) | SUA · OFAC SDN | [sanctionssearch.ofac.treas.gov](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54628) |
