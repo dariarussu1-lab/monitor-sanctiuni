@@ -85,10 +85,10 @@ Cheia îi permite lui cron-job.org **doar** să pornească rulările din acest r
    - cu 14, 7, 3 și 1 zile înainte să expire cheia GitHub.
 4. Când faceți o cheie nouă (partea A), puneți-o în ambele cronjob-uri (antetul `Authorization`) și scrieți noua dată de expirare în `config.json`, la `"cron_key_expires"` (format `AAAA-LL-ZZ`).
 
-## Partea E: Santinela Moldovei, la 06:30 (2 minute)
+## Partea E: Monitorul de securitate națională, la 06:30 (2 minute)
 
 Repetați pașii 9–13 din partea B, cu aceste diferențe (cheia GitHub e aceeași):
-- **Title**: `Santinela`
+- **Title**: `Monitorul de securitate`
 - **URL**:
   ```
   https://api.github.com/repos/dariarussu1-lab/monitor-sanctiuni/actions/workflows/santinela.yml/dispatches

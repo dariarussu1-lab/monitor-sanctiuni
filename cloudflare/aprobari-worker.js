@@ -9,7 +9,7 @@
 //   TELEGRAM_BOT_TOKEN  tokenul botului (același ca în GitHub)
 //   GITHUB_TOKEN        cheia „cron monitor” (github_pat_…, permisiunea Actions: Read and write)
 // Pornire: deschideți o dată în browser adresa programului + /porneste.
-// 08.12.2026: același bot și același canal de ciorne servesc și Santinela Moldovei (santinela/). Butoanele ei
+// 08.12.2026: același bot și același canal de ciorne servesc și Monitorul de securitate națională (folderul santinela/). Butoanele ei
 // (ciorne d…: pub / r; surse noi n…: A1–A5 / r) pornesc workflow-ul „santinela-aprobare” în loc de „aprobare”.
 // După ce înlocuiți codul în Cloudflare, nu e nevoie de /porneste din nou.
 // Oprire (revenire la aplicarea la rularea următoare): adresa + /opreste?cheie=<primele 12 caractere din tokenul botului>.

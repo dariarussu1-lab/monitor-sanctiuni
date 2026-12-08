@@ -1,9 +1,9 @@
-# Aplică imediat o apăsare de buton din canalul de ciorne pentru Santinela:
+# Aplică imediat o apăsare de buton din canalul de ciorne pentru Monitor de securitate:
 #   ciorne (d…): pub = publică în canalul principal · r = respinge
 #   surse noi (n…): A1–A5 = aprobă cu nivelul (fluxul RSS e căutat automat) · r = respinge
 # Pornit de programul Cloudflare (cloudflare/aprobari-worker.js). Se poate porni și manual din Actions,
 # de exemplu propunere=d202612080630, alegere=pub (numărul ciornei e în santinela/state/ciorne/).
-name: santinela-aprobare
+name: monitor-securitate-aprobare
 on:
   workflow_dispatch:
     inputs:

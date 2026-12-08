@@ -1,4 +1,4 @@
-# Santinela Moldovei: buletin zilnic de securitate națională → Telegram
+# Monitor de securitate națională: buletin zilnic de securitate națională → Telegram
 
 Buletin zilnic despre securitatea națională a Republicii Moldova, **doar în Telegram, fără site**. Folosește aceleași instrumente ca monitorul de sancțiuni din acest repository: GitHub Actions, memoria în fișiere JSON salvate în git, canalul privat de ciorne cu butoane, programul Cloudflare pentru butoane, cron-job.org pentru pornire și analiza automată de dimineață.
 
@@ -34,18 +34,18 @@ Buletin zilnic despre securitatea națională a Republicii Moldova, **doar în T
 | `.github/workflows/santinela.yml` | Rularea zilnică (și manuală). |
 | `.github/workflows/santinela-aprobare.yml` | Aplicarea unei apăsări de buton. |
 
-## Pornire (o singură dată, cam 10 minute)
+## Pornire (o singură dată): vezi [GHID_MONITOR_SECURITATE.md](../GHID_MONITOR_SECURITATE.md), pas cu pas
 
 1. **Butoanele:** în Cloudflare, programul `aprobari-butoane` → **Edit code**, înlocuiți tot cu noul [cloudflare/aprobari-worker.js](../cloudflare/aprobari-worker.js) → **Deploy**. Secretele rămân aceleași; nu trebuie deschis din nou `/porneste`.
-2. **Ora:** în cron-job.org, un cronjob nou pentru 06:30 (GHID_CRON.md, partea E).
-3. **Verificare:** GitHub → Actions → **santinela** → Run workflow:
+2. **Ora:** în cron-job.org, un cronjob nou pentru 06:30 (GHID_MONITOR_SECURITATE.md, pasul 4).
+3. **Verificare:** GitHub → Actions → **monitor-securitate** → Run workflow:
    - `test-telegram`: trebuie să apară un mesaj în canalul de ciorne;
    - `ciorna-de-proba`: arată buletinul de azi în jurnalul rulării, fără să trimită nimic. Bun pentru reglarea cuvintelor-cheie;
    - `buletin`: o ciornă adevărată în canalul de ciorne.
 
 ## Bine de știut
 
-- **Botul este comun cu monitorul**, deci butoanele Santinelei merg doar prin programul Cloudflare. Dacă programul e oprit (`/opreste`), apăsările se pierd. Atunci decizia se dă manual: Actions → **santinela-aprobare** → Run workflow, cu numărul ciornei (`d…`, din mesajul de jurnal sau din `santinela/state/ciorne/`) și `pub` sau `r`.
+- **Botul este comun cu monitorul**, deci butoanele Monitorului de securitate merg doar prin programul Cloudflare. Dacă programul e oprit (`/opreste`), apăsările se pierd. Atunci decizia se dă manual: Actions → **monitor-securitate-aprobare** → Run workflow, cu numărul ciornei (`d…`, din mesajul de jurnal sau din `santinela/state/ciorne/`) și `pub` sau `r`.
 - **Cuvintele-cheie** (`termeni_moldova`, `termeni_securitate` din `config.json`) se reglează după câteva `ciorna-de-proba`. „Prut”, „Nistru” și „militar” sunt largi și pot aduce știri nerelevante.
 - **Anti-duplicarea** se face după adresa articolului, nu după eveniment. O poveste publicată ieri și actualizată azi poate reapărea.
 - **Costul Claude:** un buletin are 20–30 de rezumate scurte, deci câțiva cenți pe zi.

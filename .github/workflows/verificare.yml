@@ -18,7 +18,7 @@ jobs:
         run: python3 -m py_compile monitor.py verifica_linkuri.py extract_registry.py analiza/notifica.py site/*.py santinela/santinela.py
       - name: Teste offline ale monitorului
         run: sh tests/run_tests.sh
-      - name: Teste Santinela (buletinul de securitate)
+      - name: Teste Monitor de securitate națională (santinela/)
         run: python3 -I santinela/tests/test_santinela.py
       - name: Teste tonul știrilor (corecturi și învățare)
         run: python3 tests/test_ton.py

@@ -1,6 +1,6 @@
 {
-  "_despre": "Setările Santinelei Moldovei (buletin zilnic de securitate națională, doar Telegram, fără site). Se pot edita direct pe GitHub; testele rulează la fiecare modificare.",
-  "titlu": "Santinela Moldovei",
+  "_despre": "Setările Monitorului de securitate națională (buletin zilnic de securitate națională, doar Telegram, fără site). Se pot edita direct pe GitHub; testele rulează la fiecare modificare.",
+  "titlu": "Monitor de securitate națională",
   "telegram_chat_id": "-1004449657286",
   "admin_chat_id": "-1005878797474",
   "_nota_canale": "telegram_chat_id = canalul principal (doar buletinul aprobat). admin_chat_id = canalul privat de ciorne (ciorne cu butoane, alerte, surse noi). Trebuie să fie diferite.",

@@ -45,14 +45,14 @@ Gata. Apăsați un buton în canalul de ciorne: butoanele se schimbă pe loc în
 
 ---
 
-## Actualizare pentru Santinela (08.12.2026)
+## Actualizare pentru Monitorul de securitate (08.12.2026)
 
-Programul trimite acum și butoanele Santinelei (✅ Publică / ❌ Respinge pe ciorne, A1–A5 pe surse noi) la workflow-ul **santinela-aprobare**. Ca să intre în vigoare: pașii 4–6 de mai sus (Edit code → lipiți noul cod → Deploy). Secretele și `/porneste` rămân cum sunt.
+Programul trimite acum și butoanele Monitorului de securitate (✅ Publică / ❌ Respinge pe ciorne, A1–A5 pe surse noi) la workflow-ul **santinela-aprobare**. Ca să intre în vigoare: pașii 4–6 de mai sus (Edit code → lipiți noul cod → Deploy). Secretele și `/porneste` rămân cum sunt.
 
 ## Dacă ceva nu merge
 
 - **„Nu s-a putut trimite la GitHub (cod 401)”**: cheia GitHub e greșită sau a expirat. Faceți una nouă (GHID_CRON.md, partea A) și înlocuiți-o la pasul 9 și în cron-job.org.
 - **„Telegram a refuzat”** la pasul 12: tokenul botului e greșit. Refaceți pasul 8.
-- **Oprire** (revenire la aplicarea la rularea următoare; butoanele Santinelei nu mai funcționează atunci, vezi santinela/README.md): deschideți adresa programului cu `/opreste?cheie=` urmat de primele 12 caractere din tokenul botului.
+- **Oprire** (revenire la aplicarea la rularea următoare; butoanele Monitorului de securitate nu mai funcționează atunci, vezi santinela/README.md): deschideți adresa programului cu `/opreste?cheie=` urmat de primele 12 caractere din tokenul botului.
 - Fiecare apăsare apare în GitHub → **Actions** → **aprobare**.
 - Când cheia GitHub expiră (11.01.2027), trebuie înlocuită în **trei** locuri: cele două cronjob-uri din cron-job.org și aici, la `GITHUB_TOKEN`.

@@ -1,4 +1,4 @@
-"""Teste offline pentru Santinela (fără internet, fără Telegram, fără Claude).
+"""Teste offline pentru Monitorul de securitate națională (fără internet, fără Telegram, fără Claude).
 Lucrează doar într-un folder temporar: nu atinge santinela/state/ și nici outbox/."""
 import datetime as dt
 import json

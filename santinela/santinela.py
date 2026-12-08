@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Santinela Moldovei: buletin zilnic despre securitatea națională a Republicii Moldova → Telegram (fără site).
+"""Monitorul de securitate națională: buletin zilnic despre securitatea națională a Republicii Moldova → Telegram (fără site).
 
 Aceleași metode ca monitorul de sancțiuni (monitor.py, din același repository):
   - doar biblioteca standard Python; Claude e apelat prin monitor._claude_json (ieșire JSON cu schemă);
   - memoria stă în fișiere JSON (santinela/state/), salvate în git de GitHub Actions;
   - ciorna ajunge în canalul privat de ciorne, cu butoane; apăsarea trece prin programul Cloudflare
-    (cloudflare/aprobari-worker.js), care pornește workflow-ul „santinela-aprobare” (santinela.py --aplica);
+    (cloudflare/aprobari-worker.js), care pornește workflow-ul „monitor-securitate-aprobare” (santinela.py --aplica);
   - fără TELEGRAM_BOT_TOKEN, mesajele sunt doar afișate și salvate în outbox/ (dry-run).
 
 Fișierele de stare sunt scrise o singură dată și nu se modifică după aceea (ciorne/, propuneri/, decizii/),
@@ -38,7 +38,7 @@ CONFIG = os.path.join(HERE, "config.json")
 FEEDS = os.path.join(HERE, "feeds.txt")
 STATE = os.environ.get("SANTINELA_STATE") or os.path.join(HERE, "state")
 OUTBOX = os.environ.get("MONITOR_OUTBOX") or os.path.join(ROOT, "outbox")
-UA = "Mozilla/5.0 (compatible; SantinelaBot/1.0)"
+UA = "Mozilla/5.0 (compatible; MonitorSecuritateBot/1.0)"
 LEVELS = {"A1": "oficial", "A2": "presă independentă", "A3": "site de știri", "A4": "propagandă",
           "A5": "Telegram neconfirmat"}
 UNCONFIRMED_LEVELS = {"A4", "A5"}
@@ -427,7 +427,7 @@ def channels(cfg, dry):
 
 
 def bulletin_message(cfg, text, when):
-    return f"🛡️ <b>{esc(cfg.get('titlu', 'Santinela Moldovei'))}</b> · {m.local(when):%d.%m.%Y}\n\n{text}"
+    return f"🛡️ <b>{esc(cfg.get('titlu', 'Monitor de securitate națională'))}</b> · {m.local(when):%d.%m.%Y}\n\n{text}"
 
 
 # ───────────────────────── rularea zilnică ─────────────────────────
@@ -445,11 +445,11 @@ def feed_alert(failures, state):
     state["fluxuri_cazute"] = sorted(now_failed)
     parts = []
     if new:
-        parts.append(f"⚠️ <b>Santinela: {len(new)} fluxuri RSS nu mai răspund</b> "
+        parts.append(f"⚠️ <b>Monitor de securitate: {len(new)} fluxuri RSS nu mai răspund</b> "
                      f"(în total {len(now_failed)} căzute)\n"
                      + "\n".join(f"• {esc(u)}: {esc(now_failed[u])}" for u in new[:15]))
     if back:
-        parts.append("✅ <b>Santinela: fluxuri care funcționează din nou</b>\n" + "\n".join(f"• {esc(u)}" for u in back[:15]))
+        parts.append("✅ <b>Monitor de securitate: fluxuri care funcționează din nou</b>\n" + "\n".join(f"• {esc(u)}" for u in back[:15]))
     return "\n\n".join(parts)
 
 
@@ -464,7 +464,7 @@ def propose_sources(articles, admin, cfg, when):
             break
         known.add(a["source"])
         tok = stamp_token("n", when, f"{n:02d}")
-        text = (f"🔎 <b>Santinela: sursă nouă</b> {esc(a['source'])}\n"
+        text = (f"🔎 <b>Monitor de securitate: sursă nouă</b> {esc(a['source'])}\n"
                 f"Articol: <a href=\"{html.escape(a['url'], quote=True)}\">„{esc(a['title'][:120])}”</a>\n"
                 f"O aprobați ca sursă fixă? Apăsați nivelul ei (fluxul RSS e căutat automat):\n{lv}")
         mid = admin.send(text + "\n" + NOTE, buttons=[[(k, f"{k}:{tok}") for k in LEVELS], [("❌ Respinge", f"r:{tok}")]])
@@ -519,7 +519,7 @@ def run(cfg, dry_run=False, tg_dry=False, now=None):
     except Exception as e:  # noqa: BLE001
         print(f"Buletinul nu a putut fi generat: {e}", file=sys.stderr)
         if not dry_run:
-            admin.send(f"⚠️ <b>Santinela</b>: buletinul de azi nu a putut fi generat: {esc(str(e))}")
+            admin.send(f"⚠️ <b>Monitor de securitate</b>: buletinul de azi nu a putut fi generat: {esc(str(e))}")
             m.save_json(state_path, dict(state, ultima_rulare=now.isoformat(timespec="minutes"), rezultat="eroare"))
         return 1
 
@@ -535,7 +535,7 @@ def run(cfg, dry_run=False, tg_dry=False, now=None):
         print(f"Ciorna {dup} cu aceleași articole așteaptă încă decizia: nu creez alta.")
     else:
         tok = stamp_token("d", now)
-        header = (f"📝 <b>Ciornă Santinela</b>: necesită autorizare editorială\n"
+        header = (f"📝 <b>Ciornă Monitor de securitate</b>: necesită autorizare editorială\n"
                   f"<i>{len(fresh)} articole noi relevante, din {len(feeds) - len(failures)} fluxuri care au răspuns.</i>\n\n")
         mid = admin.send(header + message + "\n\n" + NOTE, preview,
                          [[("✅ Publică", f"pub:{tok}"), ("❌ Respinge", f"r:{tok}")]])
@@ -550,7 +550,7 @@ def run(cfg, dry_run=False, tg_dry=False, now=None):
     return 0
 
 
-# ───────────────────────── apăsările de butoane (workflow-ul „santinela-aprobare”) ─────────────────────────
+# ───────────────────────── apăsările de butoane (workflow-ul „monitor-securitate-aprobare”) ─────────────────────────
 
 def find_feed(domain):
     """Adresa fluxului RSS/Atom al unui site: <link rel="alternate"> din pagina principală, apoi /feed, /rss."""
@@ -637,16 +637,16 @@ def apply(tok, choice, who, cfg, tg_dry=False, now=None):
 # ───────────────────────── program principal ─────────────────────────
 
 def main():
-    ap = argparse.ArgumentParser(description="Santinela Moldovei: buletin zilnic de securitate → Telegram")
+    ap = argparse.ArgumentParser(description="Monitorul de securitate națională: buletin zilnic de securitate → Telegram")
     ap.add_argument("--dry-run", action="store_true", help="afișează ciorna; nu trimite și nu salvează nimic")
     ap.add_argument("--test-telegram", action="store_true", help="mesaj de verificare în canalul de ciorne")
     ap.add_argument("--aplica", nargs=3, metavar=("PROPUNERE", "ALEGERE", "CINE"),
-                    help="aplică o apăsare de buton (workflow-ul „santinela-aprobare”)")
+                    help="aplică o apăsare de buton (workflow-ul „monitor-securitate-aprobare”)")
     a = ap.parse_args()
     cfg = cfg_load()
     if a.test_telegram:
         _, admin = channels(cfg, False)
-        ok = admin.send("✅ <b>Santinela</b>: botul poate scrie în canalul de ciorne.") is not None
+        ok = admin.send("✅ <b>Monitor de securitate</b>: botul poate scrie în canalul de ciorne.") is not None
         sys.exit(0 if ok else 1)
     if a.aplica:
         result = apply(*a.aplica, cfg)

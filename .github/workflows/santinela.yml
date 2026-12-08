@@ -1,13 +1,13 @@
-# Santinela Moldovei: buletin zilnic de securitate națională → Telegram (fără site). Detalii: santinela/README.md
+# Monitorul de securitate națională: buletin zilnic de securitate națională → Telegram (fără site). Detalii: santinela/README.md
 # - în fiecare zi la 06:30, ora Chișinăului (iarna și vara): ciorna buletinului ajunge în canalul privat de ciorne,
 #   cu butoanele ✅ Publică / ❌ Respinge; publicarea în canalul principal se face doar după apăsare
-#   (workflow-ul „santinela-aprobare”, pornit de programul Cloudflare).
+#   (workflow-ul „monitor-securitate-aprobare”, pornit de programul Cloudflare).
 #   GitHub programează în ora UTC; pornim la ambele ore posibile și rulăm doar pe cea care e corectă la Chișinău.
 #   Ca la monitor, pornirea sigură vine de la cron-job.org (GHID_CRON.md, partea E).
 # - manual: buletin (o ciornă acum), ciorna-de-proba (doar în jurnalul rulării, nu trimite nimic), test-telegram
 # - buletin-programat: folosit de cron-job.org; ca rularea programată, nu face a doua ciornă în aceeași zi
 # Secrete (aceleași ca la monitor): TELEGRAM_BOT_TOKEN, ANTHROPIC_API_KEY
-name: santinela
+name: monitor-securitate
 on:
   schedule:
     - cron: "30 3,4 * * *"
@@ -54,7 +54,7 @@ jobs:
         run: |
           python3 -I santinela/tests/test_santinela.py > /tmp/teste.log 2>&1 && exit 0
           grep -E "^✗|Error|Traceback" /tmp/teste.log | tail -20
-          MESAJ="⚠️ Santinela: testele au picat, buletinul de azi nu a fost generat. Analiza automată de dimineață va propune reparația; după reparare îl puteți porni din Actions → santinela → Run workflow → buletin." \
+          MESAJ="⚠️ Monitor de securitate: testele au picat, buletinul de azi nu a fost generat. Analiza automată de dimineață va propune reparația; după reparare îl puteți porni din Actions → monitor-securitate → Run workflow → buletin." \
             python3 -I analiza/notifica.py || true
           exit 1
       - name: Test Telegram
@@ -73,7 +73,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 -I santinela/santinela.py
-      - name: Salvează memoria Santinelei
+      - name: Salvează memoria Monitorului de securitate
         if: ${{ always() && env.RUN == 'buletin' }}
         run: |
           git config user.name "monitor-bot"
