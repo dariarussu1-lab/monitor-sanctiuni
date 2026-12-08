@@ -178,6 +178,13 @@ class Matcher:
                     break
         return sorted(hits, key=nkey)
 
+    @staticmethod
+    def md_context(text):
+        """Doar geografia (nu și cuvintele despre sancțiuni din MD_CONTEXT): textul vorbește despre Republica Moldova?"""
+        nt = " " + " ".join(norm(text).split()) + " "
+        return any(" " + norm(c) in nt for c in ("moldov", "moldav", "молдов", "молдав", "chisin", "кишин", "gagauz",
+                                                 "гагауз", "transnistr", "приднестр"))
+
     def name_of(self, n):
         return next((p["name"] for p in self.persons if p["n"] == n), str(n))
 
@@ -861,6 +868,13 @@ def run_rss(src, matcher, state):
                 digest_focus(it, matcher, pn.get("owner"), src.get("keywords"))
             blob = it["title"] + " " + it["summary"]
             hits = matcher.in_text(blob)
+            if (not hits and not tg and src.get("per_person") and pn is not None and matcher.md_context(blob)
+                    and sanctions_related(blob)):
+                # 08.12.2026: Google News a găsit articolul după numele persoanei (căutare exactă, în textul articolului),
+                # dar titlul nu o numește („Două moldovence… sancționate de SUA”): contează doar dacă e despre
+                # Moldova și despre sancțiuni/dosare
+                hits = [pn]
+                it["prin_cautare"] = True
             if it.get("digest_irelevant"):
                 hits = []
                 if pn.get("owner"):
