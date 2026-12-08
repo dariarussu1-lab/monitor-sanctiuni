@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "518481a3963e",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-08 05:18 UTC",
+ "_actualizat": "2026-12-08 10:18 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -2605,6 +2605,18 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/irinavlahofficial/4215": {
+  "ton": "poz",
+  "incredere": 0.75,
+  "subiecte": [
+   "Militar",
+   "corupție",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
   "incredere": 0.5,
@@ -2692,6 +2704,15 @@
   "incredere": 0.6,
   "subiecte": [
    "Meteo"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7126": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Economic",
+   "Alimentație"
   ],
   "narative": []
  },
@@ -4021,6 +4042,14 @@
   "subiecte": [
    "Politic",
    "Militar"
+  ],
+  "narative": []
+ },
+ "https://www.rfi.fr/ro/republica-moldova/20261208-iurie-leanc%C4%83-este-la-bucure%C8%99ti-%C3%AEl-poate-aduce-chi%C8%99in%C4%83ul-%C3%AEnapoi": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },

@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 07.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 08.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-08 | telegram (neverificat) | [Zahărul din Moldova s-ar putea scumpi în 2027](https://t.me/latebuimistru/7126) | Telegram · Вечерний Буймистру | — |
 | 2026-12-07 | telegram (neverificat) | [Parcă „Black Friday” s-a terminat, dar reducerile generoase din magazinele Moldovei nu încetează să ne surprindă 😜](https://t.me/latebuimistru/7122) | Telegram · Вечерний Буймистру | — |
 | 2026-12-07 | telegram (neverificat) | [Iar Igor Grosu a fost ieri la Londra și s-a fotografiat cu o stea... dar nu cu David Beckham, Elton John sau Sting, ci cu o stea sovietică de pe brad 💪](https://t.me/latebuimistru/7123) | Telegram · Вечерний Буймистру | — |
 | 2026-12-07 | telegram (neverificat) | [Guvernul a aprobat un proiect de lege potrivit căruia, începând cu 1 ianuarie 2028, concediul anual minim în Moldova va fi de 22 de zile lucrătoare, în loc de actualele 28 de zile calendaristice. Pe scurt, m…](https://t.me/latebuimistru/7124) | Telegram · Вечерний Буймистру | — |

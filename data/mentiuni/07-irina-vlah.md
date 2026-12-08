@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 07.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 08.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-08 | telegram (neverificat) | [Ani de zile am vorbit despre achiziţii publice netransparente şi inutile la Ministerul Apărării. Iată că percheziţiile de astăzi vin să confirme că am avut dreptate. O bună parte d…](https://t.me/irinavlahofficial/4215) | Telegram · Irina Vlah | — |
 | 2026-12-07 | telegram (neverificat) | [Vara anului 2025. Împreună cu partenerii din bloc discutăm lista comună pentru alegerile parlamentare. Fiecare partid avea propria viziune despre cum ar trebui să arate aceasta.](https://t.me/irinavlahofficial/4212) | Telegram · Irina Vlah | — |
 | 2026-12-07 | telegram (neverificat) | [🇲🇩 Irina Vlah: Partenerii internaționali ar fi cerut Chișinăului să-și schimbe atitudinea față de Găgăuzia](https://t.me/rodicacravcenco7zile/5540) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-07 | telegram (neverificat) | [M-am obișnuit cu loviturile politice. Mult mai greu este să vezi cum josenia și nedreptatea îi rănesc copilul.](https://t.me/irinavlahofficial/4213) | Telegram · Irina Vlah | — |
