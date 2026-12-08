@@ -379,7 +379,7 @@
   ],
   "buletin": {
     "_ce_este": "Buletinul lunar OSINT (PDF, uz intern), trimis pe 1 ale lunii DOAR în canalul de ciorne. titlu = numele buletinului; descrieri_max = câte articole își descarcă descrierea (mai multe = analiză mai bogată). Modelul Claude = rav_model.",
-    "titlu": "Radar Sancțiuni RM",
+    "titlu": "Monitorul Sancțiunilor RM",
     "descrieri_max": 150,
     "adresa_site": "https://monitor-sanctiuni.pages.dev"
   }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Buletinul lunar OSINT „Radar Sancțiuni RM” (PDF, uz intern), în stilul buletinului model „The Feed”.
+"""„Buletin Informativ: Monitorul Sancțiunilor RM” — buletinul lunar OSINT (PDF, uz intern), în stilul buletinului model „The Feed”.
 
 Pe 1 ale lunii, după sumarul lunar, se generează buletinul pentru luna precedentă și se trimite ca PDF
 DOAR în canalul privat de ciorne (admin_chat_id), împreună cu o fișă de verificare. Nu ajunge în canalul public.
@@ -414,7 +414,7 @@ class Doc:
 
 CSS = """
 @page { size: A4; margin: 16mm 15mm 18mm 15mm;
-  @bottom-left { content: "Radar Sancțiuni RM · uz intern"; font: 7.5pt Inter, sans-serif; color: #3c5a8a; }
+  @bottom-left { content: "@TITLU@ · uz intern"; font: 7.5pt Inter, sans-serif; color: #3c5a8a; }
   @bottom-right { content: "pagina " counter(page) " din " counter(pages); font: 7.5pt Inter, sans-serif; color: #3c5a8a; } }
 body { font-family: Inter, "DejaVu Sans", sans-serif; font-size: 9.2pt; line-height: 1.42; color: #1b2433; }
 a { color: #1d4ed8; text-decoration: none; } a.p { color: #0f2747; border-bottom: 0.5pt dotted #6b7fa3; }
@@ -461,7 +461,7 @@ def font_css():
 
 def render(a, uniq, reg, cfg, start, end, label, state, probleme):
     doc = Doc(uniq, reg, cfg.get("adresa_site", "https://monitor-sanctiuni.pages.dev"))
-    titlu = cfg.get("titlu", "Radar Sancțiuni RM")
+    titlu = cfg.get("titlu", "Monitorul Sancțiunilor RM")
     # subiectele, pe secțiuni, renumerotate
     order = sorted(range(len(a["subiecte"])), key=lambda i: ([k for k, _ in SECTIUNI].index(a["subiecte"][i]["sectiune"]), i))
     nr = {old + 1: new for new, old in enumerate(order, 1)}
@@ -474,8 +474,8 @@ def render(a, uniq, reg, cfg, start, end, label, state, probleme):
 
     surse_txt = len({x["pub"] for x in uniq})
     h = [f'<div class="top"><span>{E(titlu)}</span><i>uz intern</i></div>',
-         f"<h1>Buletin lunar OSINT · Sancțiuni și Republica Moldova</h1>",
-         f'<div class="meta">{E(label.capitalize())} · Interval: {start.strftime("%d.%m.%Y")}, 00:00 – '
+         f"<h1>Buletin Informativ: {E(titlu)}</h1>",
+         f'<div class="meta">Buletin lunar OSINT · sancțiuni și Republica Moldova · {E(label.capitalize())} · Interval: {start.strftime("%d.%m.%Y")}, 00:00 – '
          f'{end.strftime("%d.%m.%Y")}, 23:59 (ora Chișinăului) · {surse_txt} surse · {len(uniq)} subiecte de presă unice · '
          f'generat {m.local().strftime("%d.%m.%Y, %H:%M")}</div>']
     if a.get("sinteza"):
@@ -547,8 +547,8 @@ def render(a, uniq, reg, cfg, start, end, label, state, probleme):
 
     h += anexe(uniq, reg, doc, start, end)
     body = "\n".join(h)
-    return (f'<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>{E(titlu)} · {E(label)}</title>'
-            f"<style>{font_css()}{CSS}</style></head><body>{body}</body></html>")
+    return (f'<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>Buletin Informativ: {E(titlu)} · {E(label)}</title>'
+            f"<style>{font_css()}{CSS.replace('@TITLU@', titlu)}</style></head><body>{body}</body></html>")
 
 
 def tabel_liste(state, uniq, doc, start, end):
@@ -673,7 +673,7 @@ def main():
 
     full = m.load_json(a.config, {})
     m.TZ = m.ZoneInfo(full.get("timezone", "Europe/Chisinau"))
-    cfg = {"titlu": "Radar Sancțiuni RM", "model": full.get("rav_model", "claude-opus-5-5"), **full.get("buletin", {})}
+    cfg = {"titlu": "Monitorul Sancțiunilor RM", "model": full.get("rav_model", "claude-opus-5-5"), **full.get("buletin", {})}
     if a.fara_descrieri:
         cfg["descrieri"] = False
     state = m.load_json(a.state, {})
@@ -700,7 +700,7 @@ def main():
 
     probleme = verifica(analiza, uniq, end)
     doc = render(analiza, uniq, reg, cfg, start, end, label, state, probleme)
-    base = os.path.join(OUT, f"Radar_Sanctiuni_RM_{fname}")
+    base = os.path.join(OUT, f"Monitorul_Sanctiunilor_RM_{fname}")
     pdf(doc, base + ".pdf")
     ver = ["🔎 <b>Verificare automată a buletinului</b>"]
     ver += [f"• {E(p)}" for p in probleme[:25]] or ["Nu am găsit probleme: toate trimiterile există, cifrele apar în sursele citate."]
@@ -717,7 +717,7 @@ def main():
     if a.dry_run or not (admin and token):
         print("Fără trimitere în Telegram (dry-run sau lipsește tokenul/admin_chat_id).")
         return
-    cap = (f"📘 <b>{E(cfg['titlu'])}: buletinul lunar OSINT, {E(label)}</b> (uz intern, ciornă)\n"
+    cap = (f"📘 <b>Buletin Informativ: {E(cfg['titlu'])}</b> · {E(label)} (uz intern, ciornă)\n"
            f"{len(analiza.get('subiecte', []))} subiecte, {len(uniq)} materiale. Citiți fișa de verificare de mai jos.")
     ok = trimite_document(token, admin, base + ".pdf", cap)
     tg = m.Telegram(token, admin, False, os.path.join(HERE, "outbox"))

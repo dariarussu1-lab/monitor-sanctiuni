@@ -85,7 +85,7 @@ Un singur mesaj-sinteză per rulare (`"mode": "digest"`), sau câte un mesaj per
 - Dacă trimiterea în Telegram eșuează, starea nu se salvează, deci noutățile se retrimit la rularea următoare.
 - Pentru nume frecvente (Victor Petrov, Iurii Cuznețov) știrile trebuie să conțină și un cuvânt de context (Găgăuzia, Comrat, „Renaștere” etc.), configurabil în `persons.json` → `context_required`.
 
-## Buletinul lunar OSINT „Radar Sancțiuni RM” (din 08.12.2026)
+## Buletinul lunar OSINT „Buletin Informativ: Monitorul Sancțiunilor RM” (din 08.12.2026)
 - Pe 1 ale lunii, după sumarul lunar, `buletin.py` face un PDF de uz intern pentru luna precedentă, în stilul buletinului model „The Feed”, și îl trimite **doar în canalul de ciorne**, cu o fișă de verificare automată. Nu ajunge în canalul public.
 - Structura: Pe scurt (Nou/Actualizare), Evaluare RAV cu probabilități și încredere, subiecte numerotate pe secțiuni (liste, justiție, politic, bunuri și rețele, spațiul informațional, internațional), calendar, puncte deschise, anexe (atenția presei, legenda A1–A5, toate materialele lunii).
 - Textul îl scrie Claude (rav_model) doar din știrile lunii; tabelele (liste oficiale, desemnări datate, Telegram, presa de stat rusă) sunt calculate fără AI. Verificarea semnalează trimiteri greșite, cifre care nu apar în sursă, „condamnat” fără sursă, căi de atac la dizolvări, calificări ale persoanelor.

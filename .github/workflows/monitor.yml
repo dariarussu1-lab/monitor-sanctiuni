@@ -5,7 +5,7 @@
 # - manual: sumar-lunar (luna trecută) sau sumar-30-zile (ultimele 30 de zile, inclusiv azi)
 # - manual: publica-sumar = trimite în canal ciorna de sumar verificată (dacă admin_chat_id e completat în config.json)
 # - manual: publica-sumar-din-nou = doar pentru o versiune corectată a unui sumar deja publicat
-# - pe 1 ale lunii, după sumar: buletinul lunar OSINT „Radar Sancțiuni RM” (PDF, uz intern) DOAR în canalul de ciorne
+# - pe 1 ale lunii, după sumar: buletinul lunar OSINT „Buletin Informativ: Monitorul Sancțiunilor RM” (PDF, uz intern) DOAR în canalul de ciorne
 # - manual: buletin-lunar = refă buletinul pentru luna trecută (tot doar în canalul de ciorne)
 # - manual: verifica-linkuri = verifică sursele din biografii, fișe, conturi (raport în data/rapoarte/linkuri.md + canalul de ciorne)
 # Plasă de siguranță: dacă testele pică, rulează codul din eticheta „stabil” (ultima monitorizare reușită) și anunță în ciorne.
