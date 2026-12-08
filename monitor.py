@@ -1424,6 +1424,218 @@ def rav_block(rav):
             f"<b>Vulnerabilități:</b> {esc(rav['vulnerabilitati'])}")
 
 
+# ───────────────────────── știrile grupate pe persoană (08.12.2026, cerut de utilizatoare) ─────────────────────────
+# În canal: un singur paragraf narativ pe persoană, care îmbină toate știrile despre ea și despre organizațiile
+# ei din „Organizații” (ex. Irina Vlah + Partidul „Inima Moldovei”, Ilan Șor + Partidul „Șor”, Victorie, A7 …).
+# Fără linie separată „Sursa:”: hyperlinkurile sunt în text, pe numele publicației. Rămân „(neverificat)” și
+# „(presă de stat rusă)” după link și evaluarea RAV la final.
+
+ORGANIZATII = os.path.join(HERE, "site", "continut", "organizatii.json")
+_ORG_LINKS = None
+
+
+def _pid(x):
+    """„07-irina-vlah” → 7, „A01-iurie-leanca” → „A01” (cheia n din persons.json / persoane_auto.json)."""
+    head = str(x).split("-", 1)[0]
+    return int(head) if head.isdigit() else head
+
+
+def org_links():
+    """{„O09”: [7], „O01”: [1, 6, 3, 5, 10], …} — persoanele de care e legată fiecare organizație (legat_de)."""
+    global _ORG_LINKS
+    if _ORG_LINKS is None:
+        _ORG_LINKS = {o["n"]: [_pid(x) for x in o.get("legat_de", [])]
+                      for o in load_json(ORGANIZATII, []) if isinstance(o, dict) and o.get("n")}
+    return _ORG_LINKS
+
+
+def is_org(n):
+    return isinstance(n, str) and n[:1] == "O" and n[1:].isdigit()
+
+
+def news_groups(news):
+    """Știrile rulării grupate pe persoană: [{"key": n, "orgs": [O..], "events": [...]}], cele mai bogate întâi.
+    Știrea cu mai multe persoane merge la persoana cu cele mai multe știri în rulare. Știrea doar despre o
+    organizație merge la persoana legată de ea care are știri în rulare; altfel la singura persoană legată
+    (ex. „Moldova Mare” → Victoria Furtună); altfel organizația rămâne grup separat."""
+    links = org_links()
+    freq = {}
+    for e in news:
+        for n in e.get("persons") or []:
+            if not is_org(n):
+                freq[n] = freq.get(n, 0) + 1
+    groups, order = {}, []
+    for e in news:
+        ppl = [n for n in e.get("persons") or [] if not is_org(n)]
+        orgs = [n for n in e.get("persons") or [] if is_org(n)]
+        if e["item"].get("tg_owner") in ppl:  # postarea de pe canalul propriu rămâne la proprietarul canalului
+            key = e["item"]["tg_owner"]
+        elif ppl:
+            key = max(ppl, key=lambda n: (freq.get(n, 0), -ppl.index(n)))
+        elif orgs:
+            cand = [p for o in orgs for p in links.get(o, [])]
+            here = [p for p in cand if freq.get(p)]
+            if here:
+                key = max(here, key=lambda n: (freq[n], -here.index(n)))
+            elif len(links.get(orgs[0], [])) == 1:
+                key = links[orgs[0]][0]
+            else:
+                key = orgs[0]
+        else:
+            key = None
+        if key not in groups:
+            groups[key] = {"key": key, "orgs": [], "events": []}
+            order.append(key)
+        g = groups[key]
+        g["events"].append(e)
+        for o in orgs:
+            if o != key and o not in g["orgs"]:
+                g["orgs"].append(o)
+    return sorted((groups[k] for k in order), key=lambda g: -len(g["events"]))
+
+
+def group_title(g, matcher):
+    if g["key"] is None:
+        return "Alte noutăți"
+    name = matcher.name_of(g["key"]) if matcher else str(g["key"])
+    orgs = [matcher.name_of(o) if matcher else o for o in g["orgs"]]
+    return name + (" · " + ", ".join(orgs) if orgs else "")
+
+
+def group_icon(g):
+    icons = [news_icon(e["item"].get("title_orig") or e["item"].get("title", "")) for e in g["events"]]
+    flags = [i for i in icons if i not in ("👤",) and len(i) == 2 and all(0x1F1E6 <= ord(c) <= 0x1F1FF for c in i)]
+    if flags:
+        return flags[0]
+    real = [i for i in icons if i != "👤"]
+    return max(real, key=real.count) if real else "👤"
+
+
+def news_link(e, matcher, label=None, inside=False):
+    """Hyperlinkul unei știri, pe numele publicației (sau pe `label`), cu marcajele care trebuie să rămână vizibile.
+    `inside`: linkul stă deja într-o paranteză, deci marcajele vin după virgulă, nu în altă paranteză."""
+    it = e["item"]
+    url = it.get("article") or it["link"]
+    outlet = (it.get("outlet") or source_outlet(it["title"]) or domain(url)).replace("Telegram · ", "")
+    if label is None:
+        label = "canalul propriu de Telegram" if it.get("tg_owner") else outlet
+    marks = ([STATE_MEDIA_LABEL] if state_media(outlet, url) else []) + (["neverificat"] if it.get("tg") else [])
+    tag = "".join((f", <i>{x}</i>" if inside else f" <i>({x})</i>") for x in marks)
+    return f'<a href="{esc(url)}">{esc(label)}</a>{tag}'
+
+
+def _sentence_with_link(text, link):
+    s = end_dot(text)
+    return f"{s[:-1]} ({link}){s[-1]}" if s else ""
+
+
+def group_fallback(g, matcher, compact=False, tmax=None):
+    """Paragraful fără Claude: descrierile știrilor una după alta, fiecare cu publicația legată în text.
+    `compact` (când mesajul e prea lung): doar titlurile, fiecare titlu fiind el însuși hyperlinkul."""
+    parts = []
+    for e in g["events"]:
+        it = e["item"]
+        title = onest_title(it, tmax)
+        if compact:
+            parts.append(news_link(e, matcher, title.rstrip(".")) + ".")
+        else:
+            parts.append(_sentence_with_link(esc(it.get("onest_desc") or title), news_link(e, matcher, inside=True)))
+    return " ".join(p for p in parts if p)
+
+
+_LINK_MARK = re.compile(r"\[([^\[\]]{1,200})\]\((\d+)\)")
+
+
+def paragraph_html(text, idx_events, matcher):
+    """Textul lui Claude cu marcaje [frază](k) → HTML Telegram: fiecare marcaj devine hyperlinkul știrii k.
+    Știrile pe care Claude nu le-a legat primesc publicația în paranteză la final, ca nimic să nu rămână fără sursă."""
+    out, used, pos = [], set(), 0
+    for mm in _LINK_MARK.finditer(text):
+        out.append(esc(fix_names(text[pos:mm.start()])))
+        k = int(mm.group(2))
+        if k in idx_events and k not in used:
+            out.append(news_link(idx_events[k], matcher, fix_names(mm.group(1).strip())))
+            used.add(k)
+        else:
+            out.append(esc(fix_names(mm.group(1))))
+        pos = mm.end()
+    out.append(esc(fix_names(text[pos:])))
+    html_ = re.sub(r"\s+", " ", "".join(out)).strip()
+    missing = [k for k in idx_events if k not in used]
+    if missing:
+        html_ = end_dot(html_) + " " + "Vezi și " + ", ".join(news_link(idx_events[k], matcher) for k in missing) + "."
+    return html_
+
+
+GROUP_SYSTEM = """Redactezi în limba română pentru un canal Telegram de monitorizare a sancțiunilor din Republica Moldova, citit pe telefon. Stil „Onest Light”: neutru, clar, sobru, fără adjective evaluative, fără emoji.
+Primești noutățile rulării grupate pe persoană (uneori și organizațiile ei: partid, bloc, fundație, companie). Fiecare noutate are un număr [k], un titlu, o descriere, publicația și marcaje.
+Pentru FIECARE grup scrie UN singur paragraf narativ, cursiv, care îmbină toate noutățile grupului într-un text legat (nu o listă): ce s-a întâmplat, cu legături logice între fapte când ele există în material. Lungime: în jur de 350 de caractere pentru o noutate, cel mult 900 pentru un grup mare.
+Reguli:
+- folosește DOAR informația primită; nu adăuga fapte, cifre, date sau calificări; nu atribui persoanei fapte care, în material, privesc pe altcineva;
+- afirmațiile surselor se atribuie („potrivit …”, „scrie …”, „a anunțat pe canalul său …”); pentru persoanele fără condamnare definitivă: „acuzat”, „inculpat”, niciodată „vinovat”;
+- FIECARE noutate [k] din grup apare o singură dată ca hyperlink, scris exact așa: [numele publicației](k), de regulă după „potrivit”, „scrie”, „relatează” (ex. „potrivit [NewsMaker](3)”). Pentru canalul propriu al persoanei: „[pe canalul său de Telegram](k)”. Nu folosi alte paranteze drepte;
+- nu scrie „neverificat”, „presă de stat rusă”, ora, nivelul sursei sau o listă de surse: acestea se adaugă automat;
+- numele în grafia românească, diacritice corecte (ș, ț, ă, â, î), majuscule la numele proprii.
+Întoarce pentru fiecare grup numărul lui (g) și paragraful."""
+
+GROUP_SCHEMA = {
+    "type": "object", "additionalProperties": False, "required": ["grupuri"],
+    "properties": {"grupuri": {"type": "array", "items": {
+        "type": "object", "additionalProperties": False, "required": ["g", "paragraf"],
+        "properties": {"g": {"type": "integer"}, "paragraf": {"type": "string"}}}}},
+}
+
+
+def group_apply(events, matcher, state, cfg):
+    """Câte un paragraf narativ pe persoană (Claude, același model și buget ca textul din canal).
+    Pune paragraful (HTML) pe primul eveniment al grupului (`e["par"]`); fără cheie sau la eroare
+    rămâne varianta fără Claude (group_fallback)."""
+    news = [e for e in events if e["type"] == "news" and not e.get("quiet")]
+    if not news or os.environ.get("MONITOR_NO_TRANSLATE") or not cfg.get("grupare_paragraf", True):
+        return 0
+    groups = news_groups(news)
+    idx, blocks = {}, []
+    for gi, g in enumerate(groups):
+        lines = [f"GRUP {gi}: {group_title(g, matcher)}"]
+        for e in g["events"]:
+            k = len(idx)
+            idx[k] = (gi, e)
+            it = e["item"]
+            outlet = (it.get("outlet") or domain(it.get("article") or it["link"])).replace("Telegram · ", "")
+            marks = []
+            if it.get("tg_owner"):
+                marks.append(f"canalul propriu de Telegram al lui {matcher.name_of(it['tg_owner'])}")
+            elif it.get("tg"):
+                marks.append("canal de Telegram")
+            if state_media(outlet, it.get("article") or it["link"]):
+                marks.append("presă de stat rusă")
+            lines.append(f"[{k}] Titlu: {onest_title(it)}\n    Descriere: {it.get('onest_desc') or '-'}\n"
+                         f"    Publicația: {outlet}" + (f" ({'; '.join(marks)})" if marks else ""))
+        blocks.append("\n".join(lines))
+    model, _ = onest_models(state, cfg)
+    out = _claude_json(GROUP_SYSTEM, "\n\n".join(blocks), GROUP_SCHEMA, model)
+    if out is None and model != ONEST_FALLBACK:
+        out = _claude_json(GROUP_SYSTEM, "\n\n".join(blocks), GROUP_SCHEMA, ONEST_FALLBACK)
+    done = 0
+    for x in (out or {}).get("grupuri") or []:
+        gi, txt = x.get("g"), (x.get("paragraf") or "").strip()
+        if not isinstance(gi, int) or not 0 <= gi < len(groups) or not txt or re.search(r"\b(let me|wait,)", txt, re.I):
+            continue
+        mine = {k: e for k, (g2, e) in idx.items() if g2 == gi}
+        par = paragraph_html(onest_clean(txt).replace("] (", "]("), mine, matcher)
+        for e in groups[gi]["events"]:
+            e["par"] = par
+        done += 1
+    return done
+
+
+def fmt_group(g, matcher, mode="par", tmax=None):
+    """Blocul unei persoane în canal: iconiță + nume bold (și organizațiile ei), apoi paragraful."""
+    first = g["events"][0]
+    body = first.get("par") if mode == "par" and first.get("par") else group_fallback(g, matcher, mode == "compact", tmax)
+    return f"{group_icon(g)} <b>{esc(group_title(g, matcher))}</b>\n{body}"
+
+
 def _alive(url):
     if not url or not url.startswith("http"):
         return url if url.startswith("file:") else ""
@@ -2998,29 +3210,20 @@ class Telegram:
 
 def digest_message(events, header, footer, matcher, limit=None, tail=""):
     """Toate noutățile unei rulări într-un SINGUR mesaj Telegram (limita: 4096 caractere vizibile).
-    Fiecare noutate e un bloc narativ scurt (titlu bold + descriere + sursa cu hyperlink); postările Telegram
-    (neverificate) sunt adunate într-o secțiune separată. `tail` = evaluarea RAV, la final.
-    Dacă nu încape: titluri mai scurte, apoi fără descrieri, apoi fără RAV, apoi ultimele noutăți sunt
-    înlocuite cu „… și încă N” (ele rămân în dosarele persoanelor, pe site)."""
+    08.12.2026 (cerut de utilizatoare): știrile sunt grupate pe persoană — un bloc pe persoană (iconiță + nume bold,
+    cu organizațiile ei) și UN paragraf narativ care le îmbină, cu hyperlinkurile în text (fără „Sursa:”).
+    Postările Telegram intră în paragraful persoanei, marcate „(neverificat)”. `tail` = evaluarea RAV, la final.
+    Dacă nu încape: fără RAV, apoi paragraful fără Claude, apoi doar titlurile-hyperlink, apoi ultimele persoane
+    sunt înlocuite cu „… și încă N” (știrile rămân în dosarele persoanelor, pe site)."""
     limit = limit or TG_VISIBLE_LIMIT
     other = [e for e in events if e["type"] != "news"]
-    press = [e for e in events if e["type"] == "news" and not e["item"].get("tg")]
-    tgs = [e for e in events if e["type"] == "news" and e["item"].get("tg")]
+    groups = news_groups([e for e in events if e["type"] == "news"])
 
-    def render(n_keep, tmax, desc=True, rav=True):
-        kept, n = [], n_keep
-        for e in other + press + tgs:
-            if n <= 0:
-                break
-            kept.append(e)
-            n -= 1
-        blocks = [e["text"] for e in kept if e["type"] != "news"]
-        blocks += [fmt_news(e, matcher, tmax, desc) if matcher else e["text"] for e in kept if e["type"] == "news"
-                   and not e["item"].get("tg")]
-        lines = [fmt_tg_line(e, matcher, tmax, desc) for e in kept if e["type"] == "news" and e["item"].get("tg")]
-        if lines:
-            blocks.append("📲 <b>Din canale Telegram</b> <i>(neverificat)</i>\n\n" + "\n\n".join(lines))
-        left = len(events) - len(kept)
+    def render(n_groups, mode, tmax=None, rav=True):
+        blocks = [e["text"] for e in other]
+        kept = groups[:n_groups]
+        blocks += [fmt_group(g, matcher, mode, tmax) for g in kept]
+        left = sum(len(g["events"]) for g in groups[n_groups:])
         if left:
             blocks.append(f"➕ <i>… și încă {left} {'noutate' if left == 1 else 'noutăți'}, "
                           "păstrate în dosarele persoanelor de pe site.</i>")
@@ -3028,18 +3231,17 @@ def digest_message(events, header, footer, matcher, limit=None, tail=""):
             blocks.append(tail)
         return header + "".join("\n\n" + b for b in blocks) + footer
 
-    for desc, tmax in ((True, None), (True, 110), (False, None), (False, 110), (False, 80), (False, 60)):
-        msg = render(len(events), tmax, desc)
+    n = len(groups)
+    for mode, tmax, rav in (("par", None, True), ("par", None, False), ("desc", None, False),
+                            ("compact", 110, False), ("compact", 80, False), ("compact", 60, False)):
+        msg = render(n, mode, tmax, rav)
         if visible_len(msg) <= limit:
             return msg
-    msg = render(len(events), 60, False, False)
-    if visible_len(msg) <= limit:
-        return msg
-    for k in range(len(events) - 1, 0, -1):
-        msg = render(k, 60, False, False)
+    for k in range(n - 1, 0, -1):
+        msg = render(k, "compact", 60, False)
         if visible_len(msg) <= limit:
             return msg
-    return render(1, 60, False, False)
+    return render(min(1, n), "compact", 60, False)
 
 
 def discovered_message(events, matcher):
@@ -3554,6 +3756,10 @@ def main():
     except Exception as e:  # noqa: BLE001
         run_rav = None
         report.append(f"⚠ Rescrierea titlurilor: {e}"[:300])
+    try:  # 08.12.2026: un paragraf narativ pe persoană (cu organizațiile ei), hyperlinkuri în text
+        group_apply([e for e in all_events if not e.get("quiet")], matcher, state, cfg)
+    except Exception as e:  # noqa: BLE001
+        report.append(f"⚠ Paragrafele pe persoană: {e}"[:300])
     claude_record(state)  # costul estimat al apelurilor Claude, pentru bugetul lunar (claude_buget_lunar_usd)
     for e in news:
         e["text"] = fmt_news(e, matcher)
