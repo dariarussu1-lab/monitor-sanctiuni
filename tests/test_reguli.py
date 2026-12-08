@@ -262,7 +262,7 @@ head = "🔔 <b>Sancțiuni RM: 18 noutăți</b> · 03.12.2026 17:18"
 foot = "\n\n<i>Mențiunea într-o sursă nu înseamnă confirmare. Persoanele fără condamnare definitivă sunt prezumate nevinovate.</i>"
 msg = m.digest_message(evs, head, foot, mt)
 check("18 noutăți într-un singur mesaj, sub limita Telegram", m.visible_len(msg) <= 4096, True)
-check("postările Telegram rămân marcate (neverificat)", "(neverificat)" in msg, True)
+check("postările Telegram rămân marcate (neverificat)", "neverificat" in msg, True)
 check("nimic pierdut la 18 noutăți", "și încă" in msg, False)
 with open(os.path.join(os.environ.get("MONITOR_OUTBOX", "/tmp"), "exemplu_18.html"), "w", encoding="utf-8") as f:
     f.write(msg)
@@ -803,6 +803,73 @@ _evg = m.run_rss(_srcg, m.Matcher(_ps), _stg)[0]
 m.fetch = _fetch2
 check("Google News după nume: articol despre Moldova și sancțiuni atribuit persoanei căutate",
       sorted(e["item"]["link"] for e in _evg if e.get("persons") == [33]), ["https://nm.md/1"])
+
+# 08.12.2026: în canal, știrile sunt grupate pe persoană (cu organizațiile ei), un paragraf, hyperlinkuri în text
+_pg = m.Matcher(persons + [{"n": "O09", "name": "Partidul Inima Moldovei", "variants": ["Inima Moldovei"]},
+                           {"n": "O08", "name": "Partidul Moldova Mare", "variants": ["Moldova Mare"]},
+                           {"n": "O05", "name": "Blocul Victorie", "variants": ["Blocul Victorie"]},
+                           {"n": "O02", "name": "Adunarea Populară a Găgăuziei", "variants": ["Adunarea Populară"]}])
+_T8 = "Telegram · "
+_rows = [  # titlu, persoane, publicație, url, telegram?, descriere
+    ("Irina Vlah: „Inima Moldovei” va contesta decizia CEC", [7], "NewsMaker", "https://newsmaker.md/a", 0,
+     "Irina Vlah a declarat că partidul va contesta în instanță decizia Comisiei Electorale Centrale."),
+    ("„Inima Moldovei” a depus contestație la Curtea de Apel", ["O09"], "Ziarul de Gardă", "https://zdg.md/b", 0,
+     "Contestația vizează refuzul înregistrării unor candidați."),
+    ("Партия «Сердце Молдовы» заявила о политическом преследовании", ["O09"], "Sputnik Moldova",
+     "https://md.sputniknews.ru/c", 0, "Partidul afirmă că este vizat de urmărire politică."),
+    ("„Moldova Mare” anunță o cerere la CEDO", ["O08"], _T8 + "Canal5", "https://t.me/canal5_md/1", 1,
+     "Partidul spune că a înregistrat o cerere la Curtea Europeană a Drepturilor Omului."),
+    ("Ilan Șor, vizat de noi sancțiuni canadiene", [1], "Radio Europa Liberă", "https://moldova.europalibera.org/d", 0,
+     "Canada a extins lista persoanelor sancționate pentru ingerințe în Moldova."),
+    ("Blocul „Victorie” anunță un miting la Comrat", ["O05"], _T8 + "gagauzreal", "https://t.me/gagauzreal/2", 1,
+     "Formațiunea a anunțat un miting pentru duminică."),
+    ("Adunarea Populară a Găgăuziei a convocat o ședință", ["O02"], "Nokta", "https://nokta.md/e", 0, ""),
+]
+_ev8 = []
+for _t, _p, _o, _u, _tg, _d in _rows:
+    _it = {"title": _t, "link": _u, "outlet": _o, "onest_title": _t, "onest_desc": _d}
+    if _tg:
+        _it["tg"] = "c"
+    _ev8.append({"type": "news", "persons": _p, "item": _it, "rec": {}})
+check("grupare: Vlah + Inima Moldovei; Șor + Victorie; Furtună + Moldova Mare; Adunarea Populară separat",
+      [(g["key"], g["orgs"], len(g["events"])) for g in m.news_groups(_ev8)],
+      [(7, ["O09"], 3), (1, ["O05"], 2), (9, ["O08"], 1), ("O02", [], 1)])
+_m8 = m.digest_message(_ev8, "H", "", _pg)
+check("fără paragraf Claude: fără „Sursa:”, linkuri în text, marcajele rămân",
+      ("Sursa:" in _m8, _m8.count("<a href"), "<b>Irina Vlah · Partidul Inima Moldovei</b>" in _m8,
+       "presă de stat rusă" in _m8, _m8.count("neverificat")), (False, 7, True, True, 2))
+_par = m.paragraph_html("Irina Vlah a anunțat, potrivit [NewsMaker](0), că partidul contestă decizia CEC, iar "
+                        "[Ziarul de Gardă](1) scrie că o face la Curtea de Apel.", {0: _ev8[0], 1: _ev8[1], 2: _ev8[2]}, _pg)
+check("paragraful Claude: marcajele devin linkuri; știrea nelegată primește „Vezi și”",
+      ('<a href="https://newsmaker.md/a">NewsMaker</a>' in _par, "Vezi și" in _par and "sputniknews" in _par, "[" in _par),
+      (True, True, False))
+
+_saved = m._claude_json, os.environ.pop("MONITOR_NO_TRANSLATE", None)
+m._claude_json = lambda *a, **k: {"grupuri": [
+    {"g": 0, "paragraf": "Irina Vlah a declarat că partidul „Inima Moldovei” va contesta în instanță decizia Comisiei "
+                         "Electorale Centrale, potrivit [NewsMaker](0). Contestația, care vizează refuzul înregistrării "
+                         "unor candidați, a fost depusă la Curtea de Apel, scrie [Ziarul de Gardă](1). Partidul susține "
+                         "că este ținta unei urmăriri politice, relatează [Sputnik Moldova](2)."},
+    {"g": 1, "paragraf": "Canada a extins lista persoanelor sancționate pentru ingerințe în Moldova, inclusiv Ilan Șor, "
+                         "potrivit [Radio Europa Liberă](3). Blocul „Victorie”, asociat lui, a anunțat un miting la Comrat "
+                         "pentru duminică, scrie [gagauzreal](4)."},
+    {"g": 2, "paragraf": "Partidul „Moldova Mare”, condus de Victoria Furtună, spune că a înregistrat o cerere împotriva "
+                         "Republicii Moldova la Curtea Europeană a Drepturilor Omului, potrivit [Canal5](5)."},
+    {"g": 3, "paragraf": "Adunarea Populară a Găgăuziei a convocat o ședință, relatează [Nokta](6)."}]}
+_n8 = m.group_apply(_ev8, _pg, {}, {})
+m._claude_json = _saved[0]
+os.environ["MONITOR_NO_TRANSLATE"] = _saved[1] or "1"
+_rav8 = m.rav_block({"riscuri": "Contestarea deciziilor electorale poate fi folosită pentru a prezenta sancțiunile drept persecuție politică.",
+                     "amenintari": "Mobilizarea stradală în Găgăuzia, anunțată de un bloc asociat unei persoane sancționate.",
+                     "vulnerabilitati": "Informațiile din canalele de Telegram nu sunt confirmate de surse independente."})
+_m8 = m.digest_message(_ev8, "🔔 <b>Sancțiuni RM: 7 noutăți</b> · 08.12.2026 22:15", "", _pg, tail=_rav8)
+check("cu Claude: un paragraf pe persoană, 7 linkuri în text, marcaje, RAV la final",
+      (_n8, _m8.count("<a href"), "Sursa:" in _m8, _m8.count("neverificat"), "presă de stat rusă" in _m8,
+       _m8.rstrip().endswith(_rav8.splitlines()[-1])), (4, 7, False, 2, True, True))
+with open(os.path.join(os.environ.get("MONITOR_OUTBOX", "/tmp"), "exemplu_grupat.html"), "w", encoding="utf-8") as f:
+    f.write(_m8)
+_big8 = m.digest_message(_ev8 * 15, "H", "", _pg, tail=_rav8)
+check("105 noutăți grupate: tot un mesaj sub limită", m.visible_len(_big8) <= 4096, True)
 
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
