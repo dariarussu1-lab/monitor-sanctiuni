@@ -8,7 +8,7 @@ python3 -I $R/noi_sanctionati.py --config $R/config.json --sursa $D/fixtures/noi
 python3 -I $R/noi_sanctionati.py --config $R/config.json --aplica p900002 a test >> $T/log.txt
 python3 -I $R/noi_sanctionati.py --config $R/config.json --aplica p900001 r test >> $T/log.txt
 python3 -I $R/noi_sanctionati.py --config $R/config.json --sursa $D/fixtures/noi_ftm.json --dry-run >> $T/log.txt
-python3 -I - "$T" <<'PY'
+python3 -I - "$T" "$R" <<'PY'
 import json, os, sys
 T = sys.argv[1]
 log = open(os.path.join(T, "log.txt"), encoding="utf-8").read()
@@ -28,7 +28,8 @@ check("textul propunerii: cetățean RM, născut, sancționat de, conectat cu", 
       ("A fost identificat cetățeanul RM", "născut la 02.03.1971", "sancționat de <b>Uniunea Europeană</b>", "Este conectat cu următoarele")))
 check("butoanele Aprob / Resping", "[✅ Aprob] [❌ Resping]" in log)
 rid = st["aprobate"].get("NK-ion", "")
-check("aprobat → fișa 36 în registrul principal", rid.startswith("36-") and any(c["id"] == rid for c in meta))
+urm = max(c["n"] for c in json.load(open(os.path.join(sys.argv[2], "site", "continut", "meta.json"), encoding="utf-8"))) + 1
+check("aprobat → fișa următoare (%d) în registrul principal" % urm, rid.startswith("%02d-" % urm) and any(c["id"] == rid for c in meta))
 check("aprobat → fișa HTML + biografie + monitorizare", os.path.exists(os.path.join(T, "site", "continut", "fise", rid + ".html"))
       and rid in json.load(open(os.path.join(T, "site", "continut", "biografii.json"), encoding="utf-8"))
       and any(p["id"] == rid for p in pers))
