@@ -1,5 +1,5 @@
 {
- "versiune": "20261209014835-dqy",
+ "versiune": "20261209074705-det",
  "vazute": [
   "NK-4wQhmJRArjhhbnHnp7YoMN",
   "NK-5nntPTBzCLNFtE6GJHqs5C",
@@ -489,13 +489,709 @@
    "rezultat": "38-ion-mahu",
    "word": "fise_word/Fisa_OSINT_38_Ion_Mahu.docx",
    "anuntat": true
+  },
+  "p900006": {
+   "id": "ua-nsdc-33656-cofu-urie",
+   "msg": 130,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Iurie Ciofu</b> (Чофу Юрій, Чофу Юріє), născut la 27.10.1953, sancționat de <b>Ucraina (CNSA)</b> la 20.09.2025 (696/2025), în legătură cu acțiuni care, potrivit CNSA a Ucrainei, creează amenințări pentru interesele naționale, securitatea națională, suveranitatea și integritatea teritorială a Ucrainei.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/ua-nsdc-33656-cofu-urie/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-09T15:01+02:00",
+   "rec": {
+    "id": "ua-nsdc-33656-cofu-urie",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "Ciofu Yurie",
+    "nume_lista": [
+     "Чофу Юрій",
+     "Ciofu Yurie",
+     "Чофу Юріє"
+    ],
+    "alias": [
+     "Chofu Yuriie"
+    ],
+    "nastere": [
+     "27.10.1953"
+    ],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [
+     "md"
+    ],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "696/2025",
+      "motiv": "дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод",
+      "prevederi": "повна або часткова заборона вчинення правочинів щодо цінних паперів, емітентами яких є особи, до яких застосовано санкції згідно з цим Законом заборона здійснення публічних та оборонних закупівель товарів, робіт і послуг у юридичних осіб-резидентів іноземної держави державної форми власності та юридичних осіб, частка статутного капіталу яких знаходиться у власності іноземної держави, а також публічних та оборонних закупівель у інших суб’єктів господарювання, що здійснюють продаж товарів, робіт, ",
+      "data": "2025-09-20",
+      "sfarsit": "2035-09-20",
+      "url": "https://www.president.gov.ua/documents/6962025-56549",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2025-09-20",
+    "ultima_desemnare": "2025-09-20",
+    "vazut_prima_data": "2025-09-20",
+    "opensanctions": "https://www.opensanctions.org/entities/ua-nsdc-33656-cofu-urie/",
+    "ro": {
+     "nume_ro": "Iurie Ciofu",
+     "gen": "m",
+     "in_legatura_cu": "acțiuni care, potrivit CNSA a Ucrainei, creează amenințări pentru interesele naționale, securitatea națională, suveranitatea și integritatea teritorială a Ucrainei",
+     "motivare_ro": "Potrivit deciziei, sancțiunea este aplicată pentru acțiuni ale unui stat străin, ale unei persoane juridice sau fizice străine ori ale altor subiecți, care creează amenințări reale și/sau potențiale pentru interesele naționale, securitatea națională, suveranitatea și integritatea teritorială a Ucrainei, sprijină activitatea teroristă și/sau încalcă drepturile și libertățile omului și cetățeanului, interesele societății și ale statului, duc la ocuparea teritoriului, la expropriere sau la restrângerea dreptului de proprietate, la cauzarea de pierderi patrimoniale, la crearea de obstacole pentru dezvoltarea economică durabilă și pentru exercitarea deplină de către cetățenii Ucrainei a drepturilor și libertăților lor.",
+     "rezumat": "Iurie Ciofu, născut în 1953, cetățean al Republicii Moldova, figurează în lista sancțiunilor Ucrainei. Decizia aparține CNSA și datează din 20 septembrie 2025 (decret 696/2025).",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Cetățean al Republicii Moldova, născut la 27.10.1953"
+    }
+   }
+  },
+  "p900007": {
+   "id": "ua-nsdc-33657-sornikov-igor",
+   "msg": 131,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Igor Șornikov</b> (Shornikov Igor, Шорников Ігор), născut la 20.07.1978, sancționat de <b>Ucraina (CNSA)</b> la 20.09.2025 (696/2025), în legătură cu acțiuni ale unei persoane străine care, potrivit autorității, amenință interesele naționale, securitatea, suveranitatea și integritatea teritorială a Ucrainei.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/ua-nsdc-33657-sornikov-igor/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-09T15:01+02:00",
+   "rec": {
+    "id": "ua-nsdc-33657-sornikov-igor",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "Shornikov Igor",
+    "nume_lista": [
+     "Shornikov Igor",
+     "Шорников Ігор",
+     "Шорніков Ігор"
+    ],
+    "alias": [
+     "Shornikov Ihor"
+    ],
+    "nastere": [
+     "20.07.1978"
+    ],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [
+     "md"
+    ],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "696/2025",
+      "motiv": "дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод",
+      "prevederi": "повна або часткова заборона вчинення правочинів щодо цінних паперів, емітентами яких є особи, до яких застосовано санкції згідно з цим Законом заборона здійснення публічних та оборонних закупівель товарів, робіт і послуг у юридичних осіб-резидентів іноземної держави державної форми власності та юридичних осіб, частка статутного капіталу яких знаходиться у власності іноземної держави, а також публічних та оборонних закупівель у інших суб’єктів господарювання, що здійснюють продаж товарів, робіт, ",
+      "data": "2025-09-20",
+      "sfarsit": "2035-09-20",
+      "url": "https://www.president.gov.ua/documents/6962025-56549",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2025-09-20",
+    "ultima_desemnare": "2025-09-20",
+    "vazut_prima_data": "2025-09-20",
+    "opensanctions": "https://www.opensanctions.org/entities/ua-nsdc-33657-sornikov-igor/",
+    "ro": {
+     "nume_ro": "Igor Șornikov",
+     "gen": "m",
+     "in_legatura_cu": "acțiuni ale unei persoane străine care, potrivit autorității, amenință interesele naționale, securitatea, suveranitatea și integritatea teritorială a Ucrainei",
+     "motivare_ro": "Acțiunile unui stat străin, ale unei persoane juridice sau fizice străine ori ale altor subiecți, care creează amenințări reale și/sau potențiale la adresa intereselor naționale, a securității naționale, a suveranității și a integrității teritoriale a Ucrainei, sprijină activitatea teroristă și/sau încalcă drepturile și libertățile omului și cetățeanului, interesele societății și ale statului, duc la ocuparea teritoriului, la expropriere sau la limitarea dreptului de proprietate, la pagube patrimoniale, la crearea de obstacole în calea dezvoltării economice durabile și a exercitării depline de către cetățenii Ucrainei a drepturilor și libertăților ce le aparțin.",
+     "rezumat": "Igor Șornikov, cetățean al Republicii Moldova născut în 1978, a fost inclus în sancțiunile Ucrainei prin decizia CNSA din 20 septembrie 2025 (decret 696/2025). Lista nu indică funcția sau activitatea sa.",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Cetățean al Republicii Moldova, născut la 20.07.1978; lista nu indică funcția sau activitatea"
+    }
+   }
+  },
+  "p900008": {
+   "id": "NK-KLdy7Jzda3mTjqCN4dKTPW",
+   "msg": 132,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Asociația Obștească – Asociația Oamenilor cu Epoleți „Scutul Poporului”</b> (nr. de înregistrare 1022620011296), sancționată de <b>Belgia</b> la 22.02.2024 (EU-MDA), <b>Uniunea Europeană</b> la 22.02.2024 (MDA), <b>Elveția (SECO)</b> la 05.03.2024, <b>Canada</b> la 26.08.2025 (Moldova), <b>Franța</b> și <b>Monaco</b>, în legătură cu acțiuni care ar submina suveranitatea, democratența și stabilitatea Republicii Moldova, prin sprijinirea unor manifestații violente, potrivit Consiliului UE și SECO.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://finance.belgium.be/en/treasury/financial-sanctions\">Belgia — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — actul/pagina listei</a> · <a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202400739\">Uniunea Europeană — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-KLdy7Jzda3mTjqCN4dKTPW/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-09T15:01+02:00",
+   "rec": {
+    "id": "NK-KLdy7Jzda3mTjqCN4dKTPW",
+    "tip": "organizatie",
+    "baza_md": "țară",
+    "nume": "Public Association – Association of People with Epaulettes “Scutul Poporului”",
+    "nume_lista": [
+     "Обществено сдружение — Сдружение на хората с пагони „Народен щит“",
+     "Stowarzyszenie publiczne – „stowarzyszenie osób z epoletami”",
+     "Scutul Poporului",
+     "Public Association — Association of People with Epaulettes “Scutul Poporului”"
+    ],
+    "alias": [
+     "Asociația Obștească – Asociația Oamenilor cu Epoleți ‘Scutul Poporului’",
+     "Asociația Obștească — Asociația Oamenilor cu Epoleți “Scutul Poporului”",
+     "Movement for the People"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "Type of entity: NGO – paramilitary group;\nled by Chiril Guzun Type d’entité: ONG — groupe paramilitaire --- “Scutul Poporului” est une organisation paramilitaire en République de Moldavie, qui comprend d'anciens militaires, policiers et membres des services répressifs . Elle est dirigée par Chiril Guzun et participe à des manifestations, notamment pour déstabiliser la République de Moldavie, en recourant à la violence. Lors des tentatives de déstabilisation du gouvernement national en février 2023, des groupes de manifestants affiliés au parti “ȘOR”, interdit par la suite, et au parti “Construisons l'Europe à la maison”, “Partidul Acasă Construim Europa” (PACE), étaient soutenus et entourés par des membres de “Scutul Poporului”, impliqués dans des émeutes et des manifestations violentes En lançant et soutenant des manifestations violentes, “Scutul Poporului” est responsable d'actions qui compromettent et menacent la souveraineté et l'indépendance de la République de Moldavie, ainsi que la démocratie, l'État de droit, la stabilité et la sécurité en République de Moldavie. “Scutul Poporului” est en outre est associé à Chiril Guzun, une personne inscrite sur la liste. Website: https://m.facebook.com/people/Scutul-Poporului/100088028496232/ Registration number: 1022620011296 Type of entity: NGO – paramilitary group (Date of UN designation: 2024-02-22) Type d’entité: ONG — groupe paramilitaire\nNuméro d’immatriculation : 1022620011296\nSite internet: https://m.facebook.com/people/Sc",
+    "acte": [],
+    "inregistrare": [
+     "1022620011296"
+    ],
+    "infiintare": "",
+    "adresa": [
+     "74, Mitropolit Varlam street, Chişinău, République de Moldavie",
+     "74, Mitropolit Varlam street, Chișinău, Republic of Moldova"
+    ],
+    "surse_web": [
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0888",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202400739",
+     "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=7151",
+     "https://m.facebook.com/people/Scutul-Poporului/100088028496232/"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Federal Public Service Finance",
+      "program": "EU-MDA",
+      "motiv": "2024/739 (OJ L22022024)",
+      "prevederi": "",
+      "data": "2024-02-22",
+      "sfarsit": "",
+      "url": "https://finance.belgium.be/en/treasury/financial-sanctions",
+      "seturi": [
+       "be_fod_sanctions"
+      ],
+      "jurisdictii": [
+       "Belgia"
+      ],
+      "oficial": "https://finance.belgium.be/en/treasury/financial-sanctions"
+     },
+     {
+      "autoritate": "Global Affairs Canada",
+      "program": "Moldova",
+      "motiv": "Part 2",
+      "prevederi": "",
+      "data": "2025-08-26",
+      "sfarsit": "",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng",
+      "seturi": [
+       "ca_dfatd_sema_sanctions"
+      ],
+      "jurisdictii": [
+       "Canada"
+      ],
+      "oficial": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     },
+     {
+      "autoritate": "State Secretariat for Economic Affairs",
+      "program": "Ordinance of 28 June 2023 on measures concerning Moldova (RS 946.231.156.5), annex",
+      "motiv": "“Scutul Poporului” is a paramilitary organisation in the Republic of Moldova, including former military, police and law-enforcement personnel. It is led by Chiril Guzun and it attends protests, particularly to destabilise the Republic of Moldova, by using violence. During the attempts of February 2023 to destabilise the national government, groups of protesters affiliated to the subsequently-banned “Partidul ȘOR” and to the Building Europe at Home Party, “Partidul Acasă Construim Europa” (PACE) were supported and surrounded by members of the “Scutul Poporului”, who were involved in riots and violent demonstrations. By engaging in and supporting violent demonstrations, “Scutul Poporului” is responsible for actions which undermine and threaten the sovereignty and independence of the Republic of Moldova, and democracy, the rule of law, stability and security in the Republic of Moldova. Furthermore, “Scutul Poporului” is associated with listed person Chiril Guzun.",
+      "prevederi": "art. 2 para. 1 (Financial sanctions) and art. 3 para. 1 (Travelban)",
+      "data": "2024-03-05",
+      "sfarsit": "",
+      "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+      "seturi": [
+       "ch_seco_sanctions"
+      ],
+      "jurisdictii": [
+       "Elveția (SECO)"
+      ],
+      "oficial": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en"
+     },
+     {
+      "autoritate": "Directorate‑General for Financial Stability, Financial Services and Capital Markets Union",
+      "program": "MDA",
+      "motiv": "2024/739 (OJ L22022024)",
+      "prevederi": "",
+      "data": "2024-02-22",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202400739",
+      "seturi": [
+       "eu_fsf"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Council of the European Union",
+      "program": "EU-MDA",
+      "motiv": "‘Scutul Poporului’ is a paramilitary organisation in the Republic of Moldova, including former military, police and law-enforcement personnel. It is led by Chiril Guzun and it attends protests, particularly to destabilise the Republic of Moldova, by using violence. During the attempts of February 2023 to destabilise the national government, groups of protesters affiliated to the subsequently-banned ‘Partidul ȘOR’ and to the Building Europe at Home Party, ‘Partidul Acasă Construim Europa’ (PACE) were supported and surrounded by members of the ‘Scutul Poporului’, who were involved in riots and violent demonstrations. By engaging in and supporting violent demonstrations, ‘Scutul Poporului’ is responsible for actions which undermine and threaten the sovereignty and independence of the Republic of Moldova, and democracy, the rule of law, stability and security in the Republic of Moldova. Furthermore, ‘Scutul Poporului’ is associated with listed person Chiril Guzun.",
+      "prevederi": "Asset freeze",
+      "data": "2024-02-22",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0888",
+      "seturi": [
+       "eu_journal_sanctions"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Direction Générale du Trésor",
+      "program": "(UE) 2024/739 du 22/02/2024 (UE Moldavie  - R (UE) 2023/888)",
+      "motiv": "Type d’entité: ONG — groupe paramilitaire --- “Scutul Poporului” est une organisation paramilitaire en République de Moldavie, qui comprend d'anciens militaires, policiers et membres des services répressifs . Elle est dirigée par Chiril Guzun et participe à des manifestations, notamment pour déstabiliser la République de Moldavie, en recourant à la violence. Lors des tentatives de déstabilisation du gouvernement national en février 2023, des groupes de manifestants affiliés au parti “ȘOR”, interdit par la suite, et au parti “Construisons l'Europe à la maison”, “Partidul Acasă Construim Europa” (PACE), étaient soutenus et entourés par des membres de “Scutul Poporului”, impliqués dans des émeutes et des manifestations violentes En lançant et soutenant des manifestations violentes, “Scutul Poporului” est responsable d'actions qui compromettent et menacent la souveraineté et l'indépendance de la République de Moldavie, ainsi que la démocratie, l'État de droit, la stabilité et la sécurité en République de Moldavie. “Scutul Poporului” est en outre est associé à Chiril Guzun, une personne inscrite sur la liste.",
+      "prevederi": "",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://gels-avoirs.dgtresor.gouv.fr/",
+      "seturi": [
+       "fr_tresor_gels_avoir"
+      ],
+      "jurisdictii": [
+       "Franța"
+      ],
+      "oficial": "https://gels-avoirs.dgtresor.gouv.fr/"
+     },
+     {
+      "autoritate": "Principauté de Monaco",
+      "program": "",
+      "motiv": "“Scutul Poporului” est une organisation paramilitaire en République de Moldavie, qui comprend d’anciens militaires, policiers et membres des services répressifs . Elle est dirigée par Chiril Guzun et participe à des manifestations, notamment pour déstabiliser la République de Moldavie, en recourant à la violence. Lors des tentatives de déstabilisation du gouvernement national en février 2023, des groupes de manifestants affiliés au parti “ȘOR”, interdit par la suite, et au parti “Construisons l’Europe à la maison”, “Partidul Acasă Construim Europa” (PACE), étaient soutenus et entourés par des membres de “Scutul Poporului”, impliqués dans des émeutes et des manifestations violentes.\nEn lançant et soutenant des manifestations violentes, “Scutul Poporului” est responsable d’actions qui compromettent et menacent la souveraineté et l’indépendance de la République de Moldavie, ainsi que la démocratie, l’État de droit, la stabilité et la sécurité en République de Moldavie. “Scutul Poporului” est en outre est associé à Chiril Guzun, une personne inscrite sur la liste.",
+      "prevederi": "(UE) 2024/739 du 22/02/2024",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://geldefonds.gouv.mc/",
+      "seturi": [
+       "mc_fund_freezes"
+      ],
+      "jurisdictii": [
+       "Monaco"
+      ],
+      "oficial": "https://geldefonds.gouv.mc/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Belgia",
+      "url": "https://finance.belgium.be/en/treasury/financial-sanctions",
+      "set": "be_fod_sanctions"
+     },
+     {
+      "nume": "Elveția (SECO)",
+      "url": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en",
+      "set": "ch_seco_sanctions"
+     },
+     {
+      "nume": "Monaco",
+      "url": "https://geldefonds.gouv.mc/",
+      "set": "mc_fund_freezes"
+     },
+     {
+      "nume": "Canada",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx",
+      "set": "ca_dfatd_sema_sanctions"
+     },
+     {
+      "nume": "Franța",
+      "url": "https://gels-avoirs.dgtresor.gouv.fr/",
+      "set": "fr_tresor_gels_avoir"
+     },
+     {
+      "nume": "Uniunea Europeană",
+      "url": "https://www.sanctionsmap.eu/",
+      "set": "eu_fsf"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2024-02-22",
+    "ultima_desemnare": "2025-08-26",
+    "vazut_prima_data": "2024-02-23",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-KLdy7Jzda3mTjqCN4dKTPW/",
+    "ro": {
+     "nume_ro": "Asociația Obștească – Asociația Oamenilor cu Epoleți „Scutul Poporului”",
+     "gen": "organizatie",
+     "in_legatura_cu": "acțiuni care ar submina suveranitatea, democratența și stabilitatea Republicii Moldova, prin sprijinirea unor manifestații violente, potrivit Consiliului UE și SECO",
+     "motivare_ro": "Potrivit Consiliului Uniunii Europene (motivare reluată și de Elveția): „Scutul Poporului” este o organizație paramilitară din Republica Moldova, care include foști militari, polițiști și angajați ai organelor de drept. Este condusă de Chiril Guzun și participă la proteste, în special pentru destabilizarea Republicii Moldova, prin recurgerea la violență. În timpul încercărilor din februarie 2023 de destabilizare a guvernului național, grupuri de protestatari afiliate partidului „ȘOR”, interzis ulterior, și Partidului Acasă Construim Europa (PACE) ar fi fost sprijinite și înconjurate de membri ai „Scutul Poporului”, implicați în revolte și manifestații violente. Prin participarea la manifestații violente și sprijinirea lor, „Scutul Poporului” este responsabil de acțiuni care subminează și amenință suveranitatea și independența Republicii Moldova, precum și democrația, statul de drept, stabilitatea și securitatea în Republica Moldova. De asemenea, „Scutul Poporului” este asociat cu Chiril Guzun, persoană inclusă pe listă.",
+     "rezumat": "Organizație paramilitară din Republica Moldova, condusă de Chiril Guzun, potrivit autorităților. Consiliul UE a sancționat-o la 22 februarie 2024; Elveția, Belgia, Franța, Monaco și Canada figurează, de asemenea, cu măsuri.",
+     "categorie": "Desemnare UE (Moldova)",
+     "descriere": "Asociație obștească paramilitară din Republica Moldova, cu sediul în Chișinău, condusă de Chiril Guzun, potrivit listelor de sancțiuni"
+    }
+   }
+  },
+  "p900009": {
+   "id": "Q124257594",
+   "msg": 133,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Alexandr Kalinin</b> (Aleksandr Kalinin, Калинин Александр), născut la 16.02.1977 în Bălți, sancționat de <b>Belgia</b> la 30.05.2023 (EU-UKR), <b>Uniunea Europeană</b> la 30.05.2023 (UKR), <b>Elveția (SECO)</b> la 07.06.2023, <b>Canada</b> la 16.10.2023 (Moldova), <b>Ucraina (CNSA)</b> la 29.06.2025 (445/2025), <b>Franța</b> și <b>Monaco</b>, în legătură cu sprijin pentru forțele militare ruse în zonele ocupate din estul Ucrainei și promovarea simbolurilor rusești ale invaziei, potrivit Consiliului Uniunii Europene.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: naționalitatea RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://finance.belgium.be/en/treasury/financial-sanctions\">Belgia — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — actul/pagina listei</a> · <a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1046\">Uniunea Europeană — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/Q124257594/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-09T15:01+02:00",
+   "rec": {
+    "id": "Q124257594",
+    "tip": "persoana",
+    "baza_md": "naționalitate",
+    "nume": "Aleksandr Kalinin",
+    "nume_lista": [
+     "Aleksandr Kalinin",
+     "Калинин Александр",
+     "Калінін Олександр",
+     "Kalinin Aleksandr"
+    ],
+    "alias": [
+     "or Alexandr Valerievich Kalinin",
+     "Kalinin Oleksandr",
+     "КАЛИНИН Александр",
+     "Alexander"
+    ],
+    "nastere": [
+     "16.02.1977"
+    ],
+    "loc_nastere": [
+     "Bălți",
+     "Balti : MOLDAVIE"
+    ],
+    "gen": "male",
+    "cetatenie": [
+     "md",
+     "ru"
+    ],
+    "functii": [
+     "Homme politique",
+     "leader of the Party of Regions of Moldova, head of  the interregional public organisation Congress of Moldovan Diasporas",
+     "Homme politique, président du parti des régions de la Moldavie, chef du Congrès des organisations publiques interrégionales des diasporas moldaves.",
+     "politician, leader of the Party of Regions of Moldova, head of the interregional public organisation Congress of Moldovan Diasporas"
+    ],
+    "note": "Aleksandr Kalinin est un homme politique moldave, et le président du parti des régions de la Moldavie. Depuis le début de la guerre d’agression russe contre l’Ukraine, il s’est rendu dans les zones occupées de l’est de l’Ukraine et a apporté son soutien aux forces militaires russes. En outre, il a publiquement promu les symboles russes de l’invasion de l’Ukraine et des actions russes dans l’est de l’Ukraine. Il est donc responsable de soutenir des actions et des politiques qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine. (Date of UN designation: 2023-05-30)",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [
+     "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=6662",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0269",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1046"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Federal Public Service Finance",
+      "program": "EU-UKR",
+      "motiv": "2023/1046 (OJ L140 I)",
+      "prevederi": "",
+      "data": "2023-05-30",
+      "sfarsit": "",
+      "url": "https://finance.belgium.be/en/treasury/financial-sanctions",
+      "seturi": [
+       "be_fod_sanctions"
+      ],
+      "jurisdictii": [
+       "Belgia"
+      ],
+      "oficial": "https://finance.belgium.be/en/treasury/financial-sanctions"
+     },
+     {
+      "autoritate": "Global Affairs Canada",
+      "program": "Moldova",
+      "motiv": "Part 1",
+      "prevederi": "",
+      "data": "2023-10-16",
+      "sfarsit": "",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng",
+      "seturi": [
+       "ca_dfatd_sema_sanctions"
+      ],
+      "jurisdictii": [
+       "Canada"
+      ],
+      "oficial": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     },
+     {
+      "autoritate": "State Secretariat for Economic Affairs",
+      "program": "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41",
+      "motiv": "Aleksandr Kalinin is a Moldovan politician and the leader of the Party of Regions of Moldova. Since the start of the Russian war of aggression against Ukraine, he has travelled in the occupied areas of eastern Ukraine and provided support to Russian military forces. Additionally, he has publicly promoted the Russian symbols of the invasion of Ukraine and Russian actions in eastern Ukraine. He is therefore responsible for supporting actions and policies which undermine or threaten the territorial integrity, sovereignty and independence of Ukraine.",
+      "prevederi": "Art. 15 para. 1 and 4 (Financial sanctions) and art. 29 para. 1 (Travel ban), annexe 8",
+      "data": "2023-06-07",
+      "sfarsit": "",
+      "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+      "seturi": [
+       "ch_seco_sanctions"
+      ],
+      "jurisdictii": [
+       "Elveția (SECO)"
+      ],
+      "oficial": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en"
+     },
+     {
+      "autoritate": "Directorate‑General for Financial Stability, Financial Services and Capital Markets Union",
+      "program": "UKR",
+      "motiv": "2023/1046 (OJ L140 I)",
+      "prevederi": "",
+      "data": "2023-05-30",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1046",
+      "seturi": [
+       "eu_fsf"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Council of the European Union",
+      "program": "EU-UKR",
+      "motiv": "Aleksandr Kalinin is a Moldovan politician and the leader of the Party of Regions of Moldova. Since the start of the Russian war of aggression against Ukraine, he has travelled in the occupied areas of eastern Ukraine and provided support to Russian military forces. Additionally, he has publicly promoted the Russian symbols of the invasion of Ukraine and Russian actions in eastern Ukraine. He is therefore responsible for supporting actions and policies which undermine or threaten the territorial integrity, sovereignty and independence of Ukraine.",
+      "prevederi": "Asset freeze",
+      "data": "2023-05-30",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0269",
+      "seturi": [
+       "eu_journal_sanctions"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Directorate‑General for Financial Stability, Financial Services and Capital Markets Union",
+      "program": "",
+      "motiv": "Council Decision concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
+      "prevederi": "",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014D0145-20260928",
+      "seturi": [
+       "eu_travel_bans"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Direction Générale du Trésor",
+      "program": "(UE) 2023/1046 du 30/05/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014)",
+      "motiv": "Aleksandr Kalinin est un homme politique moldave, et le président du parti des régions de la Moldavie. Depuis le début de la guerre d’agression russe contre l’Ukraine, il s’est rendu dans les zones occupées de l’est de l’Ukraine et a apporté son soutien aux forces militaires russes. En outre, il a publiquement promu les symboles russes de l’invasion de l’Ukraine et des actions russes dans l’est de l’Ukraine. Il est donc responsable de soutenir des actions et des politiques qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
+      "prevederi": "",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://gels-avoirs.dgtresor.gouv.fr/",
+      "seturi": [
+       "fr_tresor_gels_avoir"
+      ],
+      "jurisdictii": [
+       "Franța"
+      ],
+      "oficial": "https://gels-avoirs.dgtresor.gouv.fr/"
+     },
+     {
+      "autoritate": "Principauté de Monaco",
+      "program": "",
+      "motiv": "Aleksandr Kalinin est un homme politique moldave, et le président du parti des régions de la Moldavie. Depuis le début de la guerre d’agression russe contre l’Ukraine, il s’est rendu dans les zones occupées de l’est de l’Ukraine et a apporté son soutien aux forces militaires russes. En outre, il a publiquement promu les symboles russes de l’invasion de l’Ukraine et des actions russes dans l’est de l’Ukraine. \nIl est donc responsable de soutenir des actions et des politiques qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
+      "prevederi": "(UE) 2023/1046 du 30/05/2023",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://geldefonds.gouv.mc/",
+      "seturi": [
+       "mc_fund_freezes"
+      ],
+      "jurisdictii": [
+       "Monaco"
+      ],
+      "oficial": "https://geldefonds.gouv.mc/"
+     },
+     {
+      "autoritate": "Кабінет Міністрів України",
+      "program": "445/2025",
+      "motiv": "рішення та регламенти Ради Європейського Союзу щодо забезпечення національних інтересів та національної безпеки України",
+      "prevederi": "позбавлення державних нагород України, інших форм відзначення блокування активів - тимчасове позбавлення права користуватися та розпоряджатися активами, що належать фізичній або юридичній особі, а також активами, щодо яких така особа може прямо чи опосередковано (через інших фізичних або юридичних осіб) вчиняти дії, тотожні за змістом здійсненню права розпорядження ними обмеження, часткове чи повне припинення транзиту ресурсів, польотів та перевезень територією України заборона передання техноло",
+      "data": "2025-06-29",
+      "sfarsit": "2035-06-29",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Monaco",
+      "url": "https://geldefonds.gouv.mc/",
+      "set": "mc_fund_freezes"
+     },
+     {
+      "nume": "Uniunea Europeană",
+      "url": "https://www.sanctionsmap.eu/",
+      "set": "eu_fsf"
+     },
+     {
+      "nume": "Belgia",
+      "url": "https://finance.belgium.be/en/treasury/financial-sanctions",
+      "set": "be_fod_sanctions"
+     },
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     },
+     {
+      "nume": "Elveția (SECO)",
+      "url": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en",
+      "set": "ch_seco_sanctions"
+     },
+     {
+      "nume": "Canada",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx",
+      "set": "ca_dfatd_sema_sanctions"
+     },
+     {
+      "nume": "Franța",
+      "url": "https://gels-avoirs.dgtresor.gouv.fr/",
+      "set": "fr_tresor_gels_avoir"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2023-05-30",
+    "ultima_desemnare": "2025-06-29",
+    "vazut_prima_data": "2023-05-31",
+    "opensanctions": "https://www.opensanctions.org/entities/Q124257594/",
+    "ro": {
+     "nume_ro": "Alexandr Kalinin",
+     "gen": "m",
+     "in_legatura_cu": "sprijin pentru forțele militare ruse în zonele ocupate din estul Ucrainei și promovarea simbolurilor rusești ale invaziei, potrivit Consiliului Uniunii Europene",
+     "motivare_ro": "Potrivit motivării oficiale a Consiliului Uniunii Europene (reluată de Elveția, Franța și Monaco): Aleksandr Kalinin este un politician moldovean și liderul Partidului Regiunilor din Moldova. De la începutul războiului de agresiune al Rusiei împotriva Ucrainei, el a călătorit în zonele ocupate din estul Ucrainei și a oferit sprijin forțelor militare ruse. În plus, a promovat public simbolurile rusești ale invadării Ucrainei și acțiunile rusești din estul Ucrainei. Prin urmare, este responsabil de sprijinirea unor acțiuni și politici care subminează sau amenință integritatea teritorială, suveranitatea și independența Ucrainei.",
+     "rezumat": "Politician din Republica Moldova, lider al Partidului Regiunilor din Moldova. Consiliul UE l-a inclus pe listă la 30 mai 2023; măsuri similare au aplicat Elveția, Canada, iar în 2025 Ucraina.",
+     "categorie": "Desemnare UE (Ucraina) și alte jurisdicții",
+     "descriere": "Cetățean al Republicii Moldova și al Rusiei, născut la Bălți, politician, lider al Partidului Regiunilor din Moldova și șef al Congresului diasporelor moldovenești"
+    }
+   }
+  },
+  "p900010": {
+   "id": "NK-HQAR5MKnWwExdXWxnTMdyA",
+   "msg": 134,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Best Way Tanker Corp</b> (înființată la 2023), sancționată de <b>SUA (OFAC)</b> (SDGT), în legătură cu includerea pe lista OFAC (program SDGT, Executive Order 13224 – terorism), cu legătură indicată față de Ansarallah.\nEste conectată cu următoarele persoane juridice: Ansarallah (legătură indicată de autoritate; sancționat(ă)).\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-HQAR5MKnWwExdXWxnTMdyA/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-09T15:01+02:00",
+   "rec": {
+    "id": "NK-HQAR5MKnWwExdXWxnTMdyA",
+    "tip": "organizatie",
+    "baza_md": "țară",
+    "nume": "Best Way Tanker Corp",
+    "nume_lista": [
+     "Best Way Tanker Corp"
+    ],
+    "alias": [],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "2023",
+    "adresa": [
+     "Suite 10, 3rd Floor, La Ciotat, Mont Fleuri",
+     "Strada Gradina Botanica 14/3, MD-2032 Chisinau Moldova"
+    ],
+    "surse_web": [
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54509"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Office of Foreign Assets Control",
+      "program": "SDGT",
+      "motiv": "Executive Order 13224 (Terrorism)",
+      "prevederi": "SDGT Block",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
+      "seturi": [
+       "us_ofac_sdn"
+      ],
+      "jurisdictii": [
+       "SUA (OFAC)"
+      ],
+      "oficial": "https://sanctionssearch.ofac.treas.gov/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "SUA",
+      "url": "https://www.trade.gov/consolidated-screening-list",
+      "set": "us_trade_csl"
+     },
+     {
+      "nume": "SUA (OFAC)",
+      "url": "https://sanctionssearch.ofac.treas.gov/",
+      "set": "us_ofac_sdn"
+     },
+     {
+      "nume": "tw_shtc",
+      "url": "",
+      "set": "tw_shtc"
+     }
+    ],
+    "legaturi": [
+     {
+      "id": "NK-esY7fRZz5VPXwaZ5p7j7XM",
+      "nume": "Ansarallah",
+      "tip": "organizatie",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "Providing support to",
+      "sanctionat": true
+     }
+    ],
+    "prima_desemnare": "",
+    "ultima_desemnare": "",
+    "vazut_prima_data": "2025-06-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-HQAR5MKnWwExdXWxnTMdyA/",
+    "ro": {
+     "nume_ro": "Best Way Tanker Corp",
+     "gen": "organizatie",
+     "in_legatura_cu": "includerea pe lista OFAC (program SDGT, Executive Order 13224 – terorism), cu legătură indicată față de Ansarallah",
+     "motivare_ro": "Autoritatea indică drept temei Executive Order 13224 (terorism), în cadrul programului SDGT, cu măsura „SDGT Block”. În date figurează o legătură cu Ansarallah, având rolul „Providing support to” (sprijin acordat). Lista nu conține o motivare detaliată.",
+     "rezumat": "Best Way Tanker Corp, entitate înființată în 2023, cu adresă la Chișinău, figurează pe lista OFAC a SUA (program SDGT, Executive Order 13224). Potrivit listei, are legătură cu Ansarallah. Data desemnării nu este indicată.",
+     "categorie": "Desemnare SUA (terorism, SDGT)",
+     "descriere": "Entitate înființată în 2023, cu adrese indicate la La Ciotat, Mont Fleuri, și la Chișinău, Republica Moldova"
+    }
+   }
   }
  },
  "cost": {
-  "2026-12": 0.0473
+  "2026-12": 0.1043
  },
- "n": 900005,
- "ramase": 39,
- "ultima_rulare": "2026-12-09T09:02+02:00",
+ "n": 900010,
+ "ramase": 34,
+ "ultima_rulare": "2026-12-09T15:01+02:00",
  "nota_zi": "2026-12-09"
 }
