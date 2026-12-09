@@ -603,6 +603,48 @@
    "tip": "juridica",
    "model": "Media Resurse",
    "imagine": "icon:org"
+  },
+  {
+   "id": "kuznetsov-oleksii",
+   "nume": "Oleksii Kuznetsov",
+   "tip": "persoana",
+   "model": "Oleksii Kuznetsov",
+   "imagine": "icon:person"
+  },
+  {
+   "id": "ivanov-mykhailo",
+   "nume": "Mykhailo Ivanov",
+   "tip": "persoana",
+   "model": "Mykhailo Ivanov",
+   "imagine": "icon:person"
+  },
+  {
+   "id": "obukhov-ivan",
+   "nume": "Ivan Obukhov",
+   "tip": "persoana",
+   "model": "Ivan Obukhov",
+   "imagine": "icon:person"
+  },
+  {
+   "id": "zinger-shipping",
+   "nume": "Zinger Shipping LLC FZ (Emiratele Arabe Unite)",
+   "tip": "juridica",
+   "model": "Zinger Shipping",
+   "imagine": "icon:org"
+  },
+  {
+   "id": "amstrad-maritime-hk",
+   "nume": "Amstrad Maritime Co., Limited (Hong Kong)",
+   "tip": "juridica",
+   "model": "Amstrad Maritime Co",
+   "imagine": "icon:org"
+  },
+  {
+   "id": "firme-lp-samson",
+   "nume": "Firmele LP din Marea Britanie ale Alinei Samson",
+   "tip": "juridica",
+   "model": "(?:Amstrad Maritime|Dominion Ship Services|Everloading|Olima Ship Services|Porto Shipping|Progressive Tankers|Selma Shipping|Naema Trading|Leisure Marine) LP|firme LP din Marea Britanie",
+   "imagine": "icon:org"
   }
  ],
  "relatii": [
