@@ -90,7 +90,8 @@
   "Q20821033": "37-vasile-bolea",
   "ua-nsdc-33650-mahu-ion": "38-ion-mahu",
   "Q19916913": "39-bogdan-tirdea",
-  "Q18278173": "40-constantin-staris"
+  "Q18278173": "40-constantin-staris",
+  "ua-nsdc-33656-cofu-urie": "41-iurie-ciofu"
  },
  "propuneri": {
   "p900001": {
@@ -494,7 +495,7 @@
    "id": "ua-nsdc-33656-cofu-urie",
    "msg": 130,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Iurie Ciofu</b> (Чофу Юрій, Чофу Юріє), născut la 27.10.1953, sancționat de <b>Ucraina (CNSA)</b> la 20.09.2025 (696/2025), în legătură cu acțiuni care, potrivit CNSA a Ucrainei, creează amenințări pentru interesele naționale, securitatea națională, suveranitatea și integritatea teritorială a Ucrainei.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/ua-nsdc-33656-cofu-urie/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-09T15:01+02:00",
    "rec": {
     "id": "ua-nsdc-33656-cofu-urie",
@@ -563,7 +564,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Cetățean al Republicii Moldova, născut la 27.10.1953"
     }
-   }
+   },
+   "decis": "2026-12-09T15:04+02:00",
+   "de": "Purple_venom",
+   "rezultat": "41-iurie-ciofu",
+   "word": "fise_word/Fisa_OSINT_41_Iurie_Ciofu.docx"
   },
   "p900007": {
    "id": "ua-nsdc-33657-sornikov-igor",

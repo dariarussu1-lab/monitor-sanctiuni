@@ -3319,7 +3319,8 @@
    "37-vasile-bolea",
    "38-ion-mahu",
    "39-bogdan-tirdea",
-   "40-constantin-staris"
+   "40-constantin-staris",
+   "41-iurie-ciofu"
   ]
  },
  {
@@ -3329,7 +3330,8 @@
    "37-vasile-bolea",
    "38-ion-mahu",
    "39-bogdan-tirdea",
-   "40-constantin-staris"
+   "40-constantin-staris",
+   "41-iurie-ciofu"
   ]
  },
  {
@@ -3850,6 +3852,12 @@
   "url": "https://commons.wikimedia.org/wiki/File:Constantin_Star%C3%AE%C8%99_(portrait)_-_05.03.2026_-_%C8%98edin%C8%9Ba_plenar%C4%83_a_Parlamentului_-_55130190068.jpg",
   "fise": [
    "40-constantin-staris"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/ua-nsdc-33656-cofu-urie/",
+  "fise": [
+   "41-iurie-ciofu"
   ]
  }
 ]
