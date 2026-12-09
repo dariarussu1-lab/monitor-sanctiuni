@@ -3320,7 +3320,8 @@
    "38-ion-mahu",
    "39-bogdan-tirdea",
    "40-constantin-staris",
-   "41-iurie-ciofu"
+   "41-iurie-ciofu",
+   "43-igor-sornikov"
   ]
  },
  {
@@ -3331,7 +3332,8 @@
    "38-ion-mahu",
    "39-bogdan-tirdea",
    "40-constantin-staris",
-   "41-iurie-ciofu"
+   "41-iurie-ciofu",
+   "43-igor-sornikov"
   ]
  },
  {
@@ -3965,6 +3967,12 @@
   "url": "https://www.opensanctions.org/entities/NK-HQAR5MKnWwExdXWxnTMdyA/",
   "fise": [
    "O22-best-way-tanker-corp"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/ua-nsdc-33657-sornikov-igor/",
+  "fise": [
+   "43-igor-sornikov"
   ]
  }
 ]
