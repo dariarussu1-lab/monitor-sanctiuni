@@ -389,6 +389,7 @@ Primești datele unei înregistrări din listele OFICIALE de sancțiuni (în eng
 - Folosești DOAR informațiile primite. Nu adaugi fapte, date, legături sau calificative care nu sunt în date.
 - Motivarea aparține autorității care a sancționat: formulezi „potrivit …”, „autoritatea afirmă că …”; nu scrii nimic ca fapt dovedit.
 - Nu scrii că persoana a fost condamnată sau achitată; nu scrii despre căi de atac.
+- La sancțiunile Ucrainei, decizia aparține Consiliului Securității Naționale și Apărării (CNSA) și intră în vigoare prin decret prezidențial; autoritatea din listă (de ex. Serviciul de Securitate al Ucrainei) este doar cea care a propus-o. Nu scrii „aplicată de Serviciul de Securitate”.
 - Numele persoanelor din Republica Moldova le scrii în grafia românească obișnuită în Moldova (ex. „Romanovscaia”, nu „Romanovskaya”; „Chiril”, nu „Kirill”), dacă e clar; altfel păstrezi forma din listă.
 - Ton neutru, sobru, propoziții scurte; fără emoji."""
 
@@ -764,7 +765,8 @@ def bio_events(rec):
         surse = ([{"titlu": f"{j} — actul/pagina oficială", "url": s["url"]}] if s.get("url") else []) + \
                 ([{"titlu": f"{j} — lista oficială", "url": s["oficial"]}] if s.get("oficial") else [])
         ev.append({"data": fmt_date(s.get("data")) or "nedatat", "text": f"{word} de {j}" + (f" ({s['program']})" if s.get("program") else "")
-                   + (f"; autoritatea: {s['autoritate']}" if s.get("autoritate") and s["autoritate"] not in j else "") + ".",
+                   + ((f"; la propunerea: {s['autoritate']}" if "Україн" in s["autoritate"] or "Ukrain" in s["autoritate"] or "Ucrain" in j
+                       else f"; autoritatea: {s['autoritate']}") if s.get("autoritate") and s["autoritate"] not in j else "") + ".",
                    "acuzare": False, "surse": surse or [{"titlu": "OpenSanctions — înregistrarea", "url": rec["opensanctions"]}]})
     seen, out = set(), []
     for e in ev:

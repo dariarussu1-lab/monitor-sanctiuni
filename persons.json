@@ -506,9 +506,15 @@
   {
     "n": 36,
     "id": "36-dmitrii-konstantinov",
-    "name": "Dmitrii Konstantinov",
+    "name": "Dmitri Constantinov",
     "variants": [
+      "Dmitri Constantinov",
+      "Dmitrii Constantinov",
       "Dmitrii Konstantinov",
+      "Dmitri Konstantinov",
+      "Дмитрий Константинов",
+      "Константинов Дмитрий",
+      "Дмитрий Георгиевич Константинов",
       "Константінов Дмитро Георгійович",
       "Konstantinov Dmitri",
       "Константінов Дмітрій",
@@ -524,6 +530,8 @@
     "name": "Vasile Bolea",
     "variants": [
       "Vasile Bolea",
+      "Василе Боля",
+      "Василий Боля",
       "Боля Василь Андрійович",
       "Боля Василе",
       "Боля Василь",
@@ -540,6 +548,8 @@
     "name": "Ion Mahu",
     "variants": [
       "Ion Mahu",
+      "Ион Маху",
+      "Маху Ион",
       "Маху Іон",
       "Mahu Ion",
       "Makhu Ion"
@@ -551,8 +561,15 @@
   {
     "n": 39,
     "id": "39-bogdan-tirdea",
-    "name": "Bogdan Tirdea",
+    "name": "Bogdan Țîrdea",
     "variants": [
+      "Bogdan Țîrdea",
+      "Bogdat Țîrdea",
+      "Bogdan Tîrdea",
+      "Bogdat Tirdea",
+      "Богдан Цырдя",
+      "Богдат Цырдя",
+      "Цырдя",
       "Bogdan Tirdea",
       "Tirdea Bogdan",
       "Цирдя Богдан",
@@ -565,9 +582,13 @@
   {
     "n": 40,
     "id": "40-constantin-staris",
-    "name": "Constantin Staris",
+    "name": "Constantin Starîș",
     "variants": [
+      "Constantin Starîș",
       "Constantin Staris",
+      "Constantin Starâș",
+      "Константин Старыш",
+      "Старыш Константин",
       "Стариш Константін",
       "Staris Constantin",
       "Стариш Костянтин",
