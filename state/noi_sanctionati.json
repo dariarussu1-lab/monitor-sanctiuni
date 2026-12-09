@@ -91,7 +91,8 @@
   "ua-nsdc-33650-mahu-ion": "38-ion-mahu",
   "Q19916913": "39-bogdan-tirdea",
   "Q18278173": "40-constantin-staris",
-  "ua-nsdc-33656-cofu-urie": "41-iurie-ciofu"
+  "ua-nsdc-33656-cofu-urie": "41-iurie-ciofu",
+  "NK-KLdy7Jzda3mTjqCN4dKTPW": "O21-asociatia-obsteasca-asociatia-oamenilor-"
  },
  "propuneri": {
   "p900001": {
@@ -650,7 +651,7 @@
    "id": "NK-KLdy7Jzda3mTjqCN4dKTPW",
    "msg": 132,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Asociația Obștească – Asociația Oamenilor cu Epoleți „Scutul Poporului”</b> (nr. de înregistrare 1022620011296), sancționată de <b>Belgia</b> la 22.02.2024 (EU-MDA), <b>Uniunea Europeană</b> la 22.02.2024 (MDA), <b>Elveția (SECO)</b> la 05.03.2024, <b>Canada</b> la 26.08.2025 (Moldova), <b>Franța</b> și <b>Monaco</b>, în legătură cu acțiuni care ar submina suveranitatea, democratența și stabilitatea Republicii Moldova, prin sprijinirea unor manifestații violente, potrivit Consiliului UE și SECO.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://finance.belgium.be/en/treasury/financial-sanctions\">Belgia — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — actul/pagina listei</a> · <a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202400739\">Uniunea Europeană — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-KLdy7Jzda3mTjqCN4dKTPW/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-09T15:01+02:00",
    "rec": {
     "id": "NK-KLdy7Jzda3mTjqCN4dKTPW",
@@ -849,7 +850,11 @@
      "categorie": "Desemnare UE (Moldova)",
      "descriere": "Asociație obștească paramilitară din Republica Moldova, cu sediul în Chișinău, condusă de Chiril Guzun, potrivit listelor de sancțiuni"
     }
-   }
+   },
+   "decis": "2026-12-09T15:04+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O21-asociatia-obsteasca-asociatia-oamenilor-",
+   "word": "fise_word/Fisa_OSINT_O21_Asociatia_Obsteasca_Asociatia_Oamenilor_.docx"
   },
   "p900009": {
    "id": "Q124257594",

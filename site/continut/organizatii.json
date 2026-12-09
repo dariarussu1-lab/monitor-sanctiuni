@@ -3219,5 +3219,153 @@
   "roluri": {
    "33-alina-samson": "Controlează firma, potrivit Trezoreriei SUA; sancționată de SUA (08.12.2026)"
   }
+ },
+ {
+  "n": "O21",
+  "id": "O21-asociatia-obsteasca-asociatia-oamenilor-",
+  "nume": "Asociația Obștească – Asociația Oamenilor cu Epoleți „Scutul Poporului”",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "Belgia",
+   "Elveția",
+   "Monaco",
+   "Canada",
+   "Franța",
+   "UE"
+  ],
+  "adaugat": "2026-12-09",
+  "revizuire": "2027-06-09",
+  "categorie": "Desemnare UE (Moldova)",
+  "statut": "Organizație sancționată (Belgia, Elveția (SECO), Monaco, Canada, Franța, Uniunea Europeană)",
+  "rezumat": "Organizație paramilitară din Republica Moldova, condusă de Chiril Guzun, potrivit autorităților. Consiliul UE a sancționat-o la 22 februarie 2024; Elveția, Belgia, Franța, Monaco și Canada figurează, de asemenea, cu măsuri.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de Belgia, Elveția (SECO), Monaco, Canada, Franța, Uniunea Europeană, propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 09.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Обществено сдружение — Сдружение на хората с пагони „Народен щит“; Stowarzyszenie publiczne – „stowarzyszenie osób z epoletami”; Scutul Poporului; Public Association — Association of People with Epaulettes “Scutul Poporului”"
+   ],
+   [
+    "Înregistrare",
+    "1022620011296"
+   ],
+   [
+    "Adresa (liste)",
+    "74, Mitropolit Varlam street, Chişinău, République de Moldavie; 74, Mitropolit Varlam street, Chișinău, Republic of Moldova"
+   ],
+   [
+    "Sancțiuni",
+    "Belgia EU-MDA (22.02.2024); Canada Moldova (26.08.2025); Elveția (SECO) Ordinance of 28 June 2023 on measures concerning Moldova (RS 946.231.156.5), annex (05.03.2024); Uniunea Europeană MDA (22.02.2024); Uniunea Europeană EU-MDA (22.02.2024); Franța (UE) 2024/739 du 22/02/2024 (UE Moldavie  - R (UE) 2023/888) ()"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "22.02.2024",
+    "text": "Sancționată de Belgia (EU-MDA); autoritatea: Federal Public Service Finance.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Belgia — actul/pagina oficială",
+      "url": "https://finance.belgium.be/en/treasury/financial-sanctions"
+     },
+     {
+      "titlu": "Belgia — lista oficială",
+      "url": "https://finance.belgium.be/en/treasury/financial-sanctions"
+     }
+    ]
+   },
+   {
+    "data": "22.02.2024",
+    "text": "Sancționată de Uniunea Europeană (MDA); autoritatea: Directorate‑General for Financial Stability, Financial Services and Capital Markets Union.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Uniunea Europeană — actul/pagina oficială",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202400739"
+     },
+     {
+      "titlu": "Uniunea Europeană — lista oficială",
+      "url": "https://www.sanctionsmap.eu/"
+     }
+    ]
+   },
+   {
+    "data": "22.02.2024",
+    "text": "Sancționată de Uniunea Europeană (EU-MDA); autoritatea: Council of the European Union.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Uniunea Europeană — actul/pagina oficială",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0888"
+     },
+     {
+      "titlu": "Uniunea Europeană — lista oficială",
+      "url": "https://www.sanctionsmap.eu/"
+     }
+    ]
+   },
+   {
+    "data": "05.03.2024",
+    "text": "Sancționată de Elveția (SECO) (Ordinance of 28 June 2023 on measures concerning Moldova (RS 946.231.156.5), annex); autoritatea: State Secretariat for Economic Affairs.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Elveția (SECO) — actul/pagina oficială",
+      "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html"
+     },
+     {
+      "titlu": "Elveția (SECO) — lista oficială",
+      "url": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en"
+     }
+    ]
+   },
+   {
+    "data": "26.08.2025",
+    "text": "Sancționată de Canada (Moldova); autoritatea: Global Affairs Canada.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Canada — actul/pagina oficială",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng"
+     },
+     {
+      "titlu": "Canada — lista oficială",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     }
+    ]
+   },
+   {
+    "data": "nedatat",
+    "text": "Sancționată de Franța ((UE) 2024/739 du 22/02/2024 (UE Moldavie  - R (UE) 2023/888)); autoritatea: Direction Générale du Trésor.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Franța — actul/pagina oficială",
+      "url": "https://gels-avoirs.dgtresor.gouv.fr/"
+     },
+     {
+      "titlu": "Franța — lista oficială",
+      "url": "https://gels-avoirs.dgtresor.gouv.fr/"
+     }
+    ]
+   },
+   {
+    "data": "nedatat",
+    "text": "Sancționată de Monaco; autoritatea: Principauté de Monaco.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Monaco — actul/pagina oficială",
+      "url": "https://geldefonds.gouv.mc/"
+     },
+     {
+      "titlu": "Monaco — lista oficială",
+      "url": "https://geldefonds.gouv.mc/"
+     }
+    ]
+   }
+  ],
+  "auto_noi_sanctionati": "NK-KLdy7Jzda3mTjqCN4dKTPW"
  }
 ]

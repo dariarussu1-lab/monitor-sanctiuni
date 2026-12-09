@@ -978,6 +978,36 @@
    "auto": false,
    "since": "2026-12-08",
    "aprobat": true
+  },
+  {
+   "name": "Asociația Obștească – Asociația Oamenilor cu Epoleți „Scutul Poporului”",
+   "variants": [
+    "Stowarzyszenie publiczne – „stowarzyszenie osób z epoletami”",
+    "Scutul Poporului",
+    "Movement for the People"
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-09",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 09.12.2026: firmă sancționată (Belgia, Elveția (SECO), Monaco, Canada, Franța, Uniunea Europeană), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O21",
+   "id": "O21-asociatia-obsteasca-asociatia-oamenilor-",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-09",
+   "aprobat": true
   }
  ],
  "propuse": [
