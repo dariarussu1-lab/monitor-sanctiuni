@@ -43,6 +43,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 UA = "sanctions-monitor/1.0 (+research; contact via config)"
 TG_LIMIT = 4000
 TG_VISIBLE_LIMIT = 4000  # Telegram numără 4096 caractere vizibile; linkurile HTML nu intră în calcul
+TG_CAPTION_LIMIT = 1000  # legenda unei fotografii: cel mult 1024 caractere vizibile
 TZ = ZoneInfo("Europe/Chisinau")  # ora afișată în mesaje (se poate schimba din config: "timezone")
 DATA = os.environ.get("MONITOR_DATA") or os.path.join(HERE, "data")
 
@@ -1453,8 +1454,68 @@ def is_org(n):
     return isinstance(n, str) and n[:1] == "O" and n[1:].isdigit()
 
 
+# 09.12.2026 (cerut de utilizatoare): în postare, știrile merg de la cele mai importante la cele mai puțin importante.
+# Importanța = ce s-a întâmplat (decizie oficială / sancțiune nouă / acțiune judiciară > alt subiect de sancțiuni)
+# + nivelul sursei (A1 oficial … A5 Telegram neconfirmat) + câte publicații au scris același lucru + cine e vizat
+# (persoană din registru > persoană conexă). Fără Claude, fără cost.
+DECISION_STEMS = [
+    # sancțiuni noi, desemnări, decizii oficiale
+    "sanctiuni noi", "noi sanctiuni", "noile sanctiuni", "a sanctionat", "au sanctionat", "a impus sanctiuni",
+    "au impus sanctiuni", "impune sanctiuni", "sanctionat de", "sanctionata de", "sanctionati de", "inclus pe lista",
+    "inclusa pe lista", "inclusi pe lista", "inclus in lista", "inclusa in lista", "inclusi in lista",
+    "extins lista", "extinde lista", "prelungit sanctiun", "prelungeste sanctiun", "designated",
+    "ofac", "a ridicat sanctiun", "exclus de pe lista", "scos de pe lista",
+    "hotararea", "decizia curtii", "decizia instantei", "curtea constitutional", "dizolvat",
+    "declarat neconstitutional", "interzis",
+    # acțiuni judiciare
+    "condamnat", "condamnata", "condamnati", "sentint", "a fost arestat", "a fost arestata", "arestat preventiv",
+    "mandat de arest", "retinut", "retinuta", "perchezit", "extradat", "extradare", "extradarii", "confiscar",
+    "sechestr", "trimis in judecata", "trimisa in judecata", "pus sub invinuire", "pusa sub invinuire", "dat in urmarire",
+    "ввел санкц", "ввели санкц", "ввела санкц", "новые санкц", "санкции против", "продлил санкц", "внесен в список",
+    "внесла в список", "приговор", "осужден", "осуждена", "задержан", "арестован", "арестована", "экстрадир", "обыск",
+    "объявлен в розыск", "конфиск",
+]
+LEVEL_POINTS = {"A1": 30, "A2": 20, "A3": 10, "A4": 0, "A5": -5}
+
+
+def news_importance(e):
+    """Cât de importantă e știrea pentru canal (număr mai mare = mai sus în postare). Se păstrează în e["imp"]."""
+    if "imp" in e:
+        return e["imp"]
+    it = e.get("item") or {}
+    text = " ".join(it.get(k) or "" for k in ("title", "title_orig", "onest_title", "onest_desc"))
+    t = " " + norm(text) + " "
+    score = 0
+    if any(" " + st in t for st in DECISION_STEMS):
+        score += 40
+    elif sanctions_related(text):
+        score += 15
+    url = it.get("article") or it.get("link") or ""
+    outlet = it.get("outlet") or ""
+    try:
+        score += LEVEL_POINTS.get(source_level(outlet, url), 0)
+    except Exception:  # noqa: BLE001 — lista de niveluri lipsește (ex. teste): nivelul nu contează
+        pass
+    score += 5 * min(len((e.get("rec") or {}).get("also_links") or []), 4)  # aceeași știre, mai multe publicații
+    ppl = e.get("persons") or []
+    if any(isinstance(n, int) or (isinstance(n, str) and n.isdigit()) for n in ppl):
+        score += 10  # persoană din registrul sancționaților
+    elif any(is_org(n) for n in ppl):
+        score += 5
+    if it.get("sna"):
+        score += 5
+    e["imp"] = score
+    return score
+
+
+def group_importance(g):
+    """Importanța unui grup (persoană): cea mai importantă știre a lui, plus puțin pentru fiecare știre în plus."""
+    return max((news_importance(e) for e in g["events"]), default=0) + 2 * min(len(g["events"]) - 1, 5)
+
+
 def news_groups(news):
-    """Știrile rulării grupate pe persoană: [{"key": n, "orgs": [O..], "events": [...]}], cele mai bogate întâi.
+    """Știrile rulării grupate pe persoană: [{"key": n, "orgs": [O..], "events": [...]}], cele mai importante întâi
+    (09.12.2026: news_importance / group_importance; înainte: cele cu mai multe știri).
     Știrea cu mai multe persoane merge la persoana cu cele mai multe știri în rulare. Știrea doar despre o
     organizație merge la persoana legată de ea care are știri în rulare; altfel la singura persoană legată
     (ex. „Moldova Mare” → Victoria Furtună); altfel organizația rămâne grup separat."""
@@ -1491,7 +1552,11 @@ def news_groups(news):
         for o in orgs:
             if o != key and o not in g["orgs"]:
                 g["orgs"].append(o)
-    return sorted((groups[k] for k in order), key=lambda g: -len(g["events"]))
+    out = [groups[k] for k in order]
+    for g in out:  # în grup: cea mai importantă știre întâi (paragraful începe cu ea)
+        g["events"].sort(key=lambda e: -news_importance(e))
+    # grupurile: cel cu cea mai importantă știre întâi; la egalitate, cel cu mai multe știri
+    return sorted(out, key=lambda g: (-group_importance(g), -len(g["events"])))
 
 
 def group_title(g, matcher):
@@ -1569,6 +1634,7 @@ def paragraph_html(text, idx_events, matcher):
 
 GROUP_SYSTEM = """Redactezi în limba română pentru un canal Telegram de monitorizare a sancțiunilor din Republica Moldova, citit pe telefon. Stil „Onest Light”: neutru, clar, sobru, fără adjective evaluative, fără emoji.
 Primești noutățile rulării grupate pe persoană (uneori și organizațiile ei: partid, bloc, fundație, companie). Fiecare noutate are un număr [k], un titlu, o descriere, publicația și marcaje.
+Noutățile fiecărui grup sunt date în ordinea importanței: prima e cea mai importantă, deci paragraful începe cu ea, iar cele minore vin la final.
 Pentru FIECARE grup scrie UN singur paragraf narativ, cursiv, care îmbină toate noutățile grupului într-un text legat (nu o listă): ce s-a întâmplat, cu legături logice între fapte când ele există în material. Lungime: în jur de 350 de caractere pentru o noutate, cel mult 900 pentru un grup mare.
 Reguli:
 - folosește DOAR informația primită; nu adăuga fapte, cifre, date sau calificări; nu atribui persoanei fapte care, în material, privesc pe altcineva;
@@ -2809,6 +2875,102 @@ def image_page(urls):
     return None
 
 
+# 09.12.2026 (cerut de utilizatoare): postarea are imaginea celei mai importante știri. Imaginea se ia din pagina
+# articolului (og:image / twitter:image) sau din postarea Telegram, se descarcă de rularea însăși și se trimite ca
+# fotografie (sendPhoto). Previzualizarea linkului de până acum depindea de Telegram, care adesea nu arăta nimic.
+_OG_IMG = [re.compile(r'<meta[^>]+(?:property|name)\s*=\s*["\'](?:og:image(?::secure_url|:url)?|twitter:image(?::src)?)["\']'
+                      r'[^>]*content\s*=\s*["\']([^"\']+)', re.I),
+           re.compile(r'<meta[^>]+content\s*=\s*["\']([^"\']+)["\'][^>]*(?:property|name)\s*=\s*["\']'
+                      r'(?:og:image(?::secure_url|:url)?|twitter:image(?::src)?)["\']', re.I),
+           re.compile(r'<link[^>]+rel\s*=\s*["\']image_src["\'][^>]*href\s*=\s*["\']([^"\']+)', re.I)]
+_TG_PHOTO = re.compile(r"tgme_widget_message_photo_wrap[^>]*background-image:\s*url\(['\"]?([^'\")]+)", re.I)
+_NOT_PHOTO = ("logo", "favicon", "placeholder", "default-image", "default_image", "no-image", "noimage", "share-default",
+              "og-default", "og_default", "avatar", "sprite", "blank.")
+IMG_MIN_BYTES, IMG_MAX_BYTES = 12_000, 9_500_000
+
+
+def page_image(page, base_url):
+    """Adresa imaginii principale din HTML-ul unei pagini (og:image, twitter:image, image_src, foto din postarea
+    Telegram) sau "" dacă nu există ori e evident o siglă/imagine implicită."""
+    if not page:
+        return ""
+    for rx in [_TG_PHOTO] + _OG_IMG:
+        for mm in rx.finditer(page):
+            u = html.unescape(mm.group(1).strip())
+            if u.startswith("//"):
+                u = "https:" + u
+            u = urllib.parse.urljoin(base_url, u)
+            low = u.lower()
+            if u.startswith(("http", "file:")) and not any(x in low for x in _NOT_PHOTO) and not low.endswith((".svg", ".ico")):
+                return u
+    return ""
+
+
+def image_kind(data):
+    """jpg/png/webp/gif după primii octeți; None pentru orice altceva (pagină de eroare, SVG etc.)."""
+    if data[:3] == b"\xff\xd8\xff":
+        return "jpg"
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        return "png"
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        return "webp"
+    if data[:6] in (b"GIF87a", b"GIF89a"):
+        return "gif"
+    return None
+
+
+def _tg_post_url(u):
+    """https://t.me/s/canal/123 sau https://t.me/canal/123 → pagina „embed” a postării (are fotografia, nu sigla canalului)."""
+    m_ = re.match(r"https?://(?:t|telegram)\.me/(?:s/)?([A-Za-z0-9_]+)/(\d+)", u or "")
+    return f"https://t.me/{m_.group(1)}/{m_.group(2)}?embed=1" if m_ else ""
+
+
+def main_image(groups, max_pages=6):
+    """Imaginea pentru postare: a celei mai importante știri (prima din primul grup); dacă pagina ei nu are imagine
+    bună, a următoarei știri ca importanță. Presa de stat rusă și documentele oficiale nu dau imaginea.
+    Întoarce {"data", "kind", "img", "page", "event"} sau None."""
+    if os.environ.get("MONITOR_NO_LINKCHECK"):  # teste / rulări fără rețea
+        return None
+    tried = 0
+    for g in groups:
+        for e in g["events"]:
+            it = e.get("item") or {}
+            url = it.get("article") or it.get("link") or ""
+            outlet = (it.get("outlet") or "").replace("Telegram · ", "")
+            d = domain(url)
+            if (not url.startswith(("http", "file:")) or "google." in d or state_media(outlet, url)
+                    or any(d.endswith(o) for o in OFFICIAL_DOMAINS)):
+                continue
+            if tried >= max_pages:
+                return None
+            tried += 1
+            page_url = _tg_post_url(url) or url
+            try:
+                page = (fetch(page_url, timeout=15, retries=1)[:3_000_000].decode("utf-8", "replace")
+                        if page_url.startswith("file:") else article_page(page_url, timeout=15))
+            except Exception:  # noqa: BLE001
+                page = ""
+            img = page_image(page, page_url)
+            if not img:
+                continue
+            try:
+                data = fetch(img, timeout=20, retries=1)
+            except Exception:  # noqa: BLE001
+                continue
+            kind = image_kind(data)
+            if kind and IMG_MIN_BYTES <= len(data) <= IMG_MAX_BYTES:
+                return {"data": data, "kind": kind, "img": img, "page": url, "event": e}
+    return None
+
+
+def photo_caption(pic, matcher=None):
+    """Legenda fotografiei trimise separat (când textul nu încape în legenda de 1024 de caractere):
+    titlul știrii pe care o ilustrează + publicația, cu link."""
+    e = pic["event"]
+    title = onest_title(e["item"], 300)
+    return f"📸 <b>{esc(title)}</b>\n{news_link(e, matcher)}"
+
+
 def link_refs(text, uniq):
     """Înlocuiește {n} (sau {n, m}) cu numele publicației, ca hyperlink. Textul e deja curățat de HTML."""
     def one(i):
@@ -3206,6 +3368,57 @@ class Telegram:
                 print(f"Telegram: {e}", file=sys.stderr)
                 time.sleep(2 ** attempt)
         return False
+
+
+    def send_photo(self, data, caption, kind="jpg", note=""):
+        """Fotografie încărcată direct (nu prin link), cu legendă HTML (cel mult 1024 de caractere vizibile)."""
+        if self.dry:
+            return self.send(f"[fotografie {kind}, {len(data) // 1024} KB{', din: ' + note if note else ''}]\n" + caption)
+        boundary = "----monitor" + hashlib.sha256(data[:4096]).hexdigest()[:24]
+        parts = []
+        for k, v in (("chat_id", str(self.chat_id)), ("caption", caption), ("parse_mode", "HTML")):
+            parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+        mime = {"jpg": "image/jpeg", "png": "image/png", "webp": "image/webp", "gif": "image/gif"}.get(kind, "image/jpeg")
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="photo"; filename="stire.{kind}"\r\n'
+                     f"Content-Type: {mime}\r\n\r\n".encode() + data + b"\r\n")
+        body = b"".join(parts) + f"--{boundary}--\r\n".encode()
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(f"https://api.telegram.org/bot{self.token}/sendPhoto", data=body,
+                                             headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    if json.load(r).get("ok"):
+                        time.sleep(1.1)
+                        return True
+            except urllib.error.HTTPError as e:
+                err = e.read().decode(errors="replace")
+                if e.code == 429:
+                    time.sleep(json.loads(err).get("parameters", {}).get("retry_after", 5) + 1)
+                    continue
+                print(f"Telegram sendPhoto {e.code}: {err[:200]}", file=sys.stderr)
+                return False
+            except Exception as e:  # noqa: BLE001
+                print(f"Telegram sendPhoto: {e}", file=sys.stderr)
+                time.sleep(2 ** attempt)
+        return False
+
+    def send_with_photo(self, text, pic, matcher=None, fallback_url=None):
+        """Mesajul rulării cu imaginea celei mai importante știri.
+        Textul încape în legendă (≤1024 caractere vizibile) → un singur mesaj: fotografia cu textul dedesubt.
+        Altfel → fotografia (cu titlul știrii și publicația) și imediat sub ea mesajul cu textul întreg.
+        Dacă fotografia nu poate fi trimisă, mesajul pleacă oricum (cu previzualizarea de până acum)."""
+        if not pic:
+            return self.send(text, image_url=fallback_url)
+        if visible_len(text) <= TG_CAPTION_LIMIT and len(text) < 4000:
+            if self.send_photo(pic["data"], text, pic["kind"], pic["img"]):
+                return True
+            return self.send(text, image_url=fallback_url)
+        cap = photo_caption(pic, matcher)
+        if visible_len(cap) > TG_CAPTION_LIMIT:
+            cap = f"📸 {news_link(pic['event'], matcher)}"
+        if self.send_photo(pic["data"], cap, pic["kind"], pic["img"]):
+            return self.send(text)
+        return self.send(text, image_url=fallback_url)
 
 
 def digest_message(events, header, footer, matcher, limit=None, tail=""):
@@ -3810,7 +4023,15 @@ def main():
             header = f"🔔 <b>Sancțiuni RM: {len(all_events)} {'noutate' if len(all_events) == 1 else 'noutăți'}</b> · {stamp}"
             img = image_page([e["item"].get("article") or e["item"].get("link") for e in all_events if e["type"] == "news"])
             # un singur mesaj pe rulare (fără „(cont.)”): vezi digest_message
-            sent_ok &= tg.send(digest_message(all_events, header, footer, matcher, tail=rav_block(run_rav)), image_url=img)
+            text = digest_message(all_events, header, footer, matcher, tail=rav_block(run_rav))
+            pic = None
+            if cfg.get("imagine_principala", True):  # 09.12.2026: imaginea celei mai importante știri
+                try:
+                    pic = main_image(news_groups([e for e in all_events if e["type"] == "news"]))
+                except Exception as e:  # noqa: BLE001
+                    print(f"Imaginea știrii principale: {e}", file=sys.stderr)
+                print("Imaginea știrii principale: " + (pic["img"] if pic else "negăsită (mesaj fără fotografie)"))
+            sent_ok &= tg.send_with_photo(text, pic, matcher, fallback_url=img)
     elif admin and cfg.get("nota_fara_noutati", True):
         admin.send(quiet_run_message(before_filter, report, stamp))
     errors = [r for r in report if r.startswith("⚠")]
