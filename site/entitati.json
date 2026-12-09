@@ -652,6 +652,13 @@
    "tip": "juridica",
    "model": "(?:AMSTRAD|PORTO|SELMA|SANDOR)shipping OÜ|Intercards OÜ|NaemaOil OÜ|Everloading OÜ",
    "imagine": "icon:org"
+  },
+  {
+   "id": "raileanu-natalia",
+   "nume": "Natalia Răileanu",
+   "tip": "persoana",
+   "model": "Natalia Răileanu|Răileanu Natalia",
+   "imagine": "icon:person"
   }
  ],
  "relatii": [
