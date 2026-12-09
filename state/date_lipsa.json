@@ -2050,7 +2050,8 @@
  "aplicate": [
   "945d3e88ad278e",
   "4cc32ff4ea11ff",
-  "23b5d7cc25aa87"
+  "23b5d7cc25aa87",
+  "b34c1a5a86e37f"
  ],
  "propuneri": {
   "p800001": {
@@ -2077,7 +2078,7 @@
    "cheie": "b34c1a5a86e37f",
    "msg": 137,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Chiril Guzun</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/18-chiril-guzun/\">18-chiril-guzun</a>\n\nLocul nașterii: <b>Ratus, Moldova</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-9KpByfUikjPmqQ3fPGcZ9r/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-09T15:02+02:00",
    "rec": {
     "id": "18-chiril-guzun",
@@ -2089,7 +2090,9 @@
     "valoare": "Ratus, Moldova",
     "cheie": "b34c1a5a86e37f",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-09T15:05+02:00",
+   "de": "Purple_venom"
   },
   "p800003": {
    "cheie": "945d3e88ad278e",
