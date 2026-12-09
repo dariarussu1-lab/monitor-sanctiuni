@@ -2048,7 +2048,8 @@
  ],
  "respinse": [],
  "aplicate": [
-  "945d3e88ad278e"
+  "945d3e88ad278e",
+  "4cc32ff4ea11ff"
  ],
  "propuneri": {
   "p800001": {
@@ -2136,7 +2137,7 @@
    "cheie": "4cc32ff4ea11ff",
    "msg": 140,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Chiril Guzun</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/18-chiril-guzun/\">18-chiril-guzun</a>\n\nRegim de sancțiuni lipsă: <b></b> — Desemnare pe lista de sancțiuni: Monaco. Motivarea aparține autorității care a sancționat.\n📎 Sursa: <a href=\"https://geldefonds.gouv.mc/\">Monaco — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-9KpByfUikjPmqQ3fPGcZ9r/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-09T15:02+02:00",
    "rec": {
     "id": "18-chiril-guzun",
@@ -2151,7 +2152,9 @@
     "sursa2": "https://www.opensanctions.org/entities/NK-9KpByfUikjPmqQ3fPGcZ9r/",
     "cheie": "4cc32ff4ea11ff",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-09T15:05+02:00",
+   "de": "Purple_venom"
   },
   "p800006": {
    "cheie": "d9519ad7b017fe",
