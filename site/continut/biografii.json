@@ -261,6 +261,21 @@
      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=OJ%3AC_202604330"
     }
    ]
+  },
+  {
+   "data": "28.04.2025",
+   "text": "Desemnare pe lista de sancțiuni: Belgia. Motivarea aparține autorității care a sancționat.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Belgia — lista oficială",
+     "url": "https://finance.belgium.be/en/treasury/financial-sanctions"
+    },
+    {
+     "titlu": "OpenSanctions",
+     "url": "https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/"
+    }
+   ]
   }
  ],
  "03-maria-albot": [
