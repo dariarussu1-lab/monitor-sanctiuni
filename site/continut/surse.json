@@ -3318,7 +3318,8 @@
    "36-dmitrii-konstantinov",
    "37-vasile-bolea",
    "38-ion-mahu",
-   "39-bogdan-tirdea"
+   "39-bogdan-tirdea",
+   "40-constantin-staris"
   ]
  },
  {
@@ -3327,7 +3328,8 @@
    "36-dmitrii-konstantinov",
    "37-vasile-bolea",
    "38-ion-mahu",
-   "39-bogdan-tirdea"
+   "39-bogdan-tirdea",
+   "40-constantin-staris"
   ]
  },
  {
@@ -3352,6 +3354,12 @@
   "url": "https://www.opensanctions.org/entities/Q19916913/",
   "fise": [
    "39-bogdan-tirdea"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/Q18278173/",
+  "fise": [
+   "40-constantin-staris"
   ]
  }
 ]

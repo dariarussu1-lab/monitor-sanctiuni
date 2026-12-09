@@ -561,5 +561,20 @@
     "context_required": [],
     "surnames": [],
     "context_moldova": true
+  },
+  {
+    "n": 40,
+    "id": "40-constantin-staris",
+    "name": "Constantin Staris",
+    "variants": [
+      "Constantin Staris",
+      "Стариш Константін",
+      "Staris Constantin",
+      "Стариш Костянтин",
+      "Starysh Konstantin"
+    ],
+    "context_required": [],
+    "surnames": [],
+    "context_moldova": true
   }
 ]

@@ -89,14 +89,15 @@
   "ua-nsdc-33649-konstantinov-dmitrij": "36-dmitrii-konstantinov",
   "Q20821033": "37-vasile-bolea",
   "ua-nsdc-33650-mahu-ion": "38-ion-mahu",
-  "Q19916913": "39-bogdan-tirdea"
+  "Q19916913": "39-bogdan-tirdea",
+  "Q18278173": "40-constantin-staris"
  },
  "propuneri": {
   "p900001": {
    "id": "Q18278173",
    "msg": 119,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Constantin Staris</b> (Стариш Константін, Стариш Костянтин), născut la 25.10.1971, sancționat de <b>Ucraina (CNSA)</b> la 20.09.2025 (696/2025), în legătură cu acțiuni care, potrivit Serviciului de Securitate al Ucrainei, creează amenințări pentru interesele naționale, securitatea națională, suveranitatea și integritatea teritorială a Ucrainei.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/Q18278173/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-09T09:01+02:00",
    "rec": {
     "id": "Q18278173",
@@ -165,7 +166,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Cetățean al Republicii Moldova, născut la 25.10.1971; în listă apare și ca Starysh Konstantin"
     }
-   }
+   },
+   "decis": "2026-12-09T09:09+02:00",
+   "de": "Purple_venom",
+   "rezultat": "40-constantin-staris",
+   "word": "fise_word/Fisa_OSINT_40_Constantin_Staris.docx"
   },
   "p900002": {
    "id": "Q19916913",
