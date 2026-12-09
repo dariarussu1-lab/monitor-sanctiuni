@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "7f8bb776c8aa",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-09 07:01 UTC",
+ "_actualizat": "2026-12-09 10:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -2254,6 +2254,18 @@
   ],
   "narative": []
  },
+ "https://t.me/Ungureanu112/50941": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Infracțiuni",
+   "corupție",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/Victoria_Furtuna/2209": {
   "ton": "poz",
   "incredere": 0.7,
@@ -2470,6 +2482,18 @@
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/canal5_md/63682": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
   ]
  },
  "https://t.me/canal5ru/77844": {
@@ -2747,6 +2771,16 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/irinavlahofficial/4218": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "corupție",
+   "Politic",
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
   "incredere": 0.5,
@@ -2865,6 +2899,14 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/latebuimistru/7130": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -2913,6 +2955,15 @@
   "subiecte": [
    "Politic",
    "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/moldovatelegraph/188460": {
+  "ton": "neu",
+  "incredere": 0.4,
+  "subiecte": [
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
@@ -3023,6 +3074,28 @@
   "ton": "neg",
   "incredere": 0.6,
   "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/observatorul/17545": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/observatorul/17549": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Infracțiuni",
+   "corupție",
    "Politic"
   ],
   "narative": []
@@ -3158,6 +3231,23 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/rusputnikmd_2/53244": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Energetic",
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/rusputnikmd_2/53245": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
   "incredere": 0.8,
@@ -3195,6 +3285,66 @@
   "incredere": 0.9,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118128": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118133": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118139": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Social",
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118140": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Agricultura",
+   "Alimentație"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118142": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118144": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118147": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Agricultura",
+   "Economic"
   ],
   "narative": []
  },
@@ -3532,6 +3682,15 @@
   "narative": [
    "Măsuri insuficiente din partea statului privind candidații la alegeri"
   ]
+ },
+ "https://tvn.md/iurie-leanca-interpol-bucuresti/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": []
  },
  "https://tvrinfo.ro/fostul-premier-moldovean-iurie-leanca-condamnat-la-inchisoare-cu-executare-pentru-abuz-in-serviciu-a-fost-dat-in-cautare-la-nivel-national/": {
   "ton": "neg",
@@ -4185,6 +4344,17 @@
   "subiecte": [
    "Altele",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.md.kp.media/daily/277840/5339829/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "corupție",
+   "Economic",
+   "Energetic"
   ],
   "narative": []
  },

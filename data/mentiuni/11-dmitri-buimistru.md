@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 08.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 09.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-09 | telegram (neverificat) | [Guvernul a aprobat o modificare: acum băuturile alcoolice și nealcoolice din restaurante și hoteluri vor fi supuse TVA la cota de 20% în loc de cota redusă de 12%](https://t.me/latebuimistru/7130) | Telegram · Вечерний Буймистру | — |
 | 2026-12-08 | telegram (neverificat) | [Zahărul din Moldova s-ar putea scumpi în 2027](https://t.me/latebuimistru/7126) | Telegram · Вечерний Буймистру | — |
 | 2026-12-08 | telegram (neverificat) | [Și totuși Nosatîi este cel mai bun ministru, care a făcut foarte mult, potrivit Maiei Sandu.](https://t.me/mr_buimistr/2122) | Telegram · mr. Buimistr | — |
 | 2026-12-08 | telegram (neverificat) | [Ministrul apărării Anatolie Nosatîi a depus cererea de demisie în contextul unui scandal de corupție din cadrul departamentului apărării](https://t.me/latebuimistru/7127) | Telegram · Вечерний Буймистру | — |

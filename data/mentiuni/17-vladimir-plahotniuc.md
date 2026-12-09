@@ -1,16 +1,21 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 09.12.2026 09:00. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 09.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-09 | telegram (neverificat) | [📣 Déjà-vu din 2015 după protestul de duminică](https://t.me/realmorarinews/29158) | Telegram · Morari.news | — |
+| 2026-12-09 | telegram (neverificat) | [⚖️ Avocatul lui Plahotniuc reclamă probe discutabile și componența ilegală a completului de judecată](https://t.me/canal5_md/63682) | Telegram · Canal5 | — |
+| 2026-12-09 | telegram (neverificat) | [🤔️ Nu se lucrează nici pe dosarul Fraudei bancare, nici pe dosarul Uzurpării puterii în stat.](https://t.me/observatorul/17545) | Telegram · Observatorul | — |
+| 2026-12-09 | telegram (neverificat) | [⚖️ 𝗔𝘀𝘁𝗮𝘇𝗶, 𝟵 𝗱𝗲𝗰𝗲𝗺𝗯𝗿𝗶𝗲, 𝗱𝗲 𝗹𝗮 𝗼𝗿𝗮 𝟭𝟰, 𝗰𝗼𝗻𝘁𝗶𝗻𝘂𝗮 𝗲𝘅𝗮𝗺𝗶𝗻𝗮𝗿𝗲𝗮 𝗱𝗼𝘀𝗮𝗿𝘂𝗹𝘂𝗶 𝗶𝗻 𝗽𝗿𝗶𝘃𝗶𝗻𝘁𝗮 𝗽𝗲𝗿𝘀𝗼𝗮𝗻𝗲𝗶 𝗷𝘂𝗿𝗶𝗱𝗶𝗰𝗲 ”𝗩𝗶𝗰𝘁𝗼𝗿𝗶𝗮𝗯𝗮𝗻𝗸” 𝘀𝗶 𝗮𝗹 𝗻𝗮𝘀𝗲𝗶 𝗹𝘂𝗶 𝗩𝗹𝗮𝗱𝗶𝗺𝗶𝗿 𝗔𝗻𝗱𝗿𝗼𝗻𝗮𝗰𝗵𝗶, 𝗡𝗮𝘁𝗮𝗹𝗶𝗮 𝗣𝗼𝗹𝗶𝘁𝗼𝘃-𝗖𝗮𝗻𝗴𝗮𝘀. 𝗥𝗲𝗰𝗲𝗻…](https://t.me/observatorul/17549) | Telegram · Observatorul | — |
+| 2026-12-09 | telegram (neverificat) | [🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥](https://t.me/moldovatelegraph/188460) | Telegram · Telegraph Moldova | — |
+| 2026-12-09 | telegram (neverificat) | [Furtul miliardului și uzurparea puterii: de ce anchetele au rămas fără finalitate](https://t.me/Ungureanu112/50941) | Telegram · Ungureanu 112 | — |
 | 2026-12-08 | stire | [Cum o numire la Ministerul Culturii a inflamat rețelele de socializare și ce legătură are Plahotniuc / Nokta Live TEXT](https://nokta.md/kak-odno-naznachenie-v-minkulte-vzorvalo-sotsseti-i-pri-chem-tut-plahotnjuk-nokta-live-text/) | Nokta.md | — |
 | 2026-12-07 | stire | [Probe care au stat la baza condamnării lui Plahotniuc, suspectate de falsificare. Fostul lider PD cere efectuarea unei expertize](https://mlive.md/2026/12/probe-care-au-stat-la-baza-condamnarii-lui-plahotniuc-suspectate-de-falsificare-fostul-lider-pd-cere-efectuarea-unei-expertize/) | Mlive.md | — |
 | 2026-12-07 | stire | [VIDEO: Plahotniuc, prezent prin videoconferință la ședința de judecată; Acuză procurorul că ar fi falsificat două declarații](https://www.jurnal.md/ro/news/1b29c74d16be59cc/video-plahotniuc-prezent-prin-videoconferinta-la-sedinta-de-judecata-acuza-procurorul-ca-ar-fi-falsificat-doua-declaratii.html) | Jurnal.md | — |
 | 2026-12-07 | stire | [(video) Vladimir Plahotniuc, în fața magistraților CA prin videoconferință: O nouă ședință are loc în dosarul ex-liderului PD](https://unimedia.info/ro/news/3af2b4afba3e9b75/video-vladimir-plahotniuc-in-fata-magistratilor-ca-prin-videoconferinta-o-noua-sedinta-are-loc-in-dosarul-ex-liderului-pd.html) | Unimedia | — |
 | 2026-12-07 | stire | [Plahotniuc contestă două probe-cheie din dosarul său: Acestea ar fi fost falsificate](https://stiri.md/article/social/plahotniuc-contesta-doua-probe-cheie-din-dosarul-sau-acestea-ar-fi-fost-falsificate) | Stiri.md | — |
-| 2026-12-07 | telegram (neverificat) | [⚖️ По делу Плахотнюка проходит очередное судебное заседание Сегодня в 10:00 в Апелляционной палате проходит очередное заседание по делу Владимира Плахотнюка. Бывший лидер Демократи…](https://t.me/canal5ru/78125) | Telegram · Канал5 | — |
+| 2026-12-07 | telegram (neverificat) | [⚖️ În cazul lui Plahotniuc are loc o nouă ședință de judecată. Astăzi, la ora 10:00, în Camera de Apel are loc o nouă ședință în cazul lui Vladimir Plahotniuc. Fostul lider al Partidului Democrat...](https://t.me/canal5ru/78125) | Telegram · Канал5 | — |
 | 2026-12-07 | telegram (neverificat) | [🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥](https://t.me/observatorul/17480) | Telegram · Observatorul | — |
 | 2026-12-07 | telegram (neverificat) | [🔥 Interesante lucruri se petrec azi la Curtea de Apel Centru, în dosarul lui Plahotniuc.](https://t.me/observatorul/17488) | Telegram · Observatorul | — |
 | 2026-12-07 | telegram (neverificat) | [JUDECATĂ. Azi, la Curtea de Apel, are loc o nouă ședință de judecată în cazul lui Vladimir Plahotniuc. Aacesta este conectat prin videoconferință. Sursa: realitatea.md](https://t.me/rodicacravcenco7zile/5534) | Telegram · Rodica Cravcenco (7zile) | — |

@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 08.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 09.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Actualizat automat: 08.12.2026 17:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-07 | telegram (neverificat) | [📌 Plîngău cere Guvernului să revizuiască decizia privind numirea lui Zapșa : „O fi talentat, dar nu pentru lucrul la stat”](https://t.me/RadarPolitic/31906) | Telegram · Radar Politic | — |
 | 2026-12-07 | telegram (neverificat) | [✈️ Pasagerii care călătoresc cu avionul vor beneficia de o protecție sporită a drepturilor în raport cu operatorii aerieni și de reguli mai clare privind acordarea compensațiilor ș…](https://t.me/zdgmd/25514) | Telegram · Ziarul de Gardă | — |
 | 2026-12-07 | telegram (neverificat) | [🔥 Topul știrilor zilei selectate de TV8:](https://t.me/tv8md/31214) | Telegram · TV8 | — |
+| 2026-12-07 | stire | [Iurie Leancă s-ar afla la București. Ce spune ministra de Interne despre demersul către Interpol](https://tvn.md/iurie-leanca-interpol-bucuresti/) | tvn.md | — |
 | 2026-12-06 | stire | [Avioane, mașini de lux și aproape 41 de mii de dolari pentru studiile fiului. Ce favoruri și-ar fi făcut reciproc Iurie Leancă și Ilan Șor - VIDEO](https://protv.md/politic/avioane-masini-de-lux-si-aproape-41-de-mii-de-dolari-pentru-studiile-fiului-ce-favoruri-si-ar-fi-facut-reciproc-iurie-leanca-si-ilan-sor-video---2773609.html) | PRO TV Chisinau | — |
 | 2026-12-05 | stire | [Iurie Leancă, la București după condamnarea la închisoare](https://evz.ro/urie-leanca-la-bucuresti-dupa-condamnarea-la-sase-ani-de-inchisoare-mesajul-transmis-autoritatilor-romane.html) | Evenimentul Zilei | — |
 | 2026-12-05 | telegram (neverificat) | [🧑‍💼 Există un nou șef în Găgăuzia, iar între timp primul scrie cărți.](https://t.me/newsmakerlive/75357) | Telegram · NewsMaker | — |

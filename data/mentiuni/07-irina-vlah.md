@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 08.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 09.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-09 | stire | [De la achizițiile de gaze la finanțarea PAS: „Inima Moldovei” cere rapoarte de la organele anticorupție](https://www.md.kp.media/daily/277840/5339829/) | MD.KP.MEDIA | — |
+| 2026-12-09 | telegram (neverificat) | [De Ziua Internațională Anticorupție, Partidul INIMA MOLDOVEI amintește organelor competente despre cinci motive pentru investigații anticorupție. De la posibile scheme în achiziții…](https://t.me/irinavlahofficial/4218) | Telegram · Irina Vlah | — |
 | 2026-12-08 | telegram (neverificat) | [Ani de zile am vorbit despre achiziţii publice netransparente şi inutile la Ministerul Apărării. Iată că percheziţiile de astăzi vin să confirme că am avut dreptate. O bună parte d…](https://t.me/irinavlahofficial/4215) | Telegram · Irina Vlah | — |
 | 2026-12-08 | stire | [VIDEO Irina Vlah califică drept scandaloasă decizia CSJ privind dreptul de folosință asupra lăcașurilor de cult](https://telegraph.md/video-irina-vlah-califica-drept-scandaloasa-decizia-csj-privind-dreptul-de-folosinta-asupra-lacasurilor-de-cult/) | telegraph.md | — |
 | 2026-12-08 | stire | [Irina Vlah: Conducerea Ministerului Apărării trebuie demisă in corpore şi demarate ample investigaţii](https://realitatea.md/irina-vlah-conducerea-ministerului-apararii-trebuie-demisa-in-corpore-si-demarate-ample-investigatii/) | Realitatea.md | — |
