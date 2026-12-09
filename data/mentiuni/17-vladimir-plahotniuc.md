@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 08.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 09.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -115,3 +115,4 @@ Actualizat automat: 08.12.2026 22:19. Mențiunea într-o sursă nu înseamnă co
 | 2025-07-24 | stire | [Identitățile lui Plahotniuc și Țuțu, dezvăluite de Poliție. LISTA actelor ridicate de autoritățile elene](https://realitatea.md/identitatile-lui-plahotniuc-si-tutu-dezvaluite-de-politie-lista-actelor-ridicate-de-autoritatile-elene/?utm_source) | realitatea.md | — |
 | 2023-06-08 | stire | [Revine Plahotniuc în Moldova? Usatîi: Primari și președinți de raion fac pelerinaj la fostul președinte](http://realitatea.md/revine-plahotniuc-in-moldova-usatii-primari-si-presedinti-de-raion-fac-pelerinaj-la-fostul-presedinte?utm_source) | realitatea.md | — |
 | 2018-03-27 | stire | [Plahotniuc: Evaluăm constant, pentru ca fiecare om să simtă efectele pozitive ale proiectelor](https://www.ava.md/ru/stati/election/plahotnyuk-my-postoyanno-provodim-ocenku/) | AVA.MD | — |
+| 2017-01-20 | stire | [Filip: Plahotniuc nu pretinde la postul de premier, iar restituirea miliardului nu mai e departe](https://evedomosti.md/news/filip-plahotnyuk-ne-pretenduet-na-post-premera-vozvrat-milli) | Молдавские Ведомости | — |

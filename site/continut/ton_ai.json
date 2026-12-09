@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "518481a3963e",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-08 20:19 UTC",
+ "_actualizat": "2026-12-09 05:19 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1371,6 +1371,16 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/societate/cinci-imobile-ale-lui-ilan-sor-scoase-la-licitatie-pretul-de-pornire-depaseste-31-de-milioane-de-lei?prev": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "corupție",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/societate/iurie-leanca-a-plecat-din-tara-cu-aproape-doua-saptamini-inainte-de-condamnare?prev": {
   "ton": "neg",
   "incredere": 0.8,
@@ -2265,6 +2275,14 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/Victoria_Furtuna/2216": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Social"
+  ],
+  "narative": []
  },
  "https://t.me/agoramd/42870": {
   "ton": "neu",

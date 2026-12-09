@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 08.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 09.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -9,6 +9,7 @@ Actualizat automat: 08.12.2026 22:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-08 | telegram (neverificat) | [Finanțarea USAID în Moldova – este o luptă nu împotriva propagandei ruse, ci împotriva poporului moldovean](https://t.me/canal5ru/78268) | Telegram · Канал5 | — |
 | 2026-12-08 | telegram (neverificat) | [⁉️ Ministrul știa? Nosatîi și-a dat demisia de onoare. Opoziția: Unde e onoarea?](https://t.me/canal5_md/63637) | Telegram · Canal5 | — |
 | 2026-12-08 | telegram (neverificat) | [După scandalul de corupție de la Ministerul Apărării, „Moldova Mare”, Victoria Furtună întreabă unde au ajuns banii.](https://t.me/rusputnikmd_2/53173) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-08 | telegram (neverificat) | [🎉 La mulți ani, Ornella! Prima noastră iubire! ❤️](https://t.me/Victoria_Furtuna/2216) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-07 | telegram (neverificat) | [🔺 🇲🇩 20,45 MILIOANE DE DOLARI PRIN USAID ÎN MOLDOVA. CINE A PRIMIT BANII ȘI CINE VERIFICĂ DESTINAȚIA LOR?](https://t.me/Victoria_Furtuna/2212) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-07 | telegram (neverificat) | [Eliberați-o pe Eugenia Guțul, dacă nu există temeiuri legale pentru detenție!](https://t.me/Victoria_Furtuna/2214) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-07 | telegram (neverificat) | [Banii USAID și campaniile electorale ale PAS: Victoria Furtună cere intervenția Procuraturii și a CEC](https://t.me/Omniapres/32746) | Telegram · Omniapres.md | — |

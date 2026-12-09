@@ -78,7 +78,7 @@
   ],
   "title": "⚖️ По делу Плахотнюка проходит очередное судебное заседание Сегодня в 10:00 в Апелляционной палате проходит очередное заседание по делу Владимира Плахотнюка. Бывший лидер Демократи…",
   "neverificat": true,
-  "tr_incercari": 7
+  "tr_incercari": 8
  },
  {
   "data": "2026-12-07",
@@ -1613,5 +1613,19 @@
   ],
   "title": "Plahotniuc: Evaluăm constant, pentru ca fiecare om să simtă efectele pozitive ale proiectelor",
   "titlu_original": "Плахотнюк: Мы постоянно проводим оценку, чтобы каждый человек ощутил положительные эффекты проектов"
+ },
+ {
+  "data": "2017-01-20",
+  "tip": "stire",
+  "titlu": "Filip: Plahotniuc nu pretinde la postul de premier, iar restituirea miliardului nu mai e departe",
+  "link": "https://evedomosti.md/news/filip-plahotnyuk-ne-pretenduet-na-post-premera-vozvrat-milli",
+  "publicatie": "Молдавские Ведомости",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "title": "Filip: Plahotniuc nu pretinde la postul de premier, iar restituirea miliardului nu mai e departe",
+  "titlu_original": "Филип: Плахотнюк не претендует на пост премьера, а возврат миллиарда не за горами"
  }
 ]
