@@ -1194,6 +1194,64 @@ def meta_description(page):
     return ""
 
 
+_BODY_DROP = re.compile(r"<(script|style|noscript|nav|aside|footer|header|form|figure|iframe|svg)\b.*?</\1\s*>", re.I | re.S)
+
+
+def article_body(page):
+    """Textul propriu-zis al articolului: paragrafele <p> din <article> (sau din pagină, fără meniu, coloane laterale,
+    subsol), fără paragrafele făcute mai ales din linkuri („Citește și”, știri asemănătoare). 09.12.2026: numele
+    unei persoane din „Ultimele știri” de pe marginea paginii nu înseamnă că articolul e despre ea."""
+    if not page:
+        return ""
+    pg = _BODY_DROP.sub(" ", page)
+    m = re.search(r"<article\b.*?</article\s*>", pg, re.I | re.S)
+    if m and len(re.findall(r"<p\b", m.group(0), re.I)) >= 2:
+        pg = m.group(0)
+    out = []
+    for par in re.findall(r"<p\b[^>]*>(.*?)</p\s*>", pg, re.I | re.S):
+        txt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", par))).strip()
+        links = " ".join(re.findall(r"<a\b[^>]*>(.*?)</a\s*>", par, re.I | re.S))
+        ltxt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", links))).strip()
+        if len(txt) < 25 or len(ltxt) > 0.5 * len(txt):
+            continue
+        out.append(txt)
+    return " ".join(out)[:30000]
+
+
+def h1_text(page):
+    m = re.search(r"<h1\b[^>]*>(.*?)</h1\s*>", page or "", re.I | re.S)
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(1)))).strip() if m else ""
+
+
+def verify_search_hits(events, matcher):
+    """09.12.2026 (TV8, litigiul mitropoliilor, pus sub Plahotniuc): știrile atribuite unei persoane doar pentru că
+    Google News le-a găsit căutând numele ei (it["prin_cautare"], titlul n-o numește) trec numai dacă numele ei
+    apare în articolul însuși (titlul paginii, descrierea, paragrafele textului). Altfel nu se publică și nu intră
+    în dosar. Întoarce câte au fost oprite."""
+    n = 0
+    for e in events:
+        it = e.get("item") or {}
+        if e.get("type") != "news" or not it.get("prin_cautare"):
+            continue
+        body = it.get("corp")
+        if body is None:
+            if os.environ.get("MONITOR_NO_LINKCHECK"):
+                body = it.get("summary", "")
+            else:
+                page = article_page(it.get("article") or google_news_url(it.get("link", "")))
+                body = " ".join((h1_text(page), meta_description(page), article_body(page)))
+        found = [x for x in e.get("persons", []) if x in matcher.in_text(body or "")]
+        if found:
+            e["persons"] = found
+            it["mentiune_verificata"] = True
+            continue
+        e["quiet"], e["stale"], e["persons"] = "fara_mentiune", "persoana nu e numită în articol", []
+        if e.get("rec") is not None:
+            e["rec"]["persons"] = []
+        n += 1
+    return n
+
+
 def item_text(it):
     """Textul din care se scrie descrierea: postarea Telegram întreagă, descrierea paginii sau rezumatul din flux."""
     if it.get("tg"):
@@ -1641,15 +1699,59 @@ Reguli:
 - afirmațiile surselor se atribuie („potrivit …”, „scrie …”, „a anunțat pe canalul său …”); pentru persoanele fără condamnare definitivă: „acuzat”, „inculpat”, niciodată „vinovat”;
 - FIECARE noutate [k] din grup apare o singură dată ca hyperlink, scris exact așa: [numele publicației](k), de regulă după „potrivit”, „scrie”, „relatează” (ex. „potrivit [NewsMaker](3)”). Pentru canalul propriu al persoanei: „[pe canalul său de Telegram](k)”. Nu folosi alte paranteze drepte;
 - nu scrie „neverificat”, „presă de stat rusă”, ora, nivelul sursei sau o listă de surse: acestea se adaugă automat;
-- numele în grafia românească, diacritice corecte (ș, ț, ă, â, î), majuscule la numele proprii.
-Întoarce pentru fiecare grup numărul lui (g) și paragraful."""
+- numele în grafia românească, diacritice corecte (ș, ț, ă, â, î), majuscule la numele proprii;
+- dacă din titlu și descriere NU reiese nicio legătură a unei noutăți cu persoana (sau organizația) grupului, nu o pune în paragraf și nu explica de ce: treci numărul ei [k] în lista „fara_legatura”. Dacă niciuna dintre noutățile grupului nu are legătură cu persoana, paragraful rămâne gol.
+Întoarce pentru fiecare grup numărul lui (g) și paragraful, iar separat lista „fara_legatura” (poate fi goală)."""
 
 GROUP_SCHEMA = {
-    "type": "object", "additionalProperties": False, "required": ["grupuri"],
+    "type": "object", "additionalProperties": False, "required": ["grupuri", "fara_legatura"],
     "properties": {"grupuri": {"type": "array", "items": {
         "type": "object", "additionalProperties": False, "required": ["g", "paragraf"],
-        "properties": {"g": {"type": "integer"}, "paragraf": {"type": "string"}}}}},
+        "properties": {"g": {"type": "integer"}, "paragraf": {"type": "string"}}}},
+                   "fara_legatura": {"type": "array", "items": {"type": "integer"}}},
 }
+
+# 09.12.2026 plasă de siguranță: textul scris de Claude spune chiar el că știrea n-are legătură cu persoana
+# („nu reiese … legătura acesteia cu Vladimir Plahotniuc”, „mențiunea lui X nu are în text o legătură”)
+NO_LINK_RE = re.compile(
+    r"nu\s+(?:reies?e?|rezultă|rezulta|reiese|apare|există|exista|este\s+(?:explicată|precizată|clară|stabilită|menționată))"
+    r"[^.]{0,160}?leg[ăa]tur"
+    r"|(?:nicio|vreo|nici\s+o|fără|fara|lipsa|lipsește)\s+(?:\w+\s+){0,3}?leg[ăa]tur[ăia]\w*\s+(?:\w+\s+){0,4}?cu\b"
+    r"|leg[ăa]tura\s+(?:acesteia|acestuia|lui|ei|sa|cu)[^.]{0,80}?nu\s+(?:este|e|reiese|apare|a\s+fost)"
+    r"|nu\s+are\s+(?:\w+\s+){0,3}?(?:o\s+)?leg[ăa]tur"
+    r"|nu\s+(?:este|e)\s+(?:numit|numită|menționat|menționată|mentionat|mentionata)\b"
+    r"|nu\s+(?:o|îl|il)\s+(?:numește|numeste|menționează|mentioneaza)\b",
+    re.I)
+
+
+def says_no_link(text):
+    return bool(NO_LINK_RE.search(re.sub(r"<[^>]+>", " ", text or "")))
+
+
+def drop_unlinked(events, matcher):
+    """Plasa de siguranță (09.12.2026): o noutate pe care Claude a semnalat-o „fără legătură” cu persoana sau al
+    cărei text generat spune că nu reiese nicio legătură nu se publică și nu intră în dosar, dacă nici titlul,
+    nici descrierea ei nu numesc persoana. Paragraful grupului ei se înlocuiește cu varianta fără Claude.
+    Întoarce câte noutăți au fost oprite."""
+    n = 0
+    news = [e for e in events if e.get("type") == "news" and not e.get("quiet")]
+    for e in news:
+        it = e.get("item") or {}
+        if not (e.get("fara_legatura") or says_no_link(e.get("par")) or says_no_link(it.get("onest_desc"))):
+            continue
+        named = set(matcher.in_text(" ".join((it.get("title", ""), it.get("title_orig", ""), it.get("summary", "")
+                                               if it.get("tg") else it.get("desc", "")))))
+        if it.get("tg_owner") or (named & set(e.get("persons", [])) and not it.get("prin_cautare")):
+            continue  # știrea chiar numește persoana: rămâne (doar paragraful suspect se înlocuiește mai jos)
+        e["quiet"], e["stale"], e["persons"] = "fara_legatura", "textul nu arată o legătură cu persoana", []
+        if e.get("rec") is not None:
+            e["rec"]["persons"] = []
+        n += 1
+    for e in news:  # paragraful care vorbește de o știre oprită sau spune „nicio legătură”: varianta fără Claude
+        if e.get("par") and (says_no_link(e["par"]) or n and any(x.get("quiet") == "fara_legatura" and x.get("par") == e["par"]
+                                                                  for x in news)):
+            e["par_scos"] = e.pop("par")
+    return n
 
 
 def group_apply(events, matcher, state, cfg):
@@ -1683,6 +1785,9 @@ def group_apply(events, matcher, state, cfg):
     if out is None and model != ONEST_FALLBACK:
         out = _claude_json(GROUP_SYSTEM, "\n\n".join(blocks), GROUP_SCHEMA, ONEST_FALLBACK)
     done = 0
+    for k in (out or {}).get("fara_legatura") or []:
+        if isinstance(k, int) and k in idx:
+            idx[k][1]["fara_legatura"] = True
     for x in (out or {}).get("grupuri") or []:
         gi, txt = x.get("g"), (x.get("paragraf") or "").strip()
         if not isinstance(gi, int) or not 0 <= gi < len(groups) or not txt or re.search(r"\b(let me|wait,)", txt, re.I):
@@ -2344,6 +2449,8 @@ def enrich_primary(events, limit=25):
         real = article_date(page, it["article"]) or feed_date(it["article"])
         it["page_ok"] = bool(page)
         it["desc"] = meta_description(page)
+        if it.get("prin_cautare"):
+            it["corp"] = " ".join((h1_text(page), it["desc"], article_body(page)))
         if real:
             it["real_pub"] = real.isoformat()
         n += 1
@@ -2410,6 +2517,7 @@ def record_mentions(events, matcher):
                         "sursa_primara": it.get("primary", []), "alte_publicatii": [],
                         "persoane": [matcher.name_of(x) for x in e["persons"]], "title": it["title"],
                         **({"neverificat": True} if it.get("tg") else {}),
+                        **({"prin_cautare": True} if it.get("mentiune_verificata") else {}),
                         **({"interes_national": it["sna"]} if it.get("sna") else {}),
                         **({"titlu_original": clean_title(it["title_orig"])} if it.get("title_orig") else {})})
             lst.sort(key=lambda x: x["data"], reverse=True)
@@ -2547,7 +2655,7 @@ def clean_mentions(matcher):
             key = (x.get("titlu"), x.get("data"))
             if key in seen:
                 continue
-            if x.get("tip") == "stire" and n not in matcher.in_text((x.get("title") or x.get("titlu", "")) + " "
+            if x.get("tip") == "stire" and not x.get("prin_cautare") and n not in matcher.in_text((x.get("title") or x.get("titlu", "")) + " "
                                                                      + (x.get("publicatie") or "")):
                 continue
             seen.add(key)
@@ -3492,6 +3600,10 @@ def quiet_run_message(events, report, stamp):
     n = sum(1 for e in news if e.get("quiet") is True)
     if n:
         lines.append(f"• fără legătură cu sancțiunile sau doar pentru dosare: {n}")
+    off = [e for e in news if e.get("quiet") in ("fara_mentiune", "fara_legatura")]
+    if off:  # 09.12.2026: găsite prin căutarea numelui, dar articolul nu numește persoana: nici canal, nici dosar
+        lines.append(f"• oprite, persoana nu e numită în articol / fără legătură cu ea: {len(off)}")
+        lines += [f"   – {esc(clean_title(e['item'].get('title', ''))[:90])}" for e in off[:5]]
     return "\n".join(lines)
 
 
@@ -3918,6 +4030,13 @@ def main():
     if "repar-20261203" not in state.setdefault("reparatii", []):
         state["recent_news"] = [r for r in state.get("recent_news", []) if r.get("link") not in LOST_20261203]
         state["reparatii"].append("repar-20261203")
+    # 09.12.2026: știrea TV8 despre litigiul mitropoliilor a fost atribuită greșit lui Plahotniuc (căutare Google News);
+    # nu mai e a lui, ca să nu țină loc de „același eveniment” pentru știrile reale ale altor persoane
+    if "repar-20261209-mitropolii" not in state["reparatii"]:
+        for r in state.get("recent_news", []):
+            if "litigiul dintre două mitropolii" in r.get("title", "") and r.get("persons") == [17]:
+                r["persons"] = []
+        state["reparatii"].append("repar-20261209-mitropolii")
     only = set(a.only.split(",")) if a.only else None
     all_events, report = [], []
     for src in cfg.get("sources", []):
@@ -3953,6 +4072,12 @@ def main():
             rec["also_links"] = [x for x in rec.get("also_links", []) if x.get("link") != alt["link"]] + [moved]
     news = [e for e in all_events if e["type"] == "news" and not e.get("quiet")]
     enrich_primary(news, limit=cfg.get("primary_lookups_per_run", 25))
+    unnamed = verify_search_hits(all_events, matcher)
+    if unnamed:
+        print(f"Știri oprite (persoana nu e numită în articol, nici în canal, nici în dosar): {unnamed}")
+        for e in all_events:
+            if e.get("quiet") == "fara_mentiune":
+                print(f"  · {e['item'].get('title', '')[:90]}")
     # 04.12.2026: în canal doar știrile zilei (publicate în ultimele `publish_max_hours` ore, după data reală
     # din pagina articolului); cele vechi readuse de Google merg doar în dosare
     old_n = mark_stale(all_events, cfg.get("publish_max_hours", 24))
@@ -3975,6 +4100,15 @@ def main():
         group_apply([e for e in all_events if not e.get("quiet")], matcher, state, cfg)
     except Exception as e:  # noqa: BLE001
         report.append(f"⚠ Paragrafele pe persoană: {e}"[:300])
+    unlinked = drop_unlinked(all_events, matcher)
+    if unlinked:
+        print(f"Știri oprite (textul nu arată o legătură cu persoana): {unlinked}")
+        for e in all_events:
+            if e.get("quiet") == "fara_legatura":
+                print(f"  · {e['item'].get('title', '')[:90]}")
+        news = [e for e in news if not e.get("quiet")]
+        if not news or says_no_link(" ".join((run_rav or {}).values()) if isinstance(run_rav, dict) else ""):
+            run_rav = None  # evaluarea RAV a fost scrisă și despre știrea oprită
     claude_record(state)  # costul estimat al apelurilor Claude, pentru bugetul lunar (claude_buget_lunar_usd)
     for e in news:
         e["text"] = fmt_news(e, matcher)

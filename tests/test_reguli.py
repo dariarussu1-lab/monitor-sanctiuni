@@ -918,5 +918,47 @@ check("text scurt = o fotografie cu textul ca legendă; text lung = fotografie c
        "📸 <b>Ilan Șor, vizat de noi sancțiuni canadiene</b>" in _log[1], _log[2].strip().startswith("🔔")),
       (3, True, True, True, True))
 
+# 09.12.2026: TV8 „Суд вынес решение по спору двух молдавских митрополий” a fost publicat sub Plahotniuc doar pentru că
+# Google News l-a găsit căutând numele lui (probabil în „Ultimele știri” de pe marginea paginii)
+_page_side = ("<html><head><meta property='og:description' content='Curtea Supremă a decis în litigiul dintre Mitropolia "
+              "Moldovei și Mitropolia Basarabiei.'></head><body><nav><a>Plahotniuc, la Curtea de Apel</a></nav><h1>Суд вынес "
+              "решение по спору двух молдавских митрополий</h1><article><p>Высшая судебная палата вынесла решение по спору "
+              "двух митрополий о праве пользования церквями.</p><p>Решение окончательное и обжалованию не подлежит, "
+              "сообщили в суде.</p></article><aside><p><a href='/x'>Дело Плахотнюка: новое заседание в Апелляционной "
+              "палате</a></p></aside><footer>Плахотнюк</footer></body></html>")
+check("textul articolului nu ia numele din meniu, coloana laterală, subsol",
+      mt.in_text(m.article_body(_page_side) + " " + m.h1_text(_page_side)), [])
+_page_ok = _page_side.replace("о праве пользования церквями.</p>", "о праве пользования церквями. Ранее "
+                              "Владимир Плахотнюк финансировал строительство храма.</p>")
+check("numele din paragraful articolului contează", mt.in_text(m.article_body(_page_ok)), [17])
+_ev_side = {"type": "news", "persons": [17], "rec": {"persons": [17]}, "quiet": False,
+            "item": {"title": "Суд вынес решение по спору двух молдавских митрополий", "prin_cautare": True,
+                     "corp": m.h1_text(_page_side) + " " + m.article_body(_page_side)}}
+_ev_ok = {"type": "news", "persons": [17], "rec": {"persons": [17]}, "quiet": False,
+          "item": {"title": "Două dosare noi la Curtea de Apel", "prin_cautare": True, "corp": m.article_body(_page_ok)}}
+check("căutare Google: articolul care nu numește persoana e oprit (nici canal, nici dosar)",
+      (m.verify_search_hits([_ev_side, _ev_ok], mt), _ev_side["quiet"], _ev_side["persons"], _ev_side["rec"]["persons"],
+       _ev_ok["quiet"], _ev_ok["persons"], _ev_ok["item"].get("mentiune_verificata")),
+      (1, "fara_mentiune", [], [], False, [17], True))
+# plasa: textul scris de Claude spune chiar el că nu e legătură
+for _t, _w in [("Din materialul primit nu reies alte detalii despre conținutul hotărârii și nici legătura acesteia cu "
+                "Vladimir Plahotniuc.", True),
+               ("Mențiunea lui Vladimir Plahotniuc nu are în text o legătură explicată cu hotărârea.", True),
+               ("Știrea nu are nicio legătură cu Ilan Șor.", True),
+               ("Plahotniuc nu este menționat în articol.", True),
+               ("Curtea de Apel a amânat ședința în dosarul lui Vladimir Plahotniuc, potrivit TV8.", False),
+               ("Procurorii susțin legătura dintre Șor și rețeaua A7, scrie RISE.", False)]:
+    check(f"„nicio legătură” recunoscut: {_t[:50]}", m.says_no_link(_t), _w)
+_e1 = {"type": "news", "persons": [17], "rec": {"persons": [17]}, "quiet": False,
+       "par": "O instanță a pronunțat o hotărâre în litigiul dintre două mitropolii. Nu reiese legătura cu Vladimir Plahotniuc.",
+       "item": {"title": "Instanța a pronunțat o hotărâre în litigiul dintre două mitropolii", "prin_cautare": True}}
+_e2 = {"type": "news", "persons": [17], "rec": {"persons": [17]}, "quiet": False, "par": _e1["par"],
+       "item": {"title": "Plahotniuc, la Curtea de Apel: ședință amânată"}}
+_e3 = {"type": "news", "persons": [1], "rec": {"persons": [1]}, "quiet": False, "fara_legatura": True, "par": "x",
+       "item": {"title": "Vremea în weekend la Chișinău"}}
+check("plasa: oprește știrea fără legătură, păstrează știrea care numește persoana (fără paragraful suspect)",
+      (m.drop_unlinked([_e1, _e2, _e3], mt), _e1["quiet"], _e1["persons"], _e2["quiet"], "par" in _e2, _e3["quiet"]),
+      (2, "fara_legatura", [], False, False, "fara_legatura"))
+
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
