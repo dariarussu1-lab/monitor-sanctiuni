@@ -1,0 +1,38 @@
+# Căutare zilnică (15:00, ora Chișinăului) a cetățenilor și firmelor din RM sancționate internațional care nu sunt
+# încă în registru → propuneri cu ✅ Aprob / ❌ Resping în canalul de CIORNE (niciodată pe site sau în canalul public).
+# Pornire: cron-job.org, jobul „Noi sancționați” (vezi GHID_CRON.md, Partea D). Plasă: dacă la 17:15 căutarea
+# de azi nu a rulat, o pornește monitorizarea (monitor.yml). Manual: Actions → noi-sanctionati → Run workflow.
+# Cost: listele se descarcă gratuit; Claude doar pentru textul în română, plafon lunar în config.json
+# (noi_sanctionati → buget_lunar_usd, implicit 2 $), apoi șablon fără Claude.
+name: noi-sanctionati
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: monitor
+jobs:
+  cauta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Caută în listele oficiale și trimite propunerile în canalul de ciorne
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 -I noi_sanctionati.py
+      - name: Salvează memoria căutării
+        if: ${{ always() }}
+        run: |
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
+          git add state/noi_sanctionati.json
+          git diff --cached --quiet && exit 0
+          git commit -m "noi sanctionati $(date -u +%F_%H%M)"
+          for i in 1 2 3; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep $((i * 10))
+          done
+          exit 1

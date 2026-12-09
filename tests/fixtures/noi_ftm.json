@@ -1,0 +1,12 @@
+{"id":"NK-ion","schema":"Person","target":true,"caption":"Ion POPESCU","datasets":["eu_fsf","gb_fcdo_sanctions"],"first_seen":"2026-06-15T10:00:00","properties":{"name":["Ion POPESCU"],"alias":["Иван Попеску"],"birthDate":["1971-03-02"],"birthPlace":["Chisinau, Moldova"],"gender":["male"],"citizenship":["md"],"position":["Deputy chairman, Victory bloc"]}}
+{"id":"NK-samson","schema":"Person","target":true,"caption":"Alina SAMSON","datasets":["us_ofac_sdn"],"properties":{"name":["SAMSON, Alina"],"citizenship":["md"],"birthDate":["1979-07-13"]}}
+{"id":"NK-ru","schema":"Person","target":true,"caption":"Petr Ivanov","datasets":["eu_fsf"],"properties":{"name":["Petr Ivanov"],"birthPlace":["Kishinev, Moldavian SSR"],"nationality":["ru"]}}
+{"id":"NK-sandu","schema":"Person","target":true,"caption":"Maia Sandu","datasets":["ru_mfa_sanctions"],"properties":{"name":["Maia Sandu"],"citizenship":["md"]}}
+{"id":"NK-firma","schema":"Company","target":true,"caption":"Alfa Trans SRL","datasets":["us_ofac_sdn"],"properties":{"name":["ALFA TRANS SRL"],"jurisdiction":["md"],"registrationNumber":["1012600012345"],"incorporationDate":["2019-04-01"],"address":["str. Test 1, Chisinau, Moldova"]}}
+{"id":"NK-boss","schema":"Person","target":false,"caption":"Vasile Rusu","datasets":["us_ofac_sdn"],"properties":{"name":["Vasile Rusu"],"nationality":["ro"]}}
+{"id":"s1","schema":"Sanction","datasets":["eu_fsf"],"properties":{"entity":["NK-ion"],"authority":["Council of the European Union"],"program":["MDA"],"reason":["Ion Popescu coordinated paid protests on behalf of Ilan Shor."],"startDate":["2026-06-15"],"sourceUrl":["https://eur-lex.europa.eu/eli/reg_impl/2026/1358/oj"]}}
+{"id":"s2","schema":"Sanction","datasets":["gb_fcdo_sanctions"],"properties":{"entity":["NK-ion"],"authority":["UK FCDO"],"program":["Russia"],"startDate":["2026-07-01"]}}
+{"id":"s3","schema":"Sanction","datasets":["us_ofac_sdn"],"properties":{"entity":["NK-firma"],"authority":["OFAC"],"program":["RUSSIA-EO14024"],"startDate":["2026-12-01"],"reason":["Operating in the transportation sector of the Russian Federation economy."]}}
+{"id":"r1","schema":"Ownership","datasets":["us_ofac_sdn"],"properties":{"owner":["NK-ion"],"asset":["NK-firma"]}}
+{"id":"r2","schema":"UnknownLink","datasets":["us_ofac_sdn"],"properties":{"subject":["NK-firma"],"object":["NK-boss"]}}
+{"id":"r3","schema":"Associate","datasets":["eu_fsf"],"properties":{"person":["NK-ion"],"associate":["NK-samson"]}}

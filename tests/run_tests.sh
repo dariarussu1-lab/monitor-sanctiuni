@@ -27,4 +27,7 @@ echo "=== reguli: nume, propuneri, ciornă ==="
 python3 -I $D/test_reguli.py
 echo "=== buletin lunar: verificarea automată ==="
 python3 -I $D/test_buletin.py
+
+echo "=== căutarea zilnică de sancționați noi ==="
+sh $D/test_noi.sh
 rm -rf $T
