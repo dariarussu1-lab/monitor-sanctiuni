@@ -1,0 +1,471 @@
+{
+ "versiune": "20261209014835-dqy",
+ "vazute": [
+  "NK-4wQhmJRArjhhbnHnp7YoMN",
+  "NK-5nntPTBzCLNFtE6GJHqs5C",
+  "NK-7HcSXatXDdnwEDtnMp9DiK",
+  "NK-8zT7X5yBSCh64scmoPJ8tD",
+  "NK-9KpByfUikjPmqQ3fPGcZ9r",
+  "NK-9mUhWEQrTJVpa3E8hf764P",
+  "NK-C7nkvSGvpgjFFpFB6MGkiw",
+  "NK-C8ZSsqEGCf3HUj9MSCwYvc",
+  "NK-CJEWnT36jJGiJk6GGZ3XRr",
+  "NK-DYaPuMjLZjJuWxufocCYaz",
+  "NK-F39GhEdWqXqkBbbJa8e6Po",
+  "NK-Fv5GL3hKq8bTxwkivbCoT7",
+  "NK-HQAR5MKnWwExdXWxnTMdyA",
+  "NK-KLdy7Jzda3mTjqCN4dKTPW",
+  "NK-KQsPeTSmCjpEgCdsXavbWA",
+  "NK-KUVmgffv9i7ddsa5hKXZnR",
+  "NK-Kqvg4EAXTFQKEEo5BxJ33B",
+  "NK-Ppr7FoaG4WLq3TYNAsqbch",
+  "NK-QjxCZxmVmGZjtYMAmRugYX",
+  "NK-R7fyw3iLptD7y4Cq8UTwYz",
+  "NK-SU2gFyLKfC56MVjccFkRPF",
+  "NK-UptKmdkDqBbMJrqNr6T4mo",
+  "NK-WDRmBsfHtFpsJX8vCvoMpp",
+  "NK-X78nr7pYrfodmMmQoHzEFc",
+  "NK-YFyRPaCcn4yeu9LsLiXc6n",
+  "NK-Yu6MUyb4oFVHLXhYPEYaKS",
+  "NK-YuuGUSs2aGA5mb36q4DAHs",
+  "NK-YyDYNRdBUyCKFEkNq5w4Jm",
+  "NK-ZJXC3z8bb2kmHCnZFsuiTQ",
+  "NK-ZzY2N6PvC3vQcGTZkNSYM6",
+  "NK-a6mKDUoc5McUunnNF8hkRD",
+  "NK-agc2DngWqMMWbR9yxmabXv",
+  "NK-ajJvvyr6rKq9eMYHv2pyo9",
+  "NK-cyYGRysb3BrcpJeSAsu78V",
+  "NK-dwo4BMHKjbC9v7hZKRbu4s",
+  "NK-ejbdYJT95GHXDDz6mx7zw7",
+  "NK-gagJ4646sGSWP2cetGsh4p",
+  "NK-gnVJ9x6WzjGSQpZTsqtWjc",
+  "NK-h3RfELovW6nxbZhsTRwXzp",
+  "NK-h7Uj7tzUdkzwKv9kf3BZRY",
+  "NK-hnNpm5GvKPY4tPLNFvEpuu",
+  "NK-iid59npbdGKq3rEPaTtrai",
+  "NK-jQqQ3zLFvGcTxnDCtD3sJq",
+  "NK-jzjLXC3da85rAAnRGycuxt",
+  "NK-kdJhLpu7dp8kqefenGiSXx",
+  "NK-oH2XT3vyai8x6aNEbdznkY",
+  "Q107486238",
+  "Q118378361",
+  "Q124257594",
+  "Q12731069",
+  "Q130531635",
+  "Q130531641",
+  "Q130531702",
+  "Q132647151",
+  "Q135493815",
+  "Q136665782",
+  "Q137324230",
+  "Q141647020",
+  "Q141668260",
+  "Q18278173",
+  "Q19916913",
+  "Q2035045",
+  "Q20821033",
+  "Q21746916",
+  "Q4364752",
+  "Q4526147",
+  "Q97763578",
+  "Q97981588",
+  "ca-sema-d5ff086b22ead1237b9c61ebdfb054b9435d6cef",
+  "ofac-59322",
+  "ofac-59325",
+  "ofac-59326",
+  "ofac-59330",
+  "ofac-59332",
+  "ofac-59356",
+  "ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen",
+  "ua-nsdc-13105-vat-moldovskij-metalurgijnij-zavod",
+  "ua-nsdc-27409-gavrilov-pavlo",
+  "ua-nsdc-33649-konstantinov-dmitrij",
+  "ua-nsdc-33650-mahu-ion",
+  "ua-nsdc-33656-cofu-urie",
+  "ua-nsdc-33657-sornikov-igor"
+ ],
+ "respinse": [],
+ "aprobate": {},
+ "propuneri": {
+  "p900001": {
+   "id": "Q18278173",
+   "msg": 119,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Constantin Staris</b> (Стариш Константін, Стариш Костянтин), născut la 25.10.1971, sancționat de <b>Ucraina (CNSA)</b> la 20.09.2025 (696/2025), în legătură cu acțiuni care, potrivit Serviciului de Securitate al Ucrainei, creează amenințări pentru interesele naționale, securitatea națională, suveranitatea și integritatea teritorială a Ucrainei.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/Q18278173/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-09T09:01+02:00",
+   "rec": {
+    "id": "Q18278173",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "Staris Constantin",
+    "nume_lista": [
+     "Стариш Константін",
+     "Staris Constantin",
+     "Стариш Костянтин"
+    ],
+    "alias": [
+     "Starysh Konstantin"
+    ],
+    "nastere": [
+     "25.10.1971"
+    ],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [
+     "md"
+    ],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "Служба безпеки України",
+      "program": "696/2025",
+      "motiv": "дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод",
+      "prevederi": "припинення культурних обмінів, наукового співробітництва, освітніх та спортивних контактів, розважальних програм з іноземними державами та іноземними юридичними особами зупинення виконання економічних та фінансових зобов’язань анулювання офіційних візитів, засідань, переговорів з питань укладення договорів чи угод заборона участі у приватизації, оренді державного майна резидентами іноземної держави та особами, які прямо чи опосередковано контролюються резидентами іноземної держави або діють в їх",
+      "data": "2025-09-20",
+      "sfarsit": "2035-09-20",
+      "url": "https://www.president.gov.ua/documents/6962025-56549",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2025-09-20",
+    "ultima_desemnare": "2025-09-20",
+    "vazut_prima_data": "2025-09-20",
+    "opensanctions": "https://www.opensanctions.org/entities/Q18278173/",
+    "ro": {
+     "nume_ro": "Constantin Staris",
+     "gen": "m",
+     "in_legatura_cu": "acțiuni care, potrivit Serviciului de Securitate al Ucrainei, creează amenințări pentru interesele naționale, securitatea națională, suveranitatea și integritatea teritorială a Ucrainei",
+     "motivare_ro": "Potrivit autorității, sancțiunea se aplică pentru acțiuni ale unui stat străin, ale unei persoane juridice sau fizice străine ori ale altor subiecți, care creează amenințări reale și/sau potențiale la adresa intereselor naționale, securității naționale, suveranității și integrității teritoriale a Ucrainei, sprijină activitatea teroristă și/sau încalcă drepturile și libertățile omului și cetățeanului, interesele societății și ale statului, duc la ocuparea teritoriului, la expropriere sau la restrângerea dreptului de proprietate, la pierderi patrimoniale, la crearea de obstacole în calea dezvoltării economice durabile și a exercitării depline de către cetățenii Ucrainei a drepturilor și libertăților lor.",
+     "rezumat": "Constantin Staris, cetățean al Republicii Moldova, născut la 25.10.1971, figurează printre persoanele sancționate de Ucraina. Serviciul de Securitate al Ucrainei a aplicat sancțiunea la 20 septembrie 2025 (program 696/2025).",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Cetățean al Republicii Moldova, născut la 25.10.1971; în listă apare și ca Starysh Konstantin"
+    }
+   }
+  },
+  "p900002": {
+   "id": "Q19916913",
+   "msg": 120,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Bogdan Tirdea</b> (Tsyrdia Bohdan), născut la 23.07.1974, sancționat de <b>Ucraina (CNSA)</b> la 20.09.2025 (696/2025), în legătură cu acțiuni care ar amenința interesele naționale, securitatea, suveranitatea și integritatea teritorială a Ucrainei, conform formulării generale a Serviciului de Securitate al Ucrainei.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/Q19916913/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-09T09:01+02:00",
+   "rec": {
+    "id": "Q19916913",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "Tirdea Bogdan",
+    "nume_lista": [
+     "Tirdea Bogdan",
+     "Цирдя Богдан"
+    ],
+    "alias": [
+     "Tsyrdia Bohdan"
+    ],
+    "nastere": [
+     "23.07.1974"
+    ],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [
+     "md"
+    ],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "Служба безпеки України",
+      "program": "696/2025",
+      "motiv": "дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод",
+      "prevederi": "припинення культурних обмінів, наукового співробітництва, освітніх та спортивних контактів, розважальних програм з іноземними державами та іноземними юридичними особами зупинення виконання економічних та фінансових зобов’язань анулювання офіційних візитів, засідань, переговорів з питань укладення договорів чи угод заборона участі у приватизації, оренді державного майна резидентами іноземної держави та особами, які прямо чи опосередковано контролюються резидентами іноземної держави або діють в їх",
+      "data": "2025-09-20",
+      "sfarsit": "2035-09-20",
+      "url": "https://www.president.gov.ua/documents/6962025-56549",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2025-09-20",
+    "ultima_desemnare": "2025-09-20",
+    "vazut_prima_data": "2025-09-20",
+    "opensanctions": "https://www.opensanctions.org/entities/Q19916913/",
+    "ro": {
+     "nume_ro": "Bogdan Tirdea",
+     "gen": "m",
+     "in_legatura_cu": "acțiuni care ar amenința interesele naționale, securitatea, suveranitatea și integritatea teritorială a Ucrainei, conform formulării generale a Serviciului de Securitate al Ucrainei",
+     "motivare_ro": "Potrivit Serviciului de Securitate al Ucrainei, sancțiunea vizează acțiuni ale unui stat străin, ale unei persoane juridice sau fizice străine ori ale altor subiecți, care creează amenințări reale și/sau potențiale la adresa intereselor naționale, securității naționale, suveranității și integrității teritoriale a Ucrainei, sprijină activitatea teroristă și/sau încalcă drepturile și libertățile omului și cetățeanului, interesele societății și ale statului, duc la ocuparea teritoriului, la exproprierea sau limitarea dreptului de proprietate, la cauzarea de pierderi patrimoniale, la crearea de obstacole în calea dezvoltării economice durabile și a exercitării depline de către cetățenii Ucrainei a drepturilor și libertăților lor. Formularea este generală și nu descrie fapte concrete ale persoanei.",
+     "rezumat": "Cetățean al Republicii Moldova, născut în 1974, inclus pe lista de sancțiuni a Ucrainei prin decizia 696/2025, aplicată la 20 septembrie 2025 de Serviciul de Securitate al Ucrainei (CNSA).",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Cetățean al Republicii Moldova, născut la 23.07.1974; în datele primite nu sunt indicate funcții sau activități."
+    }
+   }
+  },
+  "p900003": {
+   "id": "Q20821033",
+   "msg": 121,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Vasile Bolea</b> (Боля Василь Андрійович, Боля Василь), născut la 27.10.1982, sancționat de <b>Ucraina (CNSA)</b> la 20.09.2025 (696/2025), în legătură cu acțiuni care ar crea amenințări pentru interesele naționale, securitatea, suveranitatea și integritatea teritorială a Ucrainei, conform Serviciului de Securitate al Ucrainei.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/Q20821033/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-09T09:01+02:00",
+   "rec": {
+    "id": "Q20821033",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "Bolea Vasile",
+    "nume_lista": [
+     "Боля Василь Андрійович",
+     "Боля Василе",
+     "Боля Василь",
+     "Bolea Vasile"
+    ],
+    "alias": [
+     "Bolia Vasyle"
+    ],
+    "nastere": [
+     "27.10.1982"
+    ],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [
+     "md"
+    ],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "Служба безпеки України",
+      "program": "696/2025",
+      "motiv": "дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод",
+      "prevederi": "припинення культурних обмінів, наукового співробітництва, освітніх та спортивних контактів, розважальних програм з іноземними державами та іноземними юридичними особами зупинення виконання економічних та фінансових зобов’язань анулювання офіційних візитів, засідань, переговорів з питань укладення договорів чи угод заборона участі у приватизації, оренді державного майна резидентами іноземної держави та особами, які прямо чи опосередковано контролюються резидентами іноземної держави або діють в їх",
+      "data": "2025-09-20",
+      "sfarsit": "2035-09-20",
+      "url": "https://www.president.gov.ua/documents/6962025-56549",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2025-09-20",
+    "ultima_desemnare": "2025-09-20",
+    "vazut_prima_data": "2025-09-20",
+    "opensanctions": "https://www.opensanctions.org/entities/Q20821033/",
+    "ro": {
+     "nume_ro": "Vasile Bolea",
+     "gen": "m",
+     "in_legatura_cu": "acțiuni care ar crea amenințări pentru interesele naționale, securitatea, suveranitatea și integritatea teritorială a Ucrainei, conform Serviciului de Securitate al Ucrainei",
+     "motivare_ro": "Potrivit autorității, sancțiunea vizează acțiuni ale unui stat străin, ale unei persoane juridice sau fizice străine ori ale altor subiecți, care creează amenințări reale și/sau potențiale la adresa intereselor naționale, securității naționale, suveranității și integrității teritoriale a Ucrainei, sprijină activitatea teroristă și/sau încalcă drepturile și libertățile omului și ale cetățeanului, interesele societății și ale statului, duc la ocuparea teritoriului, la expropriere sau la restrângerea dreptului de proprietate, la pierderi patrimoniale, la crearea de obstacole în calea dezvoltării economice durabile și a exercitării depline de către cetățenii Ucrainei a drepturilor și libertăților lor.",
+     "rezumat": "Vasile Bolea, cetățean al Republicii Moldova născut în 1982, figurează pe lista de sancțiuni a Ucrainei. Măsura a fost aplicată de Serviciul de Securitate al Ucrainei la 20 septembrie 2025 (decret 696/2025).",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Cetățean al Republicii Moldova, născut la 27.10.1982; lista nu indică funcții sau activități."
+    }
+   }
+  },
+  "p900004": {
+   "id": "ua-nsdc-33649-konstantinov-dmitrij",
+   "msg": 122,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Dmitrii Konstantinov</b> (Константінов Дмитро Георгійович, Константінов Дмітрій), născut la 05.12.1952, sancționat de <b>Ucraina (CNSA)</b> la 20.09.2025 (696/2025), în legătură cu acțiuni care, potrivit Serviciului de Securitate al Ucrainei, creează amenințări la adresa intereselor naționale, securității, suveranității și integrității teritoriale a Ucrainei.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/ua-nsdc-33649-konstantinov-dmitrij/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-09T09:01+02:00",
+   "rec": {
+    "id": "ua-nsdc-33649-konstantinov-dmitrij",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "Konstantinov Dmitrii",
+    "nume_lista": [
+     "Константінов Дмитро Георгійович",
+     "Konstantinov Dmitri",
+     "Константінов Дмітрій",
+     "Konstantinov Dmitrii"
+    ],
+    "alias": [],
+    "nastere": [
+     "05.12.1952"
+    ],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [
+     "md"
+    ],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "Служба безпеки України",
+      "program": "696/2025",
+      "motiv": "дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод",
+      "prevederi": "припинення культурних обмінів, наукового співробітництва, освітніх та спортивних контактів, розважальних програм з іноземними державами та іноземними юридичними особами зупинення виконання економічних та фінансових зобов’язань анулювання офіційних візитів, засідань, переговорів з питань укладення договорів чи угод заборона участі у приватизації, оренді державного майна резидентами іноземної держави та особами, які прямо чи опосередковано контролюються резидентами іноземної держави або діють в їх",
+      "data": "2025-09-20",
+      "sfarsit": "2035-09-20",
+      "url": "https://www.president.gov.ua/documents/6962025-56549",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2025-09-20",
+    "ultima_desemnare": "2025-09-20",
+    "vazut_prima_data": "2025-09-20",
+    "opensanctions": "https://www.opensanctions.org/entities/ua-nsdc-33649-konstantinov-dmitrij/",
+    "ro": {
+     "nume_ro": "Dmitrii Konstantinov",
+     "gen": "m",
+     "in_legatura_cu": "acțiuni care, potrivit Serviciului de Securitate al Ucrainei, creează amenințări la adresa intereselor naționale, securității, suveranității și integrității teritoriale a Ucrainei",
+     "motivare_ro": "Potrivit Serviciului de Securitate al Ucrainei, sancțiunea vizează acțiuni ale unui stat străin, ale unei persoane juridice sau fizice străine ori ale altor subiecți, care creează amenințări reale și/sau potențiale la adresa intereselor naționale, a securității naționale, a suveranității și a integrității teritoriale a Ucrainei, sprijină activitatea teroristă și/sau încalcă drepturile și libertățile omului și ale cetățeanului, interesele societății și ale statului, duc la ocuparea teritoriului, la expropriere sau la limitarea dreptului de proprietate, la cauzarea de pierderi patrimoniale, la crearea de obstacole în calea dezvoltării economice durabile și a exercitării depline de către cetățenii Ucrainei a drepturilor și libertăților lor.",
+     "rezumat": "Dmitrii Konstantinov, născut în 1952, cetățean al Republicii Moldova, figurează pe lista de sancțiuni ucraineană. Sancțiunea a fost aplicată de Serviciul de Securitate al Ucrainei la 20 septembrie 2025 (decret 696/2025).",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Cetățean al Republicii Moldova, născut la 5 decembrie 1952"
+    }
+   }
+  },
+  "p900005": {
+   "id": "ua-nsdc-33650-mahu-ion",
+   "msg": 123,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Ion Mahu</b> (Маху Іон), născut la 16.10.1954, sancționat de <b>Ucraina (CNSA)</b> la 20.09.2025 (696/2025), în legătură cu acțiuni care, potrivit Serviciului de Securitate al Ucrainei, creează amenințări pentru interesele naționale, securitatea și integritatea teritorială a Ucrainei.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/ua-nsdc-33650-mahu-ion/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-09T09:02+02:00",
+   "rec": {
+    "id": "ua-nsdc-33650-mahu-ion",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "Mahu Ion",
+    "nume_lista": [
+     "Маху Іон",
+     "Mahu Ion"
+    ],
+    "alias": [
+     "Makhu Ion"
+    ],
+    "nastere": [
+     "16.10.1954"
+    ],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [
+     "md"
+    ],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "Служба безпеки України",
+      "program": "696/2025",
+      "motiv": "дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод",
+      "prevederi": "припинення культурних обмінів, наукового співробітництва, освітніх та спортивних контактів, розважальних програм з іноземними державами та іноземними юридичними особами зупинення виконання економічних та фінансових зобов’язань анулювання офіційних візитів, засідань, переговорів з питань укладення договорів чи угод заборона участі у приватизації, оренді державного майна резидентами іноземної держави та особами, які прямо чи опосередковано контролюються резидентами іноземної держави або діють в їх",
+      "data": "2025-09-20",
+      "sfarsit": "2035-09-20",
+      "url": "https://www.president.gov.ua/documents/6962025-56549",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2025-09-20",
+    "ultima_desemnare": "2025-09-20",
+    "vazut_prima_data": "2025-09-20",
+    "opensanctions": "https://www.opensanctions.org/entities/ua-nsdc-33650-mahu-ion/",
+    "ro": {
+     "nume_ro": "Ion Mahu",
+     "gen": "m",
+     "in_legatura_cu": "acțiuni care, potrivit Serviciului de Securitate al Ucrainei, creează amenințări pentru interesele naționale, securitatea și integritatea teritorială a Ucrainei",
+     "motivare_ro": "Potrivit autorității, sancțiunea vizează acțiuni ale unui stat străin, ale unei persoane juridice sau fizice străine ori ale altor subiecți, care creează amenințări reale și/sau potențiale pentru interesele naționale, securitatea națională, suveranitatea și integritatea teritorială a Ucrainei, sprijină activități teroriste și/sau încalcă drepturile și libertățile omului și cetățeanului, interesele societății și ale statului, duc la ocuparea teritoriului, la expropriere sau la restrângerea dreptului de proprietate, la pierderi patrimoniale, la crearea de obstacole în calea dezvoltării economice durabile și a exercitării depline de către cetățenii Ucrainei a drepturilor și libertăților lor.",
+     "rezumat": "Ion Mahu, născut în 1954, cetățean al Republicii Moldova, figurează pe lista sancțiunilor Ucrainei (Serviciul de Securitate al Ucrainei, decretul 696/2025, 20 septembrie 2025).",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Cetățean al Republicii Moldova, născut la 16.10.1954; datele primite nu indică funcția sau activitatea"
+    }
+   }
+  }
+ },
+ "cost": {
+  "2026-12": 0.0473
+ },
+ "n": 900005,
+ "ramase": 39,
+ "ultima_rulare": "2026-12-09T09:02+02:00",
+ "nota_zi": "2026-12-09"
+}
