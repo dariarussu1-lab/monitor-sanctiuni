@@ -645,6 +645,13 @@
    "tip": "juridica",
    "model": "(?:Amstrad Maritime|Dominion Ship Services|Everloading|Olima Ship Services|Porto Shipping|Progressive Tankers|Selma Shipping|Naema Trading|Leisure Marine) LP|firme LP din Marea Britanie",
    "imagine": "icon:org"
+  },
+  {
+   "id": "firme-estonia-samson",
+   "nume": "Firmele din Estonia ale Alinei Samson",
+   "tip": "juridica",
+   "model": "(?:AMSTRAD|PORTO|SELMA|SANDOR)shipping OÜ|Intercards OÜ|NaemaOil OÜ|Everloading OÜ",
+   "imagine": "icon:org"
   }
  ],
  "relatii": [
