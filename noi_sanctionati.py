@@ -537,9 +537,12 @@ def daily(cfg, st, admin, path=None):
     tmp = None
     if not path:
         url, version = dataset_url(cfg)
-        tmp = tempfile.NamedTemporaryFile(suffix=".ftm.json", delete=False).name
+        keep = os.environ.get("NOI_FTM_PASTREAZA")  # date_lipsa.py folosește aceeași descărcare
+        tmp = keep or tempfile.NamedTemporaryFile(suffix=".ftm.json", delete=False).name
         download(url, tmp)
         path = tmp
+        if keep:
+            tmp = None
         st["versiune"] = version
     try:
         cand, sanc, rels, names = scan(path, set(cfg["seturi_excluse"]))
