@@ -83,4 +83,26 @@ Cheia îi permite lui cron-job.org **doar** să pornească rulările din acest r
 3. Monitorizarea vă anunță singură în canalul privat de ciorne:
    - când au fost ratate rulări (au trecut peste 11 ore de la rularea precedentă);
    - cu 14, 7, 3 și 1 zile înainte să expire cheia GitHub.
-4. Când faceți o cheie nouă (partea A), puneți-o în ambele cronjob-uri (antetul `Authorization`) și scrieți noua dată de expirare în `config.json`, la `"cron_key_expires"` (format `AAAA-LL-ZZ`).
+4. Când faceți o cheie nouă (partea A), puneți-o în toate cronjob-urile (antetul `Authorization`) și scrieți noua dată de expirare în `config.json`, la `"cron_key_expires"` (format `AAAA-LL-ZZ`).
+
+## Partea E: căutarea zilnică de sancționați noi, la 15:00 (2 minute)
+
+Caută în fiecare zi, în listele oficiale de sancțiuni, cetățeni și firme din Republica Moldova care nu sunt încă în registru și trimite propunerile cu ✅ Aprob / ❌ Resping în canalul de ciorne.
+
+1. În cron-job.org, deschideți cronjob-ul **Monitorizare** și apăsați **Clone** (sau **Copy**). Dacă nu găsiți butonul, faceți unul nou cu **Create cronjob**, completat ca la pașii 10–11.
+2. Schimbați doar:
+   - **Title**: `Noi sancționați`
+   - **URL**:
+     ```
+     https://api.github.com/repos/dariarussu1-lab/monitor-sanctiuni/actions/workflows/noi-sanctionati.yml/dispatches
+     ```
+   - **Execution schedule → Custom**: **Hours** doar **15**, **Minutes** doar **0**
+   - **Request body**:
+     ```
+     {"ref":"main"}
+     ```
+   - Antetele (`Authorization` cu cheia și `Accept`) și **Time zone** `Europe/Chisinau` rămân la fel.
+3. Apăsați **Test run → Start test run**. Rezultatul corect este **204 No Content**; în câteva minute apare în canalul de ciorne nota „🔎 Căutare zilnică în listele oficiale de sancțiuni” și primele propuneri.
+4. Apăsați **Create** (sau **Save**).
+
+Dacă jobul nu pornește într-o zi, monitorizarea de la 17:15 pornește singură căutarea.

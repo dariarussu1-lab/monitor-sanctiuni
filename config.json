@@ -390,5 +390,17 @@
     "titlu": "Monitorul Sancțiunilor RM",
     "descrieri_max": 150,
     "adresa_site": "https://monitor-sanctiuni.pages.dev"
+  },
+  "noi_sanctionati": {
+    "_nota": "Căutarea zilnică (15:00) a cetățenilor/firmelor RM sancționate internațional care nu sunt în registru (noi_sanctionati.py). Propunerile merg DOAR în canalul de ciorne. max_noi_zi = desemnări apărute de la ultima căutare; max_propuneri_zi = câte din cele mai vechi, încă nepropuse; buget_lunar_usd = plafonul Claude pentru textul în română (apoi șablon). seturi_excluse = contra-sancțiunile Rusiei, Chinei, Iranului (nu se propun).",
+    "max_noi_zi": 15,
+    "max_propuneri_zi": 5,
+    "buget_lunar_usd": 2.0,
+    "model": "claude-sonnet-5-5",
+    "seturi_excluse": [
+      "ru_mfa_sanctions",
+      "cn_sanctions",
+      "ir_sanctions"
+    ]
   }
 }

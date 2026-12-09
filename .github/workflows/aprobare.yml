@@ -25,7 +25,31 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
+      - name: Fișa nouă (propunerile căutării zilnice de sancționați, p900001…)
+        if: ${{ startsWith(inputs.propunere, 'p9') && (inputs.alegere == 'a' || inputs.alegere == 'r') }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          PROPUNERE: ${{ inputs.propunere }}
+          ALEGERE: ${{ inputs.alegere }}
+          CINE: ${{ inputs.cine }}
+        run: |
+          pip install --quiet "python-docx>=1.1" || true
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
+          for i in 1 2 3 4; do
+            git fetch --quiet origin main && git reset --quiet --hard origin/main && git clean -fdq fise_word site/continut/fise data/persons
+            python3 -I noi_sanctionati.py --aplica "$PROPUNERE" "$ALEGERE" "$CINE"
+            git add -A state/noi_sanctionati.json site/continut persons.json data/persons data/persoane_auto.json fise_word
+            if git diff --cached --quiet; then break; fi
+            git commit --quiet -m "fișă nouă din căutarea zilnică: $PROPUNERE $ALEGERE" && git push --quiet origin HEAD:main && break
+            sleep $((i * 8))
+          done
+          # după salvare: decizia în mesajul din canalul de ciorne + fișa Word
+          python3 -I noi_sanctionati.py --anunta "$PROPUNERE"
+          git add state/noi_sanctionati.json
+          git diff --cached --quiet || { git commit --quiet -m "anunț $PROPUNERE"; git pull --rebase --quiet; git push --quiet origin HEAD:main; } || true
       - name: Aplică alegerea și salvează
+        if: ${{ !startsWith(inputs.propunere, 'p9') }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           PROPUNERE: ${{ inputs.propunere }}

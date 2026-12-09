@@ -26,6 +26,7 @@ on:
         default: monitorizare
 permissions:
   contents: write
+  actions: write   # plasa căutării zilnice de sancționați noi (pornește workflow-ul noi-sanctionati)
 concurrency: monitor
 jobs:
   run:
@@ -122,6 +123,17 @@ jobs:
           # doar rezerva de traducere (Claude Haiku), când Google Translate nu răspunde; maximum 60 de titluri pe rulare
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: cd "$APP" && python3 -I monitor.py
+      - name: Plasă — căutarea zilnică de sancționați noi, dacă azi la 15:00 nu a rulat
+        if: ${{ env.RUN == 'monitorizare' && env.REVENIT != '1' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ "$(TZ=Europe/Chisinau date +%H)" -ge 16 ] || exit 0
+          [ -f "$APP/noi_sanctionati.py" ] || exit 0
+          D=$(python3 -c "import json;print(json.load(open('$APP/state/noi_sanctionati.json')).get('ultima_rulare','')[:10])" 2>/dev/null || true)
+          [ "$D" = "$(TZ=Europe/Chisinau date +%F)" ] && exit 0
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/noi-sanctionati.yml/dispatches" -f ref=main && echo "Pornită căutarea de sancționați noi."
       - name: Tonul știrilor noi (Claude Haiku cu corecturile tale ca exemple; sub o zecime de cent pe rulare)
         if: ${{ env.RUN == 'monitorizare' }}
         continue-on-error: true
