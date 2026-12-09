@@ -3316,14 +3316,16 @@
   "url": "https://www.president.gov.ua/documents/6962025-56549",
   "fise": [
    "36-dmitrii-konstantinov",
-   "37-vasile-bolea"
+   "37-vasile-bolea",
+   "38-ion-mahu"
   ]
  },
  {
   "url": "https://drs.nsdc.gov.ua/",
   "fise": [
    "36-dmitrii-konstantinov",
-   "37-vasile-bolea"
+   "37-vasile-bolea",
+   "38-ion-mahu"
   ]
  },
  {
@@ -3336,6 +3338,12 @@
   "url": "https://www.opensanctions.org/entities/Q20821033/",
   "fise": [
    "37-vasile-bolea"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/ua-nsdc-33650-mahu-ion/",
+  "fise": [
+   "38-ion-mahu"
   ]
  }
 ]
