@@ -3317,7 +3317,8 @@
   "fise": [
    "36-dmitrii-konstantinov",
    "37-vasile-bolea",
-   "38-ion-mahu"
+   "38-ion-mahu",
+   "39-bogdan-tirdea"
   ]
  },
  {
@@ -3325,7 +3326,8 @@
   "fise": [
    "36-dmitrii-konstantinov",
    "37-vasile-bolea",
-   "38-ion-mahu"
+   "38-ion-mahu",
+   "39-bogdan-tirdea"
   ]
  },
  {
@@ -3344,6 +3346,12 @@
   "url": "https://www.opensanctions.org/entities/ua-nsdc-33650-mahu-ion/",
   "fise": [
    "38-ion-mahu"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/Q19916913/",
+  "fise": [
+   "39-bogdan-tirdea"
   ]
  }
 ]

@@ -3688,5 +3688,22 @@
     }
    ]
   }
+ ],
+ "39-bogdan-tirdea": [
+  {
+   "data": "20.09.2025",
+   "text": "Sancționat de Ucraina (CNSA) (696/2025); autoritatea: Служба безпеки України.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+     "url": "https://www.president.gov.ua/documents/6962025-56549"
+    },
+    {
+     "titlu": "Ucraina (CNSA) — lista oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    }
+   ]
+  }
  ]
 }
