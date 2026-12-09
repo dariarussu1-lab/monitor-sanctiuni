@@ -18,7 +18,7 @@ sys.path.insert(0, HERE)
 import monitor as m  # noqa: E402
 
 MAX_DELETE = 3
-SCAN = 40  # câte mesaje în urmă se caută fără număr
+SCAN = 60  # câte mesaje în urmă se caută fără număr
 
 
 def parse_request(body):
@@ -43,12 +43,21 @@ def matches(msg, fragment):
 
 def peek(bot, src_chat, admin_chat, mid):
     """Textul mesajului `mid` din canalul public: îl redirecționează în ciorne, citește, apoi șterge copia.
-    Întoarce mesajul (dict) sau None dacă nu există."""
+    Întoarce mesajul (dict) sau None dacă nu există sau nu se poate redirecționa."""
+    bot.last_error = ""
     res = bot.api("forwardMessage", {"chat_id": admin_chat, "from_chat_id": src_chat, "message_id": mid,
                                      "disable_notification": True})
     if res:
         bot.api("deleteMessage", {"chat_id": admin_chat, "message_id": res.get("message_id")})
     return res
+
+
+def exists(bot, src_chat, admin_chat, mid, window=10):
+    """Există un mesaj între `mid` și `mid + window`? („can't be forwarded” = există, dar e mesaj de serviciu)"""
+    for d in range(window):
+        if peek(bot, src_chat, admin_chat, mid + d) or "can't be forwarded" in (getattr(bot, "last_error", "") or ""):
+            return True
+    return False
 
 
 def candidates(state, req, bot, src_chat, admin_chat):
@@ -59,21 +68,22 @@ def candidates(state, req, bot, src_chat, admin_chat):
     if known:
         top = max(known) + 5
     else:
-        # fără evidență (postări de dinainte de 09.12.2026): găsim ultimul mesaj existent cu pași tot mai mari
-        top, step, last_ok = 2, 1, 0  # mesajul 1 e de obicei crearea canalului (nu se poate redirecționa)
-        while step < 1_000_000:
-            if any(peek(bot, src_chat, admin_chat, top + d) for d in range(0, 5)):
-                last_ok, top, step = top, top + step, step * 2
-            else:
+        # fără evidență (postări de dinainte de 09.12.2026): cel mai mare 2^k la care mai există mesaje (golurile lăsate
+        # de mesajele șterse sunt sărite cu o fereastră de 10), apoi căutare binară până la primul număr fără mesaje
+        lo = 0
+        for k in range(1, 21):
+            if exists(bot, src_chat, admin_chat, 2 ** k):
+                lo = 2 ** k
+            elif lo:
                 break
-        lo, hi = last_ok, top
-        while hi - lo > 5:  # căutare binară între ultimul număr găsit și primul lipsă
+        hi = lo * 2 if lo else 2
+        while hi - lo > 10:
             mid = (lo + hi) // 2
-            if any(peek(bot, src_chat, admin_chat, mid + d) for d in range(0, 5)):
+            if exists(bot, src_chat, admin_chat, mid):
                 lo = mid
             else:
                 hi = mid
-        top = hi + 5
+        top = hi + 10
     return list(range(top, max(0, top - SCAN), -1))
 
 
