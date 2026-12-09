@@ -4,6 +4,8 @@
 # de azi nu a rulat, o pornește monitorizarea (monitor.yml). Manual: Actions → noi-sanctionati → Run workflow.
 # Cost: listele se descarcă gratuit; Claude doar pentru textul în română, plafon lunar în config.json
 # (noi_sanctionati → buget_lunar_usd, implicit 2 $), apoi șablon fără Claude.
+# 09.12.2026: în același job, după căutare, date_lipsa.py caută datele lipsă din fișe (propuneri în ciorne, Aprob/Resping;
+# plafon Claude separat: date_lipsa → buget_lunar_usd, implicit 3 $).
 name: noi-sanctionati
 on:
   workflow_dispatch:
@@ -22,13 +24,21 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NOI_FTM_PASTREAZA: ${{ runner.temp }}/opensanctions.ftm.json
         run: python3 -I noi_sanctionati.py
+      - name: Date lipsă din fișe (OpenSanctions, Wikidata, arhiva web, căutare pe web cu Claude) → propuneri în ciorne
+        if: ${{ always() }}
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 -I date_lipsa.py --ftm "${{ runner.temp }}/opensanctions.ftm.json"
       - name: Salvează memoria căutării
         if: ${{ always() }}
         run: |
           git config user.name "monitor-bot"
           git config user.email "monitor-bot@users.noreply.github.com"
-          git add state/noi_sanctionati.json
+          git add state/noi_sanctionati.json state/date_lipsa.json 2>/dev/null || git add state/noi_sanctionati.json
           git diff --cached --quiet && exit 0
           git commit -m "noi sanctionati $(date -u +%F_%H%M)"
           for i in 1 2 3; do
