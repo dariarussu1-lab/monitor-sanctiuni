@@ -777,6 +777,21 @@ m.INSTANT[0] = True
 check("cu Cloudflare, nota spune că se aplică imediat", "imediat" in m.channel_card("x", "", []), True)
 m.INSTANT[0] = False
 
+# 09.12.2026: webhook-ul botului mutat pe alt program → avertisment în ciorne, o dată la 24 h
+class _WA:
+    dry = False
+    def __init__(self, url): self.url, self.sent = url, []
+    def api(self, meth, body): return {"url": self.url}
+    def send(self, t, **k): self.sent.append(t); return True
+_wa, _sw = _WA("https://x.app.n8n.cloud/webhook/abc"), {}
+m.detect_instant(_wa, _sw); m.detect_instant(_wa, _sw)
+check("webhook străin: un singur avertisment cu linkul /porneste",
+      (len(_wa.sent), "/porneste" in _wa.sent[0], "x.app.n8n.cloud" in _wa.sent[0]), (1, True, True))
+_wb = _WA(m.WORKER_URL + "/telegram")
+m.detect_instant(_wb, {})
+check("webhook-ul programului de aprobări: fără avertisment", (_wb.sent, m.INSTANT[0]), ([], True))
+m.INSTANT[0] = False
+
 # 06.12.2026: rulare fără nimic pentru canalul principal → notă în canalul de ciorne, cu motivele
 _ev = [{"type": "news", "quiet": "vechi", "stale": "publicată 09.11.2026", "item": {"title": "Dosarul lui Șor - noi.md"}},
        {"type": "news", "quiet": "descoperit", "item": {"title": "x"}},

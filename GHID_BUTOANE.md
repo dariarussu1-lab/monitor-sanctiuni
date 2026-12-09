@@ -47,6 +47,7 @@ Gata. Apăsați un buton în canalul de ciorne: butoanele se schimbă pe loc în
 
 ## Dacă ceva nu merge
 
+- **Butoanele nu reacționează deloc** (09.12.2026): un bot Telegram poate trimite apăsările unui singur program. Dacă același bot e folosit și în alt program (de exemplu n8n „Santinela”), acel program preia apăsările și butoanele de aici amuțesc. Monitorul trimite atunci un avertisment în canalul de ciorne. Reparare: deschideți `https://aprobari-butoane.daria-russu1.workers.dev/porneste`, iar celuilalt program dați-i un bot propriu (@BotFather → `/newbot`), altfel mută din nou apăsările la el.
 - **„Nu s-a putut trimite la GitHub (cod 401)”**: cheia GitHub e greșită sau a expirat. Faceți una nouă (GHID_CRON.md, partea A) și înlocuiți-o la pasul 9 și în cron-job.org.
 - **„Telegram a refuzat”** la pasul 12: tokenul botului e greșit. Refaceți pasul 8.
 - **Oprire** (revenire la aplicarea la rularea următoare): deschideți adresa programului cu `/opreste?cheie=` urmat de primele 12 caractere din tokenul botului.
