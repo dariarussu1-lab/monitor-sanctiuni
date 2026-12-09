@@ -404,7 +404,8 @@
    "04-ilia-uzun",
    "31-ruslan-garbali",
    "08-mihail-vlah",
-   "15-gheorghe-cavcaliuc"
+   "15-gheorghe-cavcaliuc",
+   "36-dmitrii-konstantinov"
   ],
   "portret": "O02-adunarea-populara-gagauzia.jpg",
   "logo": true,
@@ -488,6 +489,12 @@
     "r": "8 mandate în noua componență",
     "d": 1,
     "ev": "La alegerile din 15 și 29.11.2026, PSRM a obținut 8 din cele 35 de mandate (Cotidianul, Deschide.md)."
+   },
+   {
+    "t": "36-dmitrii-konstantinov",
+    "r": "fost președinte (2012–2017, 2022–2025)",
+    "d": 1,
+    "ev": "Dmitri Constantinov a condus Adunarea Populară în 2012–2017 și 2022–2025 (Wikipedia; Jurnal.md, 27.11.2025; fișa 36)."
    }
   ],
   "biografie": [
@@ -588,13 +595,17 @@
     ]
    },
    {
-    "data": "2026",
-    "text": "Fostul președinte Dmitri Constantinov este condamnat de Judecătoria Comrat la 12 ani de închisoare pentru abuz de serviciu și delapidare (prejudiciu de peste 46 de milioane de lei) și este dat în urmărire, inclusiv prin Interpol.",
-    "acuzare": true,
+    "data": "26.12.2025",
+    "text": "Fostul președinte Dmitri Constantinov este condamnat în lipsă de Judecătoria Comrat la 12 ani de închisoare pentru abuz de serviciu și delapidare (prejudiciu de peste 46 de milioane de lei). La 17.08.2026, Curtea de Apel Sud stabilește 8 ani de închisoare; hotărârea nu este definitivă.",
+    "acuzare": false,
     "surse": [
      {
-      "titlu": "Moldova 1 — APG și-a ales un nou președinte, 03.07.2026",
-      "url": "https://moldova1.md/p/79929/adunarea-populara-a-gagauziei-si-a-ales-un-nou-presedinte-legaturile-lui-valentin-gaidarji-cu-sor"
+      "titlu": "Europa Liberă — condamnat la 12 ani de închisoare, 26.12.2025",
+      "url": "https://moldova.europalibera.org/a/fostul-presedinte-al-adunarii-populare-din-gagauzia-a-fost-condamnat-la-12-ani-de-inchisoare/33631790.html"
+     },
+     {
+      "titlu": "Anticorupție.md — Curtea de Apel Sud i-a redus pedeapsa la 8 ani, 17.08.2026",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/curtea-de-apel-sud-i-a-redus-pedeapsa-lui-dmitri-constantinov-la-8-ani-de-inchisoare"
      }
     ]
    },
@@ -1255,7 +1266,9 @@
    "23-vadim-grozavu",
    "25-natalia-parasca",
    "14-alexei-lungu",
-   "22-alexandru-beschieru"
+   "22-alexandru-beschieru",
+   "36-dmitrii-konstantinov",
+   "37-vasile-bolea"
   ],
   "date_identificare": [
    [
@@ -1438,6 +1451,18 @@
     "r": "sancționat (26.08.2025)",
     "d": 1,
     "ev": "Canada Gazette, SOR/2025-163."
+   },
+   {
+    "t": "36-dmitrii-konstantinov",
+    "r": "participant la lansare (21.04.2024)",
+    "d": 1,
+    "ev": "Dmitri Constantinov a participat la Moscova la lansarea blocului; la 23.04.2024 i s-a retras pașaportul diplomatic (Ziarul de Gardă; fișa 36)."
+   },
+   {
+    "t": "37-vasile-bolea",
+    "r": "candidat anunțat la prezidențiale (2024)",
+    "d": 1,
+    "ev": "Ilan Șor l-a anunțat pe Vasile Bolea candidatul blocului la prezidențialele din 2024 (NewsMaker, 02.08.2024; fișa 37)."
    }
   ],
   "roluri": {
@@ -1631,7 +1656,8 @@
    "16-alexandr-nesterovschi",
    "30-iuri-vitneanski",
    "31-ruslan-garbali",
-   "19-victor-petrov"
+   "19-victor-petrov",
+   "37-vasile-bolea"
   ],
   "date_identificare": [
    [
@@ -1754,6 +1780,12 @@
     "r": "membru al blocului",
     "d": 1,
     "ev": "„Renaștere” este membru al blocului „Victorie/Pobeda” (Wikipedia)."
+   },
+   {
+    "t": "37-vasile-bolea",
+    "r": "membru (din 22.05.2023)",
+    "d": 1,
+    "ev": "Vasile Bolea a aderat la partid după excluderea din PSRM, la 22.05.2023 (alegeri.md; fișa 37)."
    }
   ],
   "roluri": {

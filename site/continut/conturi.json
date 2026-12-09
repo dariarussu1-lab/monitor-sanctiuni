@@ -744,5 +744,130 @@
  "A02-valeriu-lazar": {
   "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, Wikipedia). Lipsa din registru nu înseamnă că nu există conturi.",
   "conturi": []
+ },
+ "36-dmitrii-konstantinov": {
+  "nota": "Conturile de mai jos sunt numite în anexa la decizia CNSA din 20.09.2025 (punctul 20), care restricționează accesul la ele din Ucraina; de aceea sunt considerate confirmate.",
+  "conturi": [
+   {
+    "platforma": "Facebook",
+    "nume": "DGKonstantinov",
+    "url": "https://www.facebook.com/DGKonstantinov",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "acces restricționat din Ucraina din 20.09.2025",
+    "dovada": "Adresa este numită în anexa oficială la decizia CNSA din 20.09.2025 ca resursă a acestei persoane.",
+    "surse": [
+     {
+      "titlu": "Anexa la decizia CNSA din 20.09.2025 (punctul 20)",
+      "url": "https://www.president.gov.ua/storage/j-files-storage/01/41/57/7a02f391681ac355db8c514c1f36d908_1758384381.docx"
+     }
+    ]
+   }
+  ]
+ },
+ "37-vasile-bolea": {
+  "nota": "Conturile de mai jos sunt numite în anexa la decizia CNSA din 20.09.2025 (punctul 20), care restricționează accesul la ele din Ucraina; de aceea sunt considerate confirmate.",
+  "conturi": [
+   {
+    "platforma": "Facebook",
+    "nume": "bolea.vasile",
+    "url": "https://www.facebook.com/bolea.vasile",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "acces restricționat din Ucraina din 20.09.2025",
+    "dovada": "Adresa este numită în anexa oficială la decizia CNSA din 20.09.2025 ca resursă a acestei persoane.",
+    "surse": [
+     {
+      "titlu": "Anexa la decizia CNSA din 20.09.2025 (punctul 20)",
+      "url": "https://www.president.gov.ua/storage/j-files-storage/01/41/57/7a02f391681ac355db8c514c1f36d908_1758384381.docx"
+     }
+    ]
+   }
+  ]
+ },
+ "39-bogdan-tirdea": {
+  "nota": "Conturile de mai jos sunt numite în anexa la decizia CNSA din 20.09.2025 (punctul 20), care restricționează accesul la ele din Ucraina; de aceea sunt considerate confirmate.",
+  "conturi": [
+   {
+    "platforma": "Facebook",
+    "nume": "bogdat.tirdea",
+    "url": "https://www.facebook.com/bogdat.tirdea",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "acces restricționat din Ucraina din 20.09.2025",
+    "dovada": "Adresa este numită în anexa oficială la decizia CNSA din 20.09.2025 ca resursă a acestei persoane.",
+    "surse": [
+     {
+      "titlu": "Anexa la decizia CNSA din 20.09.2025 (punctul 20)",
+      "url": "https://www.president.gov.ua/storage/j-files-storage/01/41/57/7a02f391681ac355db8c514c1f36d908_1758384381.docx"
+     }
+    ]
+   },
+   {
+    "platforma": "Facebook",
+    "nume": "bogdan.tirdea.9",
+    "url": "https://www.facebook.com/bogdan.tirdea.9",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "acces restricționat din Ucraina din 20.09.2025",
+    "dovada": "Adresa este numită în anexa oficială la decizia CNSA din 20.09.2025 ca resursă a acestei persoane.",
+    "surse": [
+     {
+      "titlu": "Anexa la decizia CNSA din 20.09.2025 (punctul 20)",
+      "url": "https://www.president.gov.ua/storage/j-files-storage/01/41/57/7a02f391681ac355db8c514c1f36d908_1758384381.docx"
+     }
+    ]
+   },
+   {
+    "platforma": "Telegram",
+    "nume": "tirdea",
+    "url": "https://t.me/tirdea",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "acces restricționat din Ucraina din 20.09.2025",
+    "dovada": "Adresa este numită în anexa oficială la decizia CNSA din 20.09.2025 ca resursă a acestei persoane.",
+    "surse": [
+     {
+      "titlu": "Anexa la decizia CNSA din 20.09.2025 (punctul 20)",
+      "url": "https://www.president.gov.ua/storage/j-files-storage/01/41/57/7a02f391681ac355db8c514c1f36d908_1758384381.docx"
+     }
+    ]
+   },
+   {
+    "platforma": "YouTube",
+    "nume": "canal UC1kqyIJT5KFcz1WDm95CXLA",
+    "url": "https://www.youtube.com/channel/UC1kqyIJT5KFcz1WDm95CXLA",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "acces restricționat din Ucraina din 20.09.2025",
+    "dovada": "Adresa este numită în anexa oficială la decizia CNSA din 20.09.2025 ca resursă a acestei persoane.",
+    "surse": [
+     {
+      "titlu": "Anexa la decizia CNSA din 20.09.2025 (punctul 20)",
+      "url": "https://www.president.gov.ua/storage/j-files-storage/01/41/57/7a02f391681ac355db8c514c1f36d908_1758384381.docx"
+     }
+    ]
+   }
+  ]
+ },
+ "40-constantin-staris": {
+  "nota": "Conturile de mai jos sunt numite în anexa la decizia CNSA din 20.09.2025 (punctul 20), care restricționează accesul la ele din Ucraina; de aceea sunt considerate confirmate.",
+  "conturi": [
+   {
+    "platforma": "Facebook",
+    "nume": "konstantin.starys",
+    "url": "https://www.facebook.com/konstantin.starys",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "acces restricționat din Ucraina din 20.09.2025",
+    "dovada": "Adresa este numită în anexa oficială la decizia CNSA din 20.09.2025 ca resursă a acestei persoane.",
+    "surse": [
+     {
+      "titlu": "Anexa la decizia CNSA din 20.09.2025 (punctul 20)",
+      "url": "https://www.president.gov.ua/storage/j-files-storage/01/41/57/7a02f391681ac355db8c514c1f36d908_1758384381.docx"
+     }
+    ]
+   }
+  ]
  }
 }
