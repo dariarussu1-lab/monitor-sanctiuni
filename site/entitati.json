@@ -659,6 +659,13 @@
    "tip": "persoana",
    "model": "Natalia Răileanu|Răileanu Natalia",
    "imagine": "icon:person"
+  },
+  {
+   "id": "allied-chartering",
+   "nume": "Allied Chartering S.A. (Grecia)",
+   "tip": "juridica",
+   "model": "Allied Chartering",
+   "imagine": "icon:org"
   }
  ],
  "relatii": [
