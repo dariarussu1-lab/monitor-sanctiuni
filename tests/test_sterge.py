@@ -25,6 +25,7 @@ class FakeBot:
         if method == "forwardMessage":
             t = self.msgs.get(p["message_id"])
             if t is None:
+                self.last_error = "400: message to forward not found"
                 return None
             self.n += 1
             return {"message_id": self.n, "caption": t}
@@ -38,7 +39,7 @@ class FakeBot:
 cfg = {"telegram_chat_id": -1001, "admin_chat_id": -1002}
 check("cerere: fragment și link", sp.parse_request("contine: litigiul dintre două mitropolii\nid: https://t.me/c/4449657286/57"),
       {"contine": "litigiul dintre două mitropolii", "id": 57})
-msgs = {i: f"Sancțiuni RM {i}: Ilan Șor, dosar" for i in range(2, 60)}
+msgs = {i: f"Sancțiuni RM {i}: Ilan Șor, dosar" for i in range(20, 60)}  # primele mesaje (2–19) șterse demult
 del msgs[30]  # o postare ștearsă mai demult: gaură
 msgs[57] = "Sancțiuni RM: O instanță a pronunțat o hotărâre în litigiul dintre două mitropolii moldovenești"
 b = FakeBot(msgs)
