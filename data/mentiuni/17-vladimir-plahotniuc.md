@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 09.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 09.12.2026 09:00. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-09 | telegram (neverificat) | [📣 Déjà-vu din 2015 după protestul de duminică](https://t.me/realmorarinews/29158) | Telegram · Morari.news | — |
 | 2026-12-08 | stire | [Cum o numire la Ministerul Culturii a inflamat rețelele de socializare și ce legătură are Plahotniuc / Nokta Live TEXT](https://nokta.md/kak-odno-naznachenie-v-minkulte-vzorvalo-sotsseti-i-pri-chem-tut-plahotnjuk-nokta-live-text/) | Nokta.md | — |
 | 2026-12-07 | stire | [Probe care au stat la baza condamnării lui Plahotniuc, suspectate de falsificare. Fostul lider PD cere efectuarea unei expertize](https://mlive.md/2026/12/probe-care-au-stat-la-baza-condamnarii-lui-plahotniuc-suspectate-de-falsificare-fostul-lider-pd-cere-efectuarea-unei-expertize/) | Mlive.md | — |
 | 2026-12-07 | stire | [VIDEO: Plahotniuc, prezent prin videoconferință la ședința de judecată; Acuză procurorul că ar fi falsificat două declarații](https://www.jurnal.md/ro/news/1b29c74d16be59cc/video-plahotniuc-prezent-prin-videoconferinta-la-sedinta-de-judecata-acuza-procurorul-ca-ar-fi-falsificat-doua-declaratii.html) | Jurnal.md | — |
