@@ -1,0 +1,15 @@
+name: diag-webhook
+on:
+  push:
+    branches: [claude/project-thread-56vofb]
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          T: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          curl -s "https://api.telegram.org/bot$T/getWebhookInfo" | python3 -c 'import json,sys; d=json.load(sys.stdin); print(json.dumps(d, indent=1, ensure_ascii=False))'
+          curl -s "https://api.telegram.org/bot$T/getMe" | python3 -c 'import json,sys; d=json.load(sys.stdin)["result"]; print("bot:", d.get("username"))'
+          curl -s -o /dev/null -w "worker GET: %{http_code}\n" https://aprobari-butoane.daria-russu1.workers.dev/
+          curl -s https://aprobari-butoane.daria-russu1.workers.dev/ | head -c 400; echo
