@@ -92,7 +92,8 @@
   "Q19916913": "39-bogdan-tirdea",
   "Q18278173": "40-constantin-staris",
   "ua-nsdc-33656-cofu-urie": "41-iurie-ciofu",
-  "NK-KLdy7Jzda3mTjqCN4dKTPW": "O21-asociatia-obsteasca-asociatia-oamenilor-"
+  "NK-KLdy7Jzda3mTjqCN4dKTPW": "O21-asociatia-obsteasca-asociatia-oamenilor-",
+  "Q124257594": "42-alexandr-kalinin"
  },
  "propuneri": {
   "p900001": {
@@ -861,7 +862,7 @@
    "id": "Q124257594",
    "msg": 133,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Alexandr Kalinin</b> (Aleksandr Kalinin, Калинин Александр), născut la 16.02.1977 în Bălți, sancționat de <b>Belgia</b> la 30.05.2023 (EU-UKR), <b>Uniunea Europeană</b> la 30.05.2023 (UKR), <b>Elveția (SECO)</b> la 07.06.2023, <b>Canada</b> la 16.10.2023 (Moldova), <b>Ucraina (CNSA)</b> la 29.06.2025 (445/2025), <b>Franța</b> și <b>Monaco</b>, în legătură cu sprijin pentru forțele militare ruse în zonele ocupate din estul Ucrainei și promovarea simbolurilor rusești ale invaziei, potrivit Consiliului Uniunii Europene.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: naționalitatea RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://finance.belgium.be/en/treasury/financial-sanctions\">Belgia — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — actul/pagina listei</a> · <a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1046\">Uniunea Europeană — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/Q124257594/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-09T15:01+02:00",
    "rec": {
     "id": "Q124257594",
@@ -1105,7 +1106,11 @@
      "categorie": "Desemnare UE (Ucraina) și alte jurisdicții",
      "descriere": "Cetățean al Republicii Moldova și al Rusiei, născut la Bălți, politician, lider al Partidului Regiunilor din Moldova și șef al Congresului diasporelor moldovenești"
     }
-   }
+   },
+   "decis": "2026-12-09T15:04+02:00",
+   "de": "Purple_venom",
+   "rezultat": "42-alexandr-kalinin",
+   "word": "fise_word/Fisa_OSINT_42_Alexandr_Kalinin.docx"
   },
   "p900010": {
    "id": "NK-HQAR5MKnWwExdXWxnTMdyA",
