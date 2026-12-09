@@ -3405,6 +3405,7 @@ class Telegram:
         self.token, self.chat_id = token, chat_id
         self.dry = dry_run or not (token and chat_id)
         self.outbox = outbox
+        self.sent_ids = []  # 09.12.2026: numerele mesajelor trimise (pentru sterge_postare.py)
 
     def api(self, method, params):
         """Apel simplu la Bot API; întoarce câmpul „result” sau None (eroarea e afișată în jurnal)."""
@@ -3461,7 +3462,9 @@ class Telegram:
             try:
                 req = urllib.request.Request(url, data=payload)
                 with urllib.request.urlopen(req, timeout=30) as r:
-                    if json.load(r).get("ok"):
+                    res = json.load(r)
+                    if res.get("ok"):
+                        self.sent_ids.append((res.get("result") or {}).get("message_id"))
                         time.sleep(1.1)  # limita Telegram: ~20 mesaje/minut într-un canal
                         return True
             except urllib.error.HTTPError as e:
@@ -3497,7 +3500,9 @@ class Telegram:
                 req = urllib.request.Request(f"https://api.telegram.org/bot{self.token}/sendPhoto", data=body,
                                              headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
                 with urllib.request.urlopen(req, timeout=60) as r:
-                    if json.load(r).get("ok"):
+                    res = json.load(r)
+                    if res.get("ok"):
+                        self.sent_ids.append((res.get("result") or {}).get("message_id"))
                         time.sleep(1.1)
                         return True
             except urllib.error.HTTPError as e:
@@ -4178,6 +4183,9 @@ def main():
         if alerts:
             (admin or tg).send(alerts)
 
+    ids = [i for i in tg.sent_ids if i]
+    if ids:  # 09.12.2026: ultimele mesaje din canalul public, ca o postare greșită să poată fi ștearsă (sterge_postare.py)
+        state["postari_canal"] = (state.get("postari_canal", []) + [{"id": i, "ts": local().strftime("%Y-%m-%d %H:%M")} for i in ids])[-200:]
     if sent_ok:  # dacă trimiterea a eșuat, nu salvăm starea, ca să reîncercăm data viitoare
         try:
             merge_decisions(state, dec_dir)  # deciziile venite între timp intră și ele, apoi fișierele se șterg
