@@ -3646,11 +3646,31 @@ def nota_butoane():
     return NOTA_INSTANT if INSTANT[0] else NOTA_BUTOANE
 
 
-def detect_instant(admin):
-    """Webhook setat = programul Cloudflare primește apăsările (getUpdates nu mai merge)."""
+WORKER_URL = "https://aprobari-butoane.daria-russu1.workers.dev"
+
+
+def detect_instant(admin, state=None):
+    """Webhook setat = programul Cloudflare primește apăsările (getUpdates nu mai merge).
+
+    09.12.2026: webhook-ul botului fusese mutat pe alt program (n8n „Santinela”), iar butoanele din ciorne
+    nu mai făceau nimic. Dacă webhook-ul arată spre altă adresă decât programul Cloudflare, se trimite în
+    ciorne un avertisment cu linkul de repornire (cel mult o dată la 24 de ore)."""
     if admin is not None and not admin.dry:
         info = admin.api("getWebhookInfo", {}) or {}
-        INSTANT[0] = bool(info.get("url"))
+        url = info.get("url") or ""
+        INSTANT[0] = bool(url)
+        if url and "aprobari-butoane" not in url and state is not None:
+            now = time.time()
+            if now - state.get("webhook_alerta", 0) > 23 * 3600:
+                gazda = urllib.parse.urlparse(url).netloc or url[:60]
+                ok = admin.send("⚠️ <b>Butoanele din ciorne nu funcționează</b>\n"
+                                f"Botul trimite apăsările la alt program (<code>{esc(gazda)}</code>), nu la "
+                                "programul de aprobări. Pentru reparare deschideți o dată în browser:\n"
+                                f"{WORKER_URL}/porneste\n"
+                                "<i>Atenție: un bot are un singur webhook. Dacă alt program (de ex. n8n) folosește "
+                                "același bot, dați-i acelui program un bot propriu, altfel îl va muta din nou.</i>")
+                if ok:
+                    state["webhook_alerta"] = now
     return INSTANT[0]
 
 
@@ -3998,7 +4018,7 @@ def main():
     if not (a.test_telegram or a.publish or a.monthly):
         try:
             merge_decisions(state, dec_dir, remove=False)  # fișierele se șterg doar odată cu salvarea memoriei
-            detect_instant(admin)
+            detect_instant(admin, state)
         except Exception as e:  # noqa: BLE001
             print(f"⚠ Deciziile din butoane: {e}", file=sys.stderr)
         # butoanele Aprobă / Respinge / A1–A5 apăsate în canalul de ciorne de la rularea precedentă
