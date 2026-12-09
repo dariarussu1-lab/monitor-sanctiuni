@@ -30,7 +30,11 @@
     "https://moldova1.md/p/49922",
     "https://www.canada.ca/en/global-affairs/news/2025/08/backgrounder-sanctions-against-individuals-and-entities-in-moldova.html",
     "https://www.consilium.europa.eu/ro/press/press-releases/2026/04/21/republic-of-moldova-eu-restrictive-measures-extended-until-april-2027/",
-    "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/moldova.aspx?lang=eng"
+    "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/moldova.aspx?lang=eng",
+    "https://finance.belgium.be/en/treasury/financial-sanctions"
   ],
-  "registry_edition": "30.11.2026"
+  "registry_edition": "30.11.2026",
+  "regimuri_extra": [
+    "Belgia"
+  ]
 }
