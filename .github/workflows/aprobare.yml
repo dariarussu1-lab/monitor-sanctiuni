@@ -48,8 +48,30 @@ jobs:
           python3 -I noi_sanctionati.py --anunta "$PROPUNERE"
           git add state/noi_sanctionati.json
           git diff --cached --quiet || { git commit --quiet -m "anunț $PROPUNERE"; git pull --rebase --quiet; git push --quiet origin HEAD:main; } || true
+      - name: Date lipsă din fișe (propunerile p800001…)
+        if: ${{ startsWith(inputs.propunere, 'p8') && (inputs.alegere == 'a' || inputs.alegere == 'r') }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          PROPUNERE: ${{ inputs.propunere }}
+          ALEGERE: ${{ inputs.alegere }}
+          CINE: ${{ inputs.cine }}
+        run: |
+          pip install --quiet "pillow>=10" || true
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
+          for i in 1 2 3 4; do
+            git fetch --quiet origin main && git reset --quiet --hard origin/main && git clean -fdq site/continut/portrete
+            python3 -I date_lipsa.py --aplica "$PROPUNERE" "$ALEGERE" "$CINE"
+            git add -A state/date_lipsa.json site/continut data/persons
+            if git diff --cached --quiet; then break; fi
+            git commit --quiet -m "date lipsă: $PROPUNERE $ALEGERE" && git push --quiet origin HEAD:main && break
+            sleep $((i * 8))
+          done
+          python3 -I date_lipsa.py --anunta "$PROPUNERE"
+          git add state/date_lipsa.json
+          git diff --cached --quiet || { git commit --quiet -m "anunț $PROPUNERE"; git pull --rebase --quiet; git push --quiet origin HEAD:main; } || true
       - name: Aplică alegerea și salvează
-        if: ${{ !startsWith(inputs.propunere, 'p9') }}
+        if: ${{ !startsWith(inputs.propunere, 'p9') && !startsWith(inputs.propunere, 'p8') }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           PROPUNERE: ${{ inputs.propunere }}

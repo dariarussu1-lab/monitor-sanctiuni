@@ -1,0 +1,4 @@
+{"id":"NK-guzun","schema":"Person","caption":"Kiril GUZUN","target":true,"datasets":["ua_nsdc_sanctions","eu_fsf"],"properties":{"name":["Kiril GUZUN"],"birthDate":["1979-03-14"],"birthPlace":["Chișinău"],"citizenship":["md"]}}
+{"id":"sanc-ua-1","schema":"Sanction","datasets":["ua_nsdc_sanctions"],"properties":{"entity":["NK-guzun"],"authority":["NSDC"],"program":["Decree 123/2024"],"startDate":["2024-05-12"],"sourceUrl":["https://drs.nsdc.gov.ua/subjects/1"]}}
+{"id":"sanc-eu-1","schema":"Sanction","datasets":["eu_fsf"],"properties":{"entity":["NK-guzun"],"authority":["EU"],"startDate":["2025-07-15"]}}
+{"id":"NK-altul","schema":"Person","caption":"Ion Popescu","target":true,"datasets":["eu_fsf"],"properties":{"name":["Ion Popescu"],"birthDate":["1970-01-01"],"citizenship":["md"]}}

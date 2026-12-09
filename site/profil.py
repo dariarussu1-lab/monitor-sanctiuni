@@ -173,6 +173,8 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
             facts.append(("book" if l in ("Temei legal", "Statut") else ("cal" if l in ("Înființare", "Redenumire", "Ultimele alegeri") else "tag"), l, v))
     if p.get("birth_date"):
         facts.append(("cal", "Data nașterii", p["birth_date"]))
+    if p.get("birth_place"):  # completat din „Date lipsă” (date_lipsa.py), după aprobare
+        facts.append(("flag", "Locul nașterii", p["birth_place"]))
     if p.get("citizenship"):
         facts.append(("flag", "Cetățenie", p["citizenship"]))
     if p.get("registry_edition"):

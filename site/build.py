@@ -660,7 +660,7 @@ def build_person(i, c, conex=False, org=False):
     body = profil.build(i, len(ORGS if org else (CONEXE if conex else CATALOG)), c, p, ms, count30(pid), cx, doc, avatar(c, True), news_item, rows,
                         DISCLAIMER, AZI, subiecte=subiecte_p(pid), conex=conex or org, org=org,
                         bio=c.get("biografie"), conturi=conturi_html(c.get("conturi"), "ct-t"),
-                        regimuri_liste=REGIMURI_OFICIALE.get(pid), presa_ev=evenimente_presa(pid))
+                        regimuri_liste=sorted(set(REGIMURI_OFICIALE.get(pid) or ()) | set(p.get("regimuri_extra") or ())), presa_ev=evenimente_presa(pid))
     write("persoane/%s/index.html" % pid, page(c["nume"], body, c["rezumat"]))
 
 

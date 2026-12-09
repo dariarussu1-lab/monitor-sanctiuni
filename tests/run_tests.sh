@@ -31,4 +31,6 @@ echo "=== ștergerea unei postări greșite ==="
 python3 -I $D/test_sterge.py
 echo "=== căutarea zilnică de sancționați noi ==="
 sh $D/test_noi.sh
+echo "=== datele lipsă din fișe ==="
+sh $D/test_date_lipsa.sh
 rm -rf $T
