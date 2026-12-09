@@ -520,11 +520,10 @@
   "issue": 81
  },
  "https://t.me/gontagheorghe/4488": {
-  "ton": "pozitiv",
+  "ton": "negativ",
   "subiecte": [
    "Economic",
-   "Politic",
-   "corupție"
+   "Politic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -534,8 +533,8 @@
    "Ilan Șor"
   ],
   "data": "2026-12-02",
-  "corectat": "2026-12-04",
-  "issue": 77
+  "corectat": "2026-12-09",
+  "issue": 107
  },
  "https://t.me/realmorarinews/28915": {
   "ton": "negativ",
