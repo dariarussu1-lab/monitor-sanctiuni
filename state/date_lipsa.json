@@ -2052,7 +2052,8 @@
   "4cc32ff4ea11ff",
   "23b5d7cc25aa87",
   "b34c1a5a86e37f",
-  "d9519ad7b017fe"
+  "d9519ad7b017fe",
+  "eadbae9ba59859"
  ],
  "propuneri": {
   "p800001": {
@@ -2124,7 +2125,7 @@
    "cheie": "eadbae9ba59859",
    "msg": 139,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Chiril Guzun</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/18-chiril-guzun/\">18-chiril-guzun</a>\n\nRegim de sancțiuni lipsă: <b></b> — Desemnare pe lista de sancțiuni: Franța ((UE) 2024/739 du 22/02/2024 (UE Moldavie  - R (UE) 2023/888)). Motivarea aparține autorității care a sancționat.\n📎 Sursa: <a href=\"https://gels-avoirs.dgtresor.gouv.fr/\">Franța — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-9KpByfUikjPmqQ3fPGcZ9r/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-09T15:02+02:00",
    "rec": {
     "id": "18-chiril-guzun",
@@ -2139,7 +2140,9 @@
     "sursa2": "https://www.opensanctions.org/entities/NK-9KpByfUikjPmqQ3fPGcZ9r/",
     "cheie": "eadbae9ba59859",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-09T15:05+02:00",
+   "de": "Purple_venom"
   },
   "p800005": {
    "cheie": "4cc32ff4ea11ff",
