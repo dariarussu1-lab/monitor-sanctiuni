@@ -1,0 +1,36 @@
+# Șterge o postare greșită din canalul public Telegram (09.12.2026).
+# Pornește DOAR când proprietara repo-ului deschide un issue cu titlul „Șterge postarea…”, cu textul:
+#   contine: un fragment din textul postării   (obligatoriu)
+#   id: numărul mesajului sau linkul lui        (opțional)
+# Botul verifică textul postării înainte de a o șterge (vezi sterge_postare.py), răspunde în issue și îl închide.
+name: sterge-postare
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: read
+  issues: write
+concurrency: sterge-postare
+jobs:
+  sterge:
+    if: ${{ github.event.issue.user.login == github.repository_owner && (startsWith(github.event.issue.title, 'Șterge postarea') || startsWith(github.event.issue.title, 'Sterge postarea')) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      R: ${{ github.repository }}
+      N: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Verifică și șterge
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python3 -I sterge_postare.py --issue "$GITHUB_EVENT_PATH" --rezumat /tmp/rezumat.md
+      - name: Răspunde în issue și îl închide
+        if: ${{ always() }}
+        run: |
+          [ -s /tmp/rezumat.md ] || echo "Nu am putut rula ștergerea (vezi jurnalul rulării)." > /tmp/rezumat.md
+          gh api "repos/$R/issues/$N/comments" -F body=@/tmp/rezumat.md --silent
+          gh api -X PATCH "repos/$R/issues/$N" -f state=closed -f state_reason=completed --silent
