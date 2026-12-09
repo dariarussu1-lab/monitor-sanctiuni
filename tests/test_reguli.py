@@ -572,6 +572,10 @@ for _t, _w in [("Blocul Victorie al lui Șor nu a fost înregistrat de CEC", ["O
                ("Mișcarea pentru Uniunea Vamală a organizat un miting", ["O15"]), ("Media Resurse a rămas fără licență", ["O16"]),
                ("UE sancționează Stark Industries pentru găzduire", ["O17"]), ("Stark Industries in the new Marvel movie", [])]:
     check(f"Organizații: „{_t}”", [x for x in mo.in_text(_t) if str(x).startswith("O")], _w)
+check("grafia RO a lui Leancă după traducerea lui „Лянке”",
+      m.fix_names("Moldova a cerut Interpolului un mandat de arestare pentru Iurie Lianke"),
+      "Moldova a cerut Interpolului un mandat de arestare pentru Iurie Leancă")
+
 m.NAME_FIX.clear()
 m.set_name_fix(persons + _org)
 check("organizațiile nu produc corecturi de nume (Adunării ≠ Adunarea)", [k for k in m.NAME_FIX if k.startswith(("Adun", "Partid"))], [])
