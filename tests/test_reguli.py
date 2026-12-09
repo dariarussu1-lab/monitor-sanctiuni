@@ -835,9 +835,13 @@ for _t, _p, _o, _u, _tg, _d in _rows:
     if _tg:
         _it["tg"] = "c"
     _ev8.append({"type": "news", "persons": _p, "item": _it, "rec": {}})
-check("grupare: Vlah + Inima Moldovei; Șor + Victorie; Furtună + Moldova Mare; Adunarea Populară separat",
+# 09.12.2026: grupurile și știrile din grup merg după importanță (sancțiunile noi ale Canadei, la Radio Europa Liberă,
+# trec înaintea contestației „Inima Moldovei”, deși Vlah are mai multe știri)
+check("grupare după importanță: Șor + Victorie; Vlah + Inima Moldovei; Furtună + Moldova Mare; Adunarea Populară",
       [(g["key"], g["orgs"], len(g["events"])) for g in m.news_groups(_ev8)],
-      [(7, ["O09"], 3), (1, ["O05"], 2), (9, ["O08"], 1), ("O02", [], 1)])
+      [(1, ["O05"], 2), (7, ["O09"], 3), (9, ["O08"], 1), ("O02", [], 1)])
+check("în grup: cea mai importantă știre întâi (sancțiunea înaintea mitingului; Sputnik la final)",
+      [[e["item"]["link"][-1] for e in g["events"]] for g in m.news_groups(_ev8)][:2], [["d", "2"], ["a", "b", "c"]])
 _m8 = m.digest_message(_ev8, "H", "", _pg)
 check("fără paragraf Claude: fără „Sursa:”, linkuri în text, marcajele rămân",
       ("Sursa:" in _m8, _m8.count("<a href"), "<b>Irina Vlah · Partidul Inima Moldovei</b>" in _m8,
@@ -850,13 +854,13 @@ check("paragraful Claude: marcajele devin linkuri; știrea nelegată primește �
 
 _saved = m._claude_json, os.environ.pop("MONITOR_NO_TRANSLATE", None)
 m._claude_json = lambda *a, **k: {"grupuri": [
-    {"g": 0, "paragraf": "Irina Vlah a declarat că partidul „Inima Moldovei” va contesta în instanță decizia Comisiei "
-                         "Electorale Centrale, potrivit [NewsMaker](0). Contestația, care vizează refuzul înregistrării "
-                         "unor candidați, a fost depusă la Curtea de Apel, scrie [Ziarul de Gardă](1). Partidul susține "
-                         "că este ținta unei urmăriri politice, relatează [Sputnik Moldova](2)."},
-    {"g": 1, "paragraf": "Canada a extins lista persoanelor sancționate pentru ingerințe în Moldova, inclusiv Ilan Șor, "
-                         "potrivit [Radio Europa Liberă](3). Blocul „Victorie”, asociat lui, a anunțat un miting la Comrat "
-                         "pentru duminică, scrie [gagauzreal](4)."},
+    {"g": 0, "paragraf": "Canada a extins lista persoanelor sancționate pentru ingerințe în Moldova, inclusiv Ilan Șor, "
+                         "potrivit [Radio Europa Liberă](0). Blocul „Victorie”, asociat lui, a anunțat un miting la Comrat "
+                         "pentru duminică, scrie [gagauzreal](1)."},
+    {"g": 1, "paragraf": "Irina Vlah a declarat că partidul „Inima Moldovei” va contesta în instanță decizia Comisiei "
+                         "Electorale Centrale, potrivit [NewsMaker](2). Contestația, care vizează refuzul înregistrării "
+                         "unor candidați, a fost depusă la Curtea de Apel, scrie [Ziarul de Gardă](3). Partidul susține "
+                         "că este ținta unei urmăriri politice, relatează [Sputnik Moldova](4)."},
     {"g": 2, "paragraf": "Partidul „Moldova Mare”, condus de Victoria Furtună, spune că a înregistrat o cerere împotriva "
                          "Republicii Moldova la Curtea Europeană a Drepturilor Omului, potrivit [Canal5](5)."},
     {"g": 3, "paragraf": "Adunarea Populară a Găgăuziei a convocat o ședință, relatează [Nokta](6)."}]}
@@ -874,6 +878,45 @@ with open(os.path.join(os.environ.get("MONITOR_OUTBOX", "/tmp"), "exemplu_grupat
     f.write(_m8)
 _big8 = m.digest_message(_ev8 * 15, "H", "", _pg, tail=_rav8)
 check("105 noutăți grupate: tot un mesaj sub limită", m.visible_len(_big8) <= 4096, True)
+
+# 09.12.2026: imaginea celei mai importante știri
+check("og:image găsit (și în ordinea content/property), sigla ignorată",
+      (m.page_image('<meta property="og:image" content="/img/foto.jpg">', "https://zdg.md/a/b"),
+       m.page_image('<meta content="https://x.md/f.png" name="twitter:image">', "https://x.md/"),
+       m.page_image('<meta property="og:image" content="https://x.md/logo.png">', "https://x.md/"),
+       m.page_image('<a class="tgme_widget_message_photo_wrap" style="background-image:url(\'https://cdn.t.me/p.jpg\')">',
+                    "https://t.me/c/1?embed=1")),
+      ("https://zdg.md/img/foto.jpg", "https://x.md/f.png", "", "https://cdn.t.me/p.jpg"))
+check("tipul imaginii după octeți; postarea Telegram → pagina embed",
+      (m.image_kind(b"\xff\xd8\xff\xe0abc"), m.image_kind(b"<html>"), m._tg_post_url("https://t.me/s/canal5_md/77")),
+      ("jpg", None, "https://t.me/canal5_md/77?embed=1"))
+_td = tempfile.mkdtemp()
+with open(os.path.join(_td, "foto.jpg"), "wb") as _f:
+    _f.write(b"\xff\xd8\xff\xe0" + b"0" * 20000)
+with open(os.path.join(_td, "rel.html"), "w") as _f:
+    _f.write(f'<meta property="og:image" content="file://{_td}/foto.jpg">')
+with open(os.path.join(_td, "sputnik.html"), "w") as _f:
+    _f.write(f'<meta property="og:image" content="file://{_td}/foto.jpg">')
+_evi = [{"type": "news", "persons": ["O09"], "rec": {},
+         "item": {"title": "Contestație", "link": f"file://{_td}/sputnik.html", "outlet": "Sputnik Moldova"}},
+        {"type": "news", "persons": [1], "rec": {},
+         "item": {"title": "Ilan Șor, vizat de noi sancțiuni canadiene", "link": f"file://{_td}/rel.html",
+                  "outlet": "Radio Europa Liberă", "onest_title": "Ilan Șor, vizat de noi sancțiuni canadiene"}}]
+_nl = os.environ.pop("MONITOR_NO_LINKCHECK", None)
+_pic = m.main_image(m.news_groups(_evi))
+if _nl is not None:
+    os.environ["MONITOR_NO_LINKCHECK"] = _nl
+check("imaginea vine de la știrea cea mai importantă (nu de la presa de stat rusă)",
+      (_pic or {}).get("page"), f"file://{_td}/rel.html")
+_out = tempfile.mkdtemp()
+_tgp = m.Telegram("", "", True, _out)
+_tgp.send_with_photo("🔔 <b>Sancțiuni RM: 1 noutate</b>\nText scurt.", _pic, _pg)
+_tgp.send_with_photo("🔔 <b>Sancțiuni RM</b>\n" + "Text lung. " * 200, _pic, _pg)
+_log = open(os.path.join(_out, os.listdir(_out)[0]), encoding="utf-8").read().split("────────")
+check("text scurt = o fotografie cu textul ca legendă; text lung = fotografie cu titlul știrii, apoi textul",
+      (len([x for x in _log if x.strip()]), _log[0].strip().startswith("[fotografie jpg"), "Text scurt" in _log[0],
+       "📸 <b>Ilan Șor, vizat de noi sancțiuni canadiene</b>" in _log[1], _log[2].strip().startswith("🔔")),
+      (3, True, True, True, True))
 
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)
