@@ -93,7 +93,8 @@
   "Q18278173": "40-constantin-staris",
   "ua-nsdc-33656-cofu-urie": "41-iurie-ciofu",
   "NK-KLdy7Jzda3mTjqCN4dKTPW": "O21-asociatia-obsteasca-asociatia-oamenilor-",
-  "Q124257594": "42-alexandr-kalinin"
+  "Q124257594": "42-alexandr-kalinin",
+  "NK-HQAR5MKnWwExdXWxnTMdyA": "O22-best-way-tanker-corp"
  },
  "propuneri": {
   "p900001": {
@@ -1117,7 +1118,7 @@
    "id": "NK-HQAR5MKnWwExdXWxnTMdyA",
    "msg": 134,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Best Way Tanker Corp</b> (înființată la 2023), sancționată de <b>SUA (OFAC)</b> (SDGT), în legătură cu includerea pe lista OFAC (program SDGT, Executive Order 13224 – terorism), cu legătură indicată față de Ansarallah.\nEste conectată cu următoarele persoane juridice: Ansarallah (legătură indicată de autoritate; sancționat(ă)).\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-HQAR5MKnWwExdXWxnTMdyA/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-09T15:01+02:00",
    "rec": {
     "id": "NK-HQAR5MKnWwExdXWxnTMdyA",
@@ -1202,7 +1203,11 @@
      "categorie": "Desemnare SUA (terorism, SDGT)",
      "descriere": "Entitate înființată în 2023, cu adrese indicate la La Ciotat, Mont Fleuri, și la Chișinău, Republica Moldova"
     }
-   }
+   },
+   "decis": "2026-12-09T15:04+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O22-best-way-tanker-corp",
+   "word": "fise_word/Fisa_OSINT_O22_Best_Way_Tanker_Corp.docx"
   }
  },
  "cost": {

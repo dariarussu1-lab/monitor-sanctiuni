@@ -1008,6 +1008,34 @@
    "auto": false,
    "since": "2026-12-09",
    "aprobat": true
+  },
+  {
+   "name": "Best Way Tanker Corp",
+   "variants": [
+    "Best Way Tanker Corp"
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-09",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 09.12.2026: firmă sancționată (SUA, SUA (OFAC), tw_shtc), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O22",
+   "id": "O22-best-way-tanker-corp",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-09",
+   "aprobat": true
   }
  ],
  "propuse": [

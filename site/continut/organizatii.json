@@ -3367,5 +3367,71 @@
    }
   ],
   "auto_noi_sanctionati": "NK-KLdy7Jzda3mTjqCN4dKTPW"
+ },
+ {
+  "n": "O22",
+  "id": "O22-best-way-tanker-corp",
+  "nume": "Best Way Tanker Corp",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "SUA",
+   "SUA",
+   "tw_shtc"
+  ],
+  "adaugat": "2026-12-09",
+  "revizuire": "2027-06-09",
+  "categorie": "Desemnare SUA (terorism, SDGT)",
+  "statut": "Organizație sancționată (SUA, SUA (OFAC), tw_shtc)",
+  "rezumat": "Best Way Tanker Corp, entitate înființată în 2023, cu adresă la Chișinău, figurează pe lista OFAC a SUA (program SDGT, Executive Order 13224). Potrivit listei, are legătură cu Ansarallah. Data desemnării nu este indicată.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA, SUA (OFAC), tw_shtc, propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 09.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Best Way Tanker Corp"
+   ],
+   [
+    "Înregistrare",
+    ", 2023"
+   ],
+   [
+    "Adresa (liste)",
+    "Suite 10, 3rd Floor, La Ciotat, Mont Fleuri; Strada Gradina Botanica 14/3, MD-2032 Chisinau Moldova"
+   ],
+   [
+    "Sancțiuni",
+    "SUA (OFAC) SDGT ()"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "2023",
+    "text": "Firma este înregistrată în Republica Moldova, potrivit listelor de sancțiuni.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "SUA (OFAC) — actul/pagina listei",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
+     }
+    ]
+   },
+   {
+    "data": "nedatat",
+    "text": "Sancționată de SUA (OFAC) (SDGT); autoritatea: Office of Foreign Assets Control.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "SUA (OFAC) — actul/pagina oficială",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
+     },
+     {
+      "titlu": "SUA (OFAC) — lista oficială",
+      "url": "https://sanctionssearch.ofac.treas.gov/"
+     }
+    ]
+   }
+  ],
+  "auto_noi_sanctionati": "NK-HQAR5MKnWwExdXWxnTMdyA"
  }
 ]
