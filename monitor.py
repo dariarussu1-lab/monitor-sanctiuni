@@ -1954,6 +1954,8 @@ PERSON_TOKENS = {}  # persoană (număr sau nume) → cuvintele din numele ei; c
 
 
 NAME_FIX = {"Gutsul": "Guțul", "Gutul": "Guțul", "Furtune": "Furtună", "Furtuna": "Furtună", "Leanca": "Leancă",
+            # „Лянке” (fără э) tradus automat: „Iurie Lianke” (știrea СП din 08.12.2026)
+            "Lianke": "Leancă", "Lyanke": "Leancă", "Leanke": "Leancă",
             "Chisinau": "Chișinău", "Kishinev": "Chișinău", "Gagauzia": "Găgăuzia", "Tiraspol": "Tiraspol"}
 
 
