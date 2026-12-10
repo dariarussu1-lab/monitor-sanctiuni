@@ -2242,7 +2242,8 @@
   "40cd9cafc7816e",
   "46448283eb02c3",
   "158c9987e60da6",
-  "5e3b662e995283"
+  "5e3b662e995283",
+  "7c6ef66dac675a"
  ],
  "propuneri": {
   "p800001": {
@@ -2500,7 +2501,7 @@
    "cheie": "7c6ef66dac675a",
    "msg": 162,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Gheorghe Cavcaliuc</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/15-gheorghe-cavcaliuc/\">15-gheorghe-cavcaliuc</a>\n\nRegim de sancțiuni lipsă: <b>28.06.2023</b> — Desemnare pe lista de sancțiuni: Elveția (SECO). Motivarea aparține autorității care a sancționat.\n📎 Sursa: <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-CJEWnT36jJGiJk6GGZ3XRr/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-10T15:03+02:00",
    "rec": {
     "id": "15-gheorghe-cavcaliuc",
@@ -2515,7 +2516,9 @@
     "sursa2": "https://www.opensanctions.org/entities/NK-CJEWnT36jJGiJk6GGZ3XRr/",
     "cheie": "7c6ef66dac675a",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-10T16:00+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
