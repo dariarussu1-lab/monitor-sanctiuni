@@ -2237,7 +2237,8 @@
   "23b5d7cc25aa87",
   "b34c1a5a86e37f",
   "d9519ad7b017fe",
-  "eadbae9ba59859"
+  "eadbae9ba59859",
+  "c9c0321eff0d33"
  ],
  "propuneri": {
   "p800001": {
@@ -2380,7 +2381,7 @@
    "cheie": "c9c0321eff0d33",
    "msg": 157,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Arina Corșicova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/02-arina-corsicova/\">02-arina-corsicova</a>\n\nRegim de sancțiuni lipsă: <b>05.03.2024</b> — Desemnare pe lista de sancțiuni: Elveția (SECO). Motivarea aparține autorității care a sancționat.\n📎 Sursa: <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-10T15:03+02:00",
    "rec": {
     "id": "02-arina-corsicova",
@@ -2395,7 +2396,9 @@
     "sursa2": "https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/",
     "cheie": "c9c0321eff0d33",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-10T15:59+02:00",
+   "de": "Purple_venom"
   },
   "p800008": {
    "cheie": "40cd9cafc7816e",

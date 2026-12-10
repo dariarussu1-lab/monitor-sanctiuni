@@ -276,6 +276,21 @@
      "url": "https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/"
     }
    ]
+  },
+  {
+   "data": "05.03.2024",
+   "text": "Desemnare pe lista de sancțiuni: Elveția (SECO). Motivarea aparține autorității care a sancționat.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Elveția (SECO) — lista oficială",
+     "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html"
+    },
+    {
+     "titlu": "OpenSanctions",
+     "url": "https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/"
+    }
+   ]
   }
  ],
  "03-maria-albot": [
