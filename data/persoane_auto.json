@@ -1036,6 +1036,32 @@
    "auto": false,
    "since": "2026-12-09",
    "aprobat": true
+  },
+  {
+   "name": "Organizația autonomă necomercială „Centrul informațional-analitic Nistru-Prut al Institutului Rus de Studii Strategice”",
+   "variants": [],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-10",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 10.12.2026: firmă sancționată (Ucraina (CNSA)), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O23",
+   "id": "O23-organizatia-autonoma-necomerciala-centru",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-10",
+   "aprobat": true
   }
  ],
  "propuse": [

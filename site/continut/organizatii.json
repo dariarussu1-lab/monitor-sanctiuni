@@ -3433,5 +3433,99 @@
    }
   ],
   "auto_noi_sanctionati": "NK-HQAR5MKnWwExdXWxnTMdyA"
+ },
+ {
+  "n": "O23",
+  "id": "O23-organizatia-autonoma-necomerciala-centru",
+  "nume": "Organizația autonomă necomercială „Centrul informațional-analitic Nistru-Prut al Institutului Rus de Studii Strategice”",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "Ucraina"
+  ],
+  "adaugat": "2026-12-10",
+  "revizuire": "2027-06-10",
+  "categorie": "Desemnare Ucraina",
+  "statut": "Organizație sancționată (Ucraina (CNSA))",
+  "rezumat": "Organizație cu sediul la Tiraspol, inclusă pe listele de sancțiuni ale Ucrainei. Deciziile aparțin CNSA și au fost adoptate la 14 mai 2018, 21 iunie 2018, 24 iunie 2021 și 24 iunie 2024.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de Ucraina (CNSA), propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 10.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Autonomous Non-Profit Organization \"Dniester-Prut Information and Analytical Center of the Russian Institute of Strategic Studies\"; Автономная некоммерческая организация \"Днестровско-Прутский информационно-аналитический центр Российского института стратегических исследований\"; Автономна некомерційна організація \"Дністровсько-Прутський інформаційно-аналітичний центр Російського інституту стратегічних досліджень\""
+   ],
+   [
+    "Adresa (liste)",
+    "Республіка Молдова, Придністровський регіон, 3300, м. Тирасполь, вул. Миру, буд. 24; Республика Молдова, Приднестровский регион, 3300, г. Тирасполь, ул. Мира, д. 24"
+   ],
+   [
+    "Sancțiuni",
+    "Ucraina (CNSA) 126/2018 (14.05.2018); Ucraina (CNSA) 176/2018 (21.06.2018); Ucraina (CNSA) 266/2021 (24.06.2021); Ucraina (CNSA) 376/2024 (24.06.2024)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "14.05.2018",
+    "text": "Sancționată de Ucraina (CNSA) (126/2018); la propunerea: National Security and Defense Council.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     }
+    ]
+   },
+   {
+    "data": "21.06.2018",
+    "text": "Sancționată de Ucraina (CNSA) (176/2018); la propunerea: National Security and Defense Council.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     }
+    ]
+   },
+   {
+    "data": "24.06.2021",
+    "text": "Sancționată de Ucraina (CNSA) (266/2021); la propunerea: National Security and Defense Council.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     }
+    ]
+   },
+   {
+    "data": "24.06.2024",
+    "text": "Sancționată de Ucraina (CNSA) (376/2024); la propunerea: National Security and Defense Council.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+      "url": "https://www.president.gov.ua/documents/3762024-51081"
+     },
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     }
+    ]
+   }
+  ],
+  "auto_noi_sanctionati": "ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen"
  }
 ]

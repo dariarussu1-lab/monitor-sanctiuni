@@ -97,7 +97,8 @@
   "Q124257594": "42-alexandr-kalinin",
   "NK-HQAR5MKnWwExdXWxnTMdyA": "O22-best-way-tanker-corp",
   "ua-nsdc-33657-sornikov-igor": "43-igor-sornikov",
-  "Q136665782": "44-artem-kramarenko"
+  "Q136665782": "44-artem-kramarenko",
+  "ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen": "O23-organizatia-autonoma-necomerciala-centru"
  },
  "propuneri": {
   "p900001": {
@@ -1544,7 +1545,7 @@
    "id": "ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen",
    "msg": 152,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Organizația autonomă necomercială „Centrul informațional-analitic Nistru-Prut al Institutului Rus de Studii Strategice”</b>, sancționată de <b>Ucraina (CNSA)</b> la 14.05.2018 (126/2018), în legătură cu sancțiuni ale Ucrainei aplicate prin decizii ale CNSA din 2018, 2021 și 2024, cu motivarea oficială consemnată doar în 2024.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.president.gov.ua/documents/3762024-51081\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-10T15:01+02:00",
    "rec": {
     "id": "ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen",
@@ -1660,7 +1661,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Organizație necomercială autonomă cu adresa în Tiraspol, regiunea transnistreană a Republicii Moldova, str. Mira nr. 24"
     }
-   }
+   },
+   "decis": "2026-12-10T15:57+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O23-organizatia-autonoma-necomerciala-centru",
+   "word": "fise_word/Fisa_OSINT_O23_Organizatia_Autonoma_Necomerciala_Centru.docx"
   },
   "p900013": {
    "id": "NK-C8ZSsqEGCf3HUj9MSCwYvc",

@@ -3333,7 +3333,8 @@
    "39-bogdan-tirdea",
    "40-constantin-staris",
    "41-iurie-ciofu",
-   "43-igor-sornikov"
+   "43-igor-sornikov",
+   "O23-organizatia-autonoma-necomerciala-centru"
   ]
  },
  {
@@ -4002,6 +4003,18 @@
   "url": "https://www.opensanctions.org/entities/Q136665782/",
   "fise": [
    "44-artem-kramarenko"
+  ]
+ },
+ {
+  "url": "https://www.president.gov.ua/documents/3762024-51081",
+  "fise": [
+   "O23-organizatia-autonoma-necomerciala-centru"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen/",
+  "fise": [
+   "O23-organizatia-autonoma-necomerciala-centru"
   ]
  }
 ]
