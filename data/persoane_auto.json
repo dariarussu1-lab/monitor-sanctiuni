@@ -1123,6 +1123,36 @@
    "auto": false,
    "since": "2026-12-10",
    "aprobat": true
+  },
+  {
+   "name": "Airrock Solutions SRL",
+   "variants": [
+    "Airrock Solutions SRL",
+    "Airrock Solutions Limited Liability Company",
+    "Societatea Cu Răspundere Limitată Airrock Solutions"
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-10",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 10.12.2026: firmă sancționată (SUA, SUA (OFAC), tw_shtc), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O26",
+   "id": "O26-airrock-solutions-srl",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-10",
+   "aprobat": true
   }
  ],
  "propuse": [

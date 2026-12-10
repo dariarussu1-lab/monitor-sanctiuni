@@ -3637,5 +3637,60 @@
    }
   ],
   "auto_noi_sanctionati": "NK-Yu6MUyb4oFVHLXhYPEYaKS"
+ },
+ {
+  "n": "O26",
+  "id": "O26-airrock-solutions-srl",
+  "nume": "Airrock Solutions SRL",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "SUA",
+   "SUA",
+   "tw_shtc"
+  ],
+  "adaugat": "2026-12-10",
+  "revizuire": "2027-06-10",
+  "categorie": "Desemnare SUA (Rusia)",
+  "statut": "Organizație sancționată (SUA, SUA (OFAC), tw_shtc)",
+  "rezumat": "Airrock Solutions SRL este o societate cu sediul la Chișinău, inclusă de Oficiul pentru Controlul Activelor Străine al SUA (OFAC) pe lista sancțiunilor în baza Ordinului Executiv 14024 (Rusia). Data desemnării nu este indicată în datele primite.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA, SUA (OFAC), tw_shtc, propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 10.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [],
+  "date_identificare": [
+   [
+    "Denumire",
+    "AIRROCK SOLUTIONS LIMITED LIABILITY COMPANY; Societatea Cu Răspundere Limitată Airrock Solutions"
+   ],
+   [
+    "Înregistrare",
+    "1021600048015"
+   ],
+   [
+    "Adresa (liste)",
+    "11 str. Teodoroiu Ecaterina Chisinau Moldova; 11 str. Teodoroiu Ecaterina, Chisinau"
+   ],
+   [
+    "Sancțiuni",
+    "SUA (OFAC) RUSSIA-EO14024 ()"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "nedatat",
+    "text": "Sancționată de SUA (OFAC) (RUSSIA-EO14024); autoritatea: Office of Foreign Assets Control.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "SUA (OFAC) — actul/pagina oficială",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
+     },
+     {
+      "titlu": "SUA (OFAC) — lista oficială",
+      "url": "https://sanctionssearch.ofac.treas.gov/"
+     }
+    ]
+   }
+  ],
+  "auto_noi_sanctionati": "NK-iid59npbdGKq3rEPaTtrai"
  }
 ]

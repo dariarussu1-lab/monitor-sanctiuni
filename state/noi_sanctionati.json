@@ -100,7 +100,8 @@
   "Q136665782": "44-artem-kramarenko",
   "ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen": "O23-organizatia-autonoma-necomerciala-centru",
   "NK-C8ZSsqEGCf3HUj9MSCwYvc": "O24-aerostage-services-s-r-l",
-  "NK-Yu6MUyb4oFVHLXhYPEYaKS": "O25-max-jet-service-srl"
+  "NK-Yu6MUyb4oFVHLXhYPEYaKS": "O25-max-jet-service-srl",
+  "NK-iid59npbdGKq3rEPaTtrai": "O26-airrock-solutions-srl"
  },
  "propuneri": {
   "p900001": {
@@ -1858,7 +1859,7 @@
    "id": "NK-iid59npbdGKq3rEPaTtrai",
    "msg": 155,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Airrock Solutions SRL</b> (nr. de înregistrare 1021600048015), sancționată de <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu programul de sancțiuni al SUA privind Rusia, în baza Ordinului Executiv 14024, cu blocarea bunurilor.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-iid59npbdGKq3rEPaTtrai/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-10T15:01+02:00",
    "rec": {
     "id": "NK-iid59npbdGKq3rEPaTtrai",
@@ -1939,7 +1940,11 @@
      "categorie": "Desemnare SUA (Rusia)",
      "descriere": "Societate cu răspundere limitată din Republica Moldova, cu număr de înregistrare 1021600048015, având adresa pe str. Ecaterina Teodoroiu 11, Chișinău"
     }
-   }
+   },
+   "decis": "2026-12-10T15:59+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O26-airrock-solutions-srl",
+   "word": "fise_word/Fisa_OSINT_O26_Airrock_Solutions_Srl.docx"
   }
  },
  "cost": {

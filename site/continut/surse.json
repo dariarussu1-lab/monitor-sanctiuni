@@ -3956,7 +3956,8 @@
   "fise": [
    "O22-best-way-tanker-corp",
    "O24-aerostage-services-s-r-l",
-   "O25-max-jet-service-srl"
+   "O25-max-jet-service-srl",
+   "O26-airrock-solutions-srl"
   ]
  },
  {
@@ -3964,7 +3965,8 @@
   "fise": [
    "O22-best-way-tanker-corp",
    "O24-aerostage-services-s-r-l",
-   "O25-max-jet-service-srl"
+   "O25-max-jet-service-srl",
+   "O26-airrock-solutions-srl"
   ]
  },
  {
@@ -3972,7 +3974,8 @@
   "fise": [
    "O22-best-way-tanker-corp",
    "O24-aerostage-services-s-r-l",
-   "O25-max-jet-service-srl"
+   "O25-max-jet-service-srl",
+   "O26-airrock-solutions-srl"
   ]
  },
  {
@@ -4033,6 +4036,12 @@
   "url": "https://www.opensanctions.org/entities/NK-Yu6MUyb4oFVHLXhYPEYaKS/",
   "fise": [
    "O25-max-jet-service-srl"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-iid59npbdGKq3rEPaTtrai/",
+  "fise": [
+   "O26-airrock-solutions-srl"
   ]
  }
 ]
