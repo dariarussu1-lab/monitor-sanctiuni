@@ -3954,19 +3954,22 @@
  {
   "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
   "fise": [
-   "O22-best-way-tanker-corp"
+   "O22-best-way-tanker-corp",
+   "O24-aerostage-services-s-r-l"
   ]
  },
  {
   "url": "https://www.trade.gov/consolidated-screening-list",
   "fise": [
-   "O22-best-way-tanker-corp"
+   "O22-best-way-tanker-corp",
+   "O24-aerostage-services-s-r-l"
   ]
  },
  {
   "url": "https://sanctionssearch.ofac.treas.gov/",
   "fise": [
-   "O22-best-way-tanker-corp"
+   "O22-best-way-tanker-corp",
+   "O24-aerostage-services-s-r-l"
   ]
  },
  {
@@ -4015,6 +4018,12 @@
   "url": "https://www.opensanctions.org/entities/ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen/",
   "fise": [
    "O23-organizatia-autonoma-necomerciala-centru"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-C8ZSsqEGCf3HUj9MSCwYvc/",
+  "fise": [
+   "O24-aerostage-services-s-r-l"
   ]
  }
 ]

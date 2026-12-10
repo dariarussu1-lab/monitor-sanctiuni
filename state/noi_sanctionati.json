@@ -98,7 +98,8 @@
   "NK-HQAR5MKnWwExdXWxnTMdyA": "O22-best-way-tanker-corp",
   "ua-nsdc-33657-sornikov-igor": "43-igor-sornikov",
   "Q136665782": "44-artem-kramarenko",
-  "ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen": "O23-organizatia-autonoma-necomerciala-centru"
+  "ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen": "O23-organizatia-autonoma-necomerciala-centru",
+  "NK-C8ZSsqEGCf3HUj9MSCwYvc": "O24-aerostage-services-s-r-l"
  },
  "propuneri": {
   "p900001": {
@@ -1672,7 +1673,7 @@
    "id": "NK-C8ZSsqEGCf3HUj9MSCwYvc",
    "msg": 153,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Aerostage Services S.R.L.</b> (nr. de înregistrare 1022600018514), sancționată de <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu includerea de către Biroul pentru Controlul Activelor Străine (OFAC) al SUA pe lista sancțiunilor, în baza Ordinului executiv 14024 (Rusia).\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-C8ZSsqEGCf3HUj9MSCwYvc/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-10T15:01+02:00",
    "rec": {
     "id": "NK-C8ZSsqEGCf3HUj9MSCwYvc",
@@ -1753,7 +1754,11 @@
      "categorie": "Desemnare SUA (Rusia)",
      "descriere": "Societate cu răspundere limitată din Republica Moldova, cu sediul la Chișinău, str. Ecaterina Teodoroiu 11, număr de înregistrare 1022600018514"
     }
-   }
+   },
+   "decis": "2026-12-10T15:58+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O24-aerostage-services-s-r-l",
+   "word": "fise_word/Fisa_OSINT_O24_Aerostage_Services_S_R_L.docx"
   },
   "p900014": {
    "id": "NK-Yu6MUyb4oFVHLXhYPEYaKS",

@@ -1062,6 +1062,37 @@
    "auto": false,
    "since": "2026-12-10",
    "aprobat": true
+  },
+  {
+   "name": "Aerostage Services S.R.L.",
+   "variants": [
+    "Aerostage Services S.R.L.",
+    "Aerostage Services Limited Liability Company",
+    "Societatea Cu Răspundere Limitată Aerostage Services",
+    "Aerostage Services SRL"
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-10",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 10.12.2026: firmă sancționată (SUA, SUA (OFAC), tw_shtc), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O24",
+   "id": "O24-aerostage-services-s-r-l",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-10",
+   "aprobat": true
   }
  ],
  "propuse": [
