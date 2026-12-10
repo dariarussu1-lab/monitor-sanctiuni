@@ -2240,7 +2240,8 @@
   "eadbae9ba59859",
   "c9c0321eff0d33",
   "40cd9cafc7816e",
-  "46448283eb02c3"
+  "46448283eb02c3",
+  "158c9987e60da6"
  ],
  "propuneri": {
   "p800001": {
@@ -2454,7 +2455,7 @@
    "cheie": "158c9987e60da6",
    "msg": 160,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Gheorghe Cavcaliuc</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/15-gheorghe-cavcaliuc/\">15-gheorghe-cavcaliuc</a>\n\nLocul nașterii: <b>Micăuți, MOLDOVA, REPUBLIC OF</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-CJEWnT36jJGiJk6GGZ3XRr/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-10T15:03+02:00",
    "rec": {
     "id": "15-gheorghe-cavcaliuc",
@@ -2466,7 +2467,9 @@
     "valoare": "Micăuți, MOLDOVA, REPUBLIC OF",
     "cheie": "158c9987e60da6",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-10T15:59+02:00",
+   "de": "Purple_venom"
   },
   "p800011": {
    "cheie": "5e3b662e995283",
