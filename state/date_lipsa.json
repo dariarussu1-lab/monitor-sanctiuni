@@ -1,87 +1,6 @@
 {
  "coada": [
   {
-   "id": "02-arina-corsicova",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
-   "titlu_sursa": "Elveția (SECO) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Elveția",
-   "data": "05.03.2024",
-   "text": "Desemnare pe lista de sancțiuni: Elveția (SECO). Motivarea aparține autorității care a sancționat.",
-   "sursa2": "https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/",
-   "cheie": "c9c0321eff0d33",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "02-arina-corsicova",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://gels-avoirs.dgtresor.gouv.fr/",
-   "titlu_sursa": "Franța — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Franța",
-   "data": "",
-   "text": "Desemnare pe lista de sancțiuni: Franța ((UE) 2026/898 du 21/04/2026 (UE Moldavie  - R (UE) 2023/888)). Motivarea aparține autorității care a sancționat.",
-   "sursa2": "https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/",
-   "cheie": "40cd9cafc7816e",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "02-arina-corsicova",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://geldefonds.gouv.mc/",
-   "titlu_sursa": "Monaco — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Monaco",
-   "data": "",
-   "text": "Desemnare pe lista de sancțiuni: Monaco. Motivarea aparține autorității care a sancționat.",
-   "sursa2": "https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/",
-   "cheie": "46448283eb02c3",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "15-gheorghe-cavcaliuc",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-CJEWnT36jJGiJk6GGZ3XRr/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Micăuți, MOLDOVA, REPUBLIC OF",
-   "cheie": "158c9987e60da6",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "15-gheorghe-cavcaliuc",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://finance.belgium.be/en/treasury/financial-sanctions",
-   "titlu_sursa": "Belgia — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Belgia",
-   "data": "30.05.2023",
-   "text": "Desemnare pe lista de sancțiuni: Belgia. Motivarea aparține autorității care a sancționat.",
-   "sursa2": "https://www.opensanctions.org/entities/NK-CJEWnT36jJGiJk6GGZ3XRr/",
-   "cheie": "5e3b662e995283",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "15-gheorghe-cavcaliuc",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
-   "titlu_sursa": "Elveția (SECO) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Elveția",
-   "data": "28.06.2023",
-   "text": "Desemnare pe lista de sancțiuni: Elveția (SECO). Motivarea aparține autorității care a sancționat.",
-   "sursa2": "https://www.opensanctions.org/entities/NK-CJEWnT36jJGiJk6GGZ3XRr/",
-   "cheie": "7c6ef66dac675a",
-   "gasit": "2026-12-09"
-  },
-  {
    "id": "15-gheorghe-cavcaliuc",
    "sursa_tip": "OpenSanctions",
    "url": "https://gels-avoirs.dgtresor.gouv.fr/",
@@ -1920,6 +1839,258 @@
    "gasit": "2026-12-09"
   },
   {
+   "id": "15-gheorghe-cavcaliuc",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/NK-CJEWnT36jJGiJk6GGZ3XRr/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "Village de Micăuți, comté de Strășeni",
+   "cheie": "cf8350cd6b5811",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "32-veaceslav-valico",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/NK-F39GhEdWqXqkBbbJa8e6Po/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "Chișinău",
+   "cheie": "c733ea36352955",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "O22-best-way-tanker-corp",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/NK-HQAR5MKnWwExdXWxnTMdyA/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "infiintare",
+   "valoare": "2023",
+   "cheie": "3aa1193b6d2ba0",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "26-iurie-neculiti",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/NK-QjxCZxmVmGZjtYMAmRugYX/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "Bender : MOLDAVIE",
+   "cheie": "19c39f7022b9d1",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "11-dmitri-buimistru",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/NK-YyDYNRdBUyCKFEkNq5w4Jm/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "Chișinău, Republic of Moldova",
+   "cheie": "c28036c0a36af7",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "19-victor-petrov",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/NK-ajJvvyr6rKq9eMYHv2pyo9/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "cetatenie",
+   "valoare": "Republica Moldova, Federația Rusă",
+   "cheie": "f79239165f4ab3",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "35-viktor-baranskyi",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/2792023-46757",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "12.05.2023",
+   "text": "Desemnare pe lista de sancțiuni: Ucraina (CNSA) (279/2023). Motivarea aparține autorității care a sancționat.",
+   "sursa2": "https://www.opensanctions.org/entities/NK-cw6TVnA8avkxWGii2bUSTG/",
+   "cheie": "05f13ef1594a0a",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "21-anatoli-prizenko",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/NK-cyYGRysb3BrcpJeSAsu78V/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "MOLDAVIE",
+   "cheie": "888b369acb1021",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "31-ruslan-garbali",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/NK-jQqQ3zLFvGcTxnDCtD3sJq/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "Ceadîr-Lunga, SSR Moldova (now Republic of Moldova)",
+   "cheie": "d7898ab441647d",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "05-evghenia-gutul",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/Q118378361/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "Etulia, Moldova",
+   "cheie": "7b1b77999e12ed",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "42-alexandr-kalinin",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/Q124257594/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "Balti, Moldova",
+   "cheie": "957b90141a59fe",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "42-alexandr-kalinin",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://finance.belgium.be/en/treasury/financial-sanctions",
+   "titlu_sursa": "Belgia — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Belgia",
+   "data": "30.05.2023",
+   "text": "Desemnare pe lista de sancțiuni: Belgia. Motivarea aparține autorității care a sancționat.",
+   "sursa2": "https://www.opensanctions.org/entities/Q124257594/",
+   "cheie": "acc6a6f3490f35",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "42-alexandr-kalinin",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://gels-avoirs.dgtresor.gouv.fr/",
+   "titlu_sursa": "Franța — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Franța",
+   "data": "",
+   "text": "Desemnare pe lista de sancțiuni: Franța. Motivarea aparține autorității care a sancționat.",
+   "sursa2": "https://www.opensanctions.org/entities/Q124257594/",
+   "cheie": "33b0db683fd4e0",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "42-alexandr-kalinin",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://geldefonds.gouv.mc/",
+   "titlu_sursa": "Monaco — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Monaco",
+   "data": "",
+   "text": "Desemnare pe lista de sancțiuni: Monaco. Motivarea aparține autorității care a sancționat.",
+   "sursa2": "https://www.opensanctions.org/entities/Q124257594/",
+   "cheie": "a10218dfbc837a",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "42-alexandr-kalinin",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "29.06.2025",
+   "text": "Desemnare pe lista de sancțiuni: Ucraina (CNSA) (445/2025). Motivarea aparține autorității care a sancționat.",
+   "sursa2": "https://www.opensanctions.org/entities/Q124257594/",
+   "cheie": "92f955998c1124",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "07-irina-vlah",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/Q12731069/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "Comrat, RSS de Moldavie",
+   "cheie": "7d7ecfc466530b",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "13-iurii-cuznetov",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/Q130531635/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "MOLDAVIE",
+   "cheie": "3b8137247074e6",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "16-alexandr-nesterovschi",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/Q21746916/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "Răuțel",
+   "cheie": "cd147a8fd0d74c",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "17-vladimir-plahotniuc",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/Q4364752/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "Calarasi, Moldova",
+   "cheie": "b7c61b158ca4f6",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "41-iurie-ciofu",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "20.09.2025",
+   "text": "Desemnare pe lista de sancțiuni: Ucraina (CNSA) (696/2025). Motivarea aparține autorității care a sancționat.",
+   "sursa2": "https://www.opensanctions.org/entities/ua-nsdc-33656-cofu-urie/",
+   "cheie": "1f6f8074df4e90",
+   "gasit": "2026-12-10"
+  },
+  {
+   "id": "43-igor-sornikov",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "20.09.2025",
+   "text": "Desemnare pe lista de sancțiuni: Ucraina (CNSA) (696/2025). Motivarea aparține autorității care a sancționat.",
+   "sursa2": "https://www.opensanctions.org/entities/ua-nsdc-33657-sornikov-igor/",
+   "cheie": "ff171c729f058a",
+   "gasit": "2026-12-10"
+  },
+  {
    "id": "19-victor-petrov",
    "camp": "link_mort",
    "vechi": "https://petrov.md",
@@ -2044,6 +2215,19 @@
    "pagina_deschisa": true,
    "cheie": "e6e98041465b60",
    "gasit": "2026-12-09"
+  },
+  {
+   "id": "41-iurie-ciofu",
+   "camp": "loc_nasterii",
+   "valoare": "Tulcin (Тульчин)",
+   "url": "https://m.ok.ru/iury.chofu",
+   "titlu_sursa": "Юрий Чофу",
+   "citat": "Юрий Чофу. 71 years old. Place of birth - Тульчин.",
+   "sursa_tip": "Claude + web",
+   "verificat": false,
+   "pagina_deschisa": true,
+   "cheie": "c391a10abce801",
+   "gasit": "2026-12-10"
   }
  ],
  "respinse": [],
@@ -2191,6 +2375,129 @@
    },
    "decis": "2026-12-09T15:05+02:00",
    "de": "Purple_venom"
+  },
+  "p800007": {
+   "cheie": "c9c0321eff0d33",
+   "msg": 157,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Arina Corșicova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/02-arina-corsicova/\">02-arina-corsicova</a>\n\nRegim de sancțiuni lipsă: <b>05.03.2024</b> — Desemnare pe lista de sancțiuni: Elveția (SECO). Motivarea aparține autorității care a sancționat.\n📎 Sursa: <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-10T15:03+02:00",
+   "rec": {
+    "id": "02-arina-corsicova",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+    "titlu_sursa": "Elveția (SECO) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Elveția",
+    "data": "05.03.2024",
+    "text": "Desemnare pe lista de sancțiuni: Elveția (SECO). Motivarea aparține autorității care a sancționat.",
+    "sursa2": "https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/",
+    "cheie": "c9c0321eff0d33",
+    "gasit": "2026-12-09"
+   }
+  },
+  "p800008": {
+   "cheie": "40cd9cafc7816e",
+   "msg": 158,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Arina Corșicova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/02-arina-corsicova/\">02-arina-corsicova</a>\n\nRegim de sancțiuni lipsă: <b></b> — Desemnare pe lista de sancțiuni: Franța ((UE) 2026/898 du 21/04/2026 (UE Moldavie  - R (UE) 2023/888)). Motivarea aparține autorității care a sancționat.\n📎 Sursa: <a href=\"https://gels-avoirs.dgtresor.gouv.fr/\">Franța — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-10T15:03+02:00",
+   "rec": {
+    "id": "02-arina-corsicova",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://gels-avoirs.dgtresor.gouv.fr/",
+    "titlu_sursa": "Franța — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Franța",
+    "data": "",
+    "text": "Desemnare pe lista de sancțiuni: Franța ((UE) 2026/898 du 21/04/2026 (UE Moldavie  - R (UE) 2023/888)). Motivarea aparține autorității care a sancționat.",
+    "sursa2": "https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/",
+    "cheie": "40cd9cafc7816e",
+    "gasit": "2026-12-09"
+   }
+  },
+  "p800009": {
+   "cheie": "46448283eb02c3",
+   "msg": 159,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Arina Corșicova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/02-arina-corsicova/\">02-arina-corsicova</a>\n\nRegim de sancțiuni lipsă: <b></b> — Desemnare pe lista de sancțiuni: Monaco. Motivarea aparține autorității care a sancționat.\n📎 Sursa: <a href=\"https://geldefonds.gouv.mc/\">Monaco — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-10T15:03+02:00",
+   "rec": {
+    "id": "02-arina-corsicova",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://geldefonds.gouv.mc/",
+    "titlu_sursa": "Monaco — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Monaco",
+    "data": "",
+    "text": "Desemnare pe lista de sancțiuni: Monaco. Motivarea aparține autorității care a sancționat.",
+    "sursa2": "https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/",
+    "cheie": "46448283eb02c3",
+    "gasit": "2026-12-09"
+   }
+  },
+  "p800010": {
+   "cheie": "158c9987e60da6",
+   "msg": 160,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Gheorghe Cavcaliuc</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/15-gheorghe-cavcaliuc/\">15-gheorghe-cavcaliuc</a>\n\nLocul nașterii: <b>Micăuți, MOLDOVA, REPUBLIC OF</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-CJEWnT36jJGiJk6GGZ3XRr/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-10T15:03+02:00",
+   "rec": {
+    "id": "15-gheorghe-cavcaliuc",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.opensanctions.org/entities/NK-CJEWnT36jJGiJk6GGZ3XRr/",
+    "titlu_sursa": "OpenSanctions (liste oficiale)",
+    "verificat": true,
+    "camp": "loc_nasterii",
+    "valoare": "Micăuți, MOLDOVA, REPUBLIC OF",
+    "cheie": "158c9987e60da6",
+    "gasit": "2026-12-09"
+   }
+  },
+  "p800011": {
+   "cheie": "5e3b662e995283",
+   "msg": 161,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Gheorghe Cavcaliuc</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/15-gheorghe-cavcaliuc/\">15-gheorghe-cavcaliuc</a>\n\nRegim de sancțiuni lipsă: <b>30.05.2023</b> — Desemnare pe lista de sancțiuni: Belgia. Motivarea aparține autorității care a sancționat.\n📎 Sursa: <a href=\"https://finance.belgium.be/en/treasury/financial-sanctions\">Belgia — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-CJEWnT36jJGiJk6GGZ3XRr/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-10T15:03+02:00",
+   "rec": {
+    "id": "15-gheorghe-cavcaliuc",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://finance.belgium.be/en/treasury/financial-sanctions",
+    "titlu_sursa": "Belgia — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Belgia",
+    "data": "30.05.2023",
+    "text": "Desemnare pe lista de sancțiuni: Belgia. Motivarea aparține autorității care a sancționat.",
+    "sursa2": "https://www.opensanctions.org/entities/NK-CJEWnT36jJGiJk6GGZ3XRr/",
+    "cheie": "5e3b662e995283",
+    "gasit": "2026-12-09"
+   }
+  },
+  "p800012": {
+   "cheie": "7c6ef66dac675a",
+   "msg": 162,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Gheorghe Cavcaliuc</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/15-gheorghe-cavcaliuc/\">15-gheorghe-cavcaliuc</a>\n\nRegim de sancțiuni lipsă: <b>28.06.2023</b> — Desemnare pe lista de sancțiuni: Elveția (SECO). Motivarea aparține autorității care a sancționat.\n📎 Sursa: <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-CJEWnT36jJGiJk6GGZ3XRr/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-10T15:03+02:00",
+   "rec": {
+    "id": "15-gheorghe-cavcaliuc",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+    "titlu_sursa": "Elveția (SECO) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Elveția",
+    "data": "28.06.2023",
+    "text": "Desemnare pe lista de sancțiuni: Elveția (SECO). Motivarea aparține autorității care a sancționat.",
+    "sursa2": "https://www.opensanctions.org/entities/NK-CJEWnT36jJGiJk6GGZ3XRr/",
+    "cheie": "7c6ef66dac675a",
+    "gasit": "2026-12-09"
+   }
   }
  },
  "verificat_la": {
@@ -2230,19 +2537,61 @@
   },
   "34-ludmila-romanovscaia": {
    "wikidata": "2026-12-09"
+  },
+  "41-iurie-ciofu": {
+   "wikidata": "2026-12-10",
+   "web": "2026-12-10"
+  },
+  "43-igor-sornikov": {
+   "wikidata": "2026-12-10"
+  },
+  "42-alexandr-kalinin": {
+   "wikidata": "2026-12-10"
+  },
+  "O12-uniunea-populara-gagauziei": {
+   "wikidata": "2026-12-10"
+  },
+  "O14-fundatia-ifavis": {
+   "wikidata": "2026-12-10"
+  },
+  "O15-miscarea-uniunea-vamala": {
+   "wikidata": "2026-12-10"
+  },
+  "O22-best-way-tanker-corp": {
+   "wikidata": "2026-12-10"
+  },
+  "03-maria-albot": {
+   "wikidata": "2026-12-10"
+  },
+  "04-ilia-uzun": {
+   "wikidata": "2026-12-10"
+  },
+  "10-nelli-parutenco": {
+   "wikidata": "2026-12-10"
+  },
+  "12-dumitru-chitoroaga": {
+   "wikidata": "2026-12-10"
+  },
+  "13-iurii-cuznetov": {
+   "wikidata": "2026-12-10"
   }
  },
  "cost": {
-  "2026-12": 0.1265
+  "2026-12": 0.2563
  },
  "deep_jurnal": [
   {
    "zi": "2026-12-09",
    "id": "22-alexandru-beschieru",
    "gasiri": 3
+  },
+  {
+   "zi": "2026-12-10",
+   "id": "41-iurie-ciofu",
+   "gasiri": 1
   }
  ],
- "n": 800006,
- "ultima_rulare": "2026-12-09T15:02+02:00",
- "nota_zi": "2026-12-09"
+ "n": 800012,
+ "ultima_rulare": "2026-12-10T15:03+02:00",
+ "nota_zi": "2026-12-10"
 }

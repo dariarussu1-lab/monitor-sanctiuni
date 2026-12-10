@@ -1,5 +1,5 @@
 {
- "versiune": "20261209074705-det",
+ "versiune": "20261210074837-ocq",
  "vazute": [
   "NK-4wQhmJRArjhhbnHnp7YoMN",
   "NK-5nntPTBzCLNFtE6GJHqs5C",
@@ -34,6 +34,7 @@
   "NK-a6mKDUoc5McUunnNF8hkRD",
   "NK-agc2DngWqMMWbR9yxmabXv",
   "NK-ajJvvyr6rKq9eMYHv2pyo9",
+  "NK-cw6TVnA8avkxWGii2bUSTG",
   "NK-cyYGRysb3BrcpJeSAsu78V",
   "NK-dwo4BMHKjbC9v7hZKRbu4s",
   "NK-ejbdYJT95GHXDDz6mx7zw7",
@@ -1214,13 +1215,714 @@
    "rezultat": "O22-best-way-tanker-corp",
    "word": "fise_word/Fisa_OSINT_O22_Best_Way_Tanker_Corp.docx",
    "anuntat": true
+  },
+  "p900011": {
+   "id": "Q136665782",
+   "msg": 151,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Artem Kramarenko</b> (Артем Александрович КРАМАРЕНКО, Artyom KRAMARENKO), născut la 13.01.1980 în Pavlov Khutor, Russia, sancționat de <b>Canada</b> la 15.03.2019 (Ukraine), <b>Japonia</b> la 03.03.2022, <b>Uniunea Europeană</b> la 08.04.2022 (UKR), <b>Elveția (SECO)</b> la 13.04.2022, <b>Regatul Unit</b> la 13.04.2022 (The Russia (Sanctions) (EU Exit) Regulations 2019), <b>Australia</b> la 04.05.2022 (Autonomous (Ukraine)), <b>Noua Zeelandă</b> la 23.08.2022 (NZ-RSA2022), <b>Belgia</b> la 15.03.2025 (EU-UKR), <b>Franța</b> și <b>Monaco</b>, în legătură cu funcția de așa-zis ministru al politicii agroindustriale și alimentației al așa-zisei „Republici Populare Donetsk”, potrivit Consiliului UE.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions\">Australia — actul/pagina listei</a> · <a href=\"https://finance.belgium.be/en/treasury/financial-sanctions\">Belgia — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/Q136665782/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-10T15:01+02:00",
+   "rec": {
+    "id": "Q136665782",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "Artem Alexandrovich KRAMARENKO",
+    "nume_lista": [
+     "Артем Александрович КРАМАРЕНКО",
+     "Artem KRAMARENKO",
+     "Artyom KRAMARENKO",
+     "Kramarenko Artem"
+    ],
+    "alias": [
+     "КРАМАРЕНКО Артем Александрович",
+     "Kramarenko Artem Oleksandrovych"
+    ],
+    "nastere": [
+     "13.01.1980"
+    ],
+    "loc_nastere": [
+     "Pavlov Khutor, Russia",
+     "Pavlov Khutor, Russian Federation"
+    ],
+    "gen": "male",
+    "cetatenie": [
+     "md",
+     "ru"
+    ],
+    "functii": [
+     "So-called “Deputy Chairman of the Government” and so-called “Minister of Agro-Industrial Policy and Food” of the so-called “Donetsk People’s Republic”.",
+     "「ドネツク人民共和国農産業政策・食料相」（自称）",
+     "Self-proclaimed “Minister of Agricultural Policy and Food of the Donetsk People’s Republic”",
+     "Так званий «міністр агропромислової політики та продовольства ДНР»"
+    ],
+    "note": "Soi-disant “vice-président du gouvernement” et soi-disant “ministre de la politique agro-industrielle et de l’alimentation” de la soi-disant “République populaire de Donetsk”. Il est membre du parti Russie unie. En assumant ces fonctions et en agissant en ces qualités, il a activement compromis l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine. The Director Disqualification Sanction was imposed on 09/04/2025. (Date of UN designation: 2022-04-08) So-called ‘Minister of Agro-Industrial Policy and Food’ of the so-called ‘People’s Republic of Donetsk’",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [
+     "2a st. Universitetskaya, Donetsk, Ukraine"
+    ],
+    "surse_web": [
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500527&qid=1742218670627",
+     "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=4723",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0269"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Department of Foreign Affairs and Trade",
+      "program": "Autonomous (Ukraine)",
+      "motiv": "",
+      "prevederi": "Targeted financial sanction Travel ban",
+      "data": "2022-05-04",
+      "sfarsit": "",
+      "url": "https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions",
+      "seturi": [
+       "au_dfat_sanctions"
+      ],
+      "jurisdictii": [
+       "Australia"
+      ],
+      "oficial": "https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list"
+     },
+     {
+      "autoritate": "Federal Public Service Finance",
+      "program": "EU-UKR",
+      "motiv": "2025/527 (OJ L202500527)",
+      "prevederi": "",
+      "data": "2025-03-15",
+      "sfarsit": "",
+      "url": "https://finance.belgium.be/en/treasury/financial-sanctions",
+      "seturi": [
+       "be_fod_sanctions"
+      ],
+      "jurisdictii": [
+       "Belgia"
+      ],
+      "oficial": "https://finance.belgium.be/en/treasury/financial-sanctions"
+     },
+     {
+      "autoritate": "Global Affairs Canada",
+      "program": "Ukraine",
+      "motiv": "Part 1",
+      "prevederi": "",
+      "data": "2019-03-15",
+      "sfarsit": "",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng",
+      "seturi": [
+       "ca_dfatd_sema_sanctions"
+      ],
+      "jurisdictii": [
+       "Canada"
+      ],
+      "oficial": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     },
+     {
+      "autoritate": "State Secretariat for Economic Affairs",
+      "program": "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41",
+      "motiv": "So-called “Deputy Chairman of the Government” and so-called “Minister of Agro-Industrial Policy and Food” of the so-called “Donetsk People’s Republic”. He is a member of the United Russia Party. In taking on and acting in those capacities, he has actively undermined the territorial integrity, sovereignty and independence of Ukraine.",
+      "prevederi": "Art. 15 para. 1 and 4 (Financial sanctions) and art. 29 para. 1 (Travel ban), annexe 8",
+      "data": "2022-04-13",
+      "sfarsit": "",
+      "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+      "seturi": [
+       "ch_seco_sanctions"
+      ],
+      "jurisdictii": [
+       "Elveția (SECO)"
+      ],
+      "oficial": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en"
+     },
+     {
+      "autoritate": "Directorate‑General for Financial Stability, Financial Services and Capital Markets Union",
+      "program": "UKR",
+      "motiv": "2025/527 (OJ L202500527)",
+      "prevederi": "",
+      "data": "2022-04-08",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500527&qid=1742218670627",
+      "seturi": [
+       "eu_fsf"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Council of the European Union",
+      "program": "EU-UKR",
+      "motiv": "So-called ‘Deputy Chairman of the Government’ and so-called ‘Minister of Agro-Industrial Policy and Food’ of the so-called ‘Donetsk People’s Republic’. He is a member of the United Russia Party. In taking on and acting in those capacities, he has actively undermined the territorial integrity, sovereignty and independence of Ukraine.",
+      "prevederi": "Asset freeze",
+      "data": "2022-04-08",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/",
+      "seturi": [
+       "eu_journal_sanctions"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Directorate‑General for Financial Stability, Financial Services and Capital Markets Union",
+      "program": "",
+      "motiv": "Council Decision concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
+      "prevederi": "",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014D0145-20260928",
+      "seturi": [
+       "eu_travel_bans"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Direction Générale du Trésor",
+      "program": "(UE) 2022/581 du 08/04/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014)",
+      "motiv": "Soi-disant “vice-président du gouvernement” et soi-disant “ministre de la politique agro-industrielle et de l’alimentation” de la soi-disant “République populaire de Donetsk”. Il est membre du parti Russie unie. En assumant ces fonctions et en agissant en ces qualités, il a activement compromis l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
+      "prevederi": "",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://gels-avoirs.dgtresor.gouv.fr/",
+      "seturi": [
+       "fr_tresor_gels_avoir"
+      ],
+      "jurisdictii": [
+       "Franța"
+      ],
+      "oficial": "https://gels-avoirs.dgtresor.gouv.fr/"
+     },
+     {
+      "autoritate": "Foreign, Commonwealth & Development Office",
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "motiv": "As a minister in the illegal separatist ‘government’ of the ‘Donetsk People’s Republic’, they have engaged in policies and/or actions which destabilise Ukraine and/or undermine or threaten the territorial integrity, sovereignty or independence of Ukraine.   The trust services sanctions were imposed on 21/03/2023. As a minister in the illegal separatist ‘government’ of the ‘Donetsk People’s Republic’, they have engaged in policies and/or actions which destabilise Ukraine and/or undermine or threaten the territorial integrity, sovereignty or independence of Ukraine. \n The trust services sanctions were imposed on 21/03/2023.",
+      "prevederi": "Director Disqualification Sanction Asset freeze Travel Ban Trust Services Sanctions",
+      "data": "2022-04-13",
+      "sfarsit": "",
+      "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "seturi": [
+       "gb_fcdo_sanctions"
+      ],
+      "jurisdictii": [
+       "Regatul Unit"
+      ],
+      "oficial": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+     },
+     {
+      "autoritate": "財務省",
+      "program": "クリミア自治共和国及びセヴァストーポリ特別市のロシア連邦への「併合」又はウクライナ東部の不安定化に直接関与していると判断される者並びにロシア連邦による「編入」と称する行為に直接関与していると判断されるウクライナの東部・南部地域の関係者と判断される者（個人）",
+      "motiv": "",
+      "prevederi": "",
+      "data": "2022-03-03",
+      "sfarsit": "",
+      "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html",
+      "seturi": [
+       "jp_mof_sanctions"
+      ],
+      "jurisdictii": [
+       "Japonia"
+      ],
+      "oficial": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html"
+     },
+     {
+      "autoritate": "Principauté de Monaco",
+      "program": "",
+      "motiv": "Soi-disant “vice-président du gouvernement” et soi-disant “ministre de la politique agro-industrielle et de l’alimentation” de la soi-disant “République populaire de Donetsk”. Il est membre du parti Russie unie. En assumant ces fonctions et en agissant en ces qualités, il a activement compromis l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
+      "prevederi": "(UE) 2025/1894 du 12/09/2025 (UE) 2025/527 du 14/03/2025 (UE) 2022/581 du 08/04/2022",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://geldefonds.gouv.mc/",
+      "seturi": [
+       "mc_fund_freezes"
+      ],
+      "jurisdictii": [
+       "Monaco"
+      ],
+      "oficial": "https://geldefonds.gouv.mc/"
+     },
+     {
+      "autoritate": "Ministry of Foreign Affairs and Trade",
+      "program": "NZ-RSA2022",
+      "motiv": "",
+      "prevederi": "Ship Ban Dealing with Securities Aircraft Ban Service Prohibition Travel Ban Asset Freeze",
+      "data": "2022-08-23",
+      "sfarsit": "",
+      "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/",
+      "seturi": [
+       "nz_russia_sanctions"
+      ],
+      "jurisdictii": [
+       "Noua Zeelandă"
+      ],
+      "oficial": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Uniunea Europeană",
+      "url": "https://www.sanctionsmap.eu/",
+      "set": "eu_travel_bans"
+     },
+     {
+      "nume": "Noua Zeelandă",
+      "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions",
+      "set": "nz_russia_sanctions"
+     },
+     {
+      "nume": "Regatul Unit",
+      "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "set": "gb_fcdo_sanctions"
+     },
+     {
+      "nume": "Elveția (SECO)",
+      "url": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en",
+      "set": "ch_seco_sanctions"
+     },
+     {
+      "nume": "Franța",
+      "url": "https://gels-avoirs.dgtresor.gouv.fr/",
+      "set": "fr_tresor_gels_avoir"
+     },
+     {
+      "nume": "Canada",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx",
+      "set": "ca_dfatd_sema_sanctions"
+     },
+     {
+      "nume": "Japonia",
+      "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html",
+      "set": "jp_mof_sanctions"
+     },
+     {
+      "nume": "Monaco",
+      "url": "https://geldefonds.gouv.mc/",
+      "set": "mc_fund_freezes"
+     },
+     {
+      "nume": "Australia",
+      "url": "https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list",
+      "set": "au_dfat_sanctions"
+     },
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     },
+     {
+      "nume": "Belgia",
+      "url": "https://finance.belgium.be/en/treasury/financial-sanctions",
+      "set": "be_fod_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2019-03-15",
+    "ultima_desemnare": "2025-03-15",
+    "vazut_prima_data": "2022-05-04",
+    "opensanctions": "https://www.opensanctions.org/entities/Q136665782/",
+    "ro": {
+     "nume_ro": "Artem Kramarenko",
+     "gen": "m",
+     "in_legatura_cu": "funcția de așa-zis ministru al politicii agroindustriale și alimentației al așa-zisei „Republici Populare Donetsk”, potrivit Consiliului UE",
+     "motivare_ro": "Potrivit Consiliului Uniunii Europene (și, în termeni similari, Elveției și Franței): așa-zis „vicepreședinte al guvernului” și așa-zis „ministru al politicii agroindustriale și alimentației” al așa-zisei „Republici Populare Donetsk”. Este membru al partidului Rusia Unită. Asumându-și aceste funcții și acționând în aceste calități, ar fi subminat activ integritatea teritorială, suveranitatea și independența Ucrainei. Potrivit Regatului Unit (FCDO): în calitate de ministru în „guvernul” separatist ilegal al „Republicii Populare Donetsk”, ar fi desfășurat politici și/sau acțiuni care destabilizează Ucraina și/sau subminează ori amenință integritatea teritorială, suveranitatea sau independența Ucrainei.",
+     "rezumat": "Persoană cu cetățenie moldovenească și rusă, menționată în liste ca așa-zis ministru în „RPD” Donețk. Potrivit Consiliului UE, a fost inclus pe lista de sancțiuni la 8 aprilie 2022; sancțiuni au impus și alte state, printre care Regatul Unit, Elveția și Japonia.",
+     "categorie": "Desemnare UE (Ucraina) și alte jurisdicții",
+     "descriere": "Cetățean al Republicii Moldova și al Rusiei, născut în 1980, așa-zis ministru al politicii agroindustriale și alimentației al „Republicii Populare Donetsk”"
+    }
+   }
+  },
+  "p900012": {
+   "id": "ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen",
+   "msg": 152,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Organizația autonomă necomercială „Centrul informațional-analitic Nistru-Prut al Institutului Rus de Studii Strategice”</b>, sancționată de <b>Ucraina (CNSA)</b> la 14.05.2018 (126/2018), în legătură cu sancțiuni ale Ucrainei aplicate prin decizii ale CNSA din 2018, 2021 și 2024, cu motivarea oficială consemnată doar în 2024.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.president.gov.ua/documents/3762024-51081\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-10T15:01+02:00",
+   "rec": {
+    "id": "ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen",
+    "tip": "organizatie",
+    "baza_md": "înregistrare",
+    "nume": "Autonomous Non-Profit Organization \"Dniester-Prut Information and Analytical Center of the Russian Institute of Strategic Studies\"",
+    "nume_lista": [
+     "Autonomous Non-Profit Organization \"Dniester-Prut Information and Analytical Center of the Russian Institute of Strategic Studies\"",
+     "Автономная некоммерческая организация \"Днестровско-Прутский информационно-аналитический центр Российского института стратегических исследований\"",
+     "Автономна некомерційна організація \"Дністровсько-Прутський інформаційно-аналітичний центр Російського інституту стратегічних досліджень\""
+    ],
+    "alias": [
+     "Avtonomna nekomertsiina orhanizatsiia \"Dnistrovsko-Prutskyi informatsiino-analitychnyi tsentr Rosiiskoho instytutu stratehichnykh doslidzhen\""
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [
+     "Республіка Молдова, Придністровський регіон, 3300, м. Тирасполь, вул. Миру, буд. 24",
+     "Республика Молдова, Приднестровский регион, 3300, г. Тирасполь, ул. Мира, д. 24"
+    ],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "126/2018",
+      "motiv": "",
+      "prevederi": "зупинення виконання економічних та фінансових зобов’язань анулювання офіційних візитів, засідань, переговорів з питань укладення договорів чи угод припинення культурних обмінів, наукового співробітництва, освітніх та спортивних контактів, розважальних програм з іноземними державами та іноземними юридичними особами заборона передання технологій, прав на об’єкти права інтелектуальної власності",
+      "data": "2018-05-14",
+      "sfarsit": "2021-05-14",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "176/2018",
+      "motiv": "",
+      "prevederi": "припинення культурних обмінів, наукового співробітництва, освітніх та спортивних контактів, розважальних програм з іноземними державами та іноземними юридичними особами зупинення виконання економічних та фінансових зобов’язань заборона передання технологій, прав на об’єкти права інтелектуальної власності анулювання офіційних візитів, засідань, переговорів з питань укладення договорів чи угод",
+      "data": "2018-06-21",
+      "sfarsit": "2021-06-21",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "266/2021",
+      "motiv": "",
+      "prevederi": "припинення видачі дозволів, ліцензій на ввезення в Україну з іноземної держави чи вивезення з України валютних цінностей та обмеження видачі готівки за платіжними картками, емітованими резидентами іноземної держави запровадження додаткових заходів у сфері екологічного, санітарного, фітосанітарного та ветеринарного контролю заборона збільшення розміру статутного капіталу господарських товариств, підприємств, у яких резидент іноземної держави, іноземна держава, юридична особа, учасником якої є нер",
+      "data": "2021-06-24",
+      "sfarsit": "2024-06-24",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "376/2024",
+      "motiv": "дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод",
+      "prevederi": "запровадження додаткових заходів у сфері екологічного, санітарного, фітосанітарного та ветеринарного контролю блокування активів - тимчасове позбавлення права користуватися та розпоряджатися активами, що належать фізичній або юридичній особі, а також активами, щодо яких така особа може прямо чи опосередковано (через інших фізичних або юридичних осіб) вчиняти дії, тотожні за змістом здійсненню права розпорядження ними заборона збільшення розміру статутного капіталу господарських товариств, підпри",
+      "data": "2024-06-24",
+      "sfarsit": "2034-06-24",
+      "url": "https://www.president.gov.ua/documents/3762024-51081",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2018-05-14",
+    "ultima_desemnare": "2024-06-24",
+    "vazut_prima_data": "2024-06-25",
+    "opensanctions": "https://www.opensanctions.org/entities/ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen/",
+    "ro": {
+     "nume_ro": "Organizația autonomă necomercială „Centrul informațional-analitic Nistru-Prut al Institutului Rus de Studii Strategice”",
+     "gen": "organizatie",
+     "in_legatura_cu": "sancțiuni ale Ucrainei aplicate prin decizii ale CNSA din 2018, 2021 și 2024, cu motivarea oficială consemnată doar în 2024",
+     "motivare_ro": "Potrivit deciziei din 24 iunie 2024 (nr. 376/2024), sancțiunea este legată de acțiunile unui stat străin, ale unei persoane juridice sau fizice străine ori ale altor subiecți, care creează amenințări reale și/sau potențiale la adresa intereselor naționale, a securității naționale, a suveranității și a integrității teritoriale a Ucrainei, sprijină activități teroriste și/sau încalcă drepturile și libertățile omului și ale cetățeanului, interesele societății și ale statului, duc la ocuparea teritoriului, la expropriere sau la restrângerea dreptului de proprietate, la pierderi patrimoniale, la crearea de obstacole în calea dezvoltării economice durabile și a exercitării depline de către cetățenii Ucrainei a drepturilor și libertăților lor.",
+     "rezumat": "Organizație cu sediul la Tiraspol, inclusă pe listele de sancțiuni ale Ucrainei. Deciziile aparțin CNSA și au fost adoptate la 14 mai 2018, 21 iunie 2018, 24 iunie 2021 și 24 iunie 2024.",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Organizație necomercială autonomă cu adresa în Tiraspol, regiunea transnistreană a Republicii Moldova, str. Mira nr. 24"
+    }
+   }
+  },
+  "p900013": {
+   "id": "NK-C8ZSsqEGCf3HUj9MSCwYvc",
+   "msg": 153,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Aerostage Services S.R.L.</b> (nr. de înregistrare 1022600018514), sancționată de <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu includerea de către Biroul pentru Controlul Activelor Străine (OFAC) al SUA pe lista sancțiunilor, în baza Ordinului executiv 14024 (Rusia).\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-C8ZSsqEGCf3HUj9MSCwYvc/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-10T15:01+02:00",
+   "rec": {
+    "id": "NK-C8ZSsqEGCf3HUj9MSCwYvc",
+    "tip": "organizatie",
+    "baza_md": "țară",
+    "nume": "AEROSTAGE SERVICES LIMITED LIABILITY COMPANY",
+    "nume_lista": [
+     "AEROSTAGE SERVICES LIMITED LIABILITY COMPANY",
+     "Societatea Cu Răspundere Limitată Aerostage Services"
+    ],
+    "alias": [
+     "Aerostage Services SRL"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [
+     "1022600018514"
+    ],
+    "infiintare": "",
+    "adresa": [
+     "11 str. Teodoroiu Ecaterina Chisinau Moldova",
+     "11 str. Teodoroiu Ecaterina, Chisinau"
+    ],
+    "surse_web": [
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49520"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Office of Foreign Assets Control",
+      "program": "RUSSIA-EO14024",
+      "motiv": "Executive Order 14024 (Russia)",
+      "prevederi": "RUSSIA-EO14024 Block",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
+      "seturi": [
+       "us_ofac_sdn"
+      ],
+      "jurisdictii": [
+       "SUA (OFAC)"
+      ],
+      "oficial": "https://sanctionssearch.ofac.treas.gov/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "SUA",
+      "url": "https://www.trade.gov/consolidated-screening-list",
+      "set": "us_trade_csl"
+     },
+     {
+      "nume": "SUA (OFAC)",
+      "url": "https://sanctionssearch.ofac.treas.gov/",
+      "set": "us_ofac_sdn"
+     },
+     {
+      "nume": "tw_shtc",
+      "url": "",
+      "set": "tw_shtc"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "",
+    "ultima_desemnare": "",
+    "vazut_prima_data": "2024-06-12",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-C8ZSsqEGCf3HUj9MSCwYvc/",
+    "ro": {
+     "nume_ro": "Aerostage Services S.R.L.",
+     "gen": "organizatie",
+     "in_legatura_cu": "includerea de către Biroul pentru Controlul Activelor Străine (OFAC) al SUA pe lista sancțiunilor, în baza Ordinului executiv 14024 (Rusia)",
+     "motivare_ro": "",
+     "rezumat": "Aerostage Services S.R.L. este o societate cu sediul la Chișinău. Potrivit listei OFAC (SUA), este desemnată în cadrul programului RUSSIA-EO14024, cu blocarea activelor. Data desemnării nu figurează în datele primite.",
+     "categorie": "Desemnare SUA (Rusia)",
+     "descriere": "Societate cu răspundere limitată din Republica Moldova, cu sediul la Chișinău, str. Ecaterina Teodoroiu 11, număr de înregistrare 1022600018514"
+    }
+   }
+  },
+  "p900014": {
+   "id": "NK-Yu6MUyb4oFVHLXhYPEYaKS",
+   "msg": 154,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Max Jet Service SRL</b> (nr. de înregistrare 1010605003286), sancționată de <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu programul de sancțiuni al SUA privind Rusia (Ordinul Executiv 14024), cu măsura de blocare a bunurilor.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-Yu6MUyb4oFVHLXhYPEYaKS/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-10T15:01+02:00",
+   "rec": {
+    "id": "NK-Yu6MUyb4oFVHLXhYPEYaKS",
+    "tip": "organizatie",
+    "baza_md": "țară",
+    "nume": "MAX JET SERVICE LIMITED LIABILITY COMPANY",
+    "nume_lista": [
+     "Societatea Cu Răspundere Limitată Max Jet Service",
+     "MAX JET SERVICE LIMITED LIABILITY COMPANY"
+    ],
+    "alias": [
+     "Max Jet Service SRL"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [
+     "1010605003286"
+    ],
+    "infiintare": "",
+    "adresa": [
+     "8200 NW 27th Street, Suite #101, Miami, FL 33122",
+     "26 Maroastraat, 1060 LG, Amsterdam"
+    ],
+    "surse_web": [
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49522"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Office of Foreign Assets Control",
+      "program": "RUSSIA-EO14024",
+      "motiv": "Executive Order 14024 (Russia)",
+      "prevederi": "RUSSIA-EO14024 Block",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
+      "seturi": [
+       "us_ofac_sdn"
+      ],
+      "jurisdictii": [
+       "SUA (OFAC)"
+      ],
+      "oficial": "https://sanctionssearch.ofac.treas.gov/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "SUA",
+      "url": "https://www.trade.gov/consolidated-screening-list",
+      "set": "us_trade_csl"
+     },
+     {
+      "nume": "SUA (OFAC)",
+      "url": "https://sanctionssearch.ofac.treas.gov/",
+      "set": "us_ofac_sdn"
+     },
+     {
+      "nume": "tw_shtc",
+      "url": "",
+      "set": "tw_shtc"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "",
+    "ultima_desemnare": "",
+    "vazut_prima_data": "2024-06-12",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-Yu6MUyb4oFVHLXhYPEYaKS/",
+    "ro": {
+     "nume_ro": "Max Jet Service SRL",
+     "gen": "organizatie",
+     "in_legatura_cu": "programul de sancțiuni al SUA privind Rusia (Ordinul Executiv 14024), cu măsura de blocare a bunurilor",
+     "motivare_ro": "Motivarea oficială nu este detaliată în datele primite. Lista indică doar temeiul: Ordinul Executiv 14024 (Rusia).",
+     "rezumat": "Societate cu răspundere limitată, desemnată de Oficiul pentru Controlul Activelor Străine (OFAC) al SUA în cadrul programului RUSSIA-EO14024. Data desemnării nu este indicată în datele primite.",
+     "categorie": "Desemnare SUA (Rusia)",
+     "descriere": "Societate cu răspundere limitată (Max Jet Service SRL), cu adrese în Miami (SUA) și Amsterdam (Țările de Jos); număr de înregistrare 1010605003286"
+    }
+   }
+  },
+  "p900015": {
+   "id": "NK-iid59npbdGKq3rEPaTtrai",
+   "msg": 155,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Airrock Solutions SRL</b> (nr. de înregistrare 1021600048015), sancționată de <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu programul de sancțiuni al SUA privind Rusia, în baza Ordinului Executiv 14024, cu blocarea bunurilor.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-iid59npbdGKq3rEPaTtrai/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-10T15:01+02:00",
+   "rec": {
+    "id": "NK-iid59npbdGKq3rEPaTtrai",
+    "tip": "organizatie",
+    "baza_md": "țară",
+    "nume": "AIRROCK SOLUTIONS LIMITED LIABILITY COMPANY",
+    "nume_lista": [
+     "AIRROCK SOLUTIONS LIMITED LIABILITY COMPANY",
+     "Societatea Cu Răspundere Limitată Airrock Solutions"
+    ],
+    "alias": [
+     "Airrock Solutions SRL"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [
+     "1021600048015"
+    ],
+    "infiintare": "",
+    "adresa": [
+     "11 str. Teodoroiu Ecaterina Chisinau Moldova",
+     "11 str. Teodoroiu Ecaterina, Chisinau"
+    ],
+    "surse_web": [
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49518"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Office of Foreign Assets Control",
+      "program": "RUSSIA-EO14024",
+      "motiv": "Executive Order 14024 (Russia)",
+      "prevederi": "RUSSIA-EO14024 Block",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
+      "seturi": [
+       "us_ofac_sdn"
+      ],
+      "jurisdictii": [
+       "SUA (OFAC)"
+      ],
+      "oficial": "https://sanctionssearch.ofac.treas.gov/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "SUA",
+      "url": "https://www.trade.gov/consolidated-screening-list",
+      "set": "us_trade_csl"
+     },
+     {
+      "nume": "SUA (OFAC)",
+      "url": "https://sanctionssearch.ofac.treas.gov/",
+      "set": "us_ofac_sdn"
+     },
+     {
+      "nume": "tw_shtc",
+      "url": "",
+      "set": "tw_shtc"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "",
+    "ultima_desemnare": "",
+    "vazut_prima_data": "2024-06-12",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-iid59npbdGKq3rEPaTtrai/",
+    "ro": {
+     "nume_ro": "Airrock Solutions SRL",
+     "gen": "organizatie",
+     "in_legatura_cu": "programul de sancțiuni al SUA privind Rusia, în baza Ordinului Executiv 14024, cu blocarea bunurilor",
+     "motivare_ro": "",
+     "rezumat": "Airrock Solutions SRL este o societate cu sediul la Chișinău, inclusă de Oficiul pentru Controlul Activelor Străine al SUA (OFAC) pe lista sancțiunilor în baza Ordinului Executiv 14024 (Rusia). Data desemnării nu este indicată în datele primite.",
+     "categorie": "Desemnare SUA (Rusia)",
+     "descriere": "Societate cu răspundere limitată din Republica Moldova, cu număr de înregistrare 1021600048015, având adresa pe str. Ecaterina Teodoroiu 11, Chișinău"
+    }
+   }
   }
  },
  "cost": {
-  "2026-12": 0.1043
+  "2026-12": 0.1517
  },
- "n": 900010,
- "ramase": 34,
- "ultima_rulare": "2026-12-09T15:01+02:00",
- "nota_zi": "2026-12-09"
+ "n": 900015,
+ "ramase": 29,
+ "ultima_rulare": "2026-12-10T15:01+02:00",
+ "nota_zi": "2026-12-10"
 }
