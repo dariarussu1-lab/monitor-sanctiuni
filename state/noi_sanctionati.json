@@ -96,7 +96,8 @@
   "NK-KLdy7Jzda3mTjqCN4dKTPW": "O21-asociatia-obsteasca-asociatia-oamenilor-",
   "Q124257594": "42-alexandr-kalinin",
   "NK-HQAR5MKnWwExdXWxnTMdyA": "O22-best-way-tanker-corp",
-  "ua-nsdc-33657-sornikov-igor": "43-igor-sornikov"
+  "ua-nsdc-33657-sornikov-igor": "43-igor-sornikov",
+  "Q136665782": "44-artem-kramarenko"
  },
  "propuneri": {
   "p900001": {
@@ -1220,7 +1221,7 @@
    "id": "Q136665782",
    "msg": 151,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Artem Kramarenko</b> (Артем Александрович КРАМАРЕНКО, Artyom KRAMARENKO), născut la 13.01.1980 în Pavlov Khutor, Russia, sancționat de <b>Canada</b> la 15.03.2019 (Ukraine), <b>Japonia</b> la 03.03.2022, <b>Uniunea Europeană</b> la 08.04.2022 (UKR), <b>Elveția (SECO)</b> la 13.04.2022, <b>Regatul Unit</b> la 13.04.2022 (The Russia (Sanctions) (EU Exit) Regulations 2019), <b>Australia</b> la 04.05.2022 (Autonomous (Ukraine)), <b>Noua Zeelandă</b> la 23.08.2022 (NZ-RSA2022), <b>Belgia</b> la 15.03.2025 (EU-UKR), <b>Franța</b> și <b>Monaco</b>, în legătură cu funcția de așa-zis ministru al politicii agroindustriale și alimentației al așa-zisei „Republici Populare Donetsk”, potrivit Consiliului UE.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions\">Australia — actul/pagina listei</a> · <a href=\"https://finance.belgium.be/en/treasury/financial-sanctions\">Belgia — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/Q136665782/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-10T15:01+02:00",
    "rec": {
     "id": "Q136665782",
@@ -1532,7 +1533,11 @@
      "categorie": "Desemnare UE (Ucraina) și alte jurisdicții",
      "descriere": "Cetățean al Republicii Moldova și al Rusiei, născut în 1980, așa-zis ministru al politicii agroindustriale și alimentației al „Republicii Populare Donetsk”"
     }
-   }
+   },
+   "decis": "2026-12-10T15:57+02:00",
+   "de": "Purple_venom",
+   "rezultat": "44-artem-kramarenko",
+   "word": "fise_word/Fisa_OSINT_44_Artem_Kramarenko.docx"
   },
   "p900012": {
    "id": "ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen",
