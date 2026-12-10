@@ -3582,5 +3582,60 @@
    }
   ],
   "auto_noi_sanctionati": "NK-C8ZSsqEGCf3HUj9MSCwYvc"
+ },
+ {
+  "n": "O25",
+  "id": "O25-max-jet-service-srl",
+  "nume": "Max Jet Service SRL",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "SUA",
+   "SUA",
+   "tw_shtc"
+  ],
+  "adaugat": "2026-12-10",
+  "revizuire": "2027-06-10",
+  "categorie": "Desemnare SUA (Rusia)",
+  "statut": "Organizație sancționată (SUA, SUA (OFAC), tw_shtc)",
+  "rezumat": "Societate cu răspundere limitată, desemnată de Oficiul pentru Controlul Activelor Străine (OFAC) al SUA în cadrul programului RUSSIA-EO14024. Data desemnării nu este indicată în datele primite.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA, SUA (OFAC), tw_shtc, propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 10.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Societatea Cu Răspundere Limitată Max Jet Service; MAX JET SERVICE LIMITED LIABILITY COMPANY"
+   ],
+   [
+    "Înregistrare",
+    "1010605003286"
+   ],
+   [
+    "Adresa (liste)",
+    "8200 NW 27th Street, Suite #101, Miami, FL 33122; 26 Maroastraat, 1060 LG, Amsterdam"
+   ],
+   [
+    "Sancțiuni",
+    "SUA (OFAC) RUSSIA-EO14024 ()"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "nedatat",
+    "text": "Sancționată de SUA (OFAC) (RUSSIA-EO14024); autoritatea: Office of Foreign Assets Control.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "SUA (OFAC) — actul/pagina oficială",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
+     },
+     {
+      "titlu": "SUA (OFAC) — lista oficială",
+      "url": "https://sanctionssearch.ofac.treas.gov/"
+     }
+    ]
+   }
+  ],
+  "auto_noi_sanctionati": "NK-Yu6MUyb4oFVHLXhYPEYaKS"
  }
 ]

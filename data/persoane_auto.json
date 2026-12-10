@@ -1093,6 +1093,36 @@
    "auto": false,
    "since": "2026-12-10",
    "aprobat": true
+  },
+  {
+   "name": "Max Jet Service SRL",
+   "variants": [
+    "Max Jet Service SRL",
+    "Societatea Cu Răspundere Limitată Max Jet Service",
+    "Max Jet Service Limited Liability Company"
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-10",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 10.12.2026: firmă sancționată (SUA, SUA (OFAC), tw_shtc), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O25",
+   "id": "O25-max-jet-service-srl",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-10",
+   "aprobat": true
   }
  ],
  "propuse": [

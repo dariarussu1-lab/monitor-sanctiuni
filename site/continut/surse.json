@@ -3955,21 +3955,24 @@
   "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
   "fise": [
    "O22-best-way-tanker-corp",
-   "O24-aerostage-services-s-r-l"
+   "O24-aerostage-services-s-r-l",
+   "O25-max-jet-service-srl"
   ]
  },
  {
   "url": "https://www.trade.gov/consolidated-screening-list",
   "fise": [
    "O22-best-way-tanker-corp",
-   "O24-aerostage-services-s-r-l"
+   "O24-aerostage-services-s-r-l",
+   "O25-max-jet-service-srl"
   ]
  },
  {
   "url": "https://sanctionssearch.ofac.treas.gov/",
   "fise": [
    "O22-best-way-tanker-corp",
-   "O24-aerostage-services-s-r-l"
+   "O24-aerostage-services-s-r-l",
+   "O25-max-jet-service-srl"
   ]
  },
  {
@@ -4024,6 +4027,12 @@
   "url": "https://www.opensanctions.org/entities/NK-C8ZSsqEGCf3HUj9MSCwYvc/",
   "fise": [
    "O24-aerostage-services-s-r-l"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-Yu6MUyb4oFVHLXhYPEYaKS/",
+  "fise": [
+   "O25-max-jet-service-srl"
   ]
  }
 ]
