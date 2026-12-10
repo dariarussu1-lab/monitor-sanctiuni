@@ -37,12 +37,14 @@
     "https://www.zdg.md/stiri/stiri-justitie/castig-de-cauza-in-prima-instanta-pentru-ca-fata-de-primul-in-moldova-in-legatura-cu-modul-de-reflectare-a-agresiunii-militare-asupra-ucrainei/",
     "https://finance.belgium.be/en/treasury/financial-sanctions",
     "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
-    "https://gels-avoirs.dgtresor.gouv.fr/"
+    "https://gels-avoirs.dgtresor.gouv.fr/",
+    "https://geldefonds.gouv.mc/"
   ],
   "registry_edition": "30.11.2026",
   "regimuri_extra": [
     "Belgia",
     "Elveția",
-    "Franța"
+    "Franța",
+    "Monaco"
   ]
 }

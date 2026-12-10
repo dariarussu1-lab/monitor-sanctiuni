@@ -306,6 +306,21 @@
      "url": "https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/"
     }
    ]
+  },
+  {
+   "data": "",
+   "text": "Desemnare pe lista de sancțiuni: Monaco. Motivarea aparține autorității care a sancționat.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Monaco — lista oficială",
+     "url": "https://geldefonds.gouv.mc/"
+    },
+    {
+     "titlu": "OpenSanctions",
+     "url": "https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/"
+    }
+   ]
   }
  ],
  "03-maria-albot": [

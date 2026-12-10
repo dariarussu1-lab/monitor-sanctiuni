@@ -2239,7 +2239,8 @@
   "d9519ad7b017fe",
   "eadbae9ba59859",
   "c9c0321eff0d33",
-  "40cd9cafc7816e"
+  "40cd9cafc7816e",
+  "46448283eb02c3"
  ],
  "propuneri": {
   "p800001": {
@@ -2430,7 +2431,7 @@
    "cheie": "46448283eb02c3",
    "msg": 159,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Arina Corșicova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/02-arina-corsicova/\">02-arina-corsicova</a>\n\nRegim de sancțiuni lipsă: <b></b> — Desemnare pe lista de sancțiuni: Monaco. Motivarea aparține autorității care a sancționat.\n📎 Sursa: <a href=\"https://geldefonds.gouv.mc/\">Monaco — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-10T15:03+02:00",
    "rec": {
     "id": "02-arina-corsicova",
@@ -2445,7 +2446,9 @@
     "sursa2": "https://www.opensanctions.org/entities/NK-9mUhWEQrTJVpa3E8hf764P/",
     "cheie": "46448283eb02c3",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-10T15:59+02:00",
+   "de": "Purple_venom"
   },
   "p800010": {
    "cheie": "158c9987e60da6",
