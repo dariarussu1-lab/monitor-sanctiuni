@@ -3581,6 +3581,7 @@ class Telegram:
         self.dry = dry_run or not (token and chat_id)
         self.outbox = outbox
         self.sent_ids = []  # 09.12.2026: numerele mesajelor trimise (pentru sterge_postare.py)
+        self.sent_texts = []  # 11.12.2026: textul mesajelor trimise (arhiva verificată de analiza/verificare_reguli.py)
 
     def api(self, method, params):
         """Apel simplu la Bot API; întoarce câmpul „result” sau None (eroarea e afișată în jurnal)."""
@@ -3627,6 +3628,7 @@ class Telegram:
             with open(fn, "a", encoding="utf-8") as f:
                 f.write(text + "\n\n────────\n\n")
             print("[dry-run]\n" + text + "\n")
+            self.sent_texts.append(text)
             return True
         url = f"https://api.telegram.org/bot{self.token}/sendMessage"
         preview = ({"url": image_url, "prefer_large_media": True, "show_above_text": True} if image_url
@@ -3640,6 +3642,7 @@ class Telegram:
                     res = json.load(r)
                     if res.get("ok"):
                         self.sent_ids.append((res.get("result") or {}).get("message_id"))
+                        self.sent_texts.append(text)
                         time.sleep(1.1)  # limita Telegram: ~20 mesaje/minut într-un canal
                         return True
             except urllib.error.HTTPError as e:
@@ -3678,6 +3681,7 @@ class Telegram:
                     res = json.load(r)
                     if res.get("ok"):
                         self.sent_ids.append((res.get("result") or {}).get("message_id"))
+                        self.sent_texts.append(caption)
                         time.sleep(1.1)
                         return True
             except urllib.error.HTTPError as e:
@@ -4030,6 +4034,16 @@ def apply_presses(admin, state, auto, cfg, cfg_path, niv_path, presses):
 
 
 # ───────────────────────── program principal ─────────────────────────
+
+def arhiveaza_postari(texte, now=None):
+    """Textul fiecărui mesaj trimis în canalul public, în data/postari/AAAA-LL.jsonl (un rând JSON pe mesaj)."""
+    now = now or local()
+    d = os.path.join(DATA, "postari")
+    os.makedirs(d, exist_ok=True)
+    with open(os.path.join(d, now.strftime("%Y-%m") + ".jsonl"), "a", encoding="utf-8") as f:
+        for t in texte:
+            f.write(json.dumps({"ts": now.strftime("%Y-%m-%d %H:%M"), "text": t}, ensure_ascii=False) + "\n")
+
 
 def error_alerts(state, report, repeat_hours=24):
     """O sursă care cade e semnalată o singură dată (și reamintită o dată pe zi cât timp rămâne căzută);
@@ -4395,6 +4409,11 @@ def main():
     ids = [i for i in tg.sent_ids if i]
     if ids:  # 09.12.2026: ultimele mesaje din canalul public, ca o postare greșită să poată fi ștearsă (sterge_postare.py)
         state["postari_canal"] = (state.get("postari_canal", []) + [{"id": i, "ts": local().strftime("%Y-%m-%d %H:%M")} for i in ids])[-200:]
+    if tg.sent_texts:  # 11.12.2026: arhiva textelor din canalul public (o verifică analiza/verificare_reguli.py, fără AI)
+        try:
+            arhiveaza_postari(tg.sent_texts)
+        except Exception as e:  # noqa: BLE001
+            print(f"⚠ Arhiva postărilor: {e}", file=sys.stderr)
     if sent_ok:  # dacă trimiterea a eșuat, nu salvăm starea, ca să reîncercăm data viitoare
         try:
             merge_decisions(state, dec_dir)  # deciziile venite între timp intră și ele, apoi fișierele se șterg

@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - name: Sintaxă Python
-        run: python3 -m py_compile monitor.py verifica_linkuri.py extract_registry.py analiza/notifica.py site/*.py
+        run: python3 -m py_compile monitor.py verifica_linkuri.py extract_registry.py analiza/notifica.py analiza/verificare_reguli.py site/*.py
       - name: Teste offline ale monitorului
         run: sh tests/run_tests.sh
       - name: Teste tonul știrilor (corecturi și învățare)
