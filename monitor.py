@@ -309,6 +309,7 @@ def parse_canada_xml(data, cfg):
         out.append({"id": rid if rid != "CA-" else "CA-" + digest(f), "names": names,
                     "programme": f.get("Country", ""), "date": f.get("DateOfListing", ""),  # noqa
                     "details": {"anexă": f.get("Schedule", ""), "poziție": f.get("Item", "")},
+                    "dob": f.get("_dob", ""),  # 11.12.2026: doar pentru verificarea identității (nu intră în amprentă)
                     "url": cfg.get("record_url", "")})
     return out
 
@@ -327,8 +328,18 @@ def run_sanctions_list(src, matcher, state):
     # identitate moldovenesc), în orice regim, ex. desemnările OFAC pe Iran din 08.12.2026 (Alina Samson, Zolos Shipping)
     text_filter = [re.compile(t, re.I) for t in src.get("text_filter", [])]
     keep, by_text = {}, set()
+    unconf, homonyms = {}, {}  # 11.12.2026: identitate neconfirmată / omonim (altă dată a nașterii)
+    all_ids = {r["id"] for r in records}
     for r in records:
         hits = sorted({n for nm in r["names"] for n in matcher.in_name(nm)}, key=nkey)
+        # 11.12.2026: „Alexandr Kalinin” din registru (n. 16.02.1977) a fost potrivit după nume cu doi omonimi de pe
+        # lista SUA (n. 1983 și n. 1974). Potrivirea după nume se verifică acum cu data nașterii: altă dată = omonim
+        # (scos), dată lipsă = identitate neconfirmată (doar în canalul de ciorne, pentru verificare)
+        hits, unc, hom = list_identity(r, hits, matcher)
+        if unc:
+            unconf[r["id"]] = unc
+        if hom:
+            homonyms[r["id"]] = (r, hom)
         prog_hit = any(pf in (r["programme"] or "").lower() for pf in prog_filter)
         hay = " ".join(str(v) for v in (r.get("details") or {}).values())
         text_hit = any(t.search(hay) for t in text_filter)
@@ -359,6 +370,22 @@ def run_sanctions_list(src, matcher, state):
     fsig = "|".join(src.get("text_filter", []))
     filtru_nou = state.get(fkey, "") != fsig
     state[fkey] = fsig
+    # 11.12.2026: variantele de nume / expresiile excluse ale unei persoane s-au schimbat (ex. fișa 42 completată):
+    # înregistrările care abia acum se potrivesc (sau nu se mai potrivesc) NU sunt desemnări noi sau radieri
+    skey = "listsig:" + src["key"]
+    cur_sig = {str(p["n"]): person_sig(p) for p in matcher.persons}
+    old_sig = state.get(skey) or cur_sig
+    changed = {n for n, sg in cur_sig.items() if n in old_sig and old_sig[n] != sg}
+    state[skey] = cur_sig
+    # OFAC: numerele înregistrărilor cresc; o înregistrare veche (număr ≤ maximul văzut) nu e o desemnare nouă
+    mkey = "listmax:" + src["key"]
+    nums = [list_num(x) for x in all_ids if list_num(x)]
+    prev_max = state.get(mkey)
+    if nums:
+        state[mkey] = max(nums + [prev_max or 0])
+    okey = "listom:" + src["key"]
+    seen_om = state.get(okey)
+    state[okey] = sorted(set(seen_om or []) | set(homonyms))
     if prev is None:
         return [], f"{len(keep)} înregistrări relevante (instantaneu inițial, nimic publicat)"
 
@@ -372,24 +399,150 @@ def run_sanctions_list(src, matcher, state):
             if rid in by_text and filtru_nou:
                 first_read += 1  # filtru de text abia pornit: desemnare existentă, nu noutate
                 continue
+            if r["persons"] and any(str(n) in changed for n in r["persons"]):
+                first_read += 1  # potrivire nouă după schimbarea variantelor de nume: nu e o desemnare nouă
+                continue
             d = list_date(r.get("date"))
             if d and (dt.date.today() - d).days > max_days:
                 old += 1  # desemnare veche apărută abia acum în potriviri: doar în instantaneu
+                continue
+            if not d and prev_max and list_num(rid) and list_num(rid) <= prev_max:
+                old += 1  # înregistrare existentă de mult în listă (OFAC), abia acum potrivită: nu e desemnare nouă
                 continue
             events.append(("ADĂUGARE", src, r, None))
         elif list_fingerprint(prev[rid]) != r["hash"]:
             events.append(("MODIFICARE", src, r, prev[rid]))
     for rid, r in prev.items():
         if rid not in keep:
+            if rid in all_ids:
+                continue  # înregistrarea e încă în listă, doar nu se mai potrivește (omonim scos): nu e o radiere
             if r.get("persons") and not any(str(n) in cur_p for n in r["persons"]):
                 continue  # persoana nu mai e urmărită (sau expresie exclusă): nu e o radiere din listă
             if filtru_nou and not r.get("persons"):
                 continue  # filtrul s-a schimbat: înregistrarea nu mai e selectată, nu e o radiere din listă
             events.append(("ELIMINARE", src, r, None))
+    for ev in events:  # potrivire doar după nume, fără dată a nașterii de comparat: doar în ciorne
+        if ev[2]["id"] in unconf:
+            ev[2]["_neconfirmat"] = unconf[ev[2]["id"]]
+    out = fmt_list_events(events, matcher)
+    if seen_om is not None:  # omonimi văzuți prima dată: un semnal în ciorne (nu se publică, nu intră în dosar)
+        for rid, (r, hom) in homonyms.items():
+            if rid not in seen_om:
+                out.append(fmt_homonym(src, r, hom, matcher))
+    for r in keep.values():
+        r.pop("_neconfirmat", None)
     note = f"{len(keep)} relevante, {len(events)} schimbări"
     if first_read or old:
         note += f" ({first_read} la prima citire a unor entități noi, {old} desemnări mai vechi de {max_days} zile: nepublicate)"
-    return fmt_list_events(events, matcher), note
+    if homonyms:
+        note += f"; {len(homonyms)} omonimi ignorați (altă dată a nașterii)"
+    return out, note
+
+
+# ───────────── identitatea în listele de sancțiuni (11.12.2026, după eroarea Kalinin) ─────────────
+_MON = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
+
+
+def parse_dobs(text):
+    """Toate datele (an, lună|None, zi|None) dintr-un text: 1977-02-16, 16.02.1977, 16/02/1977, 16 Feb 1977, Feb 1977, 1977."""
+    out, t = set(), str(text or "")
+    for y, mo, d in re.findall(r"\b(\d{4})-(\d{2})-(\d{2})\b", t):
+        out.add((int(y), int(mo), int(d)))
+    t = re.sub(r"\b\d{4}-\d{2}-\d{2}\b", " ", t)
+    for d, mo, y in re.findall(r"\b(\d{1,2})[./](\d{1,2})[./](\d{4})\b", t):
+        out.add((int(y), int(mo), int(d)))
+    t = re.sub(r"\b\d{1,2}[./]\d{1,2}[./]\d{4}\b", " ", t)
+    for d, mo, y in re.findall(r"\b(?:(\d{1,2}) )?([A-Za-z]{3})[a-z]* (\d{4})\b", t):
+        if mo.lower() in _MON:
+            out.add((int(y), _MON[mo.lower()], int(d) if d else None))
+    t = re.sub(r"\b(?:\d{1,2} )?[A-Za-z]{3}[a-z]* \d{4}\b", " ", t)
+    for y in re.findall(r"\b(19\d{2}|20[0-2]\d)\b", t):
+        out.add((int(y), None, None))
+    return out
+
+
+def record_dobs(r):
+    """Datele nașterii dintr-o înregistrare de listă (OFAC: „DOB …” din observații; UE: „nașteri”; Canada: „dob”)."""
+    det = r.get("details") or {}
+    out = set()
+    for seg in re.findall(r"\bDOB ([^;]+)", str(det.get("observații", ""))):
+        out |= parse_dobs(seg)
+    for b in det.get("nașteri") or []:
+        out |= parse_dobs(b)
+    out |= parse_dobs(r.get("dob", ""))
+    return out
+
+
+_BIRTHS = {}
+
+
+def person_births(p):
+    """Data nașterii din fișa persoanei (data/persons/<id>.json, câmpul birth_date; sau „birth_date” din persons.json)."""
+    key = p.get("id") or str(p.get("n"))
+    if key not in _BIRTHS:
+        txt = p.get("birth_date") or ""
+        path = os.path.join(HERE, "data", "persons", f"{p.get('id', '')}.json")
+        if not txt and p.get("id") and os.path.exists(path):
+            txt = (load_json(path, {}) or {}).get("birth_date") or ""
+        _BIRTHS[key] = {x for x in parse_dobs(txt) if x[1]}  # doar date complete (ziua/luna), nu ani izolați din text
+    return _BIRTHS[key]
+
+
+def same_birth(a, b):
+    return a[0] == b[0] and (a[1] is None or b[1] is None or (a[1] == b[1] and (a[2] is None or b[2] is None or a[2] == b[2])))
+
+
+def list_identity(r, hits, matcher):
+    """Verifică persoanele potrivite după nume cu data nașterii. Întoarce (păstrate, neconfirmate, omonimi).
+    Organizațiile (O…) nu au dată a nașterii: rămân ca înainte."""
+    rd = record_dobs(r)
+    keep, unc, hom = [], [], []
+    for n in hits:
+        p = next((x for x in matcher.persons if x["n"] == n), None)
+        if p is None or str(n).startswith("O"):
+            keep.append(n)
+            continue
+        if not rd:
+            keep.append(n)
+            if str((r.get("details") or {}).get("tip", "")).lower() == "individual":
+                unc.append(n)  # persoană fizică pe lista SUA fără dată a nașterii: doar după nume, de verificat
+            continue
+        pb = person_births(p)
+        if not pb:
+            keep.append(n)
+            unc.append(n)
+        elif any(same_birth(a, b) for a in rd for b in pb):
+            keep.append(n)
+        else:
+            hom.append(n)
+    return keep, unc, hom
+
+
+def person_sig(p):
+    return digest({"v": sorted(p.get("variants") or []), "e": sorted(p.get("excluse_text") or [])})
+
+
+def list_num(rid):
+    m_ = re.fullmatch(r"OFAC-(\d+)", rid or "")
+    return int(m_.group(1)) if m_ else 0
+
+
+def _fmt_dobs(ds):
+    return ", ".join(sorted(f"{d:02d}.{mo:02d}.{y}" if d else (f"{mo:02d}.{y}" if mo else str(y)) for y, mo, d in ds)) or "necunoscută"
+
+
+def fmt_homonym(src, r, hom, matcher):
+    """Mesaj pentru canalul de ciorne: un nume din registru apare în listă, dar data nașterii diferă (omonim)."""
+    flag, country, _, _, short = list_meta(src)
+    who = "; ".join(f"{matcher.name_of(n)} (fișa: n. {_fmt_dobs(person_births(next(x for x in matcher.persons if x['n'] == n)))})"
+                    for n in hom)
+    name = _clean_name((r.get("names") or ["?"])[0])
+    url = r.get("url") or ""
+    link = f'<a href="{esc(url)}">{esc(name)}</a>' if url else esc(name)
+    return {"type": "list", "persons": [], "quiet": "identitate",
+            "text": f"{flag} <b>Omonim ignorat în {esc(short)}</b>\n{link}, n. {esc(_fmt_dobs(record_dobs(r)))}, "
+                    f"are același nume ca {esc(who)}. Data nașterii diferă, deci nu s-a publicat nimic. "
+                    "Dacă totuși e aceeași persoană, corectați data nașterii în fișă."}
 
 
 def _norm_names(names):
@@ -405,6 +558,8 @@ def list_fingerprint(r):
 
 
 LIST_PUBLISH_MAX_DAYS = 30
+# 11.12.2026: în canalul public doar știrile despre sancțiuni/dosare/restricții (config „canal_doar_sanctiuni”)
+CANAL_DOAR_SANCTIUNI = True
 # Steag, țară și denumirea listei, pentru textul narativ (se pot schimba din config: flag, country, authority, list_name)
 LIST_META = {
     "eu": ("🇪🇺", "UE", "Consiliul UE", "lista consolidată a sancțiunilor financiare a UE", "lista de sancțiuni a UE"),
@@ -444,7 +599,7 @@ def fmt_list_events(events, matcher):
     groups = {}
     for ev in events:
         kind, src, r, old = ev
-        groups.setdefault((kind, tuple(r.get("persons", []))), []).append(ev)
+        groups.setdefault((kind, tuple(r.get("persons", [])), bool(r.get("_neconfirmat"))), []).append(ev)
     return [fmt_list_event(g, matcher) for g in groups.values()]
 
 
@@ -494,22 +649,38 @@ def fmt_list_event(evs, matcher):
             "ELIMINARE": f"a scos {whom} din {short}"}[kind]
     title = f"{flag} <b>{esc(country)} {esc(verb)}</b>"
     url = next((e[2].get("url") for e in evs if e[2].get("url")), "") or src.get("page_url", "")
+    # 11.12.2026 (cerut de utilizatoare): ca în modelul „Monitor de securitate națională” — fără „Sursa:”,
+    # hyperlinkul pe cuvintele care spun faptul, autoritatea numită în text
+    def lk(words):
+        return f'<a href="{esc(url)}">{esc(words)}</a>' if url else esc(words)
+    authority = esc(auth or lname)
     if kind == "MODIFICARE":
         parts = []
         for e in evs:
             for x in list_change(e[3] or {}, e[2]):
                 if x not in parts:
                     parts.append(x)
-        desc = ("În înregistrare " + ", ".join(parts[:3]) + ".") if parts else "Înregistrarea a fost actualizată."
+        desc = (f"În {lk('înregistrarea oficială')} " + esc(", ".join(parts[:3])) + ".") if parts else \
+            f"{authority} a {lk('actualizat înregistrarea')}."
     elif kind == "ADĂUGARE":
-        desc = ("Este o desemnare nouă" if len(evs) == 1 else f"Sunt {len(evs)} desemnări noi") + (
-            "." if who else (" legată de Republica Moldova; nu este încă în registru." if any(e[2].get("md") for e in evs)
-                             else " într-un regim urmărit pentru Republica Moldova; nu este încă în registru."))
+        desc = (f"{authority} a anunțat {lk('o desemnare nouă') if len(evs) == 1 else lk(f'{len(evs)} desemnări noi')}") + (
+            "." if who else (", legată de Republica Moldova; persoana nu este încă în registru."
+                             if any(e[2].get("md") for e in evs)
+                             else ", într-un regim urmărit pentru Republica Moldova; nu este încă în registru."))
     else:
-        desc = "Înregistrarea nu mai figurează în listă." if len(evs) == 1 else f"{len(evs)} înregistrări nu mai figurează în listă."
-    srcname = esc(auth or lname)
-    srcl = f'Sursa: <a href="{esc(url)}">{srcname}</a>.' if url else f"Sursa: {srcname}."
-    return {"type": "list", "persons": r.get("persons", []), "text": f"{title}\n{desc} {srcl}",
+        desc = (f"Înregistrarea {lk('nu mai figurează')} în lista publicată de {authority}." if len(evs) == 1
+                else f"{len(evs)} înregistrări {lk('nu mai figurează')} în lista publicată de {authority}.")
+    quiet = False
+    if any(e[2].get("_neconfirmat") for e in evs):
+        # potrivire doar după nume: lista nu are data nașterii, sau fișa nu o are; nu se publică până la verificare
+        quiet = "identitate"
+        pb = set()
+        for n in r.get("persons", []):
+            p = next((x for x in matcher.persons if x["n"] == n), None)
+            pb |= person_births(p) if p else set()
+        desc += (f"\n⚠️ <i>De verificat: potrivire doar după nume (în listă: n. {esc(_fmt_dobs(record_dobs(r)))}; "
+                 f"în fișă: {esc(_fmt_dobs(pb))}). Nu s-a publicat în canal.</i>")
+    return {"type": "list", "persons": r.get("persons", []), "text": f"{title}\n{desc}", "quiet": quiet,
             "item": {"title": f"{src['label']}: {kind.lower()} ({'; '.join(names[:1])})",
                      "link": url, "outlet": src["label"], "names": names[:3],
                      "pub": dt.datetime.now(dt.timezone.utc).isoformat(), "primary": [url] if url else []}}
@@ -915,6 +1086,11 @@ def run_rss(src, matcher, state):
                 # 04.12: entitate monitorizată doar pentru legături (ex. Adunarea Populară a Găgăuziei): activitatea ei
                 # obișnuită rămâne în dosar; în canal doar știrile despre sancțiuni/dosare sau cu o persoană din registru
                 quiet = True
+            if (not quiet and hits and CANAL_DOAR_SANCTIUNI and not src.get("publish_all")
+                    and not sanctions_related(blob, src.get("keywords") if tg else None)):
+                # 11.12.2026 (cerut de utilizatoare, după știrea despre învestirea bașcanului): în canal DOAR știrile
+                # despre sancțiuni, dosare, procese, restricții; restul (inclusiv „interes național”) doar în dosare
+                quiet = True
             translate_item(state, it)
             if tg and pn.get("owner"):
                 it["tg_owner"] = pn["owner"]
@@ -1176,6 +1352,7 @@ def onest_clean(text, limit=None):
     t = _EMOJI.sub(" ", t)
     t = "".join(ch for ch in t if unicodedata.category(ch) not in ("So", "Sk", "Co", "Cs", "Cf"))
     t = re.sub(r"(?<!\w)#\w+", " ", t)
+    t = re.sub(r"[{}]", "", t)  # 11.12.2026: „}” rătăcit din răspunsul JSON al modelului
     t = re.sub(r"([!?])\1+", r"\1", t)
     t = re.sub(r"\s+", " ", t).strip(" |·•—–-:,;")
     letters = [c for c in t if c.isalpha()]
@@ -1637,7 +1814,7 @@ def group_icon(g):
     return max(real, key=real.count) if real else "👤"
 
 
-def news_link(e, matcher, label=None, inside=False):
+def news_link(e, matcher, label=None, inside=False, unverified=True):
     """Hyperlinkul unei știri, pe numele publicației (sau pe `label`), cu marcajele care trebuie să rămână vizibile.
     `inside`: linkul stă deja într-o paranteză, deci marcajele vin după virgulă, nu în altă paranteză."""
     it = e["item"]
@@ -1645,7 +1822,7 @@ def news_link(e, matcher, label=None, inside=False):
     outlet = (it.get("outlet") or source_outlet(it["title"]) or domain(url)).replace("Telegram · ", "")
     if label is None:
         label = "canalul propriu de Telegram" if it.get("tg_owner") else outlet
-    marks = ([STATE_MEDIA_LABEL] if state_media(outlet, url) else []) + (["neverificat"] if it.get("tg") else [])
+    marks = ([STATE_MEDIA_LABEL] if state_media(outlet, url) else []) + (["neverificat"] if it.get("tg") and unverified else [])
     tag = "".join((f", <i>{x}</i>" if inside else f" <i>({x})</i>") for x in marks)
     return f'<a href="{esc(url)}">{esc(label)}</a>{tag}'
 
@@ -1861,7 +2038,7 @@ def subject_html(text, idx_events, matcher):
         out.append(esc(fix_names(text[pos:mm.start()])))
         k = int(mm.group(2))
         if k in idx_events and k not in used:
-            out.append(news_link(idx_events[k], matcher, fix_names(mm.group(1).strip())))
+            out.append(news_link(idx_events[k], matcher, fix_names(mm.group(1).strip()), unverified=False))
             used.append(k)
         else:
             out.append(esc(fix_names(mm.group(1))))
@@ -1941,15 +2118,15 @@ def subject_fallback(news, matcher, n=4):
         title = onest_title(it, 110)
         desc = it.get("onest_desc") or ""
         if desc:
-            body = _sentence_with_link(esc(desc), news_link(e, matcher, inside=True))
+            body = _sentence_with_link(esc(desc), news_link(e, matcher, inside=True, unverified=False))
         else:
-            body = news_link(e, matcher, title.rstrip(".")) + "."
+            body = news_link(e, matcher, title.rstrip("."), unverified=False) + "."
         out.append({"emoji": group_icon(g) if group_icon(g) != "👤" else "📌",
                     "titlu": group_title(g, matcher), "html": body, "events": [e]})
     return out
 
 
-def monitor_message(events, header, footer, matcher, subjects, rav=None, limit=None):
+def monitor_message(events, header, footer, matcher, subjects, rav=None, limit=None, rest_line=False):
     """Mesajul în formatul „Monitor”: antet, modificările din listele oficiale, subiectele, Evaluare RAV, nota.
     Ținta: să încapă în legenda fotografiei (TG_CAPTION_LIMIT), ca imaginea și textul să fie un singur mesaj.
     Dacă nu încape, ultimele subiecte devin „… și încă N noutăți pe site”; RAV rămâne (ca în model)."""
@@ -1967,7 +2144,7 @@ def monitor_message(events, header, footer, matcher, subjects, rav=None, limit=N
         blocks += [f"{s['emoji']} <b>{esc(s['titlu'])}</b>\n{s['html']}" for s in subjects[:k]]
         shown = {id(e) for s in subjects[:k] for e in s["events"]}
         left = sum(1 for e in news if id(e) not in shown)
-        if left:
+        if left and rest_line:  # 11.12.2026: implicit fără „➕ Încă N noutăți” (modelul nu îl are); rămân pe site
             blocks.append(f"➕ <i>Încă {left} {'noutate' if left == 1 else 'noutăți'} pe site, în dosarele persoanelor.</i>")
         if tail and with_rav:
             blocks.append(tail)
@@ -2675,8 +2852,8 @@ def record_mentions(events, matcher):
     os.makedirs(os.path.join(DATA, "mentiuni"), exist_ok=True)
     touched = set()
     for e in events:
-        if e["type"] not in ("news", "list") or not e.get("persons"):
-            continue
+        if e["type"] not in ("news", "list") or not e.get("persons") or e.get("quiet") == "identitate":
+            continue  # 11.12.2026: identitatea neconfirmată în liste nu intră în dosar până la verificare
         it = e["item"]
         for n in e["persons"]:
             pid = person_id(matcher, n)
@@ -4182,6 +4359,8 @@ def main():
     TZ = ZoneInfo(cfg.get("timezone", "Europe/Chisinau"))
     global LIST_PUBLISH_MAX_DAYS
     LIST_PUBLISH_MAX_DAYS = cfg.get("list_publish_max_days", LIST_PUBLISH_MAX_DAYS)
+    global CANAL_DOAR_SANCTIUNI
+    CANAL_DOAR_SANCTIUNI = cfg.get("canal_doar_sanctiuni", True)
     persons = load_json(a.persons, [])
     state = load_json(a.state, {})
     admin_id = fix_chat_id(os.environ.get("TELEGRAM_ADMIN_CHAT_ID") or cfg.get("admin_chat_id"))
@@ -4251,6 +4430,21 @@ def main():
             if "litigiul dintre două mitropolii" in r.get("title", "") and r.get("persons") == [17]:
                 r["persons"] = []
         state["reparatii"].append("repar-20261209-mitropolii")
+    # 11.12.2026: cei doi omonimi „KALININ” de pe lista SUA (n. 1983, id 50294; n. 1974, id 50949) au fost trecuți greșit
+    # în dosarul fișei 42 (Alexandr Kalinin, n. 16.02.1977); îi scoatem o singură dată
+    if "repar-20261211-kalinin" not in state["reparatii"]:
+        try:
+            _bad = ("Details.aspx?id=50294", "Details.aspx?id=50949")
+            _pth = os.path.join(DATA, "mentiuni", "42-alexandr-kalinin.json")
+            _lst = load_json(_pth, None)
+            if _lst is not None:
+                _new = [x for x in _lst if not any(b in (x.get("link") or "") for b in _bad)]
+                if len(_new) != len(_lst):
+                    save_json(_pth, _new)
+                    write_mentions_md("42-alexandr-kalinin", "Alexandr Kalinin", _new)
+            state["reparatii"].append("repar-20261211-kalinin")
+        except Exception as e:  # noqa: BLE001
+            print(f"⚠ Reparația Kalinin: {e}", file=sys.stderr)
     only = set(a.only.split(",")) if a.only else None
     all_events, report = [], []
     for src in cfg.get("sources", []):
@@ -4362,6 +4556,13 @@ def main():
     stamp = local().strftime("%d.%m.%Y %H:%M")
     footer = "\n\n<i>" + esc(cfg.get("footer", "")) + "</i>" if cfg.get("footer") else ""
     order = {"list": 0, "page": 1, "auto": 2, "news": 3}
+    ident = [e for e in all_events if e.get("quiet") == "identitate"]
+    if ident:  # 11.12.2026: potriviri din liste cu identitate neconfirmată / omonimi: doar în canalul de ciorne
+        msg = "🔎 <b>Liste de sancțiuni: de verificat (nepublicat în canal)</b>\n\n" + "\n\n".join(e["text"] for e in ident)
+        if admin:
+            admin.send(msg)
+        else:
+            print(re.sub(r"<[^>]+>", "", msg))
     found = [e for e in all_events if e.get("quiet") == "descoperit"]
     if found and admin:  # canalele descoperite automat: doar în canalul de ciorne, până le aprobați
         admin.send(discovered_message(found, matcher))
@@ -4380,7 +4581,10 @@ def main():
             img = image_page([e["item"].get("article") or e["item"].get("link") for e in all_events if e["type"] == "news"])
             if monitor_fmt:  # antetul ca la Monitorul de securitate: „⚖️ Monitorul sancțiunilor RM · 11.12.2026”
                 header = f"⚖️ <b>{esc(cfg.get('titlu_canal', 'Monitorul sancțiunilor RM'))}</b> · {local():%d.%m.%Y}"
-                text = monitor_message(all_events, header, footer, matcher, subjects, run_rav)
+                # 11.12.2026 (cerut de utilizatoare): ca în modelul „Monitor de securitate națională” — fără nota de final
+                # și fără „➕ Încă N noutăți” (config „nota_final_canal”, „rest_pe_site_canal” le readuc)
+                text = monitor_message(all_events, header, footer if cfg.get("nota_final_canal", False) else "",
+                                       matcher, subjects, run_rav, rest_line=cfg.get("rest_pe_site_canal", False))
                 img_groups = [{"events": s["events"]} for s in subjects] + news_groups(
                     [e for e in all_events if e["type"] == "news"])
             else:
