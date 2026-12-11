@@ -1,0 +1,34 @@
+{
+  "n": "O27",
+  "id": "O27-partidul-regiunilor-din-moldova",
+  "name": "Partidul Regiunilor din Moldova",
+  "variants": [
+    "Partidul Regiunilor din Moldova",
+    "Partidului Regiunilor din Moldova",
+    "Partidul Regiunilor",
+    "Partidului Regiunilor",
+    "Party of Regions of Moldova",
+    "Партия регионов Молдовы",
+    "Партии регионов Молдовы",
+    "Партия регионов Молдавии"
+  ],
+  "category": "Partid politic",
+  "summary": "Partid politic pro-rus fondat în 2011 de Mihail Formuzal și condus din 2016 de Alexandr Kalinin, sancționat de UE, Elveția, Canada și Ucraina. Rezultate electorale marginale (0,09% în 2021). Activitatea i-a fost limitată în 2024, iar la 17.04.2025 Judecătoria Bălți a dispus dizolvarea lui pentru nedepunerea rapoartelor financiare.",
+  "organizatie": true,
+  "conex": true,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Party_of_Regions_of_Moldova",
+    "http://www.e-democracy.md/parties/pr/",
+    "https://moldova.europalibera.org/a/partidul-regiunilor/31320397.html",
+    "http://alegeri.md/w/Lista_candida%C8%9Bilor_Partidului_Regiunilor_din_Moldova_la_alegerile_parlamentare_din_2021",
+    "https://www.rferl.org/a/moldova-kalinin-russia-kremlin-depose-president-sandu/32735981.html",
+    "https://moldova.europalibera.org/a/partidul-regiunilor-electorala-europa-libera-moldova/31341565.html",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1046",
+    "https://moldova.europalibera.org/a/ue-a-adoptat-sanctionarea-lui-tauber-si-compania-pentru-destabilizarea-r-moldova-/32435571.html",
+    "https://www.zdg.md/stiri/politic/activitatea-partidului-regiunilor-a-carui-presedinte-este-cercetat-penal-pentru-sustinerea-razboiului-purtat-de-federatia-rusa-in-ucraina-va-fi-suspendata-pentru-trei-luni-motivul-invocat-de-cec/",
+    "https://www.zdg.md/stiri/partidul-regiunilor-din-moldova-al-carui-presedinte-este-cercetat-penal-pentru-sustinerea-razboiului-purtat-de-federatia-rusa-in-ucraina-ar-putea-fi-dizolvat/",
+    "https://radiomoldova.md/p/50403",
+    "https://newsmaker.md/ro/partidul-lui-alexandr-kalinin-ar-putea-fi-dizolvat-judecatoria-balti-a-emis-o-hotarare-in-acest-sens"
+  ],
+  "registry_edition": "11.12.2026"
+}

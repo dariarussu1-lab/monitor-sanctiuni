@@ -1153,6 +1153,53 @@
    "auto": false,
    "since": "2026-12-10",
    "aprobat": true
+  },
+  {
+   "name": "Partidul Regiunilor din Moldova",
+   "variants": [
+    "Partidul Regiunilor din Moldova",
+    "Partidului Regiunilor din Moldova",
+    "Partidul Regiunilor",
+    "Partidului Regiunilor",
+    "Party of Regions of Moldova",
+    "Партия регионов Молдовы",
+    "Партии регионов Молдовы",
+    "Партия регионов Молдавии"
+   ],
+   "cautare": [
+    "Partidul Regiunilor din Moldova",
+    "Партия регионов Молдовы"
+   ],
+   "context_required": [
+    "moldov",
+    "молдов",
+    "kalinin",
+    "калинин",
+    "balti",
+    "бельц",
+    "chisin",
+    "кишин",
+    "cec",
+    "цик",
+    "formuzal",
+    "формузал",
+    "gagauz",
+    "гагауз"
+   ],
+   "propus": "2026-12-11",
+   "linked_to": [
+    "Alexandr Kalinin"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 11.12.2026: organizație monitorizată (meniul „Organizații”)."
+   ],
+   "articole": [],
+   "n": "O27",
+   "id": "O27-partidul-regiunilor-din-moldova",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-11",
+   "aprobat": true
   }
  ],
  "propuse": [
