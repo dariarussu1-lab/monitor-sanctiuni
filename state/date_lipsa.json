@@ -644,7 +644,8 @@
   "7c6ef66dac675a",
   "bc658faa4553a4",
   "4f6b86b1e757c6",
-  "2a06e187f1791f"
+  "2a06e187f1791f",
+  "e6e98041465b60"
  ],
  "propuneri": {
   "p800001": {
@@ -993,7 +994,7 @@
    "cheie": "e6e98041465b60",
    "msg": 191,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nLocul nașterii: <b>Chișinău, Republica Moldova</b>\n📎 Sursa: <a href=\"https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=OJ:L_202501435\">Decizia (PESC) 2025/1435 a Consiliului – EUR-Lex</a> · Claude + web\n<i>„Locul nașterii: Chișinău, Republica Moldova”</i>\n⚠️ Pagina sursei nu a putut fi deschisă automat (sau nu conține citatul): verifică linkul înainte de „Aprob”.\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:03+02:00",
    "rec": {
     "id": "22-alexandru-beschieru",
@@ -1007,7 +1008,9 @@
     "pagina_deschisa": true,
     "cheie": "e6e98041465b60",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-11T15:06+02:00",
+   "de": "Purple_venom"
   },
   "p800017": {
    "cheie": "1db58303df4147",
