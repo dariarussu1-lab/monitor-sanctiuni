@@ -5378,12 +5378,16 @@
  "45-inna-linnik": [
   {
    "data": "07.12.2023",
-   "text": "Este inclusă în anexa 1 (poziția 180) a Decretului Președintelui Ucrainei nr. 813/2023, care pune în aplicare decizia CNSA din 07.12.2023 privind sancțiunile speciale personale (blocarea activelor și alte restricții, pe termen de cinci ani). Decretul nu publică o motivare individuală.",
+   "text": "Este inclusă în anexa 1 (poziția 180) a Decretului Președintelui Ucrainei nr. 813/2023, care pune în aplicare decizia CNSA din 07.12.2023 privind sancțiunile speciale personale (blocarea activelor și alte 23 de măsuri, pe termen de cinci ani, până la 07.12.2028). Decretul nu publică o motivare individuală.",
    "acuzare": false,
    "surse": [
     {
      "titlu": "Decretul Președintelui Ucrainei nr. 813/2023",
      "url": "https://www.president.gov.ua/documents/8132023-49165"
+    },
+    {
+     "titlu": "Registrul de stat al sancțiunilor — extras DRS-987ae1ae-236b-4707-8ef8-6a117efebbc9 (11.12.2026)",
+     "url": "https://drs.nsdc.gov.ua/"
     }
    ]
   },
