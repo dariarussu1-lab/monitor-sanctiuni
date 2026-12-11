@@ -1382,6 +1382,18 @@ def fila():
     if os.path.exists(fav):
         shutil.copyfile(fav, os.path.join(OUT, "favicon.png"))
         icon = '<link rel="icon" type="image/png" href="/favicon.png">'
+    # manifest de aplicație: Chrome o instalează ca aplicație (fără bara de sus), nu ca simplă scurtătură
+    manifest = {"name": "Monitor sancțiuni RM", "short_name": "Fidelis Patriae", "start_url": "/", "scope": "/", "id": "/",
+                "display": "standalone", "display_override": ["window-controls-overlay", "standalone"],
+                "background_color": "#0f172a", "theme_color": "#0f172a", "lang": "ro",
+                "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+                          {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+                          {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
+    for n in (192, 512):
+        shutil.copyfile(os.path.join(SITE, "icon-%d.png" % n), os.path.join(OUT, "icon-%d.png" % n))
+    open(os.path.join(OUT, "manifest.webmanifest"), "w", encoding="utf-8").write(json.dumps(manifest, ensure_ascii=False))
+    icon += ('<link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials"><meta name="theme-color" content="#0f172a">'
+             '<style>@media (display-mode:window-controls-overlay){body{padding-top:env(titlebar-area-height,0px)}}</style>')
     for root, _, files in os.walk(OUT):
         for fn in files:
             if not fn.endswith(".html"):
