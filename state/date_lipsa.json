@@ -656,7 +656,8 @@
   "ebfc58c637594f",
   "3b705e2a735ebf",
   "7b6fbef0310d53",
-  "118a5d521c9a9c"
+  "118a5d521c9a9c",
+  "c18e1e48b7937a"
  ],
  "propuneri": {
   "p800001": {
@@ -1369,7 +1370,7 @@
    "cheie": "c18e1e48b7937a",
    "msg": 228,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nSursă nouă: <a href=\"https://data.europa.eu/apps/eusanctionstracker/subjects/177590\">https://data.europa.eu/apps/eusanctionstracker/subjects/177590</a>\n📎 Sursa: <a href=\"https://data.europa.eu/apps/eusanctionstracker/subjects/177590\">data.europa.eu</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:35+02:00",
    "rec": {
     "camp": "sursa",
@@ -1382,7 +1383,9 @@
     "cheie": "c18e1e48b7937a",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "227"
+   "raspuns_la": "227",
+   "decis": "2026-12-11T15:35+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
