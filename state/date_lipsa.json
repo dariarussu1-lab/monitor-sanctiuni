@@ -659,7 +659,8 @@
   "118a5d521c9a9c",
   "c18e1e48b7937a",
   "d9bb77c365f154",
-  "b262886a6e5ea1"
+  "b262886a6e5ea1",
+  "0057e6e25d73c9"
  ],
  "propuneri": {
   "p800001": {
@@ -1440,7 +1441,7 @@
    "cheie": "0057e6e25d73c9",
    "msg": 233,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nSursă nouă: <a href=\"https://gov.md/sites/default/files/media/documents/2025-07/Decizia%20CIS%20nr.%207_consolidat%C4%83.pdf\">https://gov.md/sites/default/files/media/documents/2025-07/Decizia%20CIS%20nr.%207_consoli</a>\n📎 Sursa: <a href=\"https://gov.md/sites/default/files/media/documents/2025-07/Decizia%20CIS%20nr.%207_consolidat%C4%83.pdf\">gov.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:37+02:00",
    "rec": {
     "camp": "sursa",
@@ -1453,7 +1454,9 @@
     "cheie": "0057e6e25d73c9",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "231"
+   "raspuns_la": "231",
+   "decis": "2026-12-11T15:38+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
