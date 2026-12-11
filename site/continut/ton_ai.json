@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "7f8bb776c8aa",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-11 05:25 UTC",
+ "_actualizat": "2026-12-11 10:20 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -801,6 +801,17 @@
   ],
   "narative": []
  },
+ "https://mlive.md/2026/12/asa-se-formeaza-majoritatea-in-adunarea-populara-a-gagauziei-dudnic-nu-a-reusit-sa-plece-din-chisinau-dupa-un-control-suplimentar-la-aeroport/": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://mlive.md/2026/12/chisinaul-cere-interpolului-sa-l-dea-in-cautare-internationala-pe-iurie-leanca/": {
   "ton": "neg",
   "incredere": 0.85,
@@ -1474,6 +1485,14 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/societate/fostul-politist-gheorghe-cavcaliuc-si-a-gasit-un-nou-domeniu-de-activitate-in-marea-britanie": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/societate/iurie-leanca-a-plecat-din-tara-cu-aproape-doua-saptamini-inainte-de-condamnare?prev": {
   "ton": "neg",
   "incredere": 0.8,
@@ -2129,6 +2148,24 @@
   ],
   "narative": []
  },
+ "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=50294": {
+  "ton": "poz",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=50949": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54628": {
   "ton": "neg",
   "incredere": 0.85,
@@ -2399,6 +2436,14 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/Ungureanu112/51070": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/Victoria_Furtuna/2209": {
   "ton": "poz",
   "incredere": 0.7,
@@ -2460,6 +2505,14 @@
   "subiecte": [
    "Politic",
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://t.me/agoramd/43023": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -2549,6 +2602,18 @@
    "Altele"
   ],
   "narative": []
+ },
+ "https://t.me/alexeilungu/7664": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": [
+   "Narativ anti-NATO",
+   "Promovarea narativelor pro-Kremlin"
+  ]
  },
  "https://t.me/beltskienovosti/23461": {
   "ton": "poz",
@@ -2765,6 +2830,14 @@
    "Promovarea narativelor pro-Kremlin",
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/canal5ru/78532": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
  },
  "https://t.me/dragosgalbur/4664": {
   "ton": "neg",
@@ -3173,6 +3246,14 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7137": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -3346,11 +3427,28 @@
   ],
   "narative": []
  },
+ "https://t.me/newsmakerlive/75531": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/nokta_live/57456": {
   "ton": "neu",
   "incredere": 0.7,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/nokta_live/57619": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
@@ -3447,6 +3545,14 @@
   "subiecte": [
    "Politic",
    "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/realmorarinews/29296": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -3571,6 +3677,14 @@
  "https://t.me/rusputnikmd_2/53245": {
   "ton": "neu",
   "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/rusputnikmd_2/53510": {
+  "ton": "neu",
+  "incredere": 0.6,
   "subiecte": [
    "Politic"
   ],
@@ -3734,6 +3848,30 @@
   "incredere": 0.95,
   "subiecte": [
    "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118210": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118214": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Meteo"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118220": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -4308,6 +4446,15 @@
   "subiecte": [
    "Alegeri",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://unimedia.info/ro/news/86cb6a500e97c85a/irina-vlah-despre-posibile-viitoare-coalitii-nu-vad-obstacole-de-neinvins-intrebarea-este-cu-ce-scop": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },

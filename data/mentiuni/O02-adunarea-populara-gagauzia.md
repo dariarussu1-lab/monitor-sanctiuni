@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-11 | stire | [„Așa se formează majoritatea în Adunarea Populară a Găgăuziei”: Dudnic nu a reușit să plece din Chișinău după un control suplimentar la aeroport](https://mlive.md/2026/12/asa-se-formeaza-majoritatea-in-adunarea-populara-a-gagauziei-dudnic-nu-a-reusit-sa-plece-din-chisinau-dupa-un-control-suplimentar-la-aeroport/) | Mlive.md | — |
+| 2026-12-11 | telegram (neverificat) | [Alexandr Stoianoglo va depune jurământul și va prelua astăzi funcția de bașcan al Găgăuziei.](https://t.me/nokta_live/57619) | Telegram · Nokta | — |
 | 2026-12-10 | stire | [Alegerile pentru Adunarea Populară a Găgăuziei, validate. Noul legislativ regional se va întruni până pe 29 decembrie](https://moldova1.md/p/92373/alegerile-pentru-adunarea-populara-a-gagauziei-validate-noul-legislativ-regional-se-va-intruni-pana-pe-29-decembrie) | Moldova 1 | — |
 | 2026-12-10 | stire | [Când va fi ales președintele Adunării Populare a Găgăuziei și ce riscă eșecul votului](https://nokta.md/kogda-vyberut-spikera-narodnogo-sobraniya-gagauzii-i-chem-grozit-proval-golosovaniya/) | Nokta.md | — |
 | 2026-12-09 | telegram (neverificat) | [„Am făcut tot posibilul”: Președintele Adunării Populare a Găgăuziei, Valentin Gaidarji, despre rezultatele activității actualei legislaturi de deputați.](https://t.me/rusputnikmd_2/53245) | Telegram · Sputnik Moldova 2.0 | — |

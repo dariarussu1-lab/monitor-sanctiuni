@@ -1,11 +1,15 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-11 | telegram (neverificat) | [🆒 🔔 ❌ Gadi Eizenkot a devenit noul prim-ministru al Israelului, în locul lui Benjamin Netanyahu.](https://t.me/tirdea/118210) | Telegram · tirdea | — |
+| 2026-12-11 | telegram (neverificat) | [🆒 🔔 🔥 Câteva mii de oameni au fost evacuați în Maldive din cauza unui puternic ciclon tropical care a inundat străzile.](https://t.me/tirdea/118214) | Telegram · tirdea | — |
+| 2026-12-11 | telegram (neverificat) | [Îmi doresc foarte mult să merg la Paris, la civilizație. 😍 ☺️](https://t.me/tirdea/118220) | Telegram · tirdea | — |
+| 2026-12-11 | telegram (neverificat) | [⁉️ Ce s-a întâmplat? De ce împotriva?](https://t.me/canal5ru/78532) | Telegram · Канал5 | — |
 | 2026-12-10 | stire | [Bogdan Tîrdea a solicitat audierea ministrului Agriculturii privind liberalizarea pieței funciare și problemele din sectorul agricol](https://noi.md/md/politica/bogdan-tirdea-a-solicitat-audierea-ministrului-agriculturii-privind-liberalizarea-pietei-funciare-si-problemele-din-sectorul-agricol) | noi.md | — |
-| 2026-12-10 | telegram (neverificat) | ["Впереди ещё столько побед...". 🙂](https://t.me/tirdea/118191) | Telegram · tirdea | — |
+| 2026-12-10 | telegram (neverificat) | [„Sunt încă atât de multe victorii în față...” 🙂](https://t.me/tirdea/118191) | Telegram · tirdea | — |
 | 2026-12-10 | telegram (neverificat) | [Candidata la președinția Franței, Marine Le Pen, despre consecințele împovărătoare ale finanțării Ucrainei:](https://t.me/tirdea/118192) | Telegram · tirdea | — |
 | 2026-12-10 | telegram (neverificat) | [Slovenia intenționează să limiteze participarea ONG-urilor cu finanțare străină la alegeri. Consiliul Europei este îngrijorat.](https://t.me/tirdea/118196) | Telegram · tirdea | — |
 | 2026-12-10 | telegram (neverificat) | [Fostul viceprim-ministru Alexandru Muravschi a atras atenția asupra discrepanței dintre creșterea prețurilor și indexarea planificată a pensiilor.](https://t.me/tirdea/118198) | Telegram · tirdea | — |

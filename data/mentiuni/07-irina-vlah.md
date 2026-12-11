@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-11 | stire | [Irina Vlah, despre posibile viitoare coaliții: Nu văd obstacole de neînvins. Întrebarea este - cu ce scop?](https://unimedia.info/ro/news/86cb6a500e97c85a/irina-vlah-despre-posibile-viitoare-coalitii-nu-vad-obstacole-de-neinvins-intrebarea-este-cu-ce-scop) | Unimedia | — |
+| 2026-12-11 | telegram (neverificat) | [📌️ ️️️️️ În aceste momente, la Comrat, are loc ceremonia de învestire în funcție a bașcanului Alexandr Stoianoglo.](https://t.me/agoramd/43023) | Telegram · AGORA | — |
+| 2026-12-11 | telegram (neverificat) | [🔴 Premierul, deputații și ambasadorii: cine participă la ceremonia de învestire a lui Stoianoglo](https://t.me/realmorarinews/29296) | Telegram · Morari.news | — |
 | 2026-12-10 | stire | [Irina Vlah: «Oamenii au dreptul să știe de ce speranțele lor nu s-au îndreptățit»](https://noi.md/md/politica/irina-vlah-oamenii-au-dreptul-sa-stie-de-ce-sperantele-lor-nu-s-au-indreptatit) | noi.md | — |
 | 2026-12-10 | stire | [Irina Vlah, despre Stoianoglo: Noul bașcan are de înfruntat provocări mult mai mari](https://stiri.md/article/politica/irina-vlah-despre-stoianoglo-noul-bascan-are-de-infruntat-provocari-mult-mai-mari) | Stiri.md | — |
 | 2026-12-10 | telegram (neverificat) | [Partidul de guvernământ a transformat drepturile omului într-un privilegiu pentru susținătorii guvernării. Controlul politic asupra instanțelor de judecată, închiderea instituțiilo…](https://t.me/irinavlahofficial/4220) | Telegram · Irina Vlah | — |

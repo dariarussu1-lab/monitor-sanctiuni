@@ -1,12 +1,13 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-11 | stire | [Fostul polițist Gheorghe Cavcaliuc și-a găsit un nou domeniu de activitate în Marea Britanie](https://noi.md/md/societate/fostul-politist-gheorghe-cavcaliuc-si-a-gasit-un-nou-domeniu-de-activitate-in-marea-britanie) | noi.md | — |
 | 2026-12-10 | stire | [Gheorghe Cavcaliuc, angajat într-o firmă din elita juridică britanică](https://stiri.md/article/social/gheorghe-cavcaliuc-angajat-intr-o-firma-din-elita-juridica-britanica) | Stiri.md | — |
 | 2026-12-10 | stire | [Gheorghe Cavcaliuc, consultant într-o firmă de avocatură din Londra. Cu ce se ocupă fostul șef adjunct al IGP](https://www.independent.md/gheorghe-cavcaliuc-consultant-intr-o-firma-de-avocatura-din-londra-cu-ce-se-ocupa-fostul-sef-adjunct-al-igp/) | Independent | — |
 | 2026-12-10 | stire | [Gheorghe Cavcaliuc, cooptat în echipa unei firme britanice de avocatură incluse în clasamentul internațional The Legal 500](https://telegraph.md/gheorghe-cavcaliuc-cooptat-in-echipa-unei-firme-britanice-de-avocatura-incluse-in-clasamentul-international-the-legal-500/) | Telegraph.md | — |
 | 2026-12-10 | telegram (neverificat) | [Când sancțiunile sunt impuse la solicitarea adversarilor politici, și nu în baza unor probe solide, cine mai poate garanta respectarea statului de drept în Uniunea Europeană?](https://t.me/CAVCALIUC/5232) | Telegram · Lider PACE G.CAVCALIUC | — |
-| 2026-12-10 | telegram (neverificat) | [ДОСКА ПОЗОРА САНДУ/PAS](https://t.me/mirgagauzia/23252) | Telegram · Мир Гагаузии | — |
+| 2026-12-10 | telegram (neverificat) | [SANDU/PAS SHAME board](https://t.me/mirgagauzia/23252) | Telegram · Мир Гагаузии | — |
 | 2026-12-09 | telegram (neverificat) | [BREAKINGNEWS. Corupția rămâne o problemă în Republica Moldova, în pofida reformelor promovate de actuala guvernare, relevă raportul privind climatul investițional elaborat de Depar…](https://t.me/CAVCALIUC/5231) | Telegram · Lider PACE G.CAVCALIUC | — |

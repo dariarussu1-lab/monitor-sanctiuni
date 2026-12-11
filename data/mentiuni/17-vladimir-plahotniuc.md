@@ -1,12 +1,12 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-10 | stire | [UNInterviu cu Stanislav Pavlovschi despre situația din justiție, vetting, presiune publică, Plahotniuc, Leancă și CEDO: Orice proces trebuie să se bazeze strict pe probe și lege](https://unimedia.info/ro/news/711be6a021471b1c/uninterviu-cu-stanislav-pavlovschi-despre-situatia-din-justitie-vetting-presiune-publica-plahotniuc-leanca-si-cedo-orice-proces-trebuie-sa-se-bazeze-strict-pe-probe-si-lege.html) | Unimedia | — |
 | 2026-12-10 | telegram (neverificat) | [🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥](https://t.me/observatorul/17576) | Telegram · Observatorul | — |
-| 2026-12-10 | telegram (neverificat) | [ДОСКА ПОЗОРА САНДУ/PAS](https://t.me/mirgagauzia/23252) | Telegram · Мир Гагаузии | — |
+| 2026-12-10 | telegram (neverificat) | [SANDU/PAS SHAME board](https://t.me/mirgagauzia/23252) | Telegram · Мир Гагаузии | — |
 | 2026-12-09 | telegram (neverificat) | [📣 Déjà-vu din 2015 după protestul de duminică](https://t.me/realmorarinews/29158) | Telegram · Morari.news | — |
 | 2026-12-09 | telegram (neverificat) | [⚖️ Avocatul lui Plahotniuc reclamă probe discutabile și componența ilegală a completului de judecată](https://t.me/canal5_md/63682) | Telegram · Canal5 | — |
 | 2026-12-09 | telegram (neverificat) | [🤔️ Nu se lucrează nici pe dosarul Fraudei bancare, nici pe dosarul Uzurpării puterii în stat.](https://t.me/observatorul/17545) | Telegram · Observatorul | — |

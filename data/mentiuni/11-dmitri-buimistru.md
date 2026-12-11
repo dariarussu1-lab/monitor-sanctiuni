@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-11 | telegram (neverificat) | [„vchod” a fost găsit pe atracția, care este instalată pe piața principală a țării](https://t.me/latebuimistru/7137) | Telegram · Вечерний Буймистру | — |
 | 2026-12-10 | telegram (neverificat) | [Până acum, în cadrul liniei directe cu Putin, nu a fost rostit niciun cuvânt despre Moldova sau despre președinta Sandu.](https://t.me/mr_buimistr/2131) | Telegram · mr. Buimistr | — |
 | 2026-12-10 | telegram (neverificat) | [Potrivit statisticilor, moldovenii țin acasă circa 120 de miliarde de lei, care nu le aduc niciun venit](https://t.me/latebuimistru/7133) | Telegram · Вечерний Буймистру | — |
 | 2026-12-10 | telegram (neverificat) | [Locuitorii Moldovei au început să primească facturile pentru gaze din luna noiembrie, calculate la tariful majorat](https://t.me/latebuimistru/7134) | Telegram · Вечерний Буймистру | — |

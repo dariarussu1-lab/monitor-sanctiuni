@@ -1,13 +1,13 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-11 | stire | [Digestul de dimineață al „SP”: antipremiul lui Șor, declarația ZEL și numirea în Bălți](https://esp.md/ru/kaleydoskop/2026/12/11/utrenniy-daydzhest-sp-antipremiya-shoru-zayavlenie-sez-i-naznachenie-v-belcah) | СП - Бельцкий независимый портал | — |
 | 2026-12-10 | stire | [Campionul mondial al corupției: Ilan Șor. ”Astăzi, el permite Putinismul la cel mai grotesc nivel”](https://www.afaceri.news/campionul-mondial-al-coruptiei-ilan-sor-astazi-el-permite-putinismul-la-cel-mai-grotesc-nivel/) | afaceri.news | — |
 | 2026-12-10 | stire | [Ilan Șor, desemnat Omul Anului 2026 în Crima Organizată și Corupție, de o rețea internațională de jurnaliști, pentru sprijinirea Rusiei în eludarea sancțiunilor](https://cotidianul.md/44327/ilan-sor-desemnat-omul-anului-2026-in-crima-organizata-si-coruptie-de-o-retea-internationala-de-jurnalisti-pentru-sprijinirea-rusiei-in-eludarea-sanctiunilor/) | cotidianul.md | — |
-| 2026-12-10 | telegram (neverificat) | [ДОСКА ПОЗОРА САНДУ/PAS](https://t.me/mirgagauzia/23252) | Telegram · Мир Гагаузии | — |
+| 2026-12-10 | telegram (neverificat) | [SANDU/PAS SHAME board](https://t.me/mirgagauzia/23252) | Telegram · Мир Гагаузии | — |
 | 2026-12-09 | stire | [Ilan Şor, alături de Donald Trump. Ce îi leagă pe fugarul din Republica Moldova de preşedintele american](https://evz.ro/ilan-sor-alaturi-de-donald-trump-ce-ii-leaga-pe-fugarul-din-republica-moldova-de-presedintele-american.html) | Evenimentul Zilei | — |
 | 2026-12-09 | telegram (neverificat) | [Pe social media a fost scursă o corespondență dintre reprezentanții USAID și compania Meta, din care reiese că încă acum patru ani corporația a primit o listă cu organizații moldov…](https://t.me/alexeilungu/7646) | Telegram · Alexei Lungu | — |
 | 2026-12-09 | telegram (neverificat) | [Octombrie 2024: am arătat că, în plină campanie pentru prezidențiale și referendumul european, Șor a înființat cinci companii la Moscova, una dintre ele împreună cu Promsvyazbank (…](https://t.me/risemoldova/688) | Telegram · RISE Moldova | — |
