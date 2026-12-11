@@ -5378,15 +5378,26 @@
  "45-inna-linnik": [
   {
    "data": "07.12.2023",
-   "text": "Sancționată de Ucraina (CNSA) (813/2023); la propunerea: National Security and Defense Council.",
+   "text": "Este inclusă în anexa 1 (poziția 180) a Decretului Președintelui Ucrainei nr. 813/2023, care pune în aplicare decizia CNSA din 07.12.2023 privind sancțiunile speciale personale (blocarea activelor și alte restricții). Decretul nu publică o motivare individuală.",
    "acuzare": false,
    "surse": [
     {
-     "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+     "titlu": "Decretul Președintelui Ucrainei nr. 813/2023",
      "url": "https://www.president.gov.ua/documents/8132023-49165"
+    }
+   ]
+  },
+  {
+   "data": "13.12.2023",
+   "text": "Înregistrarea apare în baza consolidată OpenSanctions, din Registrul de stat al sancțiunilor al CNSA (cetățenie: Moldova și Rusia).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "OpenSanctions — Linnik Inna",
+     "url": "https://www.opensanctions.org/entities/NK-4wQhmJRArjhhbnHnp7YoMN/"
     },
     {
-     "titlu": "Ucraina (CNSA) — lista oficială",
+     "titlu": "Registrul de stat al sancțiunilor (CNSA)",
      "url": "https://drs.nsdc.gov.ua/"
     }
    ]
