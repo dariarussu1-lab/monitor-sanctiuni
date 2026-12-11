@@ -26,6 +26,7 @@ Rulare:
   python3 date_lipsa.py --goluri                  doar lista golurilor (fără rețea)
   python3 date_lipsa.py --aplica p800001 a|r [cine]
   python3 date_lipsa.py --anunta p800001
+  python3 date_lipsa.py --raspuns                 un răspuns al ei din ciorne (workflow „raspuns-date”, pornit de Cloudflare)
 Dependențe: biblioteca standard; Pillow doar pentru portrete (opțional).
 """
 import argparse
@@ -61,6 +62,8 @@ DEFAULTS = {
     "buget_lunar_usd": 3.0,       # plafonul lunar pentru Claude + căutare pe web; peste el: doar sursele gratuite
     "model": "claude-sonnet-5-5",
     "cautari_web_max": 6,         # câte căutări pe web are voie Claude pentru un subiect
+    "cereri_zi": 3,               # 11.12.2026: câte mesaje „📝 Ajută la fișă” pe zi (la ele se răspunde cu poză/link/text)
+    "cerere_pauza_zile": 14,      # același subiect nu e cerut din nou mai devreme
 }
 PRET_CAUTARE = 0.01  # dolari pe o căutare pe web (10 $ / 1000)
 
@@ -76,8 +79,10 @@ CAMP = {  # câmp → (eticheta în mesaj, unde ajunge la aprobare)
     "cont": ("Cont public (Telegram/rețele)", "„Conturi” pe profil"),
     "regim": ("Regim de sancțiuni lipsă", "insigna de pe profil + un eveniment în biografie"),
     "link_mort": ("Link mort → copie arhivată", "toate fișierele în care apare linkul"),
+    "sursa": ("Sursă nouă", "lista de surse a fișei"),
 }
 PRIORITATE = {"OpenSanctions": 0, "Wayback": 1, "Wikidata": 2, "Claude + web": 3}
+TRIMIS = "Trimis de utilizatoare"  # sursa_tip pentru ce trimite ea, ca răspuns în canalul de ciorne
 
 # adrese personale, telefoane, e-mailuri: nu se propun niciodată
 PRIVAT = re.compile(r"\b(str\.|strada|bd\.|bulevardul|ap\.|apartament|şos\.|șos\.|ул\.|улица|кв\.|дом\s*\d|"
@@ -558,18 +563,27 @@ def site_link(pid):
 
 def proposal_text(rec, s):
     lab, unde = CAMP[rec["camp"]]
-    head = f"🧩 <b>Date lipsă: propunere</b>\n<b>{E(s['nume'])}</b> · <a href=\"{site_link(s['id'])}\">{E(s['id'])}</a>\n\n"
+    head = ("📥 <b>Am primit de la tine</b>\n" if rec.get("sursa_tip") == TRIMIS else "🧩 <b>Date lipsă: propunere</b>\n") + f"<b>{E(s['nume'])}</b> · <a href=\"{site_link(s['id'])}\">{E(s['id'])}</a>\n\n"
     if rec["camp"] == "eveniment" or rec["camp"] == "regim":
         body = f"{E(lab)}: <b>{E(rec.get('data') or '')}</b> — {E(rec.get('text') or rec['valoare'])}"
     elif rec["camp"] == "link_mort":
         body = f"{E(lab)}:\n• mort: {E(rec['vechi'])}\n• arhivat: <a href=\"{E(rec['valoare'])}\">{E(rec['valoare'][:90])}</a>"
+    elif rec["camp"] in ("portret", "sigla") and rec.get("fisier"):
+        body = f"{E(lab)}: fotografia trimisă de tine (mesajul la care răspund)"
     elif rec["camp"] in ("portret", "sigla"):
         body = f"{E(lab)}: imaginea de mai sus (<a href=\"{E(rec['url'])}\">{E(rec['valoare'][:80])}</a>)"
+    elif rec["camp"] == "sursa":
+        body = f"{E(lab)}: <a href=\"{E(rec['valoare'])}\">{E(rec['valoare'][:90])}</a>" + (f"\n<i>{E(rec['text'][:280])}</i>" if rec.get("text") else "")
     elif rec["camp"] == "cont":
         body = f"{E(lab)}: {E((rec.get('cont') or {}).get('platforma', ''))} <a href=\"{E(rec['valoare'])}\">{E(rec['valoare'])}</a>"
     else:
         body = f"{E(lab)}: <b>{E(rec['valoare'])}</b>"
-    src = f"\n📎 Sursa: <a href=\"{E(rec['url'])}\">{E(rec.get('titlu_sursa') or rec['url'])}</a> · {E(rec['sursa_tip'])}"
+    if rec["url"]:
+        src = f"\n📎 Sursa: <a href=\"{E(rec['url'])}\">{E(rec.get('titlu_sursa') or rec['url'])}</a> · {E(rec['sursa_tip'])}"
+    else:
+        src = "\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)"
+    if rec.get("vechi_val"):
+        src += f"\n♻️ Înlocuiește ce e acum pe site: {E(rec['vechi_val'][:120])}"
     if rec.get("sursa2"):
         src += f" · <a href=\"{E(rec['sursa2'])}\">OpenSanctions</a>"
     if rec.get("citat"):
@@ -710,6 +724,8 @@ def daily(cfg, st, admin, ftm=None, offline=False):
         sent += 1
     st["coada"] = keep
     st["ultima_rulare"] = M.local().isoformat(timespec="minutes")
+    web_azi = [j["id"] for j in st.get("deep_jurnal", []) if j.get("zi") == today().isoformat()]
+    cerute = cereri(cfg, st, admin, subjects(), web_azi)
     tot = {}
     for s in subs:
         for g in gaps(s):
@@ -719,8 +735,9 @@ def daily(cfg, st, admin, ftm=None, offline=False):
             f"Goluri: " + ", ".join(f"{CAMP[k][0]} {v}" for k, v in sorted(tot.items(), key=lambda x: -x[1])) + ".\n"
             f"Găsite azi: " + (", ".join(f"{k} {v}" for k, v in found.items()) or "—") + f"; propuse acum: {sent}"
             + (f"; la rând pentru zilele următoare: {len(keep)}" if keep else "") + ".\n"
-            f"Căutare pe web (Claude) luna aceasta: {st.get('cost', {}).get(month, 0):.2f} $ din {float(cfg['buget_lunar_usd']):.2f} $.")
-    if admin and (sent or st.get("nota_zi") != today().isoformat()):
+            f"Căutare pe web (Claude) luna aceasta: {st.get('cost', {}).get(month, 0):.2f} $ din {float(cfg['buget_lunar_usd']):.2f} $." + ("\n📝 Ai date despre cineva? Răspunde (Reply) la un mesaj „Ajută la fișă” sau la o propunere, cu o poză, un link sau un text."
+               if cerute or sent else ""))
+    if admin and (sent or cerute or st.get("nota_zi") != today().isoformat()):
         admin.send(note)
         st["nota_zi"] = today().isoformat()
     print(re.sub(r"<[^>]+>", "", note))
@@ -730,6 +747,277 @@ def daily(cfg, st, admin, ftm=None, offline=False):
 def new_token(st):
     st["n"] = max(int(st.get("n", TOKEN_START)), TOKEN_START) + 1
     return f"p{st['n']}"
+
+
+
+# ───────────────────────── răspunsurile utilizatoarei (11.12.2026) ─────────────────────────
+# Cerut: „un spațiu de răspuns ca să-ți pot livra (poze, surse etc.) pentru fișa OSINT, fără să revin în chat”.
+# Cum: în canalul de ciorne, ea răspunde (Reply) la un mesaj „📝 Ajută la fișă” sau la o propunere „Date lipsă”, cu o
+# fotografie, un link sau un text. Programul Cloudflare trimite răspunsul la workflow-ul „raspuns-date”, care îl
+# înțelege (fotografie = portret / siglă; link Telegram/Facebook… = cont; data/locul nașterii, cetățenia; alt link =
+# sursă sau eveniment în biografie) și răspunde sub mesajul ei cu propunerea + ✅ Aprob / ❌ Resping, ca la celelalte.
+# Nimic nu ajunge pe site fără „Aprob”.
+
+LINK = re.compile(r"https?://[^\s<>\"'»”)\]]+")
+DATA_RX = r"(\d{1,2})[./-](\d{1,2})[./-](\d{4})"
+CERE = {"data_nasterii": "data nașterii", "loc_nasterii": "locul nașterii", "cetatenie": "cetățenia",
+        "portret": "o fotografie (portret)", "sigla": "sigla", "inregistrare": "IDNO / nr. de înregistrare",
+        "infiintare": "data înființării", "cont": "conturile publice (Telegram, Facebook…)",
+        "eveniment": "evenimente pentru biografie (cu sursă)"}
+
+
+def cereri(cfg, st, admin, subs, web_azi=()):
+    """Mesajele „📝 Ajută la fișă”: câțiva subiecți pe zi, cu ce le lipsește; la ele se răspunde cu poză/link/text."""
+    n = int(cfg.get("cereri_zi", 3))
+    if not admin or n <= 0:
+        return 0
+    rec = st.setdefault("cereri", {})
+    last = {}
+    for c in rec.values():
+        last[c["id"]] = max(last.get(c["id"], ""), c.get("zi", ""))
+    prag = (today() - dt.timedelta(days=int(cfg.get("cerere_pauza_zile", 14)))).isoformat()
+    cand = [x for x in subs if gaps(x) and last.get(x["id"], "") < prag]
+    cand.sort(key=lambda x: (x["id"] not in web_azi, last.get(x["id"], ""), -len(gaps(x))))
+    sent = 0
+    for x in cand[:n]:
+        lipsa = ", ".join(CERE.get(g, CAMP[g][0].lower()) for g in gaps(x))
+        text = (f"📝 <b>Ajută la fișă: {E(x['nume'])}</b> · <a href=\"{site_link(x['id'])}\">{E(x['id'])}</a>\n"
+                f"Lipsesc: {E(lipsa)}.\n"
+                + ("Am căutat azi pe web și nu am găsit tot.\n" if x["id"] in web_azi else "")
+                + "\n↩️ <b>Răspunde (Reply) la acest mesaj</b> cu o poză, un link sau un text. "
+                  "Îți pregătesc completarea, iar pe site ajunge doar după „✅ Aprob”.")
+        if admin.dry:
+            admin.send(text)
+            mid = 0
+        else:
+            res = admin.api("sendMessage", {"chat_id": admin.chat_id, "text": text, "parse_mode": "HTML",
+                                            "link_preview_options": {"is_disabled": True}})
+            mid = (res or {}).get("message_id")
+            time.sleep(1.1)
+            if not mid:
+                continue
+        rec[str(mid or f"dry{len(rec)}")] = {"id": x["id"], "zi": today().isoformat()}
+        sent += 1
+    if len(rec) > 400:  # doar cele mai noi
+        for k in sorted(rec, key=lambda k: rec[k].get("zi", ""))[:len(rec) - 400]:
+            del rec[k]
+    return sent
+
+
+def subject_for(reply_to, text, st, subs):
+    """Despre cine e răspunsul: mesajul la care a răspuns (cerere sau propunere), altfel numărul fișei / numele din text."""
+    by_id = {x["id"]: x for x in subs}
+    if reply_to:
+        c = (st.get("cereri") or {}).get(str(reply_to))
+        if c and c["id"] in by_id:
+            return by_id[c["id"]]
+        for p in (st.get("propuneri") or {}).values():
+            if str(p.get("msg")) == str(reply_to) and p["rec"]["id"] in by_id:
+                return by_id[p["rec"]["id"]]
+        ns = load(os.path.join(ROOT, "state", "noi_sanctionati.json"), {}) or {}
+        for p in (ns.get("propuneri") or {}).values():
+            if isinstance(p, dict) and str(p.get("msg")) == str(reply_to):
+                for k in ("fisa", "id", "pid"):
+                    if p.get(k) in by_id:
+                        return by_id[p[k]]
+    m = re.match(r"\s*#?\s*((?:[AaOo]\d{2})|\d{2})\b", text or "")
+    if m:
+        pre = m.group(1).upper() + "-"
+        hit = [x for x in subs if x["id"].upper().startswith(pre)]
+        if len(hit) == 1:
+            return hit[0]
+    t = M.norm(text or "")
+    hit = [x for x in subs if any(len(M.norm(v)) > 6 and M.norm(v) in t for v in x["variante"])]
+    return hit[0] if len(hit) == 1 else None
+
+
+def tg_photo(admin, file_id, dest):
+    """Descarcă fotografia trimisă în canal (cel mai mare format) și o salvează ca JPEG."""
+    if file_id.startswith("file://"):  # teste
+        save_image(file_id, dest)
+        return True
+    r = admin.api("getFile", {"file_id": file_id}) if admin and not admin.dry else None
+    if not r or not r.get("file_path"):
+        return False
+    save_image(f"https://api.telegram.org/file/bot{admin.token}/{r['file_path']}", dest)
+    return True
+
+
+INTERPRET_SYSTEM = """Primești un mesaj scris de analista unui registru OSINT privat (persoane și organizații sancționate legate de Republica Moldova), trimis ca răspuns despre un subiect anume. Transformă-l în completări pentru fișa subiectului.
+Reguli:
+- Folosește DOAR ce scrie în mesaj. Nu inventa, nu adăuga cunoștințe proprii.
+- camp: data_nasterii (valoare ZZ.LL.AAAA sau AAAA), loc_nasterii (în română: „Localitatea, raionul, Țara”), cetatenie (în română, ex. „Republica Moldova; Federația Rusă”), inregistrare / infiintare (doar organizații), cont (valoare = linkul contului propriu: Telegram, Facebook, Instagram, TikTok, X, YouTube, VK, OK), eveniment (un fapt datat pentru biografie: data ZZ.LL.AAAA sau LL.AAAA sau AAAA + text scurt în română, la persoana a treia, prudent: „este acuzat” dacă nu e condamnare definitivă), sursa (un link de articol/document fără un fapt clar de extras; valoare = linkul).
+- url: linkul din mesaj care susține completarea (unul din „linkuri”), altfel gol. La „cont”, url = linkul contului.
+- Un link de articol însoțit de un fapt datat → eveniment cu url = linkul. Un link de articol fără fapt → sursa.
+- Nu extrage adrese de domiciliu, telefoane, e-mailuri, numere de pașaport.
+- Dacă nu se poate extrage nimic, întoarce lista goală și explică pe scurt în „nelamurit”."""
+INTERPRET_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["elemente", "nelamurit"], "properties": {
+    "elemente": {"type": "array", "items": {"type": "object", "additionalProperties": False,
+                 "required": ["camp", "valoare", "data", "text", "url"], "properties": {
+                     "camp": {"type": "string", "enum": ["data_nasterii", "loc_nasterii", "cetatenie", "inregistrare", "infiintare",
+                                                         "cont", "eveniment", "sursa"]},
+                     "valoare": {"type": "string"}, "data": {"type": "string"}, "text": {"type": "string"}, "url": {"type": "string"}}}},
+    "nelamurit": {"type": "string"}}}
+
+
+def reguli_text(text, links):
+    """Înțelegere fără Claude (rezervă): datele clare cu cuvinte-cheie + linkurile."""
+    out, t = [], text or ""
+    m = re.search(r"(?:data\s+na[șş]terii|n[ăa]scut[ăa]?|born|родил[аc]?[сь]*|дата\s+рождения)\D{0,15}" + DATA_RX, t, re.I)
+    if m:
+        out.append({"camp": "data_nasterii", "valoare": f"{int(m.group(1)):02d}.{int(m.group(2)):02d}.{m.group(3)}"})
+    m = re.search(r"loc(?:ul)?\s+na[șş]terii\s*[:\-–]\s*([^\n;]+)", t, re.I)
+    if m:
+        out.append({"camp": "loc_nasterii", "valoare": m.group(1).strip(" .")})
+    m = re.search(r"cet[ăa][țţt]eni[ea]\s*[:\-–]\s*([^\n]+)", t, re.I)
+    if m:
+        out.append({"camp": "cetatenie", "valoare": m.group(1).strip(" .")})
+    m = re.search(r"IDNO\D{0,5}(\d{13})", t)
+    if m:
+        out.append({"camp": "inregistrare", "valoare": "IDNO " + m.group(1)})
+    for u in links:
+        out.append({"camp": "cont" if SOCIAL.search(u) and not re.search(r"/(?:posts?|status|watch|reel|videos?)/|t\.me/[^/]+/\d+", u)
+                    else "sursa", "valoare": u, "url": u})
+    return out
+
+
+def interpret(s, text, links, cfg, st):
+    """Ce înseamnă mesajul ei pentru fișă: Claude (ieftin, o singură întrebare), cu rezerva pe reguli simple."""
+    if not (text or "").strip():
+        return [], ""
+    month = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m")
+    spent = float(st.setdefault("cost", {}).get(month, 0.0))
+    if os.environ.get("ANTHROPIC_API_KEY") and spent < float(cfg["buget_lunar_usd"]) + 1.0:
+        info = {"subiect": s["nume"], "tip": s["tip"], "id": s["id"], "goluri": gaps(s), "mesaj": text[:3000], "linkuri": links,
+                "azi": today().strftime("%d.%m.%Y")}
+        res = M._claude_json(INTERPRET_SYSTEM, json.dumps(info, ensure_ascii=False, indent=1), INTERPRET_SCHEMA,
+                             cfg.get("model", DEFAULTS["model"]), max_tokens=4000, timeout=120)
+        cost = sum(M.claude_cost(*u) for u in M.CLAUDE_USE)
+        M.CLAUDE_USE.clear()
+        st["cost"][month] = round(spent + cost, 4)
+        if res is not None:
+            return [x for x in res.get("elemente") or [] if isinstance(x, dict)], (res.get("nelamurit") or "").strip()
+    return reguli_text(text, links), ""
+
+
+def curat(x, links):
+    """O completare din mesaj → înregistrare de propunere (fără date private, cu link doar din mesaj)."""
+    camp = x.get("camp")
+    val, txt, url = (x.get("valoare") or "").strip(), (x.get("text") or "").strip(), (x.get("url") or "").strip()
+    if camp not in CAMP or PRIVAT.search(val + " " + txt):
+        return None
+    if url and url not in links:
+        url = ""
+    if camp in ("cont", "sursa"):
+        val = val if val in links else url
+        if not val:
+            return None
+        url = url or val
+    if camp == "eveniment":
+        if not (txt or val):
+            return None
+        txt = txt or val
+        val = txt
+    elif not val:
+        return None
+    if camp == "data_nasterii":
+        m = re.fullmatch(DATA_RX, val)
+        val = f"{int(m.group(1)):02d}.{int(m.group(2)):02d}.{m.group(3)}" if m else val
+    rec = {"camp": camp, "valoare": val, "url": url, "titlu_sursa": urllib.parse.urlparse(url).netloc if url else "",
+           "sursa_tip": TRIMIS, "verificat": True}
+    if camp == "eveniment":
+        rec.update({"data": (x.get("data") or "").strip(), "text": txt})
+    if camp == "sursa" and txt:
+        rec["text"] = txt
+    if camp == "cont":
+        rec["cont"] = {"platforma": re.sub(r"^www\.", "", urllib.parse.urlparse(val).netloc), "nume": val.rstrip("/").split("/")[-1]}
+    if camp == "loc_nasterii":
+        rec["valoare"] = loc_ro(val)
+    return rec
+
+
+def ask_reply(admin, text, rows, reply_to):
+    """Ca admin.ask, dar sub mesajul ei (răspuns)."""
+    if admin.dry:
+        admin.send(f"[răspuns la mesajul {reply_to}]\n" + text + "\n" + "\n".join(" ".join(f"[{t}]" for t, _ in r) for r in rows))
+        return 0
+    p = {"chat_id": admin.chat_id, "text": text, "parse_mode": "HTML", "link_preview_options": {"is_disabled": True}}
+    if rows:
+        p["reply_markup"] = {"inline_keyboard": [[{"text": t, "callback_data": v} for t, v in r] for r in rows]}
+    if reply_to:
+        p["reply_parameters"] = {"message_id": int(reply_to), "allow_sending_without_reply": True}
+    res = admin.api("sendMessage", p)
+    time.sleep(1.1)
+    return res.get("message_id") if res else None
+
+
+def raspuns(cfg, st, admin, msg_id, reply_to, text, foto):
+    """Un răspuns al ei din canalul de ciorne → propuneri cu ✅ Aprob / ❌ Resping, puse sub mesajul ei."""
+    done = st.setdefault("raspunsuri", [])
+    if msg_id and str(msg_id) in done:
+        print("Răspuns deja tratat.")
+        return 0
+    subs = subjects()
+    s = subject_for(reply_to, text, st, subs)
+    if s is None:
+        ask_reply(admin, "🤔 Nu știu despre ce fișă e mesajul. Răspunde (Reply) la un mesaj „📝 Ajută la fișă” sau la o "
+                         "propunere „Date lipsă”, ori începe textul cu numărul fișei (de exemplu <b>42</b> sau <b>O19</b>).", [], msg_id)
+        done.append(str(msg_id))
+        return 0
+    links = list(dict.fromkeys(u.rstrip(".,;") for u in LINK.findall(text or "")))
+    recs = []
+    if foto:
+        camp = "sigla" if s["tip"] == "organizatie" else "portret"
+        os.makedirs(os.path.join(ROOT, "state", "primite"), exist_ok=True)
+        rel = os.path.join("state", "primite", f"{s['id']}-{msg_id or 'test'}.jpg")
+        try:
+            ok = tg_photo(admin, foto, os.path.join(ROOT, rel))
+        except Exception as e:  # noqa: BLE001
+            print(f"fotografie: {e}", file=sys.stderr)
+            ok = False
+        if ok:
+            r = {"camp": camp, "valoare": "fotografie trimisă", "fisier": rel, "url": links[0] if links else "",
+                 "titlu_sursa": urllib.parse.urlparse(links[0]).netloc if links else "", "sursa_tip": TRIMIS, "verificat": True}
+            if s["portret"]:
+                r["vechi_val"] = f"{CAMP[camp][0].lower()}ul de acum"
+            recs.append(r)
+            if links:  # linkul din descrierea fotografiei e sursa ei, nu o completare separată
+                text = LINK.sub(" ", text or "", count=1)
+                links = links[1:]
+        else:
+            ask_reply(admin, "⚠️ Nu am putut descărca fotografia. Trimite-o din nou ca „Fotografie” (nu ca fișier) sau cu un link.", [], msg_id)
+    elems, nelamurit = interpret(s, text, links, cfg, st)
+    for x in elems:
+        r = curat(x, links)
+        if r:
+            recs.append(r)
+    sent = 0
+    for r in recs:
+        r["id"] = s["id"]
+        r["cheie"] = key_of(r["id"], r["camp"], r.get("valoare") or r.get("text", ""))
+        r["gasit"] = today().isoformat()
+        field = {"data_nasterii": "birth_date", "loc_nasterii": "birth_place", "cetatenie": "citizenship"}.get(r["camp"])
+        if field and s["p"].get(field):
+            r["vechi_val"] = str(s["p"][field])
+        tok = f"p7{int(msg_id or 0):06d}{sent}"  # din numărul mesajului ei: două răspunsuri trimise deodată nu se încurcă
+        if tok in st["propuneri"] or sent > 9:
+            continue
+        ptext = proposal_text(r, s)
+        mid = ask_reply(admin, ptext, [[("✅ Aprob", f"a:{tok}"), ("❌ Resping", f"r:{tok}")]], msg_id)
+        if mid is None:
+            continue
+        st["propuneri"][tok] = {"cheie": r["cheie"], "msg": mid, "text": ptext, "stare": "asteapta",
+                                "trimis": M.local().isoformat(timespec="minutes"), "rec": r, "raspuns_la": msg_id}
+        sent += 1
+    if not sent:
+        why = f"\n<i>{E(nelamurit[:300])}</i>" if nelamurit else ""
+        ask_reply(admin, f"🤔 Nu am găsit în mesaj ceva de pus în fișa <b>{E(s['nume'])}</b>.{why}\n"
+                         "Exemple: o fotografie; „data nașterii 12.03.1975”; un link de articol cu faptul și data; "
+                         "linkul canalului Telegram al persoanei.", [], msg_id)
+    if msg_id:
+        done.append(str(msg_id))
+        st["raspunsuri"] = done[-300:]
+    return sent
 
 
 # ───────────────────────── aprobare ─────────────────────────
@@ -769,9 +1057,11 @@ def apply_one(rec, who):
     lst = load(lst_path, [])
     c = next(x for x in lst if x["id"] == pid)
     sursa = {"titlu": rec.get("titlu_sursa") or rec["url"], "url": rec["url"]}
+    if not rec["url"]:
+        sursa = {"titlu": f"{TRIMIS} ({today().strftime('%d.%m.%Y')})", "url": ""}
     if camp in ("data_nasterii", "loc_nasterii", "cetatenie"):
         field = {"data_nasterii": "birth_date", "loc_nasterii": "birth_place", "cetatenie": "citizenship"}[camp]
-        if p.get(field):
+        if p.get(field) and rec.get("sursa_tip") != TRIMIS:
             return "câmpul fusese completat între timp"
         p[field] = rec["valoare"]
         add_source(p, rec["url"])
@@ -783,11 +1073,14 @@ def apply_one(rec, who):
     elif camp in ("portret", "sigla"):
         os.makedirs(os.path.join(CONT, "portrete"), exist_ok=True)
         fn = pid + ".jpg"
-        save_image(rec.get("imagine") or rec["url"], os.path.join(CONT, "portrete", fn))
+        if rec.get("fisier"):  # fotografia trimisă de ea în ciorne (state/primite/)
+            save_image("file://" + os.path.join(ROOT, rec["fisier"]), os.path.join(CONT, "portrete", fn))
+        else:
+            save_image(rec.get("imagine") or rec["url"], os.path.join(CONT, "portrete", fn))
         c["portret"] = fn
         if camp == "sigla":
             c["logo"] = True
-        c["sursa_portret"] = rec["url"]
+        c["sursa_portret"] = rec["url"] or TRIMIS
         save(lst_path, lst)
     elif camp in ("eveniment", "regim"):
         ev = {"data": rec.get("data") or "", "text": rec.get("text") or rec["valoare"],
@@ -820,10 +1113,15 @@ def apply_one(rec, who):
         info = rec.get("cont") or {}
         ent.setdefault("conturi", []).append({
             "platforma": info.get("platforma", ""), "nume": info.get("nume", ""), "url": rec["valoare"], "rol": "personal",
-            "verificare": "confirmat" if rec["sursa_tip"] == "Wikidata" else "probabil",
+            "verificare": "confirmat" if rec["sursa_tip"] in ("Wikidata", TRIMIS) else "probabil",
             "dovada": f"Indicat de {rec.get('titlu_sursa') or rec['sursa_tip']}; aprobat de utilizatoare la {today().strftime('%d.%m.%Y')}.",
             "surse": [sursa]})
         save(cp, ct)
+    elif camp == "sursa":
+        if rec["valoare"] in (p.get("sources") or []):
+            return "sursa era deja în fișă"
+        add_source(p, rec["valoare"])
+        save(pp, p, indent=2)
     elif camp == "link_mort":
         old, new, n = rec["vechi"], rec["valoare"], 0
         for f in files_with(old):
@@ -882,6 +1180,9 @@ def main():
     ap.add_argument("--aplica", nargs="+", metavar="ARG")
     ap.add_argument("--anunta", metavar="PROPUNERE")
     ap.add_argument("--goluri", action="store_true", help="doar lista golurilor")
+    ap.add_argument("--imbina", metavar="FISIER", help="adaugă în stare propunerile p7… dintr-o copie (workflow „raspuns-date”)")
+    ap.add_argument("--raspuns", action="store_true",
+                    help="un răspuns al ei din ciorne (variabilele RASPUNS_MSG, RASPUNS_LA, RASPUNS_TEXT, RASPUNS_FOTO)")
     ap.add_argument("--fara-retea", action="store_true", help="doar OpenSanctions din fișier (teste)")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
@@ -901,11 +1202,27 @@ def main():
     admin = M.Telegram(os.environ.get("TELEGRAM_BOT_TOKEN"), admin_id, a.dry_run, outbox) if admin_id else None
     if a.aplica:
         tok, choice = a.aplica[0], a.aplica[1] if len(a.aplica) > 1 else ""
-        if not (re.fullmatch(r"p8\d{5}", tok) and choice in ("a", "r")):
+        if not (re.fullmatch(r"p8\d{5}|p7\d{7}", tok) and choice in ("a", "r")):
             sys.exit(f"Apăsare necunoscută: {tok} {choice}")
         res = apply_approval(tok, choice, (a.aplica[2] if len(a.aplica) > 2 else "")[:60], st)
         save(STATE, st)
         print("Aplicat:", res)
+        return
+    if a.imbina:  # după un răspuns: propunerile noi intră în starea cea mai nouă (altă rulare poate fi salvată între timp)
+        nou = load(a.imbina, {}) or {}
+        for tok, p in (nou.get("propuneri") or {}).items():
+            if tok.startswith("p7"):
+                st.setdefault("propuneri", {}).setdefault(tok, p)
+        st["raspunsuri"] = list(dict.fromkeys((st.get("raspunsuri") or []) + (nou.get("raspunsuri") or [])))[-300:]
+        for m, v in (nou.get("cost") or {}).items():
+            st.setdefault("cost", {})[m] = max(float(st["cost"].get(m, 0)), float(v))
+        save(STATE, st)
+        return
+    if a.raspuns:
+        n = raspuns(s, st, admin, os.environ.get("RASPUNS_MSG", "").strip(), os.environ.get("RASPUNS_LA", "").strip(),
+                    os.environ.get("RASPUNS_TEXT", ""), os.environ.get("RASPUNS_FOTO", "").strip())
+        save(STATE, st)
+        print(f"Propuneri din răspuns: {n}")
         return
     if a.anunta:
         announce(a.anunta, st, admin)
