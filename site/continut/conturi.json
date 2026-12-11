@@ -870,6 +870,26 @@
    }
   ]
  },
+ "41-iurie-ciofu": {
+  "nota": "Contul de mai jos este numit în anexa la decizia CNSA din 20.09.2025 (punctul 20), care restricționează accesul la el din Ucraina; de aceea este considerat confirmat.",
+  "conturi": [
+   {
+    "platforma": "Facebook",
+    "nume": "urij.cofu",
+    "url": "https://www.facebook.com/urij.cofu",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "acces restricționat din Ucraina din 20.09.2025",
+    "dovada": "Adresa este numită în anexa oficială la decizia CNSA din 20.09.2025 ca resursă a acestei persoane.",
+    "surse": [
+     {
+      "titlu": "Anexa la decizia CNSA din 20.09.2025 (punctul 20)",
+      "url": "https://www.president.gov.ua/storage/j-files-storage/01/41/57/7a02f391681ac355db8c514c1f36d908_1758384381.docx"
+     }
+    ]
+   }
+  ]
+ },
  "42-alexandr-kalinin": {
   "nota": "Canalul de Telegram este citat ca fiind al lui Alexandr Kalinin de RFE/RL (18.12.2023); de aceea este considerat confirmat.",
   "conturi": [
