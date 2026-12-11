@@ -665,7 +665,8 @@
   "cd06121bb64ce9",
   "367fefc3e65c04",
   "b3fc01890daa04",
-  "fdb75d5113c732"
+  "fdb75d5113c732",
+  "69b65657013eed"
  ],
  "propuneri": {
   "p800001": {
@@ -1672,7 +1673,7 @@
    "cheie": "69b65657013eed",
    "msg": 246,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Grigore Caramalac</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/20-grigore-caramalac/\">20-grigore-caramalac</a>\n\nSursă nouă: <a href=\"https://diez.md/2017/10/25/video-dosarul-privind-tentativa-de-omor-lui-plahotniuc-fost-transmis-judecata-caramalac-anuntat-cautare/\">https://diez.md/2017/10/25/video-dosarul-privind-tentativa-de-omor-lui-plahotniuc-fost-tra</a>\n📎 Sursa: <a href=\"https://diez.md/2017/10/25/video-dosarul-privind-tentativa-de-omor-lui-plahotniuc-fost-transmis-judecata-caramalac-anuntat-cautare/\">diez.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:43+02:00",
    "rec": {
     "camp": "sursa",
@@ -1685,7 +1686,9 @@
     "cheie": "69b65657013eed",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "244"
+   "raspuns_la": "244",
+   "decis": "2026-12-11T15:44+02:00",
+   "de": "Purple_venom"
   },
   "p70002470": {
    "cheie": "ef60320361069d",
