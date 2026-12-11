@@ -649,7 +649,8 @@
   "1db58303df4147",
   "fd41384e1c5d62",
   "bab1a4c77b78d4",
-  "6b50e60fdd5348"
+  "6b50e60fdd5348",
+  "295ab216d92a76"
  ],
  "propuneri": {
   "p800001": {
@@ -1174,7 +1175,7 @@
    "cheie": "295ab216d92a76",
    "msg": 212,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Victor Petrov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/19-victor-petrov/\">19-victor-petrov</a>\n\nCont public (Telegram/rețele): instagram.com <a href=\"https://www.instagram.com/victorpetrov___\">https://www.instagram.com/victorpetrov___</a>\n📎 Sursa: <a href=\"https://www.instagram.com/victorpetrov___\">www.instagram.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:23+02:00",
    "rec": {
     "camp": "cont",
@@ -1191,7 +1192,9 @@
     "cheie": "295ab216d92a76",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "211"
+   "raspuns_la": "211",
+   "decis": "2026-12-11T15:24+02:00",
+   "de": "Purple_venom"
   },
   "p70002111": {
    "cheie": "3ea20417888632",
