@@ -655,7 +655,8 @@
   "a2f2b9055d02d5",
   "ebfc58c637594f",
   "3b705e2a735ebf",
-  "7b6fbef0310d53"
+  "7b6fbef0310d53",
+  "118a5d521c9a9c"
  ],
  "propuneri": {
   "p800001": {
@@ -1346,7 +1347,7 @@
    "cheie": "118a5d521c9a9c",
    "msg": 226,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nSursă nouă: <a href=\"https://radiochisinau.md/presa-din-romania-in-2024-politia-de-frontiera-a-blocat-intrarea-in-romania-a-patru-politicieni-prorusi-din-republica-moldova-ei-primisera-interdictie-din-partea-sri-si-ministerului-de-interne---206564.html\">https://radiochisinau.md/presa-din-romania-in-2024-politia-de-frontiera-a-blocat-intrarea-</a>\n📎 Sursa: <a href=\"https://radiochisinau.md/presa-din-romania-in-2024-politia-de-frontiera-a-blocat-intrarea-in-romania-a-patru-politicieni-prorusi-din-republica-moldova-ei-primisera-interdictie-din-partea-sri-si-ministerului-de-interne---206564.html\">radiochisinau.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:35+02:00",
    "rec": {
     "camp": "sursa",
@@ -1359,7 +1360,9 @@
     "cheie": "118a5d521c9a9c",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "225"
+   "raspuns_la": "225",
+   "decis": "2026-12-11T15:35+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
