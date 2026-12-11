@@ -670,7 +670,8 @@
   "ef60320361069d",
   "c1c675453204f4",
   "44bd6e80ccef57",
-  "dbac18dd968035"
+  "dbac18dd968035",
+  "b00eaa5775877c"
  ],
  "propuneri": {
   "p800001": {
@@ -1728,7 +1729,7 @@
    "cheie": "b00eaa5775877c",
    "msg": 249,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Grigore Caramalac</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/20-grigore-caramalac/\">20-grigore-caramalac</a>\n\nCetățenie: <b>Republica Moldova; Federația Rusă</b>\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/Grigore_Caramalac\">ro.wikipedia.org</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: Republica Moldova și Federația Rusă, conform actului UE din 2023\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Cetățenie).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:43+02:00",
    "rec": {
     "camp": "cetatenie",
@@ -1742,7 +1743,9 @@
     "gasit": "2026-12-11",
     "vechi_val": "Republica Moldova și Federația Rusă, conform actului UE din 2023"
    },
-   "raspuns_la": "247"
+   "raspuns_la": "247",
+   "decis": "2026-12-11T15:44+02:00",
+   "de": "Purple_venom"
   },
   "p70002472": {
    "cheie": "1806294dfddab1",
