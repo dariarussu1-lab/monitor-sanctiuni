@@ -666,6 +666,27 @@
    "tip": "juridica",
    "model": "Allied Chartering",
    "imagine": "icon:org"
+  },
+  {
+   "id": "partidul-regiunilor-md",
+   "nume": "Partidul Regiunilor din Moldova",
+   "tip": "organizatie",
+   "model": "Partid(?:ul|ului) Regiunilor din Moldova",
+   "imagine": "icon:org"
+  },
+  {
+   "id": "potra-horatiu",
+   "nume": "Horațiu Potra",
+   "tip": "persoana",
+   "model": "Hora[țţt]iu Potra",
+   "imagine": "icon:person"
+  },
+  {
+   "id": "spivak-igor",
+   "nume": "Igor Spivak",
+   "tip": "persoana",
+   "model": "Igor Spivak",
+   "imagine": "icon:person"
   }
  ],
  "relatii": [
