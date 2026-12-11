@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-11 | stire | [Victoria Furtună s-a adresat oficial lui Vadim Cheibaș: Ce îi solicită](https://stiri.md/article/politica/victoria-furtuna-s-a-adresat-oficial-lui-vadim-cheibas-ce-ii-solicita) | Stiri.md | — |
+| 2026-12-11 | telegram (neverificat) | [BISERICA TREBUIE SĂ UNEASCĂ, NU SĂ DEZBINE!](https://t.me/Victoria_Furtuna/2217) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
+| 2026-12-11 | telegram (neverificat) | [Ecoul unei predici controversate: Victoria Furtună îi cere lui Vadim Cheibaș să-și clarifice afirmațiile despre „porci”](https://t.me/Omniapres/32884) | Telegram · Omniapres.md | — |
 | 2026-12-10 | telegram (neverificat) | [😎 Nici rudele Gabrielei și nici avocatul nu știu despre rezultatele expertizei lui Chiril Cațaveică fiindcă le este limitat accesul la dosar de către ofițerul de urmărire penală Eu…](https://t.me/Ungureanu112/51051) | Telegram · Ungureanu 112 | — |
 | 2026-12-08 | telegram (neverificat) | [Decizia CEDO privind Moldova Mare ar putea deveni un precedent al recunoașterii unei infracțiuni împotriva dreptului electoral](https://t.me/canal5ru/78262) | Telegram · Канал5 | — |
 | 2026-12-08 | telegram (neverificat) | [Istoria „privării” de cetățenie română a Victoriei Furtună](https://t.me/canal5ru/78266) | Telegram · Канал5 | — |

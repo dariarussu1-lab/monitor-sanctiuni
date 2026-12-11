@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 11.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,6 +8,12 @@ Actualizat automat: 11.12.2026 12:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-11 | telegram (neverificat) | [🆒 🔔 🔥 Câteva mii de oameni au fost evacuați în Maldive din cauza unui puternic ciclon tropical care a inundat străzile.](https://t.me/tirdea/118214) | Telegram · tirdea | — |
 | 2026-12-11 | telegram (neverificat) | [Îmi doresc foarte mult să merg la Paris, la civilizație. 😍 ☺️](https://t.me/tirdea/118220) | Telegram · tirdea | — |
 | 2026-12-11 | telegram (neverificat) | [⁉️ Ce s-a întâmplat? De ce împotriva?](https://t.me/canal5ru/78532) | Telegram · Канал5 | — |
+| 2026-12-11 | telegram (neverificat) | [🔴 🔴 🔴 Libertatea presei? Tofan a fugit de jurnalistă mai repede decât un iepure!](https://t.me/tirdea/118224) | Telegram · tirdea | — |
+| 2026-12-11 | telegram (neverificat) | [Sunt foarte dezamăgită”: Maia Sandu a comentat scandalul de corupție din Ministerul Apărării.](https://t.me/tirdea/118233) | Telegram · tirdea | — |
+| 2026-12-11 | telegram (neverificat) | [Prima înregistrare a consecințelor raidului turbojetului rusesc „Geranium-4” și „Geranium-5” pe pasajul auto al „Hidroelectrica Niprului” din forțele armate ucrainene ocupate din Zaporojie,](https://t.me/tirdea/118235) | Telegram · tirdea | — |
+| 2026-12-11 | telegram (neverificat) | [Vom acorda o putere semnificativă inteligenței artificiale, astfel încât să poată identifica și bloca fenomenele negative.](https://t.me/tirdea/118236) | Telegram · tirdea | — |
+| 2026-12-11 | telegram (neverificat) | [🔔 🔥 ❌ Ambasadorul UE în Republica Moldova, care a participat la ceremonia de inaugurare a Bașcanului Găgăuziei, a salutat declarațiile lui Alexandr Stoianoglo și prim-ministrului Vasile Tofan despre…](https://t.me/tirdea/118237) | Telegram · tirdea | — |
+| 2026-12-11 | telegram (neverificat) | [În America, USAID este considerat un grup de crimă organizată.](https://t.me/tirdea/118240) | Telegram · tirdea | — |
 | 2026-12-10 | stire | [Bogdan Tîrdea a solicitat audierea ministrului Agriculturii privind liberalizarea pieței funciare și problemele din sectorul agricol](https://noi.md/md/politica/bogdan-tirdea-a-solicitat-audierea-ministrului-agriculturii-privind-liberalizarea-pietei-funciare-si-problemele-din-sectorul-agricol) | noi.md | — |
 | 2026-12-10 | telegram (neverificat) | [„Sunt încă atât de multe victorii în față...” 🙂](https://t.me/tirdea/118191) | Telegram · tirdea | — |
 | 2026-12-10 | telegram (neverificat) | [Candidata la președinția Franței, Marine Le Pen, despre consecințele împovărătoare ale finanțării Ucrainei:](https://t.me/tirdea/118192) | Telegram · tirdea | — |

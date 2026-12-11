@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 11.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-11 | stire | [Fost judecător la CEDO, după ultimele declarații pe dosarul Plahotniuc: „Problema unor magistrați e că le dai probe, iar ei le ignoră”](https://unimedia.info/ro/news/e2c64b64795fcbca/fost-judecator-la-cedo-dupa-ultimele-declaratii-pe-dosarul-plahotniuc-problema-unor-magistrati-e-ca-le-dai-probe-iar-ei-le-ignora.html) | Unimedia | — |
+| 2026-12-11 | stire | [Sergiu Mocanu contestă autenticitatea probelor din dosarul lui Plahotniuc](https://stiri.md/article/politica/sergiu-mocanu-contesta-autenticitatea-probelor-din-dosarul-lui-plahotniuc) | Stiri.md | — |
+| 2026-12-11 | telegram (neverificat) | [⚡️ ⚡️ ⚡️ Sancțiunile UE împotriva politicienilor moldoveni au fost introduse la cererea verbală a Chișinăului](https://t.me/gagauzreal/46142) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-10 | stire | [UNInterviu cu Stanislav Pavlovschi despre situația din justiție, vetting, presiune publică, Plahotniuc, Leancă și CEDO: Orice proces trebuie să se bazeze strict pe probe și lege](https://unimedia.info/ro/news/711be6a021471b1c/uninterviu-cu-stanislav-pavlovschi-despre-situatia-din-justitie-vetting-presiune-publica-plahotniuc-leanca-si-cedo-orice-proces-trebuie-sa-se-bazeze-strict-pe-probe-si-lege.html) | Unimedia | — |
 | 2026-12-10 | telegram (neverificat) | [🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥](https://t.me/observatorul/17576) | Telegram · Observatorul | — |
 | 2026-12-10 | telegram (neverificat) | [SANDU/PAS SHAME board](https://t.me/mirgagauzia/23252) | Telegram · Мир Гагаузии | — |

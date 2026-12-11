@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 11.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-11 | stire | [Digestul de dimineață al „SP”: antipremiul lui Șor, declarația ZEL și numirea în Bălți](https://esp.md/ru/kaleydoskop/2026/12/11/utrenniy-daydzhest-sp-antipremiya-shoru-zayavlenie-sez-i-naznachenie-v-belcah) | СП - Бельцкий независимый портал | — |
+| 2026-12-11 | telegram (neverificat) | [⚡️ ⚡️ ⚡️ Sancțiunile UE împotriva politicienilor moldoveni au fost introduse la cererea verbală a Chișinăului](https://t.me/gagauzreal/46142) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-10 | stire | [Campionul mondial al corupției: Ilan Șor. ”Astăzi, el permite Putinismul la cel mai grotesc nivel”](https://www.afaceri.news/campionul-mondial-al-coruptiei-ilan-sor-astazi-el-permite-putinismul-la-cel-mai-grotesc-nivel/) | afaceri.news | — |
 | 2026-12-10 | stire | [Ilan Șor, desemnat Omul Anului 2026 în Crima Organizată și Corupție, de o rețea internațională de jurnaliști, pentru sprijinirea Rusiei în eludarea sancțiunilor](https://cotidianul.md/44327/ilan-sor-desemnat-omul-anului-2026-in-crima-organizata-si-coruptie-de-o-retea-internationala-de-jurnalisti-pentru-sprijinirea-rusiei-in-eludarea-sanctiunilor/) | cotidianul.md | — |
 | 2026-12-10 | telegram (neverificat) | [SANDU/PAS SHAME board](https://t.me/mirgagauzia/23252) | Telegram · Мир Гагаузии | — |

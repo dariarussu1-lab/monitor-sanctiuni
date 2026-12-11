@@ -1,10 +1,12 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 11.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-11 | stire | [Fostul polițist Gheorghe Cavcaliuc și-a găsit un nou domeniu de activitate în Marea Britanie](https://noi.md/md/societate/fostul-politist-gheorghe-cavcaliuc-si-a-gasit-un-nou-domeniu-de-activitate-in-marea-britanie) | noi.md | — |
+| 2026-12-11 | telegram (neverificat) | [Asta-i ediția emisiunii Gonța Media, Ora Diasporei, SUA, 11.XII.2026](https://t.me/CAVCALIUC/5233) | Telegram · Lider PACE G.CAVCALIUC | — |
+| 2026-12-11 | telegram (neverificat) | [⚡️ ⚡️ ⚡️ Sancțiunile UE împotriva politicienilor moldoveni au fost introduse la cererea verbală a Chișinăului](https://t.me/gagauzreal/46142) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-10 | stire | [Gheorghe Cavcaliuc, angajat într-o firmă din elita juridică britanică](https://stiri.md/article/social/gheorghe-cavcaliuc-angajat-intr-o-firma-din-elita-juridica-britanica) | Stiri.md | — |
 | 2026-12-10 | stire | [Gheorghe Cavcaliuc, consultant într-o firmă de avocatură din Londra. Cu ce se ocupă fostul șef adjunct al IGP](https://www.independent.md/gheorghe-cavcaliuc-consultant-intr-o-firma-de-avocatura-din-londra-cu-ce-se-ocupa-fostul-sef-adjunct-al-igp/) | Independent | — |
 | 2026-12-10 | stire | [Gheorghe Cavcaliuc, cooptat în echipa unei firme britanice de avocatură incluse în clasamentul internațional The Legal 500](https://telegraph.md/gheorghe-cavcaliuc-cooptat-in-echipa-unei-firme-britanice-de-avocatura-incluse-in-clasamentul-international-the-legal-500/) | Telegraph.md | — |

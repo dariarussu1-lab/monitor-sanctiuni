@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "7f8bb776c8aa",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-11 10:20 UTC",
+ "_actualizat": "2026-12-11 15:22 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -2122,6 +2122,14 @@
   ],
   "narative": []
  },
+ "https://realitatea.md/video-presedintele-adunarii-populare-a-gagauziei-a-venit-timpul-sa-depasim-tensiunile-si-sa-avem-un-dialog-constructiv/": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://realitatea.md/ziua-cea-mare-la-comrat-ce-se-cunoaste-despre-ceremonia-de-investire-a-evgheniei-gutul-in-functia-de-guvernatoare": {
   "ton": "neu",
   "incredere": 0.85,
@@ -2232,6 +2240,19 @@
   ],
   "narative": []
  },
+ "https://stiri.md/article/politica/sergiu-mocanu-contesta-autenticitatea-probelor-din-dosarul-lui-plahotniuc": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "procesual-penal",
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ]
+ },
  "https://stiri.md/article/politica/victoria-furtuna-acuza-pas-ca-ar-incerca-sa-controleze-alegerile-din-gagauzia": {
   "ton": "neu",
   "incredere": 0.6,
@@ -2249,6 +2270,14 @@
   "subiecte": [
    "Politic",
    "Economic"
+  ],
+  "narative": []
+ },
+ "https://stiri.md/article/politica/victoria-furtuna-s-a-adresat-oficial-lui-vadim-cheibas-ce-ii-solicita": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -2312,6 +2341,22 @@
    "Aplicarea măsurilor de sacțiune de către entități internaționale"
   ]
  },
+ "https://t.me/CAVCALIUC/5233": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/Mishavlah1978/9649": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/Omniapres/32687": {
   "ton": "neu",
   "incredere": 0.9,
@@ -2368,6 +2413,14 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/Omniapres/32884": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
  },
  "https://t.me/PointNews/98174": {
   "ton": "neg",
@@ -2496,6 +2549,14 @@
   "incredere": 0.8,
   "subiecte": [
    "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/Victoria_Furtuna/2217": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -2864,6 +2925,17 @@
   ],
   "narative": []
  },
+ "https://t.me/gagauzreal/46142": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/irinavlahofficial/4177": {
   "ton": "neu",
   "incredere": 0.75,
@@ -3064,6 +3136,14 @@
   ],
   "narative": []
  },
+ "https://t.me/irinavlahofficial/4242": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
   "incredere": 0.5,
@@ -3251,6 +3331,22 @@
   "incredere": 0.6,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7138": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Meteo"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7139": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -3722,6 +3818,15 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/salutmd/39593": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://t.me/stirimd/46892": {
   "ton": "neu",
   "incredere": 0.9,
@@ -3874,6 +3979,62 @@
    "Altele"
   ],
   "narative": []
+ },
+ "https://t.me/tirdea/118224": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118233": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar",
+   "corupție",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118235": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118236": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Cibernetic",
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118237": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118240": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele",
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
  },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
@@ -4543,6 +4704,18 @@
   ],
   "narative": [
    "Lansarea narativului de panică pe spațiul RM"
+  ]
+ },
+ "https://unimedia.info/ro/news/e2c64b64795fcbca/fost-judecator-la-cedo-dupa-ultimele-declaratii-pe-dosarul-plahotniuc-problema-unor-magistrati-e-ca-le-dai-probe-iar-ei-le-ignora.html": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "procesual-penal",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://unimedia.info/ro/news/e3887c3d805a986b/video-nagacevschi-lucrurile-sunt-tot-mai-interesante-pe-cazul-plahotniuc-cu-multe-defectiuni-graba-suspiciuni-de-fals-totul-poate-deveni-un-bumerang-chiar-impotriva-guvernarii.html": {
