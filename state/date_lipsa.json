@@ -1146,6 +1146,25 @@
    "de": "Purple_venom",
    "nota": "sursa era deja în fișă",
    "anuntat": true
+  },
+  "p70002080": {
+   "cheie": "6b50e60fdd5348",
+   "msg": 209,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Victor Petrov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/19-victor-petrov/\">19-victor-petrov</a>\n\nSursă nouă: <a href=\"https://halktoplushu.md/archives/9526\">https://halktoplushu.md/archives/9526</a>\n📎 Sursa: <a href=\"https://halktoplushu.md/archives/9526\">halktoplushu.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:16+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://halktoplushu.md/archives/9526",
+    "url": "https://halktoplushu.md/archives/9526",
+    "titlu_sursa": "halktoplushu.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "19-victor-petrov",
+    "cheie": "6b50e60fdd5348",
+    "gasit": "2026-12-11"
+   },
+   "raspuns_la": "208"
   }
  },
  "verificat_la": {
@@ -1262,7 +1281,7 @@
   }
  },
  "cost": {
-  "2026-12": 0.4504
+  "2026-12": 0.4543
  },
  "deep_jurnal": [
   {
@@ -1300,6 +1319,7 @@
  },
  "raspunsuri": [
   "202",
-  "206"
+  "206",
+  "208"
  ]
 }
