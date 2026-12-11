@@ -1774,6 +1774,46 @@
    "de": "Purple_venom",
    "nota": "sursa era deja în fișă",
    "anuntat": true
+  },
+  "p70002510": {
+   "cheie": "0d21f13cd7dcd8",
+   "msg": 252,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nData nașterii: <b>21.03.1965</b>\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/21_martie\">ro.wikipedia.org</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: 05.07.1990\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:45+02:00",
+   "rec": {
+    "camp": "data_nasterii",
+    "valoare": "21.03.1965",
+    "url": "https://ro.wikipedia.org/wiki/21_martie",
+    "titlu_sursa": "ro.wikipedia.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "22-alexandru-beschieru",
+    "cheie": "0d21f13cd7dcd8",
+    "gasit": "2026-12-11",
+    "vechi_val": "05.07.1990"
+   },
+   "raspuns_la": "251"
+  },
+  "p70002511": {
+   "cheie": "844a83bdee5a3d",
+   "msg": 253,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nLocul nașterii: <b>Taraclia, raionul Taraclia, RSS Moldovenească, URSS</b>\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/Taraclia\">ro.wikipedia.org</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: Chișinău, Republica Moldova\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:45+02:00",
+   "rec": {
+    "camp": "loc_nasterii",
+    "valoare": "Taraclia, raionul Taraclia, RSS Moldovenească, URSS",
+    "url": "https://ro.wikipedia.org/wiki/Taraclia",
+    "titlu_sursa": "ro.wikipedia.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "22-alexandru-beschieru",
+    "cheie": "844a83bdee5a3d",
+    "gasit": "2026-12-11",
+    "vechi_val": "Chișinău, Republica Moldova"
+   },
+   "raspuns_la": "251"
   }
  },
  "verificat_la": {
@@ -1890,7 +1930,7 @@
   }
  },
  "cost": {
-  "2026-12": 0.5234
+  "2026-12": 0.5294
  },
  "deep_jurnal": [
   {
@@ -1941,6 +1981,7 @@
   "231",
   "234",
   "244",
-  "247"
+  "247",
+  "251"
  ]
 }
