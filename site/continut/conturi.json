@@ -889,5 +889,59 @@
     ]
    }
   ]
+ },
+ "43-igor-sornikov": {
+  "nota": "Anexa la decizia CNSA nu numește conturi ale sale. Mai jos sunt resursele institutului pe care îl conduce (ISPIRR).",
+  "conturi": [
+   {
+    "platforma": "Site",
+    "nume": "ispirr.org",
+    "url": "https://www.ispirr.org/",
+    "rol": "instituție condusă (ISPIRR)",
+    "verificare": "confirmat",
+    "stare": "neactualizat din 07.07.2024, potrivit Zona de Securitate",
+    "dovada": "Site-ul institutului pe care îl conduce din 2017; citat de Wikipedia și de Zona de Securitate.",
+    "surse": [
+     {
+      "titlu": "ISPIRR — „Igor Șornikov: Românounionismul” (RU)",
+      "url": "https://www.ispirr.org/igor-shornikov-rumynounionizm"
+     },
+     {
+      "titlu": "Zona de Securitate — „Ideologul Kremlinului din regiunea transnistreană, sub sancțiunile Ucrainei: dosarul lui Igor Șornikov” (RU), 22.09.2025",
+      "url": "https://zonadesecuritate.md/ru/shornikov-kremlin-propaganda/"
+     }
+    ]
+   },
+   {
+    "platforma": "Facebook",
+    "nume": "ispirr.org",
+    "url": "https://www.facebook.com/ispirr.org",
+    "rol": "instituție condusă (ISPIRR)",
+    "verificare": "probabil",
+    "stare": "",
+    "dovada": "Pagina poartă numele institutului și publică despre activitatea directorului Igor Șornikov.",
+    "surse": [
+     {
+      "titlu": "ISPIRR (Facebook) — postare despre directorul Igor Șornikov, cu trimitere la canalul Telegram @ispirr",
+      "url": "https://www.facebook.com/ispirr.org/posts/2246145658793125/"
+     }
+    ]
+   },
+   {
+    "platforma": "Telegram",
+    "nume": "@ispirr",
+    "url": "https://t.me/ispirr",
+    "rol": "instituție condusă (ISPIRR)",
+    "verificare": "probabil",
+    "stare": "",
+    "dovada": "Canal cu numele institutului, indicat în postarea paginii de Facebook a ISPIRR.",
+    "surse": [
+     {
+      "titlu": "ISPIRR (Facebook) — postare despre directorul Igor Șornikov, cu trimitere la canalul Telegram @ispirr",
+      "url": "https://www.facebook.com/ispirr.org/posts/2246145658793125/"
+     }
+    ]
+   }
+  ]
  }
 }
