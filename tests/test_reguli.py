@@ -621,7 +621,8 @@ check("bloc narativ cu steag, țară și link pe numele listei",
       ("🇺🇸 <b>SUA a inclus Ilan Șor în lista SDN a OFAC</b>" in _ev[0]["text"], '<a href="https://o/3">lista SDN a OFAC</a>' in _ev[0]["text"],
        "Data desemnării" in _ev[0]["text"], "alias" in _ev[0]["text"]),
       (True, False, False, False))
-check("lista: sursa cu hyperlink pe autoritate", 'Sursa: <a href="https://o/3">' in _ev[0]["text"], True)
+check("lista: fără „Sursa:”, hyperlink pe cuvintele faptului (11.12)",
+      ("Sursa:" in _ev[0]["text"], '<a href="https://o/3">o desemnare nouă</a>' in _ev[0]["text"]), (False, True))
 _recs += [{"id": f"G{i}", "names": [f"SHOR, Ilan Grup{i}"], "programme": "CYBER4", "date": _today.isoformat(), "details": {},
            "url": "https://o/g"} for i in range(3)]
 _ev, _ = m.run_sanctions_list(_src, mt, _st)
@@ -641,7 +642,7 @@ check("aliasuri doar reordonate: nicio noutate", _ev, [])
 _recs[0] = dict(_recs[0], names=["Marina Tauberová", "Marina TAUBER", "Marina TAUBEROVA"])
 _ev, _ = m.run_sanctions_list(_src, mt, _st)
 check("nume nou real: noutate scurtă, fără alias/regim/dată", (len(_ev), "variantă nouă a numelui" in _ev[0]["text"],
-      "Regimul" in _ev[0]["text"], "S-a schimbat numele" in _ev[0]["text"], "Sursa: <a" in _ev[0]["text"]),
+      "Regimul" in _ev[0]["text"], "S-a schimbat numele" in _ev[0]["text"], "<a href" in _ev[0]["text"]),
       (1, True, False, False, True))
 # 08.12.2026: filtrul „legat de Moldova” (OFAC pe Iran: Alina Samson, Zolos Shipping) — la pornire doar instantaneu,
 # apoi orice desemnare nouă cu cetățenie/act/sediu moldovenesc se publică, chiar dacă persoana nu e în registru
@@ -659,6 +660,49 @@ _recs.append({"id": "M2", "names": ["ZOLOS SHIPPING SRL"], "programme": "IRAN-EO
 _ev, _ = m.run_sanctions_list(_srcm, mt, _st)
 check("filtru Moldova: firmă moldovenească nouă publicată", (len(_ev), "ZOLOS SHIPPING SRL" in _ev[0]["text"],
       "legată de Republica Moldova" in _ev[0]["text"]), (1, True, True))
+# 11.12.2026: eroarea Kalinin — fișa 42 (n. 16.02.1977) completată cu variante noi a potrivit doi omonimi de pe lista SUA
+# („inclus” Alexander Vladimirovich n. 1974, „scos” Aleksandr Olegovich n. 1983, deși ambii erau de mult în listă)
+_srck = dict(_src, key="ofac")
+_kal = [{"id": "OFAC-50294", "names": ["KALININ, Aleksandr Olegovich"], "programme": "RUSSIA-EO14024", "date": "", "url": "https://o/k1",
+         "details": {"tip": "individual", "observații": "DOB 13 Jun 1983; nationality Russia"}},
+        {"id": "OFAC-50949", "names": ["KALININ, Alexander Vladimirovich"], "programme": "RUSSIA-EO14024", "date": "", "url": "https://o/k2",
+         "details": {"tip": "individual", "observații": "DOB 22 Feb 1974; nationality Russia"}},
+        {"id": "OFAC-39597", "names": ["SHOR, Ilan Mironovich"], "programme": "RUSSIA-EO14024", "date": "", "url": "https://o/s",
+         "details": {"tip": "individual", "observații": "DOB 06 Mar 1987; nationality Israel"}}]
+_recs[:] = [dict(r) for r in _kal]
+_p42 = [dict(p) for p in persons if p["n"] in (1, 42)]
+_k_old = dict(next(p for p in _p42 if p["n"] == 42), variants=["Aleksandr Kalinin"], excluse_text=[])
+_st = {}
+_ev, _note = m.run_sanctions_list(_srck, m.Matcher([_p42[0], _k_old]), _st)  # instantaneu (codul vechi l-ar fi potrivit pe 50294)
+check("omonim cu altă dată a nașterii: nu e atribuit fișei", ("OFAC-50294" in _st["list:ofac"], _ev), (False, []))
+_ev, _note = m.run_sanctions_list(_srck, m.Matcher(_p42), _st)  # fișa 42 completată (variante noi, expresie exclusă)
+check("Kalinin: fără „inclus”/„scos” în canal după completarea fișei (omonimul doar semnalat în ciorne)",
+      ([e for e in _ev if not e.get("quiet")], [e.get("quiet") for e in _ev], "omonimi ignorați" in _note), ([], ["identitate"], True))
+_recs.append({"id": "OFAC-61000", "names": ["KALININ, Aleksandr Petrovich"], "programme": "RUSSIA-EO14024", "date": "",
+              "url": "https://o/k3", "details": {"tip": "individual", "observații": "DOB 01 Jan 1990"}})
+_ev, _ = m.run_sanctions_list(_srck, m.Matcher(_p42), _st)
+check("omonim nou: doar semnal în ciorne, nepublicat", (len(_ev), _ev[0].get("quiet") if _ev else None,
+      "Omonim ignorat" in (_ev[0]["text"] if _ev else "")), (1, "identitate", True))
+_recs.append({"id": "OFAC-61001", "names": ["KALININ, Aleksandr"], "programme": "RUSSIA-EO14024", "date": "",
+              "url": "https://o/k4", "details": {"tip": "individual", "observații": "nationality Russia"}})
+_ev, _ = m.run_sanctions_list(_srck, m.Matcher(_p42), _st)
+check("desemnare nouă fără dată a nașterii: doar în ciorne, de verificat", (len(_ev), _ev[0].get("quiet") if _ev else None,
+      "De verificat" in (_ev[0]["text"] if _ev else "")), (1, "identitate", True))
+_recs.append({"id": "OFAC-61002", "names": ["KALININ, Aleksandr Valeryevich"], "programme": "RUSSIA-EO14024", "date": "",
+              "url": "https://o/k5", "details": {"tip": "individual", "observații": "DOB 16 Feb 1977; POB Balti, Moldova"}})
+_ev, _ = m.run_sanctions_list(_srck, m.Matcher(_p42), _st)
+check("aceeași dată a nașterii: desemnare nouă publicată", (len(_ev), _ev[0].get("quiet") if _ev else None,
+      "SUA a inclus Alexandr Kalinin" in (_ev[0]["text"] if _ev else "")), (1, False, True))
+_recs.append({"id": "OFAC-20000", "names": ["SHOR, Ilan"], "programme": "SDGT", "date": "", "url": "https://o/s2",
+              "details": {"tip": "individual", "observații": "DOB 06 Mar 1987"}})
+_ev, _ = m.run_sanctions_list(_srck, m.Matcher(_p42), _st)
+check("OFAC: înregistrare cu număr vechi abia acum potrivită: nu e desemnare nouă", _ev, [])
+_recs[:] = [r for r in _recs if r["id"] != "OFAC-61002"]
+_ev, _ = m.run_sanctions_list(_srck, m.Matcher(_p42), _st)
+check("radiere reală (dispare din listă): publicată", (len(_ev), "a scos Alexandr Kalinin" in (_ev[0]["text"] if _ev else "")),
+      (1, True))
+check("data nașterii OFAC citită corect", m.record_dobs({"details": {"observații": "DOB 13 Jun 1983; alt. DOB 1984; Passport 1999"}}),
+      {(1983, 6, 13), (1984, None, None)})
 m.fetch = _fetch
 
 _alive = m._alive
@@ -826,6 +870,18 @@ _evg = m.run_rss(_srcg, m.Matcher(_ps), _stg)[0]
 m.fetch = _fetch2
 check("Google News după nume: articol despre Moldova și sancțiuni atribuit persoanei căutate",
       sorted(e["item"]["link"] for e in _evg if e.get("persons") == [33]), ["https://nm.md/1"])
+# 11.12.2026: în canal doar știrile despre sancțiuni/dosare; învestirea bașcanului (cu Irina Vlah printre invitați) → doar dosar
+_rss = ("<rss><channel>"
+        "<item><title>La Comrat a avut loc ceremonia de învestire a bașcanului; prezenți Irina Vlah și Ion Ceban</title>"
+        "<link>https://a.md/1</link><guid>h1</guid><pubDate>%s</pubDate><description>Agora</description></item>"
+        "<item><title>Irina Vlah, citată la procuratură în dosarul finanțării ilegale</title>"
+        "<link>https://a.md/2</link><guid>h2</guid><pubDate>%s</pubDate><description>Agora</description></item>"
+        "</channel></rss>") % (_now, _now)
+m.fetch = lambda url, timeout=60, retries=3: _rss.encode()
+_evf = m.run_rss({"key": "rf", "label": "Știri", "type": "rss", "url": "https://x.md/rss"}, mt, {"rss:rf": {"init": True, "ids": []}})[0]
+m.fetch = _fetch2
+check("canal doar despre sancțiuni: învestirea → doar dosar, dosarul penal → canal",
+      sorted((e["item"]["link"], bool(e.get("quiet"))) for e in _evf), [("https://a.md/1", True), ("https://a.md/2", False)])
 
 # 08.12.2026: în canal, știrile sunt grupate pe persoană (cu organizațiile ei), un paragraf, hyperlinkuri în text
 _pg = m.Matcher(persons + [{"n": "O09", "name": "Partidul Inima Moldovei", "variants": ["Inima Moldovei"]},
@@ -1004,10 +1060,13 @@ os.environ["MONITOR_NO_TRANSLATE"] = _saved[1] or "1"
 check("subiecte: 3 valide (cel cu știre inexistentă e scos), RAV scurt", (len(_subj), bool(_rav9)), (3, True))
 _m9 = m.monitor_message(_ev8, "⚖️ <b>Monitorul sancțiunilor RM</b> · 11.12.2026", "\n\n<i>Persoanele fără condamnare "
                         "definitivă sunt prezumate nevinovate.</i>", _pg, _subj, _rav9)
-check("format Monitor: în legendă, linkuri pe cuvinte, fără numele publicației, marcaje, RAV, „încă N”",
+check("format Monitor (11.12): în legendă, linkuri pe cuvinte, fără numele publicației, fără „neverificat”, RAV, fără „încă N”",
       (m.visible_len(_m9) <= m.TG_CAPTION_LIMIT, ">extins lista persoanelor sancționate</a>" in _m9,
        ">NewsMaker</a>" in _m9, "presă de stat rusă" in _m9, "neverificat" in _m9, "<b>Riscuri:</b>" in _m9,
-       "Încă 2 noutăți pe site" in _m9), (True, True, False, True, True, True, True))
+       "Încă 2 noutăți pe site" in _m9), (True, True, False, True, False, True, False))
+check("format Monitor: „încă N” doar la cerere (rest_pe_site_canal)",
+      "Încă 2 noutăți pe site" in m.monitor_message(_ev8, "H", "", _pg, _subj, _rav9, rest_line=True), True)
+check("text fără „}” rătăcit", m.onest_clean("Irina Vlah și Ion Ceban.}"), "Irina Vlah și Ion Ceban.")
 with open(os.path.join(os.environ.get("MONITOR_OUTBOX", "/tmp"), "exemplu_monitor.html"), "w", encoding="utf-8") as f:
     f.write(_m9)
 _f9 = m.monitor_message(_ev8 * 10, "H", "", _pg, [], None)
