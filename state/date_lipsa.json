@@ -647,7 +647,8 @@
   "2a06e187f1791f",
   "e6e98041465b60",
   "1db58303df4147",
-  "fd41384e1c5d62"
+  "fd41384e1c5d62",
+  "bab1a4c77b78d4"
  ],
  "propuneri": {
   "p800001": {
@@ -1105,7 +1106,7 @@
    "cheie": "bab1a4c77b78d4",
    "msg": 205,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Victor Petrov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/19-victor-petrov/\">19-victor-petrov</a>\n\nSursă nouă: <a href=\"https://www.moldovacurata.md/profil-candidat-victor-petrov-1-2509\">https://www.moldovacurata.md/profil-candidat-victor-petrov-1-2509</a>\n📎 Sursa: <a href=\"https://www.moldovacurata.md/profil-candidat-victor-petrov-1-2509\">www.moldovacurata.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:14+02:00",
    "rec": {
     "camp": "sursa",
@@ -1118,7 +1119,9 @@
     "cheie": "bab1a4c77b78d4",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "202"
+   "raspuns_la": "202",
+   "decis": "2026-12-11T15:14+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
