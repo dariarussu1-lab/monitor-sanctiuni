@@ -658,7 +658,8 @@
   "7b6fbef0310d53",
   "118a5d521c9a9c",
   "c18e1e48b7937a",
-  "d9bb77c365f154"
+  "d9bb77c365f154",
+  "b262886a6e5ea1"
  ],
  "propuneri": {
   "p800001": {
@@ -1417,7 +1418,7 @@
    "cheie": "b262886a6e5ea1",
    "msg": 232,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nSursă nouă: <a href=\"https://lexopti.com/fr/analyse/alexandru-beschieru-lxvqbr7bbsui\">https://lexopti.com/fr/analyse/alexandru-beschieru-lxvqbr7bbsui</a>\n📎 Sursa: <a href=\"https://lexopti.com/fr/analyse/alexandru-beschieru-lxvqbr7bbsui\">lexopti.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:37+02:00",
    "rec": {
     "camp": "sursa",
@@ -1430,7 +1431,9 @@
     "cheie": "b262886a6e5ea1",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "231"
+   "raspuns_la": "231",
+   "decis": "2026-12-11T15:37+02:00",
+   "de": "Purple_venom"
   },
   "p70002311": {
    "cheie": "0057e6e25d73c9",
