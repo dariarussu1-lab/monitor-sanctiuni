@@ -1680,6 +1680,65 @@
     "gasit": "2026-12-11"
    },
    "raspuns_la": "244"
+  },
+  "p70002470": {
+   "cheie": "ef60320361069d",
+   "msg": 248,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Grigore Caramalac</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/20-grigore-caramalac/\">20-grigore-caramalac</a>\n\nLocul nașterii: <b>Taraclia, RSS Moldovenească, URSS</b>\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/Grigore_Caramalac\">ro.wikipedia.org</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: Taraclia\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:43+02:00",
+   "rec": {
+    "camp": "loc_nasterii",
+    "valoare": "Taraclia, RSS Moldovenească, URSS",
+    "url": "https://ro.wikipedia.org/wiki/Grigore_Caramalac",
+    "titlu_sursa": "ro.wikipedia.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "20-grigore-caramalac",
+    "cheie": "ef60320361069d",
+    "gasit": "2026-12-11",
+    "vechi_val": "Taraclia"
+   },
+   "raspuns_la": "247"
+  },
+  "p70002471": {
+   "cheie": "b00eaa5775877c",
+   "msg": 249,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Grigore Caramalac</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/20-grigore-caramalac/\">20-grigore-caramalac</a>\n\nCetățenie: <b>Republica Moldova; Federația Rusă</b>\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/Grigore_Caramalac\">ro.wikipedia.org</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: Republica Moldova și Federația Rusă, conform actului UE din 2023\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Cetățenie).",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:43+02:00",
+   "rec": {
+    "camp": "cetatenie",
+    "valoare": "Republica Moldova; Federația Rusă",
+    "url": "https://ro.wikipedia.org/wiki/Grigore_Caramalac",
+    "titlu_sursa": "ro.wikipedia.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "20-grigore-caramalac",
+    "cheie": "b00eaa5775877c",
+    "gasit": "2026-12-11",
+    "vechi_val": "Republica Moldova și Federația Rusă, conform actului UE din 2023"
+   },
+   "raspuns_la": "247"
+  },
+  "p70002472": {
+   "cheie": "1806294dfddab1",
+   "msg": 250,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Grigore Caramalac</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/20-grigore-caramalac/\">20-grigore-caramalac</a>\n\nSursă nouă: <a href=\"https://ro.wikipedia.org/wiki/Grigore_Caramalac\">https://ro.wikipedia.org/wiki/Grigore_Caramalac</a>\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/Grigore_Caramalac\">ro.wikipedia.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:44+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://ro.wikipedia.org/wiki/Grigore_Caramalac",
+    "url": "https://ro.wikipedia.org/wiki/Grigore_Caramalac",
+    "titlu_sursa": "ro.wikipedia.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "20-grigore-caramalac",
+    "cheie": "1806294dfddab1",
+    "gasit": "2026-12-11"
+   },
+   "raspuns_la": "247"
   }
  },
  "verificat_la": {
@@ -1796,7 +1855,7 @@
   }
  },
  "cost": {
-  "2026-12": 0.5156
+  "2026-12": 0.5234
  },
  "deep_jurnal": [
   {
@@ -1846,6 +1905,7 @@
   "229",
   "231",
   "234",
-  "244"
+  "244",
+  "247"
  ]
 }
