@@ -3,6 +3,8 @@
 set -e
 D=$(cd "$(dirname "$0")" && pwd); R=$(dirname "$D"); T=$(mktemp -d)
 mkdir -p $T/site $T/state $T/data; cp -r $R/site/continut $T/site/; cp $R/site/entitati.json $T/site/; cp $R/persons.json $T/; cp -r $R/data/persons $R/data/persoane_auto.json $T/data/
+# fixtura e despre Guzun: golurile lui se refac în copie (în registrul real pot fi deja completate)
+python3 -c "import json,sys;f=sys.argv[1];d=json.load(open(f));[d.pop(k,None) for k in ('birth_date','birth_place','regimuri_extra')];json.dump(d,open(f,'w'),ensure_ascii=False)" $T/data/persons/18-chiril-guzun.json
 export NOI_SITE=$T/site NOI_ROOT=$T MONITOR_OUTBOX=$T/out ANTHROPIC_API_KEY=
 python3 -I $R/date_lipsa.py --config $R/config.json --ftm $D/fixtures/date_lipsa_ftm.json --fara-retea --dry-run > $T/log.txt
 python3 -I - "$T" <<'PY'

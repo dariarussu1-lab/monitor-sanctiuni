@@ -38,6 +38,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -81,6 +82,7 @@ PRIORITATE = {"OpenSanctions": 0, "Wayback": 1, "Wikidata": 2, "Claude + web": 3
 # adrese personale, telefoane, e-mailuri: nu se propun niciodată
 PRIVAT = re.compile(r"\b(str\.|strada|bd\.|bulevardul|ap\.|apartament|şos\.|șos\.|ул\.|улица|кв\.|дом\s*\d|"
                     r"tel\.?|telefon|phone|\+373|@[a-z0-9-]+\.[a-z]{2,}|mun\.\s*\w+,\s*str)", re.I)
+SOCIAL = re.compile(r"facebook\.com|youtube\.com|instagram\.com|tiktok\.com|t\.me/|x\.com/|twitter\.com|vk\.com|ok\.ru", re.I)
 CONDAMN = re.compile(r"condamn|осужд|convicted|sentenced", re.I)
 
 ISO_TARA = {"md": "Republica Moldova", "ro": "România", "ru": "Federația Rusă", "ua": "Ucraina", "il": "Israel",
@@ -91,6 +93,23 @@ ISO_TARA = {"md": "Republica Moldova", "ro": "România", "ru": "Federația Rusă
             "ch": "Elveția", "at": "Austria", "cz": "Cehia", "hu": "Ungaria", "rs": "Serbia", "me": "Muntenegru"}
 REGIM_SCURT = {"SUA (OFAC)": "SUA", "SUA": "SUA", "Uniunea Europeană": "UE", "Regatul Unit": "Regatul Unit",
                "Canada": "Canada", "Elveția (SECO)": "Elveția", "Republica Moldova": "R. Moldova"}
+# listele naționale care preiau (și) lista UE: nu sunt regim separat când profilul are deja „UE”
+COPII_UE = {"Franța", "Monaco", "Belgia"}
+LOC_FIX = [(r"\s*[,:]?\s*\(?(?:former USSR|ex-URSS)\)?", ""), (r"\(now Republic of Moldova\)|\(нині Молдова\)", ""),
+           (r"MOLDOVA, REPUBLIC OF|Republic of Moldova|RSS de Moldavie|SSR Moldova|MOLDAVIE|Молдавська РСР|\bMoldova\b",
+            "Republica Moldova"), (r"\bUkraine\b|UKRAINE", "Ucraina"), (r"\bChisinau\b", "Chișinău"), (r"\bBalti\b", "Bălți"),
+           (r"\bOdessa\b", "Odesa"), (r"\bCalarasi\b", "Călărași"), (r"^Village de ", ""), (r", comté de ", ", raionul "),
+           (r"\s*:\s*", ", "), (r"(Republica Moldova)(,\s*Republica Moldova)+", r"\1"), (r"\s{2,}", " ")]
+
+
+def loc_ro(v):
+    """Locul nașterii din liste (engleză/franceză/ucraineană) în forma românească obișnuită."""
+    for a, b in LOC_FIX:
+        v = re.sub(a, b, v)
+    v = v.strip(" ,")
+    return re.sub(r"Republica Republica Moldova", "Republica Moldova", v)
+
+
 NOD_REGIM = {"ue": "UE", "sua": "SUA", "uk": "Regatul Unit", "canada": "Canada", "elvetia": "Elveția",
              "md-national": "R. Moldova"}
 
@@ -269,7 +288,7 @@ def find_opensanctions(path, subs, pats):
             if "data_nasterii" in g and NS.props(e, "birthDate"):
                 out.append(dict(base, camp="data_nasterii", valoare=" sau ".join(fmt(x) for x in sorted(set(NS.props(e, "birthDate")))[:2])))
             if "loc_nasterii" in g and NS.props(e, "birthPlace"):
-                v = NS.props(e, "birthPlace")[0]
+                v = loc_ro(max(NS.props(e, "birthPlace"), key=lambda x: (bool(re.search("[ăâîșț]", x)), len(x))))
                 if not PRIVAT.search(v):
                     out.append(dict(base, camp="loc_nasterii", valoare=v))
             ct = [ISO_TARA.get(x.lower(), x.upper()) for x in NS.props(e, "citizenship") + NS.props(e, "nationality")]
@@ -284,6 +303,7 @@ def find_opensanctions(path, subs, pats):
             if s["tip"] == "conex":
                 continue  # persoanele conexe nu primesc insigne de sancțiuni
             have = known_regimes(s, pats)
+            noi = []
             for sx in sanc.get(e["id"], []):
                 for ds in sx.get("datasets") or e.get("datasets") or []:
                     if ds in NS.DEFAULTS["seturi_excluse"]:
@@ -292,21 +312,43 @@ def find_opensanctions(path, subs, pats):
                     if lab == ds:
                         continue  # set necunoscut (de ex. liste de persoane expuse politic): nu e regim de sancțiuni
                     short = REGIM_SCURT.get(lab, lab)
-                    if short in have:
+                    if short in have or (short in COPII_UE and "UE" in have):
                         continue
                     when = min([NS.iso(x) for x in NS.props(sx, "startDate") + NS.props(sx, "listingDate") if NS.iso(x)] or [""])
                     prog = NS.p1(sx, "program")
-                    u = NS.p1(sx, "sourceUrl") or lurl or src
-                    out.append(dict(base, camp="regim", valoare=short, data=fmt(when), url=u, titlu_sursa=f"{lab} — lista oficială",
-                                    text=f"Desemnare pe lista de sancțiuni: {lab}" + (f" ({prog})" if prog and len(prog) < 80 else "")
-                                    + ". Motivarea aparține autorității care a sancționat.",
-                                    sursa2=src))
+                    noi.append((short, lab, when, prog if prog and len(prog) < 80 else "", NS.p1(sx, "sourceUrl") or lurl or src))
                     have.add(short)
+            if noi:  # o singură propunere pe subiect, cu toate regimurile lipsă
+                noi.sort(key=lambda x: x[2] or "9999")
+                out.append(dict(base, camp="regim", valoare=", ".join(x[0] for x in noi), data=fmt(noi[0][2]), url=noi[0][4],
+                                titlu_sursa=f"{noi[0][1]} — lista oficială", sursa2=src, regimuri=[x[0] for x in noi],
+                                surse_extra=[{"titlu": f"{x[1]} — lista oficială", "url": x[4]} for x in noi[1:]],
+                                text="Desemnare pe listele de sancțiuni: " + "; ".join(
+                                    x[1] + (f" ({x[3]})" if x[3] else "") + (f", {fmt(x[2])}" if x[2] else "") for x in noi)
+                                + ". Motivările aparțin autorităților care au sancționat."))
     return out
 
 
+UA_WIKI = "osint-registry-gaps/1.0 (GitHub Actions; daily, low volume) python-urllib"
+WIKI_STOP = [False]  # 10.12.2026: Wikidata a dat 429 pe IP-urile GitHub; după primul refuz ne oprim până a doua zi
+
+
 def _json(url, timeout=30):
-    return json.loads(M.fetch(url, timeout=timeout, retries=2))
+    wiki = "wikidata.org" in url
+    if wiki and WIKI_STOP[0]:
+        raise RuntimeError("Wikidata: pauză după 429")
+    for i in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA_WIKI if wiki else M.UA, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and i < 2:
+                time.sleep(min(int(e.headers.get("Retry-After") or 10), 30))
+                continue
+            if e.code == 429 and wiki:
+                WIKI_STOP[0] = True
+            raise
 
 
 def wikidata(s):
@@ -545,6 +587,8 @@ def still_missing(rec, subs):
     s = next((x for x in subs if x["id"] == rec["id"]), None)
     if not s:
         return None
+    if rec["camp"] == "link_mort" and SOCIAL.search(rec.get("vechi", "")):
+        return None
     if rec["camp"] in ("regim", "link_mort"):
         return s if (rec["camp"] != "link_mort" or files_with(rec["vechi"])) else None
     if rec["camp"] == "eveniment":
@@ -590,7 +634,7 @@ def daily(cfg, st, admin, ftm=None, offline=False):
     if not offline:
         dl = dead_links()
         recs = []
-        for url, ids in list(dl.items())[:15]:
+        for url, ids in [x for x in dl.items() if not SOCIAL.search(x[0])][:15]:
             arch = wayback(url)
             if arch and ids[0] in by_id:
                 recs.append({"id": ids[0], "camp": "link_mort", "vechi": url, "valoare": arch, "url": arch,
@@ -620,23 +664,47 @@ def daily(cfg, st, admin, ftm=None, offline=False):
             st["deep_jurnal"] = st["deep_jurnal"][-60:]
         found["Claude + web"] = n
     # trimite: sursele oficiale întâi, apoi cele verificate
+    queue[:] = [r for r in queue if not (r["camp"] == "regim" and r.get("sursa_tip") == "OpenSanctions" and not r.get("regimuri"))]
+    for r in queue:
+        if r["camp"] == "loc_nasterii" and r.get("sursa_tip") == "OpenSanctions":
+            r["valoare"] = loc_ro(r["valoare"])
     queue.sort(key=lambda r: (PRIORITATE.get(r["sursa_tip"], 9), not r.get("verificat"), r.get("gasit", "")))
-    sent, keep = 0, []
+    rank, seen_src = {}, {}
+    for r in queue:  # a câta găsire din sursa ei → amestec: 1 OpenSanctions, 1 Wikidata, 1 Claude, apoi a doua din fiecare…
+        seen_src[r["sursa_tip"]] = seen_src.get(r["sursa_tip"], 0) + 1
+        rank[id(r)] = seen_src[r["sursa_tip"]]
+    queue.sort(key=lambda r: (rank[id(r)], PRIORITATE.get(r["sursa_tip"], 9)))
+    busy = {(p["rec"]["id"], p["rec"]["camp"]) for p in st["propuneri"].values() if p.get("stare") == "asteapta"}
+    sent, keep, seenv = 0, [], set()
     for r in queue:
         s = still_missing(r, subs)
         if s is None:
             continue  # golul s-a completat între timp
+        if r["camp"] not in ("eveniment", "link_mort", "cont"):
+            v = (r["id"], r["camp"], M.norm(r["valoare"]))
+            if v in seenv:
+                continue  # aceeași valoare din altă intrare a listei
+            seenv.add(v)
+            if (r["id"], r["camp"]) in busy:
+                keep.append(r)  # așteaptă decizia pentru același câmp
+                continue
         if sent >= int(cfg["max_propuneri_zi"]):
             keep.append(r)
             continue
         tok = new_token(st)
         text = proposal_text(r, s)
+        if r["camp"] in ("data_nasterii", "loc_nasterii", "cetatenie", "inregistrare", "infiintare"):
+            alt = sorted({f"{x['valoare']} ({x['sursa_tip']})" for x in queue if x is not r and x["id"] == r["id"]
+                          and x["camp"] == r["camp"] and M.norm(x["valoare"]) not in M.norm(r["valoare"])})
+            if alt:  # surse care nu se potrivesc: le vede înainte de „Aprob”
+                text = text.replace("\n\nLa „Aprob”", "\n⚠️ Alte surse indică: " + E("; ".join(alt[:3])) + "\n\nLa „Aprob”", 1)
         if r["camp"] in ("portret", "sigla") and r.get("imagine"):
             send_photo(admin, r["imagine"], f"🖼 {CAMP[r['camp']][0]} propus pentru <b>{E(s['nume'])}</b>")
         mid = admin.ask(text, [[("✅ Aprob", f"a:{tok}"), ("❌ Resping", f"r:{tok}")]]) if admin else 0
         if mid is None:
             keep.append(r)
             continue
+        busy.add((r["id"], r["camp"]))
         st["propuneri"][tok] = {"cheie": r["cheie"], "msg": mid, "text": text, "stare": "asteapta",
                                 "trimis": M.local().isoformat(timespec="minutes"), "rec": r}
         sent += 1
@@ -724,7 +792,7 @@ def apply_one(rec, who):
     elif camp in ("eveniment", "regim"):
         ev = {"data": rec.get("data") or "", "text": rec.get("text") or rec["valoare"],
               "acuzare": camp == "regim" or bool(re.search(r"acuz|potrivit|învinuit|suspect", rec.get("text") or "", re.I)),
-              "surse": [sursa] + ([{"titlu": "OpenSanctions", "url": rec["sursa2"]}] if rec.get("sursa2") else [])}
+              "surse": [sursa] + list(rec.get("surse_extra") or []) + ([{"titlu": "OpenSanctions", "url": rec["sursa2"]}] if rec.get("sursa2") else [])}
         if "biografie" in c:
             c["biografie"].append(ev)
             c["biografie"].sort(key=lambda b: NS.iso(b.get("data", "")) or (b.get("data", "")[-4:]))
@@ -735,13 +803,12 @@ def apply_one(rec, who):
             bios.setdefault(pid, []).append(ev)
             save(bp, bios)
         if camp == "regim":
+            regs = rec.get("regimuri") or [rec["valoare"]]
             if s["tip"] == "organizatie":
-                if rec["valoare"] not in c.setdefault("regimuri", []):
-                    c["regimuri"].append(rec["valoare"])
-                    save(lst_path, lst)
+                c.setdefault("regimuri", []).extend([x for x in regs if x not in c["regimuri"]])
+                save(lst_path, lst)
             else:
-                if rec["valoare"] not in p.setdefault("regimuri_extra", []):
-                    p["regimuri_extra"].append(rec["valoare"])
+                p.setdefault("regimuri_extra", []).extend([x for x in regs if x not in p["regimuri_extra"]])
                 add_source(p, rec["url"])
                 save(pp, p, indent=2)
     elif camp == "cont":
