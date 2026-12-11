@@ -3695,5 +3695,177 @@
    }
   ],
   "auto_noi_sanctionati": "NK-iid59npbdGKq3rEPaTtrai"
+ },
+ {
+  "n": "O27",
+  "id": "O27-partidul-regiunilor-din-moldova",
+  "nume": "Partidul Regiunilor din Moldova",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [],
+  "adaugat": "2026-12-11",
+  "revizuire": "2027-06-11",
+  "categorie": "Partid politic",
+  "entitate": "partidul-regiunilor-md",
+  "statut": "Dizolvat prin hotărârea Judecătoriei Bălți din 17.04.2025 · nesancționat ca organizație; Alexandr Kalinin este sancționat",
+  "rezumat": "Partid politic pro-rus fondat în 2011 de Mihail Formuzal și condus din 2016 de Alexandr Kalinin, sancționat de UE, Elveția, Canada și Ucraina. Rezultate electorale marginale (0,09% în 2021). Activitatea i-a fost limitată în 2024, iar la 17.04.2025 Judecătoria Bălți a dispus dizolvarea lui pentru nedepunerea rapoartelor financiare.",
+  "motiv_monitorizare": "Partid condus de Alexandr Kalinin (fișa 42). Se urmăresc deciziile oficiale privind partidul și activitatea publică a conducerii; acuzațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [
+   "42-alexandr-kalinin"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Partidul Regiunilor din Moldova (PRM)"
+   ],
+   [
+    "Fondat",
+    "23.09.2011 (înregistrat la 18.10.2011)"
+   ],
+   [
+    "Fondator",
+    "Mihail Formuzal (președinte 2011–2016)"
+   ],
+   [
+    "Președinte",
+    "Alexandr Kalinin (fișa 42), din 2016"
+   ],
+   [
+    "Statut",
+    "Dizolvarea dispusă de Judecătoria Bălți la 17.04.2025"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "23.09.2011",
+    "text": "Partidul este fondat (înregistrat la 18.10.2011); îl conduce Mihail Formuzal până în 2016.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia (EN) — Party of Regions of Moldova",
+      "url": "https://en.wikipedia.org/wiki/Party_of_Regions_of_Moldova"
+     },
+     {
+      "titlu": "e-democracy.md — Partidul Regiunilor din Moldova (PRM)",
+      "url": "http://www.e-democracy.md/parties/pr/"
+     }
+    ]
+   },
+   {
+    "data": "30.11.2014",
+    "text": "Participă la alegerile parlamentare în blocul „Alegerea Moldovei – Uniunea Vamală”, care obține 3,45% și niciun mandat.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia (EN) — Party of Regions of Moldova",
+      "url": "https://en.wikipedia.org/wiki/Party_of_Regions_of_Moldova"
+     },
+     {
+      "titlu": "e-democracy.md — Partidul Regiunilor din Moldova (PRM)",
+      "url": "http://www.e-democracy.md/parties/pr/"
+     }
+    ]
+   },
+   {
+    "data": "2016",
+    "text": "Alexandr Kalinin devine președintele partidului. Programul: aderarea la Uniunea Economică Eurasiatică în locul UE, limba rusă ca a doua limbă de stat, federalizarea țării.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia (EN) — Party of Regions of Moldova",
+      "url": "https://en.wikipedia.org/wiki/Party_of_Regions_of_Moldova"
+     },
+     {
+      "titlu": "RFE/RL — „The Pro-Kremlin, Far-Right Figure Vowing To Take Down Moldova's Government”, 18.12.2023",
+      "url": "https://www.rferl.org/a/moldova-kalinin-russia-kremlin-depose-president-sandu/32735981.html"
+     },
+     {
+      "titlu": "Europa Liberă Moldova — Alexandr Kalinin (Partidul Regiunilor): „Vreau și eu ca cea de-a doua limbă de stat să fie limba rusă”",
+      "url": "https://moldova.europalibera.org/a/partidul-regiunilor-electorala-europa-libera-moldova/31341565.html"
+     }
+    ]
+   },
+   {
+    "data": "11.07.2021",
+    "text": "La alegerile parlamentare anticipate obține 0,09% (1 264 de voturi).",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Wikipedia (EN) — Party of Regions of Moldova",
+      "url": "https://en.wikipedia.org/wiki/Party_of_Regions_of_Moldova"
+     },
+     {
+      "titlu": "Europa Liberă Moldova — „18. Partidul Regiunilor” (alegerile parlamentare 2021)",
+      "url": "https://moldova.europalibera.org/a/partidul-regiunilor/31320397.html"
+     },
+     {
+      "titlu": "alegeri.md — Lista candidaților Partidului Regiunilor din Moldova la parlamentarele din 2021",
+      "url": "http://alegeri.md/w/Lista_candida%C8%9Bilor_Partidului_Regiunilor_din_Moldova_la_alegerile_parlamentare_din_2021"
+     }
+    ]
+   },
+   {
+    "data": "30.05.2023",
+    "text": "Președintele partidului, Alexandr Kalinin, este sancționat de Uniunea Europeană pentru sprijinirea acțiunilor care subminează integritatea teritorială a Ucrainei.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Regulamentul de punere în aplicare (UE) 2023/1046 din 30.05.2023 (Jurnalul Oficial L 140 I)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1046"
+     },
+     {
+      "titlu": "Europa Liberă Moldova — UE a adoptat sancțiunile din 30.05.2023",
+      "url": "https://moldova.europalibera.org/a/ue-a-adoptat-sanctionarea-lui-tauber-si-compania-pentru-destabilizarea-r-moldova-/32435571.html"
+     }
+    ]
+   },
+   {
+    "data": "05.09.2024",
+    "text": "Judecătoria Bălți limitează activitatea partidului pentru trei luni, la cererea Ministerului Justiției, pentru nedepunerea rapoartelor financiare la CEC.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "ZdG — activitatea Partidului Regiunilor suspendată pentru trei luni, 10.09.2024",
+      "url": "https://www.zdg.md/stiri/politic/activitatea-partidului-regiunilor-a-carui-presedinte-este-cercetat-penal-pentru-sustinerea-razboiului-purtat-de-federatia-rusa-in-ucraina-va-fi-suspendata-pentru-trei-luni-motivul-invocat-de-cec/"
+     }
+    ]
+   },
+   {
+    "data": "17.04.2025",
+    "text": "Judecătoria Bălți dispune dizolvarea partidului, la cererea Ministerului Justiției (sesizat de CEC), pentru nedepunerea repetată a rapoartelor financiare.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "ZdG — Partidul Regiunilor din Moldova ar putea fi dizolvat, 17.04.2025",
+      "url": "https://www.zdg.md/stiri/partidul-regiunilor-din-moldova-al-carui-presedinte-este-cercetat-penal-pentru-sustinerea-razboiului-purtat-de-federatia-rusa-in-ucraina-ar-putea-fi-dizolvat/"
+     },
+     {
+      "titlu": "Radio Moldova — Partidul Regiunilor din Moldova, condus de Alexandr Kalinin, ar putea fi dizolvat, 17.04.2025",
+      "url": "https://radiomoldova.md/p/50403"
+     },
+     {
+      "titlu": "NewsMaker — Partidul lui Alexandr Kalinin ar putea fi dizolvat, 17.04.2025",
+      "url": "https://newsmaker.md/ro/partidul-lui-alexandr-kalinin-ar-putea-fi-dizolvat-judecatoria-balti-a-emis-o-hotarare-in-acest-sens"
+     }
+    ]
+   }
+  ],
+  "legaturi": [
+   {
+    "t": "42-alexandr-kalinin",
+    "r": "președinte",
+    "d": 1,
+    "ev": "Alexandr Kalinin conduce partidul din 2016 (Wikipedia, RFE/RL, ZdG)."
+   },
+   {
+    "t": "md-national",
+    "r": "dizolvare dispusă (2025)",
+    "d": 1,
+    "ev": "Judecătoria Bălți a dispus dizolvarea partidului la 17.04.2025 (ZdG)."
+   }
+  ],
+  "roluri": {
+   "42-alexandr-kalinin": "Președintele partidului din 2016; sancționat de UE (30.05.2023)"
+  }
  }
 ]
