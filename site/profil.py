@@ -167,7 +167,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
         ic("clock"), E(last))
 
     # ---------------- prezentare: carduri cu date
-    facts = [("id", "ID registru", str(c["n"]) if conex else "%02d" % i), ("tag", "Categorie", c.get("categorie", ""))]
+    facts = [("id", "ID registru", str(c["n"]) if conex or not str(c.get("n", "")).isdigit() else "%02d" % int(c["n"])), ("tag", "Categorie", c.get("categorie", ""))]
     for l, v in (c.get("date_identificare") or []) if org else ():  # organizații: înființare, sediu, statut…
         if l not in ("Denumire", "Sancțiuni"):
             facts.append(("book" if l in ("Temei legal", "Statut") else ("cal" if l in ("Înființare", "Redenumire", "Ultimele alegeri") else "tag"), l, v))
