@@ -1200,6 +1200,37 @@
    "auto": false,
    "since": "2026-12-11",
    "aprobat": true
+  },
+  {
+   "name": "Întreprinderea Mixtă Uzina Topaz S.A.",
+   "variants": [
+    "Întreprinderea Mixtă Uzina Topaz S.A.",
+    "Акціонерне товариство \"Спільне виробництво \"Топаз\"",
+    "Intreprinderea Mixta Uzina Topaz S.A.",
+    "Aktsionerne tovarystvo \"Spilne vyrobnytstvo \"Topaz\""
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-11",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 11.12.2026: firmă sancționată (Ucraina (CNSA)), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O28",
+   "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-11",
+   "aprobat": true
   }
  ],
  "propuse": [

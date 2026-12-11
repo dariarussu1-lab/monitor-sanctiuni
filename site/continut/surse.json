@@ -3339,7 +3339,8 @@
    "O23-organizatia-autonoma-necomerciala-centru",
    "42-alexandr-kalinin",
    "44-artem-kramarenko",
-   "45-inna-linnik"
+   "45-inna-linnik",
+   "O28-intreprinderea-mixta-uzina-topaz-s-a"
   ]
  },
  {
@@ -4483,13 +4484,20 @@
  {
   "url": "https://www.president.gov.ua/documents/8132023-49165",
   "fise": [
-   "45-inna-linnik"
+   "45-inna-linnik",
+   "O28-intreprinderea-mixta-uzina-topaz-s-a"
   ]
  },
  {
   "url": "https://www.opensanctions.org/entities/NK-4wQhmJRArjhhbnHnp7YoMN/",
   "fise": [
    "45-inna-linnik"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-ejbdYJT95GHXDDz6mx7zw7/",
+  "fise": [
+   "O28-intreprinderea-mixta-uzina-topaz-s-a"
   ]
  }
 ]

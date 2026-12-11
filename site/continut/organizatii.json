@@ -3867,5 +3867,58 @@
   "roluri": {
    "42-alexandr-kalinin": "Președintele partidului din 2016; sancționat de UE (30.05.2023)"
   }
+ },
+ {
+  "n": "O28",
+  "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+  "nume": "Întreprinderea Mixtă Uzina Topaz S.A.",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "Ucraina"
+  ],
+  "adaugat": "2026-12-11",
+  "revizuire": "2027-06-11",
+  "categorie": "Desemnare Ucraina",
+  "statut": "Organizație sancționată (Ucraina (CNSA))",
+  "rezumat": "Societate din Chișinău, înscrisă în lista sancțiunilor Ucrainei. Decizia aparține Consiliului Securității Naționale și Apărării (CNSA) și este datată 7 decembrie 2023 (program 813/2023). Lista nu indică motivarea.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de Ucraina (CNSA), propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 11.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Акціонерне товариство \"Спільне виробництво \"Топаз\"; Intreprinderea Mixta Uzina Topaz S.A."
+   ],
+   [
+    "Înregistrare",
+    "1002600041941"
+   ],
+   [
+    "Adresa (liste)",
+    "Республіка Молдова, м. Кишинів; Chisinau Municipality, Sec. Buiucani, Cantemir D. Square, 1, Moldova"
+   ],
+   [
+    "Sancțiuni",
+    "Ucraina (CNSA) 813/2023 (07.12.2023)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "07.12.2023",
+    "text": "Sancționată de Ucraina (CNSA) (813/2023); la propunerea: National Security and Defense Council.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+      "url": "https://www.president.gov.ua/documents/8132023-49165"
+     },
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     }
+    ]
+   }
+  ],
+  "auto_noi_sanctionati": "NK-ejbdYJT95GHXDDz6mx7zw7"
  }
 ]

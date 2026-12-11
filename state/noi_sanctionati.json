@@ -102,7 +102,8 @@
   "NK-C8ZSsqEGCf3HUj9MSCwYvc": "O24-aerostage-services-s-r-l",
   "NK-Yu6MUyb4oFVHLXhYPEYaKS": "O25-max-jet-service-srl",
   "NK-iid59npbdGKq3rEPaTtrai": "O26-airrock-solutions-srl",
-  "NK-4wQhmJRArjhhbnHnp7YoMN": "45-inna-linnik"
+  "NK-4wQhmJRArjhhbnHnp7YoMN": "45-inna-linnik",
+  "NK-ejbdYJT95GHXDDz6mx7zw7": "O28-intreprinderea-mixta-uzina-topaz-s-a"
  },
  "propuneri": {
   "p900001": {
@@ -2128,7 +2129,7 @@
    "id": "NK-ejbdYJT95GHXDDz6mx7zw7",
    "msg": 184,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Întreprinderea Mixtă Uzina Topaz S.A.</b> (nr. de înregistrare 1002600041941), sancționată de <b>Ucraina (CNSA)</b> la 07.12.2023 (813/2023), în legătură cu sancțiuni ale Ucrainei (decizia CNSA din 7 decembrie 2023, programul 813/2023), între care interdicția achizițiilor publice și de apărare și blocarea activelor.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/8132023-49165\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-ejbdYJT95GHXDDz6mx7zw7/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:01+02:00",
    "rec": {
     "id": "NK-ejbdYJT95GHXDDz6mx7zw7",
@@ -2197,7 +2198,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Societate pe acțiuni cu sediul în Chișinău, sectorul Buiucani, înregistrată sub numărul 1002600041941; în lista ucraineană apare ca „Spilne vyrobnytstvo «Topaz»”"
     }
-   }
+   },
+   "decis": "2026-12-11T15:04+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+   "word": "fise_word/Fisa_OSINT_O28_Intreprinderea_Mixta_Uzina_Topaz_S_A.docx"
   },
   "p900019": {
    "id": "NK-jzjLXC3da85rAAnRGycuxt",
