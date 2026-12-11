@@ -1,15 +1,20 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 09.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-10 | stire | [UNInterviu cu Stanislav Pavlovschi despre situația din justiție, vetting, presiune publică, Plahotniuc, Leancă și CEDO: Orice proces trebuie să se bazeze strict pe probe și lege](https://unimedia.info/ro/news/711be6a021471b1c/uninterviu-cu-stanislav-pavlovschi-despre-situatia-din-justitie-vetting-presiune-publica-plahotniuc-leanca-si-cedo-orice-proces-trebuie-sa-se-bazeze-strict-pe-probe-si-lege.html) | Unimedia | — |
+| 2026-12-10 | telegram (neverificat) | [🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥](https://t.me/observatorul/17576) | Telegram · Observatorul | — |
+| 2026-12-10 | telegram (neverificat) | [ДОСКА ПОЗОРА САНДУ/PAS](https://t.me/mirgagauzia/23252) | Telegram · Мир Гагаузии | — |
 | 2026-12-09 | telegram (neverificat) | [📣 Déjà-vu din 2015 după protestul de duminică](https://t.me/realmorarinews/29158) | Telegram · Morari.news | — |
 | 2026-12-09 | telegram (neverificat) | [⚖️ Avocatul lui Plahotniuc reclamă probe discutabile și componența ilegală a completului de judecată](https://t.me/canal5_md/63682) | Telegram · Canal5 | — |
 | 2026-12-09 | telegram (neverificat) | [🤔️ Nu se lucrează nici pe dosarul Fraudei bancare, nici pe dosarul Uzurpării puterii în stat.](https://t.me/observatorul/17545) | Telegram · Observatorul | — |
 | 2026-12-09 | telegram (neverificat) | [⚖️ 𝗔𝘀𝘁𝗮𝘇𝗶, 𝟵 𝗱𝗲𝗰𝗲𝗺𝗯𝗿𝗶𝗲, 𝗱𝗲 𝗹𝗮 𝗼𝗿𝗮 𝟭𝟰, 𝗰𝗼𝗻𝘁𝗶𝗻𝘂𝗮 𝗲𝘅𝗮𝗺𝗶𝗻𝗮𝗿𝗲𝗮 𝗱𝗼𝘀𝗮𝗿𝘂𝗹𝘂𝗶 𝗶𝗻 𝗽𝗿𝗶𝘃𝗶𝗻𝘁𝗮 𝗽𝗲𝗿𝘀𝗼𝗮𝗻𝗲𝗶 𝗷𝘂𝗿𝗶𝗱𝗶𝗰𝗲 ”𝗩𝗶𝗰𝘁𝗼𝗿𝗶𝗮𝗯𝗮𝗻𝗸” 𝘀𝗶 𝗮𝗹 𝗻𝗮𝘀𝗲𝗶 𝗹𝘂𝗶 𝗩𝗹𝗮𝗱𝗶𝗺𝗶𝗿 𝗔𝗻𝗱𝗿𝗼𝗻𝗮𝗰𝗵𝗶, 𝗡𝗮𝘁𝗮𝗹𝗶𝗮 𝗣𝗼𝗹𝗶𝘁𝗼𝘃-𝗖𝗮𝗻𝗴𝗮𝘀. 𝗥𝗲𝗰𝗲𝗻…](https://t.me/observatorul/17549) | Telegram · Observatorul | — |
 | 2026-12-09 | telegram (neverificat) | [🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥](https://t.me/moldovatelegraph/188460) | Telegram · Telegraph Moldova | — |
 | 2026-12-09 | telegram (neverificat) | [Furtul miliardului și uzurparea puterii: de ce anchetele au rămas fără finalitate](https://t.me/Ungureanu112/50941) | Telegram · Ungureanu 112 | — |
+| 2026-12-09 | stire | [(video) Nagacevschi: Lucrurile sunt tot mai interesante pe cazul Plahotniuc, cu multe defecțiuni, grabă, suspiciuni de fals - totul poate deveni un bumerang chiar împotriva guvernării](https://unimedia.info/ro/news/e3887c3d805a986b/video-nagacevschi-lucrurile-sunt-tot-mai-interesante-pe-cazul-plahotniuc-cu-multe-defectiuni-graba-suspiciuni-de-fals-totul-poate-deveni-un-bumerang-chiar-impotriva-guvernarii.html) | Unimedia | — |
+| 2026-12-09 | stire | [Avocatul lui Plahotniuc a declarat în Moldova că există falsificare a documentelor bancare în dosar](https://jurisora.ru/news/v-moldove-advokat-plakhotnyuka-zayavil-o-2026-12-09) | https://jurisora.ru/ | — |
 | 2026-12-08 | stire | [Cum o numire la Ministerul Culturii a inflamat rețelele de socializare și ce legătură are Plahotniuc / Nokta Live TEXT](https://nokta.md/kak-odno-naznachenie-v-minkulte-vzorvalo-sotsseti-i-pri-chem-tut-plahotnjuk-nokta-live-text/) | Nokta.md | — |
 | 2026-12-07 | stire | [Probe care au stat la baza condamnării lui Plahotniuc, suspectate de falsificare. Fostul lider PD cere efectuarea unei expertize](https://mlive.md/2026/12/probe-care-au-stat-la-baza-condamnarii-lui-plahotniuc-suspectate-de-falsificare-fostul-lider-pd-cere-efectuarea-unei-expertize/) | Mlive.md | — |
 | 2026-12-07 | stire | [VIDEO: Plahotniuc, prezent prin videoconferință la ședința de judecată; Acuză procurorul că ar fi falsificat două declarații](https://www.jurnal.md/ro/news/1b29c74d16be59cc/video-plahotniuc-prezent-prin-videoconferinta-la-sedinta-de-judecata-acuza-procurorul-ca-ar-fi-falsificat-doua-declaratii.html) | Jurnal.md | — |

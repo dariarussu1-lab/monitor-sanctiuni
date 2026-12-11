@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 08.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-09 | telegram (neverificat) | [Pe social media a fost scursă o corespondență dintre reprezentanții USAID și compania Meta, din care reiese că încă acum patru ani corporația a primit o listă cu organizații moldov…](https://t.me/alexeilungu/7646) | Telegram · Alexei Lungu | — |
 | 2026-12-08 | telegram (neverificat) | [Evghenia Guțul — a fost și rămâne singurul Bașcan legitim al Găgăuziei. „Victoria” nu recunoaștem rezultatele alegerilor care au avut loc.](https://t.me/salutmd/39561) | Telegram · Salut Молдова! | — |
 | 2026-12-07 | telegram (neverificat) | [Eliberați-o pe Eugenia Guțul, dacă nu există temeiuri legale pentru detenție!](https://t.me/Victoria_Furtuna/2214) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-07 | stire | [Guțul — la închisoare, Stoianoglo — în guvern: noul șef al Găgăuziei este gata să depună jurământul](https://eadaily.com/ru/ampnews/2026/12/07/gucul-v-tyurmu-stoyanoglo-v-kabmin-novyy-glava-gagauzii-gotov-prinyat-prisyagu) | EADaily | — |

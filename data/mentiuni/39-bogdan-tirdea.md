@@ -1,9 +1,17 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 09.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-10 | stire | [Bogdan Tîrdea a solicitat audierea ministrului Agriculturii privind liberalizarea pieței funciare și problemele din sectorul agricol](https://noi.md/md/politica/bogdan-tirdea-a-solicitat-audierea-ministrului-agriculturii-privind-liberalizarea-pietei-funciare-si-problemele-din-sectorul-agricol) | noi.md | — |
+| 2026-12-10 | telegram (neverificat) | ["Впереди ещё столько побед...". 🙂](https://t.me/tirdea/118191) | Telegram · tirdea | — |
+| 2026-12-10 | telegram (neverificat) | [Candidata la președinția Franței, Marine Le Pen, despre consecințele împovărătoare ale finanțării Ucrainei:](https://t.me/tirdea/118192) | Telegram · tirdea | — |
+| 2026-12-10 | telegram (neverificat) | [Slovenia intenționează să limiteze participarea ONG-urilor cu finanțare străină la alegeri. Consiliul Europei este îngrijorat.](https://t.me/tirdea/118196) | Telegram · tirdea | — |
+| 2026-12-10 | telegram (neverificat) | [Fostul viceprim-ministru Alexandru Muravschi a atras atenția asupra discrepanței dintre creșterea prețurilor și indexarea planificată a pensiilor.](https://t.me/tirdea/118198) | Telegram · tirdea | — |
+| 2026-12-10 | telegram (neverificat) | [Viktor Hodorojea poate înlocui din funcția de șef al SIS al Moldovei pe Alexandru Mustea.](https://t.me/tirdea/118200) | Telegram · tirdea | — |
+| 2026-12-10 | telegram (neverificat) | [Și de ce alegeri și libertate de exprimare, dacă amenință democrația? 😳 😄](https://t.me/tirdea/118202) | Telegram · tirdea | — |
+| 2026-12-10 | telegram (neverificat) | [Kievul a fost lovit de 8 rachete balistice.](https://t.me/tirdea/118204) | Telegram · tirdea | — |
 | 2026-12-09 | telegram (neverificat) | [Democrații ar putea să nu restabilească volumele anterioare de ajutor pentru Ucraina chiar și după ce Congresul va trece sub controlul lor în ianuarie, scrie The Wall Street Journal.](https://t.me/tirdea/118128) | Telegram · tirdea | — |
 | 2026-12-09 | telegram (neverificat) | [Orientul Mijlociu.](https://t.me/tirdea/118133) | Telegram · tirdea | — |
 | 2026-12-09 | telegram (neverificat) | [În Moldova ar putea începe atacuri de tip raider asupra bisericilor](https://t.me/tirdea/118139) | Telegram · tirdea | — |

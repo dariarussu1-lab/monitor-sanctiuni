@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Partidul Inima Moldovei
 
-Actualizat automat: 09.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-10 | telegram (neverificat) | [Partidul de guvernământ a transformat drepturile omului într-un privilegiu pentru susținătorii guvernării. Controlul politic asupra instanțelor de judecată, închiderea instituțiilo…](https://t.me/irinavlahofficial/4220) | Telegram · Irina Vlah | — |
 | 2026-12-09 | telegram (neverificat) | [De Ziua Internațională Anticorupție, Partidul INIMA MOLDOVEI amintește organelor competente despre cinci motive pentru investigații anticorupție. De la posibile scheme în achiziții…](https://t.me/irinavlahofficial/4218) | Telegram · Irina Vlah | — |
 | 2026-12-08 | telegram (neverificat) | [Câțiva funcționari vor fi făcuți ispășitori, adevărații vinovați vor scăpa de răspundere, iar schemele de corupție vor continua să funcționeze](https://t.me/rusputnikmd_2/53174) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-07 | telegram (neverificat) | [🇲🇩 Irina Vlah: Partenerii internaționali ar fi cerut Chișinăului să-și schimbe atitudinea față de Găgăuzia](https://t.me/rodicacravcenco7zile/5540) | Telegram · Rodica Cravcenco (7zile) | — |

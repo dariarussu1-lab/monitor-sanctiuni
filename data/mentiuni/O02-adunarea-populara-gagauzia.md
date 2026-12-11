@@ -1,10 +1,12 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 09.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
-| 2026-12-09 | telegram (neverificat) | ["Сделали все возможное": Председатель Народного собрания Гагаузии Валентин Гайдаржи о итогах работы уходящего созыва депутатов.](https://t.me/rusputnikmd_2/53245) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-10 | stire | [Alegerile pentru Adunarea Populară a Găgăuziei, validate. Noul legislativ regional se va întruni până pe 29 decembrie](https://moldova1.md/p/92373/alegerile-pentru-adunarea-populara-a-gagauziei-validate-noul-legislativ-regional-se-va-intruni-pana-pe-29-decembrie) | Moldova 1 | — |
+| 2026-12-10 | stire | [Când va fi ales președintele Adunării Populare a Găgăuziei și ce riscă eșecul votului](https://nokta.md/kogda-vyberut-spikera-narodnogo-sobraniya-gagauzii-i-chem-grozit-proval-golosovaniya/) | Nokta.md | — |
+| 2026-12-09 | telegram (neverificat) | [„Am făcut tot posibilul”: Președintele Adunării Populare a Găgăuziei, Valentin Gaidarji, despre rezultatele activității actualei legislaturi de deputați.](https://t.me/rusputnikmd_2/53245) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-07 | stire | [Componența plecată a Adunării Populare a Găgăuziei se va reuni în ședința finală pe 9 decembrie](https://nokta.md/uhodyashhij-sostav-narodnogo-sobraniya-gagauzii-soberjotsya-na-poslednee-zasedanie-9-dekabrya/) | Nokta.md | — |
 | 2026-12-07 | telegram (neverificat) | [Învestitura bașcanului Găgăuziei, Alexandru Stoianoglo, va avea loc pe 11 decembrie.](https://t.me/rusputnikmd_2/53045) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-07 | telegram (neverificat) | [Adunarea Populară a Găgăuziei va organiza vineri o ședință cu ocazia intrării în funcție a lui Stoianoglo în calitate de bașcan](https://t.me/moldovatelegraph/188284) | Telegram · Telegraph Moldova | — |

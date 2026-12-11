@@ -1,5 +1,54 @@
 [
  {
+  "data": "2026-12-10",
+  "tip": "stire",
+  "titlu": "UNInterviu cu Stanislav Pavlovschi despre situația din justiție, vetting, presiune publică, Plahotniuc, Leancă și CEDO: Orice proces trebuie să se bazeze strict pe probe și lege",
+  "link": "https://unimedia.info/ro/news/711be6a021471b1c/uninterviu-cu-stanislav-pavlovschi-despre-situatia-din-justitie-vetting-presiune-publica-plahotniuc-leanca-si-cedo-orice-proces-trebuie-sa-se-bazeze-strict-pe-probe-si-lege.html",
+  "publicatie": "Unimedia",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "title": "UNInterviu cu Stanislav Pavlovschi despre situația din justiție, vetting, presiune publică, Plahotniuc, Leancă și CEDO: Orice proces trebuie să se bazeze strict pe probe și lege - Unimedia"
+ },
+ {
+  "data": "2026-12-10",
+  "tip": "telegram",
+  "titlu": "🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥",
+  "link": "https://t.me/observatorul/17576",
+  "publicatie": "Telegram · Observatorul",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "title": "🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥",
+  "neverificat": true
+ },
+ {
+  "data": "2026-12-10",
+  "tip": "telegram",
+  "titlu": "ДОСКА ПОЗОРА САНДУ/PAS",
+  "link": "https://t.me/mirgagauzia/23252",
+  "publicatie": "Telegram · Мир Гагаузии",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Ilan Șor",
+   "Marina Tauber",
+   "Gheorghe Cavcaliuc",
+   "Vladimir Plahotniuc"
+  ],
+  "title": "ДОСКА ПОЗОРА САНДУ/PAS",
+  "neverificat": true,
+  "interes_national": [
+   "aliniere la Rusia",
+   "neutralitate, NATO, UE",
+   "guvernare și parcurs european"
+  ]
+ },
+ {
   "data": "2026-12-09",
   "tip": "telegram",
   "titlu": "📣 Déjà-vu din 2015 după protestul de duminică",
@@ -94,6 +143,33 @@
    "destabilizare, delegitimarea instituțiilor",
    "propuneri și solicitări tendențioase"
   ]
+ },
+ {
+  "data": "2026-12-09",
+  "tip": "stire",
+  "titlu": "(video) Nagacevschi: Lucrurile sunt tot mai interesante pe cazul Plahotniuc, cu multe defecțiuni, grabă, suspiciuni de fals - totul poate deveni un bumerang chiar împotriva guvernării",
+  "link": "https://unimedia.info/ro/news/e3887c3d805a986b/video-nagacevschi-lucrurile-sunt-tot-mai-interesante-pe-cazul-plahotniuc-cu-multe-defectiuni-graba-suspiciuni-de-fals-totul-poate-deveni-un-bumerang-chiar-impotriva-guvernarii.html",
+  "publicatie": "Unimedia",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "title": "(video) Nagacevschi: Lucrurile sunt tot mai interesante pe cazul Plahotniuc, cu multe defecțiuni, grabă, suspiciuni de fals - totul poate deveni un bumerang chiar împotriva guvernării - Unimedia"
+ },
+ {
+  "data": "2026-12-09",
+  "tip": "stire",
+  "titlu": "Avocatul lui Plahotniuc a declarat în Moldova că există falsificare a documentelor bancare în dosar",
+  "link": "https://jurisora.ru/news/v-moldove-advokat-plakhotnyuka-zayavil-o-2026-12-09",
+  "publicatie": "https://jurisora.ru/",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Vladimir Plahotniuc"
+  ],
+  "title": "Avocatul lui Plahotniuc a declarat în Moldova că există falsificare a documentelor bancare în dosar",
+  "titlu_original": "В Молдове адвокат Плахотнюка заявил о подделке банковских документов в деле"
  },
  {
   "data": "2026-12-08",

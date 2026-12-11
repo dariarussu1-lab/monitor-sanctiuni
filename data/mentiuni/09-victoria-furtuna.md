@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 09.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-10 | telegram (neverificat) | [😎 Nici rudele Gabrielei și nici avocatul nu știu despre rezultatele expertizei lui Chiril Cațaveică fiindcă le este limitat accesul la dosar de către ofițerul de urmărire penală Eu…](https://t.me/Ungureanu112/51051) | Telegram · Ungureanu 112 | — |
 | 2026-12-08 | telegram (neverificat) | [Decizia CEDO privind Moldova Mare ar putea deveni un precedent al recunoașterii unei infracțiuni împotriva dreptului electoral](https://t.me/canal5ru/78262) | Telegram · Канал5 | — |
 | 2026-12-08 | telegram (neverificat) | [Istoria „privării” de cetățenie română a Victoriei Furtună](https://t.me/canal5ru/78266) | Telegram · Канал5 | — |
 | 2026-12-08 | telegram (neverificat) | [Finanțarea USAID în Moldova – este o luptă nu împotriva propagandei ruse, ci împotriva poporului moldovean](https://t.me/canal5ru/78268) | Telegram · Канал5 | — |

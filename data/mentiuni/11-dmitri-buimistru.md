@@ -1,10 +1,20 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 09.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-10 | telegram (neverificat) | [Până acum, în cadrul liniei directe cu Putin, nu a fost rostit niciun cuvânt despre Moldova sau despre președinta Sandu.](https://t.me/mr_buimistr/2131) | Telegram · mr. Buimistr | — |
+| 2026-12-10 | telegram (neverificat) | [Potrivit statisticilor, moldovenii țin acasă circa 120 de miliarde de lei, care nu le aduc niciun venit](https://t.me/latebuimistru/7133) | Telegram · Вечерний Буймистру | — |
+| 2026-12-10 | telegram (neverificat) | [Locuitorii Moldovei au început să primească facturile pentru gaze din luna noiembrie, calculate la tariful majorat](https://t.me/latebuimistru/7134) | Telegram · Вечерний Буймистру | — |
+| 2026-12-10 | telegram (neverificat) | [Nu veți crede, dar se pare că ministrul Nosatîi „nu e vinovat de nimic”. Mai mult, Igor Grosu a declarat că ministrul apărării însuși a anunțat că în instituția sa cineva fură 😳](https://t.me/latebuimistru/7135) | Telegram · Вечерний Буймистру | — |
+| 2026-12-10 | telegram (neverificat) | [Ei bine, se pare că ieri am "vanganat" 10 000 000 de euro 🙀](https://t.me/latebuimistru/7136) | Telegram · Вечерний Буймистру | — |
 | 2026-12-09 | telegram (neverificat) | [Guvernul a aprobat o modificare: acum băuturile alcoolice și nealcoolice din restaurante și hoteluri vor fi supuse TVA la cota de 20% în loc de cota redusă de 12%](https://t.me/latebuimistru/7130) | Telegram · Вечерний Буймистру | — |
+| 2026-12-09 | telegram (neverificat) | [GTA VI vindecă homosexualitatea — un utilizator de Reddit a declarat că, după ce a cunoscut-o pe Lucia, nu se mai simte gay.](https://t.me/mr_buimistr/2123) | Telegram · mr. Buimistr | — |
+| 2026-12-09 | telegram (neverificat) | [🕯 Fotografiile celebre din toată URSS cu Brejnev, Gagarin și Vîsoțki: A murit cunoscutul fotoreporter și fotoartist moldovean Igor Zenin](https://t.me/mr_buimistr/2124) | Telegram · mr. Buimistr | — |
+| 2026-12-09 | telegram (neverificat) | [Cum arată acum un susținător al PAS, care a făgăduit să nu se tundă până vor veni „Vremuri bune”](https://t.me/mr_buimistr/2130) | Telegram · mr. Buimistr | — |
+| 2026-12-09 | telegram (neverificat) | [Locuitorii României care, în timpul colindatului, folosesc tobe, boxe și alte instrumente muzicale, creând zgomot și deranjându-i pe cei din jur, pot primi amenzi de până la 6 000 de lei…](https://t.me/latebuimistru/7131) | Telegram · Вечерний Буймистру | — |
+| 2026-12-09 | telegram (neverificat) | [Felicitări tuturor celor implicați cu Ziua Internațională de Luptă împotriva Corupției! Precum și celor a căror implicare în dosarele de corupție nu a fost dovedită 🥳](https://t.me/latebuimistru/7132) | Telegram · Вечерний Буймистру | — |
 | 2026-12-08 | telegram (neverificat) | [Zahărul din Moldova s-ar putea scumpi în 2027](https://t.me/latebuimistru/7126) | Telegram · Вечерний Буймистру | — |
 | 2026-12-08 | telegram (neverificat) | [Și totuși Nosatîi este cel mai bun ministru, care a făcut foarte mult, potrivit Maiei Sandu.](https://t.me/mr_buimistr/2122) | Telegram · mr. Buimistr | — |
 | 2026-12-08 | telegram (neverificat) | [Ministrul apărării Anatolie Nosatîi a depus cererea de demisie în contextul unui scandal de corupție din cadrul departamentului apărării](https://t.me/latebuimistru/7127) | Telegram · Вечерний Буймистру | — |

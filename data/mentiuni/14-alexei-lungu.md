@@ -1,9 +1,13 @@
 # Mențiuni monitorizate: Alexei Lungu
 
-Actualizat automat: 07.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-10 | telegram (neverificat) | [Peste 60 de milioane de lei moldovenești – acesta este prejudiciul estimat în cadrul scandalului de corupție izbucnit în jurul achizițiilor Ministerului Apărării. O adevărată sursă…](https://t.me/alexeilungu/7649) | Telegram · Alexei Lungu | — |
+| 2026-12-10 | telegram (neverificat) | [Curtea Supremă de Justiție a examinat recursul Mitropoliei Moldovei și a menținut în vigoare hotărârea Curții de Apel din 5 aprilie 2023, anulând astfel definitiv două contracte în…](https://t.me/alexeilungu/7663) | Telegram · Alexei Lungu | — |
+| 2026-12-09 | telegram (neverificat) | [Pe social media a fost scursă o corespondență dintre reprezentanții USAID și compania Meta, din care reiese că încă acum patru ani corporația a primit o listă cu organizații moldov…](https://t.me/alexeilungu/7646) | Telegram · Alexei Lungu | — |
+| 2026-12-09 | telegram (neverificat) | ["Лучший" министр обороны Молдовы ушёл в отставку. Ждать ли в этом деле объективного расследования или как и другим ему найдут новое тёплое место?](https://t.me/alexeilungu/7648) | Telegram · Alexei Lungu | — |
 | 2026-12-07 | telegram (neverificat) | [Lungu: Ministerul Educației atrage școlile în înregistrarea militară a adolescenților de 16 ani](https://t.me/rusputnikmd_2/53043) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-07 | telegram (neverificat) | [Când spuneam și demonstram că Sandu și PAS sunt agenți străini trimiși pentru a distruge țara, eram acuzați de trădare de stat. Dar așa este lumea: mai devreme sau mai târziu, tot …](https://t.me/alexeilungu/7637) | Telegram · Alexei Lungu | — |
 | 2026-12-06 | telegram (neverificat) | [În timp ce Maia Sandu primește premiu după premiu „pentru promovarea democrației, a statului de drept, a integrării europene, pentru leadership în domeniul păcii și securității”, R…](https://t.me/alexeilungu/7621) | Telegram · Alexei Lungu | — |
