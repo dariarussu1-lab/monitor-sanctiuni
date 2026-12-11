@@ -362,6 +362,7 @@ transition:transform .12s,box-shadow .15s,border-color .15s}
 .av.big{width:132px;height:132px;font-size:30px;border-radius:18px}
 .card h3{margin:0;font-size:15.5px;letter-spacing:-.01em}.card p{margin:4px 0 0;font-size:13px;color:var(--muted)}
 .chip{display:inline-block;background:#eef2ff;color:#3730a3;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;margin:6px 4px 0 0}
+.catbtns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.catbtn{cursor:pointer;background:#eef2ff;border:1px solid #c7d2fe;color:#3730a3;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}.catbtn.on{background:#1e3a8a;color:#fff;border-color:#1e3a8a}
 .chip.hot{background:#fee2e2;color:#991b1b}
 .head{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow);position:relative;overflow:hidden}
 .head::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--brand),var(--brand2),var(--cyan))}
@@ -557,9 +558,11 @@ def build_index():
             '<div class="stat"><b>%d</b>persoane menționate în 30 de zile</div></div>'
             % (len(CATALOG), total30, sum(1 for c in CATALOG if count30(c["id"]))),
             '<div class="tools"><input type="search" id="q" placeholder="Caută un nume, o firmă, un act… (și în textul fișelor)">'
-            '<select id="cat"><option value="">Toate categoriile</option>%s</select>'
-            '<select id="ord"><option value="n">Ordinea din registru</option><option value="hot">Cele mai menționate</option></select></div>'
-            % "".join('<option>%s</option>' % E(c) for c in cats),
+            '<input type="hidden" id="cat" value=""><select id="ord"><option value="n">Ordinea din registru</option><option value="hot">Cele mai menționate</option></select></div>'
+            ,
+            '<div class="catbtns" id="catbtns"><button type="button" class="catbtn on" data-c="">Toate (%d)</button>%s</div>'
+            % (len(CATALOG), "".join('<button type="button" class="catbtn" data-c="%s">%s (%d)</button>'
+                                     % (E(c), E(c), sum(1 for x in CATALOG if x["categorie"] == c)) for c in cats)),
             '<p id="info" class="muted small"></p><div class="grid" id="grid">%s</div>' % "".join(cards)]
     if latest:
         body.append('<h2>Ultimele știri</h2><ul class="news">%s</ul><p><a href="/stiri.html">Toate știrile →</a></p>'
@@ -585,7 +588,9 @@ function run(){var t=norm(q.value.trim()),c=cat.value,shown=0,inText=0;
  info.textContent=(t||c)?(shown+' rezultate'+(inText?' ('+inText+' găsite în textul fișelor)':'')):'';}
 function sort(){var k=ord.value;cards.sort(function(a,b){return k==='hot'?(b.dataset.hot-a.dataset.hot)||(a.dataset.n-b.dataset.n):a.dataset.n-b.dataset.n});
  cards.forEach(function(el){grid.appendChild(el)})}
-q.addEventListener('input',run);cat.addEventListener('change',run);ord.addEventListener('change',sort);})();
+q.addEventListener('input',run);
+[].slice.call(document.querySelectorAll('.catbtn')).forEach(function(b){b.addEventListener('click',function(){cat.value=b.dataset.c;
+ [].slice.call(document.querySelectorAll('.catbtn')).forEach(function(x){x.classList.toggle('on',x===b)});run()})});ord.addEventListener('change',sort);})();
 """
 
 
