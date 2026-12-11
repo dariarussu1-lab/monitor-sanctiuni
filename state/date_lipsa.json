@@ -1629,6 +1629,44 @@
     "gasit": "2026-12-11"
    },
    "raspuns_la": "234"
+  },
+  "p70002440": {
+   "cheie": "c1c675453204f4",
+   "msg": 245,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Grigore Caramalac</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/20-grigore-caramalac/\">20-grigore-caramalac</a>\n\nSursă nouă: <a href=\"https://www.bbc.co.uk/romanian/news/story/2006/03/060325_karamalak_moldova.shtml\">https://www.bbc.co.uk/romanian/news/story/2006/03/060325_karamalak_moldova.shtml</a>\n📎 Sursa: <a href=\"https://www.bbc.co.uk/romanian/news/story/2006/03/060325_karamalak_moldova.shtml\">www.bbc.co.uk</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:43+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.bbc.co.uk/romanian/news/story/2006/03/060325_karamalak_moldova.shtml",
+    "url": "https://www.bbc.co.uk/romanian/news/story/2006/03/060325_karamalak_moldova.shtml",
+    "titlu_sursa": "www.bbc.co.uk",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "20-grigore-caramalac",
+    "cheie": "c1c675453204f4",
+    "gasit": "2026-12-11"
+   },
+   "raspuns_la": "244"
+  },
+  "p70002441": {
+   "cheie": "69b65657013eed",
+   "msg": 246,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Grigore Caramalac</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/20-grigore-caramalac/\">20-grigore-caramalac</a>\n\nSursă nouă: <a href=\"https://diez.md/2017/10/25/video-dosarul-privind-tentativa-de-omor-lui-plahotniuc-fost-transmis-judecata-caramalac-anuntat-cautare/\">https://diez.md/2017/10/25/video-dosarul-privind-tentativa-de-omor-lui-plahotniuc-fost-tra</a>\n📎 Sursa: <a href=\"https://diez.md/2017/10/25/video-dosarul-privind-tentativa-de-omor-lui-plahotniuc-fost-transmis-judecata-caramalac-anuntat-cautare/\">diez.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:43+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://diez.md/2017/10/25/video-dosarul-privind-tentativa-de-omor-lui-plahotniuc-fost-transmis-judecata-caramalac-anuntat-cautare/",
+    "url": "https://diez.md/2017/10/25/video-dosarul-privind-tentativa-de-omor-lui-plahotniuc-fost-transmis-judecata-caramalac-anuntat-cautare/",
+    "titlu_sursa": "diez.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "20-grigore-caramalac",
+    "cheie": "69b65657013eed",
+    "gasit": "2026-12-11"
+   },
+   "raspuns_la": "244"
   }
  },
  "verificat_la": {
@@ -1745,7 +1783,7 @@
   }
  },
  "cost": {
-  "2026-12": 0.5091
+  "2026-12": 0.5156
  },
  "deep_jurnal": [
   {
@@ -1794,6 +1832,7 @@
   "227",
   "229",
   "231",
-  "234"
+  "234",
+  "244"
  ]
 }
