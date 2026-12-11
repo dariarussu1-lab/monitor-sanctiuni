@@ -1,5 +1,5 @@
 {
- "versiune": "20261210074837-ocq",
+ "versiune": "20261211074833-con",
  "vazute": [
   "NK-4wQhmJRArjhhbnHnp7YoMN",
   "NK-5nntPTBzCLNFtE6GJHqs5C",
@@ -1945,13 +1945,402 @@
    "de": "Purple_venom",
    "rezultat": "O26-airrock-solutions-srl",
    "word": "fise_word/Fisa_OSINT_O26_Airrock_Solutions_Srl.docx"
+  },
+  "p900016": {
+   "id": "NK-oH2XT3vyai8x6aNEbdznkY",
+   "msg": 182,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Valerii Copeichin</b> (Valari Copcin, COPCIN, Valari), născut la 05.07.1961, sancționat de <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu programul de sancțiuni privind Rusia, Ordinul Executiv 14024, potrivit Biroului pentru Controlul Activelor Străine (OFAC) al SUA.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: naționalitatea RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-oH2XT3vyai8x6aNEbdznkY/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:01+02:00",
+   "rec": {
+    "id": "NK-oH2XT3vyai8x6aNEbdznkY",
+    "tip": "persoana",
+    "baza_md": "naționalitate",
+    "nume": "Valerii Copeichin",
+    "nume_lista": [
+     "Valerii Copeichin",
+     "COPEICHIN, Valerii"
+    ],
+    "alias": [
+     "Valari Copcin",
+     "COPCIN, Valari"
+    ],
+    "nastere": [
+     "05.07.1961"
+    ],
+    "loc_nastere": [],
+    "gen": "male",
+    "cetatenie": [
+     "md"
+    ],
+    "functii": [],
+    "note": "",
+    "acte": [
+     "265417770002",
+     "AB0376112",
+     "AB1893585"
+    ],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [
+     "Plot 115, Nantale Road, Bukoto, P.O. Box 2203 Kampala Uganda",
+     "Plot 115, Nantale Road, Bukoto, P.O. Box 2203, Kampala"
+    ],
+    "surse_web": [
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47726"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Office of Foreign Assets Control",
+      "program": "RUSSIA-EO14024",
+      "motiv": "Executive Order 14024 (Russia)",
+      "prevederi": "Block RUSSIA-EO14024",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
+      "seturi": [
+       "us_ofac_sdn"
+      ],
+      "jurisdictii": [
+       "SUA (OFAC)"
+      ],
+      "oficial": "https://sanctionssearch.ofac.treas.gov/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "SUA (OFAC)",
+      "url": "https://sanctionssearch.ofac.treas.gov/",
+      "set": "us_ofac_sdn"
+     },
+     {
+      "nume": "tw_shtc",
+      "url": "",
+      "set": "tw_shtc"
+     },
+     {
+      "nume": "SUA",
+      "url": "https://www.trade.gov/consolidated-screening-list",
+      "set": "us_trade_csl"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "",
+    "ultima_desemnare": "",
+    "vazut_prima_data": "2024-02-23",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-oH2XT3vyai8x6aNEbdznkY/",
+    "ro": {
+     "nume_ro": "Valerii Copeichin",
+     "gen": "m",
+     "in_legatura_cu": "programul de sancțiuni privind Rusia, Ordinul Executiv 14024, potrivit Biroului pentru Controlul Activelor Străine (OFAC) al SUA",
+     "motivare_ro": "",
+     "rezumat": "Valerii Copeichin, cetățean al Republicii Moldova născut în 1961, figurează pe lista OFAC a SUA în baza Ordinului Executiv 14024 (Rusia), cu măsura blocării activelor. Lista nu indică data și nu include o motivare detaliată.",
+     "categorie": "Desemnare SUA (Rusia)",
+     "descriere": "Cetățean al Republicii Moldova, născut la 05.07.1961, cu adresa indicată în Kampala, Uganda"
+    }
+   }
+  },
+  "p900017": {
+   "id": "NK-4wQhmJRArjhhbnHnp7YoMN",
+   "msg": 183,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată cetățeana RM <b>Inna Linnik</b> (Линник Инна Константиновна, Лінник Інна Костянтинівна), născută la 21.09.1982, sancționată de <b>Ucraina (CNSA)</b> la 07.12.2023 (813/2023), în legătură cu măsuri de sancționare aplicate prin decizia CNSA a Ucrainei, în baza programului 813/2023, din 7 decembrie 2023.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/8132023-49165\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-4wQhmJRArjhhbnHnp7YoMN/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:01+02:00",
+   "rec": {
+    "id": "NK-4wQhmJRArjhhbnHnp7YoMN",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "Linnik Inna",
+    "nume_lista": [
+     "Linnik Inna",
+     "Линник Инна Константиновна",
+     "Лінник Інна Костянтинівна"
+    ],
+    "alias": [
+     "Linnyk Inna Kostiantynivna"
+    ],
+    "nastere": [
+     "21.09.1982"
+    ],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [
+     "md",
+     "ru"
+    ],
+    "functii": [],
+    "note": "",
+    "acte": [
+     "4518519341"
+    ],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "813/2023",
+      "motiv": "",
+      "prevederi": "анулювання офіційних візитів, засідань, переговорів з питань укладення договорів чи угод заборона передання технологій, прав на об’єкти права інтелектуальної власності заборона на набуття у власність земельних ділянок припинення дії торговельних угод, спільних проектів та промислових програм у певних сферах, зокрема у сфері безпеки та оборони заборона користування радіочастотним спектром України припинення дії або зупинення ліцензій та інших   дозволів, одержання (наявність) яких є умовою для зд",
+      "data": "2023-12-07",
+      "sfarsit": "2028-12-07",
+      "url": "https://www.president.gov.ua/documents/8132023-49165",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2023-12-07",
+    "ultima_desemnare": "2023-12-07",
+    "vazut_prima_data": "2023-12-13",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-4wQhmJRArjhhbnHnp7YoMN/",
+    "ro": {
+     "nume_ro": "Inna Linnik",
+     "gen": "f",
+     "in_legatura_cu": "măsuri de sancționare aplicate prin decizia CNSA a Ucrainei, în baza programului 813/2023, din 7 decembrie 2023",
+     "motivare_ro": "",
+     "rezumat": "Inna Linnik, născută la 21.09.1982, este inclusă în lista sancțiunilor Ucrainei. Decizia aparține Consiliului Securității Naționale și Apărării (CNSA), în baza programului 813/2023, la data de 7 decembrie 2023.",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Persoană cu cetățenie moldovenească și rusă, născută la 21.09.1982; în date nu sunt indicate funcția sau activitatea."
+    }
+   }
+  },
+  "p900018": {
+   "id": "NK-ejbdYJT95GHXDDz6mx7zw7",
+   "msg": 184,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Întreprinderea Mixtă Uzina Topaz S.A.</b> (nr. de înregistrare 1002600041941), sancționată de <b>Ucraina (CNSA)</b> la 07.12.2023 (813/2023), în legătură cu sancțiuni ale Ucrainei (decizia CNSA din 7 decembrie 2023, programul 813/2023), între care interdicția achizițiilor publice și de apărare și blocarea activelor.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/8132023-49165\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-ejbdYJT95GHXDDz6mx7zw7/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:01+02:00",
+   "rec": {
+    "id": "NK-ejbdYJT95GHXDDz6mx7zw7",
+    "tip": "organizatie",
+    "baza_md": "înregistrare",
+    "nume": "Intreprinderea Mixta Uzina Topaz S.A.",
+    "nume_lista": [
+     "Акціонерне товариство \"Спільне виробництво \"Топаз\"",
+     "Intreprinderea Mixta Uzina Topaz S.A."
+    ],
+    "alias": [
+     "Aktsionerne tovarystvo \"Spilne vyrobnytstvo \"Topaz\""
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [
+     "1002600041941"
+    ],
+    "infiintare": "",
+    "adresa": [
+     "Республіка Молдова, м. Кишинів",
+     "Chisinau Municipality, Sec. Buiucani, Cantemir D. Square, 1, Moldova"
+    ],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "813/2023",
+      "motiv": "",
+      "prevederi": "заборона здійснення публічних та оборонних закупівель товарів, робіт і послуг у юридичних осіб-резидентів іноземної держави державної форми власності та юридичних осіб, частка статутного капіталу яких знаходиться у власності іноземної держави, а також публічних та оборонних закупівель у інших суб’єктів господарювання, що здійснюють продаж товарів, робіт, послуг походженням з іноземної держави, до якої застосовано санкції згідно з цим Законом блокування активів - тимчасове позбавлення права корис",
+      "data": "2023-12-07",
+      "sfarsit": "2028-12-07",
+      "url": "https://www.president.gov.ua/documents/8132023-49165",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2023-12-07",
+    "ultima_desemnare": "2023-12-07",
+    "vazut_prima_data": "2023-12-13",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-ejbdYJT95GHXDDz6mx7zw7/",
+    "ro": {
+     "nume_ro": "Întreprinderea Mixtă Uzina Topaz S.A.",
+     "gen": "organizatie",
+     "in_legatura_cu": "sancțiuni ale Ucrainei (decizia CNSA din 7 decembrie 2023, programul 813/2023), între care interdicția achizițiilor publice și de apărare și blocarea activelor",
+     "motivare_ro": "",
+     "rezumat": "Societate din Chișinău, înscrisă în lista sancțiunilor Ucrainei. Decizia aparține Consiliului Securității Naționale și Apărării (CNSA) și este datată 7 decembrie 2023 (program 813/2023). Lista nu indică motivarea.",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Societate pe acțiuni cu sediul în Chișinău, sectorul Buiucani, înregistrată sub numărul 1002600041941; în lista ucraineană apare ca „Spilne vyrobnytstvo «Topaz»”"
+    }
+   }
+  },
+  "p900019": {
+   "id": "NK-jzjLXC3da85rAAnRGycuxt",
+   "msg": 185,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Thermex Mld S.R.L.</b> (nr. de înregistrare 1003600105886), sancționată de <b>Ucraina (CNSA)</b> la 23.11.2023 (773/2023), în legătură cu sancțiuni aplicate de Ucraina prin decizia CNSA din 23 noiembrie 2023 (program 773/2023), fără motivare publicată în listă.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-jzjLXC3da85rAAnRGycuxt/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:01+02:00",
+   "rec": {
+    "id": "NK-jzjLXC3da85rAAnRGycuxt",
+    "tip": "organizatie",
+    "baza_md": "înregistrare",
+    "nume": "S.R.L. Thermex Mld",
+    "nume_lista": [
+     "S.R.L. Thermex Mld",
+     "С.Р.Л. Термекс Млд"
+    ],
+    "alias": [
+     "S.R.L. Termeks Mld"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [
+     "1003600105886"
+    ],
+    "infiintare": "",
+    "adresa": [
+     "str. Uzinelor, 78, Chisinau, MD2023, Moldova",
+     "Республіка Молдова, м. Кишинів"
+    ],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "773/2023",
+      "motiv": "",
+      "prevederi": "заборона здійснення публічних та оборонних закупівель товарів, робіт і послуг у юридичних осіб-резидентів іноземної держави державної форми власності та юридичних осіб, частка статутного капіталу яких знаходиться у власності іноземної держави, а також публічних та оборонних закупівель у інших суб’єктів господарювання, що здійснюють продаж товарів, робіт, послуг походженням з іноземної держави, до якої застосовано санкції згідно з цим Законом заборона передання технологій, прав на об’єкти права і",
+      "data": "2023-11-23",
+      "sfarsit": "2028-11-23",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2023-11-23",
+    "ultima_desemnare": "2023-11-23",
+    "vazut_prima_data": "2023-12-05",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-jzjLXC3da85rAAnRGycuxt/",
+    "ro": {
+     "nume_ro": "Thermex Mld S.R.L.",
+     "gen": "organizatie",
+     "in_legatura_cu": "sancțiuni aplicate de Ucraina prin decizia CNSA din 23 noiembrie 2023 (program 773/2023), fără motivare publicată în listă",
+     "motivare_ro": "",
+     "rezumat": "Societate înregistrată în Chișinău, inclusă în sancțiunile Ucrainei prin decizia Consiliului Securității Naționale și Apărării (CNSA) din 23 noiembrie 2023 (program 773/2023). Lista nu indică un motiv.",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Societate cu răspundere limitată din Republica Moldova, cu sediul în str. Uzinelor 78, Chișinău, număr de înregistrare 1003600105886"
+    }
+   }
+  },
+  "p900020": {
+   "id": "NK-8zT7X5yBSCh64scmoPJ8tD",
+   "msg": 186,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>RTR Moldova</b>, sancționată de <b>Canada</b> la 16.10.2023 (Moldova), în legătură cu includerea pe lista sancțiunilor Canadei în cadrul programului „Moldova”, la 16 octombrie 2023.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx\">Canada — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-8zT7X5yBSCh64scmoPJ8tD/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:01+02:00",
+   "rec": {
+    "id": "NK-8zT7X5yBSCh64scmoPJ8tD",
+    "tip": "organizatie",
+    "baza_md": "țară",
+    "nume": "RTR Moldova",
+    "nume_lista": [
+     "RTR Moldova"
+    ],
+    "alias": [],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "Global Affairs Canada",
+      "program": "Moldova",
+      "motiv": "Part 2",
+      "prevederi": "",
+      "data": "2023-10-16",
+      "sfarsit": "",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng",
+      "seturi": [
+       "ca_dfatd_sema_sanctions"
+      ],
+      "jurisdictii": [
+       "Canada"
+      ],
+      "oficial": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Canada",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx",
+      "set": "ca_dfatd_sema_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2023-10-16",
+    "ultima_desemnare": "2023-10-16",
+    "vazut_prima_data": "2024-08-06",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-8zT7X5yBSCh64scmoPJ8tD/",
+    "ro": {
+     "nume_ro": "RTR Moldova",
+     "gen": "organizatie",
+     "in_legatura_cu": "includerea pe lista sancțiunilor Canadei în cadrul programului „Moldova”, la 16 octombrie 2023",
+     "motivare_ro": "",
+     "rezumat": "RTR Moldova este o entitate inclusă de Global Affairs Canada, la 16 octombrie 2023, pe lista sancțiunilor din programul „Moldova”. Datele oficiale primite nu conțin o motivare detaliată.",
+     "categorie": "Desemnare Canada (Moldova)",
+     "descriere": "Organizație; datele din listă nu indică domeniul de activitate, adresa sau alte detalii."
+    }
+   }
   }
  },
  "cost": {
-  "2026-12": 0.1517
+  "2026-12": 0.1838
  },
- "n": 900015,
- "ramase": 29,
- "ultima_rulare": "2026-12-10T15:01+02:00",
- "nota_zi": "2026-12-10"
+ "n": 900020,
+ "ramase": 24,
+ "ultima_rulare": "2026-12-11T15:01+02:00",
+ "nota_zi": "2026-12-11"
 }
