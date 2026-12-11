@@ -101,7 +101,8 @@
   "ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen": "O23-organizatia-autonoma-necomerciala-centru",
   "NK-C8ZSsqEGCf3HUj9MSCwYvc": "O24-aerostage-services-s-r-l",
   "NK-Yu6MUyb4oFVHLXhYPEYaKS": "O25-max-jet-service-srl",
-  "NK-iid59npbdGKq3rEPaTtrai": "O26-airrock-solutions-srl"
+  "NK-iid59npbdGKq3rEPaTtrai": "O26-airrock-solutions-srl",
+  "NK-4wQhmJRArjhhbnHnp7YoMN": "45-inna-linnik"
  },
  "propuneri": {
   "p900001": {
@@ -2044,7 +2045,7 @@
    "id": "NK-4wQhmJRArjhhbnHnp7YoMN",
    "msg": 183,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată cetățeana RM <b>Inna Linnik</b> (Линник Инна Константиновна, Лінник Інна Костянтинівна), născută la 21.09.1982, sancționată de <b>Ucraina (CNSA)</b> la 07.12.2023 (813/2023), în legătură cu măsuri de sancționare aplicate prin decizia CNSA a Ucrainei, în baza programului 813/2023, din 7 decembrie 2023.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/8132023-49165\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-4wQhmJRArjhhbnHnp7YoMN/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:01+02:00",
    "rec": {
     "id": "NK-4wQhmJRArjhhbnHnp7YoMN",
@@ -2116,7 +2117,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Persoană cu cetățenie moldovenească și rusă, născută la 21.09.1982; în date nu sunt indicate funcția sau activitatea."
     }
-   }
+   },
+   "decis": "2026-12-11T15:04+02:00",
+   "de": "Purple_venom",
+   "rezultat": "45-inna-linnik",
+   "word": "fise_word/Fisa_OSINT_45_Inna_Linnik.docx"
   },
   "p900018": {
    "id": "NK-ejbdYJT95GHXDDz6mx7zw7",
