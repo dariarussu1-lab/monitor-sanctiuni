@@ -1,0 +1,55 @@
+# Verificarea zilnică FĂRĂ inteligență artificială (gratuită): în fiecare zi la 06:45 ora Chișinăului, înainte de prima postare.
+# Reguli fixe: rulări eșuate, teste, site, texte publicate (dosare + arhiva postărilor din canal), surse, PR-uri, linkuri moarte.
+# Scrie în canalul de ciorne DOAR ce e nou (sau nerezolvat de 7 zile, sau rezolvat). Memoria: state/verificare_reguli.json.
+# Raportul complet al zilei: data/rapoarte/verificare/AAAA-LL-ZZ.md. Script: analiza/verificare_reguli.py.
+name: verificare-zilnica
+on:
+  schedule:
+    - cron: "45 3,4 * * *"   # 06:45 la Chișinău (vara 03:45 UTC, iarna 04:45 UTC); rulează doar pe ora potrivită
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+  pull-requests: read
+concurrency: verificare-zilnica
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Ora Chișinăului
+        run: |
+          H=$(TZ=Europe/Chisinau date -d '-45 min' +%H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$H" != "06" ]; then echo "RUN=0" >> "$GITHUB_ENV"; else echo "RUN=1" >> "$GITHUB_ENV"; fi
+      - uses: actions/checkout@v5
+        if: ${{ env.RUN == '1' }}
+      - uses: actions/setup-python@v6
+        if: ${{ env.RUN == '1' }}
+        with: { python-version: "3.12" }
+      - name: Teste și site (rezultatul intră în verificare)
+        if: ${{ env.RUN == '1' }}
+        run: |
+          sh tests/run_tests.sh > /tmp/teste.log 2>&1 && echo "TESTE_OK=1" >> "$GITHUB_ENV" || echo "TESTE_OK=0" >> "$GITHUB_ENV"
+          python3 site/build.py > /tmp/site.log 2>&1 && echo "SITE_OK=1" >> "$GITHUB_ENV" || echo "SITE_OK=0" >> "$GITHUB_ENV"
+          git checkout -- . && git clean -fdq -- site
+      - name: Verificare prin reguli
+        if: ${{ env.RUN == '1' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          TESTE_LOG: /tmp/teste.log
+          SITE_LOG: /tmp/site.log
+        run: python3 -I analiza/verificare_reguli.py
+      - name: Salvează memoria și raportul
+        if: ${{ env.RUN == '1' }}
+        run: |
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
+          git add state/verificare_reguli.json data/rapoarte/verificare 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "verificare zilnică $(date -u +%F)"
+          for i in 1 2 3 4; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
