@@ -92,6 +92,10 @@ P2, mem2, _, noi2, rep2, rez2, *_ = V.ruleaza(root=T, now=NOW + dt.timedelta(hou
 check([p["text"] for p in noi2] == ["01-test: „Новость сегодня, перевод ещё будет” (11.12)"] and not rep2 and not rez2,
       "a doua zi: doar titlul rămas netradus după o zi e nou; restul nu se retrimite (memoria)")
 monitor.save_json(mem_path, mem2)
+lc = V.mesaj_la_cerere(P2, noi2, rez2, NOW)
+check(lc.startswith("🔎 Verificare la cerere") and "🆕" in lc and "Probleme deschise" in lc,
+      "la cerere: răspunde mereu, cu problemele deschise și cele noi marcate")
+check("Nicio problemă" in V.mesaj_la_cerere(V.Probleme(), [], [], NOW), "la cerere, fără probleme: „Nicio problemă găsită”")
 
 # testele trec din nou → „rezolvat”; după 7 zile problemele rămase se reamintesc
 env["TESTE_OK"] = "1"

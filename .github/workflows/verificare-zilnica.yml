@@ -1,11 +1,10 @@
-# Verificarea zilnică FĂRĂ inteligență artificială (gratuită): în fiecare zi la 06:45 ora Chișinăului, înainte de prima postare.
+# Verificarea FĂRĂ inteligență artificială (gratuită), DOAR LA CERERE (decizia utilizatoarei, 11.12.2026):
+# GitHub → Actions → „verificare-la-cerere” → Run workflow → Run workflow. Răspunsul vine în canalul de ciorne în ~2 minute.
 # Reguli fixe: rulări eșuate, teste, site, texte publicate (dosare + arhiva postărilor din canal), surse, PR-uri, linkuri moarte.
-# Scrie în canalul de ciorne DOAR ce e nou (sau nerezolvat de 7 zile, sau rezolvat). Memoria: state/verificare_reguli.json.
+# Răspunde mereu, cu toate problemele încă deschise (cele noi marcate 🆕). Memoria: state/verificare_reguli.json.
 # Raportul complet al zilei: data/rapoarte/verificare/AAAA-LL-ZZ.md. Script: analiza/verificare_reguli.py.
-name: verificare-zilnica
+name: verificare-la-cerere
 on:
-  schedule:
-    - cron: "45 3,4 * * *"   # 06:45 la Chișinău (vara 03:45 UTC, iarna 04:45 UTC); rulează doar pe ora potrivită
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,10 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: Ora Chișinăului
-        run: |
-          H=$(TZ=Europe/Chisinau date -d '-45 min' +%H)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$H" != "06" ]; then echo "RUN=0" >> "$GITHUB_ENV"; else echo "RUN=1" >> "$GITHUB_ENV"; fi
+      - name: Pornire
+        run: echo "RUN=1" >> "$GITHUB_ENV"
       - uses: actions/checkout@v5
         if: ${{ env.RUN == '1' }}
       - uses: actions/setup-python@v6
@@ -39,7 +36,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TESTE_LOG: /tmp/teste.log
           SITE_LOG: /tmp/site.log
-        run: python3 -I analiza/verificare_reguli.py
+        run: python3 -I analiza/verificare_reguli.py --la-cerere
       - name: Salvează memoria și raportul
         if: ${{ env.RUN == '1' }}
         run: |
