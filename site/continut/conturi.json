@@ -1009,5 +1009,25 @@
     ]
    }
   ]
+ },
+ "45-inna-linnik": {
+  "nota": "Cont public atribuit doar după nume („Инна Линник”, 29 de postări, la 11.12.2026); nicio sursă independentă nu îl leagă de persoana sancționată. Din cont se folosește doar fotografia de profil.",
+  "conturi": [
+   {
+    "platforma": "Instagram",
+    "nume": "innalinnik012018",
+    "url": "https://www.instagram.com/innalinnik012018/",
+    "rol": "personal",
+    "verificare": "probabil",
+    "stare": "neconfirmat, atribuit doar după nume",
+    "dovada": "Cont public cu numele „Инна Линник”; atribuirea nu este confirmată de o sursă independentă.",
+    "surse": [
+     {
+      "titlu": "Profilul public Instagram innalinnik012018",
+      "url": "https://www.instagram.com/innalinnik012018/"
+     }
+    ]
+   }
+  ]
  }
 }
