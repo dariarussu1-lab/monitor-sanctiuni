@@ -653,7 +653,8 @@
   "295ab216d92a76",
   "3ea20417888632",
   "a2f2b9055d02d5",
-  "ebfc58c637594f"
+  "ebfc58c637594f",
+  "3b705e2a735ebf"
  ],
  "propuneri": {
   "p800001": {
@@ -1277,7 +1278,7 @@
    "cheie": "3b705e2a735ebf",
    "msg": 221,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nData nașterii: <b>05.07.1990</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-Kqvg4EAXTFQKEEo5BxJ33B/\">www.opensanctions.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:34+02:00",
    "rec": {
     "camp": "data_nasterii",
@@ -1290,7 +1291,9 @@
     "cheie": "3b705e2a735ebf",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "220"
+   "raspuns_la": "220",
+   "decis": "2026-12-11T15:34+02:00",
+   "de": "Purple_venom"
   },
   "p70002201": {
    "cheie": "10b358dac26c26",
