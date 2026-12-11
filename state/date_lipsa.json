@@ -675,7 +675,8 @@
   "dbac18dd968035",
   "b00eaa5775877c",
   "bac5780b2b469f",
-  "0d21f13cd7dcd8"
+  "0d21f13cd7dcd8",
+  "4289727d523b45"
  ],
  "propuneri": {
   "p800001": {
@@ -1828,7 +1829,7 @@
    "cheie": "4289727d523b45",
    "msg": 255,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Grigore Caramalac</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/20-grigore-caramalac/\">20-grigore-caramalac</a>\n\nLocul nașterii: <b>Taraclia, raionul Taraclia, RSS Moldovenească, URSS</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: Taraclia, RSS Moldovenească, URSS\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:46+02:00",
    "rec": {
     "camp": "loc_nasterii",
@@ -1842,7 +1843,9 @@
     "gasit": "2026-12-11",
     "vechi_val": "Taraclia, RSS Moldovenească, URSS"
    },
-   "raspuns_la": "254"
+   "raspuns_la": "254",
+   "decis": "2026-12-11T15:46+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
