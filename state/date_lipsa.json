@@ -1083,7 +1083,7 @@
    "cheie": "efb5566c104d03",
    "msg": 204,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Victor Petrov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/19-victor-petrov/\">19-victor-petrov</a>\n\nSursă nouă: <a href=\"https://moldova.mom-gmr.org/ro/owners/individual-owners/owner/victor-petrov-98176/\">https://moldova.mom-gmr.org/ro/owners/individual-owners/owner/victor-petrov-98176/</a>\n📎 Sursa: <a href=\"https://moldova.mom-gmr.org/ro/owners/individual-owners/owner/victor-petrov-98176/\">moldova.mom-gmr.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:14+02:00",
    "rec": {
     "camp": "sursa",
@@ -1096,7 +1096,10 @@
     "cheie": "efb5566c104d03",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "202"
+   "raspuns_la": "202",
+   "decis": "2026-12-11T15:14+02:00",
+   "de": "Purple_venom",
+   "nota": "sursa era deja în fișă"
   },
   "p70002022": {
    "cheie": "bab1a4c77b78d4",
