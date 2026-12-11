@@ -1741,7 +1741,7 @@
    "cheie": "1806294dfddab1",
    "msg": 250,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Grigore Caramalac</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/20-grigore-caramalac/\">20-grigore-caramalac</a>\n\nSursă nouă: <a href=\"https://ro.wikipedia.org/wiki/Grigore_Caramalac\">https://ro.wikipedia.org/wiki/Grigore_Caramalac</a>\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/Grigore_Caramalac\">ro.wikipedia.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:44+02:00",
    "rec": {
     "camp": "sursa",
@@ -1754,7 +1754,10 @@
     "cheie": "1806294dfddab1",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "247"
+   "raspuns_la": "247",
+   "decis": "2026-12-11T15:44+02:00",
+   "de": "Purple_venom",
+   "nota": "sursa era deja în fișă"
   }
  },
  "verificat_la": {
