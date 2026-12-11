@@ -642,7 +642,8 @@
   "158c9987e60da6",
   "5e3b662e995283",
   "7c6ef66dac675a",
-  "bc658faa4553a4"
+  "bc658faa4553a4",
+  "4f6b86b1e757c6"
  ],
  "propuneri": {
   "p800001": {
@@ -945,7 +946,7 @@
    "cheie": "4f6b86b1e757c6",
    "msg": 189,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Victor Petrov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/19-victor-petrov/\">19-victor-petrov</a>\n\nLink mort → copie arhivată:\n• mort: https://petrov.md\n• arhivat: <a href=\"https://web.archive.org/web/20260422184246/https://petrov.md/\">https://web.archive.org/web/20260422184246/https://petrov.md/</a>\n📎 Sursa: <a href=\"https://web.archive.org/web/20260422184246/https://petrov.md/\">Internet Archive (Wayback Machine)</a> · Wayback\n\nLa „Aprob”, se adaugă pe site în toate fișierele în care apare linkul.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:03+02:00",
    "rec": {
     "id": "19-victor-petrov",
@@ -961,7 +962,9 @@
     ],
     "cheie": "4f6b86b1e757c6",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-11T15:05+02:00",
+   "de": "Purple_venom"
   },
   "p800015": {
    "cheie": "2a06e187f1791f",
