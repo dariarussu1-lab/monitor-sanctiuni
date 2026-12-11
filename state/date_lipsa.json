@@ -1823,6 +1823,26 @@
    "decis": "2026-12-11T15:46+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70002540": {
+   "cheie": "4289727d523b45",
+   "msg": 255,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Grigore Caramalac</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/20-grigore-caramalac/\">20-grigore-caramalac</a>\n\nLocul nașterii: <b>Taraclia, raionul Taraclia, RSS Moldovenească, URSS</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: Taraclia, RSS Moldovenească, URSS\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:46+02:00",
+   "rec": {
+    "camp": "loc_nasterii",
+    "valoare": "Taraclia, raionul Taraclia, RSS Moldovenească, URSS",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "20-grigore-caramalac",
+    "cheie": "4289727d523b45",
+    "gasit": "2026-12-11",
+    "vechi_val": "Taraclia, RSS Moldovenească, URSS"
+   },
+   "raspuns_la": "254"
   }
  },
  "verificat_la": {
@@ -1939,7 +1959,7 @@
   }
  },
  "cost": {
-  "2026-12": 0.5294
+  "2026-12": 0.5326
  },
  "deep_jurnal": [
   {
@@ -1991,6 +2011,7 @@
   "234",
   "244",
   "247",
-  "251"
+  "251",
+  "254"
  ]
 }
