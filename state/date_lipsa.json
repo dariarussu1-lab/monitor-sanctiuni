@@ -664,7 +664,8 @@
   "be78facce89e91",
   "cd06121bb64ce9",
   "367fefc3e65c04",
-  "b3fc01890daa04"
+  "b3fc01890daa04",
+  "fdb75d5113c732"
  ],
  "propuneri": {
   "p800001": {
@@ -1612,7 +1613,7 @@
    "cheie": "fdb75d5113c732",
    "msg": 242,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Grigore Caramalac</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/20-grigore-caramalac/\">20-grigore-caramalac</a>\n\nSursă nouă: <a href=\"https://ziuadeazi.md/stiri/grigore-caramalac-ar-fi-coordonat-la-indicatia-fsb-incendierea-a-doua-statii-electrice-din-ucraina-printre-executanti-persoane-din-mediul-criminal-al-gagauziei/\">https://ziuadeazi.md/stiri/grigore-caramalac-ar-fi-coordonat-la-indicatia-fsb-incendierea-</a>\n📎 Sursa: <a href=\"https://ziuadeazi.md/stiri/grigore-caramalac-ar-fi-coordonat-la-indicatia-fsb-incendierea-a-doua-statii-electrice-din-ucraina-printre-executanti-persoane-din-mediul-criminal-al-gagauziei/\">ziuadeazi.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:42+02:00",
    "rec": {
     "camp": "sursa",
@@ -1625,7 +1626,9 @@
     "cheie": "fdb75d5113c732",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "234"
+   "raspuns_la": "234",
+   "decis": "2026-12-11T15:44+02:00",
+   "de": "Purple_venom"
   },
   "p70002348": {
    "cheie": "bac5780b2b469f",
