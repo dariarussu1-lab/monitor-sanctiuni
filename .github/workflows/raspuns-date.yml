@@ -1,0 +1,59 @@
+# Răspunsurile ei din canalul de ciorne (Reply cu poză / link / text la „📝 Ajută la fișă” sau la o propunere „Date lipsă”).
+# Pornit de programul Cloudflare (cloudflare/aprobari-worker.js). Pregătește completarea fișei și răspunde sub mesajul ei
+# cu ✅ Aprob / ❌ Resping; pe site ajunge doar după „Aprob” (workflow „aprobare”, ca la celelalte propuneri p8…).
+# Cerut de utilizatoare la 11.12.2026: „un spațiu de răspuns ca să-ți pot livra poze, surse… fără să revin în chat”.
+name: raspuns-date
+on:
+  workflow_dispatch:
+    inputs:
+      mesaj:
+        description: "Numărul mesajului ei din canalul de ciorne"
+        required: true
+      raspuns_la:
+        description: "Numărul mesajului la care a răspuns (gol dacă textul începe cu numărul fișei)"
+        required: false
+        default: ""
+      text:
+        description: "Textul sau descrierea fotografiei"
+        required: false
+        default: ""
+      foto:
+        description: "Fotografia (identificator Telegram)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+jobs:
+  pregateste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Înțelege răspunsul și trimite propunerile sub mesaj
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RASPUNS_MSG: ${{ inputs.mesaj }}
+          RASPUNS_LA: ${{ inputs.raspuns_la }}
+          RASPUNS_TEXT: ${{ inputs.text }}
+          RASPUNS_FOTO: ${{ inputs.foto }}
+        run: |
+          pip install --quiet "pillow>=10" || true
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
+          python3 -I date_lipsa.py --raspuns
+          cp state/date_lipsa.json "$RUNNER_TEMP/nou.json"
+          mkdir -p state/primite && cp -r state/primite "$RUNNER_TEMP/primite"
+          # salvare: pe ultima versiune din main (altă rulare sau altă apăsare poate fi salvată între timp)
+          for i in 1 2 3 4 5; do
+            git fetch --quiet origin main && git reset --quiet --hard origin/main
+            mkdir -p state/primite && cp -r "$RUNNER_TEMP/primite/." state/primite/
+            python3 -I date_lipsa.py --imbina "$RUNNER_TEMP/nou.json"
+            git add -A state/date_lipsa.json state/primite
+            git diff --cached --quiet && exit 0
+            git commit --quiet -m "răspuns din ciorne: mesajul $RASPUNS_MSG" && git push --quiet origin HEAD:main && exit 0
+            sleep $((i * 6))
+          done
+          exit 1

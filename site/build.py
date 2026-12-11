@@ -742,7 +742,8 @@ def conturi_html(rec, cls="conturi"):
            "background:#dcfce7;color:#166534" if x.get("verificare") == "confirmat" else "background:#fef3c7;color:#92400e",
            E(x.get("verificare", "")),
            E(x.get("stare", "")), (" · %s abonați" % format(x["abonati"], ",").replace(",", ".")) if x.get("abonati") else "",
-           " · ".join('<a href="%s" rel="noopener noreferrer" target="_blank">%s</a>' % (E(y["url"]), E(y["titlu"])) for y in x.get("surse", [])))
+           " · ".join(('<a href="%s" rel="noopener noreferrer" target="_blank">%s</a>' % (E(y["url"]), E(y["titlu"])))
+                     if y.get("url") else E(y["titlu"]) for y in x.get("surse", [])))
         for x in rec.get("conturi", []))
     tab = ('<div class="table-wrap"><table class="%s"><thead><tr><th>Platformă</th><th>Cont</th><th>Verificare</th><th>Stare</th><th>Sursa</th></tr></thead>'
            '<tbody>%s</tbody></table></div>' % (cls, rows)) if rows else ""

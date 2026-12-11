@@ -33,4 +33,6 @@ echo "=== căutarea zilnică de sancționați noi ==="
 sh $D/test_noi.sh
 echo "=== datele lipsă din fișe ==="
 sh $D/test_date_lipsa.sh
+echo "=== răspunsurile ei din ciorne (poză / link / text) ==="
+sh $D/test_raspuns.sh
 rm -rf $T
