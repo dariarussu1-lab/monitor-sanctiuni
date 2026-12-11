@@ -1300,7 +1300,7 @@
    "cheie": "10b358dac26c26",
    "msg": 222,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nSursă nouă: <a href=\"https://www.opensanctions.org/entities/NK-Kqvg4EAXTFQKEEo5BxJ33B/\">https://www.opensanctions.org/entities/NK-Kqvg4EAXTFQKEEo5BxJ33B/</a>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-Kqvg4EAXTFQKEEo5BxJ33B/\">www.opensanctions.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:34+02:00",
    "rec": {
     "camp": "sursa",
@@ -1313,7 +1313,10 @@
     "cheie": "10b358dac26c26",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "220"
+   "raspuns_la": "220",
+   "decis": "2026-12-11T15:34+02:00",
+   "de": "Purple_venom",
+   "nota": "sursa era deja în fișă"
   }
  },
  "verificat_la": {
