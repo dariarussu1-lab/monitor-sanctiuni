@@ -9,7 +9,7 @@
   ],
   "category": "Alte cazuri din registru",
   "summary": "Desemnare UE (15.07.2025). Condamnare la 12 ani, menținută în apel. Căutare și statut activ de reconfirmat. Disociere neidentificată.",
-  "birth_date": "11.01.1981 EUR-Lex –",
+  "birth_date": "11.01.1981",
   "citizenship": "consemnată de UE Republica Moldova EUR-Lex – versiunea consolidată din 15.06.2026",
   "stats": {
     "links": 94,
@@ -38,5 +38,6 @@
     "https://www.procuratura.md/anticoruptie/ru/comunicate/comunicate-de-presa/ilan-sor-trimis-din-nou-judecata-este-acuzat-de-organizarea",
     "https://www.sis.md/en/node/692"
   ],
-  "registry_edition": "30.11.2026"
+  "registry_edition": "30.11.2026",
+  "birth_place": "Răuțel, Republica Moldova"
 }

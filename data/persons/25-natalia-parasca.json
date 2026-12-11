@@ -10,7 +10,7 @@
   ],
   "category": "Alte cazuri din registru",
   "summary": "Desemnări UE, UK, Elveția, Canada. Dizolvarea partidului „Renaștere” (22.07.2026). Disociere neconfirmată; dizolvarea nu este disociere voluntară.",
-  "birth_date": null,
+  "birth_date": "02.02.1990",
   "citizenship": "Republica Moldova și Federația Rusă, conform fișei inițiale; vezi precizarea documentară.",
   "stats": {
     "links": 103,
@@ -47,5 +47,6 @@
   "registry_edition": "30.11.2026",
   "regimuri_extra": [
     "Ucraina"
-  ]
+  ],
+  "birth_place": "Ucraina"
 }

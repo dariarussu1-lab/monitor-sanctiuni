@@ -10,7 +10,7 @@
   ],
   "category": "Alte cazuri din registru",
   "summary": "Desemnare UE (15.06.2026) și Elveția (11.08.2026). Manifestații remunerate înainte de alegerile din 2025. Disociere neconfirmată.",
-  "birth_date": null,
+  "birth_date": "03.06.1970",
   "citizenship": "Republica Moldova",
   "stats": {
     "links": 88,
@@ -40,5 +40,6 @@
     "https://www.seco.admin.ch/dam/fr/sd-web/tBxURf7KcYUV/Moldova_Delta_2026-08-10.pdf#page=3",
     "https://www.seco.admin.ch/en/newnsb/WSngt0WR4scGuCwv19NST"
   ],
-  "registry_edition": "30.11.2026"
+  "registry_edition": "30.11.2026",
+  "birth_place": "Ceadîr-Lunga, Republica Moldova"
 }

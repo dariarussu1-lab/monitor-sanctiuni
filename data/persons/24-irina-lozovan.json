@@ -8,7 +8,7 @@
   ],
   "category": "Alte cazuri din registru",
   "summary": "Căutare relatată după condamnare, nereconfirmată la 27.11.2026. Interdicție de ieșire din țară (03.03.2025). Cauza 1ra-70/2026.",
-  "birth_date": null,
+  "birth_date": "27.12.1983",
   "citizenship": "Republica Moldova",
   "stats": {
     "links": 79,
@@ -40,5 +40,6 @@
     "https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf",
     "https://www.zdg.md/stiri/curtea-de-apel-centru-mentine-sentinta-de-condamnare-a-fostei-deputate-irina-lozovan-si-sotului-acesteia/"
   ],
-  "registry_edition": "30.11.2026"
+  "registry_edition": "30.11.2026",
+  "birth_place": "Lipcani, Republica Moldova"
 }

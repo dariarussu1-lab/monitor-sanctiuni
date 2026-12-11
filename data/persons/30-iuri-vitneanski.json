@@ -9,7 +9,7 @@
   ],
   "category": "Alte cazuri din registru",
   "summary": "Desemnare UE (15.06.2026) și Elveția (11.08.2026). Disociere neconfirmată.",
-  "birth_date": null,
+  "birth_date": "06.08.1989",
   "citizenship": "Republica Moldova",
   "stats": {
     "links": 63,
@@ -35,5 +35,6 @@
     "https://www.seco.admin.ch/en/newnsb/WSngt0WR4scGuCwv19NST",
     "https://www.seco.admin.ch/fr/mesures-concernant-moldava"
   ],
-  "registry_edition": "30.11.2026"
+  "registry_edition": "30.11.2026",
+  "birth_place": "Bălți, Republica Moldova"
 }

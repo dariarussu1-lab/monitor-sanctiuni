@@ -11,7 +11,7 @@
   ],
   "category": "Măsură administrativă",
   "summary": "Beneficierea de sprijin din partea lui Șor (motivare UE). Retragerea cetățeniei române anunțată la 24.11.2026, neconfirmată prin ordin. Reluarea activității partidului; continuarea sprijinului ilegal neconfirmată.",
-  "birth_date": "24.02.1981 EUR-Lex —",
+  "birth_date": "24.02.1981",
   "citizenship": "Republica Moldova EUR-Lex —",
   "stats": {
     "links": 111,
@@ -47,5 +47,6 @@
   "registry_edition": "30.11.2026",
   "regimuri_extra": [
     "Ucraina"
-  ]
+  ],
+  "birth_place": "Hâncești, Republica Moldova"
 }

@@ -9,7 +9,7 @@
   ],
   "category": "Alte cazuri din registru",
   "summary": "Desemnare UE (15.06.2026) și Elveția (11.08.2026). Măsură individuală de blocare a fondurilor (SFS nr. 247). Disociere neconfirmată.",
-  "birth_date": null,
+  "birth_date": "05.11.2000",
   "citizenship": "Republica Moldova",
   "stats": {
     "links": 76,
@@ -38,5 +38,6 @@
     "https://www.seco.admin.ch/fr/mesures-concernant-moldava",
     "https://www.zdg.md/stiri/investigatie-bbc-cum-isi-propune-o-retea-de-stiri-false-finantata-de-rusia-sa-influenteze-alegerile-parlamentare-din-moldova/"
   ],
-  "registry_edition": "30.11.2026"
+  "registry_edition": "30.11.2026",
+  "birth_place": "Rîbnița, Republica Moldova"
 }
