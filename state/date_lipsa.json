@@ -652,7 +652,8 @@
   "6b50e60fdd5348",
   "295ab216d92a76",
   "3ea20417888632",
-  "a2f2b9055d02d5"
+  "a2f2b9055d02d5",
+  "ebfc58c637594f"
  ],
  "propuneri": {
   "p800001": {
@@ -1254,7 +1255,7 @@
    "cheie": "ebfc58c637594f",
    "msg": 219,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Victor Petrov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/19-victor-petrov/\">19-victor-petrov</a>\n\nData nașterii: <b>29.06.1975</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:28+02:00",
    "rec": {
     "camp": "data_nasterii",
@@ -1267,7 +1268,9 @@
     "cheie": "ebfc58c637594f",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "218"
+   "raspuns_la": "218",
+   "decis": "2026-12-11T15:28+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
