@@ -646,7 +646,8 @@
   "4f6b86b1e757c6",
   "2a06e187f1791f",
   "e6e98041465b60",
-  "1db58303df4147"
+  "1db58303df4147",
+  "fd41384e1c5d62"
  ],
  "propuneri": {
   "p800001": {
@@ -1039,7 +1040,7 @@
    "cheie": "fd41384e1c5d62",
    "msg": 193,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Grigore Caramalac</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/20-grigore-caramalac/\">20-grigore-caramalac</a>\n\nLocul nașterii: <b>Taraclia</b>\n📎 Sursa: <a href=\"https://www.wikidata.org/wiki/Q132647151\">Wikidata Q132647151 (bază colaborativă)</a> · Wikidata\nℹ️ Wikidata e o bază colaborativă: confirmă dacă e aceeași persoană/organizație.\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:03+02:00",
    "rec": {
     "id": "20-grigore-caramalac",
@@ -1051,7 +1052,9 @@
     "valoare": "Taraclia",
     "cheie": "fd41384e1c5d62",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-11T15:06+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
