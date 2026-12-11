@@ -1341,6 +1341,25 @@
    "decis": "2026-12-11T15:34+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70002250": {
+   "cheie": "118a5d521c9a9c",
+   "msg": 226,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nSursă nouă: <a href=\"https://radiochisinau.md/presa-din-romania-in-2024-politia-de-frontiera-a-blocat-intrarea-in-romania-a-patru-politicieni-prorusi-din-republica-moldova-ei-primisera-interdictie-din-partea-sri-si-ministerului-de-interne---206564.html\">https://radiochisinau.md/presa-din-romania-in-2024-politia-de-frontiera-a-blocat-intrarea-</a>\n📎 Sursa: <a href=\"https://radiochisinau.md/presa-din-romania-in-2024-politia-de-frontiera-a-blocat-intrarea-in-romania-a-patru-politicieni-prorusi-din-republica-moldova-ei-primisera-interdictie-din-partea-sri-si-ministerului-de-interne---206564.html\">radiochisinau.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:35+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://radiochisinau.md/presa-din-romania-in-2024-politia-de-frontiera-a-blocat-intrarea-in-romania-a-patru-politicieni-prorusi-din-republica-moldova-ei-primisera-interdictie-din-partea-sri-si-ministerului-de-interne---206564.html",
+    "url": "https://radiochisinau.md/presa-din-romania-in-2024-politia-de-frontiera-a-blocat-intrarea-in-romania-a-patru-politicieni-prorusi-din-republica-moldova-ei-primisera-interdictie-din-partea-sri-si-ministerului-de-interne---206564.html",
+    "titlu_sursa": "radiochisinau.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "22-alexandru-beschieru",
+    "cheie": "118a5d521c9a9c",
+    "gasit": "2026-12-11"
+   },
+   "raspuns_la": "225"
   }
  },
  "verificat_la": {
@@ -1457,7 +1476,7 @@
   }
  },
  "cost": {
-  "2026-12": 0.4779
+  "2026-12": 0.4853
  },
  "deep_jurnal": [
   {
@@ -1501,6 +1520,7 @@
   "215",
   "218",
   "220",
-  "223"
+  "223",
+  "225"
  ]
 }
