@@ -3892,7 +3892,8 @@
   "fise": [
    "O21-asociatia-obsteasca-asociatia-oamenilor-",
    "42-alexandr-kalinin",
-   "44-artem-kramarenko"
+   "44-artem-kramarenko",
+   "O30-rtr-moldova"
   ]
  },
  {
@@ -4505,6 +4506,18 @@
   "url": "https://www.opensanctions.org/entities/NK-jzjLXC3da85rAAnRGycuxt/",
   "fise": [
    "O29-thermex-mld-s-r-l"
+  ]
+ },
+ {
+  "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx",
+  "fise": [
+   "O30-rtr-moldova"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-8zT7X5yBSCh64scmoPJ8tD/",
+  "fise": [
+   "O30-rtr-moldova"
   ]
  }
 ]

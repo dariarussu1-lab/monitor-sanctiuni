@@ -1262,6 +1262,34 @@
    "auto": false,
    "since": "2026-12-11",
    "aprobat": true
+  },
+  {
+   "name": "RTR Moldova",
+   "variants": [
+    "RTR Moldova"
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-11",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 11.12.2026: firmă sancționată (Canada), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O30",
+   "id": "O30-rtr-moldova",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-11",
+   "aprobat": true
   }
  ],
  "propuse": [

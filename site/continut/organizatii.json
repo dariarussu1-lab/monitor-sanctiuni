@@ -3973,5 +3973,50 @@
    }
   ],
   "auto_noi_sanctionati": "NK-jzjLXC3da85rAAnRGycuxt"
+ },
+ {
+  "n": "O30",
+  "id": "O30-rtr-moldova",
+  "nume": "RTR Moldova",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "Canada"
+  ],
+  "adaugat": "2026-12-11",
+  "revizuire": "2027-06-11",
+  "categorie": "Desemnare Canada (Moldova)",
+  "statut": "Organizație sancționată (Canada)",
+  "rezumat": "RTR Moldova este o entitate inclusă de Global Affairs Canada, la 16 octombrie 2023, pe lista sancțiunilor din programul „Moldova”. Datele oficiale primite nu conțin o motivare detaliată.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de Canada, propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 11.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [],
+  "date_identificare": [
+   [
+    "Denumire",
+    "RTR Moldova"
+   ],
+   [
+    "Sancțiuni",
+    "Canada Moldova (16.10.2023)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "16.10.2023",
+    "text": "Sancționată de Canada (Moldova); autoritatea: Global Affairs Canada.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Canada — actul/pagina oficială",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng"
+     },
+     {
+      "titlu": "Canada — lista oficială",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     }
+    ]
+   }
+  ],
+  "auto_noi_sanctionati": "NK-8zT7X5yBSCh64scmoPJ8tD"
  }
 ]
