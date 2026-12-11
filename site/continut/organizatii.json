@@ -3920,5 +3920,58 @@
    }
   ],
   "auto_noi_sanctionati": "NK-ejbdYJT95GHXDDz6mx7zw7"
+ },
+ {
+  "n": "O29",
+  "id": "O29-thermex-mld-s-r-l",
+  "nume": "Thermex Mld S.R.L.",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "Ucraina"
+  ],
+  "adaugat": "2026-12-11",
+  "revizuire": "2027-06-11",
+  "categorie": "Desemnare Ucraina",
+  "statut": "Organizație sancționată (Ucraina (CNSA))",
+  "rezumat": "Societate înregistrată în Chișinău, inclusă în sancțiunile Ucrainei prin decizia Consiliului Securității Naționale și Apărării (CNSA) din 23 noiembrie 2023 (program 773/2023). Lista nu indică un motiv.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de Ucraina (CNSA), propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 11.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [],
+  "date_identificare": [
+   [
+    "Denumire",
+    "S.R.L. Thermex Mld; С.Р.Л. Термекс Млд"
+   ],
+   [
+    "Înregistrare",
+    "1003600105886"
+   ],
+   [
+    "Adresa (liste)",
+    "str. Uzinelor, 78, Chisinau, MD2023, Moldova; Республіка Молдова, м. Кишинів"
+   ],
+   [
+    "Sancțiuni",
+    "Ucraina (CNSA) 773/2023 (23.11.2023)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "23.11.2023",
+    "text": "Sancționată de Ucraina (CNSA) (773/2023); la propunerea: National Security and Defense Council.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     }
+    ]
+   }
+  ],
+  "auto_noi_sanctionati": "NK-jzjLXC3da85rAAnRGycuxt"
  }
 ]

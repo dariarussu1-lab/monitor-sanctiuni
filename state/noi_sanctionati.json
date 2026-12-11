@@ -103,7 +103,8 @@
   "NK-Yu6MUyb4oFVHLXhYPEYaKS": "O25-max-jet-service-srl",
   "NK-iid59npbdGKq3rEPaTtrai": "O26-airrock-solutions-srl",
   "NK-4wQhmJRArjhhbnHnp7YoMN": "45-inna-linnik",
-  "NK-ejbdYJT95GHXDDz6mx7zw7": "O28-intreprinderea-mixta-uzina-topaz-s-a"
+  "NK-ejbdYJT95GHXDDz6mx7zw7": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+  "NK-jzjLXC3da85rAAnRGycuxt": "O29-thermex-mld-s-r-l"
  },
  "propuneri": {
   "p900001": {
@@ -2209,7 +2210,7 @@
    "id": "NK-jzjLXC3da85rAAnRGycuxt",
    "msg": 185,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Thermex Mld S.R.L.</b> (nr. de înregistrare 1003600105886), sancționată de <b>Ucraina (CNSA)</b> la 23.11.2023 (773/2023), în legătură cu sancțiuni aplicate de Ucraina prin decizia CNSA din 23 noiembrie 2023 (program 773/2023), fără motivare publicată în listă.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-jzjLXC3da85rAAnRGycuxt/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:01+02:00",
    "rec": {
     "id": "NK-jzjLXC3da85rAAnRGycuxt",
@@ -2278,7 +2279,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Societate cu răspundere limitată din Republica Moldova, cu sediul în str. Uzinelor 78, Chișinău, număr de înregistrare 1003600105886"
     }
-   }
+   },
+   "decis": "2026-12-11T15:05+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O29-thermex-mld-s-r-l",
+   "word": "fise_word/Fisa_OSINT_O29_Thermex_Mld_S_R_L.docx"
   },
   "p900020": {
    "id": "NK-8zT7X5yBSCh64scmoPJ8tD",

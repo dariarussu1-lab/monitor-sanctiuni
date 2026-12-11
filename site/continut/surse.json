@@ -3340,7 +3340,8 @@
    "42-alexandr-kalinin",
    "44-artem-kramarenko",
    "45-inna-linnik",
-   "O28-intreprinderea-mixta-uzina-topaz-s-a"
+   "O28-intreprinderea-mixta-uzina-topaz-s-a",
+   "O29-thermex-mld-s-r-l"
   ]
  },
  {
@@ -4498,6 +4499,12 @@
   "url": "https://www.opensanctions.org/entities/NK-ejbdYJT95GHXDDz6mx7zw7/",
   "fise": [
    "O28-intreprinderea-mixta-uzina-topaz-s-a"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-jzjLXC3da85rAAnRGycuxt/",
+  "fise": [
+   "O29-thermex-mld-s-r-l"
   ]
  }
 ]

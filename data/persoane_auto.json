@@ -1231,6 +1231,37 @@
    "auto": false,
    "since": "2026-12-11",
    "aprobat": true
+  },
+  {
+   "name": "Thermex Mld S.R.L.",
+   "variants": [
+    "Thermex Mld S.R.L.",
+    "S.R.L. Thermex Mld",
+    "С.Р.Л. Термекс Млд",
+    "S.R.L. Termeks Mld"
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-11",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 11.12.2026: firmă sancționată (Ucraina (CNSA)), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O29",
+   "id": "O29-thermex-mld-s-r-l",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-11",
+   "aprobat": true
   }
  ],
  "propuse": [
