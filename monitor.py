@@ -1810,6 +1810,178 @@ def fmt_group(g, matcher, mode="par", tmax=None):
     return f"{group_icon(g)} <b>{esc(group_title(g, matcher))}</b>\n{body}"
 
 
+# ───────────────────────── postarea „ca la Monitorul de securitate” (11.12.2026, cerut de utilizatoare) ─────────────────────────
+# Modelul: o imagine sus, antetul „⚖️ Monitorul sancțiunilor RM · data”, câteva blocuri tematice scurte
+# (emoji + titlu bold + 1–2 propoziții cu hyperlinkurile pe cuvintele din text), apoi „📊 Evaluare RAV” cu
+# Riscuri / Amenințări / Vulnerabilități bold. Totul încape în legenda fotografiei (un singur mesaj pe telefon).
+# Rămân marcajele „(neverificat)” și „(presă de stat rusă)” după link și nota de prezumție a nevinovăției.
+# config "format_canal": "monitor" (implicit) | "persoane" (formatul vechi, grupat pe persoană, PR #103).
+
+SUBJECT_SYSTEM = """Redactezi în limba română buletinul unui canal Telegram de monitorizare a sancțiunilor din Republica Moldova, citit pe telefon. Stil neutru, factual, sobru, foarte concis.
+Primești noutățile rulării, numerotate [k], în ordinea importanței (prima e cea mai importantă). Fiecare are titlu, descriere, publicația, persoanele/organizațiile vizate și eventuale marcaje.
+Scrie cel mult {n} SUBIECTE. Un subiect = un eveniment sau o temă (ex. „Dosarul finanțării ilegale a partidului „Șor””, „Sancțiuni noi ale Canadei”, „Găgăuzia”); noutățile despre același eveniment, chiar din publicații diferite, intră în același subiect. Ordinea subiectelor = ordinea importanței.
+Pentru fiecare subiect:
+- „emoji”: unul singur, potrivit temei: ⚖️ instanță, dosare, procurori; 🚫 sancțiuni noi sau ridicate; 🚨 rețineri, percheziții; 💰 finanțare ilegală, bani, bunuri; 🗳 alegeri, partide; 🏛 instituții, parlament, guvern; 🌐 evoluții regionale sau internaționale; 📢 propagandă, declarații publice; sau steagul țării care a decis sancțiunea;
+- „titlu”: scurt, maximum 45 de caractere, fără punct, fără ghilimele inutile (numele persoanei sau al organizației poate fi titlul);
+- „text”: 1–2 propoziții, în total cel mult 230 de caractere. Hyperlinkul fiecărei noutăți folosite se pune pe 2–5 CUVINTE din text care spun faptul (NU pe numele publicației), scris exact [cuvinte](k), ex. „Instanța a [prelungit arestul preventiv](3) al lui …”. Fiecare noutate [k] cel mult o dată.
+Reguli:
+- folosește DOAR informația primită; nu adăuga fapte, cifre, date sau calificări; nu atribui persoanei fapte care privesc pe altcineva;
+- afirmațiile surselor se atribuie („potrivit procurorilor”, „a declarat”, „susține”); pentru persoanele fără condamnare definitivă: „acuzat”, „inculpat”, niciodată „vinovat”;
+- nu scrie „neverificat”, „presă de stat rusă”, ora, nivelul sursei sau numele publicației: acestea se adaugă automat;
+- numele în grafia românească, diacritice corecte (ș, ț, ă, â, î);
+- noutățile minore care nu încap în {n} subiecte se lasă deoparte (rămân pe site); dacă din titlu și descriere NU reiese nicio legătură a unei noutăți cu persoana sau organizația vizată, nu o folosi și trece numărul ei în „fara_legatura”.
+La final „rav”: câte O propoziție scurtă (cel mult 110 caractere) pentru riscuri, amenințări și vulnerabilități, doar pe baza noutăților primite, prudentă (riscurile ca posibilități; amenințările cu statutul: confirmată, contestată sau posibilă). Dacă nu rezultă nimic pentru o categorie, scrie exact: Nu rezultă din articolele selectate."""
+
+SUBJECT_SCHEMA = {
+    "type": "object", "additionalProperties": False, "required": ["subiecte", "fara_legatura", "rav"],
+    "properties": {
+        "subiecte": {"type": "array", "items": {
+            "type": "object", "additionalProperties": False, "required": ["emoji", "titlu", "text"],
+            "properties": {"emoji": {"type": "string"}, "titlu": {"type": "string"}, "text": {"type": "string"}}}},
+        "fara_legatura": {"type": "array", "items": {"type": "integer"}},
+        "rav": {"type": "object", "additionalProperties": False,
+                "required": ["riscuri", "amenintari", "vulnerabilitati"],
+                "properties": {"riscuri": {"type": "string"}, "amenintari": {"type": "string"},
+                               "vulnerabilitati": {"type": "string"}}},
+    },
+}
+
+SUBJECT_EMOJI = ("⚖️", "⚖", "🚫", "🚨", "💰", "🗳", "🗳️", "🏛", "🏛️", "🌐", "📢", "📌")
+
+
+def is_flag(s):
+    return len(s) == 2 and all(0x1F1E6 <= ord(c) <= 0x1F1FF for c in s)
+
+
+def subject_html(text, idx_events, matcher):
+    """Textul unui subiect cu marcaje [cuvinte](k) → HTML Telegram. Întoarce (html, știrile legate în ordine).
+    Spre deosebire de paragraph_html, nu adaugă „Vezi și”: o știre nelegată nu apare în acest subiect."""
+    out, used, pos = [], [], 0
+    for mm in _LINK_MARK.finditer(text):
+        out.append(esc(fix_names(text[pos:mm.start()])))
+        k = int(mm.group(2))
+        if k in idx_events and k not in used:
+            out.append(news_link(idx_events[k], matcher, fix_names(mm.group(1).strip())))
+            used.append(k)
+        else:
+            out.append(esc(fix_names(mm.group(1))))
+        pos = mm.end()
+    out.append(esc(fix_names(text[pos:])))
+    return re.sub(r"\s+", " ", "".join(out)).strip(), [idx_events[k] for k in used]
+
+
+def subject_apply(events, matcher, state, cfg):
+    """Subiectele tematice ale postării (Claude, același model și buget ca textul din canal).
+    Întoarce (subiecte, rav): subiecte = [{"emoji", "titlu", "html", "events"}] în ordinea importanței; rav = dict sau None.
+    Fără cheie sau la eroare: ([], None) → se folosește subject_fallback."""
+    news = [e for e in events if e["type"] == "news" and not e.get("quiet")]
+    if not news or os.environ.get("MONITOR_NO_TRANSLATE"):
+        return [], None
+    news = sorted(news, key=lambda e: -news_importance(e))
+    idx, lines = {}, []
+    for k, e in enumerate(news):
+        idx[k] = e
+        it = e["item"]
+        url = it.get("article") or it["link"]
+        outlet = (it.get("outlet") or domain(url)).replace("Telegram · ", "")
+        marks = []
+        if it.get("tg_owner"):
+            marks.append(f"canalul propriu de Telegram al lui {matcher.name_of(it['tg_owner'])}")
+        elif it.get("tg"):
+            marks.append("canal de Telegram, neconfirmat")
+        if state_media(outlet, url):
+            marks.append("presă de stat rusă")
+        who = ", ".join(matcher.name_of(n) for n in e.get("persons") or []) if matcher else ""
+        lines.append(f"[{k}] Titlu: {onest_title(it)}\n    Descriere: {it.get('onest_desc') or '-'}\n"
+                     f"    Vizați: {who or '-'}\n    Publicația: {outlet}" + (f" ({'; '.join(marks)})" if marks else ""))
+    lists = [re.sub(r"<[^>]+>", "", e["text"])[:300] for e in events if e["type"] != "news" and e.get("text")]
+    content = "NOUTĂȚI:\n\n" + "\n\n".join(lines)
+    if lists:
+        content += "\n\nMODIFICĂRI ÎN LISTELE OFICIALE (apar separat; doar pentru RAV):\n" + "\n".join(f"- {x}" for x in lists)
+    n = int(cfg.get("max_subiecte_canal", 4))
+    system = SUBJECT_SYSTEM.replace("{n}", str(n))
+    model, _ = onest_models(state, cfg)
+    out = _claude_json(system, content, SUBJECT_SCHEMA, model)
+    if out is None and model != ONEST_FALLBACK:
+        out = _claude_json(system, content, SUBJECT_SCHEMA, ONEST_FALLBACK)
+    if not isinstance(out, dict):
+        return [], None
+    for k in out.get("fara_legatura") or []:
+        if isinstance(k, int) and k in idx:
+            idx[k]["fara_legatura"] = True
+    subjects = []
+    for x in (out.get("subiecte") or [])[:n]:
+        txt = onest_clean(x.get("text") or "").replace("] (", "](")
+        if not txt or re.search(r"\b(let me|wait,)", txt, re.I):
+            continue
+        body, evs = subject_html(txt, idx, matcher)
+        evs = [e for e in evs if not e.get("fara_legatura")]
+        if not evs:
+            continue  # subiect fără nicio știre legată: nu are sursă, nu se publică
+        emoji = (x.get("emoji") or "").strip()
+        if emoji not in SUBJECT_EMOJI and not is_flag(emoji):
+            emoji = news_icon(onest_title(evs[0]["item"])) if news_icon(onest_title(evs[0]["item"])) != "👤" else "📌"
+        for e in evs:
+            e["par"] = body  # pentru plasa de siguranță drop_unlinked
+        subjects.append({"emoji": emoji, "titlu": onest_clean(x.get("titlu") or "", 60).rstrip("."), "html": body,
+                         "events": evs})
+    r = out.get("rav") or {}
+    rav = None
+    if all(isinstance(r.get(k), str) and r.get(k).strip() for k in ("riscuri", "amenintari", "vulnerabilitati")):
+        rav = {k: onest_clean(r[k], 160) for k in ("riscuri", "amenintari", "vulnerabilitati")}
+    return subjects, rav
+
+
+def subject_fallback(news, matcher, n=4):
+    """Subiectele fără Claude: câte unul pe persoană (news_groups), cu știrea cea mai importantă a ei."""
+    out = []
+    for g in news_groups(news)[:n]:
+        e = g["events"][0]
+        it = e["item"]
+        title = onest_title(it, 110)
+        desc = it.get("onest_desc") or ""
+        if desc:
+            body = _sentence_with_link(esc(desc), news_link(e, matcher, inside=True))
+        else:
+            body = news_link(e, matcher, title.rstrip(".")) + "."
+        out.append({"emoji": group_icon(g) if group_icon(g) != "👤" else "📌",
+                    "titlu": group_title(g, matcher), "html": body, "events": [e]})
+    return out
+
+
+def monitor_message(events, header, footer, matcher, subjects, rav=None, limit=None):
+    """Mesajul în formatul „Monitor”: antet, modificările din listele oficiale, subiectele, Evaluare RAV, nota.
+    Ținta: să încapă în legenda fotografiei (TG_CAPTION_LIMIT), ca imaginea și textul să fie un singur mesaj.
+    Dacă nu încape, ultimele subiecte devin „… și încă N noutăți pe site”; RAV rămâne (ca în model)."""
+    limit = limit or TG_CAPTION_LIMIT
+    news = [e for e in events if e["type"] == "news" and not e.get("quiet")]
+    other = [e["text"] for e in events if e["type"] != "news" and e.get("text")]
+    subjects = [s for s in subjects if not says_no_link(s["html"])
+                and all(not e.get("quiet") for e in s["events"])]
+    if not subjects and news:
+        subjects = subject_fallback(news, matcher)
+    tail = rav_block(rav)
+
+    def render(k, with_rav=True):
+        blocks = list(other)
+        blocks += [f"{s['emoji']} <b>{esc(s['titlu'])}</b>\n{s['html']}" for s in subjects[:k]]
+        shown = {id(e) for s in subjects[:k] for e in s["events"]}
+        left = sum(1 for e in news if id(e) not in shown)
+        if left:
+            blocks.append(f"➕ <i>Încă {left} {'noutate' if left == 1 else 'noutăți'} pe site, în dosarele persoanelor.</i>")
+        if tail and with_rav:
+            blocks.append(tail)
+        return header + "".join("\n\n" + b for b in blocks) + footer
+
+    for with_rav in (True, False):
+        for k in range(len(subjects), 0, -1):
+            msg = render(k, with_rav)
+            if visible_len(msg) <= limit:
+                return msg
+    msg = render(min(1, len(subjects)))  # nici un subiect nu încape în legendă: mesaj normal (sub 4096)
+    return msg if visible_len(msg) <= TG_VISIBLE_LIMIT else render(min(1, len(subjects)), False)
+
+
 def _alive(url):
     if not url or not url.startswith("http"):
         return url if url.startswith("file:") else ""
@@ -4124,10 +4296,17 @@ def main():
     except Exception as e:  # noqa: BLE001
         run_rav = None
         report.append(f"⚠ Rescrierea titlurilor: {e}"[:300])
-    try:  # 08.12.2026: un paragraf narativ pe persoană (cu organizațiile ei), hyperlinkuri în text
-        group_apply([e for e in all_events if not e.get("quiet")], matcher, state, cfg)
+    monitor_fmt = cfg.get("format_canal", "monitor") == "monitor"
+    subjects = []
+    try:
+        if monitor_fmt:  # 11.12.2026: subiecte tematice scurte, ca la Monitorul de securitate națională
+            subjects, short_rav = subject_apply([e for e in all_events if not e.get("quiet")], matcher, state, cfg)
+            if short_rav:
+                run_rav = short_rav
+        else:  # 08.12.2026: un paragraf narativ pe persoană (cu organizațiile ei), hyperlinkuri în text
+            group_apply([e for e in all_events if not e.get("quiet")], matcher, state, cfg)
     except Exception as e:  # noqa: BLE001
-        report.append(f"⚠ Paragrafele pe persoană: {e}"[:300])
+        report.append(f"⚠ Paragrafele / subiectele din canal: {e}"[:300])
     unlinked = drop_unlinked(all_events, matcher)
     if unlinked:
         print(f"Știri oprite (textul nu arată o legătură cu persoana): {unlinked}")
@@ -4184,14 +4363,21 @@ def main():
                 sent_ok &= tg.send(e["text"] + footer, image_url=image_page([it.get("article") or it.get("link")])
                                    if e["type"] == "news" else None)
         else:
-            header = f"🔔 <b>Sancțiuni RM: {len(all_events)} {'noutate' if len(all_events) == 1 else 'noutăți'}</b> · {stamp}"
             img = image_page([e["item"].get("article") or e["item"].get("link") for e in all_events if e["type"] == "news"])
-            # un singur mesaj pe rulare (fără „(cont.)”): vezi digest_message
-            text = digest_message(all_events, header, footer, matcher, tail=rav_block(run_rav))
+            if monitor_fmt:  # antetul ca la Monitorul de securitate: „⚖️ Monitorul sancțiunilor RM · 11.12.2026”
+                header = f"⚖️ <b>{esc(cfg.get('titlu_canal', 'Monitorul sancțiunilor RM'))}</b> · {local():%d.%m.%Y}"
+                text = monitor_message(all_events, header, footer, matcher, subjects, run_rav)
+                img_groups = [{"events": s["events"]} for s in subjects] + news_groups(
+                    [e for e in all_events if e["type"] == "news"])
+            else:
+                header = f"🔔 <b>Sancțiuni RM: {len(all_events)} {'noutate' if len(all_events) == 1 else 'noutăți'}</b> · {stamp}"
+                # un singur mesaj pe rulare (fără „(cont.)”): vezi digest_message
+                text = digest_message(all_events, header, footer, matcher, tail=rav_block(run_rav))
+                img_groups = news_groups([e for e in all_events if e["type"] == "news"])
             pic = None
             if cfg.get("imagine_principala", True):  # 09.12.2026: imaginea celei mai importante știri
                 try:
-                    pic = main_image(news_groups([e for e in all_events if e["type"] == "news"]))
+                    pic = main_image(img_groups)
                 except Exception as e:  # noqa: BLE001
                     print(f"Imaginea știrii principale: {e}", file=sys.stderr)
                 print("Imaginea știrii principale: " + (pic["img"] if pic else "negăsită (mesaj fără fotografie)"))
