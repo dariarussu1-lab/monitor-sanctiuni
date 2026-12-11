@@ -1056,6 +1056,63 @@
    "decis": "2026-12-11T15:06+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70002020": {
+   "cheie": "f00043bc9601c6",
+   "msg": 203,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Victor Petrov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/19-victor-petrov/\">19-victor-petrov</a>\n\nSursă nouă: <a href=\"https://www.rise.md/articol/victor-petrov-de-la-afaceri-si-caritate-la-politica-si-conexiuni-cu-rusia-si-sor/\">https://www.rise.md/articol/victor-petrov-de-la-afaceri-si-caritate-la-politica-si-conexiu</a>\n📎 Sursa: <a href=\"https://www.rise.md/articol/victor-petrov-de-la-afaceri-si-caritate-la-politica-si-conexiuni-cu-rusia-si-sor/\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:14+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.rise.md/articol/victor-petrov-de-la-afaceri-si-caritate-la-politica-si-conexiuni-cu-rusia-si-sor/",
+    "url": "https://www.rise.md/articol/victor-petrov-de-la-afaceri-si-caritate-la-politica-si-conexiuni-cu-rusia-si-sor/",
+    "titlu_sursa": "www.rise.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "19-victor-petrov",
+    "cheie": "f00043bc9601c6",
+    "gasit": "2026-12-11"
+   },
+   "raspuns_la": "202"
+  },
+  "p70002021": {
+   "cheie": "efb5566c104d03",
+   "msg": 204,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Victor Petrov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/19-victor-petrov/\">19-victor-petrov</a>\n\nSursă nouă: <a href=\"https://moldova.mom-gmr.org/ro/owners/individual-owners/owner/victor-petrov-98176/\">https://moldova.mom-gmr.org/ro/owners/individual-owners/owner/victor-petrov-98176/</a>\n📎 Sursa: <a href=\"https://moldova.mom-gmr.org/ro/owners/individual-owners/owner/victor-petrov-98176/\">moldova.mom-gmr.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:14+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://moldova.mom-gmr.org/ro/owners/individual-owners/owner/victor-petrov-98176/",
+    "url": "https://moldova.mom-gmr.org/ro/owners/individual-owners/owner/victor-petrov-98176/",
+    "titlu_sursa": "moldova.mom-gmr.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "19-victor-petrov",
+    "cheie": "efb5566c104d03",
+    "gasit": "2026-12-11"
+   },
+   "raspuns_la": "202"
+  },
+  "p70002022": {
+   "cheie": "bab1a4c77b78d4",
+   "msg": 205,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Victor Petrov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/19-victor-petrov/\">19-victor-petrov</a>\n\nSursă nouă: <a href=\"https://www.moldovacurata.md/profil-candidat-victor-petrov-1-2509\">https://www.moldovacurata.md/profil-candidat-victor-petrov-1-2509</a>\n📎 Sursa: <a href=\"https://www.moldovacurata.md/profil-candidat-victor-petrov-1-2509\">www.moldovacurata.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:14+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.moldovacurata.md/profil-candidat-victor-petrov-1-2509",
+    "url": "https://www.moldovacurata.md/profil-candidat-victor-petrov-1-2509",
+    "titlu_sursa": "www.moldovacurata.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "19-victor-petrov",
+    "cheie": "bab1a4c77b78d4",
+    "gasit": "2026-12-11"
+   },
+   "raspuns_la": "202"
   }
  },
  "verificat_la": {
@@ -1172,7 +1229,7 @@
   }
  },
  "cost": {
-  "2026-12": 0.4374
+  "2026-12": 0.4456
  },
  "deep_jurnal": [
   {
@@ -1207,5 +1264,8 @@
    "id": "20-grigore-caramalac",
    "zi": "2026-12-11"
   }
- }
+ },
+ "raspunsuri": [
+  "202"
+ ]
 }
