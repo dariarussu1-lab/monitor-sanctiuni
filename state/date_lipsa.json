@@ -676,7 +676,8 @@
   "b00eaa5775877c",
   "bac5780b2b469f",
   "0d21f13cd7dcd8",
-  "4289727d523b45"
+  "4289727d523b45",
+  "2a06e187f1791f"
  ],
  "propuneri": {
   "p800001": {
@@ -1852,7 +1853,7 @@
    "cheie": "2a06e187f1791f",
    "msg": 257,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Grigore Caramalac</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/20-grigore-caramalac/\">20-grigore-caramalac</a>\n\nData nașterii: <b>21.03.1965</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: 21.03.1965\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:47+02:00",
    "rec": {
     "camp": "data_nasterii",
@@ -1866,7 +1867,9 @@
     "gasit": "2026-12-11",
     "vechi_val": "21.03.1965"
    },
-   "raspuns_la": "256"
+   "raspuns_la": "256",
+   "decis": "2026-12-11T15:47+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
