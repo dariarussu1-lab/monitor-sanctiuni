@@ -4770,137 +4770,278 @@
  ],
  "42-alexandr-kalinin": [
   {
-   "data": "30.05.2023",
-   "text": "Sancționat de Belgia (EU-UKR); autoritatea: Federal Public Service Finance.",
+   "data": "16.02.1977",
+   "text": "Data nașterii: 16.02.1977, Bălți. Cetățenia Republicii Moldova i-a fost retrasă în 2023; deține cetățenia Federației Ruse.",
    "acuzare": false,
    "surse": [
     {
-     "titlu": "Belgia — actul/pagina oficială",
-     "url": "https://finance.belgium.be/en/treasury/financial-sanctions"
-    },
-    {
-     "titlu": "Belgia — lista oficială",
-     "url": "https://finance.belgium.be/en/treasury/financial-sanctions"
-    }
-   ]
-  },
-  {
-   "data": "30.05.2023",
-   "text": "Sancționat de Uniunea Europeană (UKR); autoritatea: Directorate‑General for Financial Stability, Financial Services and Capital Markets Union.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "Uniunea Europeană — actul/pagina oficială",
+     "titlu": "Regulamentul de punere în aplicare (UE) 2023/1046 din 30.05.2023 (Jurnalul Oficial L 140 I)",
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1046"
     },
     {
-     "titlu": "Uniunea Europeană — lista oficială",
-     "url": "https://www.sanctionsmap.eu/"
+     "titlu": "The Guardian — „Kremlin-linked operatives scramble to stop extradition of mercenary accused of plotting coup”, 29.10.2025",
+     "url": "https://www.theguardian.com/world/2025/oct/29/kremlin-linked-operatives-scramble-to-stop-extradition-of-mercenary-accused-of-plotting-coup"
+    },
+    {
+     "titlu": "OpenSanctions — înregistrarea consolidată (verificare încrucișată)",
+     "url": "https://www.opensanctions.org/entities/Q124257594/"
+    }
+   ]
+  },
+  {
+   "data": "din 2000",
+   "text": "Reprezintă diaspora moldovenească din Rusia; conduce organizația publică interregională „Congresul diasporelor moldovenești”.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Wikipedia (EN) — Party of Regions of Moldova",
+     "url": "https://en.wikipedia.org/wiki/Party_of_Regions_of_Moldova"
+    },
+    {
+     "titlu": "Regulamentul de punere în aplicare (UE) 2023/1046 din 30.05.2023 (Jurnalul Oficial L 140 I)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1046"
+    }
+   ]
+  },
+  {
+   "data": "2016",
+   "text": "Preia conducerea Partidului Regiunilor din Moldova (fondat în 2011 de Mihail Formuzal). Pledează pentru aderarea la Uniunea Economică Eurasiatică în locul UE, pentru limba rusă ca a doua limbă de stat și pentru federalizarea Republicii Moldova.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Wikipedia (EN) — Party of Regions of Moldova",
+     "url": "https://en.wikipedia.org/wiki/Party_of_Regions_of_Moldova"
+    },
+    {
+     "titlu": "RFE/RL — „The Pro-Kremlin, Far-Right Figure Vowing To Take Down Moldova's Government”, 18.12.2023",
+     "url": "https://www.rferl.org/a/moldova-kalinin-russia-kremlin-depose-president-sandu/32735981.html"
+    },
+    {
+     "titlu": "Europa Liberă Moldova — Alexandr Kalinin (Partidul Regiunilor): „Vreau și eu ca cea de-a doua limbă de stat să fie limba rusă”",
+     "url": "https://moldova.europalibera.org/a/partidul-regiunilor-electorala-europa-libera-moldova/31341565.html"
+    }
+   ]
+  },
+  {
+   "data": "2020",
+   "text": "Strânge semnături pentru candidatura la alegerile prezidențiale, apoi renunță să mai depună actele la CEC.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Agora — Alexandr Kalinin nu va mai depune actele la CEC, 2020",
+     "url": "https://agora.md/stiri/77366/minus-un-candidat-la-fotoliul-de-presedinte-alexandr-kalinin-nu-va-mai-depune-actele-la-cec-ameninta-oamenii-nu-le-dau-posibilitatea-sa-stranga-semnaturi"
+    },
+    {
+     "titlu": "RFE/RL — „The Pro-Kremlin, Far-Right Figure Vowing To Take Down Moldova's Government”, 18.12.2023",
+     "url": "https://www.rferl.org/a/moldova-kalinin-russia-kremlin-depose-president-sandu/32735981.html"
+    }
+   ]
+  },
+  {
+   "data": "07.2021",
+   "text": "Partidul Regiunilor din Moldova obține 0,09% din voturi (1 264) la alegerile parlamentare anticipate.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Wikipedia (EN) — Party of Regions of Moldova",
+     "url": "https://en.wikipedia.org/wiki/Party_of_Regions_of_Moldova"
+    }
+   ]
+  },
+  {
+   "data": "03.2022",
+   "text": "Într-o emisiune rusă se adresează lui Vladimir Putin „în numele cetățenilor Republicii Moldova”, cerându-i să ducă la capăt „operațiunea specială” din Ucraina. ZdG relatează că pe numele lui a fost pornit un dosar penal pentru incitare la ură națională, susținere și propagare a războiului; este acuzat, fără condamnare.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "ZdG — „Promotorii războiului lui Putin din politica R. Moldova”, 03.2022",
+     "url": "https://www.zdg.md/stiri/politic/video-promotorii-razboiului-lui-putin-din-politica-r-moldova/"
+    },
+    {
+     "titlu": "ZdG — Partidul Regiunilor din Moldova ar putea fi dizolvat, 17.04.2025",
+     "url": "https://www.zdg.md/stiri/partidul-regiunilor-din-moldova-al-carui-presedinte-este-cercetat-penal-pentru-sustinerea-razboiului-purtat-de-federatia-rusa-in-ucraina-ar-putea-fi-dizolvat/"
+    }
+   ]
+  },
+  {
+   "data": "02.2023",
+   "text": "Procuratura pentru Combaterea Criminalității Organizate și Cauze Speciale (PCCOCS) confirmă o urmărire penală pentru propaganda războiului. Videoclipuri publicate de el îl arată în uniformă militară în zonele ocupate din Ucraina; într-unul scrie „За Молдову” pe un proiectil înainte de lansare.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Europa Liberă Moldova — liderul unui partid anchetat pentru propaganda războiului, 02.2023",
+     "url": "https://moldova.europalibera.org/a/liderul-unui-partid-din-r-moldova-anchetat-de-procurori-pentru-propaganda-r%C4%83zboiului-%C8%99i-instigare-la-ac%C8%9Biuni-violente-/32249552.html"
+    },
+    {
+     "titlu": "RFE/RL — „The Pro-Kremlin, Far-Right Figure Vowing To Take Down Moldova's Government”, 18.12.2023",
+     "url": "https://www.rferl.org/a/moldova-kalinin-russia-kremlin-depose-president-sandu/32735981.html"
+    },
+    {
+     "titlu": "Wikipedia (EN) — Party of Regions of Moldova",
+     "url": "https://en.wikipedia.org/wiki/Party_of_Regions_of_Moldova"
     }
    ]
   },
   {
    "data": "30.05.2023",
-   "text": "Sancționat de Uniunea Europeană (EU-UKR); autoritatea: Council of the European Union.",
+   "text": "Uniunea Europeană îl sancționează în regimul privind integritatea teritorială a Ucrainei: potrivit Consiliului UE, a călătorit în zonele ocupate din estul Ucrainei, a sprijinit forțele militare ruse și a promovat public simbolurile invaziei. Măsura este preluată de Elveția (07.06.2023) și de listele naționale ale Franței, Belgiei și Principatului Monaco.",
    "acuzare": false,
    "surse": [
     {
-     "titlu": "Uniunea Europeană — actul/pagina oficială",
-     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0269"
+     "titlu": "Regulamentul de punere în aplicare (UE) 2023/1046 din 30.05.2023 (Jurnalul Oficial L 140 I)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1046"
     },
     {
-     "titlu": "Uniunea Europeană — lista oficială",
-     "url": "https://www.sanctionsmap.eu/"
-    }
-   ]
-  },
-  {
-   "data": "07.06.2023",
-   "text": "Sancționat de Elveția (SECO) (Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41); autoritatea: State Secretariat for Economic Affairs.",
-   "acuzare": false,
-   "surse": [
+     "titlu": "Comisia Europeană — EU Sanctions Tracker: Aleksandr Kalinin (regimul Ucraina, 30.05.2023)",
+     "url": "https://data.europa.eu/apps/eusanctionstracker/subjects/153786"
+    },
     {
-     "titlu": "Elveția (SECO) — actul/pagina oficială",
+     "titlu": "Europa Liberă Moldova — UE a adoptat sancțiunile din 30.05.2023",
+     "url": "https://moldova.europalibera.org/a/ue-a-adoptat-sanctionarea-lui-tauber-si-compania-pentru-destabilizarea-r-moldova-/32435571.html"
+    },
+    {
+     "titlu": "Elveția (SECO) — sancțiuni legate de situația din Ucraina",
      "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html"
-    },
-    {
-     "titlu": "Elveția (SECO) — lista oficială",
-     "url": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en"
     }
    ]
   },
   {
    "data": "16.10.2023",
-   "text": "Sancționat de Canada (Moldova); autoritatea: Global Affairs Canada.",
+   "text": "Canada îl include printre cetățenii Republicii Moldova sancționați în regimul privind Moldova.",
    "acuzare": false,
    "surse": [
     {
-     "titlu": "Canada — actul/pagina oficială",
+     "titlu": "Canada — Lista consolidată a sancțiunilor autonome",
      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng"
     },
     {
-     "titlu": "Canada — lista oficială",
-     "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     "titlu": "Europa Liberă Moldova — pe cine a mai sancționat Canada, 10.2023",
+     "url": "https://moldova.europalibera.org/a/sora-lui-plahotniuc-consilieri-municipali-si-televiziunile-lui-sor-pe-cine-a-mai-sanctionat-canada/32642591.html"
+    },
+    {
+     "titlu": "RFE/RL — „The Pro-Kremlin, Far-Right Figure Vowing To Take Down Moldova's Government”, 18.12.2023",
+     "url": "https://www.rferl.org/a/moldova-kalinin-russia-kremlin-depose-president-sandu/32735981.html"
+    }
+   ]
+  },
+  {
+   "data": "27.11.2023",
+   "text": "Președinta Maia Sandu îi retrage cetățenia Republicii Moldova prin Decretul nr. 1202, pentru fapte care aduc prejudicii grave statului (înrolare în forțele armate ale unui stat străin, potrivit RFE/RL).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Președinția Republicii Moldova — Decretul nr. 1202 din 27.11.2023 privind retragerea cetățeniei (PDF)",
+     "url": "https://presedinte.md/app/webroot/Decrete/1202.pdf"
+    },
+    {
+     "titlu": "Europa Liberă Moldova — președinta retrage cetățenia unui politician pro-rus care susține invazia, 28.11.2023",
+     "url": "https://moldova.europalibera.org/a/presedinta-retrage-cetatenia-republicii-moldova-unui-politician-pro-rus-care-sustine-deschis-invazia-in-ucraina/32703019.html"
+    },
+    {
+     "titlu": "ZdG — președintele unui partid care susține războiul a rămas fără cetățenia R. Moldova, 28.11.2023",
+     "url": "https://www.zdg.md/stiri/politic/ultima-ora-presedintele-unui-partid-care-sustine-razboiul-federatiei-ruse-in-ucraina-a-ramas-fara-cetatenia-r-moldova/"
+    },
+    {
+     "titlu": "RFE/RL — „The Pro-Kremlin, Far-Right Figure Vowing To Take Down Moldova's Government”, 18.12.2023",
+     "url": "https://www.rferl.org/a/moldova-kalinin-russia-kremlin-depose-president-sandu/32735981.html"
+    }
+   ]
+  },
+  {
+   "data": "01.12.2023",
+   "text": "Declară agenției ruse de stat RIA Novosti că formează un detașament internațional „Nistru – Dimitrie Cantemir” de circa 20 000 de oameni, care să lupte în Ucraina și, ulterior, în Republica Moldova. La 04.12.2023, PCCOCS anunță că s-a autosesizat și îl citează pentru audieri, în vederea atribuirii statutului procesual; este cercetat penal, fără condamnare.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "ZdG — Alexandr Kalinin, citat de procurori într-un nou dosar, 04.12.2023",
+     "url": "https://www.zdg.md/stiri/politic/ramas-fara-cetatenia-r-moldova-alexandr-kalinin-a-fost-citat-de-procurori-pentru-audieri-intr-un-nou-dosar-motivul-autosesizarii-pccocs/"
+    },
+    {
+     "titlu": "Moldova 1 — Kalinin citat în legătură cu formarea unei unități militare pro-ruse, 04.12.2023",
+     "url": "https://moldova1.md/p/21002/kalinin-summoned-over-alleged-pro-russian-military-unit-formation"
+    },
+    {
+     "titlu": "RFE/RL — „The Pro-Kremlin, Far-Right Figure Vowing To Take Down Moldova's Government”, 18.12.2023",
+     "url": "https://www.rferl.org/a/moldova-kalinin-russia-kremlin-depose-president-sandu/32735981.html"
+    }
+   ]
+  },
+  {
+   "data": "03.2024",
+   "text": "RFE/RL relatează că Alexandr Kalinin conduce așa-numitul detașament „Nistru”, o unitate de mercenari care recrutează moldoveni, inclusiv din regiunea transnistreană, pentru a lupta de partea Rusiei, cu salariu lunar și prime la angajare promovate pe rețelele sociale.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "RFE/RL — „«I Realize I May Never Come Back»: Moldovan Mercenaries Join Russian Units In Ukraine”, 04.03.2024",
+     "url": "https://www.rferl.org/a/moldova-mercenaries-join-russian-units-ukraine/32847497.html"
+    },
+    {
+     "titlu": "Wikipedia (EN) — Party of Regions of Moldova",
+     "url": "https://en.wikipedia.org/wiki/Party_of_Regions_of_Moldova"
+    }
+   ]
+  },
+  {
+   "data": "05.09.2024",
+   "text": "Judecătoria Bălți limitează pentru trei luni activitatea Partidului Regiunilor din Moldova, la cererea Ministerului Justiției, pentru nedepunerea rapoartelor financiare la CEC.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "ZdG — activitatea Partidului Regiunilor suspendată pentru trei luni, 10.09.2024",
+     "url": "https://www.zdg.md/stiri/politic/activitatea-partidului-regiunilor-a-carui-presedinte-este-cercetat-penal-pentru-sustinerea-razboiului-purtat-de-federatia-rusa-in-ucraina-va-fi-suspendata-pentru-trei-luni-motivul-invocat-de-cec/"
+    },
+    {
+     "titlu": "ZdG — Partidul Regiunilor din Moldova ar putea fi dizolvat, 17.04.2025",
+     "url": "https://www.zdg.md/stiri/partidul-regiunilor-din-moldova-al-carui-presedinte-este-cercetat-penal-pentru-sustinerea-razboiului-purtat-de-federatia-rusa-in-ucraina-ar-putea-fi-dizolvat/"
+    }
+   ]
+  },
+  {
+   "data": "17.04.2025",
+   "text": "Judecătoria Bălți dispune dizolvarea Partidului Regiunilor din Moldova, la cererea Ministerului Justiției (sesizat de CEC), pentru nedepunerea repetată a rapoartelor financiare. ZdG notează că Alexandr Kalinin continuă să fie cercetat penal pe mai multe capete de acuzare.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "ZdG — Partidul Regiunilor din Moldova ar putea fi dizolvat, 17.04.2025",
+     "url": "https://www.zdg.md/stiri/partidul-regiunilor-din-moldova-al-carui-presedinte-este-cercetat-penal-pentru-sustinerea-razboiului-purtat-de-federatia-rusa-in-ucraina-ar-putea-fi-dizolvat/"
     }
    ]
   },
   {
    "data": "29.06.2025",
-   "text": "Sancționat de Ucraina (CNSA) (445/2025); la propunerea: Кабінет Міністрів України.",
+   "text": "Ucraina îl sancționează prin decizia CNSA pusă în aplicare prin Decretul nr. 445/2025.",
    "acuzare": false,
    "surse": [
     {
-     "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+     "titlu": "CNSA — Registrul de stat al sancțiunilor (Ucraina)",
      "url": "https://drs.nsdc.gov.ua/"
     },
     {
-     "titlu": "Ucraina (CNSA) — lista oficială",
-     "url": "https://drs.nsdc.gov.ua/"
+     "titlu": "Ucraina (GUR) — portalul War & Sanctions: KALININ Aleksandr",
+     "url": "https://war-sanctions.gur.gov.ua/en/sanctions/persons/27249"
+    },
+    {
+     "titlu": "OpenSanctions — înregistrarea consolidată (verificare încrucișată)",
+     "url": "https://www.opensanctions.org/entities/Q124257594/"
     }
    ]
   },
   {
-   "data": "nedatat",
-   "text": "Sancționat de Uniunea Europeană; autoritatea: Directorate‑General for Financial Stability, Financial Services and Capital Markets Union.",
-   "acuzare": false,
+   "data": "29.10.2025",
+   "text": "The Guardian relatează că Alexandr Kalinin și Igor Spivak (șeful Societății Ruse pentru Orientul Mijlociu) conduc eforturile de a împiedica extrădarea din Dubai în România a lui Horațiu Potra, acuzat în România că a plănuit, împreună cu Călin Georgescu, răsturnarea ordinii constituționale. Publicația îl descrie pe Kalinin ca stabilit la Moscova și implicat în recrutarea de moldoveni pentru a lupta în Ucraina de partea Rusiei.",
+   "acuzare": true,
    "surse": [
     {
-     "titlu": "Uniunea Europeană — actul/pagina oficială",
-     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014D0145-20260928"
+     "titlu": "The Guardian — „Kremlin-linked operatives scramble to stop extradition of mercenary accused of plotting coup”, 29.10.2025",
+     "url": "https://www.theguardian.com/world/2025/oct/29/kremlin-linked-operatives-scramble-to-stop-extradition-of-mercenary-accused-of-plotting-coup"
     },
     {
-     "titlu": "Uniunea Europeană — lista oficială",
-     "url": "https://www.sanctionsmap.eu/"
-    }
-   ]
-  },
-  {
-   "data": "nedatat",
-   "text": "Sancționat de Franța ((UE) 2023/1046 du 30/05/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014)); autoritatea: Direction Générale du Trésor.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "Franța — actul/pagina oficială",
-     "url": "https://gels-avoirs.dgtresor.gouv.fr/"
+     "titlu": "TVR Moldova — „Alexandr Kalinin, în grupul de spioni ruși care blochează extrădarea lui Potra (The Guardian)”, 29.10.2025",
+     "url": "https://tvrmoldova.md/article/f415561ec38d7814/alexandr-kalinin-in-grupul-de-spioni-rusi-care-blocheaza-extradarea-lui-potra-the-guardian.html"
     },
     {
-     "titlu": "Franța — lista oficială",
-     "url": "https://gels-avoirs.dgtresor.gouv.fr/"
-    }
-   ]
-  },
-  {
-   "data": "nedatat",
-   "text": "Sancționat de Monaco; autoritatea: Principauté de Monaco.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "Monaco — actul/pagina oficială",
-     "url": "https://geldefonds.gouv.mc/"
-    },
-    {
-     "titlu": "Monaco — lista oficială",
-     "url": "https://geldefonds.gouv.mc/"
+     "titlu": "ZdG — cum încearcă Kremlinul, prin intermediari din R. Moldova și Emirate, să împiedice extrădarea lui Horațiu Potra, 29.10.2025",
+     "url": "https://www.zdg.md/stiri/stiri-externe/cum-incearca-kremlinul-prin-intermediari-din-r-moldova-si-emirate-sa-impiedice-extradarea-mercenarului-horatiu-potra-acuzat-de-conspiratie-in-romania/"
     }
    ]
   }
@@ -5137,182 +5278,99 @@
  ],
  "44-artem-kramarenko": [
   {
+   "data": "13.01.1980",
+   "text": "Se naște în satul Pavlov Hutor, regiunea Tula (Rusia).",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Monitorul Oficial al RM — anexa: lista subiecților cărora li se aplică măsurile restrictive conform Deciziei 2014/145/PESC (poziția 935)",
+     "url": "https://www.legis.md/UserFiles/Image/RO/2026/mo14-17%20ro/anexa_19md.docx"
+    },
+    {
+     "titlu": "Ucraina (GUR) — portalul „War & Sanctions”, fișa nr. 122",
+     "url": "https://war-sanctions.gur.gov.ua/en/sanctions/persons/122"
+    }
+   ]
+  },
+  {
+   "data": "03.12.2018",
+   "text": "Liderul „RPD” Denis Pușilin îl numește „ministru al politicii agroindustriale și al alimentației”, unul dintre cei trei miniștri noi ai „guvernului” separatist, după „alegerile” din 11.11.2018, pe care UE și Ucraina nu le recunosc.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Milknews (preluare RIA Novosti) — „Артем Крамаренко назначен новым министром аграрной политики и продовольствия ДНР”, 04.12.2018",
+     "url": "https://milknews.ru/index/dnr-minselhoz-kramarenko.html"
+    }
+   ]
+  },
+  {
    "data": "15.03.2019",
-   "text": "Sancționat de Canada (Ukraine); autoritatea: Global Affairs Canada.",
+   "text": "Canada îl include pe lista de sancțiuni pentru Ucraina, ca „ministru” al „RPD”.",
    "acuzare": false,
    "surse": [
     {
-     "titlu": "Canada — actul/pagina oficială",
-     "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng"
-    },
-    {
-     "titlu": "Canada — lista oficială",
-     "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     "titlu": "Canada — Canada Gazette, SOR/2019-72 (Special Economic Measures (Ukraine) Regulations, modificare din 15.03.2019)",
+     "url": "https://gazette.gc.ca/rp-pr/p2/2019/2019-04-03/html/sor-dors72-eng.html"
     }
    ]
   },
   {
-   "data": "03.03.2022",
-   "text": "Sancționat de Japonia (クリミア自治共和国及びセヴァストーポリ特別市のロシア連邦への「併合」又はウクライナ東部の不安定化に直接関与していると判断される者並びにロシア連邦による「編入」と称する行為に直接関与していると判断されるウクライナの東部・南部地域の関係者と判断される者（個人）); autoritatea: 財務省.",
+   "data": "2022",
+   "text": "După invadarea Ucrainei de către Rusia, UE, Elveția, Regatul Unit, Japonia, Australia, Noua Zeelandă și Ucraina îl sancționează. UE îl acuză că, asumându-și funcția, „a subminat în mod activ integritatea teritorială, suveranitatea și independența Ucrainei”.",
    "acuzare": false,
    "surse": [
     {
-     "titlu": "Japonia — actul/pagina oficială",
-     "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html"
+     "titlu": "Regulamentul de punere în aplicare (UE) 2022/581 al Consiliului, 08.04.2022 (poziția 935)",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2022/581/oj"
     },
     {
-     "titlu": "Japonia — lista oficială",
-     "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html"
+     "titlu": "Monitorul Oficial al RM — anexa: lista subiecților cărora li se aplică măsurile restrictive conform Deciziei 2014/145/PESC (poziția 935)",
+     "url": "https://www.legis.md/UserFiles/Image/RO/2026/mo14-17%20ro/anexa_19md.docx"
     }
    ]
   },
   {
-   "data": "08.04.2022",
-   "text": "Sancționat de Uniunea Europeană (UKR); autoritatea: Directorate‑General for Financial Stability, Financial Services and Capital Markets Union.",
+   "data": "30.11.2022",
+   "text": "Apare în registrul rus EGRUL drept conducător al „ministerului” reînregistrat ca persoană juridică rusă, după „anexarea” regiunii Donețk de către Rusia.",
    "acuzare": false,
    "surse": [
     {
-     "titlu": "Uniunea Europeană — actul/pagina oficială",
-     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500527&qid=1742218670627"
-    },
-    {
-     "titlu": "Uniunea Europeană — lista oficială",
-     "url": "https://www.sanctionsmap.eu/"
+     "titlu": "OpenSanctions — înregistrarea consolidată Q136665782 (verificare încrucișată)",
+     "url": "https://www.opensanctions.org/entities/Q136665782/"
     }
    ]
   },
   {
-   "data": "08.04.2022",
-   "text": "Sancționat de Uniunea Europeană (EU-UKR); autoritatea: Council of the European Union.",
+   "data": "16.11.2023",
+   "text": "Republica Moldova îi aplică măsurile restrictive ale UE (lista conform Deciziei 2014/145/PESC).",
    "acuzare": false,
    "surse": [
     {
-     "titlu": "Uniunea Europeană — actul/pagina oficială",
-     "url": "https://eur-lex.europa.eu/"
+     "titlu": "Monitorul Oficial al RM — anexa: lista subiecților cărora li se aplică măsurile restrictive conform Deciziei 2014/145/PESC (poziția 935)",
+     "url": "https://www.legis.md/UserFiles/Image/RO/2026/mo14-17%20ro/anexa_19md.docx"
     },
     {
-     "titlu": "Uniunea Europeană — lista oficială",
-     "url": "https://www.sanctionsmap.eu/"
+     "titlu": "Consiliul Interinstituțional de Supervizare (RM) — Decizia nr. 19/2025 privind alinierea la măsurile restrictive ale UE (Decizia 2014/145/PESC)",
+     "url": "https://www.legis.md/cautare/getResults?doc_id=147445&lang=ro"
     }
    ]
   },
   {
-   "data": "13.04.2022",
-   "text": "Sancționat de Elveția (SECO) (Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41); autoritatea: State Secretariat for Economic Affairs.",
+   "data": "12.02.2025",
+   "text": "Devine așa-zis „vicepreședinte al guvernului” „RPD” și „ministru al agriculturii, industriei alimentare și de prelucrare”; UE își actualizează motivarea în martie 2025 și menționează că este membru al partidului Rusia Unită.",
    "acuzare": false,
    "surse": [
     {
-     "titlu": "Elveția (SECO) — actul/pagina oficială",
-     "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html"
+     "titlu": "Regulamentul de punere în aplicare (UE) 2025/527 al Consiliului, 03.2025 (motivare actualizată)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500527"
     },
     {
-     "titlu": "Elveția (SECO) — lista oficială",
-     "url": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en"
-    }
-   ]
-  },
-  {
-   "data": "13.04.2022",
-   "text": "Sancționat de Regatul Unit (The Russia (Sanctions) (EU Exit) Regulations 2019); autoritatea: Foreign, Commonwealth & Development Office.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "Regatul Unit — actul/pagina oficială",
-     "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+     "titlu": "Site-ul „Ministerului agriculturii” al autorităților de ocupație din „RPD” — pagina „Conducerea”",
+     "url": "https://mcx-dpr.gosuslugi.ru/person/kramarenko-artem-aleksandrovich/"
     },
     {
-     "titlu": "Regatul Unit — lista oficială",
-     "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
-    }
-   ]
-  },
-  {
-   "data": "04.05.2022",
-   "text": "Sancționat de Australia (Autonomous (Ukraine)); autoritatea: Department of Foreign Affairs and Trade.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "Australia — actul/pagina oficială",
-     "url": "https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions"
-    },
-    {
-     "titlu": "Australia — lista oficială",
-     "url": "https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list"
-    }
-   ]
-  },
-  {
-   "data": "23.08.2022",
-   "text": "Sancționat de Noua Zeelandă (NZ-RSA2022); autoritatea: Ministry of Foreign Affairs and Trade.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "Noua Zeelandă — actul/pagina oficială",
-     "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/"
-    },
-    {
-     "titlu": "Noua Zeelandă — lista oficială",
-     "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions"
-    }
-   ]
-  },
-  {
-   "data": "15.03.2025",
-   "text": "Sancționat de Belgia (EU-UKR); autoritatea: Federal Public Service Finance.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "Belgia — actul/pagina oficială",
-     "url": "https://finance.belgium.be/en/treasury/financial-sanctions"
-    },
-    {
-     "titlu": "Belgia — lista oficială",
-     "url": "https://finance.belgium.be/en/treasury/financial-sanctions"
-    }
-   ]
-  },
-  {
-   "data": "nedatat",
-   "text": "Sancționat de Uniunea Europeană; autoritatea: Directorate‑General for Financial Stability, Financial Services and Capital Markets Union.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "Uniunea Europeană — actul/pagina oficială",
-     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014D0145-20260928"
-    },
-    {
-     "titlu": "Uniunea Europeană — lista oficială",
-     "url": "https://www.sanctionsmap.eu/"
-    }
-   ]
-  },
-  {
-   "data": "nedatat",
-   "text": "Sancționat de Franța ((UE) 2022/581 du 08/04/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014)); autoritatea: Direction Générale du Trésor.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "Franța — actul/pagina oficială",
-     "url": "https://gels-avoirs.dgtresor.gouv.fr/"
-    },
-    {
-     "titlu": "Franța — lista oficială",
-     "url": "https://gels-avoirs.dgtresor.gouv.fr/"
-    }
-   ]
-  },
-  {
-   "data": "nedatat",
-   "text": "Sancționat de Monaco; autoritatea: Principauté de Monaco.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "Monaco — actul/pagina oficială",
-     "url": "https://geldefonds.gouv.mc/"
-    },
-    {
-     "titlu": "Monaco — lista oficială",
-     "url": "https://geldefonds.gouv.mc/"
+     "titlu": "OpenSanctions — înregistrarea consolidată Q136665782 (verificare încrucișată)",
+     "url": "https://www.opensanctions.org/entities/Q136665782/"
     }
    ]
   }

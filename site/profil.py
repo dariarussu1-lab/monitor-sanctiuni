@@ -219,8 +219,8 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
                % (ic("clock"), "Istoric cronologic și acuzații" if org else "Biografie cronologică și acuzații", "".join('<div class="tl-i"><div class="tl-d">%s</div><div class="tl-b">%s%s<div class="bio-src">%s</div></div></div>'
                                        % (E(b.get("data", "")), '<span class="chip acz cd">condamnare definitivă</span> ' if b.get("condamnare")
                                           else ('<span class="chip acz">acuzare</span> ' if b.get("acuzare") else ""), link_nume(E(b.get("text", "")), pid),
-                                          " · ".join('<a href="%s" rel="noopener" target="_blank">%s</a>' % (E(x["url"]), E(x["titlu"]))
-                                                     for x in b.get("surse", [])))
+                                          " · ".join(('<a href="%s" rel="noopener" target="_blank">%s</a>' % (E(x["url"]), E(x["titlu"])))
+                                                     if x.get("url") else E(x["titlu"]) for x in b.get("surse", [])))
                                        for b in bio)))
     if conturi:  # conturile publice proprii (Telegram și rețele sociale), tabelul gata făcut de build.conturi_html
         ov += ('<div class="card2 ct"><h3>%s Conturi Telegram și rețele sociale proprii</h3>%s'

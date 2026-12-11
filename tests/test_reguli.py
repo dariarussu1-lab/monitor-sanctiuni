@@ -36,6 +36,10 @@ for title, want in [("Rothenburg ob der Tauber, orașul bavarez cu o casă strâ
     check(f"context Moldova „{title[:45]}”", mt.in_text(title), want)
 check("lista de sancțiuni nu folosește numele de familie singur", mt.in_name("SHOR, David"), [])
 check("lista de sancțiuni: Ilan Shor", mt.in_name("SHOR, Ilan"), [1])
+mk_ = m.Matcher([{"n": 42, "id": "42-alexandr-kalinin", "name": "Alexandr Kalinin", "variants": ["Aleksandr Kalinin"],
+                  "excluse_text": ["Aleksandr Olegovich Kalinin"]}])
+check("lista de sancțiuni: omonimul Kalinin cu alt patronimic nu e luat", mk_.in_name("KALININ, Aleksandr Olegovich"), [])
+check("lista de sancțiuni: Aleksandr Kalinin", mk_.in_name("Aleksandr Kalinin"), [42])
 
 # 2. extragerea numelor: fără funcții (procuror, judecător...) și fără sancționați declinați
 names = m.extract_names("Procurorul Ion Munteanu cere confiscarea averii Marinei Tauber; judecătoarea Ana Popescu a decis")
@@ -974,6 +978,41 @@ _e3 = {"type": "news", "persons": [1], "rec": {"persons": [1]}, "quiet": False, 
 check("plasa: oprește știrea fără legătură, păstrează știrea care numește persoana (fără paragraful suspect)",
       (m.drop_unlinked([_e1, _e2, _e3], mt), _e1["quiet"], _e1["persons"], _e2["quiet"], "par" in _e2, _e3["quiet"]),
       (2, "fara_legatura", [], False, False, "fara_legatura"))
+
+# 11.12.2026: postarea „ca la Monitorul de securitate” — subiecte tematice scurte, linkuri pe cuvinte, RAV, în legendă
+for _e in _ev8:
+    _e.pop("par", None); _e.pop("fara_legatura", None); _e.pop("quiet", None)
+_saved = m._claude_json, os.environ.pop("MONITOR_NO_TRANSLATE", None)
+m._claude_json = lambda *a, **k: {
+    "subiecte": [
+        {"emoji": "🇨🇦", "titlu": "Sancțiuni noi ale Canadei",
+         "text": "Canada a [extins lista persoanelor sancționate](0) pentru ingerințe în Moldova, inclusiv Ilan Șor."},
+        {"emoji": "⚖️", "titlu": "Inima Moldovei contestă decizia CEC",
+         "text": "Irina Vlah a anunțat că partidul [va contesta în instanță](1) refuzul înregistrării unor candidați; "
+                 "contestația [a fost depusă](2) la Curtea de Apel. Partidul se declară [ținta unei urmăriri politice](3)."},
+        {"emoji": "🗳", "titlu": "Găgăuzia",
+         "text": "Blocul „Victorie” a [anunțat un miting](6) la Comrat pentru duminică."},
+        {"emoji": "XX", "titlu": "Moldova Mare",
+         "text": "Partidul spune că a [înregistrat o cerere la CEDO](9)."}],
+    "fara_legatura": [],
+    "rav": {"riscuri": "Contestările pot fi folosite pentru a prezenta sancțiunile drept persecuție politică (posibil).",
+            "amenintari": "Mobilizare stradală anunțată în Găgăuzia de un bloc asociat lui Ilan Șor (posibilă).",
+            "vulnerabilitati": "Nu rezultă din articolele selectate."}}
+_subj, _rav9 = m.subject_apply(_ev8, _pg, {}, {})
+m._claude_json = _saved[0]
+os.environ["MONITOR_NO_TRANSLATE"] = _saved[1] or "1"
+check("subiecte: 3 valide (cel cu știre inexistentă e scos), RAV scurt", (len(_subj), bool(_rav9)), (3, True))
+_m9 = m.monitor_message(_ev8, "⚖️ <b>Monitorul sancțiunilor RM</b> · 11.12.2026", "\n\n<i>Persoanele fără condamnare "
+                        "definitivă sunt prezumate nevinovate.</i>", _pg, _subj, _rav9)
+check("format Monitor: în legendă, linkuri pe cuvinte, fără numele publicației, marcaje, RAV, „încă N”",
+      (m.visible_len(_m9) <= m.TG_CAPTION_LIMIT, ">extins lista persoanelor sancționate</a>" in _m9,
+       ">NewsMaker</a>" in _m9, "presă de stat rusă" in _m9, "neverificat" in _m9, "<b>Riscuri:</b>" in _m9,
+       "Încă 2 noutăți pe site" in _m9), (True, True, False, True, True, True, True))
+with open(os.path.join(os.environ.get("MONITOR_OUTBOX", "/tmp"), "exemplu_monitor.html"), "w", encoding="utf-8") as f:
+    f.write(_m9)
+_f9 = m.monitor_message(_ev8 * 10, "H", "", _pg, [], None)
+check("fără Claude: subiecte pe persoană, tot în legendă", (m.visible_len(_f9) <= m.TG_CAPTION_LIMIT, "<a href" in _f9),
+      (True, True))
 
 print("TOATE TESTELE AU TRECUT" if not fail else f"{fail} TESTE AU EȘUAT")
 sys.exit(1 if fail else 0)

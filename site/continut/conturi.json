@@ -890,6 +890,30 @@
    }
   ]
  },
+ "42-alexandr-kalinin": {
+  "nota": "Canalul de Telegram este citat ca fiind al lui Alexandr Kalinin de RFE/RL (18.12.2023); de aceea este considerat confirmat.",
+  "conturi": [
+   {
+    "platforma": "Telegram",
+    "nume": "Александр Калинин (Kalinin_PRM)",
+    "url": "https://t.me/Kalinin_PRM",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "stare": "activ (postări în noiembrie 2026)",
+    "dovada": "RFE/RL trimite la acest canal ca fiind canalul de Telegram al lui Alexandr Kalinin (postarea t.me/Kalinin_PRM/11090).",
+    "surse": [
+     {
+      "titlu": "RFE/RL — „The Pro-Kremlin, Far-Right Figure Vowing To Take Down Moldova's Government”, 18.12.2023",
+      "url": "https://www.rferl.org/a/moldova-kalinin-russia-kremlin-depose-president-sandu/32735981.html"
+     },
+     {
+      "titlu": "Canalul propriu de Telegram „Александр Калинин” (t.me/Kalinin_PRM)",
+      "url": "https://t.me/s/Kalinin_PRM"
+     }
+    ]
+   }
+  ]
+ },
  "43-igor-sornikov": {
   "nota": "Anexa la decizia CNSA nu numește conturi ale sale. Mai jos sunt resursele institutului pe care îl conduce (ISPIRR).",
   "conturi": [

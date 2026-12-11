@@ -48,8 +48,8 @@ jobs:
           python3 -I noi_sanctionati.py --anunta "$PROPUNERE"
           git add state/noi_sanctionati.json
           git diff --cached --quiet || { git commit --quiet -m "anunț $PROPUNERE"; git pull --rebase --quiet; git push --quiet origin HEAD:main; } || true
-      - name: Date lipsă din fișe (propunerile p800001…)
-        if: ${{ startsWith(inputs.propunere, 'p8') && (inputs.alegere == 'a' || inputs.alegere == 'r') }}
+      - name: Date lipsă din fișe (propunerile p800001…, și p7… = din răspunsurile ei în ciorne)
+        if: ${{ (startsWith(inputs.propunere, 'p8') || startsWith(inputs.propunere, 'p7')) && (inputs.alegere == 'a' || inputs.alegere == 'r') }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           PROPUNERE: ${{ inputs.propunere }}
@@ -71,7 +71,7 @@ jobs:
           git add state/date_lipsa.json
           git diff --cached --quiet || { git commit --quiet -m "anunț $PROPUNERE"; git pull --rebase --quiet; git push --quiet origin HEAD:main; } || true
       - name: Aplică alegerea și salvează
-        if: ${{ !startsWith(inputs.propunere, 'p9') && !startsWith(inputs.propunere, 'p8') }}
+        if: ${{ !startsWith(inputs.propunere, 'p9') && !startsWith(inputs.propunere, 'p8') && !startsWith(inputs.propunere, 'p7') }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           PROPUNERE: ${{ inputs.propunere }}
