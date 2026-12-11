@@ -362,7 +362,6 @@ transition:transform .12s,box-shadow .15s,border-color .15s}
 .av.big{width:132px;height:132px;font-size:30px;border-radius:18px}
 .card h3{margin:0;font-size:15.5px;letter-spacing:-.01em}.card p{margin:4px 0 0;font-size:13px;color:var(--muted)}
 .chip{display:inline-block;background:#eef2ff;color:#3730a3;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;margin:6px 4px 0 0}
-.catbtns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.catbtn{cursor:pointer;background:#eef2ff;border:1px solid #c7d2fe;color:#3730a3;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}.catbtn.on{background:#1e3a8a;color:#fff;border-color:#1e3a8a}
 .chip.hot{background:#fee2e2;color:#991b1b}
 .head{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow);position:relative;overflow:hidden}
 .head::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--brand),var(--brand2),var(--cyan))}
@@ -533,8 +532,29 @@ def stat_rus(publicatie, link):
 
 # ---------------------------------------------------------------- pagini
 
+def jurisdictii(c):
+    """Jurisdicțiile persoanei pentru filtrul din pagina principală: din categoria din registru + listele oficiale citite de monitor."""
+    cat = c["categorie"] or ""
+    reg = set(REGIMURI_OFICIALE.get(c["id"]) or ())
+    out = set()
+    if re.search(r"\bUE\b", cat) or "UE" in reg:
+        out.add("Desemnare UE")
+    if re.search(r"\bSUA\b", cat) or "SUA" in reg:
+        out.add("Desemnare SUA")
+    if "Desemnare Ucraina" in cat or re.search(r"\bUA\b", cat):
+        out.add("Desemnare UA")
+    if "Regatul Unit" in cat or "Regatul Unit" in reg:
+        out.add("Desemnare Regatul Unit")
+    if "Canada" in cat or "Canada" in reg:
+        out.add("Desemnare Canada")
+    return out
+
+
 def build_index():
     cats = sorted({c["categorie"] for c in CATALOG if c["categorie"]})
+    jur = {c["id"]: jurisdictii(c) for c in CATALOG}
+    jurs = [j for j in ("Desemnare UE", "Desemnare SUA", "Desemnare UA", "Desemnare Regatul Unit", "Desemnare Canada")
+            if any(j in v for v in jur.values())]
     cards = []
     for i, c in enumerate(sorted(CATALOG, key=lambda c: c["n"]), 1):
         n30 = count30(c["id"])
@@ -545,9 +565,9 @@ def build_index():
         if n30:
             chips += '<span class="chip%s" title="articole din presă care o menționează; același subiect poate apărea în mai multe articole">%d articole / 30 zile</span>' % (" hot" if n30 >= 10 else "", n30)
         cards.append(
-            '<a class="card" href="/persoane/%s/" data-n="%d" data-hot="%d" data-id="%s" data-cat="%s" data-text="%s">%s'
+            '<a class="card" href="/persoane/%s/" data-n="%d" data-hot="%d" data-id="%s" data-cat="%s" data-jur="%s" data-text="%s">%s'
             '<div><h3>%02d. %s</h3><p>%s</p>%s%s</div></a>'
-            % (c["id"], i, n30, c["id"], E(c["categorie"]), E(hay), avatar(c), i, E(c["nume"]), E(c["rezumat"]), chips,
+            % (c["id"], i, n30, c["id"], E(c["categorie"]), E("|".join(sorted(jur[c["id"]]))), E(hay), avatar(c), i, E(c["nume"]), E(c["rezumat"]), chips,
                '<p>Ultima mențiune: %s</p>' % fmt_date(last) if last else ""))
     total30 = len({x["link"] for c in CATALOG for x in MENT[c["id"]] if x.get("data", "") >= LIMITA30})
     latest = all_news()[:8]
@@ -558,11 +578,10 @@ def build_index():
             '<div class="stat"><b>%d</b>persoane menționate în 30 de zile</div></div>'
             % (len(CATALOG), total30, sum(1 for c in CATALOG if count30(c["id"]))),
             '<div class="tools"><input type="search" id="q" placeholder="Caută un nume, o firmă, un act… (și în textul fișelor)">'
-            '<input type="hidden" id="cat" value=""><select id="ord"><option value="n">Ordinea din registru</option><option value="hot">Cele mai menționate</option></select></div>'
-            ,
-            '<div class="catbtns" id="catbtns"><button type="button" class="catbtn on" data-c="">Toate (%d)</button>%s</div>'
-            % (len(CATALOG), "".join('<button type="button" class="catbtn" data-c="%s">%s (%d)</button>'
-                                     % (E(c), E(c), sum(1 for x in CATALOG if x["categorie"] == c)) for c in cats)),
+            '<select id="cat"><option value="">Toate persoanele</option>%s<option disabled>── Categorii din registru ──</option>%s</select>'
+            '<select id="ord"><option value="n">Ordinea din registru</option><option value="hot">Cele mai menționate</option></select></div>'
+            % ("".join('<option value="j:%s">%s (%d)</option>' % (E(j), E(j), sum(1 for v in jur.values() if j in v)) for j in jurs),
+               "".join('<option value="%s">%s</option>' % (E(c), E(c)) for c in cats)),
             '<p id="info" class="muted small"></p><div class="grid" id="grid">%s</div>' % "".join(cards)]
     if latest:
         body.append('<h2>Ultimele știri</h2><ul class="news">%s</ul><p><a href="/stiri.html">Toate știrile →</a></p>'
@@ -582,15 +601,13 @@ grid=document.getElementById('grid'),info=document.getElementById('info'),cards=
 function norm(s){return (s||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase()}
 function run(){var t=norm(q.value.trim()),c=cat.value,shown=0,inText=0;
  if(t.length>2&&!full&&!loading){loading=true;fetch('/cautare.json').then(function(r){return r.json()}).then(function(j){full={};for(var k in j)full[k]=norm(j[k]);run()})}
- cards.forEach(function(el){var ok=(!c||el.dataset.cat===c),hit=!t||el.dataset.text.indexOf(t)>=0;
+ cards.forEach(function(el){var ok=(!c||(c.indexOf('j:')===0?(('|'+el.dataset.jur+'|').indexOf('|'+c.slice(2)+'|')>=0):el.dataset.cat===c)),hit=!t||el.dataset.text.indexOf(t)>=0;
   if(!hit&&t.length>2&&full&&full[el.dataset.id]&&full[el.dataset.id].indexOf(t)>=0){hit=true;inText++}
   ok=ok&&hit;el.classList.toggle('hidden',!ok);if(ok)shown++});
  info.textContent=(t||c)?(shown+' rezultate'+(inText?' ('+inText+' găsite în textul fișelor)':'')):'';}
 function sort(){var k=ord.value;cards.sort(function(a,b){return k==='hot'?(b.dataset.hot-a.dataset.hot)||(a.dataset.n-b.dataset.n):a.dataset.n-b.dataset.n});
  cards.forEach(function(el){grid.appendChild(el)})}
-q.addEventListener('input',run);
-[].slice.call(document.querySelectorAll('.catbtn')).forEach(function(b){b.addEventListener('click',function(){cat.value=b.dataset.c;
- [].slice.call(document.querySelectorAll('.catbtn')).forEach(function(x){x.classList.toggle('on',x===b)});run()})});ord.addEventListener('change',sort);})();
+q.addEventListener('input',run);cat.addEventListener('change',run);ord.addEventListener('change',sort);})();
 """
 
 
