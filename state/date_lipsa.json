@@ -1387,6 +1387,27 @@
    "decis": "2026-12-11T15:35+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70002290": {
+   "cheie": "d9bb77c365f154",
+   "msg": 230,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nPortret: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: portretul de acum\n\nLa „Aprob”, se adaugă pe site în portretul de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:36+02:00",
+   "rec": {
+    "camp": "portret",
+    "valoare": "fotografie trimisă",
+    "fisier": "state/primite/22-alexandru-beschieru-229.jpg",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "vechi_val": "portretul de acum",
+    "id": "22-alexandru-beschieru",
+    "cheie": "d9bb77c365f154",
+    "gasit": "2026-12-11"
+   },
+   "raspuns_la": "229"
   }
  },
  "verificat_la": {
@@ -1549,6 +1570,7 @@
   "220",
   "223",
   "225",
-  "227"
+  "227",
+  "229"
  ]
 }
