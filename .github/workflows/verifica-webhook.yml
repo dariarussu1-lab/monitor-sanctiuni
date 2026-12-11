@@ -1,0 +1,10 @@
+name: verifica-webhook (temporar)
+on: push
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          T: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          curl -s "https://api.telegram.org/bot$T/getWebhookInfo" | python3 -c "import json,sys,urllib.parse;r=json.load(sys.stdin)['result'];r['url']=urllib.parse.urlparse(r.get('url','')).netloc+urllib.parse.urlparse(r.get('url','')).path;print(json.dumps(r,indent=1))"
