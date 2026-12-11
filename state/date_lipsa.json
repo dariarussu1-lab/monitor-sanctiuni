@@ -628,7 +628,9 @@
    "gasit": "2026-12-11"
   }
  ],
- "respinse": [],
+ "respinse": [
+  "844a83bdee5a3d"
+ ],
  "aplicate": [
   "945d3e88ad278e",
   "4cc32ff4ea11ff",
@@ -1803,7 +1805,7 @@
    "cheie": "844a83bdee5a3d",
    "msg": 253,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nLocul nașterii: <b>Taraclia, raionul Taraclia, RSS Moldovenească, URSS</b>\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/Taraclia\">ro.wikipedia.org</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: Chișinău, Republica Moldova\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "r",
    "trimis": "2026-12-11T15:45+02:00",
    "rec": {
     "camp": "loc_nasterii",
@@ -1817,7 +1819,9 @@
     "gasit": "2026-12-11",
     "vechi_val": "Chișinău, Republica Moldova"
    },
-   "raspuns_la": "251"
+   "raspuns_la": "251",
+   "decis": "2026-12-11T15:46+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
