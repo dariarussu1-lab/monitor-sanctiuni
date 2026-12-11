@@ -1067,6 +1067,26 @@ check("format Monitor (11.12): în legendă, linkuri pe cuvinte, fără numele p
 check("format Monitor: „încă N” doar la cerere (rest_pe_site_canal)",
       "Încă 2 noutăți pe site" in m.monitor_message(_ev8, "H", "", _pg, _subj, _rav9, rest_line=True), True)
 check("text fără „}” rătăcit", m.onest_clean("Irina Vlah și Ion Ceban.}"), "Irina Vlah și Ion Ceban.")
+# 11.12.2026: formatul „listă” (model RadarPolitic): un rând pe știre, link pe subiect, faptul bold, citatul bold italic
+_saved = m._claude_json, os.environ.pop("MONITOR_NO_TRANSLATE", None)
+m._claude_json = lambda *a, **k: {
+    "randuri": [{"k": 0, "emoji": "🇨🇦", "subiect": "Canada", "text": "a extins lista sancțiunilor, inclusiv Ilan Șor", "citat": False},
+                {"k": 1, "emoji": "📢", "subiect": "Irina Vlah", "text": "„Vom contesta decizia în instanță”", "citat": True},
+                {"k": 99, "emoji": "⚖️", "subiect": "X", "text": "inexistent", "citat": False}],
+    "fara_legatura": [], "rav": {"riscuri": "r", "amenintari": "a", "vulnerabilitati": "v"}}
+_lines, _ravl = m.line_apply(_ev8, _pg, {}, {})
+m._claude_json = _saved[0]
+os.environ["MONITOR_NO_TRANSLATE"] = _saved[1] or "1"
+_ml = m.lista_message(_ev8 + [{"type": "list", "text": "t", "line": '🇺🇸 <a href="u">SUA</a> <b>a inclus X</b>'}],
+                      "", _pg, _lines, _ravl, "https://t.me/canal")
+check("format listă: rânduri cu link pe subiect, bold / bold italic, RAV, 🤝 link, fără blocuri",
+      (len(_lines), '>Canada</a> <b>a extins lista sancțiunilor, inclusiv Ilan Șor</b>' in _ml,
+       '>Irina Vlah</a>: <b><i>„Vom contesta decizia în instanță”</i></b>' in _ml, "<b>Riscuri:</b>" in _ml,
+       _ml.rstrip().endswith("🤝 https://t.me/canal"), _ml.startswith('🇺🇸 <a href="u">SUA</a>'), "neverificat" in _ml),
+      (2, True, True, True, True, True, False))
+_mf = m.lista_message(_ev8, "", _pg, [], None, "")
+check("format listă fără Claude: câte un rând pe știre, link pe publicație, titlul bold",
+      (_mf.count("\n\n") + 1, ">Radio Europa Liberă</a>: <b>" in _mf), (len(_ev8), True))
 with open(os.path.join(os.environ.get("MONITOR_OUTBOX", "/tmp"), "exemplu_monitor.html"), "w", encoding="utf-8") as f:
     f.write(_m9)
 _f9 = m.monitor_message(_ev8 * 10, "H", "", _pg, [], None)
