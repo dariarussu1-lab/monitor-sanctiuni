@@ -1,13 +1,14 @@
-# Verificarea zilnică fără AI (gratuită, din 11.12.2026)
+# Verificarea fără AI (gratuită, din 11.12.2026) — DOAR LA CERERE
 
-Workflow **verificare-zilnica**, în fiecare zi la 06:45 (Chișinău), script `analiza/verificare_reguli.py`. Nu folosește Claude.
+Workflow **verificare-la-cerere** (fișierul verificare-zilnica.yml) (pornire: GitHub → Actions → verificare-la-cerere → Run workflow), script
+`analiza/verificare_reguli.py --la-cerere`. Nu folosește Claude. Răspunde mereu în ciorne, cu toate problemele deschise.
 Verifică prin reguli fixe: rulările GitHub Actions eșuate (26 h), monitorul oprit (>13 h), testele și construirea site-ului,
 știrile din dosare (titluri rămase în rusă după o zi, traduceri tăiate, linkuri `&amp;`, linkuri Google News nedecodate,
 dubluri), **textul postărilor din canal** (arhivat de monitor în `data/postari/AAAA-LL.jsonl`: aceleași probleme, plus aceeași
 știre publicată de două ori în 3 zile, mesaje prea lungi, cod HTML vizibil), sursele goale/sub minim, bugetul Claude, cheia
 cron-job.org, PR-urile deschise de peste 2 zile, linkurile moarte care încă apar în conținut.
 Memoria: `state/verificare_reguli.json` — o problemă se trimite o dată, se reamintește după 7 zile dacă persistă, apoi „rezolvat”.
-Raportul complet: `data/rapoarte/verificare/AAAA-LL-ZZ.md`. Dacă nu e nimic nou, nu trimite nimic.
+Raportul complet: `data/rapoarte/verificare/AAAA-LL-ZZ.md`.
 Ce NU face (rămâne pentru analiza Claude, la cerere sau săptămânal): nu repară cod, nu judecă dacă o postare e despre
 sancțiuni sau dacă două știri diferite descriu același eveniment, nu verifică formulările juridice, numele greșite sau
 iconița/țara, nu citește jurnalele rulărilor ca să găsească cauza.

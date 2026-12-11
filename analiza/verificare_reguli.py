@@ -17,6 +17,7 @@ ciorne o singură dată, apoi reamintită doar după 7 zile dacă persistă; câ
 Raportul complet al fiecărei zile: data/rapoarte/verificare/AAAA-LL-ZZ.md. Dacă nu e nimic nou, nu se trimite nimic.
 
 Rulare locală (fără trimitere): python3 -I analiza/verificare_reguli.py --dry-run
+La cerere (răspunde mereu, cu toate problemele deschise): --la-cerere
 """
 import datetime as dt
 import glob
@@ -385,6 +386,33 @@ def mesaj(noi, rep, rez, now):
     return "\n".join(rows)
 
 
+def mesaj_la_cerere(P, noi, rez, now):
+    """La cerere: mereu un răspuns — toate problemele încă deschise (cele noi marcate 🆕), plus ce s-a rezolvat."""
+    active = [p for p in P.lista if not p["info"]]
+    rows = [f"🔎 Verificare la cerere (fără AI) — {monitor.local(now).strftime('%H:%M, %d.%m.%Y')}"]
+    if not active:
+        rows.append("\n✅ Nicio problemă găsită.")
+    else:
+        chei_noi = {p["cheie"] for p in noi}
+        rows.append(f"\nProbleme deschise: {len(active)} (noi de la verificarea precedentă: {len(chei_noi)})")
+        for grup, lst in pe_grupuri_p(active).items():
+            rows.append(f"• {grup} ({len(lst)}):")
+            rows += [f"   – {'🆕 ' if p['cheie'] in chei_noi else ''}{p['text']}" for p in lst[:MAX_EXEMPLE]]
+            if len(lst) > MAX_EXEMPLE:
+                rows.append(f"   … și încă {len(lst) - MAX_EXEMPLE} (în raportul zilei)")
+    if rez:
+        rows.append(f"\n✅ Rezolvate de la verificarea precedentă: {len(rez)}")
+    rows.append("\nRaportul complet: data/rapoarte/verificare/" + monitor.local(now).strftime("%Y-%m-%d") + ".md")
+    return "\n".join(rows)
+
+
+def pe_grupuri_p(lista):
+    g = {}
+    for p in lista:
+        g.setdefault(p["grup"], []).append(p)
+    return g
+
+
 def raport(P, noi, rep, rez, n_postari, now):
     rows = [f"# Verificare automată fără AI — {monitor.local(now).strftime('%d.%m.%Y %H:%M')} (ora Chișinăului)", "",
             f"Probleme active: {sum(not p['info'] for p in P.lista)} (noi: {len(noi)}, reamintite: {len(rep)}); "
@@ -426,6 +454,8 @@ def main():
     now = dt.datetime.now(dt.timezone.utc)
     P, memorie, mem_path, noi, rep, rez, n, cfg, data_dir = ruleaza(now=now)
     text = mesaj(noi, rep, rez, now)
+    if "--la-cerere" in sys.argv:  # pornită de ea: răspunde mereu, cu toate problemele încă deschise
+        text = mesaj_la_cerere(P, noi, rez, now)
     rap = raport(P, noi, rep, rez, n, now)
     print(rap)
     print("─── mesaj pentru canalul de ciorne ───\n" + (text or "(nimic nou: nu se trimite nimic)"))
