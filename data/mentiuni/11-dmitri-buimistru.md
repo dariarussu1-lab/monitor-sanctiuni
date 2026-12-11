@@ -1,12 +1,13 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 11.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-11 | telegram (neverificat) | [„vchod” a fost găsit pe atracția, care este instalată pe piața principală a țării](https://t.me/latebuimistru/7137) | Telegram · Вечерний Буймистру | — |
 | 2026-12-11 | telegram (neverificat) | [Ministerul Afacerilor Externe al Republicii Moldova i-a avertizat pe cetățeni cu privire la pericolele deplasării în Maldive din cauza uraganului 🤷‍♂️](https://t.me/latebuimistru/7138) | Telegram · Вечерний Буймистру | — |
 | 2026-12-11 | telegram (neverificat) | [Maia Sandu a luat poziție pentru Anatoli Nosatiy](https://t.me/latebuimistru/7139) | Telegram · Вечерний Буймистру | — |
+| 2026-12-11 | telegram (neverificat) | [Cât timp autoritățile continuă să se gândească cum să restaureze Circul din Chișinău, un meșter moldovean a și restaurat unul, e drept, deocamdată doar din LEGO. Dar, recunoașteți, progresul e evident: …](https://t.me/latebuimistru/7140) | Telegram · Вечерний Буймистру | — |
 | 2026-12-10 | telegram (neverificat) | [Până acum, în cadrul liniei directe cu Putin, nu a fost rostit niciun cuvânt despre Moldova sau despre președinta Sandu.](https://t.me/mr_buimistr/2131) | Telegram · mr. Buimistr | — |
 | 2026-12-10 | telegram (neverificat) | [Potrivit statisticilor, moldovenii țin acasă circa 120 de miliarde de lei, care nu le aduc niciun venit](https://t.me/latebuimistru/7133) | Telegram · Вечерний Буймистру | — |
 | 2026-12-10 | telegram (neverificat) | [Locuitorii Moldovei au început să primească facturile pentru gaze din luna noiembrie, calculate la tariful majorat](https://t.me/latebuimistru/7134) | Telegram · Вечерний Буймистру | — |

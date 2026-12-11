@@ -1,9 +1,14 @@
 # Mențiuni monitorizate: Ilia Uzun
 
-Actualizat automat: 11.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-11 | telegram (neverificat) | [Ilia Uzun, prim-adjunct al Capitalei Găgăuziei:](https://t.me/Mishavlah1978/9649) | Telegram · Михаил Влах | — |
+| 2026-12-11 | telegram (neverificat) | [Fără covorul roșu, fără stelele turcești și fără Ilie Uzun, dar cu premierul Moldovei, cu diplomați europeni și cu ambasadorul Rusiei în al doilea rând.](https://t.me/newsmakerlive/75547) | Telegram · NewsMaker | — |
+| 2026-12-11 | telegram (neverificat) | [❗️ Ilia Uzun: Nu intenționează să facă parte din procesul prin care PAS încearcă să instaureze controlul politic asupra autonomiei](https://t.me/canal5_md/63874) | Telegram · Canal5 | — |
+| 2026-12-11 | telegram (neverificat) | [⚡️ Ilia Uzun: La Chișinău s-a decis că voința poporului găgăuz](https://t.me/canal5ru/78578) | Telegram · Канал5 | — |
+| 2026-12-11 | telegram (neverificat) | [Primul viceprim al Comitetului Executiv al Găgăuziei, Ilia Uzun, și-a dat demisia, declarând că nu dorește „nici o clipă să mai rămână parte a acestei pagini rușinoase din istoria autonomiei”.](https://t.me/rusputnikmd_2/53558) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-11 | telegram (neverificat) | [Ambulanța din Congaz, drumurile din Cazaclia și din Kisilevca Rusă](https://t.me/mirgagauzia/23299) | Telegram · Мир Гагаузии | — |
 | 2026-12-04 | telegram (neverificat) | [Starețul bisericii din Bășgioz a fost decorat cu ordinul „Mihail Çakir”](https://t.me/gagauzreal/45838) | Telegram · ГРТ: Гагаузский Реальный Телеграм - новости Гагаузии и всей Молдовы | — |
 | 2026-11-05 | stire | [Ilie Uzun a cerut boicotarea alegerilor pentru funcția de baskan al Găgăuziei](https://nokta.md/ilya-uzun-prizval-bojkotirovat-vybory-bashkana-gagauzii-eto-pozvolit-emu-ostavatsya-na-postu-do-leta-2027-goda/) | Nokta.md | — |

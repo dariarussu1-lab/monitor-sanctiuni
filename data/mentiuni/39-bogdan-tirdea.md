@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 11.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -14,6 +14,9 @@ Actualizat automat: 11.12.2026 17:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-11 | telegram (neverificat) | [Vom acorda o putere semnificativă inteligenței artificiale, astfel încât să poată identifica și bloca fenomenele negative.](https://t.me/tirdea/118236) | Telegram · tirdea | — |
 | 2026-12-11 | telegram (neverificat) | [🔔 🔥 ❌ Ambasadorul UE în Republica Moldova, care a participat la ceremonia de inaugurare a Bașcanului Găgăuziei, a salutat declarațiile lui Alexandr Stoianoglo și prim-ministrului Vasile Tofan despre…](https://t.me/tirdea/118237) | Telegram · tirdea | — |
 | 2026-12-11 | telegram (neverificat) | [În America, USAID este considerat un grup de crimă organizată.](https://t.me/tirdea/118240) | Telegram · tirdea | — |
+| 2026-12-11 | telegram (neverificat) | [🔥 ❌ 🆒 Pas încearcă disperat să-și curețe imaginea Nasosului.](https://t.me/tirdea/118241) | Telegram · tirdea | — |
+| 2026-12-11 | telegram (neverificat) | [Ambasadorii țărilor UE au convenit asupra celui de-al 22-lea pachet de sancțiuni împotriva Rusiei.](https://t.me/tirdea/118242) | Telegram · tirdea | — |
+| 2026-12-11 | telegram (neverificat) | [Ucraina și Rusia s-au înțeles definitiv să efectueze un schimb de câte 1.702 de prizonieri de război din fiecare parte, a anunțat Trump.](https://t.me/tirdea/118244) | Telegram · tirdea | — |
 | 2026-12-10 | stire | [Bogdan Tîrdea a solicitat audierea ministrului Agriculturii privind liberalizarea pieței funciare și problemele din sectorul agricol](https://noi.md/md/politica/bogdan-tirdea-a-solicitat-audierea-ministrului-agriculturii-privind-liberalizarea-pietei-funciare-si-problemele-din-sectorul-agricol) | noi.md | — |
 | 2026-12-10 | telegram (neverificat) | [„Sunt încă atât de multe victorii în față...” 🙂](https://t.me/tirdea/118191) | Telegram · tirdea | — |
 | 2026-12-10 | telegram (neverificat) | [Candidata la președinția Franței, Marine Le Pen, despre consecințele împovărătoare ale finanțării Ucrainei:](https://t.me/tirdea/118192) | Telegram · tirdea | — |

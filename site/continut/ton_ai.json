@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "7f8bb776c8aa",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-11 15:22 UTC",
+ "_actualizat": "2026-12-11 20:20 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -863,6 +863,17 @@
    "Energetic"
   ],
   "narative": []
+ },
+ "https://moldova1.md/p/87460/zeci-de-cereri-depuse-de-cei-patru-avocati-ai-lui-plahotniuc-la-curtea-de-apel-centru-procurorii-acuza-o-tactica-de-tergiversare-a-procesului": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "procesual-penal",
+   "Infracțiuni"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ]
  },
  "https://moldova1.md/p/89201": {
   "ton": "neu",
@@ -2797,6 +2808,16 @@
    "Strategia procesuală de apărare"
   ]
  },
+ "https://t.me/canal5_md/63874": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/canal5ru/77844": {
   "ton": "neu",
   "incredere": 0.75,
@@ -2899,6 +2920,16 @@
    "Altele"
   ],
   "narative": []
+ },
+ "https://t.me/canal5ru/78578": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/dragosgalbur/4664": {
   "ton": "neg",
@@ -3144,6 +3175,14 @@
   ],
   "narative": []
  },
+ "https://t.me/irinavlahofficial/4251": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
   "incredere": 0.5,
@@ -3350,6 +3389,17 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7140": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Servicii comunale",
+   "Cultural"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -3377,6 +3427,15 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/mirgagauzia/23299": {
+  "ton": "neu",
+  "incredere": 0.65,
+  "subiecte": [
+   "Servicii comunale",
+   "Social"
+  ],
+  "narative": []
  },
  "https://t.me/moldovatelegraph/188147": {
   "ton": "poz",
@@ -3526,6 +3585,14 @@
  "https://t.me/newsmakerlive/75531": {
   "ton": "neu",
   "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/newsmakerlive/75547": {
+  "ton": "neu",
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -3786,6 +3853,16 @@
   ],
   "narative": []
  },
+ "https://t.me/rusputnikmd_2/53558": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
   "incredere": 0.8,
@@ -4035,6 +4112,32 @@
   "narative": [
    "Promovarea narativelor pro-Kremlin"
   ]
+ },
+ "https://t.me/tirdea/118241": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118242": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118244": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Militar"
+  ],
+  "narative": []
  },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
@@ -4776,6 +4879,15 @@
   "subiecte": [
    "Politic",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://www.anticoruptie.md/ro/post_show/dosare/doc-a-vrut-sa-si-cumpere-un-aliat-cu-bani-grei-ilan-sor-din-nou-pe-banca-acuzatilor": {
+  "ton": "neg",
+  "incredere": 0.9,
+  "subiecte": [
+   "corupție",
+   "procesual-penal"
   ],
   "narative": []
  },
