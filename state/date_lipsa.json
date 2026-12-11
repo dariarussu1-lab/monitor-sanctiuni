@@ -641,7 +641,8 @@
   "46448283eb02c3",
   "158c9987e60da6",
   "5e3b662e995283",
-  "7c6ef66dac675a"
+  "7c6ef66dac675a",
+  "bc658faa4553a4"
  ],
  "propuneri": {
   "p800001": {
@@ -923,7 +924,7 @@
    "cheie": "bc658faa4553a4",
    "msg": 188,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Veaceslav Valico</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/32-veaceslav-valico/\">32-veaceslav-valico</a>\n\nData nașterii: <b>10.08.1977</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-F39GhEdWqXqkBbbJa8e6Po/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:03+02:00",
    "rec": {
     "id": "32-veaceslav-valico",
@@ -935,7 +936,9 @@
     "valoare": "10.08.1977",
     "cheie": "bc658faa4553a4",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-11T15:05+02:00",
+   "de": "Purple_venom"
   },
   "p800014": {
    "cheie": "4f6b86b1e757c6",
