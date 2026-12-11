@@ -1412,6 +1412,44 @@
    "decis": "2026-12-11T15:36+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70002310": {
+   "cheie": "b262886a6e5ea1",
+   "msg": 232,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nSursă nouă: <a href=\"https://lexopti.com/fr/analyse/alexandru-beschieru-lxvqbr7bbsui\">https://lexopti.com/fr/analyse/alexandru-beschieru-lxvqbr7bbsui</a>\n📎 Sursa: <a href=\"https://lexopti.com/fr/analyse/alexandru-beschieru-lxvqbr7bbsui\">lexopti.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:37+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://lexopti.com/fr/analyse/alexandru-beschieru-lxvqbr7bbsui",
+    "url": "https://lexopti.com/fr/analyse/alexandru-beschieru-lxvqbr7bbsui",
+    "titlu_sursa": "lexopti.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "22-alexandru-beschieru",
+    "cheie": "b262886a6e5ea1",
+    "gasit": "2026-12-11"
+   },
+   "raspuns_la": "231"
+  },
+  "p70002311": {
+   "cheie": "0057e6e25d73c9",
+   "msg": 233,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nSursă nouă: <a href=\"https://gov.md/sites/default/files/media/documents/2025-07/Decizia%20CIS%20nr.%207_consolidat%C4%83.pdf\">https://gov.md/sites/default/files/media/documents/2025-07/Decizia%20CIS%20nr.%207_consoli</a>\n📎 Sursa: <a href=\"https://gov.md/sites/default/files/media/documents/2025-07/Decizia%20CIS%20nr.%207_consolidat%C4%83.pdf\">gov.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-11T15:37+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://gov.md/sites/default/files/media/documents/2025-07/Decizia%20CIS%20nr.%207_consolidat%C4%83.pdf",
+    "url": "https://gov.md/sites/default/files/media/documents/2025-07/Decizia%20CIS%20nr.%207_consolidat%C4%83.pdf",
+    "titlu_sursa": "gov.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "22-alexandru-beschieru",
+    "cheie": "0057e6e25d73c9",
+    "gasit": "2026-12-11"
+   },
+   "raspuns_la": "231"
   }
  },
  "verificat_la": {
@@ -1528,7 +1566,7 @@
   }
  },
  "cost": {
-  "2026-12": 0.4853
+  "2026-12": 0.4913
  },
  "deep_jurnal": [
   {
@@ -1575,6 +1613,7 @@
   "223",
   "225",
   "227",
-  "229"
+  "229",
+  "231"
  ]
 }
