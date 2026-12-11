@@ -645,7 +645,8 @@
   "bc658faa4553a4",
   "4f6b86b1e757c6",
   "2a06e187f1791f",
-  "e6e98041465b60"
+  "e6e98041465b60",
+  "1db58303df4147"
  ],
  "propuneri": {
   "p800001": {
@@ -1017,7 +1018,7 @@
    "cheie": "1db58303df4147",
    "msg": 192,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Veaceslav Valico</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/32-veaceslav-valico/\">32-veaceslav-valico</a>\n\nLocul nașterii: <b>Chișinău, Republica Moldova</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-F39GhEdWqXqkBbbJa8e6Po/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:03+02:00",
    "rec": {
     "id": "32-veaceslav-valico",
@@ -1029,7 +1030,9 @@
     "valoare": "Chișinău, Republica Moldova",
     "cheie": "1db58303df4147",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-11T15:06+02:00",
+   "de": "Purple_venom"
   },
   "p800018": {
    "cheie": "fd41384e1c5d62",
