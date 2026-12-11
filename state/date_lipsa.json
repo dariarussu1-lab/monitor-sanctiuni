@@ -654,7 +654,8 @@
   "3ea20417888632",
   "a2f2b9055d02d5",
   "ebfc58c637594f",
-  "3b705e2a735ebf"
+  "3b705e2a735ebf",
+  "7b6fbef0310d53"
  ],
  "propuneri": {
   "p800001": {
@@ -1323,7 +1324,7 @@
    "cheie": "7b6fbef0310d53",
    "msg": 224,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nSursă nouă: <a href=\"https://mirotvorets.info/category/show/418\">https://mirotvorets.info/category/show/418</a>\n📎 Sursa: <a href=\"https://mirotvorets.info/category/show/418\">mirotvorets.info</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-11T15:34+02:00",
    "rec": {
     "camp": "sursa",
@@ -1336,7 +1337,9 @@
     "cheie": "7b6fbef0310d53",
     "gasit": "2026-12-11"
    },
-   "raspuns_la": "223"
+   "raspuns_la": "223",
+   "decis": "2026-12-11T15:34+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
