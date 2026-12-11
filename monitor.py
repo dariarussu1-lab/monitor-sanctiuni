@@ -143,7 +143,10 @@ class Matcher:
     def in_name(self, name):
         """Pentru câmpul de nume al unei liste de sancțiuni."""
         toks = set(norm(name).split())
-        return sorted({p["n"] for p, v in self.variants if set(v) <= toks}, key=nkey)
+        # omonim cu alt patronimic (ex. „KALININ, Aleksandr Olegovich” pe lista SUA): expresiile din excluse_text
+        # care se regăsesc integral în numele din listă scot persoana
+        return sorted({p["n"] for p, v in self.variants if set(v) <= toks
+                       and not any(set(e.split()) <= toks for e in self.excl.get(p["n"], []) if len(e.split()) >= 2)}, key=nkey)
 
     @staticmethod
     def _window_match(window, forms):

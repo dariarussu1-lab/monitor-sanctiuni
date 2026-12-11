@@ -626,16 +626,28 @@
     "variants": [
       "Alexandr Kalinin",
       "Aleksandr Kalinin",
-      "Калинин Александр",
-      "Калінін Олександр",
+      "Alexander Kalinin",
+      "Alexandru Kalinin",
+      "Alexandr Calinin",
       "Kalinin Aleksandr",
-      "or Alexandr Valerievich Kalinin",
       "Kalinin Oleksandr",
-      "КАЛИНИН Александр"
+      "Aleksandr Valeryevich Kalinin",
+      "Alexandr Valerievici Kalinin",
+      "Александр Калинин",
+      "Калинин Александр",
+      "Александр Валерьевич Калинин",
+      "Александр Валериевич Калинин",
+      "КАЛИНИН Александр",
+      "Калінін Олександр",
+      "Олександр Калінін"
     ],
     "context_required": [],
     "surnames": [],
-    "context_moldova": true
+    "context_moldova": true,
+    "excluse_text": [
+      "Aleksandr Olegovich Kalinin",
+      "Александр Олегович Калинин"
+    ]
   },
   {
     "n": 43,

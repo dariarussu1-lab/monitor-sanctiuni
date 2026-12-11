@@ -36,6 +36,10 @@ for title, want in [("Rothenburg ob der Tauber, orașul bavarez cu o casă strâ
     check(f"context Moldova „{title[:45]}”", mt.in_text(title), want)
 check("lista de sancțiuni nu folosește numele de familie singur", mt.in_name("SHOR, David"), [])
 check("lista de sancțiuni: Ilan Shor", mt.in_name("SHOR, Ilan"), [1])
+mk_ = m.Matcher([{"n": 42, "id": "42-alexandr-kalinin", "name": "Alexandr Kalinin", "variants": ["Aleksandr Kalinin"],
+                  "excluse_text": ["Aleksandr Olegovich Kalinin"]}])
+check("lista de sancțiuni: omonimul Kalinin cu alt patronimic nu e luat", mk_.in_name("KALININ, Aleksandr Olegovich"), [])
+check("lista de sancțiuni: Aleksandr Kalinin", mk_.in_name("Aleksandr Kalinin"), [42])
 
 # 2. extragerea numelor: fără funcții (procuror, judecător...) și fără sancționați declinați
 names = m.extract_names("Procurorul Ion Munteanu cere confiscarea averii Marinei Tauber; judecătoarea Ana Popescu a decis")
