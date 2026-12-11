@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 11.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 11.12.2026 22:58. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Actualizat automat: 11.12.2026 22:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-11 | telegram (neverificat) | [❗️ Ilia Uzun: Nu intenționează să facă parte din procesul prin care PAS încearcă să instaureze controlul politic asupra autonomiei](https://t.me/canal5_md/63874) | Telegram · Canal5 | — |
 | 2026-12-11 | telegram (neverificat) | [⚡️ Ilia Uzun: La Chișinău s-a decis că voința poporului găgăuz](https://t.me/canal5ru/78578) | Telegram · Канал5 | — |
 | 2026-12-11 | telegram (neverificat) | [Primul viceprim al Comitetului Executiv al Găgăuziei, Ilia Uzun, și-a dat demisia, declarând că nu dorește „nici o clipă să mai rămână parte a acestei pagini rușinoase din istoria autonomiei”.](https://t.me/rusputnikmd_2/53558) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-11 | telegram (neverificat) | [‼️ Uzun: Sub conducerea Guțulei, în Găgăuzia au fost atrase peste 1,8 miliarde de lei din surse extrabugetare](https://t.me/canal5_md/63878) | Telegram · Canal5 | — |
 | 2026-12-09 | telegram (neverificat) | [Pe social media a fost scursă o corespondență dintre reprezentanții USAID și compania Meta, din care reiese că încă acum patru ani corporația a primit o listă cu organizații moldov…](https://t.me/alexeilungu/7646) | Telegram · Alexei Lungu | — |
 | 2026-12-08 | telegram (neverificat) | [Evghenia Guțul — a fost și rămâne singurul Bașcan legitim al Găgăuziei. „Victoria” nu recunoaștem rezultatele alegerilor care au avut loc.](https://t.me/salutmd/39561) | Telegram · Salut Молдова! | — |
 | 2026-12-07 | telegram (neverificat) | [Eliberați-o pe Eugenia Guțul, dacă nu există temeiuri legale pentru detenție!](https://t.me/Victoria_Furtuna/2214) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
