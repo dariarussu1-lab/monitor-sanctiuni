@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 12.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 12.12.2026 22:34. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,6 +8,10 @@ Actualizat automat: 12.12.2026 17:18. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-12 | telegram (neverificat) | [UE a convenit asupra „Schengenului militar”: noile reguli privind transferul trupelor ar putea fi extinse și la Moldova și Ucraina.](https://t.me/tirdea/118258) | Telegram · tirdea | — |
 | 2026-12-12 | telegram (neverificat) | [🔔 🆒 ❌ Nu toate forțele politice din Găgăuzia au recunoscut legitimitatea alegerilor și a lui Stoianoglo în calitate de Başkan.](https://t.me/tirdea/118264) | Telegram · tirdea | — |
 | 2026-12-12 | telegram (neverificat) | [Astăzi marchează Ziua Internațională a Neutralității.](https://t.me/tirdea/118266) | Telegram · tirdea | — |
+| 2026-12-12 | telegram (neverificat) | [The Times of Israel:](https://t.me/tirdea/118268) | Telegram · tirdea | — |
+| 2026-12-12 | telegram (neverificat) | [🇸🇴 Un elicopter militar al guvernului federal somalez s-a prăbușit astăzi în apropierea orașului Burhakaba din regiunea Bai.](https://t.me/tirdea/118272) | Telegram · tirdea | — |
+| 2026-12-12 | telegram (neverificat) | [Trump l-a acuzat pe Zelensky că a perturbat eforturile de pace și i-a cerut să meargă la Moscova pentru discuții cu Putin](https://t.me/tirdea/118276) | Telegram · tirdea | — |
+| 2026-12-12 | telegram (neverificat) | [Testarea noului „Geranium 5k Seeker” pe podul Antonovsky din Herson.](https://t.me/tirdea/118279) | Telegram · tirdea | — |
 | 2026-12-11 | telegram (neverificat) | [🆒 🔔 ❌ Gadi Eizenkot a devenit noul prim-ministru al Israelului, în locul lui Benjamin Netanyahu.](https://t.me/tirdea/118210) | Telegram · tirdea | — |
 | 2026-12-11 | telegram (neverificat) | [🆒 🔔 🔥 Câteva mii de oameni au fost evacuați în Maldive din cauza unui puternic ciclon tropical care a inundat străzile.](https://t.me/tirdea/118214) | Telegram · tirdea | — |
 | 2026-12-11 | telegram (neverificat) | [Îmi doresc foarte mult să merg la Paris, la civilizație. 😍 ☺️](https://t.me/tirdea/118220) | Telegram · tirdea | — |
