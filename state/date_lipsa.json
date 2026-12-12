@@ -616,7 +616,8 @@
   "2a06e187f1791f",
   "3b705e2a735ebf",
   "f520aa61e117bd",
-  "c391a10abce801"
+  "c391a10abce801",
+  "231a8b8a667129"
  ],
  "propuneri": {
   "p800001": {
@@ -1886,7 +1887,7 @@
    "cheie": "231a8b8a667129",
    "msg": 276,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Vadim Grozavu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/23-vadim-grozavu/\">23-vadim-grozavu</a>\n\nLink mort → copie arhivată:\n• mort: https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf\n• arhivat: <a href=\"https://web.archive.org/web/20260208235554/https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf\">https://web.archive.org/web/20260208235554/https://www.seco.admin.ch/dam/seco/de/dokumente</a>\n📎 Sursa: <a href=\"https://web.archive.org/web/20260208235554/https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf\">Internet Archive (Wayback Machine)</a> · Wayback\n\nLa „Aprob”, se adaugă pe site în toate fișierele în care apare linkul.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-12T15:03+02:00",
    "rec": {
     "id": "23-vadim-grozavu",
@@ -1903,7 +1904,9 @@
     ],
     "cheie": "231a8b8a667129",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-12T15:06+02:00",
+   "de": "Purple_venom"
   },
   "p800022": {
    "cheie": "8ca58103516f97",
