@@ -1,164 +1,16 @@
 {
  "coada": [
   {
-   "id": "41-iurie-ciofu",
-   "camp": "loc_nasterii",
-   "valoare": "Tulcin (Тульчин)",
-   "url": "https://m.ok.ru/iury.chofu",
-   "titlu_sursa": "Юрий Чофу",
-   "citat": "Юрий Чофу. 71 years old. Place of birth - Тульчин.",
-   "sursa_tip": "Claude + web",
-   "verificat": false,
-   "pagina_deschisa": true,
-   "cheie": "c391a10abce801",
-   "gasit": "2026-12-10"
-  },
-  {
-   "id": "22-alexandru-beschieru",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-Kqvg4EAXTFQKEEo5BxJ33B/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "data_nasterii",
-   "valoare": "05.07.1990",
-   "cheie": "3b705e2a735ebf",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "01-ilan-sor",
-   "camp": "link_mort",
-   "vechi": "https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf",
-   "valoare": "https://web.archive.org/web/20261115110212/https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf",
-   "url": "https://web.archive.org/web/20261115110212/https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf",
-   "titlu_sursa": "Internet Archive (Wayback Machine)",
-   "sursa_tip": "Wayback",
-   "verificat": true,
-   "toti": [
-    "01-ilan-sor"
-   ],
-   "cheie": "f520aa61e117bd",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "24-irina-lozovan",
+   "id": "O30-rtr-moldova",
    "sursa_tip": "Wikidata",
-   "url": "https://www.wikidata.org/wiki/Q107486238",
-   "titlu_sursa": "Wikidata Q107486238 (bază colaborativă)",
+   "url": "https://commons.wikimedia.org/wiki/File:RTR_Moldova_logo.svg",
+   "titlu_sursa": "Wikimedia Commons (licență liberă; vezi pagina fișierului)",
    "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Lipcani",
-   "cheie": "a96c8e2a55e327",
-   "gasit": "2026-12-11"
-  },
-  {
-   "id": "19-victor-petrov",
-   "camp": "cetatenie",
-   "valoare": "Republica Moldova",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023D0891-20241014",
-   "titlu_sursa": "Decizia (PESC) 2023/891 a Consiliului UE, versiune consolidată",
-   "citat": "Nationality: Republic of Moldova",
-   "sursa_tip": "Claude + web",
-   "verificat": false,
-   "pagina_deschisa": true,
-   "cheie": "810370f0642d99",
-   "gasit": "2026-12-11"
-  },
-  {
-   "id": "23-vadim-grozavu",
-   "camp": "link_mort",
-   "vechi": "https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf",
-   "valoare": "https://web.archive.org/web/20260208235554/https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf",
-   "url": "https://web.archive.org/web/20260208235554/https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf",
-   "titlu_sursa": "Internet Archive (Wayback Machine)",
-   "sursa_tip": "Wayback",
-   "verificat": true,
-   "toti": [
-    "23-vadim-grozavu",
-    "24-irina-lozovan"
-   ],
-   "cheie": "231a8b8a667129",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "A01-iurie-leanca",
-   "sursa_tip": "Wikidata",
-   "url": "https://www.wikidata.org/wiki/Q58087",
-   "titlu_sursa": "Wikidata Q58087 (bază colaborativă)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Cimișlia",
-   "cheie": "8ca58103516f97",
-   "gasit": "2026-12-11"
-  },
-  {
-   "id": "22-alexandru-beschieru",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-Kqvg4EAXTFQKEEo5BxJ33B/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "cetatenie",
-   "valoare": "Republica Moldova",
-   "cheie": "e46abd360334b2",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "A01-iurie-leanca",
-   "sursa_tip": "Wikidata",
-   "url": "https://www.wikidata.org/wiki/Q58087",
-   "titlu_sursa": "Wikidata Q58087 (bază colaborativă)",
-   "verificat": true,
-   "camp": "cont",
-   "valoare": "https://www.facebook.com/IurieLeancaUE",
-   "cont": {
-    "platforma": "Facebook",
-    "nume": "IurieLeancaUE"
-   },
-   "cheie": "870e9345f8b2a4",
-   "gasit": "2026-12-11"
-  },
-  {
-   "id": "26-iurie-neculiti",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-QjxCZxmVmGZjtYMAmRugYX/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Bender, Republica Moldova",
-   "cheie": "ecc90d955362d7",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "A02-valeriu-lazar",
-   "sursa_tip": "Wikidata",
-   "url": "https://www.wikidata.org/wiki/Q7911407",
-   "titlu_sursa": "Wikidata Q7911407 (bază colaborativă)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Mingir",
-   "cheie": "139594dceb157f",
-   "gasit": "2026-12-11"
-  },
-  {
-   "id": "25-natalia-parasca",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-SU2gFyLKfC56MVjccFkRPF/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "data_nasterii",
-   "valoare": "02.02.1990",
-   "cheie": "b2cc2c5109f679",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "25-natalia-parasca",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-SU2gFyLKfC56MVjccFkRPF/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Ucraina",
-   "cheie": "f93d666242d515",
-   "gasit": "2026-12-09"
+   "camp": "sigla",
+   "valoare": "RTR_Moldova_logo.svg",
+   "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/RTR_Moldova_logo.svg?width=800",
+   "cheie": "38e74c95a97871",
+   "gasit": "2026-12-12"
   },
   {
    "id": "11-dmitri-buimistru",
@@ -172,160 +24,6 @@
    "gasit": "2026-12-09"
   },
   {
-   "id": "28-alina-juc",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-a6mKDUoc5McUunnNF8hkRD/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "data_nasterii",
-   "valoare": "05.11.2000",
-   "cheie": "fdd03f6ef9376f",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "28-alina-juc",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-a6mKDUoc5McUunnNF8hkRD/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Rîbnița",
-   "cheie": "762f9627ad8ade",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "19-victor-petrov",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-ajJvvyr6rKq9eMYHv2pyo9/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "data_nasterii",
-   "valoare": "29.06.1975",
-   "cheie": "ebfc58c637594f",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "19-victor-petrov",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-ajJvvyr6rKq9eMYHv2pyo9/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "cetatenie",
-   "valoare": "Federația Rusă, Republica Moldova",
-   "cheie": "d8abd05f13b3f0",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "21-anatoli-prizenko",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-cyYGRysb3BrcpJeSAsu78V/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "data_nasterii",
-   "valoare": "26.11.1974",
-   "cheie": "c88aee889811f2",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "21-anatoli-prizenko",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-cyYGRysb3BrcpJeSAsu78V/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Republica Moldova",
-   "cheie": "675407ec1f389b",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "30-iuri-vitneanski",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-dwo4BMHKjbC9v7hZKRbu4s/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "data_nasterii",
-   "valoare": "06.08.1989",
-   "cheie": "db9e82878066cb",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "30-iuri-vitneanski",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-dwo4BMHKjbC9v7hZKRbu4s/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Bălți, Republica Moldova",
-   "cheie": "faf5a792c6ef99",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "31-ruslan-garbali",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-jQqQ3zLFvGcTxnDCtD3sJq/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "data_nasterii",
-   "valoare": "03.06.1970",
-   "cheie": "474d9743a8c8b1",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "31-ruslan-garbali",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-jQqQ3zLFvGcTxnDCtD3sJq/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Ceadîr-Lunga, Republica Moldova",
-   "cheie": "f680c7bd1191ef",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "24-irina-lozovan",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q107486238/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "data_nasterii",
-   "valoare": "27.12.1983",
-   "cheie": "c7abfdc9120ebe",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "24-irina-lozovan",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q107486238/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Lipcani, Republica Moldova",
-   "cheie": "94dfdafc707c27",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "05-evghenia-gutul",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q118378361/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Etulia, Vulcănești, Republica Moldova",
-   "cheie": "e005a1302689c3",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "07-irina-vlah",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q12731069/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Comrat, Republica Moldova",
-   "cheie": "7a49ec04df7765",
-   "gasit": "2026-12-09"
-  },
-  {
    "id": "13-iurii-cuznetov",
    "sursa_tip": "OpenSanctions",
    "url": "https://www.opensanctions.org/entities/Q130531635/",
@@ -334,39 +32,6 @@
    "camp": "loc_nasterii",
    "valoare": "Republica Moldova",
    "cheie": "9a4d24dd54cb22",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "04-ilia-uzun",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q130531641/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Chioselia Rusă, Comrat, Republica Moldova",
-   "cheie": "f0b92722f9c372",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "20-grigore-caramalac",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q132647151/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "data_nasterii",
-   "valoare": "21.05.1965",
-   "cheie": "0aa9920974fd37",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "09-victoria-furtuna",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q135493815/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Hâncești, Republica Moldova",
-   "cheie": "cc4a75bb0ff461",
    "gasit": "2026-12-09"
   },
   {
@@ -386,53 +51,9 @@
    "url": "https://www.opensanctions.org/entities/Q141647020/",
    "titlu_sursa": "OpenSanctions (liste oficiale)",
    "verificat": true,
-   "camp": "data_nasterii",
-   "valoare": "02.12.1984",
-   "cheie": "9b453abbccb141",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "23-vadim-grozavu",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q141647020/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
    "camp": "loc_nasterii",
    "valoare": "Republica Moldova",
    "cheie": "452f2379ef269c",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "16-alexandr-nesterovschi",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q21746916/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Răuțel, Republica Moldova",
-   "cheie": "8c97636d5a8657",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "17-vladimir-plahotniuc",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q4364752/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Pitușca, Călărași",
-   "cheie": "1fe21613d1c277",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "06-marina-tauber",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q97763578/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Chișinău, Republica Moldova",
-   "cheie": "0e7322a95d658e",
    "gasit": "2026-12-09"
   },
   {
@@ -447,28 +68,6 @@
    "gasit": "2026-12-09"
   },
   {
-   "id": "35-viktor-baranskyi",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/ofac-59326/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Odesa, Ucraina",
-   "cheie": "22339a61457c0b",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "32-veaceslav-valico",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-F39GhEdWqXqkBbbJa8e6Po/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Chișinău",
-   "cheie": "c733ea36352955",
-   "gasit": "2026-12-10"
-  },
-  {
    "id": "O22-best-way-tanker-corp",
    "sursa_tip": "OpenSanctions",
    "url": "https://www.opensanctions.org/entities/NK-HQAR5MKnWwExdXWxnTMdyA/",
@@ -478,72 +77,6 @@
    "valoare": "2023",
    "cheie": "3aa1193b6d2ba0",
    "gasit": "2026-12-10"
-  },
-  {
-   "id": "19-victor-petrov",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-ajJvvyr6rKq9eMYHv2pyo9/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "cetatenie",
-   "valoare": "Republica Moldova, Federația Rusă",
-   "cheie": "f79239165f4ab3",
-   "gasit": "2026-12-10"
-  },
-  {
-   "id": "05-evghenia-gutul",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q118378361/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Etulia, Republica Moldova",
-   "cheie": "7b1b77999e12ed",
-   "gasit": "2026-12-10"
-  },
-  {
-   "id": "16-alexandr-nesterovschi",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q21746916/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Răuțel",
-   "cheie": "cd147a8fd0d74c",
-   "gasit": "2026-12-10"
-  },
-  {
-   "id": "17-vladimir-plahotniuc",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q4364752/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Călărași, Republica Moldova",
-   "cheie": "b7c61b158ca4f6",
-   "gasit": "2026-12-10"
-  },
-  {
-   "id": "28-alina-juc",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-a6mKDUoc5McUunnNF8hkRD/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Rîbnița, Republica Moldova",
-   "cheie": "7f9b568c99a5c1",
-   "gasit": "2026-12-11"
-  },
-  {
-   "id": "21-anatoli-prizenko",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-cyYGRysb3BrcpJeSAsu78V/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "République socialiste soviétique de Moldavie",
-   "cheie": "04d451e451046c",
-   "gasit": "2026-12-11"
   },
   {
    "id": "05-evghenia-gutul",
@@ -588,17 +121,6 @@
    "gasit": "2026-12-11"
   },
   {
-   "id": "17-vladimir-plahotniuc",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q4364752/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Pitușca, Călărași (aujourd’hui République de Moldavie)",
-   "cheie": "2b816bb0a46e5a",
-   "gasit": "2026-12-11"
-  },
-  {
    "id": "01-ilan-sor",
    "sursa_tip": "OpenSanctions",
    "url": "https://www.gov.pl/web/mswia/decyzje-ministra-swia-w-sprawie-wpisu-na-liste-sankcyjna",
@@ -626,6 +148,420 @@
    "text": "Desemnare pe listele de sancțiuni: Polonia, 30.05.2023; Elveția (SECO), 28.06.2023; Ucraina (CNSA) (465/2025), 06.07.2025. Motivările aparțin autorităților care au sancționat.",
    "cheie": "fc93a621d26b54",
    "gasit": "2026-12-11"
+  },
+  {
+   "id": "45-inna-linnik",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "07.12.2023",
+   "sursa2": "https://www.opensanctions.org/entities/NK-4wQhmJRArjhhbnHnp7YoMN/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (813/2023), 07.12.2023. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "96a46e4fd2da62",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "22-alexandru-beschieru",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+   "titlu_sursa": "Elveția (SECO) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Elveția",
+   "data": "12.08.2025",
+   "sursa2": "https://www.opensanctions.org/entities/NK-Kqvg4EAXTFQKEEo5BxJ33B/",
+   "regimuri": [
+    "Elveția"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 12.08.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "54dfc8db7171fd",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "08-mihail-vlah",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+   "titlu_sursa": "Elveția (SECO) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Elveția",
+   "data": "08.11.2024",
+   "sursa2": "https://www.opensanctions.org/entities/NK-Ppr7FoaG4WLq3TYNAsqbch/",
+   "regimuri": [
+    "Elveția"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 08.11.2024. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "3e56e918618c4b",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "25-natalia-parasca",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/6962025-56549",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "20.09.2025",
+   "sursa2": "https://www.opensanctions.org/entities/NK-SU2gFyLKfC56MVjccFkRPF/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "6ce82c1f31767a",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "19-victor-petrov",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/6962025-56549",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "20.09.2025",
+   "sursa2": "https://www.opensanctions.org/entities/NK-ajJvvyr6rKq9eMYHv2pyo9/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "d3b143a0bb82e1",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "35-viktor-baranskyi",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "12.05.2023",
+   "sursa2": "https://www.opensanctions.org/entities/NK-cw6TVnA8avkxWGii2bUSTG/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (279/2023), 12.05.2023. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "05f13ef1594a0a",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "21-anatoli-prizenko",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "08.07.2025",
+   "sursa2": "https://www.opensanctions.org/entities/NK-cyYGRysb3BrcpJeSAsu78V/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (471/2025), 08.07.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "e7ee0ecfb24827",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "07.12.2023",
+   "sursa2": "https://www.opensanctions.org/entities/NK-ejbdYJT95GHXDDz6mx7zw7/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (813/2023), 07.12.2023. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "62cdec4a8e2d53",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "O05-blocul-victorie",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+   "titlu_sursa": "Elveția (SECO) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Elveția",
+   "data": "12.08.2025",
+   "sursa2": "https://www.opensanctions.org/entities/NK-h3RfELovW6nxbZhsTRwXzp/",
+   "regimuri": [
+    "Elveția"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 12.08.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "ca61b3bc727354",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "O29-thermex-mld-s-r-l",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "23.11.2023",
+   "sursa2": "https://www.opensanctions.org/entities/NK-jzjLXC3da85rAAnRGycuxt/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (773/2023), 23.11.2023. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "2dd69a45e3413c",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "42-alexandr-kalinin",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/4452025-55521",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "29.06.2025",
+   "sursa2": "https://www.opensanctions.org/entities/Q124257594/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (445/2025), 29.06.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "92f955998c1124",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "07-irina-vlah",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.migracija.lt/app/nam",
+   "titlu_sursa": "Lituania — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Lituania",
+   "data": "01.01.2018",
+   "sursa2": "https://www.opensanctions.org/entities/Q12731069/",
+   "regimuri": [
+    "Lituania"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Lituania, 01.01.2018. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "5fe7614870f625",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "09-victoria-furtuna",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/6962025-56549",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "20.09.2025",
+   "sursa2": "https://www.opensanctions.org/entities/Q135493815/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "c01189d3278718",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "40-constantin-staris",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/6962025-56549",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "20.09.2025",
+   "sursa2": "https://www.opensanctions.org/entities/Q18278173/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "514a2214293853",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "39-bogdan-tirdea",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/6962025-56549",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "20.09.2025",
+   "sursa2": "https://www.opensanctions.org/entities/Q19916913/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "a121aae4d3f945",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "37-vasile-bolea",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/6962025-56549",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "20.09.2025",
+   "sursa2": "https://www.opensanctions.org/entities/Q20821033/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "d47981eec698d0",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "17-vladimir-plahotniuc",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+   "titlu_sursa": "Elveția (SECO) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Elveția",
+   "data": "28.06.2023",
+   "sursa2": "https://www.opensanctions.org/entities/Q4364752/",
+   "regimuri": [
+    "Elveția"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 28.06.2023. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "bbe908c2765f4a",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "06-marina-tauber",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+   "titlu_sursa": "Elveția (SECO) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Elveția",
+   "data": "28.06.2023",
+   "sursa2": "https://www.opensanctions.org/entities/Q97763578/",
+   "regimuri": [
+    "Elveția"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 28.06.2023. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "c9460d71fe20c4",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "03-maria-albot",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+   "titlu_sursa": "Elveția (SECO) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Elveția",
+   "data": "05.03.2024",
+   "sursa2": "https://www.opensanctions.org/entities/Q97981588/",
+   "regimuri": [
+    "Elveția"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 05.03.2024. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "14fbbaef982c24",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "36-dmitrii-konstantinov",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/6962025-56549",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "20.09.2025",
+   "sursa2": "https://www.opensanctions.org/entities/ua-nsdc-33649-konstantinov-dmitrij/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "73640f986e0d42",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "38-ion-mahu",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/6962025-56549",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "20.09.2025",
+   "sursa2": "https://www.opensanctions.org/entities/ua-nsdc-33650-mahu-ion/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "a0f1e44b085fc2",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "41-iurie-ciofu",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/6962025-56549",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "20.09.2025",
+   "sursa2": "https://www.opensanctions.org/entities/ua-nsdc-33656-cofu-urie/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "1f6f8074df4e90",
+   "gasit": "2026-12-12"
+  },
+  {
+   "id": "43-igor-sornikov",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/6962025-56549",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "20.09.2025",
+   "sursa2": "https://www.opensanctions.org/entities/ua-nsdc-33657-sornikov-igor/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "ff171c729f058a",
+   "gasit": "2026-12-12"
   }
  ],
  "respinse": [
@@ -1895,6 +1831,129 @@
    "decis": "2026-12-11T15:48+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p800019": {
+   "cheie": "f520aa61e117bd",
+   "msg": 274,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Ilan Șor</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/01-ilan-sor/\">01-ilan-sor</a>\n\nLink mort → copie arhivată:\n• mort: https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf\n• arhivat: <a href=\"https://web.archive.org/web/20261115110212/https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf\">https://web.archive.org/web/20261115110212/https://www.fincen.gov/system/files/2026-11/MEX</a>\n📎 Sursa: <a href=\"https://web.archive.org/web/20261115110212/https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf\">Internet Archive (Wayback Machine)</a> · Wayback\n\nLa „Aprob”, se adaugă pe site în toate fișierele în care apare linkul.",
+   "stare": "asteapta",
+   "trimis": "2026-12-12T15:03+02:00",
+   "rec": {
+    "id": "01-ilan-sor",
+    "camp": "link_mort",
+    "vechi": "https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf",
+    "valoare": "https://web.archive.org/web/20261115110212/https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf",
+    "url": "https://web.archive.org/web/20261115110212/https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf",
+    "titlu_sursa": "Internet Archive (Wayback Machine)",
+    "sursa_tip": "Wayback",
+    "verificat": true,
+    "toti": [
+     "01-ilan-sor"
+    ],
+    "cheie": "f520aa61e117bd",
+    "gasit": "2026-12-09"
+   }
+  },
+  "p800020": {
+   "cheie": "c391a10abce801",
+   "msg": 275,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Iurie Ciofu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/41-iurie-ciofu/\">41-iurie-ciofu</a>\n\nLocul nașterii: <b>Tulcin (Тульчин)</b>\n📎 Sursa: <a href=\"https://m.ok.ru/iury.chofu\">Юрий Чофу</a> · Claude + web\n<i>„Юрий Чофу. 71 years old. Place of birth - Тульчин.”</i>\n⚠️ Pagina sursei nu a putut fi deschisă automat (sau nu conține citatul): verifică linkul înainte de „Aprob”.\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-12T15:03+02:00",
+   "rec": {
+    "id": "41-iurie-ciofu",
+    "camp": "loc_nasterii",
+    "valoare": "Tulcin (Тульчин)",
+    "url": "https://m.ok.ru/iury.chofu",
+    "titlu_sursa": "Юрий Чофу",
+    "citat": "Юрий Чофу. 71 years old. Place of birth - Тульчин.",
+    "sursa_tip": "Claude + web",
+    "verificat": false,
+    "pagina_deschisa": true,
+    "cheie": "c391a10abce801",
+    "gasit": "2026-12-10"
+   }
+  },
+  "p800021": {
+   "cheie": "231a8b8a667129",
+   "msg": 276,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Vadim Grozavu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/23-vadim-grozavu/\">23-vadim-grozavu</a>\n\nLink mort → copie arhivată:\n• mort: https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf\n• arhivat: <a href=\"https://web.archive.org/web/20260208235554/https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf\">https://web.archive.org/web/20260208235554/https://www.seco.admin.ch/dam/seco/de/dokumente</a>\n📎 Sursa: <a href=\"https://web.archive.org/web/20260208235554/https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf\">Internet Archive (Wayback Machine)</a> · Wayback\n\nLa „Aprob”, se adaugă pe site în toate fișierele în care apare linkul.",
+   "stare": "asteapta",
+   "trimis": "2026-12-12T15:03+02:00",
+   "rec": {
+    "id": "23-vadim-grozavu",
+    "camp": "link_mort",
+    "vechi": "https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf",
+    "valoare": "https://web.archive.org/web/20260208235554/https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf",
+    "url": "https://web.archive.org/web/20260208235554/https://www.seco.admin.ch/dam/seco/de/dokumente/Aussenwirtschaft/Wirtschaftsbeziehungen/Exportkontrollen/Sanktionen/Verordnungen/Moldau/moldova_delta_2025-08-11.pdf.download.pdf/Moldova_Delta_2025-08-11.pdf",
+    "titlu_sursa": "Internet Archive (Wayback Machine)",
+    "sursa_tip": "Wayback",
+    "verificat": true,
+    "toti": [
+     "23-vadim-grozavu",
+     "24-irina-lozovan"
+    ],
+    "cheie": "231a8b8a667129",
+    "gasit": "2026-12-09"
+   }
+  },
+  "p800022": {
+   "cheie": "8ca58103516f97",
+   "msg": 277,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Iurie Leancă</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/A01-iurie-leanca/\">A01-iurie-leanca</a>\n\nLocul nașterii: <b>Cimișlia</b>\n📎 Sursa: <a href=\"https://www.wikidata.org/wiki/Q58087\">Wikidata Q58087 (bază colaborativă)</a> · Wikidata\nℹ️ Wikidata e o bază colaborativă: confirmă dacă e aceeași persoană/organizație.\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-12T15:03+02:00",
+   "rec": {
+    "id": "A01-iurie-leanca",
+    "sursa_tip": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q58087",
+    "titlu_sursa": "Wikidata Q58087 (bază colaborativă)",
+    "verificat": true,
+    "camp": "loc_nasterii",
+    "valoare": "Cimișlia",
+    "cheie": "8ca58103516f97",
+    "gasit": "2026-12-11"
+   }
+  },
+  "p800023": {
+   "cheie": "870e9345f8b2a4",
+   "msg": 278,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Iurie Leancă</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/A01-iurie-leanca/\">A01-iurie-leanca</a>\n\nCont public (Telegram/rețele): Facebook <a href=\"https://www.facebook.com/IurieLeancaUE\">https://www.facebook.com/IurieLeancaUE</a>\n📎 Sursa: <a href=\"https://www.wikidata.org/wiki/Q58087\">Wikidata Q58087 (bază colaborativă)</a> · Wikidata\nℹ️ Wikidata e o bază colaborativă: confirmă dacă e aceeași persoană/organizație.\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
+   "stare": "asteapta",
+   "trimis": "2026-12-12T15:03+02:00",
+   "rec": {
+    "id": "A01-iurie-leanca",
+    "sursa_tip": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q58087",
+    "titlu_sursa": "Wikidata Q58087 (bază colaborativă)",
+    "verificat": true,
+    "camp": "cont",
+    "valoare": "https://www.facebook.com/IurieLeancaUE",
+    "cont": {
+     "platforma": "Facebook",
+     "nume": "IurieLeancaUE"
+    },
+    "cheie": "870e9345f8b2a4",
+    "gasit": "2026-12-11"
+   }
+  },
+  "p800024": {
+   "cheie": "139594dceb157f",
+   "msg": 279,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Valeriu Lazăr</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/A02-valeriu-lazar/\">A02-valeriu-lazar</a>\n\nLocul nașterii: <b>Mingir</b>\n📎 Sursa: <a href=\"https://www.wikidata.org/wiki/Q7911407\">Wikidata Q7911407 (bază colaborativă)</a> · Wikidata\nℹ️ Wikidata e o bază colaborativă: confirmă dacă e aceeași persoană/organizație.\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-12T15:03+02:00",
+   "rec": {
+    "id": "A02-valeriu-lazar",
+    "sursa_tip": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7911407",
+    "titlu_sursa": "Wikidata Q7911407 (bază colaborativă)",
+    "verificat": true,
+    "camp": "loc_nasterii",
+    "valoare": "Mingir",
+    "cheie": "139594dceb157f",
+    "gasit": "2026-12-11"
+   }
   }
  },
  "verificat_la": {
@@ -1934,7 +1993,8 @@
    "wikidata": "2026-12-09"
   },
   "34-ludmila-romanovscaia": {
-   "wikidata": "2026-12-09"
+   "wikidata": "2026-12-09",
+   "web": "2026-12-12"
   },
   "41-iurie-ciofu": {
    "wikidata": "2026-12-10",
@@ -2008,10 +2068,46 @@
   },
   "O10-partidul-fasm": {
    "wikidata": "2026-12-11"
+  },
+  "O30-rtr-moldova": {
+   "wikidata": "2026-12-12"
+  },
+  "45-inna-linnik": {
+   "wikidata": "2026-12-12"
+  },
+  "O13-fundatia-miron-sor": {
+   "wikidata": "2026-12-12"
+  },
+  "O16-media-resurse": {
+   "wikidata": "2026-12-12"
+  },
+  "O20-sync-solution": {
+   "wikidata": "2026-12-12"
+  },
+  "O23-organizatia-autonoma-necomerciala-centru": {
+   "wikidata": "2026-12-12"
+  },
+  "O27-partidul-regiunilor-din-moldova": {
+   "wikidata": "2026-12-12"
+  },
+  "O28-intreprinderea-mixta-uzina-topaz-s-a": {
+   "wikidata": "2026-12-12"
+  },
+  "O29-thermex-mld-s-r-l": {
+   "wikidata": "2026-12-12"
+  },
+  "02-arina-corsicova": {
+   "wikidata": "2026-12-12"
+  },
+  "08-mihail-vlah": {
+   "wikidata": "2026-12-12"
+  },
+  "11-dmitri-buimistru": {
+   "wikidata": "2026-12-12"
   }
  },
  "cost": {
-  "2026-12": 0.5393
+  "2026-12": 0.7088
  },
  "deep_jurnal": [
   {
@@ -2028,11 +2124,16 @@
    "zi": "2026-12-11",
    "id": "19-victor-petrov",
    "gasiri": 3
+  },
+  {
+   "zi": "2026-12-12",
+   "id": "34-ludmila-romanovscaia",
+   "gasiri": 1
   }
  ],
- "n": 800018,
- "ultima_rulare": "2026-12-11T15:03+02:00",
- "nota_zi": "2026-12-11",
+ "n": 800024,
+ "ultima_rulare": "2026-12-12T15:03+02:00",
+ "nota_zi": "2026-12-12",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -2045,6 +2146,18 @@
   "196": {
    "id": "20-grigore-caramalac",
    "zi": "2026-12-11"
+  },
+  "280": {
+   "id": "34-ludmila-romanovscaia",
+   "zi": "2026-12-12"
+  },
+  "281": {
+   "id": "O12-uniunea-populara-gagauziei",
+   "zi": "2026-12-12"
+  },
+  "282": {
+   "id": "O14-fundatia-ifavis",
+   "zi": "2026-12-12"
   }
  },
  "raspunsuri": [

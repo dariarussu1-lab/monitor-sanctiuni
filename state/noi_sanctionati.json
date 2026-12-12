@@ -1,6 +1,7 @@
 {
- "versiune": "20261211074833-con",
+ "versiune": "20261212074836-iah",
  "vazute": [
+  "NK-2cLzexx7sCiRmYABz6zuNb",
   "NK-4wQhmJRArjhhbnHnp7YoMN",
   "NK-5nntPTBzCLNFtE6GJHqs5C",
   "NK-7HcSXatXDdnwEDtnMp9DiK",
@@ -11,8 +12,10 @@
   "NK-C8ZSsqEGCf3HUj9MSCwYvc",
   "NK-CJEWnT36jJGiJk6GGZ3XRr",
   "NK-DYaPuMjLZjJuWxufocCYaz",
+  "NK-EZWBz9Trr9mKm2GBVy5uoW",
   "NK-F39GhEdWqXqkBbbJa8e6Po",
   "NK-Fv5GL3hKq8bTxwkivbCoT7",
+  "NK-HAyMX73wsUnv5w5vojLLY7",
   "NK-HQAR5MKnWwExdXWxnTMdyA",
   "NK-KLdy7Jzda3mTjqCN4dKTPW",
   "NK-KQsPeTSmCjpEgCdsXavbWA",
@@ -21,6 +24,7 @@
   "NK-Ppr7FoaG4WLq3TYNAsqbch",
   "NK-QjxCZxmVmGZjtYMAmRugYX",
   "NK-R7fyw3iLptD7y4Cq8UTwYz",
+  "NK-Rm8wy9W6pDrs54x5u34QWi",
   "NK-SU2gFyLKfC56MVjccFkRPF",
   "NK-UptKmdkDqBbMJrqNr6T4mo",
   "NK-WDRmBsfHtFpsJX8vCvoMpp",
@@ -34,6 +38,7 @@
   "NK-a6mKDUoc5McUunnNF8hkRD",
   "NK-agc2DngWqMMWbR9yxmabXv",
   "NK-ajJvvyr6rKq9eMYHv2pyo9",
+  "NK-cDohAnnWKTATniPZUhB8n4",
   "NK-cw6TVnA8avkxWGii2bUSTG",
   "NK-cyYGRysb3BrcpJeSAsu78V",
   "NK-dwo4BMHKjbC9v7hZKRbu4s",
@@ -2358,13 +2363,352 @@
    "rezultat": "O30-rtr-moldova",
    "word": "fise_word/Fisa_OSINT_O30_Rtr_Moldova.docx",
    "anuntat": true
+  },
+  "p900021": {
+   "id": "NK-KUVmgffv9i7ddsa5hKXZnR",
+   "msg": 268,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>NTV Moldova</b>, sancționată de <b>Canada</b> la 16.10.2023 (Moldova), în legătură cu includerea în lista sancțiunilor Canadei (programul Moldova), la 16 octombrie 2023, în baza regulamentului canadian privind Moldova, secțiunea „Part 2”.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx\">Canada — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-KUVmgffv9i7ddsa5hKXZnR/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-12T15:01+02:00",
+   "rec": {
+    "id": "NK-KUVmgffv9i7ddsa5hKXZnR",
+    "tip": "organizatie",
+    "baza_md": "țară",
+    "nume": "NTV Moldova",
+    "nume_lista": [
+     "NTV Moldova"
+    ],
+    "alias": [],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "Global Affairs Canada",
+      "program": "Moldova",
+      "motiv": "Part 2",
+      "prevederi": "",
+      "data": "2023-10-16",
+      "sfarsit": "",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng",
+      "seturi": [
+       "ca_dfatd_sema_sanctions"
+      ],
+      "jurisdictii": [
+       "Canada"
+      ],
+      "oficial": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Canada",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx",
+      "set": "ca_dfatd_sema_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2023-10-16",
+    "ultima_desemnare": "2023-10-16",
+    "vazut_prima_data": "2024-08-06",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-KUVmgffv9i7ddsa5hKXZnR/",
+    "ro": {
+     "nume_ro": "NTV Moldova",
+     "gen": "organizatie",
+     "in_legatura_cu": "includerea în lista sancțiunilor Canadei (programul Moldova), la 16 octombrie 2023, în baza regulamentului canadian privind Moldova, secțiunea „Part 2”",
+     "motivare_ro": "",
+     "rezumat": "NTV Moldova este o organizație inclusă de Global Affairs Canada în lista de sancțiuni a programului Moldova, la 16 octombrie 2023. Lista oficială nu conține o motivare detaliată.",
+     "categorie": "Desemnare Canada (Moldova)",
+     "descriere": "Organizație cu denumirea NTV Moldova; datele primite nu conțin alte detalii despre activitate."
+    }
+   }
+  },
+  "p900022": {
+   "id": "NK-UptKmdkDqBbMJrqNr6T4mo",
+   "msg": 269,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Accent TV</b>, sancționată de <b>Canada</b> la 16.10.2023 (Moldova), în legătură cu includerea pe lista sancțiunilor Canadei din cadrul programului pentru Moldova, la 16 octombrie 2023.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx\">Canada — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-UptKmdkDqBbMJrqNr6T4mo/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-12T15:01+02:00",
+   "rec": {
+    "id": "NK-UptKmdkDqBbMJrqNr6T4mo",
+    "tip": "organizatie",
+    "baza_md": "țară",
+    "nume": "Accent TV",
+    "nume_lista": [
+     "Accent TV"
+    ],
+    "alias": [],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "Global Affairs Canada",
+      "program": "Moldova",
+      "motiv": "Part 2",
+      "prevederi": "",
+      "data": "2023-10-16",
+      "sfarsit": "",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng",
+      "seturi": [
+       "ca_dfatd_sema_sanctions"
+      ],
+      "jurisdictii": [
+       "Canada"
+      ],
+      "oficial": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Canada",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx",
+      "set": "ca_dfatd_sema_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2023-10-16",
+    "ultima_desemnare": "2023-10-16",
+    "vazut_prima_data": "2024-08-06",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-UptKmdkDqBbMJrqNr6T4mo/",
+    "ro": {
+     "nume_ro": "Accent TV",
+     "gen": "organizatie",
+     "in_legatura_cu": "includerea pe lista sancțiunilor Canadei din cadrul programului pentru Moldova, la 16 octombrie 2023",
+     "motivare_ro": "",
+     "rezumat": "Accent TV este o entitate inclusă de Global Affairs Canada pe lista sancțiunilor din programul pentru Moldova, la 16 octombrie 2023. Lista oficială nu conține o motivare detaliată.",
+     "categorie": "Desemnare Canada (Moldova)",
+     "descriere": "Organizație cu legătură cu Republica Moldova, indicată în listă la nivel de țară; datele primite nu oferă alte detalii despre activitate"
+    }
+   }
+  },
+  "p900023": {
+   "id": "NK-YFyRPaCcn4yeu9LsLiXc6n",
+   "msg": 270,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Perviy Kanal in Moldova</b>, sancționată de <b>Canada</b> la 16.10.2023 (Moldova), în legătură cu programul de sancțiuni al Canadei referitor la Moldova, în care figurează de la 16 octombrie 2023.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx\">Canada — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-YFyRPaCcn4yeu9LsLiXc6n/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-12T15:01+02:00",
+   "rec": {
+    "id": "NK-YFyRPaCcn4yeu9LsLiXc6n",
+    "tip": "organizatie",
+    "baza_md": "țară",
+    "nume": "Perviy Kanal in Moldova",
+    "nume_lista": [
+     "Perviy Kanal in Moldova"
+    ],
+    "alias": [
+     "First in Moldova or Perviy Kanal Moldova or Primul Kanal Moldova or First Channel Moldova or Primul in Moldova"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "Global Affairs Canada",
+      "program": "Moldova",
+      "motiv": "Part 2",
+      "prevederi": "",
+      "data": "2023-10-16",
+      "sfarsit": "",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng",
+      "seturi": [
+       "ca_dfatd_sema_sanctions"
+      ],
+      "jurisdictii": [
+       "Canada"
+      ],
+      "oficial": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Canada",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx",
+      "set": "ca_dfatd_sema_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2023-10-16",
+    "ultima_desemnare": "2023-10-16",
+    "vazut_prima_data": "2024-08-06",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-YFyRPaCcn4yeu9LsLiXc6n/",
+    "ro": {
+     "nume_ro": "Perviy Kanal in Moldova",
+     "gen": "organizatie",
+     "in_legatura_cu": "programul de sancțiuni al Canadei referitor la Moldova, în care figurează de la 16 octombrie 2023",
+     "motivare_ro": "",
+     "rezumat": "Perviy Kanal in Moldova (cunoscut și ca Primul în Moldova) figurează pe lista de sancțiuni a Canadei privind Moldova, publicată de Global Affairs Canada la 16 octombrie 2023.",
+     "categorie": "Desemnare Canada (Moldova)",
+     "descriere": "Entitate (organizație) cunoscută și sub denumirile First in Moldova, Perviy Kanal Moldova, Primul Kanal Moldova, First Channel Moldova și Primul in Moldova"
+    }
+   }
+  },
+  "p900024": {
+   "id": "NK-gagJ4646sGSWP2cetGsh4p",
+   "msg": 271,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Orhei TV</b>, sancționată de <b>Canada</b> la 16.10.2023 (Moldova), în legătură cu includerea pe lista sancțiunilor Canadei, în programul „Moldova”, la 16 octombrie 2023.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx\">Canada — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-gagJ4646sGSWP2cetGsh4p/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-12T15:01+02:00",
+   "rec": {
+    "id": "NK-gagJ4646sGSWP2cetGsh4p",
+    "tip": "organizatie",
+    "baza_md": "țară",
+    "nume": "Orhei TV",
+    "nume_lista": [
+     "Orhei TV"
+    ],
+    "alias": [
+     "Televiziunea Orhei"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "Global Affairs Canada",
+      "program": "Moldova",
+      "motiv": "Part 2",
+      "prevederi": "",
+      "data": "2023-10-16",
+      "sfarsit": "",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng",
+      "seturi": [
+       "ca_dfatd_sema_sanctions"
+      ],
+      "jurisdictii": [
+       "Canada"
+      ],
+      "oficial": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Canada",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx",
+      "set": "ca_dfatd_sema_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2023-10-16",
+    "ultima_desemnare": "2023-10-16",
+    "vazut_prima_data": "2024-08-06",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-gagJ4646sGSWP2cetGsh4p/",
+    "ro": {
+     "nume_ro": "Orhei TV",
+     "gen": "organizatie",
+     "in_legatura_cu": "includerea pe lista sancțiunilor Canadei, în programul „Moldova”, la 16 octombrie 2023",
+     "motivare_ro": "",
+     "rezumat": "Orhei TV (alias Televiziunea Orhei) figurează pe lista sancțiunilor Canadei, program „Moldova”, publicată de Global Affairs Canada, cu data de 16 octombrie 2023. Lista nu oferă o motivare detaliată.",
+     "categorie": "Desemnare Canada (Moldova)",
+     "descriere": "Organizație media, cunoscută și sub numele Televiziunea Orhei; datele primite nu oferă alte detalii despre activitate."
+    }
+   }
+  },
+  "p900025": {
+   "id": "ca-sema-d5ff086b22ead1237b9c61ebdfb054b9435d6cef",
+   "msg": 272,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>TV6</b>, sancționată de <b>Canada</b> la 16.10.2023 (Moldova), în legătură cu includerea pe lista Canadei de sancțiuni aferentă regimului Moldova (Partea 2), potrivit Global Affairs Canada, la 16 octombrie 2023.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx\">Canada — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/ca-sema-d5ff086b22ead1237b9c61ebdfb054b9435d6cef/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-12T15:01+02:00",
+   "rec": {
+    "id": "ca-sema-d5ff086b22ead1237b9c61ebdfb054b9435d6cef",
+    "tip": "organizatie",
+    "baza_md": "țară",
+    "nume": "TV6",
+    "nume_lista": [
+     "TV6"
+    ],
+    "alias": [],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "Global Affairs Canada",
+      "program": "Moldova",
+      "motiv": "Part 2",
+      "prevederi": "",
+      "data": "2023-10-16",
+      "sfarsit": "",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng",
+      "seturi": [
+       "ca_dfatd_sema_sanctions"
+      ],
+      "jurisdictii": [
+       "Canada"
+      ],
+      "oficial": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Canada",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx",
+      "set": "ca_dfatd_sema_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2023-10-16",
+    "ultima_desemnare": "2023-10-16",
+    "vazut_prima_data": "2024-08-06",
+    "opensanctions": "https://www.opensanctions.org/entities/ca-sema-d5ff086b22ead1237b9c61ebdfb054b9435d6cef/",
+    "ro": {
+     "nume_ro": "TV6",
+     "gen": "organizatie",
+     "in_legatura_cu": "includerea pe lista Canadei de sancțiuni aferentă regimului Moldova (Partea 2), potrivit Global Affairs Canada, la 16 octombrie 2023",
+     "motivare_ro": "",
+     "rezumat": "TV6 figurează pe lista de sancțiuni a Canadei (program Moldova), publicată de Global Affairs Canada, cu data de 16 octombrie 2023. Lista nu oferă o motivare detaliată.",
+     "categorie": "Desemnare Canada (Moldova)",
+     "descriere": "Organizație; în date apare doar cu numele TV6, cu mențiunea „țară” la baza din Republica Moldova, fără alte detalii."
+    }
+   }
   }
  },
  "cost": {
-  "2026-12": 0.1838
+  "2026-12": 0.2129
  },
- "n": 900020,
- "ramase": 24,
- "ultima_rulare": "2026-12-11T15:01+02:00",
- "nota_zi": "2026-12-11"
+ "n": 900025,
+ "ramase": 19,
+ "ultima_rulare": "2026-12-12T15:01+02:00",
+ "nota_zi": "2026-12-12"
 }
