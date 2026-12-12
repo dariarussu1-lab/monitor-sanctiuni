@@ -618,7 +618,8 @@
   "f520aa61e117bd",
   "c391a10abce801",
   "231a8b8a667129",
-  "139594dceb157f"
+  "139594dceb157f",
+  "870e9345f8b2a4"
  ],
  "propuneri": {
   "p800001": {
@@ -1932,7 +1933,7 @@
    "cheie": "870e9345f8b2a4",
    "msg": 278,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Iurie Leancă</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/A01-iurie-leanca/\">A01-iurie-leanca</a>\n\nCont public (Telegram/rețele): Facebook <a href=\"https://www.facebook.com/IurieLeancaUE\">https://www.facebook.com/IurieLeancaUE</a>\n📎 Sursa: <a href=\"https://www.wikidata.org/wiki/Q58087\">Wikidata Q58087 (bază colaborativă)</a> · Wikidata\nℹ️ Wikidata e o bază colaborativă: confirmă dacă e aceeași persoană/organizație.\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-12T15:03+02:00",
    "rec": {
     "id": "A01-iurie-leanca",
@@ -1948,7 +1949,9 @@
     },
     "cheie": "870e9345f8b2a4",
     "gasit": "2026-12-11"
-   }
+   },
+   "decis": "2026-12-12T15:06+02:00",
+   "de": "Purple_venom"
   },
   "p800024": {
    "cheie": "139594dceb157f",

@@ -781,7 +781,22 @@
  },
  "A01-iurie-leanca": {
   "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
-  "conturi": []
+  "conturi": [
+   {
+    "platforma": "Facebook",
+    "nume": "IurieLeancaUE",
+    "url": "https://www.facebook.com/IurieLeancaUE",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "dovada": "Indicat de Wikidata Q58087 (bază colaborativă); aprobat de utilizatoare la 12.12.2026.",
+    "surse": [
+     {
+      "titlu": "Wikidata Q58087 (bază colaborativă)",
+      "url": "https://www.wikidata.org/wiki/Q58087"
+     }
+    ]
+   }
+  ]
  },
  "A02-valeriu-lazar": {
   "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, Wikipedia). Lipsa din registru nu înseamnă că nu există conturi.",
