@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 12.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 12.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-12 | telegram (neverificat) | [‼️ Ilia Uzun a criticat rezultatele votului din Găgăuzia și a explicat motivele deciziei sale](https://t.me/mirgagauzia/23328) | Telegram · Мир Гагаузии | — |
 | 2026-12-11 | stire | [„Așa se formează majoritatea în Adunarea Populară a Găgăuziei”: Dudnic nu a reușit să plece din Chișinău după un control suplimentar la aeroport](https://mlive.md/2026/12/asa-se-formeaza-majoritatea-in-adunarea-populara-a-gagauziei-dudnic-nu-a-reusit-sa-plece-din-chisinau-dupa-un-control-suplimentar-la-aeroport/) | Mlive.md | — |
 | 2026-12-11 | telegram (neverificat) | [Alexandr Stoianoglo va depune jurământul și va prelua astăzi funcția de bașcan al Găgăuziei.](https://t.me/nokta_live/57619) | Telegram · Nokta | — |
 | 2026-12-11 | stire | [VIDEO Președintele Adunării Populare a Găgăuziei: A venit timpul să depășim tensiunile și să avem un dialog constructiv](https://realitatea.md/video-presedintele-adunarii-populare-a-gagauziei-a-venit-timpul-sa-depasim-tensiunile-si-sa-avem-un-dialog-constructiv/) | Realitatea.md | — |

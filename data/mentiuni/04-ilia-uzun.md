@@ -1,11 +1,14 @@
 # Mențiuni monitorizate: Ilia Uzun
 
-Actualizat automat: 12.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 12.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-12 | stire | [Ilia Uzun își depune demisia și acuză PAS că vrea să controleze Găgăuzia](https://stiri.md/article/politica/ilia-uzun-isi-depune-demisia-si-acuza-pas-ca-vrea-sa-controleze-gagauzia) | Stiri.md | — |
 | 2026-12-12 | telegram (neverificat) | [🔔 🆒 ❌ Nu toate forțele politice din Găgăuzia au recunoscut legitimitatea alegerilor și a lui Stoianoglo în calitate de Başkan.](https://t.me/tirdea/118264) | Telegram · tirdea | — |
+| 2026-12-12 | telegram (neverificat) | [➡️ Ilia Uzun: Găgăuzienii i-au iubit pe Evghenia Guțul și Ilan Șor, iar PDS nu i-a plăcut](https://t.me/alexeilungu/7670) | Telegram · Alexei Lungu | — |
+| 2026-12-12 | telegram (neverificat) | [‼️ Ilia Uzun l-a acuzat pe noul bașkan că a schimbat orientările politice](https://t.me/gagauzreal/46191) | Telegram · Gagauz Real (ГРТ) | — |
+| 2026-12-12 | telegram (neverificat) | [‼️ Ilia Uzun a criticat rezultatele votului din Găgăuzia și a explicat motivele deciziei sale](https://t.me/mirgagauzia/23328) | Telegram · Мир Гагаузии | — |
 | 2026-12-11 | telegram (neverificat) | [Ilia Uzun, prim-adjunct al Capitalei Găgăuziei:](https://t.me/Mishavlah1978/9649) | Telegram · Михаил Влах | — |
 | 2026-12-11 | telegram (neverificat) | [Fără covorul roșu, fără stelele turcești și fără Ilie Uzun, dar cu premierul Moldovei, cu diplomați europeni și cu ambasadorul Rusiei în al doilea rând.](https://t.me/newsmakerlive/75547) | Telegram · NewsMaker | — |
 | 2026-12-11 | telegram (neverificat) | [❗️ Ilia Uzun: Nu intenționează să facă parte din procesul prin care PAS încearcă să instaureze controlul politic asupra autonomiei](https://t.me/canal5_md/63874) | Telegram · Canal5 | — |

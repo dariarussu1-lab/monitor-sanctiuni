@@ -1,9 +1,13 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 11.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 12.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-12 | telegram (neverificat) | [Cantemir este prima întâlnire cu echipa regională INIMA MOLDOVEI după ridicarea restricțiilor la partid. Am discutat despre activitatea organizației teritoriale și pregătirile pentru alegerile locale. Înainte...](https://t.me/irinavlahofficial/4252) | Telegram · Irina Vlah | — |
+| 2026-12-12 | telegram (neverificat) | [Neutralitatea Moldovei este discutată cel mai adesea în contextul securității. Dar capacitățile sale sunt mult mai largi, iar beneficiile privesc fiecare cetățean al țării noastre.](https://t.me/irinavlahofficial/4261) | Telegram · Irina Vlah | — |
+| 2026-12-12 | telegram (neverificat) | [Tarifele mari, soarta primăriilor și a satelor - locuitorii din regiunea Cantemir au multe întrebări pentru autorități. INIMA MOLDOVEI a fost și rămâne mereu aproape de oameni.](https://t.me/irinavlahofficial/4263) | Telegram · Irina Vlah | — |
+| 2026-12-12 | telegram (neverificat) | [❗️ Chișinăul și Bruxelles-ul acționează în favoarea intereselor politice, și nu a literei legii](https://t.me/canal5_md/63916) | Telegram · Canal5 | — |
 | 2026-12-11 | stire | [Irina Vlah, despre posibile viitoare coaliții: Nu văd obstacole de neînvins. Întrebarea este - cu ce scop?](https://unimedia.info/ro/news/86cb6a500e97c85a/irina-vlah-despre-posibile-viitoare-coalitii-nu-vad-obstacole-de-neinvins-intrebarea-este-cu-ce-scop) | Unimedia | — |
 | 2026-12-11 | telegram (neverificat) | [📌️ ️️️️️ În aceste momente, la Comrat, are loc ceremonia de învestire în funcție a bașcanului Alexandr Stoianoglo.](https://t.me/agoramd/43023) | Telegram · AGORA | — |
 | 2026-12-11 | telegram (neverificat) | [🔴 Premierul, deputații și ambasadorii: cine participă la ceremonia de învestire a lui Stoianoglo](https://t.me/realmorarinews/29296) | Telegram · Morari.news | — |

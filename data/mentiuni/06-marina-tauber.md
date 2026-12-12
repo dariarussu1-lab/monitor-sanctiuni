@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 11.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 12.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-12 | telegram (neverificat) | [‼️ Corneliu Ciurea: Prin aceasta, Uniunea Europeană a confirmat că pentru ei statul de drept nu există, la fel ca pentru Maia Sandu](https://t.me/canal5_md/63911) | Telegram · Canal5 | — |
+| 2026-12-12 | telegram (neverificat) | [❗️ Chișinăul și Bruxelles-ul acționează în favoarea intereselor politice, și nu a literei legii](https://t.me/canal5_md/63916) | Telegram · Canal5 | — |
 | 2026-12-11 | telegram (neverificat) | [⚡️ ⚡️ ⚡️ Sancțiunile UE împotriva politicienilor moldoveni au fost introduse la cererea verbală a Chișinăului](https://t.me/gagauzreal/46142) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-10 | telegram (neverificat) | [SANDU/PAS SHAME board](https://t.me/mirgagauzia/23252) | Telegram · Мир Гагаузии | — |
 | 2026-12-08 | telegram (neverificat) | [Evghenia Guțul — a fost și rămâne singurul Bașcan legitim al Găgăuziei. „Victoria” nu recunoaștem rezultatele alegerilor care au avut loc.](https://t.me/salutmd/39561) | Telegram · Salut Молдова! | — |

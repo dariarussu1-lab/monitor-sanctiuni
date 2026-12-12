@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 11.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 12.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-12 | telegram (neverificat) | [Lider PACE G.CAVCALIUC a fixat o fotografie](https://t.me/CAVCALIUC/5240) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-11 | stire | [Fostul polițist Gheorghe Cavcaliuc și-a găsit un nou domeniu de activitate în Marea Britanie](https://noi.md/md/societate/fostul-politist-gheorghe-cavcaliuc-si-a-gasit-un-nou-domeniu-de-activitate-in-marea-britanie) | noi.md | — |
 | 2026-12-11 | telegram (neverificat) | [Asta-i ediția emisiunii Gonța Media, Ora Diasporei, SUA, 11.XII.2026](https://t.me/CAVCALIUC/5233) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-11 | telegram (neverificat) | [⚡️ ⚡️ ⚡️ Sancțiunile UE împotriva politicienilor moldoveni au fost introduse la cererea verbală a Chișinăului](https://t.me/gagauzreal/46142) | Telegram · Gagauz Real (ГРТ) | — |

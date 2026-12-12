@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Alexei Lungu
 
-Actualizat automat: 11.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 12.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-12 | telegram (neverificat) | [➡️ Ilia Uzun: Găgăuzienii i-au iubit pe Evghenia Guțul și Ilan Șor, iar PDS nu i-a plăcut](https://t.me/alexeilungu/7670) | Telegram · Alexei Lungu | — |
 | 2026-12-11 | telegram (neverificat) | [Moldova a acceptat oficial să devină un cap de pod militar pentru UE și NATO!](https://t.me/alexeilungu/7664) | Telegram · Alexei Lungu | — |
 | 2026-12-10 | telegram (neverificat) | [Peste 60 de milioane de lei moldovenești – acesta este prejudiciul estimat în cadrul scandalului de corupție izbucnit în jurul achizițiilor Ministerului Apărării. O adevărată sursă…](https://t.me/alexeilungu/7649) | Telegram · Alexei Lungu | — |
 | 2026-12-10 | telegram (neverificat) | [Curtea Supremă de Justiție a examinat recursul Mitropoliei Moldovei și a menținut în vigoare hotărârea Curții de Apel din 5 aprilie 2023, anulând astfel definitiv două contracte în…](https://t.me/alexeilungu/7663) | Telegram · Alexei Lungu | — |
