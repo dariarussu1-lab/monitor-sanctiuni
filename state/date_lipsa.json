@@ -614,7 +614,8 @@
   "0d21f13cd7dcd8",
   "4289727d523b45",
   "2a06e187f1791f",
-  "3b705e2a735ebf"
+  "3b705e2a735ebf",
+  "f520aa61e117bd"
  ],
  "propuneri": {
   "p800001": {
@@ -1836,7 +1837,7 @@
    "cheie": "f520aa61e117bd",
    "msg": 274,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Ilan Șor</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/01-ilan-sor/\">01-ilan-sor</a>\n\nLink mort → copie arhivată:\n• mort: https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf\n• arhivat: <a href=\"https://web.archive.org/web/20261115110212/https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf\">https://web.archive.org/web/20261115110212/https://www.fincen.gov/system/files/2026-11/MEX</a>\n📎 Sursa: <a href=\"https://web.archive.org/web/20261115110212/https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf\">Internet Archive (Wayback Machine)</a> · Wayback\n\nLa „Aprob”, se adaugă pe site în toate fișierele în care apare linkul.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-12T15:03+02:00",
    "rec": {
     "id": "01-ilan-sor",
@@ -1852,7 +1853,9 @@
     ],
     "cheie": "f520aa61e117bd",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-12T15:05+02:00",
+   "de": "Purple_venom"
   },
   "p800020": {
    "cheie": "c391a10abce801",
