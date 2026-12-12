@@ -615,7 +615,8 @@
   "4289727d523b45",
   "2a06e187f1791f",
   "3b705e2a735ebf",
-  "f520aa61e117bd"
+  "f520aa61e117bd",
+  "c391a10abce801"
  ],
  "propuneri": {
   "p800001": {
@@ -1862,7 +1863,7 @@
    "cheie": "c391a10abce801",
    "msg": 275,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Iurie Ciofu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/41-iurie-ciofu/\">41-iurie-ciofu</a>\n\nLocul nașterii: <b>Tulcin (Тульчин)</b>\n📎 Sursa: <a href=\"https://m.ok.ru/iury.chofu\">Юрий Чофу</a> · Claude + web\n<i>„Юрий Чофу. 71 years old. Place of birth - Тульчин.”</i>\n⚠️ Pagina sursei nu a putut fi deschisă automat (sau nu conține citatul): verifică linkul înainte de „Aprob”.\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-12T15:03+02:00",
    "rec": {
     "id": "41-iurie-ciofu",
@@ -1876,7 +1877,9 @@
     "pagina_deschisa": true,
     "cheie": "c391a10abce801",
     "gasit": "2026-12-10"
-   }
+   },
+   "decis": "2026-12-12T15:06+02:00",
+   "de": "Purple_venom"
   },
   "p800021": {
    "cheie": "231a8b8a667129",
