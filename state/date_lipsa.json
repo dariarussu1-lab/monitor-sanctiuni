@@ -617,7 +617,8 @@
   "3b705e2a735ebf",
   "f520aa61e117bd",
   "c391a10abce801",
-  "231a8b8a667129"
+  "231a8b8a667129",
+  "139594dceb157f"
  ],
  "propuneri": {
   "p800001": {
@@ -1953,7 +1954,7 @@
    "cheie": "139594dceb157f",
    "msg": 279,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Valeriu Lazăr</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/A02-valeriu-lazar/\">A02-valeriu-lazar</a>\n\nLocul nașterii: <b>Mingir</b>\n📎 Sursa: <a href=\"https://www.wikidata.org/wiki/Q7911407\">Wikidata Q7911407 (bază colaborativă)</a> · Wikidata\nℹ️ Wikidata e o bază colaborativă: confirmă dacă e aceeași persoană/organizație.\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-12T15:03+02:00",
    "rec": {
     "id": "A02-valeriu-lazar",
@@ -1965,7 +1966,9 @@
     "valoare": "Mingir",
     "cheie": "139594dceb157f",
     "gasit": "2026-12-11"
-   }
+   },
+   "decis": "2026-12-12T15:06+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
