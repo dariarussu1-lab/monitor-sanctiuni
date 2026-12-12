@@ -619,7 +619,8 @@
   "c391a10abce801",
   "231a8b8a667129",
   "139594dceb157f",
-  "870e9345f8b2a4"
+  "870e9345f8b2a4",
+  "8ca58103516f97"
  ],
  "propuneri": {
   "p800001": {
@@ -1915,7 +1916,7 @@
    "cheie": "8ca58103516f97",
    "msg": 277,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Iurie Leancă</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/A01-iurie-leanca/\">A01-iurie-leanca</a>\n\nLocul nașterii: <b>Cimișlia</b>\n📎 Sursa: <a href=\"https://www.wikidata.org/wiki/Q58087\">Wikidata Q58087 (bază colaborativă)</a> · Wikidata\nℹ️ Wikidata e o bază colaborativă: confirmă dacă e aceeași persoană/organizație.\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-12T15:03+02:00",
    "rec": {
     "id": "A01-iurie-leanca",
@@ -1927,7 +1928,9 @@
     "valoare": "Cimișlia",
     "cheie": "8ca58103516f97",
     "gasit": "2026-12-11"
-   }
+   },
+   "decis": "2026-12-12T15:06+02:00",
+   "de": "Purple_venom"
   },
   "p800023": {
    "cheie": "870e9345f8b2a4",
