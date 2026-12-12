@@ -1,12 +1,13 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 12.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 12.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-11 | stire | [„Așa se formează majoritatea în Adunarea Populară a Găgăuziei”: Dudnic nu a reușit să plece din Chișinău după un control suplimentar la aeroport](https://mlive.md/2026/12/asa-se-formeaza-majoritatea-in-adunarea-populara-a-gagauziei-dudnic-nu-a-reusit-sa-plece-din-chisinau-dupa-un-control-suplimentar-la-aeroport/) | Mlive.md | — |
 | 2026-12-11 | telegram (neverificat) | [Alexandr Stoianoglo va depune jurământul și va prelua astăzi funcția de bașcan al Găgăuziei.](https://t.me/nokta_live/57619) | Telegram · Nokta | — |
 | 2026-12-11 | stire | [VIDEO Președintele Adunării Populare a Găgăuziei: A venit timpul să depășim tensiunile și să avem un dialog constructiv](https://realitatea.md/video-presedintele-adunarii-populare-a-gagauziei-a-venit-timpul-sa-depasim-tensiunile-si-sa-avem-un-dialog-constructiv/) | Realitatea.md | — |
+| 2026-12-11 | stire | [CEC prezintă profilul candidaților la alegerile din Găgăuzia. Cine sunt cei care vor să ajungă în Adunarea Populară și la funcția de bașcan](https://www.anticoruptie.md/ro/post_show/stiri/cec-prezinta-profilul-candidatilor-la-alegerile-din-gagauzia-cine-sunt-cei-care-vor-sa-ajunga-in-adunarea-populara-si-la-functia-de-bascan) | ANTICORUPTIE.MD | — |
 | 2026-12-10 | stire | [Alegerile pentru Adunarea Populară a Găgăuziei, validate. Noul legislativ regional se va întruni până pe 29 decembrie](https://moldova1.md/p/92373/alegerile-pentru-adunarea-populara-a-gagauziei-validate-noul-legislativ-regional-se-va-intruni-pana-pe-29-decembrie) | Moldova 1 | — |
 | 2026-12-10 | stire | [Când va fi ales președintele Adunării Populare a Găgăuziei și ce riscă eșecul votului](https://nokta.md/kogda-vyberut-spikera-narodnogo-sobraniya-gagauzii-i-chem-grozit-proval-golosovaniya/) | Nokta.md | — |
 | 2026-12-10 | telegram (neverificat) | [💵 Salarii mai mari pentru bugetari de la 1 ianuarie 2027: Parlamentul a dat undă verde majorărilor. Peste 172.000 de angajați din sectorul public vor beneficia de o creștere medie …](https://t.me/Redactia_MD/24716) | Telegram · Redactia.md | — |

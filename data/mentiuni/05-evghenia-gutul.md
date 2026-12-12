@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 11.12.2026 22:58. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 12.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-12 | stire | [(VIDEO) Stoianoglo – nu Guțul, Transnistria pictează o prezență la vot, cu Nosatîi n-au împărțit? / „Discuție” cu Ecaterina Dubasova](https://newsmaker.md/ru/stoyanoglo-ne-guczul-pridnestrove-risuet-yavku-s-nosatym-ne-podelilis-razborka) | NewsMaker.md | — |
+| 2026-12-12 | telegram (neverificat) | [🔔 🆒 ❌ Nu toate forțele politice din Găgăuzia au recunoscut legitimitatea alegerilor și a lui Stoianoglo în calitate de Başkan.](https://t.me/tirdea/118264) | Telegram · tirdea | — |
 | 2026-12-11 | telegram (neverificat) | ["Ultimii ani au fost grei în relațiile dintre Chișinău și Comrat - trebuie să recunoaștem toate acestea. Trebuie să învățăm lecții din această perioadă. Vreau să spun foarte clar: nu m...](https://t.me/newsmakerlive/75531) | Telegram · NewsMaker | — |
 | 2026-12-11 | telegram (neverificat) | [Autonomia presupune independență în luarea deciziilor și responsabilitate față de cetățenii săi - premierul Vasile Tofan la ceremonia de inaugurare a Bașcanului Găgăuziei.](https://t.me/rusputnikmd_2/53510) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-11 | telegram (neverificat) | [🔔 🔥 ❌ Ambasadorul UE în Republica Moldova, care a participat la ceremonia de inaugurare a Bașcanului Găgăuziei, a salutat declarațiile lui Alexandr Stoianoglo și prim-ministrului Vasile Tofan despre…](https://t.me/tirdea/118237) | Telegram · tirdea | — |

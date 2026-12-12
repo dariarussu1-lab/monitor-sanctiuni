@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "7f8bb776c8aa",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-12 05:18 UTC",
+ "_actualizat": "2026-12-12 10:20 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1253,6 +1253,15 @@
   ],
   "narative": []
  },
+ "https://newsmaker.md/ru/stoyanoglo-ne-guczul-pridnestrove-risuet-yavku-s-nosatym-ne-podelilis-razborka": {
+  "ton": "neg",
+  "incredere": 0.55,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://newsmaker.md/ru/video-sandu-jdet-zaprosa-guczul-o-pomilovanii-v-kishineve-slyshen-golos-moskvybelous-nachala-s-falstarta": {
   "ton": "neu",
   "incredere": 0.8,
@@ -2240,6 +2249,16 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău",
    "Promovarea narativelor pro-Kremlin"
+  ]
+ },
+ "https://stiri.md/article/politica/ilia-uzun-isi-depune-demisia-si-acuza-pas-ca-vrea-sa-controleze-gagauzia": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://stiri.md/article/politica/irina-vlah-despre-stoianoglo-noul-bascan-are-de-infruntat-provocari-mult-mai-mari": {
@@ -4174,6 +4193,33 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118249": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Militar",
+   "Accidente/contravenții"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118258": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118264": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -4932,6 +4978,15 @@
   "subiecte": [
    "corupție",
    "procesual-penal"
+  ],
+  "narative": []
+ },
+ "https://www.anticoruptie.md/ro/post_show/stiri/cec-prezinta-profilul-candidatilor-la-alegerile-din-gagauzia-cine-sunt-cei-care-vor-sa-ajunga-in-adunarea-populara-si-la-functia-de-bascan": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
   ],
   "narative": []
  },
