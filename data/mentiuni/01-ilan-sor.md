@@ -1,12 +1,13 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 12.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 13.12.2026 07:17. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-12 | telegram (neverificat) | [➡️ Ilia Uzun: Găgăuzienii i-au iubit pe Evghenia Guțul și Ilan Șor, iar PDS nu i-a plăcut](https://t.me/alexeilungu/7670) | Telegram · Alexei Lungu | — |
 | 2026-12-12 | telegram (neverificat) | [‼️ Corneliu Ciurea: Prin aceasta, Uniunea Europeană a confirmat că pentru ei statul de drept nu există, la fel ca pentru Maia Sandu](https://t.me/canal5_md/63911) | Telegram · Canal5 | — |
 | 2026-12-12 | telegram (neverificat) | [❗️ Chișinăul și Bruxelles-ul acționează în favoarea intereselor politice, și nu a literei legii](https://t.me/canal5_md/63916) | Telegram · Canal5 | — |
+| 2026-12-12 | stire | [Documente scurse din A7, firma lui Ilan Șor: cum încearcă Rusia să atragă Africa în rețeaua sa de plăți care ocolește Occidentul](https://www.antena3.ro/externe/documente-scurse-din-a7-firma-lui-ilan-sor-cum-incearca-rusia-sa-atraga-africa-in-reteaua-sa-de-plati-care-ocoleste-occidentul-813939.html) | Antena 3 | — |
 | 2026-12-11 | stire | [Digestul de dimineață al „SP”: antipremiul lui Șor, declarația ZEL și numirea în Bălți](https://esp.md/ru/kaleydoskop/2026/12/11/utrenniy-daydzhest-sp-antipremiya-shoru-zayavlenie-sez-i-naznachenie-v-belcah) | СП - Бельцкий независимый портал | — |
 | 2026-12-11 | telegram (neverificat) | [⚡️ ⚡️ ⚡️ Sancțiunile UE împotriva politicienilor moldoveni au fost introduse la cererea verbală a Chișinăului](https://t.me/gagauzreal/46142) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-11 | stire | [DOC// A vrut să-și cumpere un aliat cu bani grei. Ilan Șor, din nou pe banca acuzaților](https://www.anticoruptie.md/ro/post_show/dosare/doc-a-vrut-sa-si-cumpere-un-aliat-cu-bani-grei-ilan-sor-din-nou-pe-banca-acuzatilor) | ANTICORUPTIE.MD | — |
