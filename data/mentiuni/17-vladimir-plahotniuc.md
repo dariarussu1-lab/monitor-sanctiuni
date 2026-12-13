@@ -1,10 +1,13 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 13.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 13.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-13 | telegram (neverificat) | [🚨 „Funcționarii trebuie să aibă mai mult curaj, iar cetățenii să nu se teamă să-și exprime opiniile!”](https://t.me/rodicacravcenco7zile/5580) | Telegram · Rodica Cravcenco (7zile) | — |
+| 2026-12-13 | telegram (neverificat) | [Astăzi la Chișinău are loc un protest împotriva consiliului PAS și a majorărilor de tarife.](https://t.me/tirdea/118301) | Telegram · tirdea | — |
+| 2026-12-13 | telegram (neverificat) | [Mocanu a vorbit despre posibila falsificare a probelor în dosarul Plahotniuc](https://t.me/PointNews/98454) | Telegram · Point.md | — |
+| 2026-12-12 | stire | [Ceban: Chirtoacă a fost de acord cu Plahotniuc în privința susținerii la alegerile locale, dar nu vor reuși](https://evedomosti.md/news/cheban-kirtoake-dogovorilsya-s-plahotnyukom-o-podderzhke-na) | Молдавские Ведомости | — |
 | 2026-12-11 | stire | [Fost judecător la CEDO, după ultimele declarații pe dosarul Plahotniuc: „Problema unor magistrați e că le dai probe, iar ei le ignoră”](https://unimedia.info/ro/news/e2c64b64795fcbca/fost-judecator-la-cedo-dupa-ultimele-declaratii-pe-dosarul-plahotniuc-problema-unor-magistrati-e-ca-le-dai-probe-iar-ei-le-ignora.html) | Unimedia | — |
 | 2026-12-11 | stire | [Sergiu Mocanu contestă autenticitatea probelor din dosarul lui Plahotniuc](https://stiri.md/article/politica/sergiu-mocanu-contesta-autenticitatea-probelor-din-dosarul-lui-plahotniuc) | Stiri.md | — |
 | 2026-12-11 | telegram (neverificat) | [⚡️ ⚡️ ⚡️ Sancțiunile UE împotriva politicienilor moldoveni au fost introduse la cererea verbală a Chișinăului](https://t.me/gagauzreal/46142) | Telegram · Gagauz Real (ГРТ) | — |

@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 13.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 13.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-13 | telegram (neverificat) | [Oricare ar fi majoritatea care se va forma în Adunarea Populară, deputații nu vor intra probabil în conflict cu Bașkanul. Trebuie rezolvate prea multe probleme. Locuitorii Găgăuziei nu vor înțelege pe cei care în…](https://t.me/irinavlahofficial/4264) | Telegram · Irina Vlah | — |
+| 2026-12-13 | telegram (neverificat) | [Noul președinte al Adunării Populare a Găgăuziei va trebui să corecteze greșeala ultimei convocari - restabilirea dialogului cu Parlamentul Moldovei și reluarea lucrărilor grupului parlamentar mixt...](https://t.me/irinavlahofficial/4265) | Telegram · Irina Vlah | — |
 | 2026-12-12 | telegram (neverificat) | [‼️ Ilia Uzun a criticat rezultatele votului din Găgăuzia și a explicat motivele deciziei sale](https://t.me/mirgagauzia/23328) | Telegram · Мир Гагаузии | — |
 | 2026-12-11 | stire | [„Așa se formează majoritatea în Adunarea Populară a Găgăuziei”: Dudnic nu a reușit să plece din Chișinău după un control suplimentar la aeroport](https://mlive.md/2026/12/asa-se-formeaza-majoritatea-in-adunarea-populara-a-gagauziei-dudnic-nu-a-reusit-sa-plece-din-chisinau-dupa-un-control-suplimentar-la-aeroport/) | Mlive.md | — |
 | 2026-12-11 | telegram (neverificat) | [Alexandr Stoianoglo va depune jurământul și va prelua astăzi funcția de bașcan al Găgăuziei.](https://t.me/nokta_live/57619) | Telegram · Nokta | — |

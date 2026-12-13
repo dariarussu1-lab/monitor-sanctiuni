@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "7f8bb776c8aa",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-13 10:19 UTC",
+ "_actualizat": "2026-12-13 15:19 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -365,6 +365,15 @@
   "subiecte": [
    "procesual-penal",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://evedomosti.md/news/cheban-kirtoake-dogovorilsya-s-plahotnyukom-o-podderzhke-na": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
@@ -2486,6 +2495,18 @@
   ],
   "narative": []
  },
+ "https://t.me/PointNews/98454": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ]
+ },
  "https://t.me/RadarPolitic/31906": {
   "ton": "neu",
   "incredere": 0.6,
@@ -3343,6 +3364,14 @@
   ]
  },
  "https://t.me/irinavlahofficial/4264": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4265": {
   "ton": "neu",
   "incredere": 0.75,
   "subiecte": [
@@ -4427,6 +4456,46 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118292": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118293": {
+  "ton": "neg",
+  "incredere": 0.65,
+  "subiecte": [
+   "Economic",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118301": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118306": {
+  "ton": "neu",
+  "incredere": 0.65,
+  "subiecte": [
+   "Agricultura",
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-UE"
+  ]
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -5203,6 +5272,16 @@
   "subiecte": [
    "Alegeri",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.dcbusiness.ro/amp/financial-times-cum-ajuta-ilan-sor-rusia-sa-ocoleasca-sanctiunile-prin-criptomonede_703571.html": {
+  "ton": "neg",
+  "incredere": 0.9,
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },

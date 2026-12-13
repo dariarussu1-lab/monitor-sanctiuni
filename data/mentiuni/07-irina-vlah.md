@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 13.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 13.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-13 | telegram (neverificat) | [Oricare ar fi majoritatea care se va forma în Adunarea Populară, deputații nu vor intra probabil în conflict cu Bașkanul. Trebuie rezolvate prea multe probleme. Locuitorii Găgăuziei nu vor înțelege pe cei care în…](https://t.me/irinavlahofficial/4264) | Telegram · Irina Vlah | — |
+| 2026-12-13 | telegram (neverificat) | [Noul președinte al Adunării Populare a Găgăuziei va trebui să corecteze greșeala ultimei convocari - restabilirea dialogului cu Parlamentul Moldovei și reluarea lucrărilor grupului parlamentar mixt...](https://t.me/irinavlahofficial/4265) | Telegram · Irina Vlah | — |
 | 2026-12-12 | telegram (neverificat) | [Cantemir este prima întâlnire cu echipa regională INIMA MOLDOVEI după ridicarea restricțiilor la partid. Am discutat despre activitatea organizației teritoriale și pregătirile pentru alegerile locale. Înainte...](https://t.me/irinavlahofficial/4252) | Telegram · Irina Vlah | — |
 | 2026-12-12 | telegram (neverificat) | [Neutralitatea Moldovei este discutată cel mai adesea în contextul securității. Dar capacitățile sale sunt mult mai largi, iar beneficiile privesc fiecare cetățean al țării noastre.](https://t.me/irinavlahofficial/4261) | Telegram · Irina Vlah | — |
 | 2026-12-12 | telegram (neverificat) | [Tarifele mari, soarta primăriilor și a satelor - locuitorii din regiunea Cantemir au multe întrebări pentru autorități. INIMA MOLDOVEI a fost și rămâne mereu aproape de oameni.](https://t.me/irinavlahofficial/4263) | Telegram · Irina Vlah | — |

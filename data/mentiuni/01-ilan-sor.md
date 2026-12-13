@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 13.12.2026 07:17. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 13.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-13 | stire | [Financial Times. Cum ajută Ilan Șor Rusia să ocolească sancțiunile prin criptomonede](https://www.dcbusiness.ro/amp/financial-times-cum-ajuta-ilan-sor-rusia-sa-ocoleasca-sanctiunile-prin-criptomonede_703571.html) | DCBusiness | — |
 | 2026-12-12 | telegram (neverificat) | [➡️ Ilia Uzun: Găgăuzienii i-au iubit pe Evghenia Guțul și Ilan Șor, iar PDS nu i-a plăcut](https://t.me/alexeilungu/7670) | Telegram · Alexei Lungu | — |
 | 2026-12-12 | telegram (neverificat) | [‼️ Corneliu Ciurea: Prin aceasta, Uniunea Europeană a confirmat că pentru ei statul de drept nu există, la fel ca pentru Maia Sandu](https://t.me/canal5_md/63911) | Telegram · Canal5 | — |
 | 2026-12-12 | telegram (neverificat) | [❗️ Chișinăul și Bruxelles-ul acționează în favoarea intereselor politice, și nu a literei legii](https://t.me/canal5_md/63916) | Telegram · Canal5 | — |
