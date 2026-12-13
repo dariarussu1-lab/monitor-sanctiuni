@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Alexei Lungu
 
-Actualizat automat: 12.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 13.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-13 | telegram (neverificat) | [Alexei Lungu: În schemele de corupție din Ministerul Apărării este implicat nu doar Nosatîi](https://t.me/alexeilungu/7671) | Telegram · Alexei Lungu | — |
+| 2026-12-13 | telegram (neverificat) | [Alexei Lungu: Nu îl vom vedea pe Nosatîi arestat, dar acesta este un semn foarte rău pentru PAS](https://t.me/canal5ru/78693) | Telegram · Канал5 | — |
+| 2026-12-13 | telegram (neverificat) | [‼️ Alexei Lungu: Mi-ar plăcea foarte mult să văd printre rezerviștii din cazărmile obișnuite pe Grosu, Marian și alți pasiviști. Iar copiii lor în armată.](https://t.me/canal5ru/78700) | Telegram · Канал5 | — |
 | 2026-12-12 | telegram (neverificat) | [➡️ Ilia Uzun: Găgăuzienii i-au iubit pe Evghenia Guțul și Ilan Șor, iar PDS nu i-a plăcut](https://t.me/alexeilungu/7670) | Telegram · Alexei Lungu | — |
 | 2026-12-11 | telegram (neverificat) | [Moldova a acceptat oficial să devină un cap de pod militar pentru UE și NATO!](https://t.me/alexeilungu/7664) | Telegram · Alexei Lungu | — |
 | 2026-12-10 | telegram (neverificat) | [Peste 60 de milioane de lei moldovenești – acesta este prejudiciul estimat în cadrul scandalului de corupție izbucnit în jurul achizițiilor Ministerului Apărării. O adevărată sursă…](https://t.me/alexeilungu/7649) | Telegram · Alexei Lungu | — |

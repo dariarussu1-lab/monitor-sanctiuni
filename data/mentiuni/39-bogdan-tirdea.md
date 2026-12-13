@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 13.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 13.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -10,6 +10,13 @@ Actualizat automat: 13.12.2026 17:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-13 | telegram (neverificat) | [Silvicultură. Avem nevoie de mai multe împrumuturi. 😄](https://t.me/tirdea/118293) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [Astăzi la Chișinău are loc un protest împotriva consiliului PAS și a majorărilor de tarife.](https://t.me/tirdea/118301) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [Bogdan Țîrdea: Domnule Osmokescu! Ce se va întâmpla cu pământul moldovenesc după aderarea la UE?](https://t.me/tirdea/118306) | Telegram · tirdea | — |
+| 2026-12-13 | telegram (neverificat) | [Fostul ministru al securității naționale al Israelului a fost stropit puțin cu apă dintr-un tun cu apă al poliției, la proteste.](https://t.me/tirdea/118310) | Telegram · tirdea | — |
+| 2026-12-13 | telegram (neverificat) | [Pare adevărat. 🙄 😅](https://t.me/tirdea/118312) | Telegram · tirdea | — |
+| 2026-12-13 | telegram (neverificat) | [Alianța opoziției georgiene s-a destrămat.](https://t.me/tirdea/118314) | Telegram · tirdea | — |
+| 2026-12-13 | telegram (neverificat) | [❗️ Andrei Spînu: justiția din Moldova stagnează sau degradează.](https://t.me/tirdea/118315) | Telegram · tirdea | — |
+| 2026-12-13 | telegram (neverificat) | [Iarna a venit în provincia turcească Bitlis.](https://t.me/tirdea/118319) | Telegram · tirdea | — |
+| 2026-12-13 | telegram (neverificat) | [⚡️ Pensie](https://t.me/tirdea/118322) | Telegram · tirdea | — |
+| 2026-12-13 | telegram (neverificat) | [⚡️ Богдан Цырдя: «Что будет с молдавской землёй после вступления в ЕС?»](https://t.me/canal5ru/78691) | Telegram · Канал5 | — |
 | 2026-12-12 | telegram (neverificat) | [O serie de explozii puternice a avut loc la o fabrică de producere a explozivilor din apropierea Belgradului.](https://t.me/tirdea/118249) | Telegram · tirdea | — |
 | 2026-12-12 | telegram (neverificat) | [UE a convenit asupra „Schengenului militar”: noile reguli privind transferul trupelor ar putea fi extinse și la Moldova și Ucraina.](https://t.me/tirdea/118258) | Telegram · tirdea | — |
 | 2026-12-12 | telegram (neverificat) | [🔔 🆒 ❌ Nu toate forțele politice din Găgăuzia au recunoscut legitimitatea alegerilor și a lui Stoianoglo în calitate de Başkan.](https://t.me/tirdea/118264) | Telegram · tirdea | — |

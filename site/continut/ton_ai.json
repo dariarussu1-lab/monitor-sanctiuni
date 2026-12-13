@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "7f8bb776c8aa",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-13 15:19 UTC",
+ "_actualizat": "2026-12-13 20:20 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -433,6 +433,15 @@
   "subiecte": [
    "Economic",
    "Social"
+  ],
+  "narative": []
+ },
+ "https://evz.ro/cum-a-ajutat-reteaua-lui-ilan-sor-rusia-sa-transfere-peste-10-miliarde-de-dolari-in-criptomonede-si-sa-evite-sanctiunile-occidentale-ft.html": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "corupție",
+   "Economic"
   ],
   "narative": []
  },
@@ -2185,6 +2194,15 @@
   ],
   "narative": []
  },
+ "https://repost.news/news/150629-emodany_nalichnyh_i_10_milliardov_dollarov_v_kripte_kak_gosbank_psb_i_ilan_shor_postroili_tenevoj_kanal_dlja_obhoda_sanktsij": {
+  "ton": "neg",
+  "incredere": 0.9,
+  "subiecte": [
+   "corupție",
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=39599": {
   "ton": "neg",
   "incredere": 0.85,
@@ -2786,6 +2804,18 @@
   ],
   "narative": []
  },
+ "https://t.me/alexeilungu/7671": {
+  "ton": "neg",
+  "incredere": 0.75,
+  "subiecte": [
+   "corupție",
+   "Militar",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/beltskienovosti/23461": {
   "ton": "poz",
   "incredere": 0.7,
@@ -3056,6 +3086,39 @@
   "incredere": 0.7,
   "subiecte": [
    "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/canal5ru/78691": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Agricultura"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-UE"
+  ]
+ },
+ "https://t.me/canal5ru/78693": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "corupție",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/canal5ru/78700": {
+  "ton": "neg",
+  "incredere": 0.65,
+  "subiecte": [
+   "Politic",
+   "Militar"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -3376,6 +3439,15 @@
   "incredere": 0.75,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4266": {
+  "ton": "poz",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "Social"
   ],
   "narative": []
  },
@@ -4495,6 +4567,58 @@
   "narative": [
    "Promovarea narativelor anti-UE"
   ]
+ },
+ "https://t.me/tirdea/118310": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118312": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118314": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118315": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118319": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Meteo"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118322": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Social"
+  ],
+  "narative": []
  },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
