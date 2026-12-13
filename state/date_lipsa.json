@@ -1,40 +1,6 @@
 {
  "coada": [
   {
-   "id": "O30-rtr-moldova",
-   "sursa_tip": "Wikidata",
-   "url": "https://commons.wikimedia.org/wiki/File:RTR_Moldova_logo.svg",
-   "titlu_sursa": "Wikimedia Commons (licență liberă; vezi pagina fișierului)",
-   "verificat": true,
-   "camp": "sigla",
-   "valoare": "RTR_Moldova_logo.svg",
-   "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/RTR_Moldova_logo.svg?width=800",
-   "cheie": "38e74c95a97871",
-   "gasit": "2026-12-12"
-  },
-  {
-   "id": "11-dmitri-buimistru",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-YyDYNRdBUyCKFEkNq5w4Jm/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Chișinău, Republica Moldova",
-   "cheie": "9271e913af3c94",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "13-iurii-cuznetov",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q130531635/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Republica Moldova",
-   "cheie": "9a4d24dd54cb22",
-   "gasit": "2026-12-09"
-  },
-  {
    "id": "14-alexei-lungu",
    "sursa_tip": "OpenSanctions",
    "url": "https://www.opensanctions.org/entities/Q137324230/",
@@ -43,28 +9,6 @@
    "camp": "loc_nasterii",
    "valoare": "Republica Moldova",
    "cheie": "bfc8cebcde2773",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "23-vadim-grozavu",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q141647020/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Republica Moldova",
-   "cheie": "452f2379ef269c",
-   "gasit": "2026-12-09"
-  },
-  {
-   "id": "34-ludmila-romanovscaia",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/ofac-59322/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Chișinău, Republica Moldova",
-   "cheie": "245680e2abbb60",
    "gasit": "2026-12-09"
   },
   {
@@ -1978,6 +1922,115 @@
    "decis": "2026-12-12T15:06+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p800025": {
+   "cheie": "9271e913af3c94",
+   "msg": 297,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Dmitri Buimistru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/11-dmitri-buimistru/\">11-dmitri-buimistru</a>\n\nLocul nașterii: <b>Chișinău, Republica Moldova</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-YyDYNRdBUyCKFEkNq5w4Jm/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-13T15:04+02:00",
+   "rec": {
+    "id": "11-dmitri-buimistru",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.opensanctions.org/entities/NK-YyDYNRdBUyCKFEkNq5w4Jm/",
+    "titlu_sursa": "OpenSanctions (liste oficiale)",
+    "verificat": true,
+    "camp": "loc_nasterii",
+    "valoare": "Chișinău, Republica Moldova",
+    "cheie": "9271e913af3c94",
+    "gasit": "2026-12-09"
+   }
+  },
+  "p800026": {
+   "cheie": "38e74c95a97871",
+   "msg": 299,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nSiglă: imaginea de mai sus (<a href=\"https://commons.wikimedia.org/wiki/File:RTR_Moldova_logo.svg\">RTR_Moldova_logo.svg</a>)\n📎 Sursa: <a href=\"https://commons.wikimedia.org/wiki/File:RTR_Moldova_logo.svg\">Wikimedia Commons (licență liberă; vezi pagina fișierului)</a> · Wikidata\nℹ️ Wikidata e o bază colaborativă: confirmă dacă e aceeași persoană/organizație.\n\nLa „Aprob”, se adaugă pe site în sigla organizației de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-13T15:04+02:00",
+   "rec": {
+    "id": "O30-rtr-moldova",
+    "sursa_tip": "Wikidata",
+    "url": "https://commons.wikimedia.org/wiki/File:RTR_Moldova_logo.svg",
+    "titlu_sursa": "Wikimedia Commons (licență liberă; vezi pagina fișierului)",
+    "verificat": true,
+    "camp": "sigla",
+    "valoare": "RTR_Moldova_logo.svg",
+    "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/RTR_Moldova_logo.svg?width=800",
+    "cheie": "38e74c95a97871",
+    "gasit": "2026-12-12"
+   }
+  },
+  "p800027": {
+   "cheie": "9a4d24dd54cb22",
+   "msg": 300,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Iurii Cuznețov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/13-iurii-cuznetov/\">13-iurii-cuznetov</a>\n\nLocul nașterii: <b>Republica Moldova</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/Q130531635/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-13T15:04+02:00",
+   "rec": {
+    "id": "13-iurii-cuznetov",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.opensanctions.org/entities/Q130531635/",
+    "titlu_sursa": "OpenSanctions (liste oficiale)",
+    "verificat": true,
+    "camp": "loc_nasterii",
+    "valoare": "Republica Moldova",
+    "cheie": "9a4d24dd54cb22",
+    "gasit": "2026-12-09"
+   }
+  },
+  "p800028": {
+   "cheie": "90b68d2c841e22",
+   "msg": 301,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Alexei Lungu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/14-alexei-lungu/\">14-alexei-lungu</a>\n\nLocul nașterii: <b>Chișinău</b>\n📎 Sursa: <a href=\"https://www.wikidata.org/wiki/Q137324230\">Wikidata Q137324230 (bază colaborativă)</a> · Wikidata\nℹ️ Wikidata e o bază colaborativă: confirmă dacă e aceeași persoană/organizație.\n⚠️ Alte surse indică: Republica Moldova (OpenSanctions)\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-13T15:04+02:00",
+   "rec": {
+    "id": "14-alexei-lungu",
+    "sursa_tip": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q137324230",
+    "titlu_sursa": "Wikidata Q137324230 (bază colaborativă)",
+    "verificat": true,
+    "camp": "loc_nasterii",
+    "valoare": "Chișinău",
+    "cheie": "90b68d2c841e22",
+    "gasit": "2026-12-13"
+   }
+  },
+  "p800029": {
+   "cheie": "452f2379ef269c",
+   "msg": 302,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Vadim Grozavu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/23-vadim-grozavu/\">23-vadim-grozavu</a>\n\nLocul nașterii: <b>Republica Moldova</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/Q141647020/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-13T15:04+02:00",
+   "rec": {
+    "id": "23-vadim-grozavu",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.opensanctions.org/entities/Q141647020/",
+    "titlu_sursa": "OpenSanctions (liste oficiale)",
+    "verificat": true,
+    "camp": "loc_nasterii",
+    "valoare": "Republica Moldova",
+    "cheie": "452f2379ef269c",
+    "gasit": "2026-12-09"
+   }
+  },
+  "p800030": {
+   "cheie": "245680e2abbb60",
+   "msg": 303,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Ludmila Romanovscaia</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-ludmila-romanovscaia/\">34-ludmila-romanovscaia</a>\n\nLocul nașterii: <b>Chișinău, Republica Moldova</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/ofac-59322/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-13T15:04+02:00",
+   "rec": {
+    "id": "34-ludmila-romanovscaia",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.opensanctions.org/entities/ofac-59322/",
+    "titlu_sursa": "OpenSanctions (liste oficiale)",
+    "verificat": true,
+    "camp": "loc_nasterii",
+    "valoare": "Chișinău, Republica Moldova",
+    "cheie": "245680e2abbb60",
+    "gasit": "2026-12-09"
+   }
   }
  },
  "verificat_la": {
@@ -2031,7 +2084,8 @@
    "wikidata": "2026-12-10"
   },
   "O12-uniunea-populara-gagauziei": {
-   "wikidata": "2026-12-10"
+   "wikidata": "2026-12-10",
+   "web": "2026-12-13"
   },
   "O14-fundatia-ifavis": {
    "wikidata": "2026-12-10"
@@ -2128,10 +2182,46 @@
   },
   "11-dmitri-buimistru": {
    "wikidata": "2026-12-12"
+  },
+  "14-alexei-lungu": {
+   "wikidata": "2026-12-13"
+  },
+  "38-ion-mahu": {
+   "wikidata": "2026-12-13"
+  },
+  "44-artem-kramarenko": {
+   "wikidata": "2026-12-13"
+  },
+  "O01-partidul-sor": {
+   "wikidata": "2026-12-13"
+  },
+  "O02-adunarea-populara-gagauzia": {
+   "wikidata": "2026-12-13"
+  },
+  "O04-evrazia": {
+   "wikidata": "2026-12-13"
+  },
+  "O05-blocul-victorie": {
+   "wikidata": "2026-12-13"
+  },
+  "O06-partidul-sansa": {
+   "wikidata": "2026-12-13"
+  },
+  "O07-partidul-renastere": {
+   "wikidata": "2026-12-13"
+  },
+  "O08-partidul-moldova-mare": {
+   "wikidata": "2026-12-13"
+  },
+  "O19-mrk-shipmanagement": {
+   "wikidata": "2026-12-13"
+  },
+  "O21-asociatia-obsteasca-asociatia-oamenilor-": {
+   "wikidata": "2026-12-13"
   }
  },
  "cost": {
-  "2026-12": 0.7088
+  "2026-12": 0.8734
  },
  "deep_jurnal": [
   {
@@ -2153,11 +2243,16 @@
    "zi": "2026-12-12",
    "id": "34-ludmila-romanovscaia",
    "gasiri": 1
+  },
+  {
+   "zi": "2026-12-13",
+   "id": "O12-uniunea-populara-gagauziei",
+   "gasiri": 0
   }
  ],
- "n": 800024,
- "ultima_rulare": "2026-12-12T15:03+02:00",
- "nota_zi": "2026-12-12",
+ "n": 800030,
+ "ultima_rulare": "2026-12-13T15:04+02:00",
+ "nota_zi": "2026-12-13",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -2182,6 +2277,18 @@
   "282": {
    "id": "O14-fundatia-ifavis",
    "zi": "2026-12-12"
+  },
+  "304": {
+   "id": "O15-miscarea-uniunea-vamala",
+   "zi": "2026-12-13"
+  },
+  "305": {
+   "id": "O22-best-way-tanker-corp",
+   "zi": "2026-12-13"
+  },
+  "306": {
+   "id": "O24-aerostage-services-s-r-l",
+   "zi": "2026-12-13"
   }
  },
  "raspunsuri": [

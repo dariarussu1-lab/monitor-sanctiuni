@@ -1,5 +1,5 @@
 {
- "versiune": "20261212074836-iah",
+ "versiune": "20261213074705-rmx",
  "vazute": [
   "NK-2cLzexx7sCiRmYABz6zuNb",
   "NK-4wQhmJRArjhhbnHnp7YoMN",
@@ -2702,13 +2702,1095 @@
      "descriere": "Organizație; în date apare doar cu numele TV6, cu mențiunea „țară” la baza din Republica Moldova, fără alte detalii."
     }
    }
+  },
+  "p900026": {
+   "id": "Q2035045",
+   "msg": 291,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Vladimir Antiufeev</b> (Vladimir ANTYUFEYEV, ANTYUFEYEV, Vladimir), născut la 19.02.1951 în м. Новосибірськ Російської Федерації, sancționat de <b>Canada</b> la 24.07.2014 (Ukraine), <b>Uniunea Europeană</b> la 25.07.2014 (UKR), <b>Elveția (SECO)</b> la 05.08.2014, <b>Japonia</b> la 09.12.2014, <b>Regatul Unit</b> la 31.12.2020 (The Russia (Sanctions) (EU Exit) Regulations 2019), <b>Noua Zeelandă</b> la 18.03.2022 (NZ-RSA2022), <b>Australia</b> la 27.08.2023 (Autonomous (Russia)), <b>Belgia</b> la 14.09.2023 (EU-UKR), <b>Franța</b> și <b>Monaco</b>, în legătură cu acțiuni care subminează integritatea teritorială, suveranitatea și independența Ucrainei, inclusiv activitatea separatistă a așa-numitei „Republici Populare Donețk”.\nEste conectat cu următoarele persoane fizice: Aleksandr Akimovich Karaman (legătură indicată de autoritate; sancționat(ă)), Andrey Yurevich Pinchuk (legătură indicată de autoritate; sancționat(ă)), Oleg Vladimirovich Bereza (legătură indicată de autoritate; sancționat(ă)).\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions\">Australia — actul/pagina listei</a> · <a href=\"https://finance.belgium.be/en/treasury/financial-sanctions\">Belgia — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/Q2035045/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-13T15:01+02:00",
+   "rec": {
+    "id": "Q2035045",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "Vladimir Antyufeyev",
+    "nume_lista": [
+     "Vladimir ANTYUFEYEV",
+     "Владимир АНТЮФЕЕВ",
+     "Antiufeev Vladimir",
+     "ANTYUFEYEV, Vladimir"
+    ],
+    "alias": [
+     "Vladimir Iurievici Antiufeev",
+     "Vladimir Gheorghievici Alexandrov",
+     "Vladimir Shevtsov",
+     "Vadim Antiufeev SEVTOV",
+     "Vadim SHEVSTOV",
+     "Vladimir Yuryevich ANTYUFEYEV",
+     "Vadim Gheorghievici Shevtsov",
+     "Владимир Юрьевич АНТЮФЕЕВ",
+     "Volodymyr Yuriyovych ANTYUFEEV",
+     "Антюфеев Владимир"
+    ],
+    "nastere": [
+     "19.02.1951"
+    ],
+    "loc_nastere": [
+     "м. Новосибірськ Російської Федерації",
+     "м. Новосибірськ, Російська Федерація"
+    ],
+    "gen": "male",
+    "cetatenie": [
+     "md",
+     "ru",
+     "ua"
+    ],
+    "functii": [
+     "так званий «міністр державної безпеки Придністровської Молдавської Республіки» (1992-2012)",
+     "станом на 15 березня 2021 р. – заступник генерального директора АТ \"Об’єднана двигунобудівна корпорація\"",
+     "「ドネツク人民共和国第一副首相」（自称）",
+     "Ancien “ministre de la sécurité d’État” dans la région séparatiste de Transnistrie"
+    ],
+    "note": "Previously listed under 'Ukraine criteria' - Autonomous Sanctions (Designated Persons and Entities and Declared Persons – Ukraine) Amendment List 2014 [F2014L01184]; New listing start date 27 Aug 2023 Former  \"first vice-Prime Minister\" of the so-called \"Donetsk People's Republic\". Remains active in supporting separatist actions or policies. The Director Disqualification Sanction was imposed on 09/04/2025. (Date of UN designation: 2014-07-25) (date of listing: 25/07/2014) Ancien “ministre de la sécurité d’État” dans la région séparatiste de Transnistrie. Ancien vice-Premier ministre de la “République populaire de Donetsk”, responsable de la sécurité et du maintien de l’ordre. En cette qualité, il était responsable des activités “gouvernementales” séparatistes du soi-disant “gouvernement de la République populaire de Donetsk”. Membre du conseil d’administration et directeur général adjoint de l’entreprise d’État “United Engine Corporation”, membre du conseil d’administration de l’entreprise d’État JSC Research and Production Enterprise “Temp” du nom de F. Korotkov. Continue à soutenir activement les actions ou les politiques séparatistes. date of listing: 25/07/2014",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [
+     "Російська Федерація, м. Москва",
+     "Російська Федерація"
+    ],
+    "surse_web": [
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1765",
+     "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=1428",
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=17265",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0269"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Department of Foreign Affairs and Trade",
+      "program": "Autonomous (Russia)",
+      "motiv": "",
+      "prevederi": "Travel ban Targeted financial sanction",
+      "data": "2023-08-27",
+      "sfarsit": "",
+      "url": "https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions",
+      "seturi": [
+       "au_dfat_sanctions"
+      ],
+      "jurisdictii": [
+       "Australia"
+      ],
+      "oficial": "https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list"
+     },
+     {
+      "autoritate": "Federal Public Service Finance",
+      "program": "EU-UKR",
+      "motiv": "2023/1765 (OJ L226)",
+      "prevederi": "",
+      "data": "2023-09-14",
+      "sfarsit": "",
+      "url": "https://finance.belgium.be/en/treasury/financial-sanctions",
+      "seturi": [
+       "be_fod_sanctions"
+      ],
+      "jurisdictii": [
+       "Belgia"
+      ],
+      "oficial": "https://finance.belgium.be/en/treasury/financial-sanctions"
+     },
+     {
+      "autoritate": "Global Affairs Canada",
+      "program": "Ukraine",
+      "motiv": "Part 1",
+      "prevederi": "",
+      "data": "2014-07-24",
+      "sfarsit": "",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng",
+      "seturi": [
+       "ca_dfatd_sema_sanctions"
+      ],
+      "jurisdictii": [
+       "Canada"
+      ],
+      "oficial": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     },
+     {
+      "autoritate": "State Secretariat for Economic Affairs",
+      "program": "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41",
+      "motiv": "Remains active in supporting separatist actions or policies. Former “Minister of State Security” in the separatist region of Transnistria. Former vice-prime minister of the “Donetsk People’s Republic”, responsible for security and law enforcement. In this capacity, he was responsible for the separatist “governmental” activities of the so-called “government of the Donetsk People’s Republic”. Board member and Deputy Director General of the State-owned enterprise “United Engine Corporation”, board member of the State-owned JSC Research and Production Enterprise “Temp” named after F. Korotkov.",
+      "prevederi": "Art. 15 para. 1 and 4 (Financial sanctions) and art. 29 para. 1 (Travel ban), annexe 8",
+      "data": "2014-08-05",
+      "sfarsit": "",
+      "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+      "seturi": [
+       "ch_seco_sanctions"
+      ],
+      "jurisdictii": [
+       "Elveția (SECO)"
+      ],
+      "oficial": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en"
+     },
+     {
+      "autoritate": "Directorate‑General for Financial Stability, Financial Services and Capital Markets Union",
+      "program": "UKR",
+      "motiv": "2023/1765 (OJ L226)",
+      "prevederi": "",
+      "data": "2014-07-25",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1765",
+      "seturi": [
+       "eu_fsf"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Council of the European Union",
+      "program": "EU-UKR",
+      "motiv": "Former ‘Minister of State Security’ in the separatist region of Transnistria. Former vice-prime minister of the ‘Donetsk People’s Republic’, responsible for security and law enforcement. In this capacity, he was responsible for the separatist ‘governmental’ activities of the so-called ‘government of the Donetsk People’s Republic’. Board member and Deputy Director General of the State-owned enterprise ‘United Engine Corporation’, board member of the State-owned JSC Research and Production Enterprise ‘Temp’ named after F. Korotkov. Remains active in supporting separatist actions or policies.",
+      "prevederi": "Asset freeze",
+      "data": "2014-07-25",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0269",
+      "seturi": [
+       "eu_journal_sanctions"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Directorate‑General for Financial Stability, Financial Services and Capital Markets Union",
+      "program": "",
+      "motiv": "Council Decision concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
+      "prevederi": "",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014D0145-20260928",
+      "seturi": [
+       "eu_travel_bans"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Direction Générale du Trésor",
+      "program": "(UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014)",
+      "motiv": "Ancien “ministre de la sécurité d’État” dans la région séparatiste de Transnistrie. Ancien vice-Premier ministre de la “République populaire de Donetsk”, responsable de la sécurité et du maintien de l’ordre. En cette qualité, il était responsable des activités “gouvernementales” séparatistes du soi-disant “gouvernement de la République populaire de Donetsk”. Membre du conseil d’administration et directeur général adjoint de l’entreprise d’État “United Engine Corporation”, membre du conseil d’administration de l’entreprise d’État JSC Research and Production Enterprise “Temp” du nom de F. Korotkov. Continue à soutenir activement les actions ou les politiques séparatistes.",
+      "prevederi": "",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://gels-avoirs.dgtresor.gouv.fr/",
+      "seturi": [
+       "fr_tresor_gels_avoir"
+      ],
+      "jurisdictii": [
+       "Franța"
+      ],
+      "oficial": "https://gels-avoirs.dgtresor.gouv.fr/"
+     },
+     {
+      "autoritate": "UK",
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "motiv": "Former ‘Ministry of State Security’ in the separatist region of Transnistria. Since 9 July 2014, he has been the Former first vice-prime minister of Donetsk People's Republic, responsible for security and law enforcement. In his capacity, he is responsible for the separatist ‘governmental’ activities of the so called ‘government of the Donetsk People's Republic’. Board member of the State-owned enterprise 'United Engine Corporation', board member of the State owned JSC Research and Production Enterprise 'Temp' named after F. Korotkov. Remains active in supporting separatist actions and policies. The trust services sanctions were imposed on 21/03/2023.",
+      "prevederi": "Travel Ban Trust Services Sanctions Asset freeze Director Disqualification Sanction",
+      "data": "2020-12-31",
+      "sfarsit": "",
+      "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "seturi": [
+       "gb_fcdo_sanctions"
+      ],
+      "jurisdictii": [
+       "Regatul Unit"
+      ],
+      "oficial": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+     },
+     {
+      "autoritate": "財務省",
+      "program": "クリミア自治共和国及びセヴァストーポリ特別市のロシア連邦への「併合」又はウクライナ東部の不安定化に直接関与していると判断される者並びにロシア連邦による「編入」と称する行為に直接関与していると判断されるウクライナの東部・南部地域の関係者と判断される者（個人）",
+      "motiv": "",
+      "prevederi": "",
+      "data": "2014-12-09",
+      "sfarsit": "",
+      "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html",
+      "seturi": [
+       "jp_mof_sanctions"
+      ],
+      "jurisdictii": [
+       "Japonia"
+      ],
+      "oficial": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html"
+     },
+     {
+      "autoritate": "Principauté de Monaco",
+      "program": "",
+      "motiv": "Ancien “ministre de la sécurité d’État” dans la région séparatiste de Transnistrie. Ancien vice-Premier ministre de la “République populaire de Donetsk”, responsable de la sécurité et du maintien de l’ordre. En cette qualité, il était responsable des activités “gouvernementales” séparatistes du soi-disant “gouvernement de la République populaire de Donetsk”.\nMembre du conseil d’administration et directeur général adjoint de l’entreprise d’État “United Engine Corporation”, membre du conseil d’administration de l’entreprise d’État JSC Research and Production Enterprise “Temp” du nom de F. Korotkov.\nContinue à soutenir activement les actions ou les politiques séparatistes.",
+      "prevederi": "(UE) 2017/1549 du 14/09/2017 (UE) 2023/1765 du 13/09/2023 (UE) 810/2014 du 25/07/2014 (UE) 2020/398 du 13/03/2020 (UE) 2016/1661 du 15/09/2016 (UE) 2015/1514 du 14/09/2015 (UE) 2020/1267 du 10/09/2020",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://geldefonds.gouv.mc/",
+      "seturi": [
+       "mc_fund_freezes"
+      ],
+      "jurisdictii": [
+       "Monaco"
+      ],
+      "oficial": "https://geldefonds.gouv.mc/"
+     },
+     {
+      "autoritate": "Ministry of Foreign Affairs and Trade",
+      "program": "NZ-RSA2022",
+      "motiv": "Linked to the administration, governance, military or separatist activity of the so-called Donetsk People's Republic, contributing to the undermining of Ukraine's sovereignty and territorial integrity",
+      "prevederi": "Aircraft Ban Dealing with Securities Asset Freeze Travel Ban Service Prohibition Ship Ban",
+      "data": "2022-03-18",
+      "sfarsit": "",
+      "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/",
+      "seturi": [
+       "nz_russia_sanctions"
+      ],
+      "jurisdictii": [
+       "Noua Zeelandă"
+      ],
+      "oficial": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Australia",
+      "url": "https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list",
+      "set": "au_dfat_sanctions"
+     },
+     {
+      "nume": "SUA (OFAC)",
+      "url": "https://sanctionssearch.ofac.treas.gov/",
+      "set": "us_ofac_sdn"
+     },
+     {
+      "nume": "Monaco",
+      "url": "https://geldefonds.gouv.mc/",
+      "set": "mc_fund_freezes"
+     },
+     {
+      "nume": "Uniunea Europeană",
+      "url": "https://www.sanctionsmap.eu/",
+      "set": "eu_journal_sanctions"
+     },
+     {
+      "nume": "Japonia",
+      "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html",
+      "set": "jp_mof_sanctions"
+     },
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     },
+     {
+      "nume": "Franța",
+      "url": "https://gels-avoirs.dgtresor.gouv.fr/",
+      "set": "fr_tresor_gels_avoir"
+     },
+     {
+      "nume": "Elveția (SECO)",
+      "url": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en",
+      "set": "ch_seco_sanctions"
+     },
+     {
+      "nume": "Belgia",
+      "url": "https://finance.belgium.be/en/treasury/financial-sanctions",
+      "set": "be_fod_sanctions"
+     },
+     {
+      "nume": "Noua Zeelandă",
+      "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions",
+      "set": "nz_russia_sanctions"
+     },
+     {
+      "nume": "Regatul Unit",
+      "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "set": "gb_fcdo_sanctions"
+     },
+     {
+      "nume": "SUA",
+      "url": "https://www.trade.gov/consolidated-screening-list",
+      "set": "us_trade_csl"
+     },
+     {
+      "nume": "Canada",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx",
+      "set": "ca_dfatd_sema_sanctions"
+     }
+    ],
+    "legaturi": [
+     {
+      "id": "Q4721114",
+      "nume": "Aleksandr Akimovich Karaman",
+      "tip": "persoana",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "related-to",
+      "sanctionat": true
+     },
+     {
+      "id": "Q39383275",
+      "nume": "Andrey Yurevich Pinchuk",
+      "tip": "persoana",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "related-to",
+      "sanctionat": true
+     },
+     {
+      "id": "Q60838275",
+      "nume": "Oleg Vladimirovich Bereza",
+      "tip": "persoana",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "related-to",
+      "sanctionat": true
+     }
+    ],
+    "prima_desemnare": "2014-07-24",
+    "ultima_desemnare": "2023-09-14",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/Q2035045/",
+    "ro": {
+     "nume_ro": "Vladimir Antiufeev",
+     "gen": "m",
+     "in_legatura_cu": "acțiuni care subminează integritatea teritorială, suveranitatea și independența Ucrainei, inclusiv activitatea separatistă a așa-numitei „Republici Populare Donețk”",
+     "motivare_ro": "Potrivit Consiliului Uniunii Europene, Vladimir Antiufeev este fost „ministru al securității de stat” în regiunea separatistă Transnistria. Este fost viceprim-ministru al „Republicii Populare Donețk”, responsabil de securitate și de menținerea ordinii. În această calitate, ar fi fost responsabil de activitățile „guvernamentale” separatiste ale așa-numitului „guvern al Republicii Populare Donețk”. Este membru al consiliului de administrație și director general adjunct al întreprinderii de stat „United Engine Corporation” și membru al consiliului de administrație al întreprinderii de stat JSC Research and Production Enterprise „Temp”, numită după F. Korotkov. Potrivit aceleiași autorități, continuă să sprijine activ acțiuni sau politici separatiste.",
+     "rezumat": "Fost „ministru al securității de stat” al Transnistriei și fost viceprim-ministru al „RPD”. Consiliul UE l-a sancționat la 25 iulie 2014; măsuri similare au aplicat Regatul Unit, Elveția, Canada, Australia, Noua Zeelandă și Japonia.",
+     "categorie": "Desemnare UE (Transnistria / Ucraina)",
+     "descriere": "Cetățean al Republicii Moldova, al Rusiei și al Ucrainei, născut în 1951; fost „ministru al securității de stat” al Transnistriei (1992–2012) și fost viceprim-ministru autoproclamat al „RPD”"
+    }
+   }
+  },
+  "p900027": {
+   "id": "NK-DYaPuMjLZjJuWxufocCYaz",
+   "msg": 292,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Evil Corp</b>, sancționată de <b>SUA (OFAC)</b> (CYBER2), în legătură cu includerea pe lista OFAC, în baza Ordinului executiv 13694 (programul CYBER2), cu blocarea bunurilor.\nEste conectată cu următoarele persoane fizice: Kirill Alekseyevich Slobodskoy (reprezentant; sancționat(ă)), Aleksei Bashlikov (legătură indicată de autoritate; sancționat(ă)), Aleksey Yevgenevich Shchetinin (legătură indicată de autoritate; sancționat(ă)), Gulsara Burkhonova (legătură indicată de autoritate; sancționat(ă)), Tatiana Shevchuk (legătură indicată de autoritate; sancționat(ă)), Carlos Alvares (legătură indicată de autoritate; sancționat(ă)), Viktor Grigoryevich Yakubets (legătură indicată de autoritate; sancționat(ă)), Vadim Gennadievich Pogodin (legătură indicată de autoritate; sancționat(ă)).\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-DYaPuMjLZjJuWxufocCYaz/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-13T15:01+02:00",
+   "rec": {
+    "id": "NK-DYaPuMjLZjJuWxufocCYaz",
+    "tip": "organizatie",
+    "baza_md": "țară",
+    "nume": "Evil Corp",
+    "nume_lista": [
+     "Evil Corp"
+    ],
+    "alias": [
+     "Dridex Gang"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [
+     "Moscow"
+    ],
+    "surse_web": [
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=26664"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Office of Foreign Assets Control",
+      "program": "CYBER2",
+      "motiv": "Executive Order 13694 (Cyber)",
+      "prevederi": "Block CYBER2",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
+      "seturi": [
+       "us_ofac_sdn"
+      ],
+      "jurisdictii": [
+       "SUA (OFAC)"
+      ],
+      "oficial": "https://sanctionssearch.ofac.treas.gov/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "SUA (OFAC)",
+      "url": "https://sanctionssearch.ofac.treas.gov/",
+      "set": "us_ofac_sdn"
+     },
+     {
+      "nume": "SUA",
+      "url": "https://www.trade.gov/consolidated-screening-list",
+      "set": "us_trade_csl"
+     }
+    ],
+    "legaturi": [
+     {
+      "id": "NK-cwBXcAzaY6TGgFgbWGy5a6",
+      "nume": "Kirill Alekseyevich Slobodskoy",
+      "tip": "persoana",
+      "legatura": "reprezentant",
+      "rol": "Acting for or on behalf of",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-QnDGGBMcj7DF5ria7M4EFK",
+      "nume": "Aleksei Bashlikov",
+      "tip": "persoana",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "Providing support to",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-QzmmLb7iy4nRv3EgqtyUyQ",
+      "nume": "Aleksey Yevgenevich Shchetinin",
+      "tip": "persoana",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "Providing support to",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-jBTq2hb5FdUtsR9tWEFkMs",
+      "nume": "Gulsara Burkhonova",
+      "tip": "persoana",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "Providing support to",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-fGkefQfGQCKUdGcKHmGnkw",
+      "nume": "Tatiana Shevchuk",
+      "tip": "persoana",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "Providing support to",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-hb8ST4twrBcAjdG79GNj8W",
+      "nume": "Carlos Alvares",
+      "tip": "persoana",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "Providing support to",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-Z9duFNtMgrS6MEf92wLk2b",
+      "nume": "Viktor Grigoryevich Yakubets",
+      "tip": "persoana",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "Providing support to",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-7GC87GjVjzkxEF8T7AsmdS",
+      "nume": "Vadim Gennadievich Pogodin",
+      "tip": "persoana",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "Providing support to",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-U8zUcpQH7NrL7P4PHFjbCH",
+      "nume": "Ivan Dmitriyevich Tuchkov",
+      "tip": "persoana",
+      "legatura": "reprezentant",
+      "rol": "Acting for or on behalf of",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-eqcbRHsA6LKobfwF3JBf46",
+      "nume": "Artem Viktorovich Yakubets",
+      "tip": "persoana",
+      "legatura": "reprezentant",
+      "rol": "Acting for or on behalf of",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-V7yqiCXwPAmEdpMSotEf3i",
+      "nume": "Sergey Viktorovich Ryzhenkov",
+      "tip": "persoana",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "Providing support to",
+      "sanctionat": true
+     },
+     {
+      "id": "Q96748396",
+      "nume": "Maksim Viktorovich Yakubets",
+      "tip": "persoana",
+      "legatura": "reprezentant",
+      "rol": "Acting for or on behalf of",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-GHAyNjQa2en5Qy3W9fffYe",
+      "nume": "Beyat Enverovich Ramazanov",
+      "tip": "persoana",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "Providing support to",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-6xfyACEu7HnrcF2JmzyA3q",
+      "nume": "Georgios Manidis",
+      "tip": "persoana",
+      "legatura": "legătură indicată de autoritate",
+      "rol": "Providing support to",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-EopRV7XwgufpnRkCmcNVEU",
+      "nume": "Andrey Vechislavovich Plotnitskiy",
+      "tip": "persoana",
+      "legatura": "reprezentant",
+      "rol": "Acting for or on behalf of",
+      "sanctionat": true
+     }
+    ],
+    "prima_desemnare": "",
+    "ultima_desemnare": "",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-DYaPuMjLZjJuWxufocCYaz/",
+    "ro": {
+     "nume_ro": "Evil Corp",
+     "gen": "organizatie",
+     "in_legatura_cu": "includerea pe lista OFAC, în baza Ordinului executiv 13694 (programul CYBER2), cu blocarea bunurilor",
+     "motivare_ro": "",
+     "rezumat": "Evil Corp (alias Dridex Gang) este o organizație cu adresa indicată la Moscova. Office of Foreign Assets Control (SUA) a inclus-o pe listă în programul CYBER2, în baza Ordinului executiv 13694.",
+     "categorie": "Desemnare SUA (securitate cibernetică)",
+     "descriere": "Organizație cu adresa indicată la Moscova, cunoscută și sub numele „Dridex Gang”; lista OFAC indică legături cu mai multe persoane care acționează în numele ei sau o sprijină"
+    }
+   }
+  },
+  "p900028": {
+   "id": "NK-gnVJ9x6WzjGSQpZTsqtWjc",
+   "msg": 293,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Alexandr Okulov</b> (Aleksandr Okulov, OKULOV, Aleksandr), născut la 06.12.1981, sancționat de <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu programul de sancțiuni al SUA privind Rusia (Executive Order 14024), aplicat de Office of Foreign Assets Control (OFAC).\nEste conectat cu următoarele persoane juridice: Okaf Trading Societatea Cu Raspundere Limitata (firmă deținută; sancționat(ă)), Autonomous Noncommercial Organization for the Study and Development of International Cooperation in the Economic Sphere International Agency of Sovereign Development (client; sancționat(ă)), Societatea Cu Raspundere Limitata Project Invest Company (firmă deținută; sancționat(ă)), Agent de Asigurare Lider Asig Societate cu Raspundere Limitata (firmă deținută; sancționat(ă)), Organizatia de Creditare Nebancara Lider Leasing SRL (firmă deținută; sancționat(ă)).\n\n🔎 Legătura cu RM: naționalitatea RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-gnVJ9x6WzjGSQpZTsqtWjc/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-13T15:01+02:00",
+   "rec": {
+    "id": "NK-gnVJ9x6WzjGSQpZTsqtWjc",
+    "tip": "persoana",
+    "baza_md": "naționalitate",
+    "nume": "Aleksandr Okulov",
+    "nume_lista": [
+     "Aleksandr Okulov",
+     "OKULOV, Aleksandr"
+    ],
+    "alias": [
+     "Alexander Fiodorovich Okulov"
+    ],
+    "nastere": [
+     "06.12.1981"
+    ],
+    "loc_nastere": [],
+    "gen": "male",
+    "cetatenie": [
+     "md",
+     "ru"
+    ],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [
+     "Dubai"
+    ],
+    "surse_web": [
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=36363"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Office of Foreign Assets Control",
+      "program": "RUSSIA-EO14024",
+      "motiv": "Executive Order 14024 (Russia)",
+      "prevederi": "Block RUSSIA-EO14024",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
+      "seturi": [
+       "us_ofac_sdn"
+      ],
+      "jurisdictii": [
+       "SUA (OFAC)"
+      ],
+      "oficial": "https://sanctionssearch.ofac.treas.gov/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "SUA (OFAC)",
+      "url": "https://sanctionssearch.ofac.treas.gov/",
+      "set": "us_ofac_sdn"
+     },
+     {
+      "nume": "SUA",
+      "url": "https://www.trade.gov/consolidated-screening-list",
+      "set": "us_trade_csl"
+     }
+    ],
+    "legaturi": [
+     {
+      "id": "NK-ZzY2N6PvC3vQcGTZkNSYM6",
+      "nume": "OKAF Trading Societatea Cu Raspundere Limitata",
+      "tip": "organizatie",
+      "legatura": "firmă deținută",
+      "rol": "Owned or Controlled By",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-bBXFFNvM7po5vyB9NcByyY",
+      "nume": "Autonomous Noncommercial Organization for the Study and Development of International Cooperation in the Economic Sphere International Agency of Sovereign Development",
+      "tip": "organizatie",
+      "legatura": "client",
+      "rol": "Acting for or on behalf of",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-h7Uj7tzUdkzwKv9kf3BZRY",
+      "nume": "Societatea Cu Raspundere Limitata Project Invest Company",
+      "tip": "organizatie",
+      "legatura": "firmă deținută",
+      "rol": "Owned or Controlled By",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-KQsPeTSmCjpEgCdsXavbWA",
+      "nume": "Agent de Asigurare Lider Asig Societate cu Raspundere Limitata",
+      "tip": "organizatie",
+      "legatura": "firmă deținută",
+      "rol": "Owned or Controlled By",
+      "sanctionat": true
+     },
+     {
+      "id": "NK-R7fyw3iLptD7y4Cq8UTwYz",
+      "nume": "Organizatia de Creditare Nebancara Lider Leasing SRL",
+      "tip": "organizatie",
+      "legatura": "firmă deținută",
+      "rol": "Owned or Controlled By",
+      "sanctionat": true
+     }
+    ],
+    "prima_desemnare": "",
+    "ultima_desemnare": "",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-gnVJ9x6WzjGSQpZTsqtWjc/",
+    "ro": {
+     "nume_ro": "Alexandr Okulov",
+     "gen": "m",
+     "in_legatura_cu": "programul de sancțiuni al SUA privind Rusia (Executive Order 14024), aplicat de Office of Foreign Assets Control (OFAC)",
+     "motivare_ro": "",
+     "rezumat": "Alexandr Okulov, cetățean al Republicii Moldova și al Rusiei, născut în 1981, figurează în lista OFAC a SUA, în baza Executive Order 14024 (Rusia). Lista nu indică data și nu conține o motivare detaliată.",
+     "categorie": "Desemnare SUA (Rusia)",
+     "descriere": "Cetățean al Republicii Moldova și al Federației Ruse, născut la 06.12.1981, cu adresa la Dubai; în listă apare ca deținător sau controlor al unor firme din Moldova (OKAF Trading, Project Invest Company, Lider Asig, Lider Leasing)."
+    }
+   }
+  },
+  "p900029": {
+   "id": "Q141668260",
+   "msg": 294,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Mihail Kușakov</b> (Kushakov Mikhail Nikolaevich, Mychajlo Mykolajovytj KUSJAKOV), născut la 23.11.1958 în MOLDAVIE, sancționat de <b>Japonia</b> la 03.03.2022, <b>Uniunea Europeană</b> la 08.04.2022 (UKR), <b>Elveția (SECO)</b> la 13.04.2022, <b>Regatul Unit</b> la 13.04.2022 (The Russia (Sanctions) (EU Exit) Regulations 2019), <b>Canada</b> la 26.04.2022 (Ukraine), <b>Australia</b> la 04.05.2022 (Autonomous (Ukraine)), <b>Noua Zeelandă</b> la 23.08.2022 (NZ-RSA2022), <b>Belgia</b> la 14.03.2023 (EU-UKR), <b>Franța</b> și <b>Monaco</b>, în legătură cu acțiuni care, potrivit Consiliului UE, subminează integritatea teritorială, suveranitatea și independența Ucrainei, în calitate de fost „ministru al educației și științei” al așa-zisei „RP Donețk”.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions\">Australia — actul/pagina listei</a> · <a href=\"https://finance.belgium.be/en/treasury/financial-sanctions\">Belgia — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/Q141668260/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-13T15:01+02:00",
+   "rec": {
+    "id": "Q141668260",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "Mikhail Nikolaevich KUSHAKOV",
+    "nume_lista": [
+     "Kushakov Mikhail Nikolaevich",
+     "Mychajlo Mykolajovytj KUSJAKOV",
+     "Михаил Николаевич КУШАКОВ",
+     "ミハイル・クシャコフ"
+    ],
+    "alias": [
+     "Михаил Николаевич КУШАКОВ / Михайло Миколайович КУШАКОВ",
+     "КУШАКОВ Михайло Миколайович",
+     "КУШАКОВ Михаил Николаевич",
+     "Kushakov Mykhailo Mykolaiovych"
+    ],
+    "nastere": [
+     "23.11.1958"
+    ],
+    "loc_nastere": [
+     "MOLDAVIE",
+     "USSR (now Republic of Moldova)"
+    ],
+    "gen": "male",
+    "cetatenie": [
+     "md",
+     "ru"
+    ],
+    "functii": [
+     "Former so-called “Minister of Education and Science” of the so-called “Donetsk People’s Republic”. Rector of the Donbass Law Academy.",
+     "Так званий «міністр освіти і науки так званої ДНР»",
+     "Former so-called “Minister of Education and Science” of the so-called “Donetsk People’s Republic”.\nRector of the Donbass Law Academy.",
+     "Self-proclaimed “Minister of Education and Science of the Donetsk People’s Republic”"
+    ],
+    "note": "(Date of UN designation: 2022-04-08) So-called Minister of the so-called ‘People’s Republic of Donetsk’ The Director Disqualification Sanction was imposed on 09/04/2025. So-called ‘Minister of Education and Science’ of the so-called ‘People’s Republic of Donetsk’ Ancien soi-disant “ministre de l’éducation et des sciences” de la soi-disant “République populaire de Donetsk” et ancien recteur de l’Académie de droit du Donbass. Il est actuellement conseiller du chef de la “République populaire de Donetsk”, Denis Pushilin. En assumant ces fonctions et en agissant en ces qualités, il a activement compromis l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [
+     "2a st. Universitetskaya, Donetsk, Ukraine"
+    ],
+    "surse_web": [
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1765",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0269",
+     "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=4741"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Department of Foreign Affairs and Trade",
+      "program": "Autonomous (Ukraine)",
+      "motiv": "",
+      "prevederi": "Travel ban Targeted financial sanction",
+      "data": "2022-05-04",
+      "sfarsit": "",
+      "url": "https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions",
+      "seturi": [
+       "au_dfat_sanctions"
+      ],
+      "jurisdictii": [
+       "Australia"
+      ],
+      "oficial": "https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list"
+     },
+     {
+      "autoritate": "Federal Public Service Finance",
+      "program": "EU-UKR",
+      "motiv": "2023/571 (OJ L75 I) 2023/1765 (OJ L226)",
+      "prevederi": "",
+      "data": "2023-03-14",
+      "sfarsit": "",
+      "url": "https://finance.belgium.be/en/treasury/financial-sanctions",
+      "seturi": [
+       "be_fod_sanctions"
+      ],
+      "jurisdictii": [
+       "Belgia"
+      ],
+      "oficial": "https://finance.belgium.be/en/treasury/financial-sanctions"
+     },
+     {
+      "autoritate": "Global Affairs Canada",
+      "program": "Ukraine",
+      "motiv": "Part 1",
+      "prevederi": "",
+      "data": "2022-04-26",
+      "sfarsit": "",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng",
+      "seturi": [
+       "ca_dfatd_sema_sanctions"
+      ],
+      "jurisdictii": [
+       "Canada"
+      ],
+      "oficial": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+     },
+     {
+      "autoritate": "State Secretariat for Economic Affairs",
+      "program": "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41",
+      "motiv": "Former so-called “Minister of Education and Science” of the so-called “Donetsk People’s Republic (DNR)” and former Rector of the Donbass Law Academy. He is currently an advisor to the Head of the DNR, Denis Pushilin. In taking on and acting in those capacities, he has actively undermined the territorial integrity, sovereignty and independence of Ukraine.",
+      "prevederi": "Art. 15 para. 1 and 4 (Financial sanctions) and art. 29 para. 1 (Travel ban), annexe 8",
+      "data": "2022-04-13",
+      "sfarsit": "",
+      "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+      "seturi": [
+       "ch_seco_sanctions"
+      ],
+      "jurisdictii": [
+       "Elveția (SECO)"
+      ],
+      "oficial": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en"
+     },
+     {
+      "autoritate": "Directorate‑General for Financial Stability, Financial Services and Capital Markets Union",
+      "program": "UKR",
+      "motiv": "2023/1765 (OJ L226)",
+      "prevederi": "",
+      "data": "2022-04-08",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1765",
+      "seturi": [
+       "eu_fsf"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Council of the European Union",
+      "program": "EU-UKR",
+      "motiv": "Former so-called ‘Minister of Education and Science’ of the so-called ‘Donetsk People’s Republic (DNR)’ and former Rector of the Donbass Law Academy. He is currently an advisor to the Head of the DNR, Denis Pushilin. In taking on and acting in those capacities, he has actively undermined the territorial integrity, sovereignty and independence of Ukraine.",
+      "prevederi": "Asset freeze",
+      "data": "2022-04-08",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0269",
+      "seturi": [
+       "eu_journal_sanctions"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Directorate‑General for Financial Stability, Financial Services and Capital Markets Union",
+      "program": "",
+      "motiv": "Council Decision concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
+      "prevederi": "",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014D0145-20260928",
+      "seturi": [
+       "eu_travel_bans"
+      ],
+      "jurisdictii": [
+       "Uniunea Europeană"
+      ],
+      "oficial": "https://www.sanctionsmap.eu/"
+     },
+     {
+      "autoritate": "Direction Générale du Trésor",
+      "program": "(UE) 2022/581 du 08/04/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014)",
+      "motiv": "Ancien soi-disant “ministre de l’éducation et des sciences” de la soi-disant “République populaire de Donetsk” et ancien recteur de l’Académie de droit du Donbass. Il est actuellement conseiller du chef de la “République populaire de Donetsk”, Denis Pushilin. En assumant ces fonctions et en agissant en ces qualités, il a activement compromis l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
+      "prevederi": "",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://gels-avoirs.dgtresor.gouv.fr/",
+      "seturi": [
+       "fr_tresor_gels_avoir"
+      ],
+      "jurisdictii": [
+       "Franța"
+      ],
+      "oficial": "https://gels-avoirs.dgtresor.gouv.fr/"
+     },
+     {
+      "autoritate": "UK",
+      "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "motiv": "As a minister in the illegal separatist ‘government’ of the ‘Donetsk People’s Republic’, they have engaged in policies and/or actions which destabilise Ukraine and/or undermine or threaten the territorial integrity, sovereignty or independence of Ukraine. \n The trust services sanctions were imposed on 21/03/2023. As a minister in the illegal separatist ‘government’ of the ‘Donetsk People’s Republic’, they have engaged in policies and/or actions which destabilise Ukraine and/or undermine or threaten the territorial integrity, sovereignty or independence of Ukraine.   The trust services sanctions were imposed on 21/03/2023.",
+      "prevederi": "Travel Ban Trust Services Sanctions Asset freeze Director Disqualification Sanction",
+      "data": "2022-04-13",
+      "sfarsit": "",
+      "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "seturi": [
+       "gb_fcdo_sanctions"
+      ],
+      "jurisdictii": [
+       "Regatul Unit"
+      ],
+      "oficial": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+     },
+     {
+      "autoritate": "財務省",
+      "program": "クリミア自治共和国及びセヴァストーポリ特別市のロシア連邦への「併合」又はウクライナ東部の不安定化に直接関与していると判断される者並びにロシア連邦による「編入」と称する行為に直接関与していると判断されるウクライナの東部・南部地域の関係者と判断される者（個人）",
+      "motiv": "",
+      "prevederi": "",
+      "data": "2022-03-03",
+      "sfarsit": "",
+      "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html",
+      "seturi": [
+       "jp_mof_sanctions"
+      ],
+      "jurisdictii": [
+       "Japonia"
+      ],
+      "oficial": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html"
+     },
+     {
+      "autoritate": "Principauté de Monaco",
+      "program": "",
+      "motiv": "Ancien soi-disant “ministre de l’éducation et des sciences” de la soi-disant “République populaire de Donetsk” et ancien recteur de l’Académie de droit du Donbass. Il est actuellement conseiller du chef de la “République populaire de Donetsk”, Denis Pushilin. En assumant ces fonctions et en agissant en ces qualités, il a activement compromis l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
+      "prevederi": "(UE) 2025/1894 du 12/09/2025 (UE) 2023/1765 du 13/09/2023 (UE) 2023/571 du 13/03/2023 (UE) 2022/581 du 08/04/2022",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://geldefonds.gouv.mc/",
+      "seturi": [
+       "mc_fund_freezes"
+      ],
+      "jurisdictii": [
+       "Monaco"
+      ],
+      "oficial": "https://geldefonds.gouv.mc/"
+     },
+     {
+      "autoritate": "Ministry of Foreign Affairs and Trade",
+      "program": "NZ-RSA2022",
+      "motiv": "",
+      "prevederi": "Aircraft Ban Dealing with Securities Asset Freeze Travel Ban Service Prohibition Ship Ban",
+      "data": "2022-08-23",
+      "sfarsit": "",
+      "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/",
+      "seturi": [
+       "nz_russia_sanctions"
+      ],
+      "jurisdictii": [
+       "Noua Zeelandă"
+      ],
+      "oficial": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Uniunea Europeană",
+      "url": "https://www.sanctionsmap.eu/",
+      "set": "eu_journal_sanctions"
+     },
+     {
+      "nume": "Australia",
+      "url": "https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list",
+      "set": "au_dfat_sanctions"
+     },
+     {
+      "nume": "Japonia",
+      "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html",
+      "set": "jp_mof_sanctions"
+     },
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     },
+     {
+      "nume": "Franța",
+      "url": "https://gels-avoirs.dgtresor.gouv.fr/",
+      "set": "fr_tresor_gels_avoir"
+     },
+     {
+      "nume": "Elveția (SECO)",
+      "url": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en",
+      "set": "ch_seco_sanctions"
+     },
+     {
+      "nume": "Belgia",
+      "url": "https://finance.belgium.be/en/treasury/financial-sanctions",
+      "set": "be_fod_sanctions"
+     },
+     {
+      "nume": "Noua Zeelandă",
+      "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions",
+      "set": "nz_russia_sanctions"
+     },
+     {
+      "nume": "Regatul Unit",
+      "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "set": "gb_fcdo_sanctions"
+     },
+     {
+      "nume": "Monaco",
+      "url": "https://geldefonds.gouv.mc/",
+      "set": "mc_fund_freezes"
+     },
+     {
+      "nume": "Canada",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx",
+      "set": "ca_dfatd_sema_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2022-03-03",
+    "ultima_desemnare": "2023-03-14",
+    "vazut_prima_data": "2022-05-04",
+    "opensanctions": "https://www.opensanctions.org/entities/Q141668260/",
+    "ro": {
+     "nume_ro": "Mihail Kușakov",
+     "gen": "m",
+     "in_legatura_cu": "acțiuni care, potrivit Consiliului UE, subminează integritatea teritorială, suveranitatea și independența Ucrainei, în calitate de fost „ministru al educației și științei” al așa-zisei „RP Donețk”",
+     "motivare_ro": "Potrivit Consiliului Uniunii Europene (și, în aceiași termeni, Elveției și Franței): fost așa-zis „ministru al educației și științei” al așa-zisei „Republici Populare Donețk” și fost rector al Academiei de Drept din Donbass. În prezent este consilier al șefului „RPD”, Denis Pușilin. Prin asumarea acestor funcții și prin acțiunile sale în aceste calități, a subminat în mod activ integritatea teritorială, suveranitatea și independența Ucrainei. Potrivit Regatului Unit: în calitate de ministru în „guvernul” separatist ilegal al „Republicii Populare Donețk”, a desfășurat politici și/sau acțiuni care destabilizează Ucraina și/sau subminează ori amenință integritatea teritorială, suveranitatea sau independența Ucrainei.",
+     "rezumat": "Mihail Kușakov, născut în 1958, cetățean al Republicii Moldova și al Rusiei, figurează pe listele de sancțiuni ale UE (din 8 aprilie 2022), ale Regatului Unit, Elveției, Canadei, Australiei, Japoniei, Noii Zeelande și Monaco, pentru rolul său în structurile separatiste din Donețk.",
+     "categorie": "Desemnare UE și alte state (Ucraina)",
+     "descriere": "Născut în 1958 în RSS Moldovenească; cetățean al Republicii Moldova și al Rusiei; fost așa-zis „ministru al educației și științei” al „RP Donețk”, fost rector al Academiei de Drept din Donbass"
+    }
+   }
+  },
+  "p900030": {
+   "id": "NK-C7nkvSGvpgjFFpFB6MGkiw",
+   "msg": 295,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”</b> (nr. de înregistrare MD-3300), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022), în legătură cu sancțiuni aplicate prin decizia CNSA a Ucrainei din 19 octombrie 2022 (decret 726/2022), cu restricții financiare și economice.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/7262022-44481\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-C7nkvSGvpgjFFpFB6MGkiw/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-13T15:01+02:00",
+   "rec": {
+    "id": "NK-C7nkvSGvpgjFFpFB6MGkiw",
+    "tip": "organizatie",
+    "baza_md": "înregistrare",
+    "nume": "Відкрите акціонерне товариство «Тираспольтрансгаз - Придністров’я»",
+    "nume_lista": [
+     "Відкрите акціонерне товариство «Тираспольтрансгаз - Придністров’я»",
+     "Открытое акционерное общество «Тираспольтрансгаз – Приднестровье»"
+    ],
+    "alias": [
+     "Vidkryte aktsionerne tovarystvo «Tyraspoltranshaz - Prydnistrovia»"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [
+     "MD-3300"
+    ],
+    "infiintare": "",
+    "adresa": [
+     "т.зв. «Придністровська Молдовська Республіка», м. Тирасполь, вул. Свердлова, 49"
+    ],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "726/2022",
+      "motiv": "",
+      "prevederi": "повна або часткова заборона вчинення правочинів щодо цінних паперів, емітентами яких є особи, до яких застосовано санкції згідно з цим Законом обмеження або припинення надання електронних комунікаційних послуг і використання електронних комунікаційних мереж припинення видачі дозволів, ліцензій на ввезення в Україну з іноземної держави чи вивезення з України валютних цінностей та обмеження видачі готівки за платіжними картками, емітованими резидентами іноземної держави зупинення виконання економі",
+      "data": "2022-10-19",
+      "sfarsit": "2027-10-19",
+      "url": "https://www.president.gov.ua/documents/7262022-44481",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2022-10-19",
+    "ultima_desemnare": "2022-10-19",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-C7nkvSGvpgjFFpFB6MGkiw/",
+    "ro": {
+     "nume_ro": "Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”",
+     "gen": "organizatie",
+     "in_legatura_cu": "sancțiuni aplicate prin decizia CNSA a Ucrainei din 19 octombrie 2022 (decret 726/2022), cu restricții financiare și economice",
+     "motivare_ro": "",
+     "rezumat": "Societate înregistrată în regiunea transnistreană, la Tiraspol. Consiliul Securității Naționale și Apărării al Ucrainei a aplicat sancțiuni la 19 octombrie 2022, prin decretul nr. 726/2022.",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Societate pe acțiuni cu sediul în Tiraspol, în regiunea transnistreană a Republicii Moldova; număr de înregistrare MD-3300"
+    }
+   }
   }
  },
  "cost": {
-  "2026-12": 0.2129
+  "2026-12": 0.2679
  },
- "n": 900025,
- "ramase": 19,
- "ultima_rulare": "2026-12-12T15:01+02:00",
- "nota_zi": "2026-12-12"
+ "n": 900030,
+ "ramase": 14,
+ "ultima_rulare": "2026-12-13T15:01+02:00",
+ "nota_zi": "2026-12-13"
 }
