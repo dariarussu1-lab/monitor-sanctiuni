@@ -592,7 +592,8 @@
   "fb56c6b6289b15",
   "02864b8f419167",
   "982d61b4ddfe55",
-  "382c3e1cbfe289"
+  "382c3e1cbfe289",
+  "80cf025aa2f78a"
  ],
  "propuneri": {
   "p800001": {
@@ -2580,7 +2581,7 @@
    "cheie": "80cf025aa2f78a",
    "msg": 359,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Mișcarea Populară pentru Uniunea Vamală</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O15-miscarea-uniunea-vamala/\">O15-miscarea-uniunea-vamala</a>\n\nSursă nouă: <a href=\"https://www.zdg.md/stiri/cec-a-sesizat-ministerul-justitiei-in-vederea-dizolvarii-a-trei-partide-politice/\">https://www.zdg.md/stiri/cec-a-sesizat-ministerul-justitiei-in-vederea-dizolvarii-a-trei-p</a>\n📎 Sursa: <a href=\"https://www.zdg.md/stiri/cec-a-sesizat-ministerul-justitiei-in-vederea-dizolvarii-a-trei-partide-politice/\">www.zdg.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:15+02:00",
    "rec": {
     "camp": "sursa",
@@ -2593,7 +2594,9 @@
     "cheie": "80cf025aa2f78a",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "354"
+   "raspuns_la": "354",
+   "decis": "2026-12-14T16:15+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
