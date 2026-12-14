@@ -624,7 +624,8 @@
   "53901b116616a4",
   "9c9b788cf391e7",
   "9f9e45089c12bb",
-  "4ed4bc6e9d45f2"
+  "4ed4bc6e9d45f2",
+  "e9ae50b0a39c29"
  ],
  "propuneri": {
   "p800001": {
@@ -3294,7 +3295,7 @@
    "cheie": "e9ae50b0a39c29",
    "msg": 400,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Vladimir Antiufeev</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/46-vladimir-antiufeev/\">46-vladimir-antiufeev</a>\n\nData nașterii: <b>19.02.1951</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: 19.02.1951\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:41+02:00",
    "rec": {
     "camp": "data_nasterii",
@@ -3308,7 +3309,9 @@
     "gasit": "2026-12-14",
     "vechi_val": "19.02.1951"
    },
-   "raspuns_la": "399"
+   "raspuns_la": "399",
+   "decis": "2026-12-14T16:41+02:00",
+   "de": "Purple_venom"
   },
   "p70003991": {
    "cheie": "8d41dc8031eff7",
