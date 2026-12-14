@@ -118,7 +118,8 @@
   "NK-C7nkvSGvpgjFFpFB6MGkiw": "O32-societatea-pe-actiuni-de-tip-deschis-tir",
   "NK-KQsPeTSmCjpEgCdsXavbWA": "O33-agent-de-asigurare-lider-asig-societate-",
   "NK-R7fyw3iLptD7y4Cq8UTwYz": "O34-organizatia-de-creditare-nebancara-lider",
-  "NK-ZJXC3z8bb2kmHCnZFsuiTQ": "O35-novastal-prim-srl"
+  "NK-ZJXC3z8bb2kmHCnZFsuiTQ": "O35-novastal-prim-srl",
+  "NK-ZzY2N6PvC3vQcGTZkNSYM6": "O36-okaf-trading-societatea-cu-raspundere-li"
  },
  "propuneri": {
   "p900001": {
@@ -4154,7 +4155,7 @@
    "id": "NK-ZzY2N6PvC3vQcGTZkNSYM6",
    "msg": 322,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Okaf Trading Societatea cu Răspundere Limitată</b> (nr. de înregistrare 1015600042010; înființată la 17.12.2015), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu Executive Order 14024 (Rusia), în cazul OFAC, și măsuri de blocare a activelor dispuse de Ucraina prin decizia CNSA din 19.10.2022.\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-ZzY2N6PvC3vQcGTZkNSYM6/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T15:01+02:00",
    "rec": {
     "id": "NK-ZzY2N6PvC3vQcGTZkNSYM6",
@@ -4262,7 +4263,11 @@
      "categorie": "Desemnare SUA (Rusia) și Ucraina",
      "descriere": "Societate cu răspundere limitată din Chișinău (IDNO 1015600042010), înființată la 17.12.2015; lista OFAC o indică drept deținută sau controlată de Aleksandr Okulov"
     }
-   }
+   },
+   "decis": "2026-12-14T15:40+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O36-okaf-trading-societatea-cu-raspundere-li",
+   "word": "fise_word/Fisa_OSINT_O36_Okaf_Trading_Societatea_Cu_Raspundere_Li.docx"
   },
   "p900035": {
    "id": "NK-h7Uj7tzUdkzwKv9kf3BZRY",

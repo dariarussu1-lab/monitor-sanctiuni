@@ -4358,5 +4358,88 @@
    }
   ],
   "auto_noi_sanctionati": "NK-ZJXC3z8bb2kmHCnZFsuiTQ"
+ },
+ {
+  "n": "O36",
+  "id": "O36-okaf-trading-societatea-cu-raspundere-li",
+  "nume": "Okaf Trading Societatea cu Răspundere Limitată",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "SUA",
+   "Ucraina",
+   "SUA"
+  ],
+  "adaugat": "2026-12-14",
+  "revizuire": "2027-06-14",
+  "categorie": "Desemnare SUA (Rusia) și Ucraina",
+  "statut": "Organizație sancționată (SUA, Ucraina (CNSA), SUA (OFAC))",
+  "rezumat": "Societate din Chișinău, înregistrată în 2015. OFAC (SUA) a inclus-o pe listă în baza Executive Order 14024, iar Ucraina a dispus blocarea activelor prin decizia CNSA din 19 octombrie 2022.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA, Ucraina (CNSA), SUA (OFAC), propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 14.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [
+   "47-alexandr-okulov"
+  ],
+  "date_identificare": [
+   [
+    "Denumire",
+    "OKAF Trading Societatea Cu Raspundere Limitata; Окаф трейдінг"
+   ],
+   [
+    "Înregistrare",
+    "1015600042010, 17.12.2015"
+   ],
+   [
+    "Adresa (liste)",
+    "Республіка Молдова, м. Кишинів (str. Mihai Eminescu, 35, Chisinau, MD2012, Moldova).; str. Mihai Eminescu, 35, MD2012 Chisinau"
+   ],
+   [
+    "Sancțiuni",
+    "SUA (OFAC) RUSSIA-EO14024 (); Ucraina (CNSA) 726/2022 (19.10.2022)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "17.12.2015",
+    "text": "Firma este înregistrată în Republica Moldova, potrivit listelor de sancțiuni.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "SUA (OFAC) — actul/pagina listei",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
+     }
+    ]
+   },
+   {
+    "data": "19.10.2022",
+    "text": "Sancționată de Ucraina (CNSA) (726/2022); la propunerea: National Security and Defense Council.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     }
+    ]
+   },
+   {
+    "data": "nedatat",
+    "text": "Sancționată de SUA (OFAC) (RUSSIA-EO14024); autoritatea: Office of Foreign Assets Control.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "SUA (OFAC) — actul/pagina oficială",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
+     },
+     {
+      "titlu": "SUA (OFAC) — lista oficială",
+      "url": "https://sanctionssearch.ofac.treas.gov/"
+     }
+    ]
+   }
+  ],
+  "auto_noi_sanctionati": "NK-ZzY2N6PvC3vQcGTZkNSYM6"
  }
 ]

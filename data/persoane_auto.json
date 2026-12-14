@@ -1442,6 +1442,41 @@
    "auto": false,
    "since": "2026-12-14",
    "aprobat": true
+  },
+  {
+   "name": "Okaf Trading Societatea cu Răspundere Limitată",
+   "variants": [
+    "Okaf Trading Societatea cu Răspundere Limitată",
+    "OKAF Trading Societatea Cu Raspundere Limitata",
+    "Окаф трейдінг",
+    "SRL OKAF Trading",
+    "Okaf treidinh",
+    "Societatea Cu Raspundere Limitata Proglobal Work"
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-14",
+   "linked_to": [
+    "47-alexandr-okulov"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 14.12.2026: firmă sancționată (SUA, Ucraina (CNSA), SUA (OFAC)), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O36",
+   "id": "O36-okaf-trading-societatea-cu-raspundere-li",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-14",
+   "aprobat": true
   }
  ],
  "propuse": [
