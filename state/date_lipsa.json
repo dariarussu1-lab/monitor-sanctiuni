@@ -579,7 +579,8 @@
   "895af23e3929c3",
   "fc93a621d26b54",
   "7e84da2e22a243",
-  "96a46e4fd2da62"
+  "96a46e4fd2da62",
+  "7d3d0d6886ccb2"
  ],
  "propuneri": {
   "p800001": {
@@ -2270,7 +2271,7 @@
    "cheie": "7d3d0d6886ccb2",
    "msg": 343,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ludmila Romanovscaia</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-ludmila-romanovscaia/\">34-ludmila-romanovscaia</a>\n\nSursă nouă: <a href=\"https://noi.md/md/societate/doua-moldovence-si-trei-companii-din-moldova-sanctionate-de-sua-pentru-legaturi-cu-o-retea-care-transporta-petrol-iranian?prev=1&amp;utm_medium=organic&amp;utm_source=yandexsmartcamera\">https://noi.md/md/societate/doua-moldovence-si-trei-companii-din-moldova-sanctionate-de-su</a>\n📎 Sursa: <a href=\"https://noi.md/md/societate/doua-moldovence-si-trei-companii-din-moldova-sanctionate-de-sua-pentru-legaturi-cu-o-retea-care-transporta-petrol-iranian?prev=1&amp;utm_medium=organic&amp;utm_source=yandexsmartcamera\">noi.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:03+02:00",
    "rec": {
     "camp": "sursa",
@@ -2283,7 +2284,9 @@
     "cheie": "7d3d0d6886ccb2",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "340"
+   "raspuns_la": "340",
+   "decis": "2026-12-14T16:05+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
