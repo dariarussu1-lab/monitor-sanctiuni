@@ -114,7 +114,8 @@
   "Q2035045": "46-vladimir-antiufeev",
   "NK-DYaPuMjLZjJuWxufocCYaz": "O31-evil-corp",
   "NK-gnVJ9x6WzjGSQpZTsqtWjc": "47-alexandr-okulov",
-  "Q141668260": "48-mihail-kusakov"
+  "Q141668260": "48-mihail-kusakov",
+  "NK-C7nkvSGvpgjFFpFB6MGkiw": "O32-societatea-pe-actiuni-de-tip-deschis-tir"
  },
  "propuneri": {
   "p900001": {
@@ -3738,7 +3739,7 @@
    "id": "NK-C7nkvSGvpgjFFpFB6MGkiw",
    "msg": 295,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”</b> (nr. de înregistrare MD-3300), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022), în legătură cu sancțiuni aplicate prin decizia CNSA a Ucrainei din 19 octombrie 2022 (decret 726/2022), cu restricții financiare și economice.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/7262022-44481\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-C7nkvSGvpgjFFpFB6MGkiw/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-13T15:01+02:00",
    "rec": {
     "id": "NK-C7nkvSGvpgjFFpFB6MGkiw",
@@ -3806,7 +3807,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Societate pe acțiuni cu sediul în Tiraspol, în regiunea transnistreană a Republicii Moldova; număr de înregistrare MD-3300"
     }
-   }
+   },
+   "decis": "2026-12-14T06:12+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O32-societatea-pe-actiuni-de-tip-deschis-tir",
+   "word": "fise_word/Fisa_OSINT_O32_Societatea_Pe_Actiuni_De_Tip_Deschis_Tir.docx"
   }
  },
  "cost": {

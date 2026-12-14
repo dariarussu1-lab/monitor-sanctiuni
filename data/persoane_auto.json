@@ -1319,6 +1319,32 @@
    "auto": false,
    "since": "2026-12-14",
    "aprobat": true
+  },
+  {
+   "name": "Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”",
+   "variants": [],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-14",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 14.12.2026: firmă sancționată (Ucraina (CNSA)), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O32",
+   "id": "O32-societatea-pe-actiuni-de-tip-deschis-tir",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-14",
+   "aprobat": true
   }
  ],
  "propuse": [

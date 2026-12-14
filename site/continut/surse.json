@@ -3341,7 +3341,8 @@
    "44-artem-kramarenko",
    "45-inna-linnik",
    "O28-intreprinderea-mixta-uzina-topaz-s-a",
-   "O29-thermex-mld-s-r-l"
+   "O29-thermex-mld-s-r-l",
+   "O32-societatea-pe-actiuni-de-tip-deschis-tir"
   ]
  },
  {
@@ -4569,6 +4570,18 @@
   "url": "https://www.opensanctions.org/entities/Q141668260/",
   "fise": [
    "48-mihail-kusakov"
+  ]
+ },
+ {
+  "url": "https://www.president.gov.ua/documents/7262022-44481",
+  "fise": [
+   "O32-societatea-pe-actiuni-de-tip-deschis-tir"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-C7nkvSGvpgjFFpFB6MGkiw/",
+  "fise": [
+   "O32-societatea-pe-actiuni-de-tip-deschis-tir"
   ]
  }
 ]
