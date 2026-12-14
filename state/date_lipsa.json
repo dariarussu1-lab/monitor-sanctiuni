@@ -595,7 +595,8 @@
   "382c3e1cbfe289",
   "80cf025aa2f78a",
   "e4d968c3e88728",
-  "2486a6b9d77dd4"
+  "2486a6b9d77dd4",
+  "896c9c5b915e95"
  ],
  "propuneri": {
   "p800001": {
@@ -2688,7 +2689,7 @@
    "cheie": "896c9c5b915e95",
    "msg": 365,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Best Way Tanker Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O22-best-way-tanker-corp/\">O22-best-way-tanker-corp</a>\n\nSursă nouă: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54509\">https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54509</a>\n📎 Sursa: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54509\">sanctionssearch.ofac.treas.gov</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:18+02:00",
    "rec": {
     "camp": "sursa",
@@ -2701,7 +2702,9 @@
     "cheie": "896c9c5b915e95",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "360"
+   "raspuns_la": "360",
+   "decis": "2026-12-14T16:18+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
