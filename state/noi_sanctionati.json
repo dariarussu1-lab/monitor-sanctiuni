@@ -116,7 +116,8 @@
   "NK-gnVJ9x6WzjGSQpZTsqtWjc": "47-alexandr-okulov",
   "Q141668260": "48-mihail-kusakov",
   "NK-C7nkvSGvpgjFFpFB6MGkiw": "O32-societatea-pe-actiuni-de-tip-deschis-tir",
-  "NK-KQsPeTSmCjpEgCdsXavbWA": "O33-agent-de-asigurare-lider-asig-societate-"
+  "NK-KQsPeTSmCjpEgCdsXavbWA": "O33-agent-de-asigurare-lider-asig-societate-",
+  "NK-R7fyw3iLptD7y4Cq8UTwYz": "O34-organizatia-de-creditare-nebancara-lider"
  },
  "propuneri": {
   "p900001": {
@@ -3936,7 +3937,7 @@
    "id": "NK-R7fyw3iLptD7y4Cq8UTwYz",
    "msg": 320,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Organizația de Creditare Nebancară Lider Leasing SRL</b> (nr. de înregistrare 101160001911; înființată la 24.05.2011), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu măsuri de blocare a activelor impuse de SUA (OFAC, EO 14024) și de Ucraina (CNSA, decretul 726/2022).\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-R7fyw3iLptD7y4Cq8UTwYz/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T15:01+02:00",
    "rec": {
     "id": "NK-R7fyw3iLptD7y4Cq8UTwYz",
@@ -4042,7 +4043,11 @@
      "categorie": "Desemnare SUA și Ucraina (Rusia)",
      "descriere": "Organizație de creditare nebancară din Chișinău (IDNO 101160001911), înființată la 24.05.2011; lista OFAC o indică drept deținută sau controlată de Aleksandr Okulov"
     }
-   }
+   },
+   "decis": "2026-12-14T15:38+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O34-organizatia-de-creditare-nebancara-lider",
+   "word": "fise_word/Fisa_OSINT_O34_Organizatia_De_Creditare_Nebancara_Lider.docx"
   },
   "p900033": {
    "id": "NK-ZJXC3z8bb2kmHCnZFsuiTQ",
