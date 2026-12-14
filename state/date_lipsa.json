@@ -606,7 +606,8 @@
   "d9c75e3cd602f4",
   "b26b5356ca32d3",
   "6dd8b5bfae3271",
-  "a6b294b2e2bb67"
+  "a6b294b2e2bb67",
+  "15fd72139345b0"
  ],
  "propuneri": {
   "p800001": {
@@ -2885,7 +2886,7 @@
    "cheie": "15fd72139345b0",
    "msg": 375,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandr Okulov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">47-alexandr-okulov</a>\n\nBiografie (eveniment nou): <b>20.04.2022</b> — A fost desemnat de Trezoreria SUA pe lista de sancțiuni pentru legăturile sale cu oligarhul rus Konstantin Malofeev.\n📎 Sursa: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=36363\">sanctionssearch.ofac.treas.gov</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:25+02:00",
    "rec": {
     "camp": "eveniment",
@@ -2900,7 +2901,9 @@
     "cheie": "15fd72139345b0",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "371"
+   "raspuns_la": "371",
+   "decis": "2026-12-14T16:25+02:00",
+   "de": "Purple_venom"
   },
   "p70003760": {
    "cheie": "2b190760685db8",
