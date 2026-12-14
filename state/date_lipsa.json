@@ -629,7 +629,8 @@
   "d2d686f5cf958e",
   "8d41dc8031eff7",
   "4b00d75f2fede8",
-  "284adf230dbdbc"
+  "284adf230dbdbc",
+  "56c5fa6c014880"
  ],
  "propuneri": {
   "p800001": {
@@ -3431,7 +3432,7 @@
    "cheie": "56c5fa6c014880",
    "msg": 406,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Vladimir Antiufeev</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/46-vladimir-antiufeev/\">46-vladimir-antiufeev</a>\n\nSursă nouă: <a href=\"https://www.europalibera.md/a/25480740.html\">https://www.europalibera.md/a/25480740.html</a>\n📎 Sursa: <a href=\"https://www.europalibera.md/a/25480740.html\">www.europalibera.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:41+02:00",
    "rec": {
     "camp": "sursa",
@@ -3444,7 +3445,9 @@
     "cheie": "56c5fa6c014880",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "399"
+   "raspuns_la": "399",
+   "decis": "2026-12-14T16:42+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
