@@ -583,7 +583,8 @@
   "7d3d0d6886ccb2",
   "b4d92b62c1d21e",
   "2dcce1146cc542",
-  "c8ac7a67637d97"
+  "c8ac7a67637d97",
+  "8d2fcd28488761"
  ],
  "propuneri": {
   "p800001": {
@@ -2299,7 +2300,7 @@
    "cheie": "8d2fcd28488761",
    "msg": 345,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Mișcarea „Uniunea Populară a Găgăuziei”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O12-uniunea-populara-gagauziei/\">O12-uniunea-populara-gagauziei</a>\n\nBiografie (eveniment nou): <b>17.10.2012</b> — Partidul Politic „Renaștere”, în care a fost ulterior integrată mișcarea, a fost înregistrat (IDNO 1012620007089).\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:05+02:00",
    "rec": {
     "camp": "eveniment",
@@ -2314,7 +2315,9 @@
     "cheie": "8d2fcd28488761",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "344"
+   "raspuns_la": "344",
+   "decis": "2026-12-14T16:06+02:00",
+   "de": "Purple_venom"
   },
   "p70003441": {
    "cheie": "b4013c23a6e3be",
