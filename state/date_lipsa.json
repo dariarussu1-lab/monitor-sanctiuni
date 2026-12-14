@@ -610,7 +610,8 @@
   "15fd72139345b0",
   "2b190760685db8",
   "7c2fc4e72fad11",
-  "a660da2c567198"
+  "a660da2c567198",
+  "ab3ef4c962a400"
  ],
  "propuneri": {
   "p800001": {
@@ -2980,7 +2981,7 @@
    "cheie": "ab3ef4c962a400",
    "msg": 381,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nBiografie (eveniment nou): <b>2014</b> — Gruparea lansează troianul bancar Dridex, prin care ar fi compromis credențialele a sute de instituții financiare din peste 40 de țări.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:32+02:00",
    "rec": {
     "camp": "eveniment",
@@ -2995,7 +2996,9 @@
     "cheie": "ab3ef4c962a400",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "378"
+   "raspuns_la": "378",
+   "decis": "2026-12-14T16:34+02:00",
+   "de": "Purple_venom"
   },
   "p70003783": {
    "cheie": "bb4e121720cde6",
