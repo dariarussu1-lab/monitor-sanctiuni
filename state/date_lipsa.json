@@ -607,7 +607,8 @@
   "b26b5356ca32d3",
   "6dd8b5bfae3271",
   "a6b294b2e2bb67",
-  "15fd72139345b0"
+  "15fd72139345b0",
+  "2b190760685db8"
  ],
  "propuneri": {
   "p800001": {
@@ -2910,7 +2911,7 @@
    "cheie": "2b190760685db8",
    "msg": 377,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandr Okulov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">47-alexandr-okulov</a>\n\nPortret: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în portretul de pe site.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:25+02:00",
    "rec": {
     "camp": "portret",
@@ -2924,7 +2925,9 @@
     "cheie": "2b190760685db8",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "376"
+   "raspuns_la": "376",
+   "decis": "2026-12-14T16:26+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
