@@ -115,7 +115,8 @@
   "NK-DYaPuMjLZjJuWxufocCYaz": "O31-evil-corp",
   "NK-gnVJ9x6WzjGSQpZTsqtWjc": "47-alexandr-okulov",
   "Q141668260": "48-mihail-kusakov",
-  "NK-C7nkvSGvpgjFFpFB6MGkiw": "O32-societatea-pe-actiuni-de-tip-deschis-tir"
+  "NK-C7nkvSGvpgjFFpFB6MGkiw": "O32-societatea-pe-actiuni-de-tip-deschis-tir",
+  "NK-KQsPeTSmCjpEgCdsXavbWA": "O33-agent-de-asigurare-lider-asig-societate-"
  },
  "propuneri": {
   "p900001": {
@@ -3818,7 +3819,7 @@
    "id": "NK-KQsPeTSmCjpEgCdsXavbWA",
    "msg": 319,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Agent de Asigurare Lider Asig Societate cu Răspundere Limitată</b> (nr. de înregistrare 1010600030711; înființată la 02.09.2010), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu măsuri de blocare a activelor impuse în cadrul programului american RUSSIA-EO14024 (OFAC) și prin decizia CNSA a Ucrainei nr. 726/2022.\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-KQsPeTSmCjpEgCdsXavbWA/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T15:01+02:00",
    "rec": {
     "id": "NK-KQsPeTSmCjpEgCdsXavbWA",
@@ -3924,7 +3925,11 @@
      "categorie": "Desemnare SUA (Rusia) și Ucraina",
      "descriere": "Societate cu răspundere limitată din Republica Moldova (Chișinău, str. Eminescu M. 35), activă ca agent de asigurare, înființată la 2 septembrie 2010; număr de înregistrare 1010600030711"
     }
-   }
+   },
+   "decis": "2026-12-14T15:38+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O33-agent-de-asigurare-lider-asig-societate-",
+   "word": "fise_word/Fisa_OSINT_O33_Agent_De_Asigurare_Lider_Asig_Societate_.docx"
   },
   "p900032": {
    "id": "NK-R7fyw3iLptD7y4Cq8UTwYz",

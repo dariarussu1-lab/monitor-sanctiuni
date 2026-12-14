@@ -1345,6 +1345,37 @@
    "auto": false,
    "since": "2026-12-14",
    "aprobat": true
+  },
+  {
+   "name": "Agent de Asigurare Lider Asig Societate cu Răspundere Limitată",
+   "variants": [
+    "Лідер А.С.І.Г.",
+    "Lider A.S.I.H."
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-14",
+   "linked_to": [
+    "47-alexandr-okulov"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 14.12.2026: firmă sancționată (SUA, Ucraina (CNSA), SUA (OFAC)), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O33",
+   "id": "O33-agent-de-asigurare-lider-asig-societate-",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-14",
+   "aprobat": true
   }
  ],
  "propuse": [

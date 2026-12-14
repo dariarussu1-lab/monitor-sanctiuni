@@ -3342,7 +3342,8 @@
    "45-inna-linnik",
    "O28-intreprinderea-mixta-uzina-topaz-s-a",
    "O29-thermex-mld-s-r-l",
-   "O32-societatea-pe-actiuni-de-tip-deschis-tir"
+   "O32-societatea-pe-actiuni-de-tip-deschis-tir",
+   "O33-agent-de-asigurare-lider-asig-societate-"
   ]
  },
  {
@@ -3991,7 +3992,8 @@
    "O25-max-jet-service-srl",
    "O26-airrock-solutions-srl",
    "O31-evil-corp",
-   "47-alexandr-okulov"
+   "47-alexandr-okulov",
+   "O33-agent-de-asigurare-lider-asig-societate-"
   ]
  },
  {
@@ -4002,7 +4004,8 @@
    "O25-max-jet-service-srl",
    "O26-airrock-solutions-srl",
    "O31-evil-corp",
-   "47-alexandr-okulov"
+   "47-alexandr-okulov",
+   "O33-agent-de-asigurare-lider-asig-societate-"
   ]
  },
  {
@@ -4013,7 +4016,8 @@
    "O25-max-jet-service-srl",
    "O26-airrock-solutions-srl",
    "O31-evil-corp",
-   "47-alexandr-okulov"
+   "47-alexandr-okulov",
+   "O33-agent-de-asigurare-lider-asig-societate-"
   ]
  },
  {
@@ -4582,6 +4586,12 @@
   "url": "https://www.opensanctions.org/entities/NK-C7nkvSGvpgjFFpFB6MGkiw/",
   "fise": [
    "O32-societatea-pe-actiuni-de-tip-deschis-tir"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-KQsPeTSmCjpEgCdsXavbWA/",
+  "fise": [
+   "O33-agent-de-asigurare-lider-asig-societate-"
   ]
  }
 ]
