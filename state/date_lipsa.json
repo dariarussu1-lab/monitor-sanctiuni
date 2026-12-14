@@ -586,7 +586,8 @@
   "c8ac7a67637d97",
   "8d2fcd28488761",
   "cf1c24374a92e0",
-  "6706c129102af6"
+  "6706c129102af6",
+  "b4013c23a6e3be"
  ],
  "propuneri": {
   "p800001": {
@@ -2328,7 +2329,7 @@
    "cheie": "b4013c23a6e3be",
    "msg": 346,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Mișcarea „Uniunea Populară a Găgăuziei”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O12-uniunea-populara-gagauziei/\">O12-uniunea-populara-gagauziei</a>\n\nBiografie (eveniment nou): <b>29.06.2020</b> — A.O. „Centrul Comunitar Anticriză” (Народный антикризисный штаб – НАШ), asociată fondatorului Victor Petrov, a fost înregistrată (IDNO 1020620004498).\n📎 Sursa: <a href=\"https://b2bhint.com/ro/company/md/ao-centrul-comunitar-anticriza--1020620004498\">b2bhint.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:05+02:00",
    "rec": {
     "camp": "eveniment",
@@ -2343,7 +2344,9 @@
     "cheie": "b4013c23a6e3be",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "344"
+   "raspuns_la": "344",
+   "decis": "2026-12-14T16:06+02:00",
+   "de": "Purple_venom"
   },
   "p70003442": {
    "cheie": "c8ac7a67637d97",
