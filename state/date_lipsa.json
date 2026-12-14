@@ -2720,6 +2720,84 @@
    "raspuns_la": "360",
    "decis": "2026-12-14T16:18+02:00",
    "de": "Purple_venom"
+  },
+  "p70003660": {
+   "cheie": "d788e756bfda50",
+   "msg": 367,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Aerostage Services S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O24-aerostage-services-s-r-l/\">O24-aerostage-services-s-r-l</a>\n\nÎnființare: <b>15.04.2022</b>\n📎 Sursa: <a href=\"https://www.infodebit.md/1022600018514/societatea-cu-raspundere-limitata-aerostage-services\">www.infodebit.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:21+02:00",
+   "rec": {
+    "camp": "infiintare",
+    "valoare": "15.04.2022",
+    "url": "https://www.infodebit.md/1022600018514/societatea-cu-raspundere-limitata-aerostage-services",
+    "titlu_sursa": "www.infodebit.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O24-aerostage-services-s-r-l",
+    "cheie": "d788e756bfda50",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "366"
+  },
+  "p70003661": {
+   "cheie": "062d7daf745f69",
+   "msg": 368,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Aerostage Services S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O24-aerostage-services-s-r-l/\">O24-aerostage-services-s-r-l</a>\n\nBiografie (eveniment nou): <b>15.04.2022</b> — Societatea Aerostage Services S.R.L. a fost înființată la Chișinău, Republica Moldova.\n📎 Sursa: <a href=\"https://www.infodebit.md/1022600018514/societatea-cu-raspundere-limitata-aerostage-services\">www.infodebit.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:21+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Societatea Aerostage Services S.R.L. a fost înființată la Chișinău, Republica Moldova.",
+    "url": "https://www.infodebit.md/1022600018514/societatea-cu-raspundere-limitata-aerostage-services",
+    "titlu_sursa": "www.infodebit.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "15.04.2022",
+    "text": "Societatea Aerostage Services S.R.L. a fost înființată la Chișinău, Republica Moldova.",
+    "id": "O24-aerostage-services-s-r-l",
+    "cheie": "062d7daf745f69",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "366"
+  },
+  "p70003662": {
+   "cheie": "b26b5356ca32d3",
+   "msg": 369,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Aerostage Services S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O24-aerostage-services-s-r-l/\">O24-aerostage-services-s-r-l</a>\n\nSursă nouă: <a href=\"https://www.opensanctions.org/entities/NK-C8ZSsqEGCf3HUj9MSCwYvc/\">https://www.opensanctions.org/entities/NK-C8ZSsqEGCf3HUj9MSCwYvc/</a>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-C8ZSsqEGCf3HUj9MSCwYvc/\">www.opensanctions.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:21+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.opensanctions.org/entities/NK-C8ZSsqEGCf3HUj9MSCwYvc/",
+    "url": "https://www.opensanctions.org/entities/NK-C8ZSsqEGCf3HUj9MSCwYvc/",
+    "titlu_sursa": "www.opensanctions.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O24-aerostage-services-s-r-l",
+    "cheie": "b26b5356ca32d3",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "366"
+  },
+  "p70003663": {
+   "cheie": "d9c75e3cd602f4",
+   "msg": 370,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Aerostage Services S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O24-aerostage-services-s-r-l/\">O24-aerostage-services-s-r-l</a>\n\nSursă nouă: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49520\">https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49520</a>\n📎 Sursa: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49520\">sanctionssearch.ofac.treas.gov</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:21+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49520",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49520",
+    "titlu_sursa": "sanctionssearch.ofac.treas.gov",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O24-aerostage-services-s-r-l",
+    "cheie": "d9c75e3cd602f4",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "366"
   }
  },
  "verificat_la": {
@@ -2926,7 +3004,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.1064
+  "2026-12": 1.1155
  },
  "deep_jurnal": [
   {
@@ -3037,6 +3115,7 @@
   "344",
   "350",
   "354",
-  "360"
+  "360",
+  "366"
  ]
 }
