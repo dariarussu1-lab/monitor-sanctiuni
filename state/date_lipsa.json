@@ -573,7 +573,8 @@
   "90b68d2c841e22",
   "452f2379ef269c",
   "245680e2abbb60",
-  "9a4d24dd54cb22"
+  "9a4d24dd54cb22",
+  "7279792a4c2266"
  ],
  "propuneri": {
   "p800001": {
@@ -2062,7 +2063,7 @@
    "cheie": "7279792a4c2266",
    "msg": 325,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Alexandr Okulov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">47-alexandr-okulov</a>\n\nLocul nașterii: <b>satul Răuțel, raionul Fălești (Republica Moldova)</b>\n📎 Sursa: <a href=\"https://mybusiness.md/ru/categories/analitika-i-rassledovaniya/item/22702-moldavanin-iz-chernogo-spiska-ssha-afrikanskie-puteshestviya-i-svyazi-s-rossijskimi-oligarkhami\">Молдаванин из «черного списка» США: африканские путешествия и связи с российскими олигархами - MyBusiness.md</a> · Claude + web\n<i>„Уроженец села Рэуцел Фалештского района”</i>\n✔️ Verificat automat: valoarea apare în pagina sursei.\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T15:03+02:00",
    "rec": {
     "id": "47-alexandr-okulov",
@@ -2076,7 +2077,9 @@
     "pagina_deschisa": true,
     "cheie": "7279792a4c2266",
     "gasit": "2026-12-14"
-   }
+   },
+   "decis": "2026-12-14T15:41+02:00",
+   "de": "Purple_venom"
   },
   "p800032": {
    "cheie": "3aa1193b6d2ba0",
