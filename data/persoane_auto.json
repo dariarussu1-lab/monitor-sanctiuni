@@ -1477,6 +1477,39 @@
    "auto": false,
    "since": "2026-12-14",
    "aprobat": true
+  },
+  {
+   "name": "Societatea cu Răspundere Limitată Project Invest Company",
+   "variants": [
+    "Societatea cu Răspundere Limitată Project Invest Company",
+    "Societatea Cu Raspundere Limitata Project Invest Company",
+    "Проджект інвест компані",
+    "Prodzhekt invest kompani"
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-14",
+   "linked_to": [
+    "47-alexandr-okulov"
+   ],
+   "motiv": [
+    "Aprobat de utilizatoare la 14.12.2026: firmă sancționată (SUA, Ucraina (CNSA), SUA (OFAC)), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O37",
+   "id": "O37-societatea-cu-raspundere-limitata-projec",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-14",
+   "aprobat": true
   }
  ],
  "propuse": [

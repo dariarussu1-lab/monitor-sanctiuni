@@ -3346,7 +3346,8 @@
    "O33-agent-de-asigurare-lider-asig-societate-",
    "O34-organizatia-de-creditare-nebancara-lider",
    "O35-novastal-prim-srl",
-   "O36-okaf-trading-societatea-cu-raspundere-li"
+   "O36-okaf-trading-societatea-cu-raspundere-li",
+   "O37-societatea-cu-raspundere-limitata-projec"
   ]
  },
  {
@@ -3998,7 +3999,8 @@
    "47-alexandr-okulov",
    "O33-agent-de-asigurare-lider-asig-societate-",
    "O34-organizatia-de-creditare-nebancara-lider",
-   "O36-okaf-trading-societatea-cu-raspundere-li"
+   "O36-okaf-trading-societatea-cu-raspundere-li",
+   "O37-societatea-cu-raspundere-limitata-projec"
   ]
  },
  {
@@ -4012,7 +4014,8 @@
    "47-alexandr-okulov",
    "O33-agent-de-asigurare-lider-asig-societate-",
    "O34-organizatia-de-creditare-nebancara-lider",
-   "O36-okaf-trading-societatea-cu-raspundere-li"
+   "O36-okaf-trading-societatea-cu-raspundere-li",
+   "O37-societatea-cu-raspundere-limitata-projec"
   ]
  },
  {
@@ -4026,7 +4029,8 @@
    "47-alexandr-okulov",
    "O33-agent-de-asigurare-lider-asig-societate-",
    "O34-organizatia-de-creditare-nebancara-lider",
-   "O36-okaf-trading-societatea-cu-raspundere-li"
+   "O36-okaf-trading-societatea-cu-raspundere-li",
+   "O37-societatea-cu-raspundere-limitata-projec"
   ]
  },
  {
@@ -4619,6 +4623,12 @@
   "url": "https://www.opensanctions.org/entities/NK-ZzY2N6PvC3vQcGTZkNSYM6/",
   "fise": [
    "O36-okaf-trading-societatea-cu-raspundere-li"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-h7Uj7tzUdkzwKv9kf3BZRY/",
+  "fise": [
+   "O37-societatea-cu-raspundere-limitata-projec"
   ]
  }
 ]
