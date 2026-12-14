@@ -620,7 +620,8 @@
   "98f4861ea8b96e",
   "e0654d014af75d",
   "7991378cad64a2",
-  "cc965b4c2cdeb3"
+  "cc965b4c2cdeb3",
+  "53901b116616a4"
  ],
  "propuneri": {
   "p800001": {
@@ -2969,7 +2970,7 @@
    "cheie": "53901b116616a4",
    "msg": 380,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nBiografie (eveniment nou): <b>02.2013</b> — Gruparea adoptă denumirea Evil Corp, odată cu înregistrarea domeniului ev17corp[.]biz la 15 februarie 2013.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:32+02:00",
    "rec": {
     "camp": "eveniment",
@@ -2984,7 +2985,9 @@
     "cheie": "53901b116616a4",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "378"
+   "raspuns_la": "378",
+   "decis": "2026-12-14T16:35+02:00",
+   "de": "Purple_venom"
   },
   "p70003782": {
    "cheie": "ab3ef4c962a400",
