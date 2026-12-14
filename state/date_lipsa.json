@@ -612,7 +612,8 @@
   "7c2fc4e72fad11",
   "a660da2c567198",
   "ab3ef4c962a400",
-  "bb4e121720cde6"
+  "bb4e121720cde6",
+  "9b8b38a7b13fba"
  ],
  "propuneri": {
   "p800001": {
@@ -3072,7 +3073,7 @@
    "cheie": "9b8b38a7b13fba",
    "msg": 386,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nBiografie (eveniment nou): <b>01.10.2024</b> — SUA, Marea Britanie și Australia sancționează alți 7 membri și 2 entități asociate Evil Corp, inclusiv pe Aleksandr Rîjenkov; autoritățile britanice (NCA) publică un raport despre structura grupării și legăturile ei cu statul rus.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:33+02:00",
    "rec": {
     "camp": "eveniment",
@@ -3087,7 +3088,9 @@
     "cheie": "9b8b38a7b13fba",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "383"
+   "raspuns_la": "383",
+   "decis": "2026-12-14T16:34+02:00",
+   "de": "Purple_venom"
   },
   "p70003833": {
    "cheie": "7991378cad64a2",
