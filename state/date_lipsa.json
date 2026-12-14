@@ -569,7 +569,8 @@
   "38e74c95a97871",
   "90b68d2c841e22",
   "452f2379ef269c",
-  "245680e2abbb60"
+  "245680e2abbb60",
+  "9a4d24dd54cb22"
  ],
  "propuneri": {
   "p800001": {
@@ -1975,7 +1976,7 @@
    "cheie": "9a4d24dd54cb22",
    "msg": 300,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Iurii Cuznețov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/13-iurii-cuznetov/\">13-iurii-cuznetov</a>\n\nLocul nașterii: <b>Republica Moldova</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/Q130531635/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-13T15:04+02:00",
    "rec": {
     "id": "13-iurii-cuznetov",
@@ -1987,7 +1988,9 @@
     "valoare": "Republica Moldova",
     "cheie": "9a4d24dd54cb22",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-14T06:13+02:00",
+   "de": "Purple_venom"
   },
   "p800028": {
    "cheie": "90b68d2c841e22",
