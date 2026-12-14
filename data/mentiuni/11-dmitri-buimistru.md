@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 11.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-14 | telegram (neverificat) | [Moldovenii află astăzi câți bani li s-au alocat pentru a nu îngheța](https://t.me/latebuimistru/7145) | Telegram · Вечерний Буймистру | — |
 | 2026-12-11 | telegram (neverificat) | [„vchod” a fost găsit pe atracția, care este instalată pe piața principală a țării](https://t.me/latebuimistru/7137) | Telegram · Вечерний Буймистру | — |
 | 2026-12-11 | telegram (neverificat) | [Ministerul Afacerilor Externe al Republicii Moldova i-a avertizat pe cetățeni cu privire la pericolele deplasării în Maldive din cauza uraganului 🤷‍♂️](https://t.me/latebuimistru/7138) | Telegram · Вечерний Буймистру | — |
 | 2026-12-11 | telegram (neverificat) | [Maia Sandu a luat poziție pentru Anatoli Nosatiy](https://t.me/latebuimistru/7139) | Telegram · Вечерний Буймистру | — |

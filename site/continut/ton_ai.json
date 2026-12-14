@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "97034534655f",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-14 07:51 UTC",
+ "_actualizat": "2026-12-14 10:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -63,6 +63,15 @@
    "Politic",
    "corupție",
    "Economic"
+  ],
+  "narative": []
+ },
+ "https://anticoruptie.md/ro/post_show/dosare/marile-dosare-de-coruptie-din-moldova-asa-cum-le-califica-raportul-departamentului-de-stat-al-sua-capturare-a-statului-figuri-de-neatins-si-institutii-in-conflict": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -2628,6 +2637,15 @@
   ],
   "narative": []
  },
+ "https://t.me/Ungureanu112/51153": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Economic",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://t.me/Victoria_Furtuna/2209": {
   "ton": "poz",
   "incredere": 0.7,
@@ -2699,6 +2717,16 @@
    "Altele"
   ],
   "narative": []
+ },
+ "https://t.me/Victoria_Furtuna/2220": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": [
+   "Identitate națională"
+  ]
  },
  "https://t.me/agoramd/42870": {
   "ton": "neg",
@@ -2825,11 +2853,30 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/alexeilungu/7674": {
+  "ton": "poz",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-UE"
+  ]
+ },
  "https://t.me/beltskienovosti/23461": {
   "ton": "poz",
   "incredere": 0.7,
   "subiecte": [
    "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/beltskienovosti/23535": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -3472,6 +3519,24 @@
   ],
   "narative": []
  },
+ "https://t.me/irinavlahofficial/4277": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4278": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Social",
+   "Servicii comunale"
+  ],
+  "narative": []
+ },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
   "incredere": 0.5,
@@ -3688,6 +3753,16 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/latebuimistru/7145": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "Social",
+   "Servicii comunale"
+  ],
+  "narative": []
  },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
@@ -4635,6 +4710,55 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118324": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118329": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118331": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
+ },
+ "https://t.me/tirdea/118334": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Militar",
+   "corupție",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118336": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Cibernetic",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -4736,6 +4860,14 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://telegraph.md/sanctiuni-pornite-de-la-un-pranz-informal-cum-au-ajuns-ilan-sor-marina-tauber-vladimir-plahotniuc-si-alte-doua-persoane-pe-lista-sanctiunilor-ue/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
  },
  "https://telegraph.md/victoria-furtuna-reactioneaza-la-informatiile-privind-retragerea-cetateniei-romane-si-anunta-ca-va-contesta-decizia-in-instanta/": {
   "ton": "neu",

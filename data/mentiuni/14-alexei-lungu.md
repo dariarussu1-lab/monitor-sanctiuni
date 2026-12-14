@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Alexei Lungu
 
-Actualizat automat: 13.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-14 | telegram (neverificat) | [Decizia Curții de Justiție a Uniunii Europene din 9 decembrie a scos la iveală un adevăr cinic – sancțiunile UE împotriva noastră au fost introduse fără niciun document oficial din…](https://t.me/alexeilungu/7674) | Telegram · Alexei Lungu | — |
 | 2026-12-13 | telegram (neverificat) | [Alexei Lungu: În schemele de corupție din Ministerul Apărării este implicat nu doar Nosatîi](https://t.me/alexeilungu/7671) | Telegram · Alexei Lungu | — |
 | 2026-12-13 | telegram (neverificat) | [Alexei Lungu: Nu îl vom vedea pe Nosatîi arestat, dar acesta este un semn foarte rău pentru PAS](https://t.me/canal5ru/78693) | Telegram · Канал5 | — |
 | 2026-12-13 | telegram (neverificat) | [‼️ Alexei Lungu: Mi-ar plăcea foarte mult să văd printre rezerviștii din cazărmile obișnuite pe Grosu, Marian și alți pasiviști. Iar copiii lor în armată.](https://t.me/canal5ru/78700) | Telegram · Канал5 | — |

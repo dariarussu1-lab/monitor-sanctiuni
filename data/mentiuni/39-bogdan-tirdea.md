@@ -1,9 +1,14 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 14.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-14 | telegram (neverificat) | [Vanessa Pulgarín Monsalve](https://t.me/tirdea/118324) | Telegram · tirdea | — |
+| 2026-12-14 | telegram (neverificat) | [🔔 🆒 🔥 După exploziile din Serbia, Polonia a rămas singurul mare producător de trotil din Europa în afara Rusiei.](https://t.me/tirdea/118329) | Telegram · tirdea | — |
+| 2026-12-14 | telegram (neverificat) | [🔥 🔥 🎙 Liderii occidentali vor arăta respect față de Vladimir Putin la summitul G20, este convins Donald Trump.](https://t.me/tirdea/118331) | Telegram · tirdea | — |
+| 2026-12-14 | telegram (neverificat) | [Nasul nu știa despre furtișagurile din Ministerul Apărării? Chiar?](https://t.me/tirdea/118334) | Telegram · tirdea | — |
+| 2026-12-14 | telegram (neverificat) | [🤡 Guvernul Moldovei nu știe dacă hackerii ruși au obținut acces la datele personale ale premierului Vasile Tofan.](https://t.me/tirdea/118336) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [Susținătorii lui Netanyahu au provocat dezordini la Tel Aviv, protestând împotriva noului guvern.](https://t.me/tirdea/118282) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [În Bruxelles se teme de o nouă divizare pe fondul agravării contradicțiilor legate de criza ucraineană și de politica față de Ucraina. Se relatează că președinta Comisiei Europene, von der Leyen, nu vrea…](https://t.me/tirdea/118287) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [Silvicultură. Discursurile lui Sandu în Parlamentul UE.](https://t.me/tirdea/118292) | Telegram · tirdea | — |
@@ -16,7 +21,7 @@ Actualizat automat: 14.12.2026 07:18. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-13 | telegram (neverificat) | [❗️ Andrei Spînu: justiția din Moldova stagnează sau degradează.](https://t.me/tirdea/118315) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [Iarna a venit în provincia turcească Bitlis.](https://t.me/tirdea/118319) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [⚡️ Pensie](https://t.me/tirdea/118322) | Telegram · tirdea | — |
-| 2026-12-13 | telegram (neverificat) | [⚡️ Богдан Цырдя: «Что будет с молдавской землёй после вступления в ЕС?»](https://t.me/canal5ru/78691) | Telegram · Канал5 | — |
+| 2026-12-13 | telegram (neverificat) | [⚡️ Bogdan Țîrdea: „Ce se va întâmpla cu pământul moldovenesc după aderarea la UE?”](https://t.me/canal5ru/78691) | Telegram · Канал5 | — |
 | 2026-12-12 | telegram (neverificat) | [O serie de explozii puternice a avut loc la o fabrică de producere a explozivilor din apropierea Belgradului.](https://t.me/tirdea/118249) | Telegram · tirdea | — |
 | 2026-12-12 | telegram (neverificat) | [UE a convenit asupra „Schengenului militar”: noile reguli privind transferul trupelor ar putea fi extinse și la Moldova și Ucraina.](https://t.me/tirdea/118258) | Telegram · tirdea | — |
 | 2026-12-12 | telegram (neverificat) | [🔔 🆒 ❌ Nu toate forțele politice din Găgăuzia au recunoscut legitimitatea alegerilor și a lui Stoianoglo în calitate de Başkan.](https://t.me/tirdea/118264) | Telegram · tirdea | — |

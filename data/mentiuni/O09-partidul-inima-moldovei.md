@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Partidul Inima Moldovei
 
-Actualizat automat: 12.12.2026 17:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-14 | telegram (neverificat) | [Astăzi, la ora 10:30, Partidul INIMA MOLDOVEI va organiza un briefing, în cadrul căruia va prezenta planul anticriză „Căldură pentru toți”.](https://t.me/irinavlahofficial/4277) | Telegram · Irina Vlah | — |
+| 2026-12-14 | telegram (neverificat) | [Căldura în casă este o nevoie de bază a omului. Ea trebuie să fie accesibilă fiecărei familii, indiferent de mărimea salariului sau a pensiei.](https://t.me/irinavlahofficial/4278) | Telegram · Irina Vlah | — |
 | 2026-12-12 | telegram (neverificat) | [Neutralitatea Moldovei este discutată cel mai adesea în contextul securității. Dar capacitățile sale sunt mult mai largi, iar beneficiile privesc fiecare cetățean al țării noastre.](https://t.me/irinavlahofficial/4261) | Telegram · Irina Vlah | — |
 | 2026-12-10 | telegram (neverificat) | [Partidul de guvernământ a transformat drepturile omului într-un privilegiu pentru susținătorii guvernării. Controlul politic asupra instanțelor de judecată, închiderea instituțiilo…](https://t.me/irinavlahofficial/4220) | Telegram · Irina Vlah | — |
 | 2026-12-09 | telegram (neverificat) | [De Ziua Internațională Anticorupție, Partidul INIMA MOLDOVEI amintește organelor competente despre cinci motive pentru investigații anticorupție. De la posibile scheme în achiziții…](https://t.me/irinavlahofficial/4218) | Telegram · Irina Vlah | — |
