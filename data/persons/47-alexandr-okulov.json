@@ -1,0 +1,25 @@
+{
+  "n": 47,
+  "id": "47-alexandr-okulov",
+  "name": "Alexandr Okulov",
+  "variants": [
+    "Alexandr Okulov",
+    "Aleksandr Okulov",
+    "Alexander Fiodorovich Okulov"
+  ],
+  "category": "Desemnare SUA (Rusia)",
+  "summary": "Alexandr Okulov, cetățean al Republicii Moldova și al Rusiei, născut în 1981, figurează în lista OFAC a SUA, în baza Executive Order 14024 (Rusia). Lista nu indică data și nu conține o motivare detaliată.",
+  "birth_date": "06.12.1981",
+  "citizenship": "Republica Moldova",
+  "stats": {
+    "links": 0,
+    "sections": 0,
+    "images": 0
+  },
+  "sources": [
+    "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
+    "https://sanctionssearch.ofac.treas.gov/",
+    "https://www.trade.gov/consolidated-screening-list"
+  ],
+  "registry_edition": "14.12.2026"
+}

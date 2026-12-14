@@ -3983,7 +3983,8 @@
    "O24-aerostage-services-s-r-l",
    "O25-max-jet-service-srl",
    "O26-airrock-solutions-srl",
-   "O31-evil-corp"
+   "O31-evil-corp",
+   "47-alexandr-okulov"
   ]
  },
  {
@@ -3993,7 +3994,8 @@
    "O24-aerostage-services-s-r-l",
    "O25-max-jet-service-srl",
    "O26-airrock-solutions-srl",
-   "O31-evil-corp"
+   "O31-evil-corp",
+   "47-alexandr-okulov"
   ]
  },
  {
@@ -4003,7 +4005,8 @@
    "O24-aerostage-services-s-r-l",
    "O25-max-jet-service-srl",
    "O26-airrock-solutions-srl",
-   "O31-evil-corp"
+   "O31-evil-corp",
+   "47-alexandr-okulov"
   ]
  },
  {
@@ -4546,6 +4549,12 @@
   "url": "https://www.opensanctions.org/entities/NK-DYaPuMjLZjJuWxufocCYaz/",
   "fise": [
    "O31-evil-corp"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-gnVJ9x6WzjGSQpZTsqtWjc/",
+  "fise": [
+   "47-alexandr-okulov"
   ]
  }
 ]

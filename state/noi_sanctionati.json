@@ -112,7 +112,8 @@
   "NK-jzjLXC3da85rAAnRGycuxt": "O29-thermex-mld-s-r-l",
   "NK-8zT7X5yBSCh64scmoPJ8tD": "O30-rtr-moldova",
   "Q2035045": "46-vladimir-antiufeev",
-  "NK-DYaPuMjLZjJuWxufocCYaz": "O31-evil-corp"
+  "NK-DYaPuMjLZjJuWxufocCYaz": "O31-evil-corp",
+  "NK-gnVJ9x6WzjGSQpZTsqtWjc": "47-alexandr-okulov"
  },
  "propuneri": {
   "p900001": {
@@ -3282,7 +3283,7 @@
    "id": "NK-gnVJ9x6WzjGSQpZTsqtWjc",
    "msg": 293,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Alexandr Okulov</b> (Aleksandr Okulov, OKULOV, Aleksandr), născut la 06.12.1981, sancționat de <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu programul de sancțiuni al SUA privind Rusia (Executive Order 14024), aplicat de Office of Foreign Assets Control (OFAC).\nEste conectat cu următoarele persoane juridice: Okaf Trading Societatea Cu Raspundere Limitata (firmă deținută; sancționat(ă)), Autonomous Noncommercial Organization for the Study and Development of International Cooperation in the Economic Sphere International Agency of Sovereign Development (client; sancționat(ă)), Societatea Cu Raspundere Limitata Project Invest Company (firmă deținută; sancționat(ă)), Agent de Asigurare Lider Asig Societate cu Raspundere Limitata (firmă deținută; sancționat(ă)), Organizatia de Creditare Nebancara Lider Leasing SRL (firmă deținută; sancționat(ă)).\n\n🔎 Legătura cu RM: naționalitatea RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-gnVJ9x6WzjGSQpZTsqtWjc/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-13T15:01+02:00",
    "rec": {
     "id": "NK-gnVJ9x6WzjGSQpZTsqtWjc",
@@ -3401,7 +3402,11 @@
      "categorie": "Desemnare SUA (Rusia)",
      "descriere": "Cetățean al Republicii Moldova și al Federației Ruse, născut la 06.12.1981, cu adresa la Dubai; în listă apare ca deținător sau controlor al unor firme din Moldova (OKAF Trading, Project Invest Company, Lider Asig, Lider Leasing)."
     }
-   }
+   },
+   "decis": "2026-12-14T06:11+02:00",
+   "de": "Purple_venom",
+   "rezultat": "47-alexandr-okulov",
+   "word": "fise_word/Fisa_OSINT_47_Alexandr_Okulov.docx"
   },
   "p900029": {
    "id": "Q141668260",

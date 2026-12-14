@@ -5588,5 +5588,22 @@
     }
    ]
   }
+ ],
+ "47-alexandr-okulov": [
+  {
+   "data": "nedatat",
+   "text": "Sancționat de SUA (OFAC) (RUSSIA-EO14024); autoritatea: Office of Foreign Assets Control.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "SUA (OFAC) — actul/pagina oficială",
+     "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
+    },
+    {
+     "titlu": "SUA (OFAC) — lista oficială",
+     "url": "https://sanctionssearch.ofac.treas.gov/"
+    }
+   ]
+  }
  ]
 }
