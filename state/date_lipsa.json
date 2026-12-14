@@ -593,7 +593,8 @@
   "02864b8f419167",
   "982d61b4ddfe55",
   "382c3e1cbfe289",
-  "80cf025aa2f78a"
+  "80cf025aa2f78a",
+  "e4d968c3e88728"
  ],
  "propuneri": {
   "p800001": {
@@ -2560,7 +2561,7 @@
    "cheie": "e4d968c3e88728",
    "msg": 358,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Mișcarea Populară pentru Uniunea Vamală</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O15-miscarea-uniunea-vamala/\">O15-miscarea-uniunea-vamala</a>\n\nBiografie (eveniment nou): <b>02.03.2026</b> — Partidul a fost radiat din Registrul de stat prin decizia Registratorului.\n📎 Sursa: <a href=\"https://infobiz.md/1014620007234/partidul-politic-partidul-ruso-slavean-din-moldova\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:15+02:00",
    "rec": {
     "camp": "eveniment",
@@ -2575,7 +2576,9 @@
     "cheie": "e4d968c3e88728",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "354"
+   "raspuns_la": "354",
+   "decis": "2026-12-14T16:16+02:00",
+   "de": "Purple_venom"
   },
   "p70003544": {
    "cheie": "80cf025aa2f78a",
