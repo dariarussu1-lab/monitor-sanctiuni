@@ -589,7 +589,8 @@
   "6706c129102af6",
   "b4013c23a6e3be",
   "17d35399332a31",
-  "fb56c6b6289b15"
+  "fb56c6b6289b15",
+  "02864b8f419167"
  ],
  "propuneri": {
   "p800001": {
@@ -2469,7 +2470,7 @@
    "cheie": "02864b8f419167",
    "msg": 353,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Fondul internațional IFAVIS</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O14-fundatia-ifavis/\">O14-fundatia-ifavis</a>\n\nSursă nouă: <a href=\"https://data2b.md/ru/companies/1014620003926/asociatie-obsteasca-filiala-fundatiei-internationale-pentru-sustinerea-veteranilor-si-invalizilor-sportului-in-republica-moldova/\">https://data2b.md/ru/companies/1014620003926/asociatie-obsteasca-filiala-fundatiei-interna</a>\n<i>Date despre filiala din Republica Moldova (IDNO 1014620003926).</i>\n📎 Sursa: <a href=\"https://data2b.md/ru/companies/1014620003926/asociatie-obsteasca-filiala-fundatiei-internationale-pentru-sustinerea-veteranilor-si-invalizilor-sportului-in-republica-moldova/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:13+02:00",
    "rec": {
     "camp": "sursa",
@@ -2483,7 +2484,9 @@
     "cheie": "02864b8f419167",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "350"
+   "raspuns_la": "350",
+   "decis": "2026-12-14T16:14+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
