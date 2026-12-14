@@ -3265,6 +3265,26 @@
    "decis": "2026-12-14T16:36+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70003970": {
+   "cheie": "4ed4bc6e9d45f2",
+   "msg": 398,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nSiglă: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în sigla organizației de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:38+02:00",
+   "rec": {
+    "camp": "sigla",
+    "valoare": "fotografie trimisă",
+    "fisier": "state/primite/O31-evil-corp-397.jpg",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O31-evil-corp",
+    "cheie": "4ed4bc6e9d45f2",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "397"
   }
  },
  "verificat_la": {
@@ -3590,6 +3610,7 @@
   "383",
   "388",
   "389",
-  "394"
+  "394",
+  "397"
  ]
 }
