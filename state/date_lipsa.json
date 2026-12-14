@@ -578,7 +578,8 @@
   "3aa1193b6d2ba0",
   "895af23e3929c3",
   "fc93a621d26b54",
-  "7e84da2e22a243"
+  "7e84da2e22a243",
+  "96a46e4fd2da62"
  ],
  "propuneri": {
   "p800001": {
@@ -2202,7 +2203,7 @@
    "cheie": "96a46e4fd2da62",
    "msg": 330,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/45-inna-linnik/\">45-inna-linnik</a>\n\nRegim de sancțiuni lipsă: <b>07.12.2023</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (813/2023), 07.12.2023. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-4wQhmJRArjhhbnHnp7YoMN/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T15:03+02:00",
    "rec": {
     "id": "45-inna-linnik",
@@ -2221,7 +2222,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (813/2023), 07.12.2023. Motivările aparțin autorităților care au sancționat.",
     "cheie": "96a46e4fd2da62",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-14T15:41+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
