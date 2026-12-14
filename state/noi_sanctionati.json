@@ -1,5 +1,5 @@
 {
- "versiune": "20261213074705-rmx",
+ "versiune": "20261214074844-maf",
  "vazute": [
   "NK-2cLzexx7sCiRmYABz6zuNb",
   "NK-4wQhmJRArjhhbnHnp7YoMN",
@@ -3813,13 +3813,557 @@
    "rezultat": "O32-societatea-pe-actiuni-de-tip-deschis-tir",
    "word": "fise_word/Fisa_OSINT_O32_Societatea_Pe_Actiuni_De_Tip_Deschis_Tir.docx",
    "anuntat": true
+  },
+  "p900031": {
+   "id": "NK-KQsPeTSmCjpEgCdsXavbWA",
+   "msg": 319,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Agent de Asigurare Lider Asig Societate cu Răspundere Limitată</b> (nr. de înregistrare 1010600030711; înființată la 02.09.2010), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu măsuri de blocare a activelor impuse în cadrul programului american RUSSIA-EO14024 (OFAC) și prin decizia CNSA a Ucrainei nr. 726/2022.\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-KQsPeTSmCjpEgCdsXavbWA/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T15:01+02:00",
+   "rec": {
+    "id": "NK-KQsPeTSmCjpEgCdsXavbWA",
+    "tip": "organizatie",
+    "baza_md": "înregistrare",
+    "nume": "Agent de Asigurare Lider Asig Societate cu Raspundere Limitata",
+    "nume_lista": [
+     "Agent de Asigurare Lider Asig Societate cu Raspundere Limitata",
+     "Лідер А.С.І.Г."
+    ],
+    "alias": [
+     "Lider A.S.I.H."
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [
+     "1010600030711"
+    ],
+    "infiintare": "02.09.2010",
+    "adresa": [
+     "Республіка Молдова, м. Кишинів (Str. Eminescu M., 35, Chisinau, 2000, Moldova)",
+     "Str. Eminescu M., 35, 2000 Chisinau"
+    ],
+    "surse_web": [
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=36256"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Office of Foreign Assets Control",
+      "program": "RUSSIA-EO14024",
+      "motiv": "Executive Order 14024 (Russia)",
+      "prevederi": "Block RUSSIA-EO14024",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
+      "seturi": [
+       "us_ofac_sdn"
+      ],
+      "jurisdictii": [
+       "SUA (OFAC)"
+      ],
+      "oficial": "https://sanctionssearch.ofac.treas.gov/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "726/2022",
+      "motiv": "",
+      "prevederi": "блокування активів - тимчасове позбавлення права користуватися та розпоряджатися активами, що належать фізичній або юридичній особі, а також активами, щодо яких така особа може прямо чи опосередковано (через інших фізичних або юридичних осіб) вчиняти дії, тотожні за змістом здійсненню права розпорядження ними припинення видачі дозволів, ліцензій на ввезення в Україну з іноземної держави чи вивезення з України валютних цінностей та обмеження видачі готівки за платіжними картками, емітованими рези",
+      "data": "2022-10-19",
+      "sfarsit": "2032-10-19",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "SUA",
+      "url": "https://www.trade.gov/consolidated-screening-list",
+      "set": "us_trade_csl"
+     },
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     },
+     {
+      "nume": "SUA (OFAC)",
+      "url": "https://sanctionssearch.ofac.treas.gov/",
+      "set": "us_ofac_sdn"
+     }
+    ],
+    "legaturi": [
+     {
+      "id": "NK-gnVJ9x6WzjGSQpZTsqtWjc",
+      "nume": "Aleksandr Okulov",
+      "tip": "persoana",
+      "legatura": "proprietar",
+      "rol": "Owned or Controlled By",
+      "sanctionat": true
+     }
+    ],
+    "prima_desemnare": "2022-10-19",
+    "ultima_desemnare": "2022-10-19",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-KQsPeTSmCjpEgCdsXavbWA/",
+    "ro": {
+     "nume_ro": "Agent de Asigurare Lider Asig Societate cu Răspundere Limitată",
+     "gen": "organizatie",
+     "in_legatura_cu": "măsuri de blocare a activelor impuse în cadrul programului american RUSSIA-EO14024 (OFAC) și prin decizia CNSA a Ucrainei nr. 726/2022",
+     "motivare_ro": "",
+     "rezumat": "Societate din Chișinău, înregistrată în 2010, inclusă pe lista OFAC (program RUSSIA-EO14024) și sancționată de Ucraina prin decizia CNSA nr. 726/2022 din 19 octombrie 2022. Listele indică drept proprietar pe Aleksandr Okulov.",
+     "categorie": "Desemnare SUA (Rusia) și Ucraina",
+     "descriere": "Societate cu răspundere limitată din Republica Moldova (Chișinău, str. Eminescu M. 35), activă ca agent de asigurare, înființată la 2 septembrie 2010; număr de înregistrare 1010600030711"
+    }
+   }
+  },
+  "p900032": {
+   "id": "NK-R7fyw3iLptD7y4Cq8UTwYz",
+   "msg": 320,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Organizația de Creditare Nebancară Lider Leasing SRL</b> (nr. de înregistrare 101160001911; înființată la 24.05.2011), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu măsuri de blocare a activelor impuse de SUA (OFAC, EO 14024) și de Ucraina (CNSA, decretul 726/2022).\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-R7fyw3iLptD7y4Cq8UTwYz/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T15:01+02:00",
+   "rec": {
+    "id": "NK-R7fyw3iLptD7y4Cq8UTwYz",
+    "tip": "organizatie",
+    "baza_md": "înregistrare",
+    "nume": "Organizatia de Creditare Nebancara Lider Leasing SRL",
+    "nume_lista": [
+     "Organizatia de Creditare Nebancara Lider Leasing SRL",
+     "Лідер лізинг СРЛ"
+    ],
+    "alias": [
+     "Lider lizynh SRL"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [
+     "101160001911"
+    ],
+    "infiintare": "24.05.2011",
+    "adresa": [
+     "Республіка Молдова, м. Кишинів (Str. Eminescu M., 35, Chisinau 2000, Moldova).",
+     "Str. Eminescu M., 35, 2000 Chisinau"
+    ],
+    "surse_web": [
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=36257"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Office of Foreign Assets Control",
+      "program": "RUSSIA-EO14024",
+      "motiv": "Executive Order 14024 (Russia)",
+      "prevederi": "Block RUSSIA-EO14024",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
+      "seturi": [
+       "us_ofac_sdn"
+      ],
+      "jurisdictii": [
+       "SUA (OFAC)"
+      ],
+      "oficial": "https://sanctionssearch.ofac.treas.gov/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "726/2022",
+      "motiv": "",
+      "prevederi": "блокування активів - тимчасове позбавлення права користуватися та розпоряджатися активами, що належать фізичній або юридичній особі, а також активами, щодо яких така особа може прямо чи опосередковано (через інших фізичних або юридичних осіб) вчиняти дії, тотожні за змістом здійсненню права розпорядження ними припинення видачі дозволів, ліцензій на ввезення в Україну з іноземної держави чи вивезення з України валютних цінностей та обмеження видачі готівки за платіжними картками, емітованими рези",
+      "data": "2022-10-19",
+      "sfarsit": "2032-10-19",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "SUA",
+      "url": "https://www.trade.gov/consolidated-screening-list",
+      "set": "us_trade_csl"
+     },
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     },
+     {
+      "nume": "SUA (OFAC)",
+      "url": "https://sanctionssearch.ofac.treas.gov/",
+      "set": "us_ofac_sdn"
+     }
+    ],
+    "legaturi": [
+     {
+      "id": "NK-gnVJ9x6WzjGSQpZTsqtWjc",
+      "nume": "Aleksandr Okulov",
+      "tip": "persoana",
+      "legatura": "proprietar",
+      "rol": "Owned or Controlled By",
+      "sanctionat": true
+     }
+    ],
+    "prima_desemnare": "2022-10-19",
+    "ultima_desemnare": "2022-10-19",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-R7fyw3iLptD7y4Cq8UTwYz/",
+    "ro": {
+     "nume_ro": "Organizația de Creditare Nebancară Lider Leasing SRL",
+     "gen": "organizatie",
+     "in_legatura_cu": "măsuri de blocare a activelor impuse de SUA (OFAC, EO 14024) și de Ucraina (CNSA, decretul 726/2022)",
+     "motivare_ro": "",
+     "rezumat": "Societate din Chișinău, înregistrată în 2011, aflată pe lista OFAC (program RUSSIA-EO14024) și sancționată de Ucraina prin decizia CNSA pusă în aplicare prin decretul 726/2022 din 19 octombrie 2022.",
+     "categorie": "Desemnare SUA și Ucraina (Rusia)",
+     "descriere": "Organizație de creditare nebancară din Chișinău (IDNO 101160001911), înființată la 24.05.2011; lista OFAC o indică drept deținută sau controlată de Aleksandr Okulov"
+    }
+   }
+  },
+  "p900033": {
+   "id": "NK-ZJXC3z8bb2kmHCnZFsuiTQ",
+   "msg": 321,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Novastal Prim SRL</b> (nr. de înregistrare 1014600003898), sancționată de <b>Ucraina (CNSA)</b> la 19.03.2019 (82/2019), în legătură cu sancțiuni aplicate de Ucraina (CNSA) prin decretele din 19 martie 2019 (82/2019) și 19 octombrie 2022 (726/2022), cu restricții comerciale și blocarea activelor.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-ZJXC3z8bb2kmHCnZFsuiTQ/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T15:01+02:00",
+   "rec": {
+    "id": "NK-ZJXC3z8bb2kmHCnZFsuiTQ",
+    "tip": "organizatie",
+    "baza_md": "înregistrare",
+    "nume": "Novastal Prim SRL",
+    "nume_lista": [
+     "Novastal Prim SRL",
+     "Компанія \"Новастал Прім\" СРЛ",
+     "Компанія «Новастал Прім» СРЛ",
+     "«NOVASTAL PRIM» SRL"
+    ],
+    "alias": [
+     "Kompaniia \"Novastal Prim\" SRL",
+     "«Novastal Prim SRL»"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [
+     "1014600003898"
+    ],
+    "infiintare": "",
+    "adresa": [
+     "Республіка Молдова, м. Кишинів (mun. Chisinau, sec. Botanica, str. Independentei, 6/1, ap. 407 Moldova)",
+     "MD-2043, str. Independentei, 6/1, of. 407, Chisinau, Moldova"
+    ],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "82/2019",
+      "motiv": "",
+      "prevederi": "обмеження, часткове чи повне припинення транзиту ресурсів, польотів та перевезень територією України обмеження торговельних операцій блокування активів - тимчасове обмеження права особи користуватися та розпоряджатися належним їй майном заборона участі у приватизації, оренді державного майна резидентами іноземної держави та особами, які прямо чи опосередковано контролюються резидентами іноземної держави або діють в їх інтересах зупинення виконання економічних та фінансових зобов’язань запобіганн",
+      "data": "2019-03-19",
+      "sfarsit": "2022-03-19",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "726/2022",
+      "motiv": "",
+      "prevederi": "обмеження, часткове чи повне припинення транзиту ресурсів, польотів та перевезень територією України обмеження торговельних операцій заборона участі у приватизації, оренді державного майна резидентами іноземної держави та особами, які прямо чи опосередковано контролюються резидентами іноземної держави або діють в їх інтересах зупинення виконання економічних та фінансових зобов’язань інші санкції, що відповідають принципам їх застосування, встановленим цим Законом запобігання виведенню капіталів ",
+      "data": "2022-10-19",
+      "sfarsit": "2027-10-19",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2019-03-19",
+    "ultima_desemnare": "2022-10-19",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-ZJXC3z8bb2kmHCnZFsuiTQ/",
+    "ro": {
+     "nume_ro": "Novastal Prim SRL",
+     "gen": "organizatie",
+     "in_legatura_cu": "sancțiuni aplicate de Ucraina (CNSA) prin decretele din 19 martie 2019 (82/2019) și 19 octombrie 2022 (726/2022), cu restricții comerciale și blocarea activelor",
+     "motivare_ro": "",
+     "rezumat": "Novastal Prim SRL este o companie cu sediul la Chișinău, inclusă în listele de sancțiuni ale Ucrainei. Decizia aparține CNSA și a fost pusă în aplicare prin acte din 19 martie 2019 (82/2019) și 19 octombrie 2022 (726/2022).",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Companie înregistrată în Republica Moldova (nr. 1014600003898), cu sediul în Chișinău, sectorul Botanica, str. Independenței 6/1, of. 407"
+    }
+   }
+  },
+  "p900034": {
+   "id": "NK-ZzY2N6PvC3vQcGTZkNSYM6",
+   "msg": 322,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Okaf Trading Societatea cu Răspundere Limitată</b> (nr. de înregistrare 1015600042010; înființată la 17.12.2015), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu Executive Order 14024 (Rusia), în cazul OFAC, și măsuri de blocare a activelor dispuse de Ucraina prin decizia CNSA din 19.10.2022.\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-ZzY2N6PvC3vQcGTZkNSYM6/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T15:01+02:00",
+   "rec": {
+    "id": "NK-ZzY2N6PvC3vQcGTZkNSYM6",
+    "tip": "organizatie",
+    "baza_md": "înregistrare",
+    "nume": "OKAF Trading Societatea Cu Raspundere Limitata",
+    "nume_lista": [
+     "OKAF Trading Societatea Cu Raspundere Limitata",
+     "Окаф трейдінг"
+    ],
+    "alias": [
+     "SRL OKAF Trading",
+     "Okaf treidinh",
+     "Societatea Cu Raspundere Limitata Proglobal Work"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [
+     "1015600042010"
+    ],
+    "infiintare": "17.12.2015",
+    "adresa": [
+     "Республіка Молдова, м. Кишинів (str. Mihai Eminescu, 35, Chisinau, MD2012, Moldova).",
+     "str. Mihai Eminescu, 35, MD2012 Chisinau"
+    ],
+    "surse_web": [
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=36258"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Office of Foreign Assets Control",
+      "program": "RUSSIA-EO14024",
+      "motiv": "Executive Order 14024 (Russia)",
+      "prevederi": "Block RUSSIA-EO14024",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
+      "seturi": [
+       "us_ofac_sdn"
+      ],
+      "jurisdictii": [
+       "SUA (OFAC)"
+      ],
+      "oficial": "https://sanctionssearch.ofac.treas.gov/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "726/2022",
+      "motiv": "",
+      "prevederi": "блокування активів - тимчасове позбавлення права користуватися та розпоряджатися активами, що належать фізичній або юридичній особі, а також активами, щодо яких така особа може прямо чи опосередковано (через інших фізичних або юридичних осіб) вчиняти дії, тотожні за змістом здійсненню права розпорядження ними припинення видачі дозволів, ліцензій на ввезення в Україну з іноземної держави чи вивезення з України валютних цінностей та обмеження видачі готівки за платіжними картками, емітованими рези",
+      "data": "2022-10-19",
+      "sfarsit": "2032-10-19",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "SUA",
+      "url": "https://www.trade.gov/consolidated-screening-list",
+      "set": "us_trade_csl"
+     },
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     },
+     {
+      "nume": "SUA (OFAC)",
+      "url": "https://sanctionssearch.ofac.treas.gov/",
+      "set": "us_ofac_sdn"
+     }
+    ],
+    "legaturi": [
+     {
+      "id": "NK-gnVJ9x6WzjGSQpZTsqtWjc",
+      "nume": "Aleksandr Okulov",
+      "tip": "persoana",
+      "legatura": "proprietar",
+      "rol": "Owned or Controlled By",
+      "sanctionat": true
+     }
+    ],
+    "prima_desemnare": "2022-10-19",
+    "ultima_desemnare": "2022-10-19",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-ZzY2N6PvC3vQcGTZkNSYM6/",
+    "ro": {
+     "nume_ro": "OKAF Trading Societatea cu Răspundere Limitată",
+     "gen": "organizatie",
+     "in_legatura_cu": "Executive Order 14024 (Rusia), în cazul OFAC, și măsuri de blocare a activelor dispuse de Ucraina prin decizia CNSA din 19.10.2022",
+     "motivare_ro": "",
+     "rezumat": "Societate din Chișinău, înregistrată în 2015. OFAC (SUA) a inclus-o pe listă în baza Executive Order 14024, iar Ucraina a dispus blocarea activelor prin decizia CNSA din 19 octombrie 2022.",
+     "categorie": "Desemnare SUA (Rusia) și Ucraina",
+     "descriere": "Societate cu răspundere limitată din Chișinău (IDNO 1015600042010), înființată la 17.12.2015; lista OFAC o indică drept deținută sau controlată de Aleksandr Okulov"
+    }
+   }
+  },
+  "p900035": {
+   "id": "NK-h7Uj7tzUdkzwKv9kf3BZRY",
+   "msg": 323,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Societatea cu Răspundere Limitată Project Invest Company</b> (nr. de înregistrare 1017600005284; înființată la 01.01.2017), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu măsuri de blocare a activelor aplicate societății de OFAC (SUA, EO 14024) și de CNSA al Ucrainei (decizia din 19 octombrie 2022).\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-h7Uj7tzUdkzwKv9kf3BZRY/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T15:01+02:00",
+   "rec": {
+    "id": "NK-h7Uj7tzUdkzwKv9kf3BZRY",
+    "tip": "organizatie",
+    "baza_md": "înregistrare",
+    "nume": "Societatea Cu Raspundere Limitata Project Invest Company",
+    "nume_lista": [
+     "Societatea Cu Raspundere Limitata Project Invest Company",
+     "Проджект інвест компані"
+    ],
+    "alias": [
+     "Prodzhekt invest kompani"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [
+     "1017600005284"
+    ],
+    "infiintare": "01.01.2017",
+    "adresa": [
+     "Республіка Молдова, м. Кишинів (2000, Moldova, Chisinau, Str. Eminescu M., 35)",
+     "Str. Eminescu Mihai, 35, 2000 Chisinau"
+    ],
+    "surse_web": [
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=36259"
+    ],
+    "sanctiuni": [
+     {
+      "autoritate": "Office of Foreign Assets Control",
+      "program": "RUSSIA-EO14024",
+      "motiv": "Executive Order 14024 (Russia)",
+      "prevederi": "Block RUSSIA-EO14024",
+      "data": "",
+      "sfarsit": "",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
+      "seturi": [
+       "us_ofac_sdn"
+      ],
+      "jurisdictii": [
+       "SUA (OFAC)"
+      ],
+      "oficial": "https://sanctionssearch.ofac.treas.gov/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "726/2022",
+      "motiv": "",
+      "prevederi": "блокування активів - тимчасове позбавлення права користуватися та розпоряджатися активами, що належать фізичній або юридичній особі, а також активами, щодо яких така особа може прямо чи опосередковано (через інших фізичних або юридичних осіб) вчиняти дії, тотожні за змістом здійсненню права розпорядження ними припинення видачі дозволів, ліцензій на ввезення в Україну з іноземної держави чи вивезення з України валютних цінностей та обмеження видачі готівки за платіжними картками, емітованими рези",
+      "data": "2022-10-19",
+      "sfarsit": "2032-10-19",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "SUA",
+      "url": "https://www.trade.gov/consolidated-screening-list",
+      "set": "us_trade_csl"
+     },
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     },
+     {
+      "nume": "SUA (OFAC)",
+      "url": "https://sanctionssearch.ofac.treas.gov/",
+      "set": "us_ofac_sdn"
+     }
+    ],
+    "legaturi": [
+     {
+      "id": "NK-gnVJ9x6WzjGSQpZTsqtWjc",
+      "nume": "Aleksandr Okulov",
+      "tip": "persoana",
+      "legatura": "proprietar",
+      "rol": "Owned or Controlled By",
+      "sanctionat": true
+     }
+    ],
+    "prima_desemnare": "2022-10-19",
+    "ultima_desemnare": "2022-10-19",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-h7Uj7tzUdkzwKv9kf3BZRY/",
+    "ro": {
+     "nume_ro": "Societatea cu Răspundere Limitată Project Invest Company",
+     "gen": "organizatie",
+     "in_legatura_cu": "măsuri de blocare a activelor aplicate societății de OFAC (SUA, EO 14024) și de CNSA al Ucrainei (decizia din 19 octombrie 2022)",
+     "motivare_ro": "",
+     "rezumat": "Societate din Chișinău, înregistrată în 2017. Figurează în lista OFAC (program RUSSIA-EO14024) și a fost sancționată de Ucraina, prin CNSA, la 19 octombrie 2022 (blocarea activelor).",
+     "categorie": "Desemnare SUA (Rusia) și Ucraina",
+     "descriere": "Societate cu răspundere limitată din Chișinău (nr. de înregistrare 1017600005284), înființată la 1 ianuarie 2017; în date apare ca deținută sau controlată de Aleksandr Okulov"
+    }
+   }
   }
  },
  "cost": {
-  "2026-12": 0.2679
+  "2026-12": 0.3057
  },
- "n": 900030,
- "ramase": 14,
- "ultima_rulare": "2026-12-13T15:01+02:00",
- "nota_zi": "2026-12-13"
+ "n": 900035,
+ "ramase": 9,
+ "ultima_rulare": "2026-12-14T15:01+02:00",
+ "nota_zi": "2026-12-14"
 }
