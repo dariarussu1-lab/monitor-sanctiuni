@@ -623,7 +623,8 @@
   "cc965b4c2cdeb3",
   "53901b116616a4",
   "9c9b788cf391e7",
-  "9f9e45089c12bb"
+  "9f9e45089c12bb",
+  "4ed4bc6e9d45f2"
  ],
  "propuneri": {
   "p800001": {
@@ -3270,7 +3271,7 @@
    "cheie": "4ed4bc6e9d45f2",
    "msg": 398,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nSiglă: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în sigla organizației de pe site.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:38+02:00",
    "rec": {
     "camp": "sigla",
@@ -3284,7 +3285,9 @@
     "cheie": "4ed4bc6e9d45f2",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "397"
+   "raspuns_la": "397",
+   "decis": "2026-12-14T16:38+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
