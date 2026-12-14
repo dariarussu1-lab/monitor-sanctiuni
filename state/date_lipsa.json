@@ -616,7 +616,8 @@
   "9b8b38a7b13fba",
   "3446e025c0f8cf",
   "9673210371405f",
-  "fde72e2e495b3d"
+  "fde72e2e495b3d",
+  "98f4861ea8b96e"
  ],
  "propuneri": {
   "p800001": {
@@ -3145,7 +3146,7 @@
    "cheie": "98f4861ea8b96e",
    "msg": 391,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nBiografie (eveniment nou): <b>10.2015</b> — Infrastructura botnet-ului Dridex a fost destructurată printr-o operațiune internațională (SUA, Marea Britanie, Germania, Republica Moldova și alte autorități), prin deturnarea traficului (sinkholing); rețeaua a fost paralizată, dar potrivit NCA nucleul Evil Corp din Rusia și-a reconstruit ulterior, în câteva săptămâni, infrastructura și a reluat atacurile.\n📎 Sursa: <a href=\"https://nca-newsroom.prgloo.com/news/international-law-enforcement-operation-exposes-the-worlds-most-harmful-cyber-crime-group\">nca-newsroom.prgloo.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:34+02:00",
    "rec": {
     "camp": "eveniment",
@@ -3160,7 +3161,9 @@
     "cheie": "98f4861ea8b96e",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "389"
+   "raspuns_la": "389",
+   "decis": "2026-12-14T16:35+02:00",
+   "de": "Purple_venom"
   },
   "p70003892": {
    "cheie": "cc965b4c2cdeb3",

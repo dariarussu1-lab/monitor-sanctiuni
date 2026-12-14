@@ -4193,6 +4193,17 @@
     ]
    },
    {
+    "data": "10.2015",
+    "text": "Infrastructura botnet-ului Dridex a fost destructurată printr-o operațiune internațională (SUA, Marea Britanie, Germania, Republica Moldova și alte autorități), prin deturnarea traficului (sinkholing); rețeaua a fost paralizată, dar potrivit NCA nucleul Evil Corp din Rusia și-a reconstruit ulterior, în câteva săptămâni, infrastructura și a reluat atacurile.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "nca-newsroom.prgloo.com",
+      "url": "https://nca-newsroom.prgloo.com/news/international-law-enforcement-operation-exposes-the-worlds-most-harmful-cyber-crime-group"
+     }
+    ]
+   },
+   {
     "data": "2017",
     "text": "Gruparea începe să desfășoare atacuri de tip ransomware prin varianta BitPaymer.",
     "acuzare": false,
