@@ -598,7 +598,8 @@
   "2486a6b9d77dd4",
   "896c9c5b915e95",
   "fe20dfcb717928",
-  "9d2f7c0e853b86"
+  "9d2f7c0e853b86",
+  "cc2b1d861575b5"
  ],
  "propuneri": {
   "p800001": {
@@ -2655,7 +2656,7 @@
    "cheie": "cc2b1d861575b5",
    "msg": 363,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Best Way Tanker Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O22-best-way-tanker-corp/\">O22-best-way-tanker-corp</a>\n\nSursă nouă: <a href=\"https://www.rise.md/en/article/russias-shadow-fleet-in-moldova/\">https://www.rise.md/en/article/russias-shadow-fleet-in-moldova/</a>\n📎 Sursa: <a href=\"https://www.rise.md/en/article/russias-shadow-fleet-in-moldova/\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:18+02:00",
    "rec": {
     "camp": "sursa",
@@ -2668,7 +2669,9 @@
     "cheie": "cc2b1d861575b5",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "360"
+   "raspuns_la": "360",
+   "decis": "2026-12-14T16:19+02:00",
+   "de": "Purple_venom"
   },
   "p70003603": {
    "cheie": "fe20dfcb717928",
