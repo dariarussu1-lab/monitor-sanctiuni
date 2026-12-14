@@ -582,7 +582,8 @@
   "96a46e4fd2da62",
   "7d3d0d6886ccb2",
   "b4d92b62c1d21e",
-  "2dcce1146cc542"
+  "2dcce1146cc542",
+  "c8ac7a67637d97"
  ],
  "propuneri": {
   "p800001": {
@@ -2340,7 +2341,7 @@
    "cheie": "c8ac7a67637d97",
    "msg": 347,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Mișcarea „Uniunea Populară a Găgăuziei”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O12-uniunea-populara-gagauziei/\">O12-uniunea-populara-gagauziei</a>\n\nBiografie (eveniment nou): <b>12.11.2020</b> — A.O. „Academia de Inovații e-Găgăuzia”, asociată fondatorului Victor Petrov, a fost înregistrată (IDNO 1020620008407); data fondării este 11.12.2020.\n📎 Sursa: <a href=\"https://infobiz.md/1020620008407/asociatie-obsteasca-academia-de-inovatii-e-gagauzia\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:05+02:00",
    "rec": {
     "camp": "eveniment",
@@ -2355,7 +2356,9 @@
     "cheie": "c8ac7a67637d97",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "344"
+   "raspuns_la": "344",
+   "decis": "2026-12-14T16:05+02:00",
+   "de": "Purple_venom"
   },
   "p70003443": {
    "cheie": "6706c129102af6",
