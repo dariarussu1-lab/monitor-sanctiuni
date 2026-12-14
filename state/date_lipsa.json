@@ -601,7 +601,8 @@
   "9d2f7c0e853b86",
   "cc2b1d861575b5",
   "e4babd88670955",
-  "d788e756bfda50"
+  "d788e756bfda50",
+  "062d7daf745f69"
  ],
  "propuneri": {
   "p800001": {
@@ -2747,7 +2748,7 @@
    "cheie": "062d7daf745f69",
    "msg": 368,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Aerostage Services S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O24-aerostage-services-s-r-l/\">O24-aerostage-services-s-r-l</a>\n\nBiografie (eveniment nou): <b>15.04.2022</b> — Societatea Aerostage Services S.R.L. a fost înființată la Chișinău, Republica Moldova.\n📎 Sursa: <a href=\"https://www.infodebit.md/1022600018514/societatea-cu-raspundere-limitata-aerostage-services\">www.infodebit.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:21+02:00",
    "rec": {
     "camp": "eveniment",
@@ -2762,7 +2763,9 @@
     "cheie": "062d7daf745f69",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "366"
+   "raspuns_la": "366",
+   "decis": "2026-12-14T16:21+02:00",
+   "de": "Purple_venom"
   },
   "p70003662": {
    "cheie": "b26b5356ca32d3",
