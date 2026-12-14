@@ -619,7 +619,8 @@
   "fde72e2e495b3d",
   "98f4861ea8b96e",
   "e0654d014af75d",
-  "7991378cad64a2"
+  "7991378cad64a2",
+  "cc965b4c2cdeb3"
  ],
  "propuneri": {
   "p800001": {
@@ -3176,7 +3177,7 @@
    "cheie": "cc965b4c2cdeb3",
    "msg": 392,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nSursă nouă: <a href=\"https://www.cisa.gov/news-events/cybersecurity-advisories/aa19-339a\">https://www.cisa.gov/news-events/cybersecurity-advisories/aa19-339a</a>\n📎 Sursa: <a href=\"https://www.cisa.gov/news-events/cybersecurity-advisories/aa19-339a\">www.cisa.gov</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:34+02:00",
    "rec": {
     "camp": "sursa",
@@ -3189,7 +3190,9 @@
     "cheie": "cc965b4c2cdeb3",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "389"
+   "raspuns_la": "389",
+   "decis": "2026-12-14T16:35+02:00",
+   "de": "Purple_venom"
   },
   "p70003893": {
    "cheie": "fde72e2e495b3d",
