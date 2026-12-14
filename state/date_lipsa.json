@@ -576,7 +576,8 @@
   "9a4d24dd54cb22",
   "7279792a4c2266",
   "3aa1193b6d2ba0",
-  "895af23e3929c3"
+  "895af23e3929c3",
+  "fc93a621d26b54"
  ],
  "propuneri": {
   "p800001": {
@@ -2158,7 +2159,7 @@
    "cheie": "fc93a621d26b54",
    "msg": 329,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Ilan Șor</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/01-ilan-sor/\">01-ilan-sor</a>\n\nRegim de sancțiuni lipsă: <b>30.05.2023</b> — Desemnare pe listele de sancțiuni: Polonia, 30.05.2023; Elveția (SECO), 28.06.2023; Ucraina (CNSA) (465/2025), 06.07.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.gov.pl/web/mswia/decyzje-ministra-swia-w-sprawie-wpisu-na-liste-sankcyjna\">Polonia — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q4526147/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T15:03+02:00",
    "rec": {
     "id": "01-ilan-sor",
@@ -2188,7 +2189,9 @@
     "text": "Desemnare pe listele de sancțiuni: Polonia, 30.05.2023; Elveția (SECO), 28.06.2023; Ucraina (CNSA) (465/2025), 06.07.2025. Motivările aparțin autorităților care au sancționat.",
     "cheie": "fc93a621d26b54",
     "gasit": "2026-12-11"
-   }
+   },
+   "decis": "2026-12-14T15:41+02:00",
+   "de": "Purple_venom"
   },
   "p800037": {
    "cheie": "96a46e4fd2da62",

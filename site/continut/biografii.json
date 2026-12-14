@@ -141,6 +141,29 @@
      "url": "https://procuratura.md/anticoruptie/en/comunicate/comunicate-de-presa/mandat-de-arest-emis-pe-numele-lui-ilan-sor-dosarul-alde"
     }
    ]
+  },
+  {
+   "data": "30.05.2023",
+   "text": "Desemnare pe listele de sancțiuni: Polonia, 30.05.2023; Elveția (SECO), 28.06.2023; Ucraina (CNSA) (465/2025), 06.07.2025. Motivările aparțin autorităților care au sancționat.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Polonia — lista oficială",
+     "url": "https://www.gov.pl/web/mswia/decyzje-ministra-swia-w-sprawie-wpisu-na-liste-sankcyjna"
+    },
+    {
+     "titlu": "Elveția (SECO) — lista oficială",
+     "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html"
+    },
+    {
+     "titlu": "Ucraina (CNSA) — lista oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    },
+    {
+     "titlu": "OpenSanctions",
+     "url": "https://www.opensanctions.org/entities/Q4526147/"
+    }
+   ]
   }
  ],
  "02-arina-corsicova": [
