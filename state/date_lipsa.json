@@ -594,7 +594,8 @@
   "982d61b4ddfe55",
   "382c3e1cbfe289",
   "80cf025aa2f78a",
-  "e4d968c3e88728"
+  "e4d968c3e88728",
+  "2486a6b9d77dd4"
  ],
  "propuneri": {
   "p800001": {
@@ -2540,7 +2541,7 @@
    "cheie": "2486a6b9d77dd4",
    "msg": 357,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Mișcarea Populară pentru Uniunea Vamală</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O15-miscarea-uniunea-vamala/\">O15-miscarea-uniunea-vamala</a>\n\nBiografie (eveniment nou): <b>2016</b> — Partidul a fost redenumit din „Mișcarea Populară pentru Uniunea Vamală” în „Partidul Ruso-Slavean din Moldova” (PRSM).\n📎 Sursa: <a href=\"https://www.asp.gov.md/sites/default/files/date-deschise/lista-partidelor-politice-din-republica-moldova/statutul/56-RUSO-SLAVEAN-MOLDOVA/modif-statut-25.01.2016.pdf\">www.asp.gov.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:15+02:00",
    "rec": {
     "camp": "eveniment",
@@ -2555,7 +2556,9 @@
     "cheie": "2486a6b9d77dd4",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "354"
+   "raspuns_la": "354",
+   "decis": "2026-12-14T16:16+02:00",
+   "de": "Purple_venom"
   },
   "p70003543": {
    "cheie": "e4d968c3e88728",
