@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 13.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-14 | stire | [Ivan Diacov: "Stoianoglo a refuzat să urmeze indicațiile politice ale lui Plahotniuc"](https://noi.md/md/politica/ivan-diacov-stoianoglo-a-refuzat-sa-urmeze-indicatiile-politice-ale-lui-plahotniuc) | noi.md | — |
+| 2026-12-14 | stire | [Declarații controversate despre dosarul Plahotniuc: Unii judecători ar ignora probele](https://ea.md/declaratii-controversate-despre-dosarul-plahotniuc-unii-judecatori-ar-ignora-probele/) | EA.md | — |
 | 2026-12-13 | telegram (neverificat) | [🚨 „Funcționarii trebuie să aibă mai mult curaj, iar cetățenii să nu se teamă să-și exprime opiniile!”](https://t.me/rodicacravcenco7zile/5580) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-13 | telegram (neverificat) | [Astăzi la Chișinău are loc un protest împotriva consiliului PAS și a majorărilor de tarife.](https://t.me/tirdea/118301) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [Mocanu a vorbit despre posibila falsificare a probelor în dosarul Plahotniuc](https://t.me/PointNews/98454) | Telegram · Point.md | — |
