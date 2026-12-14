@@ -3344,7 +3344,8 @@
    "O29-thermex-mld-s-r-l",
    "O32-societatea-pe-actiuni-de-tip-deschis-tir",
    "O33-agent-de-asigurare-lider-asig-societate-",
-   "O34-organizatia-de-creditare-nebancara-lider"
+   "O34-organizatia-de-creditare-nebancara-lider",
+   "O35-novastal-prim-srl"
   ]
  },
  {
@@ -4602,6 +4603,12 @@
   "url": "https://www.opensanctions.org/entities/NK-R7fyw3iLptD7y4Cq8UTwYz/",
   "fise": [
    "O34-organizatia-de-creditare-nebancara-lider"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-ZJXC3z8bb2kmHCnZFsuiTQ/",
+  "fise": [
+   "O35-novastal-prim-srl"
   ]
  }
 ]

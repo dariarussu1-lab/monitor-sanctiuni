@@ -117,7 +117,8 @@
   "Q141668260": "48-mihail-kusakov",
   "NK-C7nkvSGvpgjFFpFB6MGkiw": "O32-societatea-pe-actiuni-de-tip-deschis-tir",
   "NK-KQsPeTSmCjpEgCdsXavbWA": "O33-agent-de-asigurare-lider-asig-societate-",
-  "NK-R7fyw3iLptD7y4Cq8UTwYz": "O34-organizatia-de-creditare-nebancara-lider"
+  "NK-R7fyw3iLptD7y4Cq8UTwYz": "O34-organizatia-de-creditare-nebancara-lider",
+  "NK-ZJXC3z8bb2kmHCnZFsuiTQ": "O35-novastal-prim-srl"
  },
  "propuneri": {
   "p900001": {
@@ -4054,7 +4055,7 @@
    "id": "NK-ZJXC3z8bb2kmHCnZFsuiTQ",
    "msg": 321,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Novastal Prim SRL</b> (nr. de înregistrare 1014600003898), sancționată de <b>Ucraina (CNSA)</b> la 19.03.2019 (82/2019), în legătură cu sancțiuni aplicate de Ucraina (CNSA) prin decretele din 19 martie 2019 (82/2019) și 19 octombrie 2022 (726/2022), cu restricții comerciale și blocarea activelor.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-ZJXC3z8bb2kmHCnZFsuiTQ/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T15:01+02:00",
    "rec": {
     "id": "NK-ZJXC3z8bb2kmHCnZFsuiTQ",
@@ -4142,7 +4143,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Companie înregistrată în Republica Moldova (nr. 1014600003898), cu sediul în Chișinău, sectorul Botanica, str. Independenței 6/1, of. 407"
     }
-   }
+   },
+   "decis": "2026-12-14T15:39+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O35-novastal-prim-srl",
+   "word": "fise_word/Fisa_OSINT_O35_Novastal_Prim_Srl.docx"
   },
   "p900034": {
    "id": "NK-ZzY2N6PvC3vQcGTZkNSYM6",

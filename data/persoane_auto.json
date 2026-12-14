@@ -1409,6 +1409,39 @@
    "auto": false,
    "since": "2026-12-14",
    "aprobat": true
+  },
+  {
+   "name": "Novastal Prim SRL",
+   "variants": [
+    "Novastal Prim SRL",
+    "Компанія \"Новастал Прім\" СРЛ",
+    "Компанія «Новастал Прім» СРЛ",
+    "«Novastal Prim» Srl",
+    "Kompaniia \"Novastal Prim\" SRL",
+    "«Novastal Prim SRL»"
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-14",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 14.12.2026: firmă sancționată (Ucraina (CNSA)), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O35",
+   "id": "O35-novastal-prim-srl",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-14",
+   "aprobat": true
   }
  ],
  "propuse": [
