@@ -588,7 +588,8 @@
   "cf1c24374a92e0",
   "6706c129102af6",
   "b4013c23a6e3be",
-  "17d35399332a31"
+  "17d35399332a31",
+  "fb56c6b6289b15"
  ],
  "propuneri": {
   "p800001": {
@@ -2422,7 +2423,7 @@
    "cheie": "fb56c6b6289b15",
    "msg": 351,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Fondul internațional IFAVIS</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O14-fundatia-ifavis/\">O14-fundatia-ifavis</a>\n\nÎnregistrare (IDNO, nr. registru): <b>08.12.2011</b>\n📎 Sursa: <a href=\"https://www.rusprofile.ru/id/5810416\">www.rusprofile.ru</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:13+02:00",
    "rec": {
     "camp": "inregistrare",
@@ -2435,7 +2436,9 @@
     "cheie": "fb56c6b6289b15",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "350"
+   "raspuns_la": "350",
+   "decis": "2026-12-14T16:13+02:00",
+   "de": "Purple_venom"
   },
   "p70003501": {
    "cheie": "17d35399332a31",
