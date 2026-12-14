@@ -584,7 +584,8 @@
   "b4d92b62c1d21e",
   "2dcce1146cc542",
   "c8ac7a67637d97",
-  "8d2fcd28488761"
+  "8d2fcd28488761",
+  "cf1c24374a92e0"
  ],
  "propuneri": {
   "p800001": {
@@ -2236,7 +2237,7 @@
    "cheie": "cf1c24374a92e0",
    "msg": 341,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ludmila Romanovscaia</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-ludmila-romanovscaia/\">34-ludmila-romanovscaia</a>\n\nData nașterii: <b>07.01.1958</b>\n📎 Sursa: <a href=\"https://sanctions-finder.com/sanction/ludmila-romanovscaia/Ludmila%20ROMANOVSCAIA\">sanctions-finder.com</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: 07.01.1958\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:02+02:00",
    "rec": {
     "camp": "data_nasterii",
@@ -2250,7 +2251,9 @@
     "gasit": "2026-12-14",
     "vechi_val": "07.01.1958"
    },
-   "raspuns_la": "340"
+   "raspuns_la": "340",
+   "decis": "2026-12-14T16:06+02:00",
+   "de": "Purple_venom"
   },
   "p70003401": {
    "cheie": "b4d92b62c1d21e",
