@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 14.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 23:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Actualizat automat: 14.12.2026 22:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-14 | telegram (neverificat) | [UE a sporit aproape de două ori (cu 84%) achizițiile de GNL din Rusia în noiembrie (față de octombrie), iar valoarea importurilor a depășit un miliard de euro](https://t.me/tirdea/118346) | Telegram · tirdea | — |
 | 2026-12-14 | telegram (neverificat) | [Putin i-a mulțumit lui Trump pentru contribuția la reglementarea pașnică în Ucraina](https://t.me/tirdea/118349) | Telegram · tirdea | — |
 | 2026-12-14 | telegram (neverificat) | [Vorbind în cadrul sesiunii plenare a summitului G20, Donald Trump a numit „absurd” războiul din Ucraina și a amintit că a convenit cu Rusia asupra unui armistițiu de Crăciun.](https://t.me/tirdea/118351) | Telegram · tirdea | — |
+| 2026-12-14 | telegram (neverificat) | [Premierul britanic Andy Burnham nu a reușit până la urmă să prindă curaj și să-i înainteze lui Putin reproșurile sale la summitul G20. 🥹](https://t.me/tirdea/118355) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [Susținătorii lui Netanyahu au provocat dezordini la Tel Aviv, protestând împotriva noului guvern.](https://t.me/tirdea/118282) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [În Bruxelles se teme de o nouă divizare pe fondul agravării contradicțiilor legate de criza ucraineană și de politica față de Ucraina. Se relatează că președinta Comisiei Europene, von der Leyen, nu vrea…](https://t.me/tirdea/118287) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [Silvicultură. Discursurile lui Sandu în Parlamentul UE.](https://t.me/tirdea/118292) | Telegram · tirdea | — |

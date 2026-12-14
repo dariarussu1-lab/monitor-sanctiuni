@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 14.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 23:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -13,6 +13,8 @@ Actualizat automat: 14.12.2026 22:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-14 | telegram (neverificat) | [⚡️ Dizolvarea celor patru partide afiliate lui Ilan Șor rămâne în vigoare.](https://t.me/canal5_md/64072) | Telegram · Canal5 | — |
 | 2026-12-14 | telegram (neverificat) | [Curtea Supremă de Justiție a menținut decizia de dizolvare a partidelor „Renaștere”, „Șansă”, „Victorie” și „Forța de Alternativă și de Salvare a Moldovei”, după ce a declarat inad…](https://t.me/Ungureanu112/51183) | Telegram · Ungureanu 112 | — |
 | 2026-12-14 | telegram (neverificat) | [⚡️ ️️️️️ Formațiunilor considerate urmașe ale partidului „Șor”, rămân dizolvate](https://t.me/agoramd/43102) | Telegram · AGORA | — |
+| 2026-12-14 | telegram (neverificat) | [Prima declarație a lui Alexandr Stoianoglo în funcția de bașkan a stârnit indignare în Găgăuzia.](https://t.me/nokta_live/57707) | Telegram · Nokta | — |
+| 2026-12-14 | telegram (neverificat) | [Cum au ajuns Șor, Tauber și Plahotniuc pe lista de sancțiuni a UE?](https://t.me/mirgagauzia/23425) | Telegram · Мир Гагаузии | — |
 | 2026-12-13 | stire | [Financial Times. Cum ajută Ilan Șor Rusia să ocolească sancțiunile prin criptomonede](https://www.dcbusiness.ro/amp/financial-times-cum-ajuta-ilan-sor-rusia-sa-ocoleasca-sanctiunile-prin-criptomonede_703571.html) | DCBusiness | — |
 | 2026-12-13 | stire | [Rețeaua lui Șor a spălat peste 10 miliarde de dolari pentru Rusia](https://evz.ro/cum-a-ajutat-reteaua-lui-ilan-sor-rusia-sa-transfere-peste-10-miliarde-de-dolari-in-criptomonede-si-sa-evite-sanctiunile-occidentale-ft.html) | Evenimentul Zilei | — |
 | 2026-12-13 | stire | [Valize cu numerar și 10 miliarde de dolari în criptomonede: cum banca de stat PSB și Ilan Șor au construit un canal clandestin pentru ocolirea sancțiunilor](https://repost.news/news/150629-emodany_nalichnyh_i_10_milliardov_dollarov_v_kripte_kak_gosbank_psb_i_ilan_shor_postroili_tenevoj_kanal_dlja_obhoda_sanktsij) | Портал РЕПОСТ | — |

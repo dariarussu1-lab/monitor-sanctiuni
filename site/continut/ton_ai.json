@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "97034534655f",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-14 20:21 UTC",
+ "_actualizat": "2026-12-14 21:01 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1052,6 +1052,16 @@
   "subiecte": [
    "Alegeri",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://moldova1.md/p/92654": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "corupție",
+   "procesual-penal",
+   "Infracțiuni"
   ],
   "narative": []
  },
@@ -2147,6 +2157,15 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://realitatea.md/irina-vlah-despre-candidatul-pe-care-il-va-sustine-in-turul-ii-al-alegerilor-vom-merge-in-localitati-si-vom-discuta?utm_source": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": []
  },
  "https://realitatea.md/lozovan-nesterovschi-si-pinzari-s-ar-afla-in-continuare-in-regiunea-transnistreana-afirma-ministra-afacerilor-interne/": {
   "ton": "neu",
@@ -3942,6 +3961,15 @@
    "Tactică de apărare bazată pe victimizare"
   ]
  },
+ "https://t.me/mirgagauzia/23425": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://t.me/moldovatelegraph/188147": {
   "ton": "poz",
   "incredere": 0.65,
@@ -4130,6 +4158,15 @@
  "https://t.me/nokta_live/57619": {
   "ton": "neu",
   "incredere": 0.9,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/nokta_live/57707": {
+  "ton": "neu",
+  "incredere": 0.6,
   "subiecte": [
    "Politic",
    "Alegeri"
@@ -4982,6 +5019,17 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/tirdea/118355": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic",
+   "Altele"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
  },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
