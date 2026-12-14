@@ -615,7 +615,8 @@
   "bb4e121720cde6",
   "9b8b38a7b13fba",
   "3446e025c0f8cf",
-  "9673210371405f"
+  "9673210371405f",
+  "fde72e2e495b3d"
  ],
  "propuneri": {
   "p800001": {
@@ -3184,7 +3185,7 @@
    "cheie": "fde72e2e495b3d",
    "msg": 393,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nSursă nouă: <a href=\"https://www.shadowserver.org/news/dridex-update-the-wheels-of-international-law-enforcement-keep-on-turning/\">https://www.shadowserver.org/news/dridex-update-the-wheels-of-international-law-enforcemen</a>\n📎 Sursa: <a href=\"https://www.shadowserver.org/news/dridex-update-the-wheels-of-international-law-enforcement-keep-on-turning/\">www.shadowserver.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:34+02:00",
    "rec": {
     "camp": "sursa",
@@ -3197,7 +3198,9 @@
     "cheie": "fde72e2e495b3d",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "389"
+   "raspuns_la": "389",
+   "decis": "2026-12-14T16:35+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
