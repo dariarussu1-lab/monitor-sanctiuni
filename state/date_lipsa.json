@@ -2605,6 +2605,103 @@
    "raspuns_la": "354",
    "decis": "2026-12-14T16:15+02:00",
    "de": "Purple_venom"
+  },
+  "p70003600": {
+   "cheie": "9d2f7c0e853b86",
+   "msg": 361,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Best Way Tanker Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O22-best-way-tanker-corp/\">O22-best-way-tanker-corp</a>\n\nÎnregistrare (IDNO, nr. registru): <b>Seychelles, 2023</b>\n📎 Sursa: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54509\">sanctionssearch.ofac.treas.gov</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:18+02:00",
+   "rec": {
+    "camp": "inregistrare",
+    "valoare": "Seychelles, 2023",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54509",
+    "titlu_sursa": "sanctionssearch.ofac.treas.gov",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O22-best-way-tanker-corp",
+    "cheie": "9d2f7c0e853b86",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "360"
+  },
+  "p70003601": {
+   "cheie": "e4babd88670955",
+   "msg": 362,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Best Way Tanker Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O22-best-way-tanker-corp/\">O22-best-way-tanker-corp</a>\n\nBiografie (eveniment nou): <b>09.03.2023</b> — Best Way Tanker Corp ar fi preluat de facto controlul asupra navei Valente.\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-HQAR5MKnWwExdXWxnTMdyA/\">www.opensanctions.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:18+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Best Way Tanker Corp ar fi preluat de facto controlul asupra navei Valente.",
+    "url": "https://www.opensanctions.org/entities/NK-HQAR5MKnWwExdXWxnTMdyA/",
+    "titlu_sursa": "www.opensanctions.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "09.03.2023",
+    "text": "Best Way Tanker Corp ar fi preluat de facto controlul asupra navei Valente.",
+    "id": "O22-best-way-tanker-corp",
+    "cheie": "e4babd88670955",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "360"
+  },
+  "p70003602": {
+   "cheie": "cc2b1d861575b5",
+   "msg": 363,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Best Way Tanker Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O22-best-way-tanker-corp/\">O22-best-way-tanker-corp</a>\n\nSursă nouă: <a href=\"https://www.rise.md/en/article/russias-shadow-fleet-in-moldova/\">https://www.rise.md/en/article/russias-shadow-fleet-in-moldova/</a>\n📎 Sursa: <a href=\"https://www.rise.md/en/article/russias-shadow-fleet-in-moldova/\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:18+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.rise.md/en/article/russias-shadow-fleet-in-moldova/",
+    "url": "https://www.rise.md/en/article/russias-shadow-fleet-in-moldova/",
+    "titlu_sursa": "www.rise.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O22-best-way-tanker-corp",
+    "cheie": "cc2b1d861575b5",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "360"
+  },
+  "p70003603": {
+   "cheie": "fe20dfcb717928",
+   "msg": 364,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Best Way Tanker Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O22-best-way-tanker-corp/\">O22-best-way-tanker-corp</a>\n\nSursă nouă: <a href=\"https://sanctions.lursoft.lv/person/best-way-tanker-corp/SDN-54509?pdf=1\">https://sanctions.lursoft.lv/person/best-way-tanker-corp/SDN-54509?pdf=1</a>\n📎 Sursa: <a href=\"https://sanctions.lursoft.lv/person/best-way-tanker-corp/SDN-54509?pdf=1\">sanctions.lursoft.lv</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:18+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://sanctions.lursoft.lv/person/best-way-tanker-corp/SDN-54509?pdf=1",
+    "url": "https://sanctions.lursoft.lv/person/best-way-tanker-corp/SDN-54509?pdf=1",
+    "titlu_sursa": "sanctions.lursoft.lv",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O22-best-way-tanker-corp",
+    "cheie": "fe20dfcb717928",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "360"
+  },
+  "p70003604": {
+   "cheie": "896c9c5b915e95",
+   "msg": 365,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Best Way Tanker Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O22-best-way-tanker-corp/\">O22-best-way-tanker-corp</a>\n\nSursă nouă: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54509\">https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54509</a>\n📎 Sursa: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54509\">sanctionssearch.ofac.treas.gov</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:18+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54509",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54509",
+    "titlu_sursa": "sanctionssearch.ofac.treas.gov",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O22-best-way-tanker-corp",
+    "cheie": "896c9c5b915e95",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "360"
   }
  },
  "verificat_la": {
@@ -2811,7 +2908,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.0961
+  "2026-12": 1.1064
  },
  "deep_jurnal": [
   {
@@ -2921,6 +3018,7 @@
   "340",
   "344",
   "350",
-  "354"
+  "354",
+  "360"
  ]
 }
