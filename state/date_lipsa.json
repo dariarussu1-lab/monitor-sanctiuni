@@ -3096,6 +3096,86 @@
     "gasit": "2026-12-14"
    },
    "raspuns_la": "383"
+  },
+  "p70003890": {
+   "cheie": "9673210371405f",
+   "msg": 390,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nBiografie (eveniment nou): <b>09.10.2015</b> — Un judecător federal din Pennsylvania a emis un ordin de restricție temporar (urmat de o ordonanță preliminară), care a autorizat guvernul SUA să preia controlul asupra domeniilor și serverelor rețelei Dridex și să redirecționeze traficul botnet-ului.\n📎 Sursa: <a href=\"https://www.justice.gov/archives/opa/pr/bugat-botnet-administrator-arrested-and-malware-disabled\">www.justice.gov</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:34+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Un judecător federal din Pennsylvania a emis un ordin de restricție temporar (urmat de o ordonanță preliminară), care a autorizat guvernul SUA să preia controlul asupra domeniilor și serverelor rețelei Dridex și să redirecționeze traficul botnet-ului.",
+    "url": "https://www.justice.gov/archives/opa/pr/bugat-botnet-administrator-arrested-and-malware-disabled",
+    "titlu_sursa": "www.justice.gov",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "09.10.2015",
+    "text": "Un judecător federal din Pennsylvania a emis un ordin de restricție temporar (urmat de o ordonanță preliminară), care a autorizat guvernul SUA să preia controlul asupra domeniilor și serverelor rețelei Dridex și să redirecționeze traficul botnet-ului.",
+    "id": "O31-evil-corp",
+    "cheie": "9673210371405f",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "389"
+  },
+  "p70003891": {
+   "cheie": "98f4861ea8b96e",
+   "msg": 391,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nBiografie (eveniment nou): <b>10.2015</b> — Infrastructura botnet-ului Dridex a fost destructurată printr-o operațiune internațională (SUA, Marea Britanie, Germania, Republica Moldova și alte autorități), prin deturnarea traficului (sinkholing); rețeaua a fost paralizată, dar potrivit NCA nucleul Evil Corp din Rusia și-a reconstruit ulterior, în câteva săptămâni, infrastructura și a reluat atacurile.\n📎 Sursa: <a href=\"https://nca-newsroom.prgloo.com/news/international-law-enforcement-operation-exposes-the-worlds-most-harmful-cyber-crime-group\">nca-newsroom.prgloo.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:34+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Infrastructura botnet-ului Dridex a fost destructurată printr-o operațiune internațională (SUA, Marea Britanie, Germania, Republica Moldova și alte autorități), prin deturnarea traficului (sinkholing); rețeaua a fost paralizată, dar potrivit NCA nucleul Evil Corp din Rusia și-a reconstruit ulterior, în câteva săptămâni, infrastructura și a reluat atacurile.",
+    "url": "https://nca-newsroom.prgloo.com/news/international-law-enforcement-operation-exposes-the-worlds-most-harmful-cyber-crime-group",
+    "titlu_sursa": "nca-newsroom.prgloo.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "10.2015",
+    "text": "Infrastructura botnet-ului Dridex a fost destructurată printr-o operațiune internațională (SUA, Marea Britanie, Germania, Republica Moldova și alte autorități), prin deturnarea traficului (sinkholing); rețeaua a fost paralizată, dar potrivit NCA nucleul Evil Corp din Rusia și-a reconstruit ulterior, în câteva săptămâni, infrastructura și a reluat atacurile.",
+    "id": "O31-evil-corp",
+    "cheie": "98f4861ea8b96e",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "389"
+  },
+  "p70003892": {
+   "cheie": "cc965b4c2cdeb3",
+   "msg": 392,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nSursă nouă: <a href=\"https://www.cisa.gov/news-events/cybersecurity-advisories/aa19-339a\">https://www.cisa.gov/news-events/cybersecurity-advisories/aa19-339a</a>\n📎 Sursa: <a href=\"https://www.cisa.gov/news-events/cybersecurity-advisories/aa19-339a\">www.cisa.gov</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:34+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa19-339a",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa19-339a",
+    "titlu_sursa": "www.cisa.gov",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O31-evil-corp",
+    "cheie": "cc965b4c2cdeb3",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "389"
+  },
+  "p70003893": {
+   "cheie": "fde72e2e495b3d",
+   "msg": 393,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nSursă nouă: <a href=\"https://www.shadowserver.org/news/dridex-update-the-wheels-of-international-law-enforcement-keep-on-turning/\">https://www.shadowserver.org/news/dridex-update-the-wheels-of-international-law-enforcemen</a>\n📎 Sursa: <a href=\"https://www.shadowserver.org/news/dridex-update-the-wheels-of-international-law-enforcement-keep-on-turning/\">www.shadowserver.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:34+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.shadowserver.org/news/dridex-update-the-wheels-of-international-law-enforcement-keep-on-turning/",
+    "url": "https://www.shadowserver.org/news/dridex-update-the-wheels-of-international-law-enforcement-keep-on-turning/",
+    "titlu_sursa": "www.shadowserver.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O31-evil-corp",
+    "cheie": "fde72e2e495b3d",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "389"
   }
  },
  "verificat_la": {
@@ -3302,7 +3382,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.1547
+  "2026-12": 1.1604
  },
  "deep_jurnal": [
   {
@@ -3419,6 +3499,7 @@
   "376",
   "378",
   "383",
-  "388"
+  "388",
+  "389"
  ]
 }
