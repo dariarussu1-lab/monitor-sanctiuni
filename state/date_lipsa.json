@@ -604,7 +604,8 @@
   "d788e756bfda50",
   "062d7daf745f69",
   "d9c75e3cd602f4",
-  "b26b5356ca32d3"
+  "b26b5356ca32d3",
+  "6dd8b5bfae3271"
  ],
  "propuneri": {
   "p800001": {
@@ -2818,7 +2819,7 @@
    "cheie": "6dd8b5bfae3271",
    "msg": 372,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandr Okulov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">47-alexandr-okulov</a>\n\nData nașterii: <b>06.12.1981</b>\n📎 Sursa: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=36363\">sanctionssearch.ofac.treas.gov</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: 06.12.1981\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:25+02:00",
    "rec": {
     "camp": "data_nasterii",
@@ -2832,7 +2833,9 @@
     "gasit": "2026-12-14",
     "vechi_val": "06.12.1981"
    },
-   "raspuns_la": "371"
+   "raspuns_la": "371",
+   "decis": "2026-12-14T16:25+02:00",
+   "de": "Purple_venom"
   },
   "p70003711": {
    "cheie": "7c2fc4e72fad11",
