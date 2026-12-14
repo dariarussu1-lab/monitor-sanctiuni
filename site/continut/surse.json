@@ -3885,7 +3885,8 @@
    "O21-asociatia-obsteasca-asociatia-oamenilor-",
    "42-alexandr-kalinin",
    "44-artem-kramarenko",
-   "46-vladimir-antiufeev"
+   "46-vladimir-antiufeev",
+   "48-mihail-kusakov"
   ]
  },
  {
@@ -3895,7 +3896,8 @@
    "42-alexandr-kalinin",
    "44-artem-kramarenko",
    "O30-rtr-moldova",
-   "46-vladimir-antiufeev"
+   "46-vladimir-antiufeev",
+   "48-mihail-kusakov"
   ]
  },
  {
@@ -3904,7 +3906,8 @@
    "O21-asociatia-obsteasca-asociatia-oamenilor-",
    "42-alexandr-kalinin",
    "44-artem-kramarenko",
-   "46-vladimir-antiufeev"
+   "46-vladimir-antiufeev",
+   "48-mihail-kusakov"
   ]
  },
  {
@@ -3925,7 +3928,8 @@
    "O21-asociatia-obsteasca-asociatia-oamenilor-",
    "42-alexandr-kalinin",
    "44-artem-kramarenko",
-   "46-vladimir-antiufeev"
+   "46-vladimir-antiufeev",
+   "48-mihail-kusakov"
   ]
  },
  {
@@ -3959,7 +3963,8 @@
   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0269",
   "fise": [
    "42-alexandr-kalinin",
-   "46-vladimir-antiufeev"
+   "46-vladimir-antiufeev",
+   "48-mihail-kusakov"
   ]
  },
  {
@@ -3967,7 +3972,8 @@
   "fise": [
    "42-alexandr-kalinin",
    "44-artem-kramarenko",
-   "46-vladimir-antiufeev"
+   "46-vladimir-antiufeev",
+   "48-mihail-kusakov"
   ]
  },
  {
@@ -4025,7 +4031,8 @@
   "url": "https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions",
   "fise": [
    "44-artem-kramarenko",
-   "46-vladimir-antiufeev"
+   "46-vladimir-antiufeev",
+   "48-mihail-kusakov"
   ]
  },
  {
@@ -4536,7 +4543,8 @@
  {
   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1765",
   "fise": [
-   "46-vladimir-antiufeev"
+   "46-vladimir-antiufeev",
+   "48-mihail-kusakov"
   ]
  },
  {
@@ -4555,6 +4563,12 @@
   "url": "https://www.opensanctions.org/entities/NK-gnVJ9x6WzjGSQpZTsqtWjc/",
   "fise": [
    "47-alexandr-okulov"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/Q141668260/",
+  "fise": [
+   "48-mihail-kusakov"
   ]
  }
 ]

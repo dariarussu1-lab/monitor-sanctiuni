@@ -113,7 +113,8 @@
   "NK-8zT7X5yBSCh64scmoPJ8tD": "O30-rtr-moldova",
   "Q2035045": "46-vladimir-antiufeev",
   "NK-DYaPuMjLZjJuWxufocCYaz": "O31-evil-corp",
-  "NK-gnVJ9x6WzjGSQpZTsqtWjc": "47-alexandr-okulov"
+  "NK-gnVJ9x6WzjGSQpZTsqtWjc": "47-alexandr-okulov",
+  "Q141668260": "48-mihail-kusakov"
  },
  "propuneri": {
   "p900001": {
@@ -3413,7 +3414,7 @@
    "id": "Q141668260",
    "msg": 294,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Mihail Kușakov</b> (Kushakov Mikhail Nikolaevich, Mychajlo Mykolajovytj KUSJAKOV), născut la 23.11.1958 în MOLDAVIE, sancționat de <b>Japonia</b> la 03.03.2022, <b>Uniunea Europeană</b> la 08.04.2022 (UKR), <b>Elveția (SECO)</b> la 13.04.2022, <b>Regatul Unit</b> la 13.04.2022 (The Russia (Sanctions) (EU Exit) Regulations 2019), <b>Canada</b> la 26.04.2022 (Ukraine), <b>Australia</b> la 04.05.2022 (Autonomous (Ukraine)), <b>Noua Zeelandă</b> la 23.08.2022 (NZ-RSA2022), <b>Belgia</b> la 14.03.2023 (EU-UKR), <b>Franța</b> și <b>Monaco</b>, în legătură cu acțiuni care, potrivit Consiliului UE, subminează integritatea teritorială, suveranitatea și independența Ucrainei, în calitate de fost „ministru al educației și științei” al așa-zisei „RP Donețk”.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions\">Australia — actul/pagina listei</a> · <a href=\"https://finance.belgium.be/en/treasury/financial-sanctions\">Belgia — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/Q141668260/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-13T15:01+02:00",
    "rec": {
     "id": "Q141668260",
@@ -3727,7 +3728,11 @@
      "categorie": "Desemnare UE și alte state (Ucraina)",
      "descriere": "Născut în 1958 în RSS Moldovenească; cetățean al Republicii Moldova și al Rusiei; fost așa-zis „ministru al educației și științei” al „RP Donețk”, fost rector al Academiei de Drept din Donbass"
     }
-   }
+   },
+   "decis": "2026-12-14T06:12+02:00",
+   "de": "Purple_venom",
+   "rezultat": "48-mihail-kusakov",
+   "word": "fise_word/Fisa_OSINT_48_Mihail_Kusakov.docx"
   },
   "p900030": {
    "id": "NK-C7nkvSGvpgjFFpFB6MGkiw",
