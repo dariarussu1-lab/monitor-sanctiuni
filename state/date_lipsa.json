@@ -2226,6 +2226,64 @@
    "decis": "2026-12-14T15:41+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70003400": {
+   "cheie": "cf1c24374a92e0",
+   "msg": 341,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ludmila Romanovscaia</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-ludmila-romanovscaia/\">34-ludmila-romanovscaia</a>\n\nData nașterii: <b>07.01.1958</b>\n📎 Sursa: <a href=\"https://sanctions-finder.com/sanction/ludmila-romanovscaia/Ludmila%20ROMANOVSCAIA\">sanctions-finder.com</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: 07.01.1958\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:02+02:00",
+   "rec": {
+    "camp": "data_nasterii",
+    "valoare": "07.01.1958",
+    "url": "https://sanctions-finder.com/sanction/ludmila-romanovscaia/Ludmila%20ROMANOVSCAIA",
+    "titlu_sursa": "sanctions-finder.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "34-ludmila-romanovscaia",
+    "cheie": "cf1c24374a92e0",
+    "gasit": "2026-12-14",
+    "vechi_val": "07.01.1958"
+   },
+   "raspuns_la": "340"
+  },
+  "p70003401": {
+   "cheie": "b4d92b62c1d21e",
+   "msg": 342,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ludmila Romanovscaia</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-ludmila-romanovscaia/\">34-ludmila-romanovscaia</a>\n\nSursă nouă: <a href=\"https://www.deschide.md/sua-sanctioneaza-doua-femei-si-trei-companii-din-r-moldova-implicate-intr-o-retea-internationala-de-comert-ilicit-cu-petrol-iranian\">https://www.deschide.md/sua-sanctioneaza-doua-femei-si-trei-companii-din-r-moldova-implica</a>\n📎 Sursa: <a href=\"https://www.deschide.md/sua-sanctioneaza-doua-femei-si-trei-companii-din-r-moldova-implicate-intr-o-retea-internationala-de-comert-ilicit-cu-petrol-iranian\">www.deschide.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:02+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.deschide.md/sua-sanctioneaza-doua-femei-si-trei-companii-din-r-moldova-implicate-intr-o-retea-internationala-de-comert-ilicit-cu-petrol-iranian",
+    "url": "https://www.deschide.md/sua-sanctioneaza-doua-femei-si-trei-companii-din-r-moldova-implicate-intr-o-retea-internationala-de-comert-ilicit-cu-petrol-iranian",
+    "titlu_sursa": "www.deschide.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "34-ludmila-romanovscaia",
+    "cheie": "b4d92b62c1d21e",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "340"
+  },
+  "p70003402": {
+   "cheie": "7d3d0d6886ccb2",
+   "msg": 343,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ludmila Romanovscaia</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-ludmila-romanovscaia/\">34-ludmila-romanovscaia</a>\n\nSursă nouă: <a href=\"https://noi.md/md/societate/doua-moldovence-si-trei-companii-din-moldova-sanctionate-de-sua-pentru-legaturi-cu-o-retea-care-transporta-petrol-iranian?prev=1&amp;utm_medium=organic&amp;utm_source=yandexsmartcamera\">https://noi.md/md/societate/doua-moldovence-si-trei-companii-din-moldova-sanctionate-de-su</a>\n📎 Sursa: <a href=\"https://noi.md/md/societate/doua-moldovence-si-trei-companii-din-moldova-sanctionate-de-sua-pentru-legaturi-cu-o-retea-care-transporta-petrol-iranian?prev=1&amp;utm_medium=organic&amp;utm_source=yandexsmartcamera\">noi.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:03+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://noi.md/md/societate/doua-moldovence-si-trei-companii-din-moldova-sanctionate-de-sua-pentru-legaturi-cu-o-retea-care-transporta-petrol-iranian?prev=1&utm_medium=organic&utm_source=yandexsmartcamera",
+    "url": "https://noi.md/md/societate/doua-moldovence-si-trei-companii-din-moldova-sanctionate-de-sua-pentru-legaturi-cu-o-retea-care-transporta-petrol-iranian?prev=1&utm_medium=organic&utm_source=yandexsmartcamera",
+    "titlu_sursa": "noi.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "34-ludmila-romanovscaia",
+    "cheie": "7d3d0d6886ccb2",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "340"
   }
  },
  "verificat_la": {
@@ -2432,7 +2490,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.05
+  "2026-12": 1.0604
  },
  "deep_jurnal": [
   {
@@ -2538,6 +2596,7 @@
   "251",
   "254",
   "256",
-  "258"
+  "258",
+  "340"
  ]
 }
