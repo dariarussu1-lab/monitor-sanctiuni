@@ -575,7 +575,8 @@
   "245680e2abbb60",
   "9a4d24dd54cb22",
   "7279792a4c2266",
-  "3aa1193b6d2ba0"
+  "3aa1193b6d2ba0",
+  "895af23e3929c3"
  ],
  "propuneri": {
   "p800001": {
@@ -2107,7 +2108,7 @@
    "cheie": "895af23e3929c3",
    "msg": 327,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Alexandr Okulov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">47-alexandr-okulov</a>\n\nBiografie (eveniment nou): <b>2025</b> — Alexandr Okulov a depus o cerere de eliminare de pe lista de sancțiuni (delisting) împotriva OFAC în instanțele din SUA.\n📎 Sursa: <a href=\"https://globalsanctions.com/2025/07/moldovan-russian-dual-national-brings-delisting-claim-in-us-courts/\">Moldovan-Russian dual national brings delisting claim in US Courts</a> · Claude + web\n<i>„has brought a delisting claim against the US Office of Foreign Assets Control (OFAC)”</i>\n⚠️ Pagina sursei nu a putut fi deschisă automat (sau nu conține citatul): verifică linkul înainte de „Aprob”.\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T15:03+02:00",
    "rec": {
     "id": "47-alexandr-okulov",
@@ -2123,7 +2124,9 @@
     "text": "Alexandr Okulov a depus o cerere de eliminare de pe lista de sancțiuni (delisting) împotriva OFAC în instanțele din SUA.",
     "cheie": "895af23e3929c3",
     "gasit": "2026-12-14"
-   }
+   },
+   "decis": "2026-12-14T15:41+02:00",
+   "de": "Purple_venom"
   },
   "p800035": {
    "cheie": "7e84da2e22a243",
