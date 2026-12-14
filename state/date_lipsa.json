@@ -577,7 +577,8 @@
   "7279792a4c2266",
   "3aa1193b6d2ba0",
   "895af23e3929c3",
-  "fc93a621d26b54"
+  "fc93a621d26b54",
+  "7e84da2e22a243"
  ],
  "propuneri": {
   "p800001": {
@@ -2134,7 +2135,7 @@
    "cheie": "7e84da2e22a243",
    "msg": 328,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Artiom Kramarenko</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-artem-kramarenko/\">44-artem-kramarenko</a>\n\nRegim de sancțiuni lipsă: <b>19.10.2022</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q136665782/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T15:03+02:00",
    "rec": {
     "id": "44-artem-kramarenko",
@@ -2153,7 +2154,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
     "cheie": "7e84da2e22a243",
     "gasit": "2026-12-11"
-   }
+   },
+   "decis": "2026-12-14T15:41+02:00",
+   "de": "Purple_venom"
   },
   "p800036": {
    "cheie": "fc93a621d26b54",
