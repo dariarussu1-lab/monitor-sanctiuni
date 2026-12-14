@@ -565,7 +565,8 @@
   "139594dceb157f",
   "870e9345f8b2a4",
   "8ca58103516f97",
-  "9271e913af3c94"
+  "9271e913af3c94",
+  "38e74c95a97871"
  ],
  "propuneri": {
   "p800001": {
@@ -1949,7 +1950,7 @@
    "cheie": "38e74c95a97871",
    "msg": 299,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nSiglă: imaginea de mai sus (<a href=\"https://commons.wikimedia.org/wiki/File:RTR_Moldova_logo.svg\">RTR_Moldova_logo.svg</a>)\n📎 Sursa: <a href=\"https://commons.wikimedia.org/wiki/File:RTR_Moldova_logo.svg\">Wikimedia Commons (licență liberă; vezi pagina fișierului)</a> · Wikidata\nℹ️ Wikidata e o bază colaborativă: confirmă dacă e aceeași persoană/organizație.\n\nLa „Aprob”, se adaugă pe site în sigla organizației de pe site.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-13T15:04+02:00",
    "rec": {
     "id": "O30-rtr-moldova",
@@ -1962,7 +1963,9 @@
     "imagine": "https://commons.wikimedia.org/wiki/Special:FilePath/RTR_Moldova_logo.svg?width=800",
     "cheie": "38e74c95a97871",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-14T06:12+02:00",
+   "de": "Purple_venom"
   },
   "p800027": {
    "cheie": "9a4d24dd54cb22",
