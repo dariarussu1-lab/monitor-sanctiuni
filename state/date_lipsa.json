@@ -617,7 +617,8 @@
   "3446e025c0f8cf",
   "9673210371405f",
   "fde72e2e495b3d",
-  "98f4861ea8b96e"
+  "98f4861ea8b96e",
+  "e0654d014af75d"
  ],
  "propuneri": {
   "p800001": {
@@ -3059,7 +3060,7 @@
    "cheie": "e0654d014af75d",
    "msg": 385,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nBiografie (eveniment nou): <b>2022</b> — Evil Corp începe să opereze ca afiliat al platformei ransomware LockBit, după ce în 2020–2022 și-a schimbat periodic denumirea și codul malware pentru a ocoli interdicțiile privind plata răscumpărărilor.\n📎 Sursa: <a href=\"https://www.wired.com/story/evil-corp-lockbit-russian-intelligence/\">www.wired.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:33+02:00",
    "rec": {
     "camp": "eveniment",
@@ -3074,7 +3075,9 @@
     "cheie": "e0654d014af75d",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "383"
+   "raspuns_la": "383",
+   "decis": "2026-12-14T16:35+02:00",
+   "de": "Purple_venom"
   },
   "p70003832": {
    "cheie": "9b8b38a7b13fba",
