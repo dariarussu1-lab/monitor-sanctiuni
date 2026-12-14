@@ -5406,5 +5406,187 @@
     }
    ]
   }
+ ],
+ "46-vladimir-antiufeev": [
+  {
+   "data": "24.07.2014",
+   "text": "Sancționat de Canada (Ukraine); autoritatea: Global Affairs Canada.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Canada — actul/pagina oficială",
+     "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng"
+    },
+    {
+     "titlu": "Canada — lista oficială",
+     "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+    }
+   ]
+  },
+  {
+   "data": "25.07.2014",
+   "text": "Sancționat de Uniunea Europeană (UKR); autoritatea: Directorate‑General for Financial Stability, Financial Services and Capital Markets Union.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Uniunea Europeană — actul/pagina oficială",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1765"
+    },
+    {
+     "titlu": "Uniunea Europeană — lista oficială",
+     "url": "https://www.sanctionsmap.eu/"
+    }
+   ]
+  },
+  {
+   "data": "25.07.2014",
+   "text": "Sancționat de Uniunea Europeană (EU-UKR); autoritatea: Council of the European Union.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Uniunea Europeană — actul/pagina oficială",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0269"
+    },
+    {
+     "titlu": "Uniunea Europeană — lista oficială",
+     "url": "https://www.sanctionsmap.eu/"
+    }
+   ]
+  },
+  {
+   "data": "05.08.2014",
+   "text": "Sancționat de Elveția (SECO) (Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41); autoritatea: State Secretariat for Economic Affairs.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Elveția (SECO) — actul/pagina oficială",
+     "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html"
+    },
+    {
+     "titlu": "Elveția (SECO) — lista oficială",
+     "url": "https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml?lang=en"
+    }
+   ]
+  },
+  {
+   "data": "09.12.2014",
+   "text": "Sancționat de Japonia (クリミア自治共和国及びセヴァストーポリ特別市のロシア連邦への「併合」又はウクライナ東部の不安定化に直接関与していると判断される者並びにロシア連邦による「編入」と称する行為に直接関与していると判断されるウクライナの東部・南部地域の関係者と判断される者（個人）); autoritatea: 財務省.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Japonia — actul/pagina oficială",
+     "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html"
+    },
+    {
+     "titlu": "Japonia — lista oficială",
+     "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html"
+    }
+   ]
+  },
+  {
+   "data": "31.12.2020",
+   "text": "Sancționat de Regatul Unit (The Russia (Sanctions) (EU Exit) Regulations 2019); autoritatea: UK.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Regatul Unit — actul/pagina oficială",
+     "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+    },
+    {
+     "titlu": "Regatul Unit — lista oficială",
+     "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+    }
+   ]
+  },
+  {
+   "data": "18.03.2022",
+   "text": "Sancționat de Noua Zeelandă (NZ-RSA2022); autoritatea: Ministry of Foreign Affairs and Trade.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Noua Zeelandă — actul/pagina oficială",
+     "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/"
+    },
+    {
+     "titlu": "Noua Zeelandă — lista oficială",
+     "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions"
+    }
+   ]
+  },
+  {
+   "data": "27.08.2023",
+   "text": "Sancționat de Australia (Autonomous (Russia)); autoritatea: Department of Foreign Affairs and Trade.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Australia — actul/pagina oficială",
+     "url": "https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions"
+    },
+    {
+     "titlu": "Australia — lista oficială",
+     "url": "https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list"
+    }
+   ]
+  },
+  {
+   "data": "14.09.2023",
+   "text": "Sancționat de Belgia (EU-UKR); autoritatea: Federal Public Service Finance.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Belgia — actul/pagina oficială",
+     "url": "https://finance.belgium.be/en/treasury/financial-sanctions"
+    },
+    {
+     "titlu": "Belgia — lista oficială",
+     "url": "https://finance.belgium.be/en/treasury/financial-sanctions"
+    }
+   ]
+  },
+  {
+   "data": "nedatat",
+   "text": "Sancționat de Uniunea Europeană; autoritatea: Directorate‑General for Financial Stability, Financial Services and Capital Markets Union.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Uniunea Europeană — actul/pagina oficială",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014D0145-20260928"
+    },
+    {
+     "titlu": "Uniunea Europeană — lista oficială",
+     "url": "https://www.sanctionsmap.eu/"
+    }
+   ]
+  },
+  {
+   "data": "nedatat",
+   "text": "Sancționat de Franța ((UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014)); autoritatea: Direction Générale du Trésor.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Franța — actul/pagina oficială",
+     "url": "https://gels-avoirs.dgtresor.gouv.fr/"
+    },
+    {
+     "titlu": "Franța — lista oficială",
+     "url": "https://gels-avoirs.dgtresor.gouv.fr/"
+    }
+   ]
+  },
+  {
+   "data": "nedatat",
+   "text": "Sancționat de Monaco; autoritatea: Principauté de Monaco.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Monaco — actul/pagina oficială",
+     "url": "https://geldefonds.gouv.mc/"
+    },
+    {
+     "titlu": "Monaco — lista oficială",
+     "url": "https://geldefonds.gouv.mc/"
+    }
+   ]
+  }
  ]
 }

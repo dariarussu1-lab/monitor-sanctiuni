@@ -110,7 +110,8 @@
   "NK-4wQhmJRArjhhbnHnp7YoMN": "45-inna-linnik",
   "NK-ejbdYJT95GHXDDz6mx7zw7": "O28-intreprinderea-mixta-uzina-topaz-s-a",
   "NK-jzjLXC3da85rAAnRGycuxt": "O29-thermex-mld-s-r-l",
-  "NK-8zT7X5yBSCh64scmoPJ8tD": "O30-rtr-moldova"
+  "NK-8zT7X5yBSCh64scmoPJ8tD": "O30-rtr-moldova",
+  "Q2035045": "46-vladimir-antiufeev"
  },
  "propuneri": {
   "p900001": {
@@ -2707,7 +2708,7 @@
    "id": "Q2035045",
    "msg": 291,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Vladimir Antiufeev</b> (Vladimir ANTYUFEYEV, ANTYUFEYEV, Vladimir), născut la 19.02.1951 în м. Новосибірськ Російської Федерації, sancționat de <b>Canada</b> la 24.07.2014 (Ukraine), <b>Uniunea Europeană</b> la 25.07.2014 (UKR), <b>Elveția (SECO)</b> la 05.08.2014, <b>Japonia</b> la 09.12.2014, <b>Regatul Unit</b> la 31.12.2020 (The Russia (Sanctions) (EU Exit) Regulations 2019), <b>Noua Zeelandă</b> la 18.03.2022 (NZ-RSA2022), <b>Australia</b> la 27.08.2023 (Autonomous (Russia)), <b>Belgia</b> la 14.09.2023 (EU-UKR), <b>Franța</b> și <b>Monaco</b>, în legătură cu acțiuni care subminează integritatea teritorială, suveranitatea și independența Ucrainei, inclusiv activitatea separatistă a așa-numitei „Republici Populare Donețk”.\nEste conectat cu următoarele persoane fizice: Aleksandr Akimovich Karaman (legătură indicată de autoritate; sancționat(ă)), Andrey Yurevich Pinchuk (legătură indicată de autoritate; sancționat(ă)), Oleg Vladimirovich Bereza (legătură indicată de autoritate; sancționat(ă)).\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions\">Australia — actul/pagina listei</a> · <a href=\"https://finance.belgium.be/en/treasury/financial-sanctions\">Belgia — actul/pagina listei</a> · <a href=\"https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng\">Canada — actul/pagina listei</a> · <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/Q2035045/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-13T15:01+02:00",
    "rec": {
     "id": "Q2035045",
@@ -3065,7 +3066,11 @@
      "categorie": "Desemnare UE (Transnistria / Ucraina)",
      "descriere": "Cetățean al Republicii Moldova, al Rusiei și al Ucrainei, născut în 1951; fost „ministru al securității de stat” al Transnistriei (1992–2012) și fost viceprim-ministru autoproclamat al „RPD”"
     }
-   }
+   },
+   "decis": "2026-12-14T06:09+02:00",
+   "de": "Purple_venom",
+   "rezultat": "46-vladimir-antiufeev",
+   "word": "fise_word/Fisa_OSINT_46_Vladimir_Antiufeev.docx"
   },
   "p900027": {
    "id": "NK-DYaPuMjLZjJuWxufocCYaz",
