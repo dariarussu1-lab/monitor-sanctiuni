@@ -622,7 +622,8 @@
   "7991378cad64a2",
   "cc965b4c2cdeb3",
   "53901b116616a4",
-  "9c9b788cf391e7"
+  "9c9b788cf391e7",
+  "9f9e45089c12bb"
  ],
  "propuneri": {
   "p800001": {
@@ -3247,7 +3248,7 @@
    "cheie": "9f9e45089c12bb",
    "msg": 396,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nSursă nouă: <a href=\"https://farcry.fandom.com/wiki/Evil_Corp\">https://farcry.fandom.com/wiki/Evil_Corp</a>\n📎 Sursa: <a href=\"https://farcry.fandom.com/wiki/Evil_Corp\">farcry.fandom.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:35+02:00",
    "rec": {
     "camp": "sursa",
@@ -3260,7 +3261,9 @@
     "cheie": "9f9e45089c12bb",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "394"
+   "raspuns_la": "394",
+   "decis": "2026-12-14T16:36+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
