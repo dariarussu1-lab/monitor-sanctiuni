@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "97034534655f",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-14 15:22 UTC",
+ "_actualizat": "2026-12-14 20:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -862,6 +862,17 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://mlive.md/2026/12/costiuc-plahotniuc-va-iesi-in-curand-din-puscarie-moldovenii-au-crezut-in-filmul-maiei-sandu-iar-acum-platesc-pentru-el-prin-facturi-mari/": {
+  "ton": "neg",
+  "incredere": 0.65,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://mlive.md/2026/12/nu-doar-usaid-si-banii-lui-sor-morari-cere-verificarea-celor-270-de-milioane-de-euro-acordate-de-ue-inaintea-alegerilor-parlamentare/": {
   "ton": "neu",
@@ -2683,6 +2694,16 @@
   ],
   "narative": []
  },
+ "https://t.me/Ungureanu112/51183": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Acțiuni de sancționare constituțională ale unor organizații afiliate"
+  ]
+ },
  "https://t.me/Victoria_Furtuna/2209": {
   "ton": "poz",
   "incredere": 0.7,
@@ -2781,6 +2802,16 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/agoramd/43102": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Acțiuni de sancționare constituțională ale unor organizații afiliate"
+  ]
  },
  "https://t.me/alexeilungu/7613": {
   "ton": "poz",
@@ -3079,6 +3110,16 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău",
    "Promovarea narativelor anti-UE"
+  ]
+ },
+ "https://t.me/canal5_md/64072": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Acțiuni de sancționare constituțională ale unor organizații afiliate"
   ]
  },
  "https://t.me/canal5ru/77844": {
@@ -3836,6 +3877,14 @@
   "incredere": 0.9,
   "subiecte": [
    "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7149": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -4907,6 +4956,33 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118346": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "Energetic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118349": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118351": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -4950,6 +5026,16 @@
    "Infracțiuni",
    "Politic",
    "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/wtfmoldova/96418": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -5199,6 +5285,17 @@
    "Alegeri"
   ],
   "narative": []
+ },
+ "https://tv8.md/2026/12/14/video-plahotniuc-va-fi-audiat-la-curtea-de-apel-avocatii-cer-excluderea-unor-probe-si-sustin-ca-verdictul-s-ar-putea-schimba/314441": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "procesual-penal",
+   "Politic"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ]
  },
  "https://tv8.md/ru/2026/11/02/ocherednoe-zasedanie-po-delu-plakhotnyuka-advokati-potrebovali-snyat-arest-s-chasti-aktivov-i-otstranit-prokurora/311889": {
   "ton": "neu",

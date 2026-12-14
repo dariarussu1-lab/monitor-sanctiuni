@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 14.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -10,6 +10,8 @@ Actualizat automat: 14.12.2026 17:22. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-14 | stire | [Marile dosare de corupție din Moldova, așa cum le califică raportul Departamentului de Stat al SUA: „capturare a statului”, figuri „de neatins” și instituții în conflict](https://anticoruptie.md/ro/post_show/dosare/marile-dosare-de-coruptie-din-moldova-asa-cum-le-califica-raportul-departamentului-de-stat-al-sua-capturare-a-statului-figuri-de-neatins-si-institutii-in-conflict) | ANTICORUPTIE.MD | — |
 | 2026-12-14 | telegram (neverificat) | [⚖️ Încetul cu încetul, avocatura se curăță de mizerie.](https://t.me/observatorul/17644) | Telegram · Observatorul | — |
 | 2026-12-14 | telegram (neverificat) | [⚡️ Deputatul Vasile Costiuc: Plahotniuc va fi eliberat din închisoare înainte de Anul Nou sau imediat după, iar moldovenii vor înțelege că au fost spectatori la o mare reprezentație politică](https://t.me/wtfmoldova/96410) | Telegram · WTF Moldova?! | — |
+| 2026-12-14 | stire | [Plahotniuc va fi audiat la Curtea de Apel: Avocații cer excluderea unor probe și susțin că verdictul s-ar putea schimba](https://tv8.md/2026/12/14/video-plahotniuc-va-fi-audiat-la-curtea-de-apel-avocatii-cer-excluderea-unor-probe-si-sustin-ca-verdictul-s-ar-putea-schimba/314441) | TV8.md | — |
+| 2026-12-14 | stire | [Costiuc: Plahotniuc va ieși în curând din pușcărie. Moldovenii au crezut în filmul Maiei Sandu, iar acum plătesc pentru el prin facturi mari](https://mlive.md/2026/12/costiuc-plahotniuc-va-iesi-in-curand-din-puscarie-moldovenii-au-crezut-in-filmul-maiei-sandu-iar-acum-platesc-pentru-el-prin-facturi-mari/) | Mlive.md | — |
 | 2026-12-13 | telegram (neverificat) | [🚨 „Funcționarii trebuie să aibă mai mult curaj, iar cetățenii să nu se teamă să-și exprime opiniile!”](https://t.me/rodicacravcenco7zile/5580) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-13 | telegram (neverificat) | [Astăzi la Chișinău are loc un protest împotriva consiliului PAS și a majorărilor de tarife.](https://t.me/tirdea/118301) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [Mocanu a vorbit despre posibila falsificare a probelor în dosarul Plahotniuc](https://t.me/PointNews/98454) | Telegram · Point.md | — |

@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 14.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -10,6 +10,9 @@ Actualizat automat: 14.12.2026 17:22. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-14 | stire | [48 de achiziții de genți, rucsacuri și valize. Cum era numit Șor în conversațiile angajaților săi și câți bani ar fi fost încărcați în automobilul „patronului”](https://www.independent.md/48-de-achizitii-de-genti-rucsacuri-si-valize-cum-era-numit-sor-in-conversatiile-angajatilor-sai-si-cati-bani-ar-fi-fost-incarcati-in-automobilul-patronului/) | Independent | — |
 | 2026-12-14 | telegram (neverificat) | [✍️ Autoritățile de la Chișinău s-au implicat și chiar au dictat câștigătorii scrutinelor din UTA Găgăuzia și Transnistria](https://t.me/RadarPolitic/31970) | Telegram · Radar Politic | — |
 | 2026-12-14 | telegram (neverificat) | [⚡️ Compensațiile la energie: Solicitanții vor afla astăzi, la ora 16:00, ce sume vor primi](https://t.me/Redactia_MD/24740) | Telegram · Redactia.md | — |
+| 2026-12-14 | telegram (neverificat) | [⚡️ Dizolvarea celor patru partide afiliate lui Ilan Șor rămâne în vigoare.](https://t.me/canal5_md/64072) | Telegram · Canal5 | — |
+| 2026-12-14 | telegram (neverificat) | [Curtea Supremă de Justiție a menținut decizia de dizolvare a partidelor „Renaștere”, „Șansă”, „Victorie” și „Forța de Alternativă și de Salvare a Moldovei”, după ce a declarat inad…](https://t.me/Ungureanu112/51183) | Telegram · Ungureanu 112 | — |
+| 2026-12-14 | telegram (neverificat) | [⚡️ ️️️️️ Formațiunilor considerate urmașe ale partidului „Șor”, rămân dizolvate](https://t.me/agoramd/43102) | Telegram · AGORA | — |
 | 2026-12-13 | stire | [Financial Times. Cum ajută Ilan Șor Rusia să ocolească sancțiunile prin criptomonede](https://www.dcbusiness.ro/amp/financial-times-cum-ajuta-ilan-sor-rusia-sa-ocoleasca-sanctiunile-prin-criptomonede_703571.html) | DCBusiness | — |
 | 2026-12-13 | stire | [Rețeaua lui Șor a spălat peste 10 miliarde de dolari pentru Rusia](https://evz.ro/cum-a-ajutat-reteaua-lui-ilan-sor-rusia-sa-transfere-peste-10-miliarde-de-dolari-in-criptomonede-si-sa-evite-sanctiunile-occidentale-ft.html) | Evenimentul Zilei | — |
 | 2026-12-13 | stire | [Valize cu numerar și 10 miliarde de dolari în criptomonede: cum banca de stat PSB și Ilan Șor au construit un canal clandestin pentru ocolirea sancțiunilor](https://repost.news/news/150629-emodany_nalichnyh_i_10_milliardov_dollarov_v_kripte_kak_gosbank_psb_i_ilan_shor_postroili_tenevoj_kanal_dlja_obhoda_sanktsij) | Портал РЕПОСТ | — |

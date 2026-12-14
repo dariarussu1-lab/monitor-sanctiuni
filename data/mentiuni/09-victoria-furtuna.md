@@ -1,10 +1,10 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 14.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
-| 2026-12-14 | telegram (neverificat) | [🔳 🇲🇩 NORDUL MOLDOVEI. MOLDOVA MARE REVINE!](https://t.me/Victoria_Furtuna/2220) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
+| 2026-12-14 | telegram (neverificat) | [NORDUL MOLDOVEI. MOLDOVA MARE REVINE!](https://t.me/Victoria_Furtuna/2220) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-13 | telegram (neverificat) | [Dragi credincioși,](https://t.me/Victoria_Furtuna/2219) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-12 | telegram (neverificat) | [❗️ Chișinăul și Bruxelles-ul acționează în favoarea intereselor politice, și nu a literei legii](https://t.me/canal5_md/63916) | Telegram · Canal5 | — |
 | 2026-12-11 | stire | [Victoria Furtună s-a adresat oficial lui Vadim Cheibaș: Ce îi solicită](https://stiri.md/article/politica/victoria-furtuna-s-a-adresat-oficial-lui-vadim-cheibas-ce-ii-solicita) | Stiri.md | — |
