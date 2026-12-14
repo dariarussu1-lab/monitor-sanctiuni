@@ -2416,6 +2416,66 @@
    "decis": "2026-12-14T16:05+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70003500": {
+   "cheie": "fb56c6b6289b15",
+   "msg": 351,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Fondul internațional IFAVIS</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O14-fundatia-ifavis/\">O14-fundatia-ifavis</a>\n\nÎnregistrare (IDNO, nr. registru): <b>08.12.2011</b>\n📎 Sursa: <a href=\"https://www.rusprofile.ru/id/5810416\">www.rusprofile.ru</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:13+02:00",
+   "rec": {
+    "camp": "inregistrare",
+    "valoare": "08.12.2011",
+    "url": "https://www.rusprofile.ru/id/5810416",
+    "titlu_sursa": "www.rusprofile.ru",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O14-fundatia-ifavis",
+    "cheie": "fb56c6b6289b15",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "350"
+  },
+  "p70003501": {
+   "cheie": "17d35399332a31",
+   "msg": 352,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Fondul internațional IFAVIS</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O14-fundatia-ifavis/\">O14-fundatia-ifavis</a>\n\nBiografie (eveniment nou): <b>08.12.2011</b> — Fondul internațional IFAVIS este înregistrat în Federația Rusă; organizația dispune de o filială în Republica Moldova (IDNO 1014620003926).\n📎 Sursa: <a href=\"https://www.rusprofile.ru/id/5810416\">www.rusprofile.ru</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:13+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Fondul internațional IFAVIS este înregistrat în Federația Rusă; organizația dispune de o filială în Republica Moldova (IDNO 1014620003926).",
+    "url": "https://www.rusprofile.ru/id/5810416",
+    "titlu_sursa": "www.rusprofile.ru",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "08.12.2011",
+    "text": "Fondul internațional IFAVIS este înregistrat în Federația Rusă; organizația dispune de o filială în Republica Moldova (IDNO 1014620003926).",
+    "id": "O14-fundatia-ifavis",
+    "cheie": "17d35399332a31",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "350"
+  },
+  "p70003502": {
+   "cheie": "02864b8f419167",
+   "msg": 353,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Fondul internațional IFAVIS</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O14-fundatia-ifavis/\">O14-fundatia-ifavis</a>\n\nSursă nouă: <a href=\"https://data2b.md/ru/companies/1014620003926/asociatie-obsteasca-filiala-fundatiei-internationale-pentru-sustinerea-veteranilor-si-invalizilor-sportului-in-republica-moldova/\">https://data2b.md/ru/companies/1014620003926/asociatie-obsteasca-filiala-fundatiei-interna</a>\n<i>Date despre filiala din Republica Moldova (IDNO 1014620003926).</i>\n📎 Sursa: <a href=\"https://data2b.md/ru/companies/1014620003926/asociatie-obsteasca-filiala-fundatiei-internationale-pentru-sustinerea-veteranilor-si-invalizilor-sportului-in-republica-moldova/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:13+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://data2b.md/ru/companies/1014620003926/asociatie-obsteasca-filiala-fundatiei-internationale-pentru-sustinerea-veteranilor-si-invalizilor-sportului-in-republica-moldova/",
+    "url": "https://data2b.md/ru/companies/1014620003926/asociatie-obsteasca-filiala-fundatiei-internationale-pentru-sustinerea-veteranilor-si-invalizilor-sportului-in-republica-moldova/",
+    "titlu_sursa": "data2b.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "text": "Date despre filiala din Republica Moldova (IDNO 1014620003926).",
+    "id": "O14-fundatia-ifavis",
+    "cheie": "02864b8f419167",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "350"
   }
  },
  "verificat_la": {
@@ -2622,7 +2682,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.0724
+  "2026-12": 1.0825
  },
  "deep_jurnal": [
   {
@@ -2730,6 +2790,7 @@
   "256",
   "258",
   "340",
-  "344"
+  "344",
+  "350"
  ]
 }
