@@ -1290,6 +1290,35 @@
    "auto": false,
    "since": "2026-12-11",
    "aprobat": true
+  },
+  {
+   "name": "Evil Corp",
+   "variants": [
+    "Evil Corp",
+    "Dridex Gang"
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-14",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 14.12.2026: firmă sancționată (SUA (OFAC), SUA), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O31",
+   "id": "O31-evil-corp",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-14",
+   "aprobat": true
   }
  ],
  "propuse": [

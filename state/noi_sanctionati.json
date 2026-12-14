@@ -111,7 +111,8 @@
   "NK-ejbdYJT95GHXDDz6mx7zw7": "O28-intreprinderea-mixta-uzina-topaz-s-a",
   "NK-jzjLXC3da85rAAnRGycuxt": "O29-thermex-mld-s-r-l",
   "NK-8zT7X5yBSCh64scmoPJ8tD": "O30-rtr-moldova",
-  "Q2035045": "46-vladimir-antiufeev"
+  "Q2035045": "46-vladimir-antiufeev",
+  "NK-DYaPuMjLZjJuWxufocCYaz": "O31-evil-corp"
  },
  "propuneri": {
   "p900001": {
@@ -3077,7 +3078,7 @@
    "id": "NK-DYaPuMjLZjJuWxufocCYaz",
    "msg": 292,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Evil Corp</b>, sancționată de <b>SUA (OFAC)</b> (CYBER2), în legătură cu includerea pe lista OFAC, în baza Ordinului executiv 13694 (programul CYBER2), cu blocarea bunurilor.\nEste conectată cu următoarele persoane fizice: Kirill Alekseyevich Slobodskoy (reprezentant; sancționat(ă)), Aleksei Bashlikov (legătură indicată de autoritate; sancționat(ă)), Aleksey Yevgenevich Shchetinin (legătură indicată de autoritate; sancționat(ă)), Gulsara Burkhonova (legătură indicată de autoritate; sancționat(ă)), Tatiana Shevchuk (legătură indicată de autoritate; sancționat(ă)), Carlos Alvares (legătură indicată de autoritate; sancționat(ă)), Viktor Grigoryevich Yakubets (legătură indicată de autoritate; sancționat(ă)), Vadim Gennadievich Pogodin (legătură indicată de autoritate; sancționat(ă)).\n\n🔎 Legătura cu RM: țara RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-DYaPuMjLZjJuWxufocCYaz/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-13T15:01+02:00",
    "rec": {
     "id": "NK-DYaPuMjLZjJuWxufocCYaz",
@@ -3270,7 +3271,11 @@
      "categorie": "Desemnare SUA (securitate cibernetică)",
      "descriere": "Organizație cu adresa indicată la Moscova, cunoscută și sub numele „Dridex Gang”; lista OFAC indică legături cu mai multe persoane care acționează în numele ei sau o sprijină"
     }
-   }
+   },
+   "decis": "2026-12-14T06:11+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O31-evil-corp",
+   "word": "fise_word/Fisa_OSINT_O31_Evil_Corp.docx"
   },
   "p900028": {
    "id": "NK-gnVJ9x6WzjGSQpZTsqtWjc",

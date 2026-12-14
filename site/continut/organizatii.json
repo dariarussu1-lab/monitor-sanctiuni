@@ -4018,5 +4018,55 @@
    }
   ],
   "auto_noi_sanctionati": "NK-8zT7X5yBSCh64scmoPJ8tD"
+ },
+ {
+  "n": "O31",
+  "id": "O31-evil-corp",
+  "nume": "Evil Corp",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "SUA",
+   "SUA"
+  ],
+  "adaugat": "2026-12-14",
+  "revizuire": "2027-06-14",
+  "categorie": "Desemnare SUA (securitate cibernetică)",
+  "statut": "Organizație sancționată (SUA (OFAC), SUA)",
+  "rezumat": "Evil Corp (alias Dridex Gang) este o organizație cu adresa indicată la Moscova. Office of Foreign Assets Control (SUA) a inclus-o pe listă în programul CYBER2, în baza Ordinului executiv 13694.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA (OFAC), SUA, propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 14.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [],
+  "date_identificare": [
+   [
+    "Denumire",
+    "Evil Corp"
+   ],
+   [
+    "Adresa (liste)",
+    "Moscow"
+   ],
+   [
+    "Sancțiuni",
+    "SUA (OFAC) CYBER2 ()"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "nedatat",
+    "text": "Sancționată de SUA (OFAC) (CYBER2); autoritatea: Office of Foreign Assets Control.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "SUA (OFAC) — actul/pagina oficială",
+      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
+     },
+     {
+      "titlu": "SUA (OFAC) — lista oficială",
+      "url": "https://sanctionssearch.ofac.treas.gov/"
+     }
+    ]
+   }
+  ],
+  "auto_noi_sanctionati": "NK-DYaPuMjLZjJuWxufocCYaz"
  }
 ]
