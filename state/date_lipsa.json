@@ -585,7 +585,8 @@
   "2dcce1146cc542",
   "c8ac7a67637d97",
   "8d2fcd28488761",
-  "cf1c24374a92e0"
+  "cf1c24374a92e0",
+  "6706c129102af6"
  ],
  "propuneri": {
   "p800001": {
@@ -2372,7 +2373,7 @@
    "cheie": "6706c129102af6",
    "msg": 348,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Mișcarea „Uniunea Populară a Găgăuziei”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O12-uniunea-populara-gagauziei/\">O12-uniunea-populara-gagauziei</a>\n\nSursă nouă: <a href=\"https://tribuna.md/2022/07/20/in-republica-moldova-se-constituie-o-noua-miscare-social-politica/\">https://tribuna.md/2022/07/20/in-republica-moldova-se-constituie-o-noua-miscare-social-pol</a>\n📎 Sursa: <a href=\"https://tribuna.md/2022/07/20/in-republica-moldova-se-constituie-o-noua-miscare-social-politica/\">tribuna.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:05+02:00",
    "rec": {
     "camp": "sursa",
@@ -2385,7 +2386,9 @@
     "cheie": "6706c129102af6",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "344"
+   "raspuns_la": "344",
+   "decis": "2026-12-14T16:06+02:00",
+   "de": "Purple_venom"
   },
   "p70003444": {
    "cheie": "2dcce1146cc542",
