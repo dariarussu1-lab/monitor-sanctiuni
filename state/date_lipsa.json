@@ -2932,6 +2932,88 @@
    "raspuns_la": "376",
    "decis": "2026-12-14T16:26+02:00",
    "de": "Purple_venom"
+  },
+  "p70003780": {
+   "cheie": "a660da2c567198",
+   "msg": 379,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nÎnființare: <b>2007</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:32+02:00",
+   "rec": {
+    "camp": "infiintare",
+    "valoare": "2007",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O31-evil-corp",
+    "cheie": "a660da2c567198",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "378"
+  },
+  "p70003781": {
+   "cheie": "53901b116616a4",
+   "msg": 380,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nBiografie (eveniment nou): <b>02.2013</b> — Gruparea adoptă denumirea Evil Corp, odată cu înregistrarea domeniului ev17corp[.]biz la 15 februarie 2013.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:32+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Gruparea adoptă denumirea Evil Corp, odată cu înregistrarea domeniului ev17corp[.]biz la 15 februarie 2013.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "02.2013",
+    "text": "Gruparea adoptă denumirea Evil Corp, odată cu înregistrarea domeniului ev17corp[.]biz la 15 februarie 2013.",
+    "id": "O31-evil-corp",
+    "cheie": "53901b116616a4",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "378"
+  },
+  "p70003782": {
+   "cheie": "ab3ef4c962a400",
+   "msg": 381,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nBiografie (eveniment nou): <b>2014</b> — Gruparea lansează troianul bancar Dridex, prin care ar fi compromis credențialele a sute de instituții financiare din peste 40 de țări.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:32+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Gruparea lansează troianul bancar Dridex, prin care ar fi compromis credențialele a sute de instituții financiare din peste 40 de țări.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2014",
+    "text": "Gruparea lansează troianul bancar Dridex, prin care ar fi compromis credențialele a sute de instituții financiare din peste 40 de țări.",
+    "id": "O31-evil-corp",
+    "cheie": "ab3ef4c962a400",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "378"
+  },
+  "p70003783": {
+   "cheie": "bb4e121720cde6",
+   "msg": 382,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nBiografie (eveniment nou): <b>2017</b> — Gruparea începe să desfășoare atacuri de tip ransomware prin varianta BitPaymer.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:32+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Gruparea începe să desfășoare atacuri de tip ransomware prin varianta BitPaymer.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2017",
+    "text": "Gruparea începe să desfășoare atacuri de tip ransomware prin varianta BitPaymer.",
+    "id": "O31-evil-corp",
+    "cheie": "bb4e121720cde6",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "378"
   }
  },
  "verificat_la": {
@@ -3138,7 +3220,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.1245
+  "2026-12": 1.1348
  },
  "deep_jurnal": [
   {
@@ -3252,6 +3334,7 @@
   "360",
   "366",
   "371",
-  "376"
+  "376",
+  "378"
  ]
 }
