@@ -618,7 +618,8 @@
   "9673210371405f",
   "fde72e2e495b3d",
   "98f4861ea8b96e",
-  "e0654d014af75d"
+  "e0654d014af75d",
+  "7991378cad64a2"
  ],
  "propuneri": {
   "p800001": {
@@ -3106,7 +3107,7 @@
    "cheie": "7991378cad64a2",
    "msg": 387,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nSursă nouă: <a href=\"https://www.opensanctions.org/entities/NK-DYaPuMjLZjJuWxufocCYaz/\">https://www.opensanctions.org/entities/NK-DYaPuMjLZjJuWxufocCYaz/</a>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-DYaPuMjLZjJuWxufocCYaz/\">www.opensanctions.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:33+02:00",
    "rec": {
     "camp": "sursa",
@@ -3119,7 +3120,9 @@
     "cheie": "7991378cad64a2",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "383"
+   "raspuns_la": "383",
+   "decis": "2026-12-14T16:35+02:00",
+   "de": "Purple_venom"
   },
   "p70003890": {
    "cheie": "9673210371405f",
