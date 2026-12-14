@@ -609,7 +609,8 @@
   "a6b294b2e2bb67",
   "15fd72139345b0",
   "2b190760685db8",
-  "7c2fc4e72fad11"
+  "7c2fc4e72fad11",
+  "a660da2c567198"
  ],
  "propuneri": {
   "p800001": {
@@ -2937,7 +2938,7 @@
    "cheie": "a660da2c567198",
    "msg": 379,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nÎnființare: <b>2007</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:32+02:00",
    "rec": {
     "camp": "infiintare",
@@ -2950,7 +2951,9 @@
     "cheie": "a660da2c567198",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "378"
+   "raspuns_la": "378",
+   "decis": "2026-12-14T16:34+02:00",
+   "de": "Purple_venom"
   },
   "p70003781": {
    "cheie": "53901b116616a4",
