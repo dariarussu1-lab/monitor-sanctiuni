@@ -567,7 +567,8 @@
   "8ca58103516f97",
   "9271e913af3c94",
   "38e74c95a97871",
-  "90b68d2c841e22"
+  "90b68d2c841e22",
+  "452f2379ef269c"
  ],
  "propuneri": {
   "p800001": {
@@ -2011,7 +2012,7 @@
    "cheie": "452f2379ef269c",
    "msg": 302,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Vadim Grozavu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/23-vadim-grozavu/\">23-vadim-grozavu</a>\n\nLocul nașterii: <b>Republica Moldova</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/Q141647020/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-13T15:04+02:00",
    "rec": {
     "id": "23-vadim-grozavu",
@@ -2023,7 +2024,9 @@
     "valoare": "Republica Moldova",
     "cheie": "452f2379ef269c",
     "gasit": "2026-12-09"
-   }
+   },
+   "decis": "2026-12-14T06:12+02:00",
+   "de": "Purple_venom"
   },
   "p800030": {
    "cheie": "245680e2abbb60",
