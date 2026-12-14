@@ -599,7 +599,8 @@
   "896c9c5b915e95",
   "fe20dfcb717928",
   "9d2f7c0e853b86",
-  "cc2b1d861575b5"
+  "cc2b1d861575b5",
+  "e4babd88670955"
  ],
  "propuneri": {
   "p800001": {
@@ -2635,7 +2636,7 @@
    "cheie": "e4babd88670955",
    "msg": 362,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Best Way Tanker Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O22-best-way-tanker-corp/\">O22-best-way-tanker-corp</a>\n\nBiografie (eveniment nou): <b>09.03.2023</b> — Best Way Tanker Corp ar fi preluat de facto controlul asupra navei Valente.\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-HQAR5MKnWwExdXWxnTMdyA/\">www.opensanctions.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:18+02:00",
    "rec": {
     "camp": "eveniment",
@@ -2650,7 +2651,9 @@
     "cheie": "e4babd88670955",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "360"
+   "raspuns_la": "360",
+   "decis": "2026-12-14T16:19+02:00",
+   "de": "Purple_venom"
   },
   "p70003602": {
    "cheie": "cc2b1d861575b5",
