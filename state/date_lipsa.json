@@ -3014,6 +3014,88 @@
     "gasit": "2026-12-14"
    },
    "raspuns_la": "378"
+  },
+  "p70003830": {
+   "cheie": "3446e025c0f8cf",
+   "msg": 384,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nBiografie (eveniment nou): <b>05.12.2019</b> — Evil Corp, liderul Maksim Iakubeț și alte persoane și entități sunt incluși de OFAC pe lista de sancțiuni SDN; Departamentul de Justiție al SUA îi pune sub acuzare pe Maksim Iakubeț și Igor Turașev, iar Departamentul de Stat oferă o recompensă de 5 milioane de dolari pentru capturarea lui Iakubeț.\n📎 Sursa: <a href=\"https://home.treasury.gov/news/press-releases/sm845\">home.treasury.gov</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:33+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Evil Corp, liderul Maksim Iakubeț și alte persoane și entități sunt incluși de OFAC pe lista de sancțiuni SDN; Departamentul de Justiție al SUA îi pune sub acuzare pe Maksim Iakubeț și Igor Turașev, iar Departamentul de Stat oferă o recompensă de 5 milioane de dolari pentru capturarea lui Iakubeț.",
+    "url": "https://home.treasury.gov/news/press-releases/sm845",
+    "titlu_sursa": "home.treasury.gov",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "05.12.2019",
+    "text": "Evil Corp, liderul Maksim Iakubeț și alte persoane și entități sunt incluși de OFAC pe lista de sancțiuni SDN; Departamentul de Justiție al SUA îi pune sub acuzare pe Maksim Iakubeț și Igor Turașev, iar Departamentul de Stat oferă o recompensă de 5 milioane de dolari pentru capturarea lui Iakubeț.",
+    "id": "O31-evil-corp",
+    "cheie": "3446e025c0f8cf",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "383"
+  },
+  "p70003831": {
+   "cheie": "e0654d014af75d",
+   "msg": 385,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nBiografie (eveniment nou): <b>2022</b> — Evil Corp începe să opereze ca afiliat al platformei ransomware LockBit, după ce în 2020–2022 și-a schimbat periodic denumirea și codul malware pentru a ocoli interdicțiile privind plata răscumpărărilor.\n📎 Sursa: <a href=\"https://www.wired.com/story/evil-corp-lockbit-russian-intelligence/\">www.wired.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:33+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Evil Corp începe să opereze ca afiliat al platformei ransomware LockBit, după ce în 2020–2022 și-a schimbat periodic denumirea și codul malware pentru a ocoli interdicțiile privind plata răscumpărărilor.",
+    "url": "https://www.wired.com/story/evil-corp-lockbit-russian-intelligence/",
+    "titlu_sursa": "www.wired.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2022",
+    "text": "Evil Corp începe să opereze ca afiliat al platformei ransomware LockBit, după ce în 2020–2022 și-a schimbat periodic denumirea și codul malware pentru a ocoli interdicțiile privind plata răscumpărărilor.",
+    "id": "O31-evil-corp",
+    "cheie": "e0654d014af75d",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "383"
+  },
+  "p70003832": {
+   "cheie": "9b8b38a7b13fba",
+   "msg": 386,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nBiografie (eveniment nou): <b>01.10.2024</b> — SUA, Marea Britanie și Australia sancționează alți 7 membri și 2 entități asociate Evil Corp, inclusiv pe Aleksandr Rîjenkov; autoritățile britanice (NCA) publică un raport despre structura grupării și legăturile ei cu statul rus.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:33+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "SUA, Marea Britanie și Australia sancționează alți 7 membri și 2 entități asociate Evil Corp, inclusiv pe Aleksandr Rîjenkov; autoritățile britanice (NCA) publică un raport despre structura grupării și legăturile ei cu statul rus.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "01.10.2024",
+    "text": "SUA, Marea Britanie și Australia sancționează alți 7 membri și 2 entități asociate Evil Corp, inclusiv pe Aleksandr Rîjenkov; autoritățile britanice (NCA) publică un raport despre structura grupării și legăturile ei cu statul rus.",
+    "id": "O31-evil-corp",
+    "cheie": "9b8b38a7b13fba",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "383"
+  },
+  "p70003833": {
+   "cheie": "7991378cad64a2",
+   "msg": 387,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Evil Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O31-evil-corp/\">O31-evil-corp</a>\n\nSursă nouă: <a href=\"https://www.opensanctions.org/entities/NK-DYaPuMjLZjJuWxufocCYaz/\">https://www.opensanctions.org/entities/NK-DYaPuMjLZjJuWxufocCYaz/</a>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-DYaPuMjLZjJuWxufocCYaz/\">www.opensanctions.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:33+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.opensanctions.org/entities/NK-DYaPuMjLZjJuWxufocCYaz/",
+    "url": "https://www.opensanctions.org/entities/NK-DYaPuMjLZjJuWxufocCYaz/",
+    "titlu_sursa": "www.opensanctions.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O31-evil-corp",
+    "cheie": "7991378cad64a2",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "383"
   }
  },
  "verificat_la": {
@@ -3220,7 +3302,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.1348
+  "2026-12": 1.1475
  },
  "deep_jurnal": [
   {
@@ -3335,6 +3417,7 @@
   "366",
   "371",
   "376",
-  "378"
+  "378",
+  "383"
  ]
 }
