@@ -2894,6 +2894,26 @@
     "gasit": "2026-12-14"
    },
    "raspuns_la": "371"
+  },
+  "p70003760": {
+   "cheie": "2b190760685db8",
+   "msg": 377,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandr Okulov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">47-alexandr-okulov</a>\n\nPortret: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în portretul de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:25+02:00",
+   "rec": {
+    "camp": "portret",
+    "valoare": "fotografie trimisă",
+    "fisier": "state/primite/47-alexandr-okulov-376.jpg",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "47-alexandr-okulov",
+    "cheie": "2b190760685db8",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "376"
   }
  },
  "verificat_la": {
@@ -3213,6 +3233,7 @@
   "354",
   "360",
   "366",
-  "371"
+  "371",
+  "376"
  ]
 }
