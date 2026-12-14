@@ -608,7 +608,8 @@
   "6dd8b5bfae3271",
   "a6b294b2e2bb67",
   "15fd72139345b0",
-  "2b190760685db8"
+  "2b190760685db8",
+  "7c2fc4e72fad11"
  ],
  "propuneri": {
   "p800001": {
@@ -2845,7 +2846,7 @@
    "cheie": "7c2fc4e72fad11",
    "msg": 373,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Alexandr Okulov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">47-alexandr-okulov</a>\n\nLocul nașterii: <b>Răuțel, raionul Fălești, Republica Moldova</b>\n📎 Sursa: <a href=\"https://www.rise.md/articol/deplasarile-africane-si-conexiunile-cu-oligarhi-rusi-ale-moldoveanului-din-lista-neagra-a-sua/\">www.rise.md</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: satul Răuțel, raionul Fălești (Republica Moldova)\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:25+02:00",
    "rec": {
     "camp": "loc_nasterii",
@@ -2859,7 +2860,9 @@
     "gasit": "2026-12-14",
     "vechi_val": "satul Răuțel, raionul Fălești (Republica Moldova)"
    },
-   "raspuns_la": "371"
+   "raspuns_la": "371",
+   "decis": "2026-12-14T16:26+02:00",
+   "de": "Purple_venom"
   },
   "p70003712": {
    "cheie": "a6b294b2e2bb67",
