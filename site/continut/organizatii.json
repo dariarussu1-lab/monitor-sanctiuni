@@ -4182,6 +4182,17 @@
     ]
    },
    {
+    "data": "09.10.2015",
+    "text": "Un judecător federal din Pennsylvania a emis un ordin de restricție temporar (urmat de o ordonanță preliminară), care a autorizat guvernul SUA să preia controlul asupra domeniilor și serverelor rețelei Dridex și să redirecționeze traficul botnet-ului.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "www.justice.gov",
+      "url": "https://www.justice.gov/archives/opa/pr/bugat-botnet-administrator-arrested-and-malware-disabled"
+     }
+    ]
+   },
+   {
     "data": "2017",
     "text": "Gruparea începe să desfășoare atacuri de tip ransomware prin varianta BitPaymer.",
     "acuzare": false,
