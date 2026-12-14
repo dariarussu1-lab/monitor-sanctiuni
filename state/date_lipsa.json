@@ -574,7 +574,8 @@
   "452f2379ef269c",
   "245680e2abbb60",
   "9a4d24dd54cb22",
-  "7279792a4c2266"
+  "7279792a4c2266",
+  "3aa1193b6d2ba0"
  ],
  "propuneri": {
   "p800001": {
@@ -2085,7 +2086,7 @@
    "cheie": "3aa1193b6d2ba0",
    "msg": 326,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Best Way Tanker Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O22-best-way-tanker-corp/\">O22-best-way-tanker-corp</a>\n\nÎnființare: <b>2023</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-HQAR5MKnWwExdXWxnTMdyA/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T15:03+02:00",
    "rec": {
     "id": "O22-best-way-tanker-corp",
@@ -2097,7 +2098,9 @@
     "valoare": "2023",
     "cheie": "3aa1193b6d2ba0",
     "gasit": "2026-12-10"
-   }
+   },
+   "decis": "2026-12-14T15:41+02:00",
+   "de": "Purple_venom"
   },
   "p800033": {
    "cheie": "895af23e3929c3",
