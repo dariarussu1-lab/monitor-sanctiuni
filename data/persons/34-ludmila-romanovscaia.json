@@ -19,7 +19,9 @@
   },
   "sources": [
     "https://home.treasury.gov/news/press-releases/sb0706",
-    "https://ofac.treasury.gov/recent-actions/20261208"
+    "https://ofac.treasury.gov/recent-actions/20261208",
+    "https://www.opensanctions.org/entities/ofac-59322/"
   ],
-  "registry_edition": "08.12.2026"
+  "registry_edition": "08.12.2026",
+  "birth_place": "Chișinău, Republica Moldova"
 }
