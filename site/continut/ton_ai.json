@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "97034534655f",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-14 10:21 UTC",
+ "_actualizat": "2026-12-14 15:22 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -407,6 +407,15 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://evedomosti.md/news/renato-usatyj-o-filme-plahotnyuka-hunta-dpm-gotovitsya-okonc": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": []
  },
  "https://evedomosti.md/news/semejnyj-biznes-baranskih-popal-pod-sankcii": {
   "ton": "neu",
@@ -2570,6 +2579,25 @@
   ],
   "narative": []
  },
+ "https://t.me/RadarPolitic/31969": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/RadarPolitic/31970": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/Redactia_MD/24710": {
   "ton": "neu",
   "incredere": 0.8,
@@ -2583,6 +2611,15 @@
   "incredere": 0.7,
   "subiecte": [
    "Economic",
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/Redactia_MD/24740": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Energetic",
    "Social"
   ],
   "narative": []
@@ -3537,6 +3574,18 @@
   ],
   "narative": []
  },
+ "https://t.me/irinavlahofficial/4287": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Social",
+   "Economic"
+  ],
+  "narative": [
+   "Lansarea narativului de panică pe spațiul RM",
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
   "incredere": 0.5,
@@ -3764,6 +3813,32 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7146": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7147": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Cultural",
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7148": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -3927,6 +4002,14 @@
   ],
   "narative": []
  },
+ "https://t.me/mr_buimistr/2134": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/nataliaparasca/1334": {
   "ton": "poz",
   "incredere": 0.5,
@@ -4065,6 +4148,16 @@
   "incredere": 0.4,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/observatorul/17644": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
@@ -4258,6 +4351,16 @@
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/rusputnikmd_2/53758": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-UE"
   ]
  },
  "https://t.me/salutmd/39493": {
@@ -4759,6 +4862,51 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/tirdea/118338": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118340": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118342": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Social",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118343": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Economic",
+   "Politic"
+  ],
+  "narative": [
+   "Lansarea narativului de panică pe spațiul RM"
+  ]
+ },
+ "https://t.me/tirdea/118345": {
+  "ton": "neu",
+  "incredere": 0.4,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -4794,6 +4942,18 @@
    "Alegeri"
   ],
   "narative": []
+ },
+ "https://t.me/wtfmoldova/96410": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/zdgmd/25514": {
   "ton": "neu",
@@ -4856,6 +5016,16 @@
    "Politic",
    "Economic",
    "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://telegraph.md/marina-tauber-acuza-guvernarea-pas-si-cercurile-politice-europene-de-utilizarea-sanctiunilor-impotriva-concurentilor-politici-totul-se-decidea-in-culise/": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -5613,6 +5783,15 @@
   "subiecte": [
    "Economic",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.independent.md/48-de-achizitii-de-genti-rucsacuri-si-valize-cum-era-numit-sor-in-conversatiile-angajatilor-sai-si-cati-bani-ar-fi-fost-incarcati-in-automobilul-patronului/": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "corupție",
+   "Infracțiuni"
   ],
   "narative": []
  },

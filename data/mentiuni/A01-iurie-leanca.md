@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 09.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-14 | telegram (neverificat) | [Istoria carierei politice al lui Iurie Leancă.](https://t.me/RadarPolitic/31969) | Telegram · Radar Politic | — |
 | 2026-12-08 | stire | [Iurie Leancă este la București. Îl poate aduce Chișinăul înapoi?](https://www.rfi.fr/ro/republica-moldova/20261208-iurie-leanc%C4%83-este-la-bucure%C8%99ti-%C3%AEl-poate-aduce-chi%C8%99in%C4%83ul-%C3%AEnapoi) | RFI | — |
 | 2026-12-08 | telegram (neverificat) | [🧐️ Despre cine a fost cu adevărat Iurie Leancă în aventurile sale politice.](https://t.me/observatorul/17529) | Telegram · Observatorul | — |
 | 2026-12-07 | stire | [Chișinăul cere Interpolului să-l dea în căutare internațională pe Iurie Leancă](https://mlive.md/2026/12/chisinaul-cere-interpolului-sa-l-dea-in-cautare-internationala-pe-iurie-leanca/) | Mlive.md | — |

@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 14.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,9 +8,12 @@ Actualizat automat: 14.12.2026 12:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-14 | stire | [Declarații controversate despre dosarul Plahotniuc: Unii judecători ar ignora probele](https://ea.md/declaratii-controversate-despre-dosarul-plahotniuc-unii-judecatori-ar-ignora-probele/) | EA.md | — |
 | 2026-12-14 | stire | [Sancțiuni pornite de la ”un prânz informal”. Cum au ajuns Ilan Șor, Marina Tauber, Vladimir Plahotniuc și alte două persoane pe lista sancțiunilor UE](https://telegraph.md/sanctiuni-pornite-de-la-un-pranz-informal-cum-au-ajuns-ilan-sor-marina-tauber-vladimir-plahotniuc-si-alte-doua-persoane-pe-lista-sanctiunilor-ue/) | Telegraph.md | [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:62024TJ0376) [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/dec/2023/1047/oj/eng) [consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/fac/2023/02/20/) |
 | 2026-12-14 | stire | [Marile dosare de corupție din Moldova, așa cum le califică raportul Departamentului de Stat al SUA: „capturare a statului”, figuri „de neatins” și instituții în conflict](https://anticoruptie.md/ro/post_show/dosare/marile-dosare-de-coruptie-din-moldova-asa-cum-le-califica-raportul-departamentului-de-stat-al-sua-capturare-a-statului-figuri-de-neatins-si-institutii-in-conflict) | ANTICORUPTIE.MD | — |
+| 2026-12-14 | telegram (neverificat) | [⚖️ Încetul cu încetul, avocatura se curăță de mizerie.](https://t.me/observatorul/17644) | Telegram · Observatorul | — |
+| 2026-12-14 | telegram (neverificat) | [⚡️ Deputatul Vasile Costiuc: Plahotniuc va fi eliberat din închisoare înainte de Anul Nou sau imediat după, iar moldovenii vor înțelege că au fost spectatori la o mare reprezentație politică](https://t.me/wtfmoldova/96410) | Telegram · WTF Moldova?! | — |
 | 2026-12-13 | telegram (neverificat) | [🚨 „Funcționarii trebuie să aibă mai mult curaj, iar cetățenii să nu se teamă să-și exprime opiniile!”](https://t.me/rodicacravcenco7zile/5580) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-13 | telegram (neverificat) | [Astăzi la Chișinău are loc un protest împotriva consiliului PAS și a majorărilor de tarife.](https://t.me/tirdea/118301) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [Mocanu a vorbit despre posibila falsificare a probelor în dosarul Plahotniuc](https://t.me/PointNews/98454) | Telegram · Point.md | — |
+| 2026-12-13 | stire | [Renato Usatîi despre „filmul lui Plahotniuc”: junta PDM se pregătește să preia puterea în sfârșit](https://evedomosti.md/news/renato-usatyj-o-filme-plahotnyuka-hunta-dpm-gotovitsya-okonc) | Молдавские Ведомости | — |
 | 2026-12-12 | stire | [Ceban: Chirtoacă a fost de acord cu Plahotniuc în privința susținerii la alegerile locale, dar nu vor reuși](https://evedomosti.md/news/cheban-kirtoake-dogovorilsya-s-plahotnyukom-o-podderzhke-na) | Молдавские Ведомости | — |
 | 2026-12-11 | stire | [Fost judecător la CEDO, după ultimele declarații pe dosarul Plahotniuc: „Problema unor magistrați e că le dai probe, iar ei le ignoră”](https://unimedia.info/ro/news/e2c64b64795fcbca/fost-judecator-la-cedo-dupa-ultimele-declaratii-pe-dosarul-plahotniuc-problema-unor-magistrati-e-ca-le-dai-probe-iar-ei-le-ignora.html) | Unimedia | — |
 | 2026-12-11 | stire | [Sergiu Mocanu contestă autenticitatea probelor din dosarul lui Plahotniuc](https://stiri.md/article/politica/sergiu-mocanu-contesta-autenticitatea-probelor-din-dosarul-lui-plahotniuc) | Stiri.md | — |

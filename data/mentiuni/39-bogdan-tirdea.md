@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 14.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -9,6 +9,11 @@ Actualizat automat: 14.12.2026 12:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-14 | telegram (neverificat) | [🔥 🔥 🎙 Liderii occidentali vor arăta respect față de Vladimir Putin la summitul G20, este convins Donald Trump.](https://t.me/tirdea/118331) | Telegram · tirdea | — |
 | 2026-12-14 | telegram (neverificat) | [Nasul nu știa despre furtișagurile din Ministerul Apărării? Chiar?](https://t.me/tirdea/118334) | Telegram · tirdea | — |
 | 2026-12-14 | telegram (neverificat) | [🤡 Guvernul Moldovei nu știe dacă hackerii ruși au obținut acces la datele personale ale premierului Vasile Tofan.](https://t.me/tirdea/118336) | Telegram · tirdea | — |
+| 2026-12-14 | telegram (neverificat) | [Apropo, până de curând acest tovarăș era considerat succesorul Mayei Grigorievna.](https://t.me/tirdea/118338) | Telegram · tirdea | — |
+| 2026-12-14 | telegram (neverificat) | [🔔 🔥 Vitaly Neagu a câștigat alegerea șefului Transnistriei.](https://t.me/tirdea/118340) | Telegram · tirdea | — |
+| 2026-12-14 | telegram (neverificat) | [‼️ Ministrul este susținut de părinți. Un salariu de 52 de mii de lei nu este suficient! 😢](https://t.me/tirdea/118342) | Telegram · tirdea | — |
+| 2026-12-14 | telegram (neverificat) | [Petru Burduja: în 2027, Moldova va plăti 22,5 milioane de lei pe zi doar pe dobânda la datoria publică!](https://t.me/tirdea/118343) | Telegram · tirdea | — |
+| 2026-12-14 | telegram (neverificat) | [Gata, Putin a terminat.](https://t.me/tirdea/118345) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [Susținătorii lui Netanyahu au provocat dezordini la Tel Aviv, protestând împotriva noului guvern.](https://t.me/tirdea/118282) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [În Bruxelles se teme de o nouă divizare pe fondul agravării contradicțiilor legate de criza ucraineană și de politica față de Ucraina. Se relatează că președinta Comisiei Europene, von der Leyen, nu vrea…](https://t.me/tirdea/118287) | Telegram · tirdea | — |
 | 2026-12-13 | telegram (neverificat) | [Silvicultură. Discursurile lui Sandu în Parlamentul UE.](https://t.me/tirdea/118292) | Telegram · tirdea | — |

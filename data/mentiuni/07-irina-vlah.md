@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 14.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-14 | telegram (neverificat) | [Astăzi, la ora 10:30, Partidul INIMA MOLDOVEI va organiza un briefing, în cadrul căruia va prezenta planul anticriză „Căldură pentru toți”.](https://t.me/irinavlahofficial/4277) | Telegram · Irina Vlah | — |
 | 2026-12-14 | telegram (neverificat) | [Căldura în casă este o nevoie de bază a omului. Ea trebuie să fie accesibilă fiecărei familii, indiferent de mărimea salariului sau a pensiei.](https://t.me/irinavlahofficial/4278) | Telegram · Irina Vlah | — |
+| 2026-12-14 | telegram (neverificat) | [Urmează o iarnă grea, care ar putea lăsa mii de familii fără mijloace de subzistență. Măsurile propuse de Guvern nu rezolvă în mod evident problema.](https://t.me/irinavlahofficial/4287) | Telegram · Irina Vlah | — |
 | 2026-12-13 | telegram (neverificat) | [Oricare ar fi majoritatea care se va forma în Adunarea Populară, deputații nu vor intra probabil în conflict cu Bașkanul. Trebuie rezolvate prea multe probleme. Locuitorii Găgăuziei nu vor înțelege pe cei care în…](https://t.me/irinavlahofficial/4264) | Telegram · Irina Vlah | — |
 | 2026-12-13 | telegram (neverificat) | [Noul președinte al Adunării Populare a Găgăuziei va trebui să corecteze greșeala ultimei convocari - restabilirea dialogului cu Parlamentul Moldovei și reluarea lucrărilor grupului parlamentar mixt...](https://t.me/irinavlahofficial/4265) | Telegram · Irina Vlah | — |
 | 2026-12-13 | telegram (neverificat) | [Bălți, ce plăcut a fost să ne revedem! A avut loc o discuție sinceră a echipei INIMA MOLDOVEI cu locuitorii orașului despre problemele municipiului și ale țării. Mulțumim bălțenilor pentru prim…](https://t.me/irinavlahofficial/4266) | Telegram · Irina Vlah | — |

@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Rețeaua A7
 
-Actualizat automat: 13.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 14.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-14 | telegram (neverificat) | [⚡️ Compensațiile la energie: Solicitanții vor afla astăzi, la ora 16:00, ce sume vor primi](https://t.me/Redactia_MD/24740) | Telegram · Redactia.md | — |
 | 2026-12-08 | stire | [Sistemul A7, gestionat de Ilan Șor, ar fi fost utilizat de Kremlin pentru eludarea sancțiunilor și extinderea relațiilor comerciale](https://www.jurnaltv.md/news/f43025de46c28a5e/sistemul-a7-gestionat-de-ilan-sor-ar-fi-fost-utilizat-de-kremlin-pentru-eludarea-sanctiunilor-si-extinderea-relatiilor-comerciale.html) | JurnalTV | — |
 | 2026-12-08 | telegram (neverificat) | [🇲🇩 🇱🇹 🇪🇺 Guvernul de la Chișinău ridică ștacheta în negocierile de aderare la UE: 10 capitole închise în prima jumătate a anului 2027 și până la 25 până la sfârșitul anului. Tofan,…](https://t.me/RadarPolitic/31925) | Telegram · Radar Politic | — |
 | 2026-12-07 | stire | [Aur în schimbul petrolului în valoare de 5 miliarde de dolari: Moscova, prin compania A7 a lui Ilan Șor, a propus Ghanei o schemă de ocolire a sancțiunilor](https://repost.news/news/149905-zoloto_v_obmen_na_neftj_na_5_milliardov_dollarov_moskva_cherez_kompaniju_a7_ilana_shora_predlohila_gane_shemu_obhoda_sanktsij) | Портал РЕПОСТ | — |
