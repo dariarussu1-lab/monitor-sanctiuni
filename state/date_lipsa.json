@@ -3449,6 +3449,26 @@
    "decis": "2026-12-14T16:42+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70004070": {
+   "cheie": "0727d9fbdf97ab",
+   "msg": 408,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Vladimir Antiufeev</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/46-vladimir-antiufeev/\">46-vladimir-antiufeev</a>\n\nPortret: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în portretul de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-14T16:42+02:00",
+   "rec": {
+    "camp": "portret",
+    "valoare": "fotografie trimisă",
+    "fisier": "state/primite/46-vladimir-antiufeev-407.jpg",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "46-vladimir-antiufeev",
+    "cheie": "0727d9fbdf97ab",
+    "gasit": "2026-12-14"
+   },
+   "raspuns_la": "407"
   }
  },
  "verificat_la": {
@@ -3776,6 +3796,7 @@
   "389",
   "394",
   "397",
-  "399"
+  "399",
+  "407"
  ]
 }
