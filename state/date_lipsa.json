@@ -602,7 +602,8 @@
   "cc2b1d861575b5",
   "e4babd88670955",
   "d788e756bfda50",
-  "062d7daf745f69"
+  "062d7daf745f69",
+  "d9c75e3cd602f4"
  ],
  "propuneri": {
   "p800001": {
@@ -2791,7 +2792,7 @@
    "cheie": "d9c75e3cd602f4",
    "msg": 370,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Aerostage Services S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O24-aerostage-services-s-r-l/\">O24-aerostage-services-s-r-l</a>\n\nSursă nouă: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49520\">https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49520</a>\n📎 Sursa: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49520\">sanctionssearch.ofac.treas.gov</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-14T16:21+02:00",
    "rec": {
     "camp": "sursa",
@@ -2804,7 +2805,9 @@
     "cheie": "d9c75e3cd602f4",
     "gasit": "2026-12-14"
    },
-   "raspuns_la": "366"
+   "raspuns_la": "366",
+   "decis": "2026-12-14T16:21+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
