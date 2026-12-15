@@ -616,7 +616,8 @@
   "284adf230dbdbc",
   "56c5fa6c014880",
   "25d926d3f4296f",
-  "0727d9fbdf97ab"
+  "0727d9fbdf97ab",
+  "0be1c0341ee7d9"
  ],
  "propuneri": {
   "p800001": {
@@ -3489,7 +3490,7 @@
    "cheie": "0be1c0341ee7d9",
    "msg": 426,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Evghenia Guțul</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/05-evghenia-gutul/\">05-evghenia-gutul</a>\n\nRegim de sancțiuni lipsă: <b>08.11.2024</b> — Desemnare pe listele de sancțiuni: Elveția (SECO), 08.11.2024; Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q118378361/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:03+02:00",
    "rec": {
     "id": "05-evghenia-gutul",
@@ -3514,7 +3515,9 @@
     "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 08.11.2024; Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
     "cheie": "0be1c0341ee7d9",
     "gasit": "2026-12-11"
-   }
+   },
+   "decis": "2026-12-15T15:45+02:00",
+   "de": "Purple_venom"
   },
   "p800039": {
    "cheie": "e5af18e825dd5b",
