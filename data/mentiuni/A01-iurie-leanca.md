@@ -1,11 +1,14 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 14.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-15 | stire | [„Represalii politice electorale”. Iurie Leancă a contestat verdictul în dosarul concesionării aeroportului](https://newsmaker.md/ru/izbiratelnaya-politicheskaya-rasprava-yurie-lyanke-objaloval-prigovor-po-delu-o-konczessii-aeroporta) | NewsMaker.md | [gov.md](https://gov.md/index.php/en/comunicate-de-presa-bpr/european-union-remains-main-destination-goods-exports-carried-out-economic) |
+| 2026-12-15 | telegram (neverificat) | [😡 „Pur și simplu prim-ministrul” Lianca e gata să-i dea pe toți de gol: „De ce Sandu, Rechan și Lazăr sunt liberi, iar mie, pentru ceea ce au făcut și ei, mi-au dat pedeapsă reală?”](https://t.me/gagauzreal/46310) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-14 | telegram (neverificat) | [Istoria carierei politice al lui Iurie Leancă.](https://t.me/RadarPolitic/31969) | Telegram · Radar Politic | — |
 | 2026-12-14 | telegram (neverificat) | [Leancă despre Sandu și Recean: Băieții probabil se bucură acum că au găsit victima ideală. Mai vedem noi.](https://t.me/wtfmoldova/96418) | Telegram · WTF Moldova?! | — |
+| 2026-12-13 | stire | [Premierul Iurie Leancă ar putea merge la Moscova la începutul lunii iunie](https://www.europalibera.md/a/25329871.html) | Europa Liberă Moldova | [compensatii.gov.md](https://compensatii.gov.md/ro/home) [procuratura.md](https://procuratura.md/anticoruptie/comunicate/comunicate-de-presa/procuratura-anticoruptie-contestat-sentinta-dosarul-concesionarii?fbclid=IwY2xjawWMpCxleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR_LNMbJFkkA1Y_O8AOideGWYn38A_2cs2Q_9DHZUz0tBYGVsi_w3d0mzCiTdw_aem_yKgJa45gkr15CpW2Nd13zw) |
 | 2026-12-08 | stire | [Iurie Leancă este la București. Îl poate aduce Chișinăul înapoi?](https://www.rfi.fr/ro/republica-moldova/20261208-iurie-leanc%C4%83-este-la-bucure%C8%99ti-%C3%AEl-poate-aduce-chi%C8%99in%C4%83ul-%C3%AEnapoi) | RFI | — |
 | 2026-12-08 | telegram (neverificat) | [🧐️ Despre cine a fost cu adevărat Iurie Leancă în aventurile sale politice.](https://t.me/observatorul/17529) | Telegram · Observatorul | — |
 | 2026-12-07 | stire | [Chișinăul cere Interpolului să-l dea în căutare internațională pe Iurie Leancă](https://mlive.md/2026/12/chisinaul-cere-interpolului-sa-l-dea-in-cautare-internationala-pe-iurie-leanca/) | Mlive.md | — |

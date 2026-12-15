@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 13.12.2026 12:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-15 | telegram (neverificat) | [❗️ Dumitru Robu completează lista proștilor pe care PAS și Maia Sandu i-au folosit ca pe niște cârpe. La final, și-au șters picioarele de el, iar acum e gata de aruncat la gunoi.](https://t.me/CAVCALIUC/5245) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-13 | telegram (neverificat) | [Departamentul de Stat al SUA: Băncile din Moldova au bani, dar obținerea unui credit este dificilă](https://t.me/CAVCALIUC/5241) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-12 | telegram (neverificat) | [Lider PACE G.CAVCALIUC a fixat o fotografie](https://t.me/CAVCALIUC/5240) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-11 | stire | [Fostul polițist Gheorghe Cavcaliuc și-a găsit un nou domeniu de activitate în Marea Britanie](https://noi.md/md/societate/fostul-politist-gheorghe-cavcaliuc-si-a-gasit-un-nou-domeniu-de-activitate-in-marea-britanie) | noi.md | — |

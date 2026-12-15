@@ -1,14 +1,16 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 12.12.2026 22:34. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-15 | telegram (neverificat) | [😡 „Pur și simplu prim-ministrul” Lianca e gata să-i dea pe toți de gol: „De ce Sandu, Rechan și Lazăr sunt liberi, iar mie, pentru ceea ce au făcut și ei, mi-au dat pedeapsă reală?”](https://t.me/gagauzreal/46310) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-12 | stire | [(VIDEO) Stoianoglo – nu Guțul, Transnistria pictează o prezență la vot, cu Nosatîi n-au împărțit? / „Discuție” cu Ecaterina Dubasova](https://newsmaker.md/ru/stoyanoglo-ne-guczul-pridnestrove-risuet-yavku-s-nosatym-ne-podelilis-razborka) | NewsMaker.md | — |
 | 2026-12-12 | telegram (neverificat) | [🔔 🆒 ❌ Nu toate forțele politice din Găgăuzia au recunoscut legitimitatea alegerilor și a lui Stoianoglo în calitate de Başkan.](https://t.me/tirdea/118264) | Telegram · tirdea | — |
 | 2026-12-12 | telegram (neverificat) | [➡️ Ilia Uzun: Găgăuzienii i-au iubit pe Evghenia Guțul și Ilan Șor, iar PDS nu i-a plăcut](https://t.me/alexeilungu/7670) | Telegram · Alexei Lungu | — |
 | 2026-12-12 | telegram (neverificat) | [‼️ Ilia Uzun a criticat rezultatele votului din Găgăuzia și a explicat motivele deciziei sale](https://t.me/mirgagauzia/23328) | Telegram · Мир Гагаузии | — |
 | 2026-12-12 | telegram (neverificat) | [❤️ În urmă cu exact un an, chiar în această zi](https://t.me/mirgagauzia/23330) | Telegram · Мир Гагаузии | — |
+| 2026-12-12 | telegram (neverificat) | [Ilie Uzun: Evghenia Guțul a repetat isprava părinților fondatori ai Găgăuziei](https://t.me/Marina_Tauber/23177) | Telegram · Marina Tauber | — |
 | 2026-12-11 | telegram (neverificat) | ["Ultimii ani au fost grei în relațiile dintre Chișinău și Comrat - trebuie să recunoaștem toate acestea. Trebuie să învățăm lecții din această perioadă. Vreau să spun foarte clar: nu m...](https://t.me/newsmakerlive/75531) | Telegram · NewsMaker | — |
 | 2026-12-11 | telegram (neverificat) | [Autonomia presupune independență în luarea deciziilor și responsabilitate față de cetățenii săi - premierul Vasile Tofan la ceremonia de inaugurare a Bașcanului Găgăuziei.](https://t.me/rusputnikmd_2/53510) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-11 | telegram (neverificat) | [🔔 🔥 ❌ Ambasadorul UE în Republica Moldova, care a participat la ceremonia de inaugurare a Bașcanului Găgăuziei, a salutat declarațiile lui Alexandr Stoianoglo și prim-ministrului Vasile Tofan despre…](https://t.me/tirdea/118237) | Telegram · tirdea | — |

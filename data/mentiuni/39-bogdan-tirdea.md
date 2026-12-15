@@ -1,9 +1,13 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 14.12.2026 23:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-15 | telegram (neverificat) | [Radu Marian l-a atacat pe Costiuk, dar a primit replica de la propriii abonați.](https://t.me/tirdea/118364) | Telegram · tirdea | — |
+| 2026-12-15 | telegram (neverificat) | [🔔 🔥 🎙 Șeful Ministerului rus de Externe, Serghei Lavrov, a fost întâmpinat personal de Trump și de soția sa.](https://t.me/tirdea/118374) | Telegram · tirdea | — |
+| 2026-12-15 | telegram (neverificat) | [Curtea Constituțională a Moldovei nu a aprobat inițiativa de abrogare a serviciului militar obligatoriu.](https://t.me/tirdea/118378) | Telegram · tirdea | — |
+| 2026-12-15 | telegram (neverificat) | [Folclor.](https://t.me/tirdea/118382) | Telegram · tirdea | — |
 | 2026-12-14 | telegram (neverificat) | [Vanessa Pulgarín Monsalve](https://t.me/tirdea/118324) | Telegram · tirdea | — |
 | 2026-12-14 | telegram (neverificat) | [🔔 🆒 🔥 După exploziile din Serbia, Polonia a rămas singurul mare producător de trotil din Europa în afara Rusiei.](https://t.me/tirdea/118329) | Telegram · tirdea | — |
 | 2026-12-14 | telegram (neverificat) | [🔥 🔥 🎙 Liderii occidentali vor arăta respect față de Vladimir Putin la summitul G20, este convins Donald Trump.](https://t.me/tirdea/118331) | Telegram · tirdea | — |

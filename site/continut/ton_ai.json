@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "97034534655f",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-15 05:18 UTC",
+ "_actualizat": "2026-12-15 11:04 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -893,6 +893,16 @@
   ],
   "narative": []
  },
+ "https://mlive.md/2026/12/platon-il-contrazice-pe-costiuc-nu-va-lasati-atras-in-aventuri-dubioase-sansele-ca-plahotniuc-sa-fie-eliberat-sunt-aproape-de-zero/": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni",
+   "procesual-penal"
+  ],
+  "narative": []
+ },
  "https://mlive.md/2026/12/probe-care-au-stat-la-baza-condamnarii-lui-plahotniuc-suspectate-de-falsificare-fostul-lider-pd-cere-efectuarea-unei-expertize/": {
   "ton": "neu",
   "incredere": 0.8,
@@ -1212,6 +1222,14 @@
   ],
   "narative": []
  },
+ "https://newsmaker.md/ru/chetyre-partii-priznannye-preemnikami-partii-shor-ostayutsya-raspushennymi-reshenie-vsp": {
+  "ton": "neg",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://newsmaker.md/ru/dodon-ob-otkaze-sandu-v-ego-prizyve-pomilovat-guczul-oni-mogli-pozvonit-mne-i-skazat-igor-nikolaevich": {
   "ton": "neu",
   "incredere": 0.7,
@@ -1229,6 +1247,19 @@
    "procesual-penal"
   ],
   "narative": []
+ },
+ "https://newsmaker.md/ru/izbiratelnaya-politicheskaya-rasprava-yurie-lyanke-objaloval-prigovor-po-delu-o-konczessii-aeroporta": {
+  "ton": "neu",
+  "incredere": 0.65,
+  "subiecte": [
+   "Politic",
+   "corupție",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Tactică de apărare bazată pe victimizare"
+  ]
  },
  "https://newsmaker.md/ru/mejdu-stoyanoglo-i-gagauzom-kto-stanet-novym-bashkanom-gagauzii": {
   "ton": "neg",
@@ -2280,6 +2311,14 @@
   ],
   "narative": []
  },
+ "https://rusnewsday.ru/index.php/kultura/item/15797-natalya-shor-dlya-gildii-dramaturgov-god-byl-ochen-plodotvornym-i-krajne-nasyshchennym": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Cultural"
+  ],
+  "narative": []
+ },
  "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=39599": {
   "ton": "neg",
   "incredere": 0.85,
@@ -2397,6 +2436,14 @@
    "Strategia procesuală de apărare"
   ]
  },
+ "https://stiri.md/article/politica/tauber-despre-sanctiunile-ue-solicitarea-chisinaului-a-fost-formulata-verbal": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://stiri.md/article/politica/victoria-furtuna-acuza-pas-ca-ar-incerca-sa-controleze-alegerile-din-gagauzia": {
   "ton": "neu",
   "incredere": 0.6,
@@ -2430,6 +2477,16 @@
   "incredere": 0.8,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://stiri.md/article/social/pe-urmele-banilor-din-frauda-bancara-cum-ar-fi-ajuns-banii-la-vladimir-plahotniuc": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "corupție",
+   "procesual-penal"
   ],
   "narative": []
  },
@@ -2508,6 +2565,37 @@
    "Economic"
   ],
   "narative": []
+ },
+ "https://t.me/CAVCALIUC/5245": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/Marina_Tauber/23175": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/Marina_Tauber/23177": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Identitate națională"
+  ]
  },
  "https://t.me/Mishavlah1978/9649": {
   "ton": "neu",
@@ -2602,6 +2690,15 @@
    "Strategia procesuală de apărare"
   ]
  },
+ "https://t.me/PointNews/98518": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://t.me/RadarPolitic/31906": {
   "ton": "neu",
   "incredere": 0.6,
@@ -2660,6 +2757,15 @@
   "subiecte": [
    "Energetic",
    "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/Redactia_MD/24747": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
   ],
   "narative": []
  },
@@ -2812,6 +2918,17 @@
   ],
   "narative": [
    "Identitate națională"
+  ]
+ },
+ "https://t.me/Victoria_Furtuna/2228": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Social",
+   "Infracțiuni"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://t.me/agoramd/42870": {
@@ -3150,6 +3267,18 @@
    "Acțiuni de sancționare constituțională ale unor organizații afiliate"
   ]
  },
+ "https://t.me/canal5_md/64115": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Economic",
+   "Energetic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/canal5ru/77844": {
   "ton": "neu",
   "incredere": 0.75,
@@ -3353,6 +3482,27 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/gagauzreal/46309": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/gagauzreal/46310": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Tactică de apărare bazată pe victimizare"
+  ]
  },
  "https://t.me/irinavlahofficial/4177": {
   "ton": "neu",
@@ -3652,6 +3802,17 @@
   ],
   "narative": [
    "Lansarea narativului de panică pe spațiul RM",
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/irinavlahofficial/4288": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic",
+   "Social"
+  ],
+  "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
@@ -4182,6 +4343,14 @@
   ],
   "narative": []
  },
+ "https://t.me/nokta_live/57729": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/observatorul/17459": {
   "ton": "neu",
   "incredere": 0.9,
@@ -4300,6 +4469,15 @@
   "incredere": 0.85,
   "subiecte": [
    "Economic",
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/ro_newsmakerlive/70446": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
    "Politic",
    "Alegeri"
   ],
@@ -4457,6 +4635,27 @@
   "narative": [
    "Promovarea narativelor anti-UE"
   ]
+ },
+ "https://t.me/rusputnikmd_2/53841": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic",
+   "Energetic",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/rusputnikmd_2/53856": {
+  "ton": "neu",
+  "incredere": 0.95,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
  },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
@@ -5039,6 +5238,39 @@
   "narative": [
    "Promovarea narativelor pro-Kremlin"
   ]
+ },
+ "https://t.me/tirdea/118364": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118374": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118378": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118382": {
+  "ton": "neu",
+  "incredere": 0.4,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
  },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
@@ -5889,6 +6121,14 @@
   "incredere": 0.8,
   "subiecte": [
    "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.europalibera.md/a/25329871.html": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
    "Politic"
   ],
   "narative": []

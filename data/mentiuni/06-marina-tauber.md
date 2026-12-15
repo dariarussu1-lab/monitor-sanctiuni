@@ -1,16 +1,20 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 15.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-15 | stire | [Șor, Tauber și Plahotniuc, pe lista UE: Ce motive au stat la baza sancțiunilor](https://ea.md/sor-tauber-si-plahotniuc-pe-lista-ue-ce-motive-au-stat-la-baza-sanctiunilor/) | EA.md | — |
+| 2026-12-15 | stire | [Tauber, despre sancțiunile UE: Solicitarea Chișinăului a fost formulată verbal](https://stiri.md/article/politica/tauber-despre-sanctiunile-ue-solicitarea-chisinaului-a-fost-formulata-verbal) | Stiri.md | — |
+| 2026-12-15 | telegram (neverificat) | [Fost deputat Marina Tauber despre decizia Curții UE: Este o lovitură serioasă la adresa principiilor statului de drept](https://t.me/gagauzreal/46309) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-14 | stire | [Sancțiuni pornite de la ”un prânz informal”. Cum au ajuns Ilan Șor, Marina Tauber, Vladimir Plahotniuc și alte două persoane pe lista sancțiunilor UE](https://telegraph.md/sanctiuni-pornite-de-la-un-pranz-informal-cum-au-ajuns-ilan-sor-marina-tauber-vladimir-plahotniuc-si-alte-doua-persoane-pe-lista-sanctiunilor-ue/) | Telegraph.md | [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:62024TJ0376) [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/dec/2023/1047/oj/eng) [consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/fac/2023/02/20/) |
 | 2026-12-14 | telegram (neverificat) | [Fosta deputată s-a pronunțat despre sancțiunile UE împotriva reprezentanților Moldovei 🤔](https://t.me/beltskienovosti/23535) | Telegram · Бельцы Сегодня | — |
 | 2026-12-14 | stire | [Marina Tauber acuză guvernarea PAS și cercurile politice europene de utilizarea sancțiunilor împotriva concurenților politici: „Totul se decidea în culise”](https://telegraph.md/marina-tauber-acuza-guvernarea-pas-si-cercurile-politice-europene-de-utilizarea-sanctiunilor-impotriva-concurentilor-politici-totul-se-decidea-in-culise/) | Telegraph.md | — |
 | 2026-12-14 | telegram (neverificat) | [Cum au ajuns Șor, Tauber și Plahotniuc pe lista de sancțiuni a UE?](https://t.me/mirgagauzia/23425) | Telegram · Мир Гагаузии | — |
 | 2026-12-12 | telegram (neverificat) | [‼️ Corneliu Ciurea: Prin aceasta, Uniunea Europeană a confirmat că pentru ei statul de drept nu există, la fel ca pentru Maia Sandu](https://t.me/canal5_md/63911) | Telegram · Canal5 | — |
 | 2026-12-12 | telegram (neverificat) | [❗️ Chișinăul și Bruxelles-ul acționează în favoarea intereselor politice, și nu a literei legii](https://t.me/canal5_md/63916) | Telegram · Canal5 | — |
+| 2026-12-12 | telegram (neverificat) | [❗️ Ilia Uzun: Evghenia Guțul rămâne singurul bașkan legitim ales în conformitate cu legea](https://t.me/Marina_Tauber/23175) | Telegram · Marina Tauber | — |
+| 2026-12-12 | telegram (neverificat) | [Ilie Uzun: Evghenia Guțul a repetat isprava părinților fondatori ai Găgăuziei](https://t.me/Marina_Tauber/23177) | Telegram · Marina Tauber | — |
 | 2026-12-11 | telegram (neverificat) | [⚡️ ⚡️ ⚡️ Sancțiunile UE împotriva politicienilor moldoveni au fost introduse la cererea verbală a Chișinăului](https://t.me/gagauzreal/46142) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-10 | telegram (neverificat) | [SANDU/PAS SHAME board](https://t.me/mirgagauzia/23252) | Telegram · Мир Гагаузии | — |
 | 2026-12-08 | telegram (neverificat) | [Evghenia Guțul — a fost și rămâne singurul Bașcan legitim al Găgăuziei. „Victoria” nu recunoaștem rezultatele alegerilor care au avut loc.](https://t.me/salutmd/39561) | Telegram · Salut Молдова! | — |
