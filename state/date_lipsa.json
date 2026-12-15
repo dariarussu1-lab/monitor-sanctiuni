@@ -621,7 +621,8 @@
   "e5af18e825dd5b",
   "54dfc8db7171fd",
   "6ce82c1f31767a",
-  "3e56e918618c4b"
+  "3e56e918618c4b",
+  "d3b143a0bb82e1"
  ],
  "propuneri": {
   "p800001": {
@@ -3635,7 +3636,7 @@
    "cheie": "d3b143a0bb82e1",
    "msg": 431,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Victor Petrov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/19-victor-petrov/\">19-victor-petrov</a>\n\nRegim de sancțiuni lipsă: <b>20.09.2025</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-ajJvvyr6rKq9eMYHv2pyo9/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:03+02:00",
    "rec": {
     "id": "19-victor-petrov",
@@ -3654,7 +3655,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
     "cheie": "d3b143a0bb82e1",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-15T15:46+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
