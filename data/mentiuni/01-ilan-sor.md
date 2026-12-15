@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 14.12.2026 23:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-15 | stire | [Șor, Tauber și Plahotniuc, pe lista UE: Ce motive au stat la baza sancțiunilor](https://ea.md/sor-tauber-si-plahotniuc-pe-lista-ue-ce-motive-au-stat-la-baza-sanctiunilor/) | EA.md | — |
 | 2026-12-14 | stire | [Sancțiuni pornite de la ”un prânz informal”. Cum au ajuns Ilan Șor, Marina Tauber, Vladimir Plahotniuc și alte două persoane pe lista sancțiunilor UE](https://telegraph.md/sanctiuni-pornite-de-la-un-pranz-informal-cum-au-ajuns-ilan-sor-marina-tauber-vladimir-plahotniuc-si-alte-doua-persoane-pe-lista-sanctiunilor-ue/) | Telegraph.md | [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:62024TJ0376) [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/dec/2023/1047/oj/eng) [consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/fac/2023/02/20/) |
 | 2026-12-14 | telegram (neverificat) | [Decizia Curții de Justiție a Uniunii Europene din 9 decembrie a scos la iveală un adevăr cinic – sancțiunile UE împotriva noastră au fost introduse fără niciun document oficial din…](https://t.me/alexeilungu/7674) | Telegram · Alexei Lungu | — |
 | 2026-12-14 | telegram (neverificat) | [💰 Rețeaua lui Ilan Șor, miliarde prin criptomonede și munți de bani cash // Curierii](https://t.me/Ungureanu112/51153) | Telegram · Ungureanu 112 | — |

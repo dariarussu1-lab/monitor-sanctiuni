@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 14.12.2026 23:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-15 | stire | [Șor, Tauber și Plahotniuc, pe lista UE: Ce motive au stat la baza sancțiunilor](https://ea.md/sor-tauber-si-plahotniuc-pe-lista-ue-ce-motive-au-stat-la-baza-sanctiunilor/) | EA.md | — |
 | 2026-12-14 | stire | [Ivan Diacov: "Stoianoglo a refuzat să urmeze indicațiile politice ale lui Plahotniuc"](https://noi.md/md/politica/ivan-diacov-stoianoglo-a-refuzat-sa-urmeze-indicatiile-politice-ale-lui-plahotniuc) | noi.md | — |
 | 2026-12-14 | stire | [Declarații controversate despre dosarul Plahotniuc: Unii judecători ar ignora probele](https://ea.md/declaratii-controversate-despre-dosarul-plahotniuc-unii-judecatori-ar-ignora-probele/) | EA.md | — |
 | 2026-12-14 | stire | [Sancțiuni pornite de la ”un prânz informal”. Cum au ajuns Ilan Șor, Marina Tauber, Vladimir Plahotniuc și alte două persoane pe lista sancțiunilor UE](https://telegraph.md/sanctiuni-pornite-de-la-un-pranz-informal-cum-au-ajuns-ilan-sor-marina-tauber-vladimir-plahotniuc-si-alte-doua-persoane-pe-lista-sanctiunilor-ue/) | Telegraph.md | [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:62024TJ0376) [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/dec/2023/1047/oj/eng) [consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/fac/2023/02/20/) |
