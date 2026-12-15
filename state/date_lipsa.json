@@ -496,7 +496,8 @@
  ],
  "respinse": [
   "844a83bdee5a3d",
-  "0727d9fbdf97ab"
+  "0727d9fbdf97ab",
+  "7a03e12a863ea9"
  ],
  "aplicate": [
   "945d3e88ad278e",
@@ -3782,7 +3783,7 @@
    "cheie": "7a03e12a863ea9",
    "msg": 447,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Maria Albot</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/03-maria-albot/\">03-maria-albot</a>\n\nData nașterii: <b>21.01.1986</b>\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/Maria_Albot\">ro.wikipedia.org</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: 21.01.1986\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
-   "stare": "asteapta",
+   "stare": "r",
    "trimis": "2026-12-15T15:53+02:00",
    "rec": {
     "camp": "data_nasterii",
@@ -3796,7 +3797,9 @@
     "gasit": "2026-12-15",
     "vechi_val": "21.01.1986"
    },
-   "raspuns_la": "446"
+   "raspuns_la": "446",
+   "decis": "2026-12-15T15:54+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
