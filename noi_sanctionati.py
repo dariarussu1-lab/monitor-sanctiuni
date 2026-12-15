@@ -88,6 +88,8 @@ JURIS = [
     ("ro_", "România", "https://www.onpcsb.ro/"),
     ("bg_", "Bulgaria", "https://www.mfa.bg/"),
 ]
+TARI = {"ru": "Federația Rusă", "ua": "Ucraina", "ro": "România", "bg": "Bulgaria", "il": "Israel", "tr": "Turcia",
+        "by": "Belarus", "kz": "Kazahstan", "us": "Statele Unite", "gb": "Regatul Unit", "de": "Germania", "ae": "Emiratele Arabe Unite"}
 FTM_PERS = {"Person"}
 FTM_ORG = {"Organization", "Company", "LegalEntity", "PublicBody"}
 REL = {  # schema relației → (rolul A, rolul B, descrierea legăturii)
@@ -347,8 +349,12 @@ def build_record(e, sanc, rels, names, basis):
             s.setdefault("oficial", url)
     for d in e.get("datasets", []):
         lab, url = juris_of(d)
+        if not url:  # set necunoscut (ex. „tw_shtc”, control de exporturi Taiwan): nu e o listă de sancțiuni cunoscută, nu se afișează codul
+            continue
         if lab not in [j["nume"] for j in jur]:
             jur.append({"nume": lab, "url": url, "set": d})
+    if any(j["nume"] == "SUA (OFAC)" for j in jur):  # „SUA (OFAC), SUA” → doar „SUA (OFAC)” (lista comercială repetă OFAC)
+        jur = [j for j in jur if j["nume"] != "SUA"]
     links = []
     for a, b, sch, role in rels:
         other = b if a == eid else (a if b == eid else None)
@@ -654,12 +660,10 @@ def fisa_sections(rec, rid, known):
             rows.append(("Data nașterii", ", ".join(rec["nastere"])))
         if rec["loc_nastere"]:
             rows.append(("Locul nașterii", ", ".join(rec["loc_nastere"])))
-        rows.append(("Cetățenie", "Republica Moldova" + (" (" + ", ".join(c.upper() for c in rec["cetatenie"] if c != "md") + ")"
-                                                          if [c for c in rec["cetatenie"] if c != "md"] else "")))
+        rows.append(("Cetățenie", "; ".join(["Republica Moldova"] + [TARI.get(c, c.upper()) for c in rec["cetatenie"] if c != "md"])))
         if rec["functii"]:
             rows.append(("Funcții indicate în liste", "; ".join(rec["functii"])))
-        if rec["acte"]:
-            rows.append(("Acte de identitate indicate în liste", ", ".join(rec["acte"])))
+        # numerele actelor de identitate NU intră în fișe (regulă pentru toate fișele, 11.12.2026)
     if rec["adresa"]:
         rows.append(("Adresa indicată în liste", "; ".join(rec["adresa"])))
     s1 = ("<table><thead><tr><th>Indicator</th><th>Date documentate</th><th>Sursă</th></tr></thead><tbody>"
@@ -845,7 +849,7 @@ def apply_approval(tok, choice, who, st):
         orgs = load(os.path.join(CONT, "organizatii.json"), [])
         orgs.append({
             "n": n, "id": rid, "nume": name, "organizatie": True, "insigne": [],
-            "regimuri": [j["nume"].split(" (")[0].replace("Uniunea Europeană", "UE") for j in rec["jurisdictii"]],
+            "regimuri": list(dict.fromkeys(j["nume"].split(" (")[0].replace("Uniunea Europeană", "UE") for j in rec["jurisdictii"])),
             "adaugat": day, "revizuire": (today() + dt.timedelta(days=182)).isoformat(),
             "categorie": categorie, "statut": f"Organizație sancționată ({sanc})", "rezumat": rezumat,
             "motiv_monitorizare": (f"Firmă din Republica Moldova sancționată de {sanc}, propusă de căutarea zilnică în listele oficiale "

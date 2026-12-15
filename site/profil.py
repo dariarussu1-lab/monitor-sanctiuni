@@ -121,6 +121,12 @@ def tl_item(k, e, noduri):
             % (e["d"][:4], k, d, _chip_sursa(k, e), corp))
 
 
+def cod_dosar(c):
+    """Numărul fișei (același pe card, în antetul profilului și în fișa completă): 47, A01, O22 — nu poziția în listă."""
+    n = str(c.get("n", ""))
+    return "%02d" % int(n) if n.isdigit() else n
+
+
 def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, registre_rows, disclaimer, azi, subiecte=None, conex=False, bio=None, conturi=None, regimuri_liste=None, presa_ev=None, org=False):
     pid = c["id"]
     noduri = {n["id"]: n for n in cx.get("noduri", [])}
@@ -150,12 +156,12 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
         badges += '<span class="bdg amber"><i class="pulse"></i>%d mențiuni în 30 de zile</span>' % n30
     head = ('<section class="dos-head"><div class="dos-grid"></div>'
             '<div class="dos-por">%s<span class="dos-scan"></span></div>'
-            '<div class="dos-id"><div class="dos-code">DOSAR %02d / %02d · %s</div><h1>%s</h1>'
+            '<div class="dos-id"><div class="dos-code">DOSAR %s · %s</div><h1>%s</h1>'
             '<div class="dos-bdgs">%s</div><p class="dos-lead">%s</p>'
             '<div class="dos-act"><a class="btn" href="/fise/%s.html">%s Deschide fișa completă</a>'
             '<button class="btn ghost" data-go="presa">%s Mențiuni în presă (%d)</button>'
             '<button class="btn ghost" data-go="retea">%s Rețeaua de legături</button></div></div></section>'
-            % (avatar_html, i, n_total, E(pid.split("-", 1)[1].replace("-", " ").upper()), E(c["nume"]), badges,
+            % (avatar_html, E(cod_dosar(c)), E(pid.split("-", 1)[1].replace("-", " ").upper()), E(c["nume"]), badges,
                link_nume(E(c.get("rezumat", "")), pid), pid, ic("doc"), ic("news"), len(ms), ic("net")))
 
     # ---------------- contoare
@@ -167,7 +173,7 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
         ic("clock"), E(last))
 
     # ---------------- prezentare: carduri cu date
-    facts = [("id", "ID registru", str(c["n"]) if conex or not str(c.get("n", "")).isdigit() else "%02d" % int(c["n"])), ("tag", "Categorie", c.get("categorie", ""))]
+    facts = [("id", "ID registru", cod_dosar(c)), ("tag", "Categorie", c.get("categorie", ""))]
     for l, v in (c.get("date_identificare") or []) if org else ():  # organizații: înființare, sediu, statut…
         if l not in ("Denumire", "Sancțiuni"):
             facts.append(("book" if l in ("Temei legal", "Statut") else ("cal" if l in ("Înființare", "Redenumire", "Ultimele alegeri") else "tag"), l, v))
@@ -309,9 +315,9 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
     panes = "".join('<div class="pane%s" id="%s" role="tabpanel" aria-labelledby="t-%s" tabindex="0">%s</div>'
                     % (" on" if k == "prez" else "", k, k, body) for k, _, body in tabs)
     if org:
-        head = head.replace('<div class="dos-code">DOSAR %02d / %02d' % (i, n_total), '<div class="dos-code">ORGANIZAȚIE %s' % E(str(c["n"])), 1)
+        head = head.replace('<div class="dos-code">DOSAR %s' % E(cod_dosar(c)), '<div class="dos-code">ORGANIZAȚIE %s' % E(str(c["n"])), 1)
     elif conex:
-        head = head.replace('<div class="dos-code">DOSAR %02d / %02d' % (i, n_total), '<div class="dos-code">PERSOANĂ CONEXĂ %s' % E(str(c["n"])), 1)
+        head = head.replace('<div class="dos-code">DOSAR %s' % E(cod_dosar(c)), '<div class="dos-code">PERSOANĂ CONEXĂ %s' % E(str(c["n"])), 1)
     return ('<div class="dossier"><p class="small"><a href="%s">← %s</a></p>%s%s'
             '<div class="note">%s</div><div class="tabs" role="tablist">%s</div>%s</div>'
             '<script src="/js/cytoscape.min.js"></script><script>%s</script><script>%s</script>'

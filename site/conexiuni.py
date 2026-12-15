@@ -274,6 +274,9 @@ DATA = re.compile(r"\b(\d{1,2})\.(\d{1,2})\.((?:19|20)\d{2})\b|(?<![/\d.])\b((?:
 SOURCE_LIST = re.compile(r"\b(?:Regulamentul|Decizia|Comunicatul|Hotărârea|Ordinul|Raportul|Rezoluția)\b")
 
 
+NASTERE = re.compile(r"(născut|născută|nascut|nașterii|nasterii|naștere|data de naștere|born|DOB|рожд|родил)\W*(?:\w+\W+){0,3}$", re.I)
+
+
 def events(pid, sents, ent_rx, pers_rx, limit=60):
     """Hiper-muchii temporale: o frază datată din fișă care leagă persoana de una sau mai multe entități.
 
@@ -283,7 +286,11 @@ def events(pid, sents, ent_rx, pers_rx, limit=60):
     for s in sents:
         if len(SOURCE_LIST.findall(s)) >= 3:  # o listă de surse („Regulamentul… Decizia… Comunicatul…”), nu un eveniment
             continue
-        m = DATA.search(s)
+        # data nașterii nu e un eveniment („născut la 06.12.1981”, „Data nașterii 06.12.1981”): se ia următoarea dată din frază
+        if re.match(r"\s*(data (și|si) locul nașterii|data nașterii|data nasterii|născut|născută)", s, re.I):  # rândul „Data nașterii | …”
+            continue
+        m = next((x for x in DATA.finditer(s) if not NASTERE.search(s[max(0, x.start() - 45):x.start()])
+                  and not re.match(r"\W*(se naște|s-a născut|a născut)", s[x.end():x.end() + 20], re.I)), None)
         if not m:
             continue
         if m.group(3):

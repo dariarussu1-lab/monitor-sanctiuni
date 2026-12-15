@@ -5666,10 +5666,18 @@
  ],
  "47-alexandr-okulov": [
   {
-   "data": "nedatat",
-   "text": "Sancționat de SUA (OFAC) (RUSSIA-EO14024); autoritatea: Office of Foreign Assets Control.",
-   "acuzare": false,
+   "data": "20.04.2022",
+   "text": "Sancționat de SUA (OFAC), în baza Executive Order 14024 (RUSSIA-EO14024): Trezoreria SUA îl descrie drept membru al consiliului de supraveghere al Agenției Internaționale pentru Dezvoltare Suverană (IASD) și persoană pe care s-a bazat oligarhul rus Konstantin Malofeev. În aceeași zi au fost sancționate patru firme din Chișinău indicate ca fiind deținute sau controlate de el.",
+   "acuzare": true,
    "surse": [
+    {
+     "titlu": "Trezoreria SUA — comunicat jy0731 (20.04.2022)",
+     "url": "https://home.treasury.gov/news/press-releases/jy0731"
+    },
+    {
+     "titlu": "sanctionssearch.ofac.treas.gov",
+     "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=36363"
+    },
     {
      "titlu": "SUA (OFAC) — actul/pagina oficială",
      "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
@@ -5688,17 +5696,6 @@
     {
      "titlu": "Moldovan-Russian dual national brings delisting claim in US Courts",
      "url": "https://globalsanctions.com/2025/07/moldovan-russian-dual-national-brings-delisting-claim-in-us-courts/"
-    }
-   ]
-  },
-  {
-   "data": "20.04.2022",
-   "text": "A fost desemnat de Trezoreria SUA pe lista de sancțiuni pentru legăturile sale cu oligarhul rus Konstantin Malofeev.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "sanctionssearch.ofac.treas.gov",
-     "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=36363"
     }
    ]
   }
