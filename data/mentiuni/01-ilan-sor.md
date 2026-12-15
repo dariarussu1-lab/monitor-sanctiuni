@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -13,6 +13,8 @@ Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-15 | telegram (neverificat) | [Stoyanoglo nu este pregătit să scape de moștenirea lui Șor?](https://t.me/nokta_live/57739) | Telegram · Nokta | — |
 | 2026-12-15 | telegram (neverificat) | [‼️ Iurie Vitneanschi, despre decizia CSJ: Justiția este distrusă și controlată de putere](https://t.me/canal5_md/64139) | Telegram · Canal5 | — |
 | 2026-12-15 | telegram (neverificat) | [‼️ Alexei Lungu: Constituția este violată zilnic de către gruparea criminală PAS, nu așteptam surprize](https://t.me/canal5_md/64153) | Telegram · Canal5 | — |
+| 2026-12-15 | stire | [Cum (nu) a convins Comisia de evaluare fostul procuror general interimar, Dumitru Robu. Explicații despre secvența video în care primea bani de la un ex-consul inculpat pentru corupție: „Persoane din anturajul grupării criminale Șor au încercat prin înregistrarea video să mă șantajeze”](https://www.zdg.md/stiri/stiri-justitie/cum-nu-a-convins-comisia-de-evaluare-fostul-procuror-general-interimar-dumitru-robu-explicatii-despre-secventa-video-in-care-primea-bani-de-la-un-ex-consul-inculpat-pentru-coruptie-perso/) | Ziarul de Gardă | — |
+| 2026-12-15 | telegram (neverificat) | [Ion Popa: „Cine va mai avea curajul să protesteze?” Primarul de Negureni acuză intimidarea vocilor critice](https://t.me/rodicacravcenco7zile/5590) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-14 | stire | [Sancțiuni pornite de la ”un prânz informal”. Cum au ajuns Ilan Șor, Marina Tauber, Vladimir Plahotniuc și alte două persoane pe lista sancțiunilor UE](https://telegraph.md/sanctiuni-pornite-de-la-un-pranz-informal-cum-au-ajuns-ilan-sor-marina-tauber-vladimir-plahotniuc-si-alte-doua-persoane-pe-lista-sanctiunilor-ue/) | Telegraph.md | [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:62024TJ0376) [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/dec/2023/1047/oj/eng) [consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/fac/2023/02/20/) |
 | 2026-12-14 | telegram (neverificat) | [Decizia Curții de Justiție a Uniunii Europene din 9 decembrie a scos la iveală un adevăr cinic – sancțiunile UE împotriva noastră au fost introduse fără niciun document oficial din…](https://t.me/alexeilungu/7674) | Telegram · Alexei Lungu | — |
 | 2026-12-14 | telegram (neverificat) | [💰 Rețeaua lui Ilan Șor, miliarde prin criptomonede și munți de bani cash // Curierii](https://t.me/Ungureanu112/51153) | Telegram · Ungureanu 112 | — |

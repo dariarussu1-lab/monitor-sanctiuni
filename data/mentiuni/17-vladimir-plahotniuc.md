@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -12,6 +12,10 @@ Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-15 | telegram (neverificat) | [⁉️ De ce să dăm biserici vechi de secole Mitropoliei Basarabiei? Și dacă călugărițele nu pleacă, vor da foc clopotelor?](https://t.me/alexeilungu/7680) | Telegram · Alexei Lungu | — |
 | 2026-12-15 | telegram (neverificat) | [Colegii anunță că Adrian Candu, fostul președinte al Parlamentului și fiul lui Vlad Plahotniuc, care a fost condamnat, a fost pus sub învinuire pentru îmbogățire ilicită.](https://t.me/canal5_md/64147) | Telegram · Canal5 | — |
 | 2026-12-15 | telegram (neverificat) | [🔥 „Hybrid” revine în afaceri! Noul episod este deja pe canalul Mlive YouTube!](https://t.me/realmorarinews/29502) | Telegram · Morari.news | — |
+| 2026-12-15 | stire | [«Hibrizii»: Au sosit facturile pentru „independență”. Opoziția de hârtie. Ce mai e cu Plahotniuc?](https://mlive.md/ru/2026/12/gibridnye-prishli-scheta-za-nezavisimost-bumazhnaya-oppozitsiya-chto-opyat-s-plahotnyukom/) | Mlive.md | — |
+| 2026-12-15 | telegram (neverificat) | [‼️ Știți care e paradoxul din Moldova?](https://t.me/observatorul/17698) | Telegram · Observatorul | — |
+| 2026-12-15 | telegram (neverificat) | [Plahotniuc în libertate până de Anul Nou? Cui îi trebuie această zvonistică](https://t.me/realmorarinews/29515) | Telegram · Morari.news | — |
+| 2026-12-15 | telegram (neverificat) | [Andrei Spînu: „Se cere acea dijmă”. Fostul vicepremier vorbește despre presiuni asupra antreprenorilor și controale nejustificate](https://t.me/rodicacravcenco7zile/5591) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-14 | stire | [Ivan Diacov: "Stoianoglo a refuzat să urmeze indicațiile politice ale lui Plahotniuc"](https://noi.md/md/politica/ivan-diacov-stoianoglo-a-refuzat-sa-urmeze-indicatiile-politice-ale-lui-plahotniuc) | noi.md | — |
 | 2026-12-14 | stire | [Declarații controversate despre dosarul Plahotniuc: Unii judecători ar ignora probele](https://ea.md/declaratii-controversate-despre-dosarul-plahotniuc-unii-judecatori-ar-ignora-probele/) | EA.md | — |
 | 2026-12-14 | stire | [Sancțiuni pornite de la ”un prânz informal”. Cum au ajuns Ilan Șor, Marina Tauber, Vladimir Plahotniuc și alte două persoane pe lista sancțiunilor UE](https://telegraph.md/sanctiuni-pornite-de-la-un-pranz-informal-cum-au-ajuns-ilan-sor-marina-tauber-vladimir-plahotniuc-si-alte-doua-persoane-pe-lista-sanctiunilor-ue/) | Telegraph.md | [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:62024TJ0376) [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/dec/2023/1047/oj/eng) [consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/fac/2023/02/20/) |

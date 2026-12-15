@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Alexei Lungu
 
-Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -9,6 +9,7 @@ Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-15 | telegram (neverificat) | [⁉️ De ce să dăm biserici vechi de secole Mitropoliei Basarabiei? Și dacă călugărițele nu pleacă, vor da foc clopotelor?](https://t.me/alexeilungu/7680) | Telegram · Alexei Lungu | — |
 | 2026-12-15 | telegram (neverificat) | [‼️ Alexei Lungu: Constituția este violată zilnic de către gruparea criminală PAS, nu așteptam surprize](https://t.me/canal5_md/64153) | Telegram · Canal5 | — |
 | 2026-12-15 | telegram (neverificat) | [❗️ 🎄 Alexei Lungu: De Anul Nou, oamenii preferă să se uite la o comedie veche decât Maia Sandu](https://t.me/canal5ru/78874) | Telegram · Канал5 | — |
+| 2026-12-15 | telegram (neverificat) | [❗️ Dosarul trebuie reexaminat. Opinie separată privind lichidarea partidelor de opoziție](https://t.me/canal5_md/64176) | Telegram · Canal5 | — |
 | 2026-12-14 | telegram (neverificat) | [Decizia Curții de Justiție a Uniunii Europene din 9 decembrie a scos la iveală un adevăr cinic – sancțiunile UE împotriva noastră au fost introduse fără niciun document oficial din…](https://t.me/alexeilungu/7674) | Telegram · Alexei Lungu | — |
 | 2026-12-13 | telegram (neverificat) | [Alexei Lungu: În schemele de corupție din Ministerul Apărării este implicat nu doar Nosatîi](https://t.me/alexeilungu/7671) | Telegram · Alexei Lungu | — |
 | 2026-12-13 | telegram (neverificat) | [Alexei Lungu: Nu îl vom vedea pe Nosatîi arestat, dar acesta este un semn foarte rău pentru PAS](https://t.me/canal5ru/78693) | Telegram · Канал5 | — |

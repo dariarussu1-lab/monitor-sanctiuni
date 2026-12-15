@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -13,6 +13,10 @@ Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-15 | telegram (neverificat) | [🌴 Exporturile de nuci din Moldova au scăzut cu 62% în zece ani](https://t.me/tirdea/118389) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [🔴 🔴 🔴 Succes cu integrarea europeană](https://t.me/tirdea/118391) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [Chișinău. Centru. Accident epic.](https://t.me/tirdea/118393) | Telegram · tirdea | — |
+| 2026-12-15 | telegram (neverificat) | [Succesele integrării europene: ministrul de externe al Ungariei, Anita Orban, a amânat vizita în Moldova!](https://t.me/tirdea/118395) | Telegram · tirdea | — |
+| 2026-12-15 | telegram (neverificat) | [Întreaga opoziție parlamentară cere tragerea la răspundere penală a conducerii CEC al Moldovei.](https://t.me/tirdea/118397) | Telegram · tirdea | — |
+| 2026-12-15 | telegram (neverificat) | [Șeful Statului Major General al Apărării al Marii Britanii, mareșalul aviației sir Richard Knighton:](https://t.me/tirdea/118398) | Telegram · tirdea | — |
+| 2026-12-15 | telegram (neverificat) | [În această dimineață am publicat textul Nadiei Popovici despre faptul că, după demisia lui Nosatîi, dronele au încetat să mai apară.](https://t.me/tirdea/118399) | Telegram · tirdea | — |
 | 2026-12-14 | telegram (neverificat) | [Vanessa Pulgarín Monsalve](https://t.me/tirdea/118324) | Telegram · tirdea | — |
 | 2026-12-14 | telegram (neverificat) | [🔔 🆒 🔥 După exploziile din Serbia, Polonia a rămas singurul mare producător de trotil din Europa în afara Rusiei.](https://t.me/tirdea/118329) | Telegram · tirdea | — |
 | 2026-12-14 | telegram (neverificat) | [🔥 🔥 🎙 Liderii occidentali vor arăta respect față de Vladimir Putin la summitul G20, este convins Donald Trump.](https://t.me/tirdea/118331) | Telegram · tirdea | — |
