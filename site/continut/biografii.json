@@ -5990,5 +5990,22 @@
     }
    ]
   }
+ ],
+ "51-petr-galca": [
+  {
+   "data": "21.05.2021",
+   "text": "Sancționat de Ucraina (CNSA) (203/2021); la propunerea: National Security and Defense Council.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    },
+    {
+     "titlu": "Ucraina (CNSA) — lista oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    }
+   ]
+  }
  ]
 }

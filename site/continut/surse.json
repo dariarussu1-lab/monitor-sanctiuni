@@ -3349,7 +3349,8 @@
    "O36-okaf-trading-societatea-cu-raspundere-li",
    "O37-societatea-cu-raspundere-limitata-projec",
    "49-vladimir-bucarski",
-   "50-ion-gusan"
+   "50-ion-gusan",
+   "51-petr-galca"
   ]
  },
  {
@@ -4643,6 +4644,12 @@
   "url": "https://www.opensanctions.org/entities/NK-5nntPTBzCLNFtE6GJHqs5C/",
   "fise": [
    "50-ion-gusan"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-WDRmBsfHtFpsJX8vCvoMpp/",
+  "fise": [
+   "51-petr-galca"
   ]
  }
 ]

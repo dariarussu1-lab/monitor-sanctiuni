@@ -791,5 +791,19 @@
     "context_required": [],
     "surnames": [],
     "context_moldova": true
+  },
+  {
+    "n": 51,
+    "id": "51-petr-galca",
+    "name": "Petr Gâlca",
+    "variants": [
+      "Petr Gâlca",
+      "Gilka Petr",
+      "Гілка Петр",
+      "Hilka Petr"
+    ],
+    "context_required": [],
+    "surnames": [],
+    "context_moldova": true
   }
 ]

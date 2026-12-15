@@ -124,7 +124,8 @@
   "NK-ZzY2N6PvC3vQcGTZkNSYM6": "O36-okaf-trading-societatea-cu-raspundere-li",
   "NK-h7Uj7tzUdkzwKv9kf3BZRY": "O37-societatea-cu-raspundere-limitata-projec",
   "NK-X78nr7pYrfodmMmQoHzEFc": "49-vladimir-bucarski",
-  "NK-5nntPTBzCLNFtE6GJHqs5C": "50-ion-gusan"
+  "NK-5nntPTBzCLNFtE6GJHqs5C": "50-ion-gusan",
+  "NK-WDRmBsfHtFpsJX8vCvoMpp": "51-petr-galca"
  },
  "propuneri": {
   "p900001": {
@@ -4756,7 +4757,7 @@
    "id": "NK-WDRmBsfHtFpsJX8vCvoMpp",
    "msg": 423,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Petr Gâlca</b> (GILKA PETR, Гілка Петр), născut la 17.07.1962 în Республіка Молдова, sancționat de <b>Ucraina (CNSA)</b> la 21.05.2021 (203/2021), în legătură cu aplicarea de sancțiuni de către Ucraina prin decizia CNSA din programul 203/2021, intrată în vigoare la 21 mai 2021.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-WDRmBsfHtFpsJX8vCvoMpp/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:01+02:00",
    "rec": {
     "id": "NK-WDRmBsfHtFpsJX8vCvoMpp",
@@ -4826,7 +4827,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Cetățean al Republicii Moldova, născut la 17.07.1962 în Republica Moldova; în listă apare și ca Hilka Petr"
     }
-   }
+   },
+   "decis": "2026-12-15T15:43+02:00",
+   "de": "Purple_venom",
+   "rezultat": "51-petr-galca",
+   "word": "fise_word/Fisa_OSINT_51_Petr_Galca.docx"
   },
   "p900040": {
    "id": "NK-hnNpm5GvKPY4tPLNFvEpuu",
