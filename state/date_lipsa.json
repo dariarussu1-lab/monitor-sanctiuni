@@ -628,7 +628,8 @@
   "a4991d3ca651e2",
   "bbb667f253767c",
   "8bda7d8011c565",
-  "d21fbda2212da9"
+  "d21fbda2212da9",
+  "fa6cd9092f4324"
  ],
  "propuneri": {
   "p800001": {
@@ -3806,7 +3807,7 @@
    "cheie": "fa6cd9092f4324",
    "msg": 449,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Nelli Parutenco</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/10-nelli-parutenco/\">10-nelli-parutenco</a>\n\nData nașterii: <b>21.03.1962</b>\n📎 Sursa: <a href=\"https://sanctions.lursoft.lv/person/nelli-alekseyevna-parutenko-neli-jardan/CANADA-68084005?pdf=1\">sanctions.lursoft.lv</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: 21.03.1962\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:57+02:00",
    "rec": {
     "camp": "data_nasterii",
@@ -3820,7 +3821,9 @@
     "gasit": "2026-12-15",
     "vechi_val": "21.03.1962"
    },
-   "raspuns_la": "448"
+   "raspuns_la": "448",
+   "decis": "2026-12-15T15:57+02:00",
+   "de": "Purple_venom"
   },
   "p70004481": {
    "cheie": "5eb7047d8199f2",
