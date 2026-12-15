@@ -7,6 +7,26 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
 import monitor as m  # noqa: E402
+import datetime as _dtm  # noqa: E402
+import types as _types  # noqa: E402
+
+
+class _CeasFix(_dtm.datetime):
+    """Ceas fix pentru teste: datele din exemple (01–07.12.2026) nu „expiră” odată cu trecerea zilelor
+    (fereastra de 14 zile a deduplicării făcea testele să pice din 15.12.2026 și oprea publicarea)."""
+    ACUM = _dtm.datetime(2026, 12, 8, 12, 0, tzinfo=_dtm.timezone.utc)
+
+    @classmethod
+    def now(cls, tz=None):
+        return cls.ACUM.astimezone(tz) if tz else cls.ACUM.replace(tzinfo=None)
+
+    @classmethod
+    def utcnow(cls):
+        return cls.ACUM.replace(tzinfo=None)
+
+
+m.dt = _types.SimpleNamespace(**{k: getattr(_dtm, k) for k in dir(_dtm) if not k.startswith("__")})
+m.dt.datetime = _CeasFix
 
 persons = json.load(open(os.path.join(os.path.dirname(HERE), "persons.json"), encoding="utf-8"))
 mt = m.Matcher(persons)
