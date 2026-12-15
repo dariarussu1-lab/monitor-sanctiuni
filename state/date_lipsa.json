@@ -3801,6 +3801,87 @@
    "decis": "2026-12-15T15:54+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70004480": {
+   "cheie": "fa6cd9092f4324",
+   "msg": 449,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Nelli Parutenco</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/10-nelli-parutenco/\">10-nelli-parutenco</a>\n\nData nașterii: <b>21.03.1962</b>\n📎 Sursa: <a href=\"https://sanctions.lursoft.lv/person/nelli-alekseyevna-parutenko-neli-jardan/CANADA-68084005?pdf=1\">sanctions.lursoft.lv</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: 21.03.1962\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:57+02:00",
+   "rec": {
+    "camp": "data_nasterii",
+    "valoare": "21.03.1962",
+    "url": "https://sanctions.lursoft.lv/person/nelli-alekseyevna-parutenko-neli-jardan/CANADA-68084005?pdf=1",
+    "titlu_sursa": "sanctions.lursoft.lv",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "10-nelli-parutenco",
+    "cheie": "fa6cd9092f4324",
+    "gasit": "2026-12-15",
+    "vechi_val": "21.03.1962"
+   },
+   "raspuns_la": "448"
+  },
+  "p70004481": {
+   "cheie": "5eb7047d8199f2",
+   "msg": 450,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Nelli Parutenco</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/10-nelli-parutenco/\">10-nelli-parutenco</a>\n\nLocul nașterii: <b>Chișinău, Republica Moldova</b>\n📎 Sursa: <a href=\"https://sanctions.lursoft.lv/person/nelli-alekseyevna-parutenko-neli-jardan/CANADA-68084005?pdf=1\">sanctions.lursoft.lv</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:57+02:00",
+   "rec": {
+    "camp": "loc_nasterii",
+    "valoare": "Chișinău, Republica Moldova",
+    "url": "https://sanctions.lursoft.lv/person/nelli-alekseyevna-parutenko-neli-jardan/CANADA-68084005?pdf=1",
+    "titlu_sursa": "sanctions.lursoft.lv",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "10-nelli-parutenco",
+    "cheie": "5eb7047d8199f2",
+    "gasit": "2026-12-15"
+   },
+   "raspuns_la": "448"
+  },
+  "p70004482": {
+   "cheie": "11010f3a05d9d4",
+   "msg": 451,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Nelli Parutenco</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/10-nelli-parutenco/\">10-nelli-parutenco</a>\n\nCont public (Telegram/rețele): vk.ru <a href=\"https://vk.ru/id334638328\">https://vk.ru/id334638328</a>\n📎 Sursa: <a href=\"https://vk.ru/id334638328\">vk.ru</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:57+02:00",
+   "rec": {
+    "camp": "cont",
+    "valoare": "https://vk.ru/id334638328",
+    "url": "https://vk.ru/id334638328",
+    "titlu_sursa": "vk.ru",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "cont": {
+     "platforma": "vk.ru",
+     "nume": "id334638328"
+    },
+    "id": "10-nelli-parutenco",
+    "cheie": "11010f3a05d9d4",
+    "gasit": "2026-12-15"
+   },
+   "raspuns_la": "448"
+  },
+  "p70004483": {
+   "cheie": "2faf34f3cb2e8d",
+   "msg": 452,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Nelli Parutenco</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/10-nelli-parutenco/\">10-nelli-parutenco</a>\n\nSursă nouă: <a href=\"https://mirotvorets.info/category/show/428\">https://mirotvorets.info/category/show/428</a>\n📎 Sursa: <a href=\"https://mirotvorets.info/category/show/428\">mirotvorets.info</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:57+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://mirotvorets.info/category/show/428",
+    "url": "https://mirotvorets.info/category/show/428",
+    "titlu_sursa": "mirotvorets.info",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "10-nelli-parutenco",
+    "cheie": "2faf34f3cb2e8d",
+    "gasit": "2026-12-15"
+   },
+   "raspuns_la": "448"
   }
  },
  "verificat_la": {
@@ -4023,7 +4104,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.4046
+  "2026-12": 1.4117
  },
  "deep_jurnal": [
   {
@@ -4166,6 +4247,7 @@
   "409",
   "439",
   "441",
-  "446"
+  "446",
+  "448"
  ]
 }
