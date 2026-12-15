@@ -1,102 +1,6 @@
 {
  "coada": [
   {
-   "id": "05-evghenia-gutul",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
-   "titlu_sursa": "Elveția (SECO) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Elveția, Ucraina (CNSA)",
-   "data": "08.11.2024",
-   "sursa2": "https://www.opensanctions.org/entities/Q118378361/",
-   "regimuri": [
-    "Elveția",
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [
-    {
-     "titlu": "Ucraina (CNSA) — lista oficială",
-     "url": "https://www.president.gov.ua/documents/6962025-56549"
-    }
-   ],
-   "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 08.11.2024; Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "0be1c0341ee7d9",
-   "gasit": "2026-12-11"
-  },
-  {
-   "id": "22-alexandru-beschieru",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
-   "titlu_sursa": "Elveția (SECO) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Elveția",
-   "data": "12.08.2025",
-   "sursa2": "https://www.opensanctions.org/entities/NK-Kqvg4EAXTFQKEEo5BxJ33B/",
-   "regimuri": [
-    "Elveția"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 12.08.2025. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "54dfc8db7171fd",
-   "gasit": "2026-12-12"
-  },
-  {
-   "id": "08-mihail-vlah",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
-   "titlu_sursa": "Elveția (SECO) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Elveția",
-   "data": "08.11.2024",
-   "sursa2": "https://www.opensanctions.org/entities/NK-Ppr7FoaG4WLq3TYNAsqbch/",
-   "regimuri": [
-    "Elveția"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 08.11.2024. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "3e56e918618c4b",
-   "gasit": "2026-12-12"
-  },
-  {
-   "id": "25-natalia-parasca",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.president.gov.ua/documents/6962025-56549",
-   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Ucraina (CNSA)",
-   "data": "20.09.2025",
-   "sursa2": "https://www.opensanctions.org/entities/NK-SU2gFyLKfC56MVjccFkRPF/",
-   "regimuri": [
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "6ce82c1f31767a",
-   "gasit": "2026-12-12"
-  },
-  {
-   "id": "19-victor-petrov",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.president.gov.ua/documents/6962025-56549",
-   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Ucraina (CNSA)",
-   "data": "20.09.2025",
-   "sursa2": "https://www.opensanctions.org/entities/NK-ajJvvyr6rKq9eMYHv2pyo9/",
-   "regimuri": [
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "d3b143a0bb82e1",
-   "gasit": "2026-12-12"
-  },
-  {
    "id": "35-viktor-baranskyi",
    "sursa_tip": "OpenSanctions",
    "url": "https://drs.nsdc.gov.ua/",
@@ -468,17 +372,6 @@
   {
    "id": "46-vladimir-antiufeev",
    "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q2035045/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Novosibirsk, USSR (now Russian Federation)",
-   "cheie": "a46cc9f273d8da",
-   "gasit": "2026-12-14"
-  },
-  {
-   "id": "46-vladimir-antiufeev",
-   "sursa_tip": "OpenSanctions",
    "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html",
    "titlu_sursa": "Japonia — lista oficială",
    "verificat": true,
@@ -509,6 +402,96 @@
    "text": "Desemnare pe listele de sancțiuni: Japonia, 09.12.2014; Ucraina (CNSA) (133/2017), 15.05.2017; Noua Zeelandă, 18.03.2022; Australia (Autonomous (Russia)), 27.08.2023. Motivările aparțin autorităților care au sancționat.",
    "cheie": "26f58a92a73db6",
    "gasit": "2026-12-14"
+  },
+  {
+   "id": "O33-agent-de-asigurare-lider-asig-societate-",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "19.10.2022",
+   "sursa2": "https://www.opensanctions.org/entities/NK-KQsPeTSmCjpEgCdsXavbWA/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "ad9e3b30429066",
+   "gasit": "2026-12-15"
+  },
+  {
+   "id": "O34-organizatia-de-creditare-nebancara-lider",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "19.10.2022",
+   "sursa2": "https://www.opensanctions.org/entities/NK-R7fyw3iLptD7y4Cq8UTwYz/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "46f0507d343676",
+   "gasit": "2026-12-15"
+  },
+  {
+   "id": "O35-novastal-prim-srl",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "19.03.2019",
+   "sursa2": "https://www.opensanctions.org/entities/NK-ZJXC3z8bb2kmHCnZFsuiTQ/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (82/2019), 19.03.2019. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "576e85e801df02",
+   "gasit": "2026-12-15"
+  },
+  {
+   "id": "O36-okaf-trading-societatea-cu-raspundere-li",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "19.10.2022",
+   "sursa2": "https://www.opensanctions.org/entities/NK-ZzY2N6PvC3vQcGTZkNSYM6/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "294d6b1b0eb5f2",
+   "gasit": "2026-12-15"
+  },
+  {
+   "id": "O37-societatea-cu-raspundere-limitata-projec",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "19.10.2022",
+   "sursa2": "https://www.opensanctions.org/entities/NK-h7Uj7tzUdkzwKv9kf3BZRY/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "5dd3db612d8812",
+   "gasit": "2026-12-15"
   }
  ],
  "respinse": [
@@ -3501,11 +3484,162 @@
    "decis": "2026-12-14T16:43+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p800038": {
+   "cheie": "0be1c0341ee7d9",
+   "msg": 426,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Evghenia Guțul</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/05-evghenia-gutul/\">05-evghenia-gutul</a>\n\nRegim de sancțiuni lipsă: <b>08.11.2024</b> — Desemnare pe listele de sancțiuni: Elveția (SECO), 08.11.2024; Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q118378361/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:03+02:00",
+   "rec": {
+    "id": "05-evghenia-gutul",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+    "titlu_sursa": "Elveția (SECO) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Elveția, Ucraina (CNSA)",
+    "data": "08.11.2024",
+    "sursa2": "https://www.opensanctions.org/entities/Q118378361/",
+    "regimuri": [
+     "Elveția",
+     "Ucraina (CNSA)"
+    ],
+    "surse_extra": [
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://www.president.gov.ua/documents/6962025-56549"
+     }
+    ],
+    "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 08.11.2024; Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "0be1c0341ee7d9",
+    "gasit": "2026-12-11"
+   }
+  },
+  "p800039": {
+   "cheie": "e5af18e825dd5b",
+   "msg": 427,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Mihail Kușakov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/48-mihail-kusakov/\">48-mihail-kusakov</a>\n\nLocul nașterii: <b>Moldova (RSS Moldovenească / Republica Moldova), potrivit listei de sancțiuni a Regatului Unit</b>\n📎 Sursa: <a href=\"https://www.bvifsc.vg/sites/default/files/2022-04-13_russia_notice.pdf\">Russia notice 13.04.2022 – lista sancțiunilor Regatului Unit (Russia (Sanctions) (EU Exit) Regulations 2019)</a> · Claude + web\n<i>„KUSHAKOV, Mikhail Nikolaevich DOB: 23/11/1958. POB: Moldova”</i>\n⚠️ Pagina sursei nu a putut fi deschisă automat (sau nu conține citatul): verifică linkul înainte de „Aprob”.\n⚠️ Alte surse indică: USSR (OpenSanctions)\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:03+02:00",
+   "rec": {
+    "id": "48-mihail-kusakov",
+    "camp": "loc_nasterii",
+    "valoare": "Moldova (RSS Moldovenească / Republica Moldova), potrivit listei de sancțiuni a Regatului Unit",
+    "url": "https://www.bvifsc.vg/sites/default/files/2022-04-13_russia_notice.pdf",
+    "titlu_sursa": "Russia notice 13.04.2022 – lista sancțiunilor Regatului Unit (Russia (Sanctions) (EU Exit) Regulations 2019)",
+    "citat": "KUSHAKOV, Mikhail Nikolaevich DOB: 23/11/1958. POB: Moldova",
+    "sursa_tip": "Claude + web",
+    "verificat": false,
+    "pagina_deschisa": false,
+    "cheie": "e5af18e825dd5b",
+    "gasit": "2026-12-15"
+   }
+  },
+  "p800040": {
+   "cheie": "54dfc8db7171fd",
+   "msg": 428,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nRegim de sancțiuni lipsă: <b>12.08.2025</b> — Desemnare pe listele de sancțiuni: Elveția (SECO), 12.08.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-Kqvg4EAXTFQKEEo5BxJ33B/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:03+02:00",
+   "rec": {
+    "id": "22-alexandru-beschieru",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+    "titlu_sursa": "Elveția (SECO) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Elveția",
+    "data": "12.08.2025",
+    "sursa2": "https://www.opensanctions.org/entities/NK-Kqvg4EAXTFQKEEo5BxJ33B/",
+    "regimuri": [
+     "Elveția"
+    ],
+    "surse_extra": [],
+    "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 12.08.2025. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "54dfc8db7171fd",
+    "gasit": "2026-12-12"
+   }
+  },
+  "p800041": {
+   "cheie": "3e56e918618c4b",
+   "msg": 429,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Mihail Vlah</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/08-mihail-vlah/\">08-mihail-vlah</a>\n\nRegim de sancțiuni lipsă: <b>08.11.2024</b> — Desemnare pe listele de sancțiuni: Elveția (SECO), 08.11.2024. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-Ppr7FoaG4WLq3TYNAsqbch/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:03+02:00",
+   "rec": {
+    "id": "08-mihail-vlah",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+    "titlu_sursa": "Elveția (SECO) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Elveția",
+    "data": "08.11.2024",
+    "sursa2": "https://www.opensanctions.org/entities/NK-Ppr7FoaG4WLq3TYNAsqbch/",
+    "regimuri": [
+     "Elveția"
+    ],
+    "surse_extra": [],
+    "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 08.11.2024. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "3e56e918618c4b",
+    "gasit": "2026-12-12"
+   }
+  },
+  "p800042": {
+   "cheie": "6ce82c1f31767a",
+   "msg": 430,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Natalia Parasca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/25-natalia-parasca/\">25-natalia-parasca</a>\n\nRegim de sancțiuni lipsă: <b>20.09.2025</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-SU2gFyLKfC56MVjccFkRPF/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:03+02:00",
+   "rec": {
+    "id": "25-natalia-parasca",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.president.gov.ua/documents/6962025-56549",
+    "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Ucraina (CNSA)",
+    "data": "20.09.2025",
+    "sursa2": "https://www.opensanctions.org/entities/NK-SU2gFyLKfC56MVjccFkRPF/",
+    "regimuri": [
+     "Ucraina (CNSA)"
+    ],
+    "surse_extra": [],
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "6ce82c1f31767a",
+    "gasit": "2026-12-12"
+   }
+  },
+  "p800043": {
+   "cheie": "d3b143a0bb82e1",
+   "msg": 431,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Victor Petrov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/19-victor-petrov/\">19-victor-petrov</a>\n\nRegim de sancțiuni lipsă: <b>20.09.2025</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-ajJvvyr6rKq9eMYHv2pyo9/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:03+02:00",
+   "rec": {
+    "id": "19-victor-petrov",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.president.gov.ua/documents/6962025-56549",
+    "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Ucraina (CNSA)",
+    "data": "20.09.2025",
+    "sursa2": "https://www.opensanctions.org/entities/NK-ajJvvyr6rKq9eMYHv2pyo9/",
+    "regimuri": [
+     "Ucraina (CNSA)"
+    ],
+    "surse_extra": [],
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "d3b143a0bb82e1",
+    "gasit": "2026-12-12"
+   }
   }
  },
  "verificat_la": {
   "22-alexandru-beschieru": {
-   "wikidata": "2026-12-09",
+   "wikidata": "2026-12-15",
    "web": "2026-12-09"
   },
   "18-chiril-guzun": {
@@ -3522,7 +3656,7 @@
    "wikidata": "2026-12-14"
   },
   "23-vadim-grozavu": {
-   "wikidata": "2026-12-09"
+   "wikidata": "2026-12-15"
   },
   "26-iurie-neculiti": {
    "wikidata": "2026-12-14"
@@ -3531,13 +3665,13 @@
    "wikidata": "2026-12-14"
   },
   "28-alina-juc": {
-   "wikidata": "2026-12-09"
+   "wikidata": "2026-12-15"
   },
   "31-ruslan-garbali": {
-   "wikidata": "2026-12-09"
+   "wikidata": "2026-12-15"
   },
   "32-veaceslav-valico": {
-   "wikidata": "2026-12-09"
+   "wikidata": "2026-12-15"
   },
   "34-ludmila-romanovscaia": {
    "wikidata": "2026-12-14",
@@ -3567,13 +3701,13 @@
    "wikidata": "2026-12-10"
   },
   "03-maria-albot": {
-   "wikidata": "2026-12-10"
+   "wikidata": "2026-12-15"
   },
   "04-ilia-uzun": {
    "wikidata": "2026-12-10"
   },
   "10-nelli-parutenco": {
-   "wikidata": "2026-12-10"
+   "wikidata": "2026-12-15"
   },
   "12-dumitru-chitoroaga": {
    "wikidata": "2026-12-10"
@@ -3700,14 +3834,30 @@
    "wikidata": "2026-12-14"
   },
   "48-mihail-kusakov": {
-   "wikidata": "2026-12-14"
+   "wikidata": "2026-12-14",
+   "web": "2026-12-15"
   },
   "O32-societatea-pe-actiuni-de-tip-deschis-tir": {
    "wikidata": "2026-12-14"
+  },
+  "O33-agent-de-asigurare-lider-asig-societate-": {
+   "wikidata": "2026-12-15"
+  },
+  "O34-organizatia-de-creditare-nebancara-lider": {
+   "wikidata": "2026-12-15"
+  },
+  "O35-novastal-prim-srl": {
+   "wikidata": "2026-12-15"
+  },
+  "O36-okaf-trading-societatea-cu-raspundere-li": {
+   "wikidata": "2026-12-15"
+  },
+  "O37-societatea-cu-raspundere-limitata-projec": {
+   "wikidata": "2026-12-15"
   }
  },
  "cost": {
-  "2026-12": 1.1772
+  "2026-12": 1.3918
  },
  "deep_jurnal": [
   {
@@ -3739,11 +3889,16 @@
    "zi": "2026-12-14",
    "id": "47-alexandr-okulov",
    "gasiri": 2
+  },
+  {
+   "zi": "2026-12-15",
+   "id": "48-mihail-kusakov",
+   "gasiri": 1
   }
  ],
- "n": 800037,
- "ultima_rulare": "2026-12-14T15:03+02:00",
- "nota_zi": "2026-12-14",
+ "n": 800043,
+ "ultima_rulare": "2026-12-15T15:03+02:00",
+ "nota_zi": "2026-12-15",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -3792,6 +3947,18 @@
   "333": {
    "id": "46-vladimir-antiufeev",
    "zi": "2026-12-14"
+  },
+  "432": {
+   "id": "48-mihail-kusakov",
+   "zi": "2026-12-15"
+  },
+  "433": {
+   "id": "03-maria-albot",
+   "zi": "2026-12-15"
+  },
+  "434": {
+   "id": "10-nelli-parutenco",
+   "zi": "2026-12-15"
   }
  },
  "raspunsuri": [

@@ -1,5 +1,5 @@
 {
- "versiune": "20261214074844-maf",
+ "versiune": "20261215122146-dxc",
  "vazute": [
   "NK-2cLzexx7sCiRmYABz6zuNb",
   "NK-4wQhmJRArjhhbnHnp7YoMN",
@@ -4387,13 +4387,512 @@
    "rezultat": "O37-societatea-cu-raspundere-limitata-projec",
    "word": "fise_word/Fisa_OSINT_O37_Societatea_Cu_Raspundere_Limitata_Projec.docx",
    "anuntat": true
+  },
+  "p900036": {
+   "id": "NK-7HcSXatXDdnwEDtnMp9DiK",
+   "msg": 420,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Universitatea Federală din Orientul Îndepărtat</b> (nr. de înregistrare 1022501297785, 2536014538), sancționată de <b>Ucraina (CNSA)</b> la 09.06.2022 (401/2022), în legătură cu măsuri restrictive aplicate de Ucraina (CNSA, program 401/2022) prin decret prezidențial, la 9 iunie 2022.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: adresa din RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-7HcSXatXDdnwEDtnMp9DiK/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:01+02:00",
+   "rec": {
+    "id": "NK-7HcSXatXDdnwEDtnMp9DiK",
+    "tip": "organizatie",
+    "baza_md": "adresă",
+    "nume": "Далекосхідний федеральний університет",
+    "nume_lista": [
+     "Дальневосточный федеральный университет",
+     "Далекосхідний федеральний університет"
+    ],
+    "alias": [
+     "Dalekoskhidnyi federalnyi universytet"
+    ],
+    "nastere": [],
+    "loc_nastere": [],
+    "gen": "",
+    "cetatenie": [],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [
+     "1022501297785",
+     "2536014538"
+    ],
+    "infiintare": "",
+    "adresa": [
+     "Російська Федерація, Приморський край, м. Владивосток, вул. Молдовцева, буд. 12"
+    ],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "401/2022",
+      "motiv": "",
+      "prevederi": "припинення культурних обмінів, наукового співробітництва, освітніх та спортивних контактів, розважальних програм з іноземними державами та іноземними юридичними особами",
+      "data": "2022-06-09",
+      "sfarsit": "",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2022-06-09",
+    "ultima_desemnare": "2022-06-09",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-7HcSXatXDdnwEDtnMp9DiK/",
+    "ro": {
+     "nume_ro": "Universitatea Federală din Orientul Îndepărtat",
+     "gen": "organizatie",
+     "in_legatura_cu": "măsuri restrictive aplicate de Ucraina (CNSA, program 401/2022) prin decret prezidențial, la 9 iunie 2022",
+     "motivare_ro": "",
+     "rezumat": "Universitatea Federală din Orientul Îndepărtat (Vladivostok, Federația Rusă) figurează în lista de sancțiuni a Ucrainei, program 401/2022, decizie a CNSA din 9 iunie 2022. Lista nu indică o motivare.",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Instituție de învățământ superior din Federația Rusă, cu sediul la Vladivostok, pe strada Moldovțeva nr. 12 (legătură cu Moldova indicată în date: adresă)"
+    }
+   }
+  },
+  "p900037": {
+   "id": "NK-X78nr7pYrfodmMmQoHzEFc",
+   "msg": 421,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Vladimir Bucarski</b> (Букарский Владимир Валерьевич, Букарський Володимир Валерійович), născut la 02.06.1973 în м. Кишинів, sancționat de <b>Ucraina (CNSA)</b> la 16.09.2015 (549/2015), în legătură cu măsuri restrictive ale Ucrainei (refuzul și anularea vizelor, interdicții de intrare pe teritoriul Ucrainei), în baza mai multor decizii din 2015–2021.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:01+02:00",
+   "rec": {
+    "id": "NK-X78nr7pYrfodmMmQoHzEFc",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "Букарський Володимир Валерійович",
+    "nume_lista": [
+     "Букарский Владимир Валерьевич",
+     "Букарський Володимир Валерійович"
+    ],
+    "alias": [
+     "Bukarskyi Volodymyr Valeriiovych"
+    ],
+    "nastere": [
+     "02.06.1973"
+    ],
+    "loc_nastere": [
+     "м. Кишинів",
+     "Молдова, Кишинів"
+    ],
+    "gen": "",
+    "cetatenie": [
+     "il",
+     "md",
+     "ru"
+    ],
+    "functii": [
+     "активний блогер молдовського сегмента соціальних мереж «Facebook» та «В контакте»",
+     "експерт Візантійського клубу «Катехон» при Інституті філософії Російської академії наук",
+     "експерт Візантійського клубу \"Катехон\" при Інституті філософії Російської академії наук",
+     "політолог"
+    ],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "126/2018",
+      "motiv": "",
+      "prevederi": "відмова в наданні та скасування віз резидентам іноземних держав, застосування інших заборон в’їзду на територію України",
+      "data": "2018-05-14",
+      "sfarsit": "2021-05-14",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "549/2015",
+      "motiv": "",
+      "prevederi": "відмова в наданні та скасування віз резидентам іноземних держав, застосування інших заборон в’їзду на територію України",
+      "data": "2015-09-16",
+      "sfarsit": "2016-09-16",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "265/2021",
+      "motiv": "",
+      "prevederi": "відмова в наданні та скасування віз резидентам іноземних держав, застосування інших заборон в’їзду на територію України",
+      "data": "2021-06-24",
+      "sfarsit": "2024-06-24",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "133/2017",
+      "motiv": "",
+      "prevederi": "відмова в наданні та скасування віз резидентам іноземних держав, застосування інших заборон в’їзду на територію України",
+      "data": "2017-05-15",
+      "sfarsit": "2018-05-15",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "133/2017",
+      "motiv": "",
+      "prevederi": "",
+      "data": "2017-05-15",
+      "sfarsit": "",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "176/2018",
+      "motiv": "",
+      "prevederi": "відмова в наданні та скасування віз резидентам іноземних держав, застосування інших заборон в’їзду на територію України",
+      "data": "2018-06-21",
+      "sfarsit": "2021-06-21",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "467/2016",
+      "motiv": "",
+      "prevederi": "відмова в наданні та скасування віз резидентам іноземних держав, застосування інших заборон в’їзду на територію України",
+      "data": "2016-10-17",
+      "sfarsit": "2017-10-17",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "133/2017",
+      "motiv": "",
+      "prevederi": "",
+      "data": "2017-05-15",
+      "sfarsit": "",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2015-09-16",
+    "ultima_desemnare": "2021-06-24",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/",
+    "ro": {
+     "nume_ro": "Vladimir Bucarski",
+     "gen": "m",
+     "in_legatura_cu": "măsuri restrictive ale Ucrainei (refuzul și anularea vizelor, interdicții de intrare pe teritoriul Ucrainei), în baza mai multor decizii din 2015–2021",
+     "motivare_ro": "",
+     "rezumat": "Vladimir Bucarski, născut la Chișinău în 1973, figurează în listele de sancțiuni ale Ucrainei (CNSA). Listele indică mai multe decizii, între 16 septembrie 2015 și 24 iunie 2021, ce prevăd refuzul și anularea vizelor și interdicții de intrare în Ucraina.",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Politolog și blogger activ în segmentul moldovenesc al rețelelor sociale Facebook și VKontakte, expert al Clubului Bizantin „Katehon” de pe lângă Institutul de Filosofie al Academiei Ruse de Științe; cetățenii indicate în listă: Israel, Republica Moldova, Rusia"
+    }
+   }
+  },
+  "p900038": {
+   "id": "NK-5nntPTBzCLNFtE6GJHqs5C",
+   "msg": 422,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Ion Gușan</b> (GUSHAN ION, Гушан Іон), născut la 17.12.1971 în Республіка Молдова, sancționat de <b>Ucraina (CNSA)</b> la 21.05.2021 (203/2021), în legătură cu măsuri restrictive (sancțiuni) aplicate de Ucraina prin decizia CNSA din 21 mai 2021, program 203/2021, fără motivare publicată în listă.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-5nntPTBzCLNFtE6GJHqs5C/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:01+02:00",
+   "rec": {
+    "id": "NK-5nntPTBzCLNFtE6GJHqs5C",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "GUSHAN ION",
+    "nume_lista": [
+     "GUSHAN ION",
+     "Гушан Іон"
+    ],
+    "alias": [
+     "Hushan Ion"
+    ],
+    "nastere": [
+     "17.12.1971"
+    ],
+    "loc_nastere": [
+     "Республіка Молдова"
+    ],
+    "gen": "",
+    "cetatenie": [
+     "md"
+    ],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "203/2021",
+      "motiv": "",
+      "prevederi": "обмеження торговельних операцій обмеження, часткове чи повне припинення транзиту ресурсів, польотів та перевезень територією України зупинення виконання економічних та фінансових зобов’язань запобігання виведенню капіталів за межі України відмова в наданні та скасування віз резидентам іноземних держав, застосування інших заборон в’їзду на територію України припинення дії або зупинення ліцензій та інших   дозволів, одержання (наявність) яких є умовою для здійснення певного виду діяльності, зокрем",
+      "data": "2021-05-21",
+      "sfarsit": "",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2021-05-21",
+    "ultima_desemnare": "2021-05-21",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-5nntPTBzCLNFtE6GJHqs5C/",
+    "ro": {
+     "nume_ro": "Ion Gușan",
+     "gen": "m",
+     "in_legatura_cu": "măsuri restrictive (sancțiuni) aplicate de Ucraina prin decizia CNSA din 21 mai 2021, program 203/2021, fără motivare publicată în listă",
+     "motivare_ro": "",
+     "rezumat": "Ion Gușan, născut la 17.12.1971, cetățean al Republicii Moldova, figurează în lista sancțiunilor Ucrainei. Decizia aparține Consiliului Securității Naționale și Apărării (CNSA), din 21 mai 2021.",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Cetățean al Republicii Moldova, născut la 17.12.1971; lista nu indică funcții sau activitate."
+    }
+   }
+  },
+  "p900039": {
+   "id": "NK-WDRmBsfHtFpsJX8vCvoMpp",
+   "msg": 423,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Petr Gâlca</b> (GILKA PETR, Гілка Петр), născut la 17.07.1962 în Республіка Молдова, sancționat de <b>Ucraina (CNSA)</b> la 21.05.2021 (203/2021), în legătură cu aplicarea de sancțiuni de către Ucraina prin decizia CNSA din programul 203/2021, intrată în vigoare la 21 mai 2021.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-WDRmBsfHtFpsJX8vCvoMpp/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:01+02:00",
+   "rec": {
+    "id": "NK-WDRmBsfHtFpsJX8vCvoMpp",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "GILKA PETR",
+    "nume_lista": [
+     "GILKA PETR",
+     "Гілка Петр"
+    ],
+    "alias": [
+     "Hilka Petr"
+    ],
+    "nastere": [
+     "17.07.1962"
+    ],
+    "loc_nastere": [
+     "Республіка Молдова"
+    ],
+    "gen": "",
+    "cetatenie": [
+     "md"
+    ],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "203/2021",
+      "motiv": "",
+      "prevederi": "обмеження, часткове чи повне припинення транзиту ресурсів, польотів та перевезень територією України обмеження торговельних операцій обмеження або припинення надання телекомунікаційних послуг та використання телекомунікаційних мереж загального користування відмова в наданні та скасування віз резидентам іноземних держав, застосування інших заборон в’їзду на територію України запобігання виведенню капіталів за межі України припинення дії або зупинення ліцензій та інших   дозволів, одержання (наявн",
+      "data": "2021-05-21",
+      "sfarsit": "",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2021-05-21",
+    "ultima_desemnare": "2021-05-21",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-WDRmBsfHtFpsJX8vCvoMpp/",
+    "ro": {
+     "nume_ro": "Petr Gâlca",
+     "gen": "m",
+     "in_legatura_cu": "aplicarea de sancțiuni de către Ucraina prin decizia CNSA din programul 203/2021, intrată în vigoare la 21 mai 2021",
+     "motivare_ro": "",
+     "rezumat": "Petr Gâlca, născut la 17.07.1962 în Republica Moldova, figurează în lista de sancțiuni a Ucrainei. Decizia aparține Consiliului Securității Naționale și Apărării (CNSA), programul 203/2021, din 21 mai 2021.",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Cetățean al Republicii Moldova, născut la 17.07.1962 în Republica Moldova; în listă apare și ca Hilka Petr"
+    }
+   }
+  },
+  "p900040": {
+   "id": "NK-hnNpm5GvKPY4tPLNFvEpuu",
+   "msg": 424,
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Socolov Popovici</b> (Поповічі Соколов, Popovichi Sokolov), născut la 17.07.1962 în Молдова, sancționat de <b>Ucraina (CNSA)</b> la 21.05.2021 (203/2021), în legătură cu includerea în lista sancțiunilor Ucrainei (CNSA), în baza programului 203/2021, cu restricții precum interdicția de intrare și limitarea tranzitului și a operațiunilor comerciale.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-hnNpm5GvKPY4tPLNFvEpuu/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:01+02:00",
+   "rec": {
+    "id": "NK-hnNpm5GvKPY4tPLNFvEpuu",
+    "tip": "persoana",
+    "baza_md": "cetățenie",
+    "nume": "POPOVICI SOCOLOV",
+    "nume_lista": [
+     "Поповічі Соколов",
+     "POPOVICI SOCOLOV"
+    ],
+    "alias": [
+     "Popovichi Sokolov"
+    ],
+    "nastere": [
+     "17.07.1962"
+    ],
+    "loc_nastere": [
+     "Молдова"
+    ],
+    "gen": "",
+    "cetatenie": [
+     "md"
+    ],
+    "functii": [],
+    "note": "",
+    "acte": [],
+    "inregistrare": [],
+    "infiintare": "",
+    "adresa": [],
+    "surse_web": [],
+    "sanctiuni": [
+     {
+      "autoritate": "National Security and Defense Council",
+      "program": "203/2021",
+      "motiv": "",
+      "prevederi": "обмеження, часткове чи повне припинення транзиту ресурсів, польотів та перевезень територією України обмеження торговельних операцій відмова в наданні та скасування віз резидентам іноземних держав, застосування інших заборон в’їзду на територію України зупинення виконання економічних та фінансових зобов’язань обмеження або припинення надання телекомунікаційних послуг та використання телекомунікаційних мереж загального користування припинення видачі дозволів, ліцензій на ввезення в Україну з іноз",
+      "data": "2021-05-21",
+      "sfarsit": "",
+      "url": "https://drs.nsdc.gov.ua/",
+      "seturi": [
+       "ua_nsdc_sanctions"
+      ],
+      "jurisdictii": [
+       "Ucraina (CNSA)"
+      ],
+      "oficial": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "jurisdictii": [
+     {
+      "nume": "Ucraina (CNSA)",
+      "url": "https://drs.nsdc.gov.ua/",
+      "set": "ua_nsdc_sanctions"
+     }
+    ],
+    "legaturi": [],
+    "prima_desemnare": "2021-05-21",
+    "ultima_desemnare": "2021-05-21",
+    "vazut_prima_data": "2023-04-20",
+    "opensanctions": "https://www.opensanctions.org/entities/NK-hnNpm5GvKPY4tPLNFvEpuu/",
+    "ro": {
+     "nume_ro": "Socolov Popovici",
+     "gen": "m",
+     "in_legatura_cu": "includerea în lista sancțiunilor Ucrainei (CNSA), în baza programului 203/2021, cu restricții precum interdicția de intrare și limitarea tranzitului și a operațiunilor comerciale",
+     "motivare_ro": "",
+     "rezumat": "Socolov Popovici, născut în 1962 în Moldova, este inclus în lista sancțiunilor Ucrainei. Decizia aparține Consiliului Securității Naționale și Apărării (CNSA) și datează din 21 mai 2021 (program 203/2021).",
+     "categorie": "Desemnare Ucraina",
+     "descriere": "Cetățean al Republicii Moldova, născut la 17.07.1962; lista nu indică funcția sau activitatea."
+    }
+   }
   }
  },
  "cost": {
-  "2026-12": 0.3057
+  "2026-12": 0.3403
  },
- "n": 900035,
- "ramase": 9,
- "ultima_rulare": "2026-12-14T15:01+02:00",
- "nota_zi": "2026-12-14"
+ "n": 900040,
+ "ramase": 4,
+ "ultima_rulare": "2026-12-15T15:01+02:00",
+ "nota_zi": "2026-12-15"
 }
