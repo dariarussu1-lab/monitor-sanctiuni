@@ -3347,7 +3347,8 @@
    "O34-organizatia-de-creditare-nebancara-lider",
    "O35-novastal-prim-srl",
    "O36-okaf-trading-societatea-cu-raspundere-li",
-   "O37-societatea-cu-raspundere-limitata-projec"
+   "O37-societatea-cu-raspundere-limitata-projec",
+   "49-vladimir-bucarski"
   ]
  },
  {
@@ -4629,6 +4630,12 @@
   "url": "https://www.opensanctions.org/entities/NK-h7Uj7tzUdkzwKv9kf3BZRY/",
   "fise": [
    "O37-societatea-cu-raspundere-limitata-projec"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/",
+  "fise": [
+   "49-vladimir-bucarski"
   ]
  }
 ]

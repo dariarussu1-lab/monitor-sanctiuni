@@ -122,7 +122,8 @@
   "NK-R7fyw3iLptD7y4Cq8UTwYz": "O34-organizatia-de-creditare-nebancara-lider",
   "NK-ZJXC3z8bb2kmHCnZFsuiTQ": "O35-novastal-prim-srl",
   "NK-ZzY2N6PvC3vQcGTZkNSYM6": "O36-okaf-trading-societatea-cu-raspundere-li",
-  "NK-h7Uj7tzUdkzwKv9kf3BZRY": "O37-societatea-cu-raspundere-limitata-projec"
+  "NK-h7Uj7tzUdkzwKv9kf3BZRY": "O37-societatea-cu-raspundere-limitata-projec",
+  "NK-X78nr7pYrfodmMmQoHzEFc": "49-vladimir-bucarski"
  },
  "propuneri": {
   "p900001": {
@@ -4472,7 +4473,7 @@
    "id": "NK-X78nr7pYrfodmMmQoHzEFc",
    "msg": 421,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Vladimir Bucarski</b> (Букарский Владимир Валерьевич, Букарський Володимир Валерійович), născut la 02.06.1973 în м. Кишинів, sancționat de <b>Ucraina (CNSA)</b> la 16.09.2015 (549/2015), în legătură cu măsuri restrictive ale Ucrainei (refuzul și anularea vizelor, interdicții de intrare pe teritoriul Ucrainei), în baza mai multor decizii din 2015–2021.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:01+02:00",
    "rec": {
     "id": "NK-X78nr7pYrfodmMmQoHzEFc",
@@ -4662,7 +4663,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Politolog și blogger activ în segmentul moldovenesc al rețelelor sociale Facebook și VKontakte, expert al Clubului Bizantin „Katehon” de pe lângă Institutul de Filosofie al Academiei Ruse de Științe; cetățenii indicate în listă: Israel, Republica Moldova, Rusia"
     }
-   }
+   },
+   "decis": "2026-12-15T15:41+02:00",
+   "de": "Purple_venom",
+   "rezultat": "49-vladimir-bucarski",
+   "word": "fise_word/Fisa_OSINT_49_Vladimir_Bucarski.docx"
   },
   "p900038": {
    "id": "NK-5nntPTBzCLNFtE6GJHqs5C",

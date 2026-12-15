@@ -763,5 +763,19 @@
     "context_required": [],
     "surnames": [],
     "context_moldova": true
+  },
+  {
+    "n": 49,
+    "id": "49-vladimir-bucarski",
+    "name": "Vladimir Bucarski",
+    "variants": [
+      "Vladimir Bucarski",
+      "Букарский Владимир Валерьевич",
+      "Букарський Володимир Валерійович",
+      "Bukarskyi Volodymyr Valeriiovych"
+    ],
+    "context_required": [],
+    "surnames": [],
+    "context_moldova": true
   }
 ]

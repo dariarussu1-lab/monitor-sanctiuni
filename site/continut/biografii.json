@@ -5881,5 +5881,97 @@
     }
    ]
   }
+ ],
+ "49-vladimir-bucarski": [
+  {
+   "data": "16.09.2015",
+   "text": "Sancționat de Ucraina (CNSA) (549/2015); la propunerea: National Security and Defense Council.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    },
+    {
+     "titlu": "Ucraina (CNSA) — lista oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    }
+   ]
+  },
+  {
+   "data": "17.10.2016",
+   "text": "Sancționat de Ucraina (CNSA) (467/2016); la propunerea: National Security and Defense Council.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    },
+    {
+     "titlu": "Ucraina (CNSA) — lista oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    }
+   ]
+  },
+  {
+   "data": "15.05.2017",
+   "text": "Sancționat de Ucraina (CNSA) (133/2017); la propunerea: National Security and Defense Council.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    },
+    {
+     "titlu": "Ucraina (CNSA) — lista oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    }
+   ]
+  },
+  {
+   "data": "14.05.2018",
+   "text": "Sancționat de Ucraina (CNSA) (126/2018); la propunerea: National Security and Defense Council.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    },
+    {
+     "titlu": "Ucraina (CNSA) — lista oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    }
+   ]
+  },
+  {
+   "data": "21.06.2018",
+   "text": "Sancționat de Ucraina (CNSA) (176/2018); la propunerea: National Security and Defense Council.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    },
+    {
+     "titlu": "Ucraina (CNSA) — lista oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    }
+   ]
+  },
+  {
+   "data": "24.06.2021",
+   "text": "Sancționat de Ucraina (CNSA) (265/2021); la propunerea: National Security and Defense Council.",
+   "acuzare": false,
+   "surse": [
+    {
+     "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    },
+    {
+     "titlu": "Ucraina (CNSA) — lista oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    }
+   ]
+  }
  ]
 }
