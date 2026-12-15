@@ -622,7 +622,8 @@
   "54dfc8db7171fd",
   "6ce82c1f31767a",
   "3e56e918618c4b",
-  "d3b143a0bb82e1"
+  "d3b143a0bb82e1",
+  "51078ef8568675"
  ],
  "propuneri": {
   "p800001": {
@@ -3664,7 +3665,7 @@
    "cheie": "51078ef8568675",
    "msg": 440,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Mihail Kușakov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/48-mihail-kusakov/\">48-mihail-kusakov</a>\n\nPortret: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: <a href=\"https://psyjournals.ru/authors/4051/biography\">psyjournals.ru</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în portretul de pe site.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:47+02:00",
    "rec": {
     "camp": "portret",
@@ -3678,7 +3679,9 @@
     "cheie": "51078ef8568675",
     "gasit": "2026-12-15"
    },
-   "raspuns_la": "439"
+   "raspuns_la": "439",
+   "decis": "2026-12-15T15:48+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
