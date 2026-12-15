@@ -618,7 +618,8 @@
   "25d926d3f4296f",
   "0727d9fbdf97ab",
   "0be1c0341ee7d9",
-  "e5af18e825dd5b"
+  "e5af18e825dd5b",
+  "54dfc8db7171fd"
  ],
  "propuneri": {
   "p800001": {
@@ -3548,7 +3549,7 @@
    "cheie": "54dfc8db7171fd",
    "msg": 428,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Alexandru Beșchieru</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/22-alexandru-beschieru/\">22-alexandru-beschieru</a>\n\nRegim de sancțiuni lipsă: <b>12.08.2025</b> — Desemnare pe listele de sancțiuni: Elveția (SECO), 12.08.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-Kqvg4EAXTFQKEEo5BxJ33B/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:03+02:00",
    "rec": {
     "id": "22-alexandru-beschieru",
@@ -3567,7 +3568,9 @@
     "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 12.08.2025. Motivările aparțin autorităților care au sancționat.",
     "cheie": "54dfc8db7171fd",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-15T15:45+02:00",
+   "de": "Purple_venom"
   },
   "p800041": {
    "cheie": "3e56e918618c4b",

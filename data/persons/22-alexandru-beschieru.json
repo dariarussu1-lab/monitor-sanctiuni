@@ -28,8 +28,12 @@
     "https://data.europa.eu/apps/eusanctionstracker/subjects/177590",
     "https://lexopti.com/fr/analyse/alexandru-beschieru-lxvqbr7bbsui",
     "https://gov.md/sites/default/files/media/documents/2025-07/Decizia%20CIS%20nr.%207_consolidat%C4%83.pdf",
-    "https://ro.wikipedia.org/wiki/21_martie"
+    "https://ro.wikipedia.org/wiki/21_martie",
+    "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html"
   ],
   "registry_edition": "30.11.2026",
-  "birth_place": "Chișinău, Republica Moldova"
+  "birth_place": "Chișinău, Republica Moldova",
+  "regimuri_extra": [
+    "Elveția"
+  ]
 }
