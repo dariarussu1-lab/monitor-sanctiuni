@@ -90,7 +90,9 @@
   "ua-nsdc-33656-cofu-urie",
   "ua-nsdc-33657-sornikov-igor"
  ],
- "respinse": [],
+ "respinse": [
+  "NK-7HcSXatXDdnwEDtnMp9DiK"
+ ],
  "aprobate": {
   "ua-nsdc-33649-konstantinov-dmitrij": "36-dmitrii-konstantinov",
   "Q20821033": "37-vasile-bolea",
@@ -4392,7 +4394,7 @@
    "id": "NK-7HcSXatXDdnwEDtnMp9DiK",
    "msg": 420,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Universitatea Federală din Orientul Îndepărtat</b> (nr. de înregistrare 1022501297785, 2536014538), sancționată de <b>Ucraina (CNSA)</b> la 09.06.2022 (401/2022), în legătură cu măsuri restrictive aplicate de Ucraina (CNSA, program 401/2022) prin decret prezidențial, la 9 iunie 2022.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: adresa din RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-7HcSXatXDdnwEDtnMp9DiK/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "r",
    "trimis": "2026-12-15T15:01+02:00",
    "rec": {
     "id": "NK-7HcSXatXDdnwEDtnMp9DiK",
@@ -4461,7 +4463,9 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Instituție de învățământ superior din Federația Rusă, cu sediul la Vladivostok, pe strada Moldovțeva nr. 12 (legătură cu Moldova indicată în date: adresă)"
     }
-   }
+   },
+   "decis": "2026-12-15T15:40+02:00",
+   "de": "Purple_venom"
   },
   "p900037": {
    "id": "NK-X78nr7pYrfodmMmQoHzEFc",
