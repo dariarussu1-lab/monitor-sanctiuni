@@ -632,7 +632,8 @@
   "fa6cd9092f4324",
   "5eb7047d8199f2",
   "11010f3a05d9d4",
-  "2faf34f3cb2e8d"
+  "2faf34f3cb2e8d",
+  "5536a900c99725"
  ],
  "propuneri": {
   "p800001": {
@@ -3901,7 +3902,7 @@
    "cheie": "5536a900c99725",
    "msg": 454,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Maria Albot</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/03-maria-albot/\">03-maria-albot</a>\n\nSursă nouă: <a href=\"https://mirotvorets.info/category/show/419\">https://mirotvorets.info/category/show/419</a>\n📎 Sursa: <a href=\"https://mirotvorets.info/category/show/419\">mirotvorets.info</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:58+02:00",
    "rec": {
     "camp": "sursa",
@@ -3914,7 +3915,9 @@
     "cheie": "5536a900c99725",
     "gasit": "2026-12-15"
    },
-   "raspuns_la": "453"
+   "raspuns_la": "453",
+   "decis": "2026-12-15T15:58+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
