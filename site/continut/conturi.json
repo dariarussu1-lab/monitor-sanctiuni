@@ -280,7 +280,22 @@
  },
  "10-nelli-parutenco": {
   "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
-  "conturi": []
+  "conturi": [
+   {
+    "platforma": "vk.ru",
+    "nume": "id334638328",
+    "url": "https://vk.ru/id334638328",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "dovada": "Indicat de vk.ru; aprobat de utilizatoare la 15.12.2026.",
+    "surse": [
+     {
+      "titlu": "vk.ru",
+      "url": "https://vk.ru/id334638328"
+     }
+    ]
+   }
+  ]
  },
  "11-dmitri-buimistru": {
   "nota": "Conturile sunt cele din profilul Media Ownership Monitor Moldova (date 2024). Contul TikTok @latebuimistru a fost blocat în 2024, iar înlocuitorul @latebuimistru2.0 în septembrie 2025 (fișa OSINT).",
