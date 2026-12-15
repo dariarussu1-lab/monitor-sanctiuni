@@ -3683,6 +3683,84 @@
    "decis": "2026-12-15T15:48+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70004410": {
+   "cheie": "a4991d3ca651e2",
+   "msg": 442,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Mihail Kușakov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/48-mihail-kusakov/\">48-mihail-kusakov</a>\n\nData nașterii: <b>23.11.1958</b>\n📎 Sursa: <a href=\"https://war-proekt.media/chinovniki-iz-rossii-v-ukraine/person/kushakov-mikhail-nikolaevich/\">war-proekt.media</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: 23.11.1958\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:50+02:00",
+   "rec": {
+    "camp": "data_nasterii",
+    "valoare": "23.11.1958",
+    "url": "https://war-proekt.media/chinovniki-iz-rossii-v-ukraine/person/kushakov-mikhail-nikolaevich/",
+    "titlu_sursa": "war-proekt.media",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "48-mihail-kusakov",
+    "cheie": "a4991d3ca651e2",
+    "gasit": "2026-12-15",
+    "vechi_val": "23.11.1958"
+   },
+   "raspuns_la": "441"
+  },
+  "p70004411": {
+   "cheie": "bbb667f253767c",
+   "msg": 443,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Mihail Kușakov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/48-mihail-kusakov/\">48-mihail-kusakov</a>\n\nLocul nașterii: <b>Jura, raionul Rîbnița, Republica Socialistă Sovietică Moldovenească</b>\n📎 Sursa: <a href=\"https://war-proekt.media/chinovniki-iz-rossii-v-ukraine/person/kushakov-mikhail-nikolaevich/\">war-proekt.media</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: Moldova (RSS Moldovenească / Republica Moldova), potrivit listei de sancțiuni a Regatului Unit\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:50+02:00",
+   "rec": {
+    "camp": "loc_nasterii",
+    "valoare": "Jura, raionul Rîbnița, Republica Socialistă Sovietică Moldovenească",
+    "url": "https://war-proekt.media/chinovniki-iz-rossii-v-ukraine/person/kushakov-mikhail-nikolaevich/",
+    "titlu_sursa": "war-proekt.media",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "48-mihail-kusakov",
+    "cheie": "bbb667f253767c",
+    "gasit": "2026-12-15",
+    "vechi_val": "Moldova (RSS Moldovenească / Republica Moldova), potrivit listei de sancțiuni a Regatului Unit"
+   },
+   "raspuns_la": "441"
+  },
+  "p70004412": {
+   "cheie": "8bda7d8011c565",
+   "msg": 444,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Mihail Kușakov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/48-mihail-kusakov/\">48-mihail-kusakov</a>\n\nSursă nouă: <a href=\"https://ssu.gov.ua/novyny/sbu-znaishla-dokazy-instytutsiinoi-prysutnosti-rf-na-okupovanii-chastyni-donechchyny\">https://ssu.gov.ua/novyny/sbu-znaishla-dokazy-instytutsiinoi-prysutnosti-rf-na-okupovanii-</a>\n📎 Sursa: <a href=\"https://ssu.gov.ua/novyny/sbu-znaishla-dokazy-instytutsiinoi-prysutnosti-rf-na-okupovanii-chastyni-donechchyny\">ssu.gov.ua</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:50+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://ssu.gov.ua/novyny/sbu-znaishla-dokazy-instytutsiinoi-prysutnosti-rf-na-okupovanii-chastyni-donechchyny",
+    "url": "https://ssu.gov.ua/novyny/sbu-znaishla-dokazy-instytutsiinoi-prysutnosti-rf-na-okupovanii-chastyni-donechchyny",
+    "titlu_sursa": "ssu.gov.ua",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "48-mihail-kusakov",
+    "cheie": "8bda7d8011c565",
+    "gasit": "2026-12-15"
+   },
+   "raspuns_la": "441"
+  },
+  "p70004413": {
+   "cheie": "d21fbda2212da9",
+   "msg": 445,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Mihail Kușakov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/48-mihail-kusakov/\">48-mihail-kusakov</a>\n\nSursă nouă: <a href=\"https://myrotvorets.center/criminal/kushakov-mykhayl-nykolaevych/\">https://myrotvorets.center/criminal/kushakov-mykhayl-nykolaevych/</a>\n📎 Sursa: <a href=\"https://myrotvorets.center/criminal/kushakov-mykhayl-nykolaevych/\">myrotvorets.center</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:50+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://myrotvorets.center/criminal/kushakov-mykhayl-nykolaevych/",
+    "url": "https://myrotvorets.center/criminal/kushakov-mykhayl-nykolaevych/",
+    "titlu_sursa": "myrotvorets.center",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "48-mihail-kusakov",
+    "cheie": "d21fbda2212da9",
+    "gasit": "2026-12-15"
+   },
+   "raspuns_la": "441"
   }
  },
  "verificat_la": {
@@ -3905,7 +3983,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.3918
+  "2026-12": 1.4004
  },
  "deep_jurnal": [
   {
@@ -4046,6 +4124,7 @@
   "399",
   "407",
   "409",
-  "439"
+  "439",
+  "441"
  ]
 }
