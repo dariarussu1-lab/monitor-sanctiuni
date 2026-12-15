@@ -625,7 +625,8 @@
   "d3b143a0bb82e1",
   "51078ef8568675",
   "a4991d3ca651e2",
-  "bbb667f253767c"
+  "bbb667f253767c",
+  "8bda7d8011c565"
  ],
  "propuneri": {
   "p800001": {
@@ -3736,7 +3737,7 @@
    "cheie": "8bda7d8011c565",
    "msg": 444,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Mihail Kușakov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/48-mihail-kusakov/\">48-mihail-kusakov</a>\n\nSursă nouă: <a href=\"https://ssu.gov.ua/novyny/sbu-znaishla-dokazy-instytutsiinoi-prysutnosti-rf-na-okupovanii-chastyni-donechchyny\">https://ssu.gov.ua/novyny/sbu-znaishla-dokazy-instytutsiinoi-prysutnosti-rf-na-okupovanii-</a>\n📎 Sursa: <a href=\"https://ssu.gov.ua/novyny/sbu-znaishla-dokazy-instytutsiinoi-prysutnosti-rf-na-okupovanii-chastyni-donechchyny\">ssu.gov.ua</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:50+02:00",
    "rec": {
     "camp": "sursa",
@@ -3749,7 +3750,9 @@
     "cheie": "8bda7d8011c565",
     "gasit": "2026-12-15"
    },
-   "raspuns_la": "441"
+   "raspuns_la": "441",
+   "decis": "2026-12-15T15:51+02:00",
+   "de": "Purple_venom"
   },
   "p70004413": {
    "cheie": "d21fbda2212da9",
