@@ -617,7 +617,8 @@
   "56c5fa6c014880",
   "25d926d3f4296f",
   "0727d9fbdf97ab",
-  "0be1c0341ee7d9"
+  "0be1c0341ee7d9",
+  "e5af18e825dd5b"
  ],
  "propuneri": {
   "p800001": {
@@ -3524,7 +3525,7 @@
    "cheie": "e5af18e825dd5b",
    "msg": 427,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Mihail Kușakov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/48-mihail-kusakov/\">48-mihail-kusakov</a>\n\nLocul nașterii: <b>Moldova (RSS Moldovenească / Republica Moldova), potrivit listei de sancțiuni a Regatului Unit</b>\n📎 Sursa: <a href=\"https://www.bvifsc.vg/sites/default/files/2022-04-13_russia_notice.pdf\">Russia notice 13.04.2022 – lista sancțiunilor Regatului Unit (Russia (Sanctions) (EU Exit) Regulations 2019)</a> · Claude + web\n<i>„KUSHAKOV, Mikhail Nikolaevich DOB: 23/11/1958. POB: Moldova”</i>\n⚠️ Pagina sursei nu a putut fi deschisă automat (sau nu conține citatul): verifică linkul înainte de „Aprob”.\n⚠️ Alte surse indică: USSR (OpenSanctions)\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:03+02:00",
    "rec": {
     "id": "48-mihail-kusakov",
@@ -3538,7 +3539,9 @@
     "pagina_deschisa": false,
     "cheie": "e5af18e825dd5b",
     "gasit": "2026-12-15"
-   }
+   },
+   "decis": "2026-12-15T15:45+02:00",
+   "de": "Purple_venom"
   },
   "p800040": {
    "cheie": "54dfc8db7171fd",
