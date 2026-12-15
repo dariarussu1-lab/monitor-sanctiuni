@@ -111,6 +111,56 @@ BIO = load(os.path.join(CONT, "biografii.json"), {}) or {}
 for _c in CATALOG:
     if BIO.get(_c["id"]):
         _c["biografie"] = BIO[_c["id"]]
+_LUNI_DU = re.compile(r"\bdu (\d{2})/(\d{2})/(\d{4})")
+
+
+def _cheie_data(d):
+    """Cheie de ordonare pentru „20.04.2022”, „04.2022”, „2022”, „2014–2016”; fără dată = la final."""
+    d = (d or "").strip()
+    m = re.match(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", d)
+    if m:
+        return (int(m.group(3)), int(m.group(2)), int(m.group(1)))
+    m = re.match(r"(\d{1,2})\.(\d{4})", d)
+    if m:
+        return (int(m.group(2)), int(m.group(1)), 0)
+    m = re.search(r"(1[89]\d\d|20\d\d)", d)
+    if m:
+        return (int(m.group(1)), 0, 0)
+    return (9999, 99, 99)
+
+
+def _regim_bio(text):
+    """„Sancționat de Uniunea Europeană (UKR); …” → „Uniunea Europeană” (cine a sancționat), altfel ""."""
+    m = re.match(r"(?:Sancționat\S*|Desemnare pe lista de sancțiuni:)\s*(?:de\s+)?([^(;.]+)", text or "")
+    return m.group(1).strip() if m else ""
+
+
+def bio_normalizata(bio):
+    """Biografia așa cum apare pe site și în fișă (15.12.2026):
+    - desemnările nedatate care au data actului în text („(UE) 2023/1765 du 13/09/2023”) primesc acea dată;
+    - o desemnare nedatată a unei autorități care are deja o desemnare datată nu se mai repetă;
+    - ordine cronologică, cele fără dată la final, cu eticheta „dată neindicată în listă”."""
+    if not bio:
+        return bio
+    out = []
+    for b in bio:
+        b = dict(b)
+        d = (b.get("data") or "").strip()
+        if not d or d.lower().startswith("nedatat"):
+            m = _LUNI_DU.search(b.get("text", ""))
+            b["data"] = "%s.%s.%s" % m.groups() if m else ""
+        out.append(b)
+    datate = {_regim_bio(b["text"]) for b in out if b.get("data") and _regim_bio(b.get("text"))}
+    out = [b for b in out if b.get("data") or not _regim_bio(b.get("text")) or _regim_bio(b["text"]) not in datate]
+    for b in out:
+        if not b.get("data"):
+            b["data"] = "dată neindicată în listă"
+    return sorted(out, key=lambda b: _cheie_data(b.get("data")))
+
+
+for _c in CATALOG + CONEXE + ORGS:
+    if _c.get("biografie"):
+        _c["biografie"] = bio_normalizata(_c["biografie"])
 # Conturile publice proprii (Telegram și rețele sociale): {id: {nota, conturi: [{platforma, nume, url, rol, verificare, stare, ...}]}}
 CONTURI = load(os.path.join(CONT, "conturi.json"), {}) or {}
 for _c in CATALOG + CONEXE + ORGS:
@@ -567,7 +617,7 @@ def build_index():
         cards.append(
             '<a class="card" href="/persoane/%s/" data-n="%d" data-hot="%d" data-id="%s" data-cat="%s" data-jur="%s" data-text="%s">%s'
             '<div><h3>%02d. %s</h3><p>%s</p>%s%s</div></a>'
-            % (c["id"], i, n30, c["id"], E(c["categorie"]), E("|".join(sorted(jur[c["id"]]))), E(hay), avatar(c), i, E(c["nume"]), E(c["rezumat"]), chips,
+            % (c["id"], i, n30, c["id"], E(c["categorie"]), E("|".join(sorted(jur[c["id"]]))), E(hay), avatar(c), c["n"], E(c["nume"]), E(c["rezumat"]), chips,
                '<p>Ultima mențiune: %s</p>' % fmt_date(last) if last else ""))
     total30 = len({x["link"] for c in CATALOG for x in MENT[c["id"]] if x.get("data", "") >= LIMITA30})
     latest = all_news()[:8]
@@ -817,10 +867,83 @@ def presa_fisa(doc, c):
                   lambda m: m.group(1) + '<a href="#presa-recenta">Evoluții recente din presă</a>', doc, count=1, flags=re.S)
 
 
+_INITIALE = re.compile(r'<div style="width:140px;height:140px;border-radius:12px;background:#dfe8f3;[^"]*">[^<]{1,4}</div>')
+
+
+def portret_fisa(doc, c):
+    """Fotografia/sigla aprobată ajunge și în fișa completă (fișele automate aveau doar inițialele, ex. „AO”)."""
+    if not (PORTRETE and c.get("portret")) or "data-portret" in doc:
+        return doc
+    fit = "contain;background:#fff" if c.get("logo") else "cover"
+    img = ('<img data-portret alt="%s" src="/portrete/%s" style="width:140px;height:140px;border-radius:12px;object-fit:%s;flex:0 0 140px">'
+           % (E(("Sigla: " if c.get("logo") else "Fotografie: ") + c["nume"]), E(c["portret"]), fit))
+    return _INITIALE.sub(lambda m: img, doc, count=1)
+
+
+def _txt(doc):
+    return norm(html.unescape(re.sub(r"<[^>]+>", " ", doc)))
+
+
+def _are(txt, v):
+    """Valoarea (sau partea ei principală) apare deja în textul fișei?"""
+    v = norm(v)
+    cap = re.split(r"[;,(]", v)[0].strip()
+    return bool(v) and (v in txt or (len(cap) > 3 and cap in txt))
+
+
+def completari_fisa(doc, c):
+    """Datele aprobate în canalul de ciorne („Date lipsă”, „Ajută la fișă”) care nu sunt încă scrise în fișă:
+    data/locul nașterii, cetățenia, regimurile suplimentare, datele de identificare ale organizațiilor și sursele.
+    Până acum apăreau doar pe pagina persoanei, nu și în fișa completă."""
+    p = PERS.get(c["id"], {})
+    txt = _txt(doc)
+    rows = []
+    for k, lab in (("birth_date", "Data nașterii"), ("birth_place", "Locul nașterii"), ("citizenship", "Cetățenie")):
+        if p.get(k) and not _are(txt, p[k]):
+            rows.append((lab, p[k]))
+    extra = [r for r in (p.get("regimuri_extra") or []) if not _are(txt, r.split(" (")[0])]
+    if extra:
+        rows.append(("Alte regimuri de sancțiuni (liste oficiale)", ", ".join(extra)))
+    for lab, v in c.get("date_identificare") or []:
+        if lab not in ("Denumire", "Sancțiuni") and v and not _are(txt, v):
+            rows.append((lab, v))
+    surse = [u for u in (p.get("sources") or []) if u.startswith("http") and u not in doc and E(u) not in doc]
+    if not rows and not surse:
+        return doc
+    tab = ("<table><thead><tr><th>Indicator</th><th>Date</th></tr></thead><tbody>%s</tbody></table>"
+           % "".join("<tr><td>%s</td><td>%s</td></tr>" % (E(a), E(v)) for a, v in rows)) if rows else ""
+    lst = ("<p><strong>Surse adăugate:</strong></p><ul>%s</ul>"
+           % "".join('<li><a class="source-link" href="%s" rel="noopener noreferrer" target="_blank">%s</a></li>' % (E(u), E(domain(u))) for u in surse)) if surse else ""
+    sec = ('<section class="panel" id="completari"><h2>Date completate după verificare</h2><p>Date și surse aprobate după întocmirea fișei '
+           '(din listele oficiale, din căutările zilnice și din răspunsurile trimise în canalul de lucru). Fiecare a fost verificată înainte de aprobare.</p>%s%s</section>'
+           % (tab, lst))
+    i = doc.find("</section>")
+    if i < 0:
+        return doc
+    doc = doc[:i + 10] + sec + doc[i + 10:]
+    return re.sub(r"(<nav>\s*<a [^>]*>.*?</a>)", lambda m: m.group(1) + '<a href="#completari">Date completate după verificare</a>', doc, count=1, flags=re.S)
+
+
+def antet_fisa(doc, c):
+    """Fișele generate automat: primul paragraf din antet = rezumatul de pe card și din profil (același text peste tot);
+    descrierea din liste rămâne dedesubt, dacă spune altceva."""
+    if "Fișă generată automat" not in doc or not c.get("rezumat"):
+        return doc
+    m = re.search(r'(<div class="profile">.*?<h3>.*?</h3>)<p>(.*?)</p>', doc, re.S)
+    if not m or norm(c["rezumat"]) == norm(html.unescape(re.sub(r"<[^>]+>", "", m.group(2)))):
+        return doc
+    rest = norm(html.unescape(m.group(2)))
+    vechi = "" if rest and rest[:50] in norm(c["rezumat"]) else "<p>%s</p>" % m.group(2)
+    return doc[:m.start()] + m.group(1) + "<p>%s</p>%s" % (E(c["rezumat"]), vechi) + doc[m.end():]
+
+
 def build_fisa(c):
     src = os.path.join(CONT, "fise", c["id"] + ".html")
     with open(src, encoding="utf-8") as fh:
         doc = fh.read()
+    doc = portret_fisa(doc, c)
+    doc = antet_fisa(doc, c)
+    doc = completari_fisa(doc, c)
     doc = bio_fisa(doc, c.get("biografie"))
     doc = conturi_fisa(doc, c.get("conturi"))
     doc = presa_fisa(doc, c)
@@ -1251,6 +1374,15 @@ def build_registru():
         write("registru/%s.html" % name, tema(doc))
     surse = load(os.path.join(CONT, "surse.json"), []) or []
     names = {c["id"]: c["nume"] for c in CATALOG + CONEXE + ORGS}
+    idx = {x["url"]: x for x in surse}
+    for pid, p in sorted(PERS.items()):  # sursele aprobate din canalul de ciorne (date_lipsa.py le pune în data/persons)
+        for u in p.get("sources") or []:
+            if u.startswith("http") and pid in names:
+                x = idx.setdefault(u, {"url": u, "fise": []})
+                if x not in surse:
+                    surse.append(x)
+                if pid not in x["fise"]:
+                    x["fise"].append(pid)
     rows = "".join('<li><a href="%s" rel="noopener" target="_blank">%s</a>%s <span class="muted small">%s</span></li>'
                    % (E(s["url"]), E(s["url"]), niv_html("", s["url"]), ", ".join('<a href="/fise/%s.html">%s</a>' % (d, E(names[d])) if d in names else E(str(d)) for d in s["fise"]))
                    for s in surse)

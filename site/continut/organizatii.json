@@ -3337,7 +3337,7 @@
    ],
    [
     "Sancțiuni",
-    "Belgia EU-MDA (22.02.2024); Canada Moldova (26.08.2025); Elveția (SECO) Ordinance of 28 June 2023 on measures concerning Moldova (RS 946.231.156.5), annex (05.03.2024); Uniunea Europeană MDA (22.02.2024); Uniunea Europeană EU-MDA (22.02.2024); Franța (UE) 2024/739 du 22/02/2024 (UE Moldavie  - R (UE) 2023/888) ()"
+    "Belgia EU-MDA (22.02.2024); Canada Moldova (26.08.2025); Elveția (SECO) Ordinance of 28 June 2023 on measures concerning Moldova (RS 946.231.156.5), annex (05.03.2024); Uniunea Europeană MDA (22.02.2024); Uniunea Europeană EU-MDA (22.02.2024); Franța (UE) 2024/739 du 22/02/2024 (UE Moldavie  - R (UE) 2023/888)"
    ]
   ],
   "biografie": [
@@ -3456,16 +3456,14 @@
   "organizatie": true,
   "insigne": [],
   "regimuri": [
-   "SUA",
-   "SUA",
-   "tw_shtc"
+   "SUA"
   ],
   "adaugat": "2026-12-09",
   "revizuire": "2027-06-09",
   "categorie": "Desemnare SUA (terorism, SDGT)",
-  "statut": "Organizație sancționată (SUA, SUA (OFAC), tw_shtc)",
+  "statut": "Organizație sancționată (SUA (OFAC))",
   "rezumat": "Best Way Tanker Corp, entitate înființată în 2023, cu adresă la Chișinău, figurează pe lista OFAC a SUA (program SDGT, Executive Order 13224). Potrivit listei, are legătură cu Ansarallah. Data desemnării nu este indicată.",
-  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA, SUA (OFAC), tw_shtc, propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 09.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA (OFAC), propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 09.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
   "legat_de": [],
   "date_identificare": [
    [
@@ -3473,16 +3471,12 @@
     "Best Way Tanker Corp"
    ],
    [
-    "Înregistrare",
-    ", 2023"
-   ],
-   [
     "Adresa (liste)",
     "Suite 10, 3rd Floor, La Ciotat, Mont Fleuri; Strada Gradina Botanica 14/3, MD-2032 Chisinau Moldova"
    ],
    [
     "Sancțiuni",
-    "SUA (OFAC) SDGT ()"
+    "SUA (OFAC) SDGT (20.06.2025)"
    ],
    [
     "Înființare",
@@ -3517,10 +3511,18 @@
     ]
    },
    {
-    "data": "nedatat",
+    "data": "20.06.2025",
     "text": "Sancționată de SUA (OFAC) (SDGT); autoritatea: Office of Foreign Assets Control.",
     "acuzare": false,
     "surse": [
+     {
+      "titlu": "Trezoreria SUA — comunicat sb0174 (20.06.2025)",
+      "url": "https://home.treasury.gov/news/press-releases/sb0174"
+     },
+     {
+      "titlu": "OFAC — acțiunile din 20.06.2025",
+      "url": "https://ofac.treasury.gov/recent-actions/20250620"
+     },
      {
       "titlu": "SUA (OFAC) — actul/pagina oficială",
       "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
@@ -3635,16 +3637,14 @@
   "organizatie": true,
   "insigne": [],
   "regimuri": [
-   "SUA",
-   "SUA",
-   "tw_shtc"
+   "SUA"
   ],
   "adaugat": "2026-12-10",
   "revizuire": "2027-06-10",
   "categorie": "Desemnare SUA (Rusia)",
-  "statut": "Organizație sancționată (SUA, SUA (OFAC), tw_shtc)",
+  "statut": "Organizație sancționată (SUA (OFAC))",
   "rezumat": "Aerostage Services S.R.L. este o societate cu sediul la Chișinău. Potrivit listei OFAC (SUA), este desemnată în cadrul programului RUSSIA-EO14024, cu blocarea activelor. Data desemnării nu figurează în datele primite.",
-  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA, SUA (OFAC), tw_shtc, propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 10.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA (OFAC), propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 10.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
   "legat_de": [],
   "date_identificare": [
    [
@@ -3661,7 +3661,7 @@
    ],
    [
     "Sancțiuni",
-    "SUA (OFAC) RUSSIA-EO14024 ()"
+    "SUA (OFAC) RUSSIA-EO14024 (12.06.2024)"
    ],
    [
     "Înființare",
@@ -3681,10 +3681,14 @@
     ]
    },
    {
-    "data": "nedatat",
+    "data": "12.06.2024",
     "text": "Sancționată de SUA (OFAC) (RUSSIA-EO14024); autoritatea: Office of Foreign Assets Control.",
     "acuzare": false,
     "surse": [
+     {
+      "titlu": "OFAC — acțiunile din 12.06.2024",
+      "url": "https://ofac.treasury.gov/recent-actions/20240612"
+     },
      {
       "titlu": "SUA (OFAC) — actul/pagina oficială",
       "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
@@ -3705,16 +3709,14 @@
   "organizatie": true,
   "insigne": [],
   "regimuri": [
-   "SUA",
-   "SUA",
-   "tw_shtc"
+   "SUA"
   ],
   "adaugat": "2026-12-10",
   "revizuire": "2027-06-10",
   "categorie": "Desemnare SUA (Rusia)",
-  "statut": "Organizație sancționată (SUA, SUA (OFAC), tw_shtc)",
+  "statut": "Organizație sancționată (SUA (OFAC))",
   "rezumat": "Societate cu răspundere limitată, desemnată de Oficiul pentru Controlul Activelor Străine (OFAC) al SUA în cadrul programului RUSSIA-EO14024. Data desemnării nu este indicată în datele primite.",
-  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA, SUA (OFAC), tw_shtc, propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 10.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA (OFAC), propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 10.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
   "legat_de": [],
   "date_identificare": [
    [
@@ -3731,15 +3733,19 @@
    ],
    [
     "Sancțiuni",
-    "SUA (OFAC) RUSSIA-EO14024 ()"
+    "SUA (OFAC) RUSSIA-EO14024 (12.06.2024)"
    ]
   ],
   "biografie": [
    {
-    "data": "nedatat",
+    "data": "12.06.2024",
     "text": "Sancționată de SUA (OFAC) (RUSSIA-EO14024); autoritatea: Office of Foreign Assets Control.",
     "acuzare": false,
     "surse": [
+     {
+      "titlu": "OFAC — acțiunile din 12.06.2024",
+      "url": "https://ofac.treasury.gov/recent-actions/20240612"
+     },
      {
       "titlu": "SUA (OFAC) — actul/pagina oficială",
       "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
@@ -3760,16 +3766,14 @@
   "organizatie": true,
   "insigne": [],
   "regimuri": [
-   "SUA",
-   "SUA",
-   "tw_shtc"
+   "SUA"
   ],
   "adaugat": "2026-12-10",
   "revizuire": "2027-06-10",
   "categorie": "Desemnare SUA (Rusia)",
-  "statut": "Organizație sancționată (SUA, SUA (OFAC), tw_shtc)",
+  "statut": "Organizație sancționată (SUA (OFAC))",
   "rezumat": "Airrock Solutions SRL este o societate cu sediul la Chișinău, inclusă de Oficiul pentru Controlul Activelor Străine al SUA (OFAC) pe lista sancțiunilor în baza Ordinului Executiv 14024 (Rusia). Data desemnării nu este indicată în datele primite.",
-  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA, SUA (OFAC), tw_shtc, propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 10.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA (OFAC), propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 10.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
   "legat_de": [],
   "date_identificare": [
    [
@@ -3786,15 +3790,19 @@
    ],
    [
     "Sancțiuni",
-    "SUA (OFAC) RUSSIA-EO14024 ()"
+    "SUA (OFAC) RUSSIA-EO14024 (12.06.2024)"
    ]
   ],
   "biografie": [
    {
-    "data": "nedatat",
+    "data": "12.06.2024",
     "text": "Sancționată de SUA (OFAC) (RUSSIA-EO14024); autoritatea: Office of Foreign Assets Control.",
     "acuzare": false,
     "surse": [
+     {
+      "titlu": "OFAC — acțiunile din 12.06.2024",
+      "url": "https://ofac.treasury.gov/recent-actions/20240612"
+     },
      {
       "titlu": "SUA (OFAC) — actul/pagina oficială",
       "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
@@ -4141,7 +4149,6 @@
   "organizatie": true,
   "insigne": [],
   "regimuri": [
-   "SUA",
    "SUA"
   ],
   "adaugat": "2026-12-14",
@@ -4149,7 +4156,7 @@
   "categorie": "Desemnare SUA (securitate cibernetică)",
   "statut": "Organizație sancționată (SUA (OFAC), SUA)",
   "rezumat": "Evil Corp (alias Dridex Gang) este o organizație cu adresa indicată la Moscova. Office of Foreign Assets Control (SUA) a inclus-o pe listă în programul CYBER2, în baza Ordinului executiv 13694.",
-  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de SUA (OFAC), SUA, propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 14.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "motiv_monitorizare": "Organizație cu adresa indicată la Moscova, sancționată de SUA (OFAC), propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 14.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
   "legat_de": [],
   "date_identificare": [
    [
@@ -4162,7 +4169,7 @@
    ],
    [
     "Sancțiuni",
-    "SUA (OFAC) CYBER2 ()"
+    "SUA (OFAC) CYBER2 (05.12.2019)"
    ],
    [
     "Înființare",
@@ -4259,10 +4266,14 @@
     ]
    },
    {
-    "data": "nedatat",
+    "data": "05.12.2019",
     "text": "Sancționată de SUA (OFAC) (CYBER2); autoritatea: Office of Foreign Assets Control.",
     "acuzare": false,
     "surse": [
+     {
+      "titlu": "home.treasury.gov",
+      "url": "https://home.treasury.gov/news/press-releases/sm845"
+     },
      {
       "titlu": "SUA (OFAC) — actul/pagina oficială",
       "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
@@ -4340,8 +4351,7 @@
   "insigne": [],
   "regimuri": [
    "SUA",
-   "Ucraina",
-   "SUA"
+   "Ucraina"
   ],
   "adaugat": "2026-12-14",
   "revizuire": "2027-06-14",
@@ -4367,7 +4377,7 @@
    ],
    [
     "Sancțiuni",
-    "SUA (OFAC) RUSSIA-EO14024 (); Ucraina (CNSA) 726/2022 (19.10.2022)"
+    "SUA (OFAC) RUSSIA-EO14024 (20.04.2022); Ucraina (CNSA) 726/2022 (19.10.2022)"
    ]
   ],
   "biografie": [
@@ -4398,10 +4408,18 @@
     ]
    },
    {
-    "data": "nedatat",
+    "data": "20.04.2022",
     "text": "Sancționată de SUA (OFAC) (RUSSIA-EO14024); autoritatea: Office of Foreign Assets Control.",
     "acuzare": false,
     "surse": [
+     {
+      "titlu": "Trezoreria SUA — comunicat jy0731 (20.04.2022)",
+      "url": "https://home.treasury.gov/news/press-releases/jy0731"
+     },
+     {
+      "titlu": "OFAC — acțiunile din 20.04.2022",
+      "url": "https://ofac.treasury.gov/recent-actions/20220420"
+     },
      {
       "titlu": "SUA (OFAC) — actul/pagina oficială",
       "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
@@ -4423,8 +4441,7 @@
   "insigne": [],
   "regimuri": [
    "SUA",
-   "Ucraina",
-   "SUA"
+   "Ucraina"
   ],
   "adaugat": "2026-12-14",
   "revizuire": "2027-06-14",
@@ -4450,7 +4467,7 @@
    ],
    [
     "Sancțiuni",
-    "SUA (OFAC) RUSSIA-EO14024 (); Ucraina (CNSA) 726/2022 (19.10.2022)"
+    "SUA (OFAC) RUSSIA-EO14024 (20.04.2022); Ucraina (CNSA) 726/2022 (19.10.2022)"
    ]
   ],
   "biografie": [
@@ -4481,10 +4498,18 @@
     ]
    },
    {
-    "data": "nedatat",
+    "data": "20.04.2022",
     "text": "Sancționată de SUA (OFAC) (RUSSIA-EO14024); autoritatea: Office of Foreign Assets Control.",
     "acuzare": false,
     "surse": [
+     {
+      "titlu": "Trezoreria SUA — comunicat jy0731 (20.04.2022)",
+      "url": "https://home.treasury.gov/news/press-releases/jy0731"
+     },
+     {
+      "titlu": "OFAC — acțiunile din 20.04.2022",
+      "url": "https://ofac.treasury.gov/recent-actions/20220420"
+     },
      {
       "titlu": "SUA (OFAC) — actul/pagina oficială",
       "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
@@ -4574,8 +4599,7 @@
   "insigne": [],
   "regimuri": [
    "SUA",
-   "Ucraina",
-   "SUA"
+   "Ucraina"
   ],
   "adaugat": "2026-12-14",
   "revizuire": "2027-06-14",
@@ -4601,7 +4625,7 @@
    ],
    [
     "Sancțiuni",
-    "SUA (OFAC) RUSSIA-EO14024 (); Ucraina (CNSA) 726/2022 (19.10.2022)"
+    "SUA (OFAC) RUSSIA-EO14024 (20.04.2022); Ucraina (CNSA) 726/2022 (19.10.2022)"
    ]
   ],
   "biografie": [
@@ -4632,10 +4656,18 @@
     ]
    },
    {
-    "data": "nedatat",
+    "data": "20.04.2022",
     "text": "Sancționată de SUA (OFAC) (RUSSIA-EO14024); autoritatea: Office of Foreign Assets Control.",
     "acuzare": false,
     "surse": [
+     {
+      "titlu": "Trezoreria SUA — comunicat jy0731 (20.04.2022)",
+      "url": "https://home.treasury.gov/news/press-releases/jy0731"
+     },
+     {
+      "titlu": "OFAC — acțiunile din 20.04.2022",
+      "url": "https://ofac.treasury.gov/recent-actions/20220420"
+     },
      {
       "titlu": "SUA (OFAC) — actul/pagina oficială",
       "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
@@ -4657,8 +4689,7 @@
   "insigne": [],
   "regimuri": [
    "SUA",
-   "Ucraina",
-   "SUA"
+   "Ucraina"
   ],
   "adaugat": "2026-12-14",
   "revizuire": "2027-06-14",
@@ -4684,7 +4715,7 @@
    ],
    [
     "Sancțiuni",
-    "SUA (OFAC) RUSSIA-EO14024 (); Ucraina (CNSA) 726/2022 (19.10.2022)"
+    "SUA (OFAC) RUSSIA-EO14024 (20.04.2022); Ucraina (CNSA) 726/2022 (19.10.2022)"
    ]
   ],
   "biografie": [
@@ -4715,10 +4746,18 @@
     ]
    },
    {
-    "data": "nedatat",
+    "data": "20.04.2022",
     "text": "Sancționată de SUA (OFAC) (RUSSIA-EO14024); autoritatea: Office of Foreign Assets Control.",
     "acuzare": false,
     "surse": [
+     {
+      "titlu": "Trezoreria SUA — comunicat jy0731 (20.04.2022)",
+      "url": "https://home.treasury.gov/news/press-releases/jy0731"
+     },
+     {
+      "titlu": "OFAC — acțiunile din 20.04.2022",
+      "url": "https://ofac.treasury.gov/recent-actions/20220420"
+     },
      {
       "titlu": "SUA (OFAC) — actul/pagina oficială",
       "url": "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx"
