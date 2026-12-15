@@ -629,7 +629,8 @@
   "bbb667f253767c",
   "8bda7d8011c565",
   "d21fbda2212da9",
-  "fa6cd9092f4324"
+  "fa6cd9092f4324",
+  "5eb7047d8199f2"
  ],
  "propuneri": {
   "p800001": {
@@ -3829,7 +3830,7 @@
    "cheie": "5eb7047d8199f2",
    "msg": 450,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Nelli Parutenco</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/10-nelli-parutenco/\">10-nelli-parutenco</a>\n\nLocul nașterii: <b>Chișinău, Republica Moldova</b>\n📎 Sursa: <a href=\"https://sanctions.lursoft.lv/person/nelli-alekseyevna-parutenko-neli-jardan/CANADA-68084005?pdf=1\">sanctions.lursoft.lv</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:57+02:00",
    "rec": {
     "camp": "loc_nasterii",
@@ -3842,7 +3843,9 @@
     "cheie": "5eb7047d8199f2",
     "gasit": "2026-12-15"
    },
-   "raspuns_la": "448"
+   "raspuns_la": "448",
+   "decis": "2026-12-15T15:57+02:00",
+   "de": "Purple_venom"
   },
   "p70004482": {
    "cheie": "11010f3a05d9d4",
