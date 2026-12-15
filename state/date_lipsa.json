@@ -3659,6 +3659,26 @@
    "decis": "2026-12-15T15:46+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70004390": {
+   "cheie": "51078ef8568675",
+   "msg": 440,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Mihail Kușakov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/48-mihail-kusakov/\">48-mihail-kusakov</a>\n\nPortret: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: <a href=\"https://psyjournals.ru/authors/4051/biography\">psyjournals.ru</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în portretul de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:47+02:00",
+   "rec": {
+    "camp": "portret",
+    "valoare": "fotografie trimisă",
+    "fisier": "state/primite/48-mihail-kusakov-439.jpg",
+    "url": "https://psyjournals.ru/authors/4051/biography",
+    "titlu_sursa": "psyjournals.ru",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "48-mihail-kusakov",
+    "cheie": "51078ef8568675",
+    "gasit": "2026-12-15"
+   },
+   "raspuns_la": "439"
   }
  },
  "verificat_la": {
@@ -4021,6 +4041,7 @@
   "397",
   "399",
   "407",
-  "409"
+  "409",
+  "439"
  ]
 }
