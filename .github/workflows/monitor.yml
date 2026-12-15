@@ -64,7 +64,13 @@ jobs:
           git fetch --quiet --force origin "refs/tags/stabil:refs/tags/stabil" || exit 1
           git checkout stabil -- . ':(exclude)state' ':(exclude)data'
           git reset --quiet
-          sh "$APP/tests/run_tests.sh" > /tmp/teste2.log 2>&1 || { tail -40 /tmp/teste2.log; exit 1; }
+          if ! sh "$APP/tests/run_tests.sh" > /tmp/teste2.log 2>&1; then
+            tail -40 /tmp/teste2.log
+            # nimic nu se publică: anunță în canalul de ciorne, ca oprirea să nu treacă neobservată
+            MESAJ="⛔ Rularea de acum ($RUN) NU a publicat nimic: testele au picat și pe versiunea curentă, și pe ultima versiune stabilă. Testele picate: $(grep '✗' /tmp/teste2.log | cut -c1-120 | head -5 | tr '\n' ' ')" \
+              python3 -I "$APP/analiza/notifica.py" || true
+            exit 1
+          fi
           echo "REVENIT=1" >> "$GITHUB_ENV"
           MESAJ="⚠️ Plasa de siguranță: testele au picat pe versiunea curentă (ultima modificare: $(git log -1 --format='%h %s' | cut -c1-120)). Rularea de acum ($RUN) folosește ultima versiune stabilă. Analiza automată de dinainte de următoarea postare va propune reparația." \
             python3 -I "$APP/analiza/notifica.py" || true
