@@ -123,7 +123,8 @@
   "NK-ZJXC3z8bb2kmHCnZFsuiTQ": "O35-novastal-prim-srl",
   "NK-ZzY2N6PvC3vQcGTZkNSYM6": "O36-okaf-trading-societatea-cu-raspundere-li",
   "NK-h7Uj7tzUdkzwKv9kf3BZRY": "O37-societatea-cu-raspundere-limitata-projec",
-  "NK-X78nr7pYrfodmMmQoHzEFc": "49-vladimir-bucarski"
+  "NK-X78nr7pYrfodmMmQoHzEFc": "49-vladimir-bucarski",
+  "NK-5nntPTBzCLNFtE6GJHqs5C": "50-ion-gusan"
  },
  "propuneri": {
   "p900001": {
@@ -4674,7 +4675,7 @@
    "id": "NK-5nntPTBzCLNFtE6GJHqs5C",
    "msg": 422,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Ion Gușan</b> (GUSHAN ION, Гушан Іон), născut la 17.12.1971 în Республіка Молдова, sancționat de <b>Ucraina (CNSA)</b> la 21.05.2021 (203/2021), în legătură cu măsuri restrictive (sancțiuni) aplicate de Ucraina prin decizia CNSA din 21 mai 2021, program 203/2021, fără motivare publicată în listă.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-5nntPTBzCLNFtE6GJHqs5C/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:01+02:00",
    "rec": {
     "id": "NK-5nntPTBzCLNFtE6GJHqs5C",
@@ -4744,7 +4745,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Cetățean al Republicii Moldova, născut la 17.12.1971; lista nu indică funcții sau activitate."
     }
-   }
+   },
+   "decis": "2026-12-15T15:42+02:00",
+   "de": "Purple_venom",
+   "rezultat": "50-ion-gusan",
+   "word": "fise_word/Fisa_OSINT_50_Ion_Gusan.docx"
   },
   "p900039": {
    "id": "NK-WDRmBsfHtFpsJX8vCvoMpp",

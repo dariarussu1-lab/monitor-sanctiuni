@@ -777,5 +777,19 @@
     "context_required": [],
     "surnames": [],
     "context_moldova": true
+  },
+  {
+    "n": 50,
+    "id": "50-ion-gusan",
+    "name": "Ion Gușan",
+    "variants": [
+      "Ion Gușan",
+      "Gushan Ion",
+      "Гушан Іон",
+      "Hushan Ion"
+    ],
+    "context_required": [],
+    "surnames": [],
+    "context_moldova": true
   }
 ]

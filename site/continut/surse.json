@@ -3348,7 +3348,8 @@
    "O35-novastal-prim-srl",
    "O36-okaf-trading-societatea-cu-raspundere-li",
    "O37-societatea-cu-raspundere-limitata-projec",
-   "49-vladimir-bucarski"
+   "49-vladimir-bucarski",
+   "50-ion-gusan"
   ]
  },
  {
@@ -4636,6 +4637,12 @@
   "url": "https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/",
   "fise": [
    "49-vladimir-bucarski"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-5nntPTBzCLNFtE6GJHqs5C/",
+  "fise": [
+   "50-ion-gusan"
   ]
  }
 ]
