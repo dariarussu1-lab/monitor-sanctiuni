@@ -623,7 +623,8 @@
   "6ce82c1f31767a",
   "3e56e918618c4b",
   "d3b143a0bb82e1",
-  "51078ef8568675"
+  "51078ef8568675",
+  "a4991d3ca651e2"
  ],
  "propuneri": {
   "p800001": {
@@ -3688,7 +3689,7 @@
    "cheie": "a4991d3ca651e2",
    "msg": 442,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Mihail Kușakov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/48-mihail-kusakov/\">48-mihail-kusakov</a>\n\nData nașterii: <b>23.11.1958</b>\n📎 Sursa: <a href=\"https://war-proekt.media/chinovniki-iz-rossii-v-ukraine/person/kushakov-mikhail-nikolaevich/\">war-proekt.media</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: 23.11.1958\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:50+02:00",
    "rec": {
     "camp": "data_nasterii",
@@ -3702,7 +3703,9 @@
     "gasit": "2026-12-15",
     "vechi_val": "23.11.1958"
    },
-   "raspuns_la": "441"
+   "raspuns_la": "441",
+   "decis": "2026-12-15T15:50+02:00",
+   "de": "Purple_venom"
   },
   "p70004411": {
    "cheie": "bbb667f253767c",
