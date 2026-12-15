@@ -3777,6 +3777,26 @@
    "decis": "2026-12-15T15:51+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70004460": {
+   "cheie": "7a03e12a863ea9",
+   "msg": 447,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Maria Albot</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/03-maria-albot/\">03-maria-albot</a>\n\nData nașterii: <b>21.01.1986</b>\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/Maria_Albot\">ro.wikipedia.org</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: 21.01.1986\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-15T15:53+02:00",
+   "rec": {
+    "camp": "data_nasterii",
+    "valoare": "21.01.1986",
+    "url": "https://ro.wikipedia.org/wiki/Maria_Albot",
+    "titlu_sursa": "ro.wikipedia.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "03-maria-albot",
+    "cheie": "7a03e12a863ea9",
+    "gasit": "2026-12-15",
+    "vechi_val": "21.01.1986"
+   },
+   "raspuns_la": "446"
   }
  },
  "verificat_la": {
@@ -3999,7 +4019,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.4004
+  "2026-12": 1.4046
  },
  "deep_jurnal": [
   {
@@ -4141,6 +4161,7 @@
   "407",
   "409",
   "439",
-  "441"
+  "441",
+  "446"
  ]
 }
