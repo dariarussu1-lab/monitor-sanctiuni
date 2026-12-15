@@ -1,9 +1,14 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 14.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-15 | telegram (neverificat) | [100% că am fanii Dima Bilan printre abonații mei!](https://t.me/mr_buimistr/2135) | Telegram · mr. Buimistr | — |
+| 2026-12-15 | telegram (neverificat) | [Guvernul va aloca 2 mii de tone de cărbune din rezervele de stat pentru încălzirea instituțiilor penitenciare în sezonul rece 2026–2027](https://t.me/latebuimistru/7150) | Telegram · Вечерний Буймистру | — |
+| 2026-12-15 | telegram (neverificat) | [Retrogradat din moldoveni](https://t.me/latebuimistru/7151) | Telegram · Вечерний Буймистру | — |
+| 2026-12-15 | telegram (neverificat) | [Buna initiativa.](https://t.me/latebuimistru/7152) | Telegram · Вечерний Буймистру | — |
+| 2026-12-15 | telegram (neverificat) | [Șoferi din Moldova, fiți extrem de atenți la drumuri!](https://t.me/latebuimistru/7153) | Telegram · Вечерний Буймистру | — |
 | 2026-12-14 | telegram (neverificat) | [Moldovenii află astăzi câți bani li s-au alocat pentru a nu îngheța](https://t.me/latebuimistru/7145) | Telegram · Вечерний Буймистру | — |
 | 2026-12-14 | telegram (neverificat) | [Ziua mea obișnuită înainte de sancțiuni.](https://t.me/mr_buimistr/2134) | Telegram · mr. Buimistr | — |
 | 2026-12-14 | telegram (neverificat) | [După demisia lui Anatoli Nosatiy, postul de ministru al Apărării rămâne vacant](https://t.me/latebuimistru/7146) | Telegram · Вечерний Буймистру | — |

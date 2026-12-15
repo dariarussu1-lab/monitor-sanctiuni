@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "97034534655f",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-15 11:04 UTC",
+ "_actualizat": "2026-12-15 15:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1984,6 +1984,15 @@
   ],
   "narative": []
  },
+ "https://nokta.md/stoyanoglo-ne-gotov-izbavlyatsya-ot-naslediya-shora-nokta-live-text/": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://nokta.md/sud-es-podtverdil-otmenu-sanktsij-2023-goda-protiv-plahotnjuka-kakie-ogranicheniya-ostajutsya-v-sile/": {
   "ton": "neg",
   "incredere": 0.75,
@@ -2769,6 +2778,15 @@
   ],
   "narative": []
  },
+ "https://t.me/Redactia_MD/24755": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Social",
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/Ungureanu112/50712": {
   "ton": "neg",
   "incredere": 0.6,
@@ -3077,6 +3095,34 @@
    "Promovarea narativelor anti-UE"
   ]
  },
+ "https://t.me/alexeilungu/7677": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
+ "https://t.me/alexeilungu/7679": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Cultural"
+  ],
+  "narative": []
+ },
+ "https://t.me/alexeilungu/7680": {
+  "ton": "neg",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic",
+   "Cultural"
+  ],
+  "narative": []
+ },
  "https://t.me/beltskienovosti/23461": {
   "ton": "poz",
   "incredere": 0.7,
@@ -3279,6 +3325,37 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/canal5_md/64139": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/canal5_md/64147": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
+ "https://t.me/canal5_md/64153": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/canal5ru/77844": {
   "ton": "neu",
   "incredere": 0.75,
@@ -3420,6 +3497,16 @@
   "incredere": 0.7,
   "subiecte": [
    "Militar",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/canal5ru/78874": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
    "Politic"
   ],
   "narative": [
@@ -4077,6 +4164,38 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7150": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Servicii comunale"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7151": {
+  "ton": "neg",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7152": {
+  "ton": "poz",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7153": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Accidente/contravenții"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -4257,6 +4376,14 @@
   ],
   "narative": []
  },
+ "https://t.me/mr_buimistr/2135": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Cultural"
+  ],
+  "narative": []
+ },
  "https://t.me/nataliaparasca/1334": {
   "ton": "poz",
   "incredere": 0.5,
@@ -4348,6 +4475,16 @@
   "incredere": 0.8,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/nokta_live/57739": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Alegeri",
+   "corupție"
   ],
   "narative": []
  },
@@ -4459,6 +4596,14 @@
  "https://t.me/realmorarinews/29296": {
   "ton": "neu",
   "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/realmorarinews/29502": {
+  "ton": "neu",
+  "incredere": 0.6,
   "subiecte": [
    "Politic"
   ],
@@ -5272,6 +5417,51 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118385": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118386": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118389": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Economic",
+   "Agricultura"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118391": {
+  "ton": "neg",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-UE"
+  ]
+ },
+ "https://t.me/tirdea/118393": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Accidente/contravenții"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -5667,6 +5857,19 @@
    "corupție"
   ],
   "narative": []
+ },
+ "https://tv8.md/ru/2026/12/15/video-advokati-plakhotnyuka-trebuyut-isklyuchit-iz-ugolovnogo-dela-ryad-dokumentov-nazivaya-ikh-poddelnimi/314491": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ]
  },
  "https://tvn.md/iurie-leanca-interpol-bucuresti/": {
   "ton": "neu",

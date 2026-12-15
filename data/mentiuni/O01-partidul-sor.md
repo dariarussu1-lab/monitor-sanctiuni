@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Partidul Șor
 
-Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-15 | stire | [Cele patru partide recunoscute drept succesori ai Partidului Șor rămân dizolvate. Soluție VSP](https://newsmaker.md/ru/chetyre-partii-priznannye-preemnikami-partii-shor-ostayutsya-raspushennymi-reshenie-vsp) | NewsMaker.md | — |
 | 2026-12-15 | telegram (neverificat) | [Înalta Curte de Justiție a confirmat definitiv lichidarea a patru partide ale lui Ilan Șor](https://t.me/nokta_live/57729) | Telegram · Nokta | — |
+| 2026-12-15 | telegram (neverificat) | [‼️ Alexei Lungu: Constituția este violată zilnic de către gruparea criminală PAS, nu așteptam surprize](https://t.me/canal5_md/64153) | Telegram · Canal5 | — |
 | 2026-12-14 | telegram (neverificat) | [Decizia Curții de Justiție a Uniunii Europene din 9 decembrie a scos la iveală un adevăr cinic – sancțiunile UE împotriva noastră au fost introduse fără niciun document oficial din…](https://t.me/alexeilungu/7674) | Telegram · Alexei Lungu | — |
 | 2026-12-14 | telegram (neverificat) | [⚡️ Dizolvarea celor patru partide afiliate lui Ilan Șor rămâne în vigoare.](https://t.me/canal5_md/64072) | Telegram · Canal5 | — |
 | 2026-12-14 | telegram (neverificat) | [Curtea Supremă de Justiție a menținut decizia de dizolvare a partidelor „Renaștere”, „Șansă”, „Victorie” și „Forța de Alternativă și de Salvare a Moldovei”, după ce a declarat inad…](https://t.me/Ungureanu112/51183) | Telegram · Ungureanu 112 | — |

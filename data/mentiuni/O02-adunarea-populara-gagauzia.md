@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-15 | stire | [Stoianoglo a semnat decizia: noii deputați ai Adunării Populare a Găgăuziei, convocați în prima ședință](https://t.me/ro_newsmakerlive/70446) | Telegram · NewsMaker (RO) | — |
 | 2026-12-15 | telegram (neverificat) | [Președintele Găgăuziei Alexandr Stoianoglo a convocat ședința de constituire a Adunării Populare de convocarea a opta pe 18 decembrie.](https://t.me/rusputnikmd_2/53856) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-15 | telegram (neverificat) | [🔐 Atenție la mesajele din următoarele zile! Autoritățile avertizează beneficiarii programului „Ajutor la Contor” cu privire la tentativele de escrocherie și la mesaje false în nume…](https://t.me/Redactia_MD/24755) | Telegram · Redactia.md | — |
 | 2026-12-14 | telegram (neverificat) | [✍️ Autoritățile de la Chișinău s-au implicat și chiar au dictat câștigătorii scrutinelor din UTA Găgăuzia și Transnistria](https://t.me/RadarPolitic/31970) | Telegram · Radar Politic | — |
 | 2026-12-13 | telegram (neverificat) | [Oricare ar fi majoritatea care se va forma în Adunarea Populară, deputații nu vor intra probabil în conflict cu Bașkanul. Trebuie rezolvate prea multe probleme. Locuitorii Găgăuziei nu vor înțelege pe cei care în…](https://t.me/irinavlahofficial/4264) | Telegram · Irina Vlah | — |
 | 2026-12-13 | telegram (neverificat) | [Noul președinte al Adunării Populare a Găgăuziei va trebui să corecteze greșeala ultimei convocari - restabilirea dialogului cu Parlamentul Moldovei și reluarea lucrărilor grupului parlamentar mixt...](https://t.me/irinavlahofficial/4265) | Telegram · Irina Vlah | — |

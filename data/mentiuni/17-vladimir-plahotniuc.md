@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,6 +8,10 @@ Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-15 | stire | [Platon îl contrazice pe Costiuc: „Nu vă lăsați atras în aventuri dubioase. Șansele ca Plahotniuc să fie eliberat sunt aproape de zero”](https://mlive.md/2026/12/platon-il-contrazice-pe-costiuc-nu-va-lasati-atras-in-aventuri-dubioase-sansele-ca-plahotniuc-sa-fie-eliberat-sunt-aproape-de-zero/) | Mlive.md | — |
 | 2026-12-15 | stire | [Pe urmele banilor din frauda bancară: Cum ar fi ajuns banii la Vladimir Plahotniuc](https://stiri.md/article/social/pe-urmele-banilor-din-frauda-bancara-cum-ar-fi-ajuns-banii-la-vladimir-plahotniuc) | Stiri.md | — |
 | 2026-12-15 | telegram (neverificat) | [Candu: Firma mea nu este implicată în niciun proiect aeroportuar din Chișinău](https://t.me/PointNews/98518) | Telegram · Point.md | — |
+| 2026-12-15 | stire | [Avocații lui Plahotniuc cer ca o serie de documente să fie excluse din dosar penal, numindu-le „false”](https://tv8.md/ru/2026/12/15/video-advokati-plakhotnyuka-trebuyut-isklyuchit-iz-ugolovnogo-dela-ryad-dokumentov-nazivaya-ikh-poddelnimi/314491) | TV8.md | — |
+| 2026-12-15 | telegram (neverificat) | [⁉️ De ce să dăm biserici vechi de secole Mitropoliei Basarabiei? Și dacă călugărițele nu pleacă, vor da foc clopotelor?](https://t.me/alexeilungu/7680) | Telegram · Alexei Lungu | — |
+| 2026-12-15 | telegram (neverificat) | [Colegii anunță că Adrian Candu, fostul președinte al Parlamentului și fiul lui Vlad Plahotniuc, care a fost condamnat, a fost pus sub învinuire pentru îmbogățire ilicită.](https://t.me/canal5_md/64147) | Telegram · Canal5 | — |
+| 2026-12-15 | telegram (neverificat) | [🔥 „Hybrid” revine în afaceri! Noul episod este deja pe canalul Mlive YouTube!](https://t.me/realmorarinews/29502) | Telegram · Morari.news | — |
 | 2026-12-14 | stire | [Ivan Diacov: "Stoianoglo a refuzat să urmeze indicațiile politice ale lui Plahotniuc"](https://noi.md/md/politica/ivan-diacov-stoianoglo-a-refuzat-sa-urmeze-indicatiile-politice-ale-lui-plahotniuc) | noi.md | — |
 | 2026-12-14 | stire | [Declarații controversate despre dosarul Plahotniuc: Unii judecători ar ignora probele](https://ea.md/declaratii-controversate-despre-dosarul-plahotniuc-unii-judecatori-ar-ignora-probele/) | EA.md | — |
 | 2026-12-14 | stire | [Sancțiuni pornite de la ”un prânz informal”. Cum au ajuns Ilan Șor, Marina Tauber, Vladimir Plahotniuc și alte două persoane pe lista sancțiunilor UE](https://telegraph.md/sanctiuni-pornite-de-la-un-pranz-informal-cum-au-ajuns-ilan-sor-marina-tauber-vladimir-plahotniuc-si-alte-doua-persoane-pe-lista-sanctiunilor-ue/) | Telegraph.md | [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:62024TJ0376) [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/dec/2023/1047/oj/eng) [consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/fac/2023/02/20/) |
