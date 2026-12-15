@@ -125,7 +125,8 @@
   "NK-h7Uj7tzUdkzwKv9kf3BZRY": "O37-societatea-cu-raspundere-limitata-projec",
   "NK-X78nr7pYrfodmMmQoHzEFc": "49-vladimir-bucarski",
   "NK-5nntPTBzCLNFtE6GJHqs5C": "50-ion-gusan",
-  "NK-WDRmBsfHtFpsJX8vCvoMpp": "51-petr-galca"
+  "NK-WDRmBsfHtFpsJX8vCvoMpp": "51-petr-galca",
+  "NK-hnNpm5GvKPY4tPLNFvEpuu": "52-socolov-popovici"
  },
  "propuneri": {
   "p900001": {
@@ -4838,7 +4839,7 @@
    "id": "NK-hnNpm5GvKPY4tPLNFvEpuu",
    "msg": 424,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Socolov Popovici</b> (Поповічі Соколов, Popovichi Sokolov), născut la 17.07.1962 în Молдова, sancționat de <b>Ucraina (CNSA)</b> la 21.05.2021 (203/2021), în legătură cu includerea în lista sancțiunilor Ucrainei (CNSA), în baza programului 203/2021, cu restricții precum interdicția de intrare și limitarea tranzitului și a operațiunilor comerciale.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-hnNpm5GvKPY4tPLNFvEpuu/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:01+02:00",
    "rec": {
     "id": "NK-hnNpm5GvKPY4tPLNFvEpuu",
@@ -4908,7 +4909,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Cetățean al Republicii Moldova, născut la 17.07.1962; lista nu indică funcția sau activitatea."
     }
-   }
+   },
+   "decis": "2026-12-15T15:45+02:00",
+   "de": "Purple_venom",
+   "rezultat": "52-socolov-popovici",
+   "word": "fise_word/Fisa_OSINT_52_Socolov_Popovici.docx"
   }
  },
  "cost": {

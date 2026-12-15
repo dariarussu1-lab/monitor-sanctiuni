@@ -805,5 +805,19 @@
     "context_required": [],
     "surnames": [],
     "context_moldova": true
+  },
+  {
+    "n": 52,
+    "id": "52-socolov-popovici",
+    "name": "Socolov Popovici",
+    "variants": [
+      "Socolov Popovici",
+      "Поповічі Соколов",
+      "Popovici Socolov",
+      "Popovichi Sokolov"
+    ],
+    "context_required": [],
+    "surnames": [],
+    "context_moldova": true
   }
 ]
