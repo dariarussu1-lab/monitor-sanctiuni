@@ -620,7 +620,8 @@
   "0be1c0341ee7d9",
   "e5af18e825dd5b",
   "54dfc8db7171fd",
-  "6ce82c1f31767a"
+  "6ce82c1f31767a",
+  "3e56e918618c4b"
  ],
  "propuneri": {
   "p800001": {
@@ -3578,7 +3579,7 @@
    "cheie": "3e56e918618c4b",
    "msg": 429,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Mihail Vlah</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/08-mihail-vlah/\">08-mihail-vlah</a>\n\nRegim de sancțiuni lipsă: <b>08.11.2024</b> — Desemnare pe listele de sancțiuni: Elveția (SECO), 08.11.2024. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-Ppr7FoaG4WLq3TYNAsqbch/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-15T15:03+02:00",
    "rec": {
     "id": "08-mihail-vlah",
@@ -3597,7 +3598,9 @@
     "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 08.11.2024. Motivările aparțin autorităților care au sancționat.",
     "cheie": "3e56e918618c4b",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-15T15:45+02:00",
+   "de": "Purple_venom"
   },
   "p800042": {
    "cheie": "6ce82c1f31767a",
