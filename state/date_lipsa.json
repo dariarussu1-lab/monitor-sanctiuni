@@ -750,7 +750,8 @@
   "a6b446b67f45c4",
   "86ba032d87f5e6",
   "765f63959bf79b",
-  "0e451e1ca58b62"
+  "0e451e1ca58b62",
+  "e396cb5ee7adf0"
  ],
  "propuneri": {
   "p800001": {
@@ -5052,7 +5053,7 @@
    "cheie": "e396cb5ee7adf0",
    "msg": 527,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>2001</b> — Este arestat; ulterior, până în 2004, este condamnat la detențiune pe viață sub identitatea Popovici (Gîlcă) Petru Tudor.\n📎 Sursa: <a href=\"https://www.rise.md/cv-ul-unui-hot-in-lege/\">www.rise.md</a> · Trimis de utilizatoare\n⚠️ Textul vorbește de condamnare: verifică dacă e definitivă (altfel „acuzat”).\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T16:01+02:00",
    "rec": {
     "camp": "eveniment",
@@ -5067,7 +5068,9 @@
     "cheie": "e396cb5ee7adf0",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "519"
+   "raspuns_la": "519",
+   "decis": "2026-12-16T16:02+02:00",
+   "de": "Purple_venom"
   },
   "p70005195": {
    "cheie": "84d10d274ea8e8",
