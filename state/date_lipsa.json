@@ -719,7 +719,8 @@
   "956168a492f3ea",
   "62cdec4a8e2d53",
   "64a6e707b16a93",
-  "de4c19df3821bf"
+  "de4c19df3821bf",
+  "6b6e1ab85b4962"
  ],
  "propuneri": {
   "p800001": {
@@ -4211,7 +4212,7 @@
    "cheie": "6b6e1ab85b4962",
    "msg": 481,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nBiografie (eveniment nou): <b>2000</b> — Ion Gușan ar fi primit statutul de „hoț în lege” în perioada 2000–2001 și ar fi fondat în Republica Moldova gruparea criminală „Patron”, extinsă ulterior în mai multe state europene.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:38+02:00",
    "rec": {
     "camp": "eveniment",
@@ -4226,7 +4227,9 @@
     "cheie": "6b6e1ab85b4962",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "478"
+   "raspuns_la": "478",
+   "decis": "2026-12-16T15:44+02:00",
+   "de": "Purple_venom"
   },
   "p70004783": {
    "cheie": "b8b7ce1de63d36",
