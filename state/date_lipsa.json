@@ -718,7 +718,8 @@
   "e7ee0ecfb24827",
   "956168a492f3ea",
   "62cdec4a8e2d53",
-  "64a6e707b16a93"
+  "64a6e707b16a93",
+  "de4c19df3821bf"
  ],
  "propuneri": {
   "p800001": {
@@ -4167,7 +4168,7 @@
    "cheie": "de4c19df3821bf",
    "msg": 479,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nData nașterii: <b>17.12.1971</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: 17.12.1971\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:38+02:00",
    "rec": {
     "camp": "data_nasterii",
@@ -4181,7 +4182,9 @@
     "gasit": "2026-12-16",
     "vechi_val": "17.12.1971"
    },
-   "raspuns_la": "478"
+   "raspuns_la": "478",
+   "decis": "2026-12-16T15:44+02:00",
+   "de": "Purple_venom"
   },
   "p70004781": {
    "cheie": "c00cc8a008068a",
