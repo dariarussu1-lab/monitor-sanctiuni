@@ -4387,6 +4387,46 @@
     "gasit": "2026-12-16"
    },
    "raspuns_la": "489"
+  },
+  "p70004910": {
+   "cheie": "de4c19df3821bf",
+   "msg": 492,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nData nașterii: <b>17.12.1971</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: 17.12.1971\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:44+02:00",
+   "rec": {
+    "camp": "data_nasterii",
+    "valoare": "17.12.1971",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "50-ion-gusan",
+    "cheie": "de4c19df3821bf",
+    "gasit": "2026-12-16",
+    "vechi_val": "17.12.1971"
+   },
+   "raspuns_la": "491"
+  },
+  "p70004911": {
+   "cheie": "c759b7a6b2e012",
+   "msg": 493,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nCetățenie: <b>România</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: Republica Moldova\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Cetățenie).",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:44+02:00",
+   "rec": {
+    "camp": "cetatenie",
+    "valoare": "România",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "50-ion-gusan",
+    "cheie": "c759b7a6b2e012",
+    "gasit": "2026-12-16",
+    "vechi_val": "Republica Moldova"
+   },
+   "raspuns_la": "491"
   }
  },
  "verificat_la": {
@@ -4622,7 +4662,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.5968
+  "2026-12": 1.6013
  },
  "deep_jurnal": [
   {
@@ -4786,6 +4826,7 @@
   "448",
   "453",
   "478",
-  "489"
+  "489",
+  "491"
  ]
 }
