@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 15.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 16.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-16 | telegram (neverificat) | [❗️ Arina Spătaru, alias Victoria Bogatu, alias maica Arina, a anunțat că își încheie activitatea politică și misiunea partidului „Alianța Liberalilor și Democraților pentru Europa”…](https://t.me/canal5_md/64226) | Telegram · Canal5 | — |
+| 2026-12-16 | telegram (neverificat) | [Nemerenco acuză guvernarea că revine la inițiativele promovate de Șor și socialiști în 2020](https://t.me/Omniapres/32995) | Telegram · Omniapres.md | — |
+| 2026-12-16 | telegram (neverificat) | [🔵 Partidul ALDE pregătește un „rebranding”, înaintea alegerilor locale din 2027.](https://t.me/agoramd/43159) | Telegram · AGORA | — |
 | 2026-12-15 | stire | [Șor, Tauber și Plahotniuc, pe lista UE: Ce motive au stat la baza sancțiunilor](https://ea.md/sor-tauber-si-plahotniuc-pe-lista-ue-ce-motive-au-stat-la-baza-sanctiunilor/) | EA.md | — |
 | 2026-12-15 | stire | [Natalia Șor: Pentru Gilda dramaturgilor, anul a fost foarte rodnic și extrem de intens](https://rusnewsday.ru/index.php/kultura/item/15797-natalya-shor-dlya-gildii-dramaturgov-god-byl-ochen-plodotvornym-i-krajne-nasyshchennym) | Реальная Россия | — |
 | 2026-12-15 | stire | [Cele patru partide recunoscute drept succesori ai Partidului Șor rămân dizolvate. Soluție VSP](https://newsmaker.md/ru/chetyre-partii-priznannye-preemnikami-partii-shor-ostayutsya-raspushennymi-reshenie-vsp) | NewsMaker.md | — |

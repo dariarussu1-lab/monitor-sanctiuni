@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "97034534655f",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-16 10:21 UTC",
+ "_actualizat": "2026-12-16 15:22 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -890,6 +890,16 @@
    "Politic",
    "Alegeri",
    "Economic"
+  ],
+  "narative": []
+ },
+ "https://mlive.md/2026/12/plahotniuc-in-libertate-de-anul-nou-natalia-morari-ii-raspunde-lui-costiuc/": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "procesual-penal",
+   "corupție"
   ],
   "narative": []
  },
@@ -2612,6 +2622,27 @@
   ],
   "narative": []
  },
+ "https://t.me/CAVCALIUC/5250": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-UE"
+  ]
+ },
+ "https://t.me/CAVCALIUC/5251": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-UE"
+  ]
+ },
  "https://t.me/Marina_Tauber/23175": {
   "ton": "poz",
   "incredere": 0.7,
@@ -2704,6 +2735,16 @@
    "Altele"
   ],
   "narative": []
+ },
+ "https://t.me/Omniapres/32995": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/PointNews/98174": {
   "ton": "neg",
@@ -3022,6 +3063,23 @@
    "Acțiuni de sancționare constituțională ale unor organizații afiliate"
   ]
  },
+ "https://t.me/agoramd/43157": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/agoramd/43159": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://t.me/alexeilungu/7613": {
   "ton": "poz",
   "incredere": 0.6,
@@ -3166,6 +3224,15 @@
   "subiecte": [
    "Politic",
    "Cultural"
+  ],
+  "narative": []
+ },
+ "https://t.me/alexeilungu/7684": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
@@ -3412,6 +3479,14 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/canal5_md/64226": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
  },
  "https://t.me/canal5ru/77844": {
   "ton": "neu",
@@ -3971,6 +4046,15 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/irinavlahofficial/4290": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": []
+ },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
   "incredere": 0.5,
@@ -4264,6 +4348,35 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7155": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/latebuimistru/7156": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/latebuimistru/7157": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -4476,6 +4589,23 @@
   "subiecte": [
    "Politic",
    "Cibernetic"
+  ],
+  "narative": []
+ },
+ "https://t.me/mr_buimistr/2139": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/mr_buimistr/2140": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele",
+   "Politic"
   ],
   "narative": []
  },
@@ -5718,6 +5848,47 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/tirdea/118414": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118418": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118421": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118422": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Energetic",
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118425": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -6281,6 +6452,18 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://unimedia.info/ro/news/2aa6758ad8fb5a95/uninterviu-cu-irina-vlah-despre-restartul-inimii-moldovei-sperantele-noului-bascan-facturi-si-alegeri-va-fi-o-iarna-foarte-grea-pentru-oameni": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Social",
+   "Economic"
+  ],
+  "narative": [
+   "Lansarea narativului de panică pe spațiul RM"
+  ]
+ },
  "https://unimedia.info/ro/news/322f0cd667496a58/irina-vlah-moldova-are-nevoie-de-un-alt-model-de-dezvoltare-neutralitate-o-politica-de-aparare-fara-inarmari-si-o-economie-puternica.html": {
   "ton": "neu",
   "incredere": 0.7,
@@ -6434,6 +6617,15 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://unimedia.info/ro/news/d6527d6a20951829/mai-avem-in-discutie-doi-candidati-tinteste-sau-nu-irina-vlah-fotoliul-de-primar-al-chisinaului.html?utm_source": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
  },
  "https://unimedia.info/ro/news/d90f6b29387bc81d/video-partidul-republican-inima-moldovei-isi-reia-oficial-activitatea-irina-vlah-ramanem-fideli-convingerilor-noastre.html?utm_source": {
   "ton": "neu",

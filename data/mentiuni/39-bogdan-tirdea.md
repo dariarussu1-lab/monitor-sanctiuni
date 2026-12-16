@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 16.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 16.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -9,6 +9,11 @@ Actualizat automat: 16.12.2026 12:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-16 | telegram (neverificat) | [❗️ Zelensky a propus din nou condiții pentru o încetare a focului.](https://t.me/tirdea/118409) | Telegram · tirdea | — |
 | 2026-12-16 | telegram (neverificat) | [🆒 🔔 ❌ Guvernul a aprobat eliberarea lui Serghei Cernev din funcția de șef al biroului teritorial al Cancelariei de Stat din Găgăuzia din 31 decembrie, în baza cererii sale...](https://t.me/tirdea/118411) | Telegram · tirdea | — |
 | 2026-12-16 | telegram (neverificat) | [🆒 🔔 ❌ Stefan Bejan, Watch Dog, trolează ministrul Ecologiei: Ministrului îi lipsesc 2.700 de euro pe lună. Este suficient 3000 pentru pensionari? 😳 😂](https://t.me/tirdea/118412) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [Nu cred că pe malul stâng al Nistrului există forțe interesate de destabilizarea situației.](https://t.me/tirdea/118414) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [Schimb 2 macrouri pe un apartament cu două camere.](https://t.me/tirdea/118418) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [Ambasadorul SUA a fost văzut în clădirea SIS.](https://t.me/tirdea/118421) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [📈 Uniunea Europeană a majorat cu 16% achizițiile de gaz rusesc prin conducte și GNL în primele 10 luni ale anului curent](https://t.me/tirdea/118422) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [În Kiev, o rachetă a distrus complet sediul companiei IT O-Digital.](https://t.me/tirdea/118425) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [Radu Marian l-a atacat pe Costiuk, dar a primit replica de la propriii abonați.](https://t.me/tirdea/118364) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [🔔 🔥 🎙 Șeful Ministerului rus de Externe, Serghei Lavrov, a fost întâmpinat personal de Trump și de soția sa.](https://t.me/tirdea/118374) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [Curtea Constituțională a Moldovei nu a aprobat inițiativa de abrogare a serviciului militar obligatoriu.](https://t.me/tirdea/118378) | Telegram · tirdea | — |

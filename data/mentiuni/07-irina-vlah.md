@@ -1,13 +1,16 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 16.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 16.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-16 | stire | [VIDEO Irina Vlah cere Guvernului să respecte voința credincioșilor: „Decizia privind apartenența unei biserici la o mitropolie sau alta trebuie luată în cadrul adunării generale a enoriașilor”](https://telegraph.md/video-irina-vlah-cere-guvernului-sa-respecte-vointa-credinciosilor-decizia-privind-apartenenta-unei-biserici-la-o-mitropolie-sau-alta-trebuie-luata-in-cadrul-adunarii-generale-a-enoriasil/) | Telegraph.md | — |
 | 2026-12-16 | stire | [„Situația se dezvoltă după un scenariu provocator”: Irina Vlah a înaintat cereri Ministerului Culturii al Republicii Moldova pe tema bisericilor](https://www.md.kp.media/daily/277842/5342936/) | MD.KP.MEDIA | — |
 | 2026-12-16 | telegram (neverificat) | [Evenimentele din jurul Bisericii continuă să evolueze după un scenariu provocator. Autoritățile pregătesc reguli privind transmiterea bisericilor care până acum s-au aflat în admin…](https://t.me/irinavlahofficial/4289) | Telegram · Irina Vlah | — |
-| 2026-12-16 | telegram (neverificat) | [⚖️ 𝗦𝗮𝘀𝗲 𝗹𝗶𝗰𝗲𝗻𝘁𝗲 𝘀𝘂𝘀𝗽𝗲𝗻𝗱𝗮𝘁𝗲. Dar 𝗰𝗶𝗻𝗲 𝗮 𝗽𝗿𝗼𝗽𝘂𝘀 𝗺𝗮𝘀𝘂𝗿𝗮, 𝗰𝗶𝗻𝗲 𝗮 𝘃𝗼𝘁𝗮𝘁-𝗼 𝘀𝗶 𝗰𝗶𝗻𝗲 𝘃𝗮 𝗿𝗮𝘀𝗽𝘂𝗻𝗱𝗲 𝗽𝗲𝗻𝘁𝗿𝘂 𝗮𝘀𝘁𝗮?](https://t.me/observatorul/17712) | Telegram · Observatorul | — |
+| 2026-12-16 | telegram (neverificat) | [Șase licențe suspendate. Dar cine a propus măsura, cine a votat-o și cine va răspunde pentru asta?](https://t.me/observatorul/17712) | Telegram · Observatorul | — |
+| 2026-12-16 | stire | [UNInterviu cu Irina Vlah despre restartul „Inimii Moldovei”, speranțele noului bașcan, facturi și alegeri: Va fi o iarnă foarte grea pentru oameni](https://unimedia.info/ro/news/2aa6758ad8fb5a95/uninterviu-cu-irina-vlah-despre-restartul-inimii-moldovei-sperantele-noului-bascan-facturi-si-alegeri-va-fi-o-iarna-foarte-grea-pentru-oameni) | Unimedia | — |
+| 2026-12-16 | stire | [„Mai avem în discuție doi candidați”: Țintește sau nu Irina Vlah fotoliul de primar al Chișinăului](https://unimedia.info/ro/news/d6527d6a20951829/mai-avem-in-discutie-doi-candidati-tinteste-sau-nu-irina-vlah-fotoliul-de-primar-al-chisinaului.html?utm_source) | Unimedia | — |
+| 2026-12-16 | telegram (neverificat) | [INIMA MOLDOVEI nu se limitează la critica puterii. Propunem soluții concrete la problemele cu care se confruntă cetățenii. Un exemplu](https://t.me/irinavlahofficial/4290) | Telegram · Irina Vlah | — |
 | 2026-12-15 | telegram (neverificat) | [Din ce să trăiască oamenii, dacă jumătate din bugetul familiei se duce pe plata facturilor?!](https://t.me/irinavlahofficial/4288) | Telegram · Irina Vlah | — |
 | 2026-12-15 | telegram (neverificat) | [Vlah a cerut cetățenilor să trimită chitanțele lor pentru încălzire, pentru a le prezenta apoi pe toate la ANRE și Guvern.](https://t.me/rusputnikmd_2/53841) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-14 | telegram (neverificat) | [Astăzi, la ora 10:30, Partidul INIMA MOLDOVEI va organiza un briefing, în cadrul căruia va prezenta planul anticriză „Căldură pentru toți”.](https://t.me/irinavlahofficial/4277) | Telegram · Irina Vlah | — |

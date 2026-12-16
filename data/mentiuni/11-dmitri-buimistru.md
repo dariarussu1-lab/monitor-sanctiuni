@@ -1,9 +1,14 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 15.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 16.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-16 | telegram (neverificat) | [Să fim sinceri, e puțin probabil ca vreunul dintre noi să ajungă vreodată la conacul lui Trump din Mar-a-Lago)](https://t.me/mr_buimistr/2139) | Telegram · mr. Buimistr | — |
+| 2026-12-16 | telegram (neverificat) | [Andrei Zviaghințev acum Andruşa Zveaghinescu!](https://t.me/mr_buimistr/2140) | Telegram · mr. Buimistr | — |
+| 2026-12-16 | telegram (neverificat) | [Cum să supraviețuiești în Moldova europeană, conform actualului guvern?](https://t.me/latebuimistru/7155) | Telegram · Вечерний Буймистру | — |
+| 2026-12-16 | telegram (neverificat) | [Vasile Tofan încă nu poate găsi omul care iubește radarele și imită nepriceput de convingător necunoașterea limbii ruse](https://t.me/latebuimistru/7156) | Telegram · Вечерний Буймистру | — |
+| 2026-12-16 | telegram (neverificat) | [Sărbătoarea vine la noi…](https://t.me/latebuimistru/7157) | Telegram · Вечерний Буймистру | — |
 | 2026-12-15 | telegram (neverificat) | [100% că am fanii Dima Bilan printre abonații mei!](https://t.me/mr_buimistr/2135) | Telegram · mr. Buimistr | — |
 | 2026-12-15 | telegram (neverificat) | [Guvernul va aloca 2 mii de tone de cărbune din rezervele de stat pentru încălzirea instituțiilor penitenciare în sezonul rece 2026–2027](https://t.me/latebuimistru/7150) | Telegram · Вечерний Буймистру | — |
 | 2026-12-15 | telegram (neverificat) | [Retrogradat din moldoveni](https://t.me/latebuimistru/7151) | Telegram · Вечерний Буймистру | — |
