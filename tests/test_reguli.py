@@ -374,6 +374,13 @@ check("sancțiunile trec și fără persoană numită", m.tg_sanctions_related("
 check("Уголовное дело: trece doar cu persoană numită", [m.tg_sanctions_related("Уголовное дело передано в суд", None, []),
       m.tg_sanctions_related("Уголовное дело против Гуцул передано в суд", None, [5])], [False, True])
 
+# 25. (16.12.2026) știre de presă găsită prin căutare după nume, dar fără persoană numită în titlu: doar cu cuvinte de sancțiuni
+K = ("Filip Kirkorov pierde definitiv procesul cu Poliția de Frontieră: Artistul rus rămâne cu interdicție de intrare "
+     "în Moldova - TV8.md")
+check("Kirkorov (interdicție de intrare, proces) NU atribuit prin căutare", m.tg_sanctions_related(K, None, []), False)
+check("„Două moldovence… sancționate de SUA” rămâne atribuit prin căutare",
+      m.tg_sanctions_related("Două moldovence au fost sancționate de SUA", None, []), True)
+
 # 22. EUR-Lex: doar tabelul „Modificat prin”, nu meniurile; traducere în română; Canal5/Канал5 la ore diferite
 pagina = ["Regulament - 2023/888 - EN - EUR-Lex", "Skip to main content", "Log in", "My EUR-Lex", "English",
           "Modified by:", "Relation", "Comment", "Subdivision concerned", "From",
