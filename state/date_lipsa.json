@@ -715,7 +715,8 @@
   "5536a900c99725",
   "05f13ef1594a0a",
   "923c0ccbbead0e",
-  "e7ee0ecfb24827"
+  "e7ee0ecfb24827",
+  "956168a492f3ea"
  ],
  "propuneri": {
   "p800001": {
@@ -4087,7 +4088,7 @@
    "cheie": "956168a492f3ea",
    "msg": 467,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nBiografie (eveniment nou): <b>2025</b> — Potrivit presei, Ion Gușan a fost condamnat în lipsă în Franța la zece ani de închisoare pentru acuzații de jaf armat, extorcare, racket, contrabandă, spălare de bani și apartenență la un grup criminal organizat.\n📎 Sursa: <a href=\"https://tv8.md/2026/02/02/celebrul-mafiot-ion-gusan-cunoscut-ca-nicu-patron-a-fost-prins-la-londra-franta-a-cerut-extradarea/296586\">Celebrul mafiot Ion Gușan, cunoscut ca „Nicu Patron”, a fost prins la Londra: Franța a cerut extrădarea</a> · Claude + web\n<i>„condamnat în lipsă la zece ani de închisoare pentru jaf armat”</i>\n✔️ Verificat automat: valoarea apare în pagina sursei.\n⚠️ Textul vorbește de condamnare: verifică dacă e definitivă (altfel „acuzat”).\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:04+02:00",
    "rec": {
     "id": "50-ion-gusan",
@@ -4103,7 +4104,9 @@
     "text": "Potrivit presei, Ion Gușan a fost condamnat în lipsă în Franța la zece ani de închisoare pentru acuzații de jaf armat, extorcare, racket, contrabandă, spălare de bani și apartenență la un grup criminal organizat.",
     "cheie": "956168a492f3ea",
     "gasit": "2026-12-16"
-   }
+   },
+   "decis": "2026-12-16T15:37+02:00",
+   "de": "Purple_venom"
   },
   "p800048": {
    "cheie": "62cdec4a8e2d53",
