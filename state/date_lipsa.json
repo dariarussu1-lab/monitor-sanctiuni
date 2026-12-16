@@ -754,7 +754,8 @@
   "e396cb5ee7adf0",
   "84d10d274ea8e8",
   "9fea16664f3646",
-  "d85731bcb38033"
+  "d85731bcb38033",
+  "e55281314dbf3c"
  ],
  "propuneri": {
   "p800001": {
@@ -5212,7 +5213,7 @@
    "cheie": "e55281314dbf3c",
    "msg": 532,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>12.05.2015</b> — După anularea achitării din 2010 și rejudecarea cauzei, instanța de fond a dispus încetarea procesului penal pe motivul intervenției termenului de prescripție.\n📎 Sursa: <a href=\"https://agent.gov.md/comunicate-de-presa/popovici-gilca-v-republica-moldova/\">agent.gov.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T16:01+02:00",
    "rec": {
     "camp": "eveniment",
@@ -5227,7 +5228,9 @@
     "cheie": "e55281314dbf3c",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "522"
+   "raspuns_la": "522",
+   "decis": "2026-12-16T16:02+02:00",
+   "de": "Purple_venom"
   },
   "p70005222": {
    "cheie": "c6e1519312c264",
