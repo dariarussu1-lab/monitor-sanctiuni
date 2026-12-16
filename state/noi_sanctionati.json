@@ -128,7 +128,8 @@
   "NK-WDRmBsfHtFpsJX8vCvoMpp": "51-petr-galca",
   "NK-hnNpm5GvKPY4tPLNFvEpuu": "52-socolov-popovici",
   "NK-kdJhLpu7dp8kqefenGiSXx": "53-petru-sadnic",
-  "NK-Fv5GL3hKq8bTxwkivbCoT7": "O38-jet4u-s-r-l"
+  "NK-Fv5GL3hKq8bTxwkivbCoT7": "O38-jet4u-s-r-l",
+  "ua-nsdc-13105-vat-moldovskij-metalurgijnij-zavod": "O39-uzina-metalurgica-moldoveneasca-sa"
  },
  "propuneri": {
   "p900001": {
@@ -5099,7 +5100,7 @@
    "id": "ua-nsdc-13105-vat-moldovskij-metalurgijnij-zavod",
    "msg": 461,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Uzina Metalurgică Moldovenească (Sa)</b>, sancționată de <b>Ucraina (CNSA)</b> la 14.05.2018 (126/2018), în legătură cu măsuri restrictive ale Ucrainei: blocarea activelor și restricții privind achizițiile publice, prin decizii CNSA din 2018 și 2019.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: adresa din RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/ua-nsdc-13105-vat-moldovskij-metalurgijnij-zavod/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:01+02:00",
    "rec": {
     "id": "ua-nsdc-13105-vat-moldovskij-metalurgijnij-zavod",
@@ -5198,7 +5199,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Societate pe acțiuni cu adresa în Râbnița, Republica Moldova, str. Industrialnaia 1"
     }
-   }
+   },
+   "decis": "2026-12-16T15:35+02:00",
+   "de": "Purple_venom",
+   "rezultat": "O39-uzina-metalurgica-moldoveneasca-sa",
+   "word": "fise_word/Fisa_OSINT_O39_Uzina_Metalurgica_Moldoveneasca_Sa.docx"
   },
   "p900044": {
    "id": "ua-nsdc-27409-gavrilov-pavlo",

@@ -1538,6 +1538,38 @@
    "auto": false,
    "since": "2026-12-16",
    "aprobat": true
+  },
+  {
+   "name": "Uzina Metalurgică Moldovenească (Sa)",
+   "variants": [
+    "Uzina Metalurgică Moldovenească (Sa)",
+    "ОАО «Молдавский металлургический завод»",
+    "ВАТ «Молдовський металургійний завод»",
+    "ВАТ \"Молдовський металургійний завод\"",
+    "VAT \"Moldovskyi metalurhiinyi zavod\""
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-16",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 16.12.2026: firmă sancționată (Ucraina (CNSA)), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O39",
+   "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-16",
+   "aprobat": true
   }
  ],
  "propuse": [

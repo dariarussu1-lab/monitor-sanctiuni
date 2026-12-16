@@ -4823,5 +4823,84 @@
    }
   ],
   "auto_noi_sanctionati": "NK-Fv5GL3hKq8bTxwkivbCoT7"
+ },
+ {
+  "n": "O39",
+  "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+  "nume": "Uzina Metalurgică Moldovenească (Sa)",
+  "organizatie": true,
+  "insigne": [],
+  "regimuri": [
+   "Ucraina"
+  ],
+  "adaugat": "2026-12-16",
+  "revizuire": "2027-06-16",
+  "categorie": "Desemnare Ucraina",
+  "statut": "Organizație sancționată (Ucraina (CNSA))",
+  "rezumat": "Societatea pe acțiuni „Uzina Metalurgică Moldovenească” din Râbnița figurează în listele sancțiunilor Ucrainei. Deciziile aparțin CNSA și datează din 14 mai 2018, 21 iunie 2018 și 19 martie 2019.",
+  "motiv_monitorizare": "Firmă din Republica Moldova sancționată de Ucraina (CNSA), propusă de căutarea zilnică în listele oficiale și aprobată de utilizatoare la 16.12.2026. Afirmațiile sunt redate ca motivări ale autorităților.",
+  "legat_de": [],
+  "date_identificare": [
+   [
+    "Denumire",
+    "ОАО «Молдавский металлургический завод»; ВАТ «Молдовський металургійний завод»; ВАТ \"Молдовський металургійний завод\""
+   ],
+   [
+    "Adresa (liste)",
+    "Республіка Молдова, м. Рибниця, вул. Індустріальна, 1"
+   ],
+   [
+    "Sancțiuni",
+    "Ucraina (CNSA) 176/2018 (21.06.2018); Ucraina (CNSA) 82/2019 (19.03.2019); Ucraina (CNSA) 126/2018 (14.05.2018)"
+   ]
+  ],
+  "biografie": [
+   {
+    "data": "14.05.2018",
+    "text": "Sancționată de Ucraina (CNSA) (126/2018); la propunerea: National Security and Defense Council.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     }
+    ]
+   },
+   {
+    "data": "21.06.2018",
+    "text": "Sancționată de Ucraina (CNSA) (176/2018); la propunerea: National Security and Defense Council.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     }
+    ]
+   },
+   {
+    "data": "19.03.2019",
+    "text": "Sancționată de Ucraina (CNSA) (82/2019); la propunerea: National Security and Defense Council.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     }
+    ]
+   }
+  ],
+  "auto_noi_sanctionati": "ua-nsdc-13105-vat-moldovskij-metalurgijnij-zavod"
  }
 ]

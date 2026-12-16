@@ -3353,7 +3353,8 @@
    "51-petr-galca",
    "52-socolov-popovici",
    "53-petru-sadnic",
-   "O38-jet4u-s-r-l"
+   "O38-jet4u-s-r-l",
+   "O39-uzina-metalurgica-moldoveneasca-sa"
   ]
  },
  {
@@ -4677,6 +4678,12 @@
   "url": "https://www.opensanctions.org/entities/NK-Fv5GL3hKq8bTxwkivbCoT7/",
   "fise": [
    "O38-jet4u-s-r-l"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/ua-nsdc-13105-vat-moldovskij-metalurgijnij-zavod/",
+  "fise": [
+   "O39-uzina-metalurgica-moldoveneasca-sa"
   ]
  }
 ]
