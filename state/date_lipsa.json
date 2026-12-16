@@ -738,7 +738,8 @@
   "d9207d8ca9a140",
   "b00ef56bed6516",
   "06ea9a5b4d6521",
-  "52324202342897"
+  "52324202342897",
+  "543440a44c23b4"
  ],
  "propuneri": {
   "p800001": {
@@ -4681,7 +4682,7 @@
    "cheie": "543440a44c23b4",
    "msg": 505,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>2011</b> — Primește o diplomă arhierească din partea Mitropoliei Chișinăului în timp ce se afla în detenție.\n📎 Sursa: <a href=\"https://www.rise.md/cv-ul-unui-hot-in-lege/\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:50+02:00",
    "rec": {
     "camp": "eveniment",
@@ -4696,7 +4697,9 @@
     "cheie": "543440a44c23b4",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "498"
+   "raspuns_la": "498",
+   "decis": "2026-12-16T15:51+02:00",
+   "de": "Purple_venom"
   },
   "p70004987": {
    "cheie": "06ea9a5b4d6521",
