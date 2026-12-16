@@ -1046,7 +1046,7 @@ def run_rss(src, matcher, state):
             blob = it["title"] + " " + it["summary"]
             hits = matcher.in_text(blob)
             if (not hits and not tg and src.get("per_person") and pn is not None and matcher.md_context(blob)
-                    and sanctions_related(blob)):
+                    and tg_sanctions_related(blob, None, [])):  # 16.12: doar cuvinte de sancțiuni (nu „interdicție de intrare”, „proces”)
                 # 08.12.2026: Google News a găsit articolul după numele persoanei (căutare exactă, în textul articolului),
                 # dar titlul nu o numește („Două moldovence… sancționate de SUA”): contează doar dacă e despre
                 # Moldova și despre sancțiuni/dosare
