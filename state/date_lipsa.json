@@ -734,7 +734,8 @@
   "c759b7a6b2e012",
   "862dd4ccf22e3e",
   "8a59cd25a99956",
-  "c065d9135174d4"
+  "c065d9135174d4",
+  "d9207d8ca9a140"
  ],
  "propuneri": {
   "p800001": {
@@ -4587,7 +4588,7 @@
    "cheie": "d9207d8ca9a140",
    "msg": 501,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>1993</b> — Este încoronat la Moscova cu titlul de „hoț în lege”; ulterior statutul i-a fost retras de lumea interlopă pentru implicarea în asasinarea lui Eugeniu Grișenco („Jeka”).\n📎 Sursa: <a href=\"https://www.rise.md/cv-ul-unui-hot-in-lege/\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:50+02:00",
    "rec": {
     "camp": "eveniment",
@@ -4602,7 +4603,9 @@
     "cheie": "d9207d8ca9a140",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "498"
+   "raspuns_la": "498",
+   "decis": "2026-12-16T15:50+02:00",
+   "de": "Purple_venom"
   },
   "p70004983": {
    "cheie": "413b158c6a85d9",
