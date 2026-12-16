@@ -743,7 +743,8 @@
   "33fcb223eff886",
   "800859259c9968",
   "765f63959bf79b",
-  "413b158c6a85d9"
+  "413b158c6a85d9",
+  "283b0bbaffc1a3"
  ],
  "propuneri": {
   "p800001": {
@@ -4808,7 +4809,7 @@
    "cheie": "283b0bbaffc1a3",
    "msg": 511,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nSursă nouă: <a href=\"https://www.rise.md/cv-ul-unui-hot-in-lege/\">https://www.rise.md/cv-ul-unui-hot-in-lege/</a>\n📎 Sursa: <a href=\"https://www.rise.md/cv-ul-unui-hot-in-lege/\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:53+02:00",
    "rec": {
     "camp": "sursa",
@@ -4821,7 +4822,9 @@
     "cheie": "283b0bbaffc1a3",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "509"
+   "raspuns_la": "509",
+   "decis": "2026-12-16T15:53+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
