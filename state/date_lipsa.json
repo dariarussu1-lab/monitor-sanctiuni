@@ -725,7 +725,8 @@
   "c00cc8a008068a",
   "076e3fb80a3772",
   "e17a29e6e5a553",
-  "356be7fd5e7b58"
+  "356be7fd5e7b58",
+  "3cc21dd8643469"
  ],
  "propuneri": {
   "p800001": {
@@ -4336,7 +4337,7 @@
    "cheie": "3cc21dd8643469",
    "msg": 486,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nBiografie (eveniment nou): <b>05.2023</b> — Poliția din Republica Moldova îl anunță în căutare, fiind bănuit de organizarea unui șantaj de 5.000.000 de lei moldovenești.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:39+02:00",
    "rec": {
     "camp": "eveniment",
@@ -4351,7 +4352,9 @@
     "cheie": "3cc21dd8643469",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "478"
+   "raspuns_la": "478",
+   "decis": "2026-12-16T15:45+02:00",
+   "de": "Purple_venom"
   },
   "p70004788": {
    "cheie": "e1a95be4cea862",
