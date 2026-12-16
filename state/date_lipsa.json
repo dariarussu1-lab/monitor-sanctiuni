@@ -735,7 +735,8 @@
   "862dd4ccf22e3e",
   "8a59cd25a99956",
   "c065d9135174d4",
-  "d9207d8ca9a140"
+  "d9207d8ca9a140",
+  "b00ef56bed6516"
  ],
  "propuneri": {
   "p800001": {
@@ -4717,7 +4718,7 @@
    "cheie": "b00ef56bed6516",
    "msg": 507,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>05.2018</b> — Este reținut de poliția germană la München și deportat în Republica Moldova, primind interdicție de intrare în UE.\n📎 Sursa: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">www.moldova.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:50+02:00",
    "rec": {
     "camp": "eveniment",
@@ -4732,7 +4733,9 @@
     "cheie": "b00ef56bed6516",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "498"
+   "raspuns_la": "498",
+   "decis": "2026-12-16T15:50+02:00",
+   "de": "Purple_venom"
   },
   "p70004989": {
    "cheie": "33fcb223eff886",
