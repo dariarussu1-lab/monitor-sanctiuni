@@ -4826,6 +4826,26 @@
    "decis": "2026-12-16T15:53+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70005120": {
+   "cheie": "a067efa1e6149b",
+   "msg": 513,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nPortret: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în portretul de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:54+02:00",
+   "rec": {
+    "camp": "portret",
+    "valoare": "fotografie trimisă",
+    "fisier": "state/primite/51-petr-galca-512.jpg",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "51-petr-galca",
+    "cheie": "a067efa1e6149b",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "512"
   }
  },
  "verificat_la": {
@@ -5229,6 +5249,7 @@
   "491",
   "494",
   "498",
-  "509"
+  "509",
+  "512"
  ]
 }
