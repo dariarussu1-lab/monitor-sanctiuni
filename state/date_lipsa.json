@@ -757,7 +757,8 @@
   "d85731bcb38033",
   "e55281314dbf3c",
   "587fc84555f0bc",
-  "c6e1519312c264"
+  "c6e1519312c264",
+  "5b58aa5d66b0f5"
  ],
  "propuneri": {
   "p800001": {
@@ -5268,7 +5269,7 @@
    "cheie": "5b58aa5d66b0f5",
    "msg": 536,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>27.11.2007</b> — Curtea Europeană a Drepturilor Omului a pronunțat prima hotărâre în cauza înregistrată sub numele Popovici c. Moldovei.\n📎 Sursa: <a href=\"https://hudoc.echr.coe.int/eng?i=001-112802\">hudoc.echr.coe.int</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T16:01+02:00",
    "rec": {
     "camp": "eveniment",
@@ -5283,7 +5284,9 @@
     "cheie": "5b58aa5d66b0f5",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "522"
+   "raspuns_la": "522",
+   "decis": "2026-12-16T16:03+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
