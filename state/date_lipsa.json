@@ -4929,7 +4929,7 @@
    "cheie": "0f156ad18e7857",
    "msg": 521,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nSursă nouă: <a href=\"https://www.rise.md/wp-content/uploads/2016/02/Dosarul-nr.-4-1-re-11-Popovici-G%C3%AElc%C4%83-P.-Guzun-D.doc.pdf\">https://www.rise.md/wp-content/uploads/2016/02/Dosarul-nr.-4-1-re-11-Popovici-G%C3%AElc%C4</a>\n📎 Sursa: <a href=\"https://www.rise.md/wp-content/uploads/2016/02/Dosarul-nr.-4-1-re-11-Popovici-G%C3%AElc%C4%83-P.-Guzun-D.doc.pdf\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T16:00+02:00",
    "rec": {
     "camp": "sursa",
@@ -4942,7 +4942,10 @@
     "cheie": "0f156ad18e7857",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "516"
+   "raspuns_la": "516",
+   "decis": "2026-12-16T16:29+02:00",
+   "de": "Purple_venom",
+   "nota": "sursa era deja în fișă"
   },
   "p70005190": {
    "cheie": "a6b446b67f45c4",
