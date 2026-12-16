@@ -5277,6 +5277,26 @@
    "raspuns_la": "522",
    "decis": "2026-12-16T16:03+02:00",
    "de": "Purple_venom"
+  },
+  "p70005370": {
+   "cheie": "fef79802dc11d1",
+   "msg": 538,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nPortret: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în portretul de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T16:29+02:00",
+   "rec": {
+    "camp": "portret",
+    "valoare": "fotografie trimisă",
+    "fisier": "state/primite/50-ion-gusan-537.jpg",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "50-ion-gusan",
+    "cheie": "fef79802dc11d1",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "537"
   }
  },
  "verificat_la": {
@@ -5678,6 +5698,7 @@
   "514",
   "516",
   "519",
-  "522"
+  "522",
+  "537"
  ]
 }
