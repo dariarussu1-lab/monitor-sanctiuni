@@ -3351,7 +3351,8 @@
    "49-vladimir-bucarski",
    "50-ion-gusan",
    "51-petr-galca",
-   "52-socolov-popovici"
+   "52-socolov-popovici",
+   "53-petru-sadnic"
   ]
  },
  {
@@ -4657,6 +4658,18 @@
   "url": "https://www.opensanctions.org/entities/NK-hnNpm5GvKPY4tPLNFvEpuu/",
   "fise": [
    "52-socolov-popovici"
+  ]
+ },
+ {
+  "url": "https://www.president.gov.ua/documents/2032021-38949",
+  "fise": [
+   "53-petru-sadnic"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-kdJhLpu7dp8kqefenGiSXx/",
+  "fise": [
+   "53-petru-sadnic"
   ]
  }
 ]

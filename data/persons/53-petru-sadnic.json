@@ -1,0 +1,28 @@
+{
+  "n": 53,
+  "id": "53-petru-sadnic",
+  "name": "Petru Sadnic",
+  "variants": [
+    "Petru Sadnic",
+    "Поповічі Петру",
+    "Popovici Petru",
+    "Sadnic Petru",
+    "Садник Петрі",
+    "Sadnyk Petri",
+    "Popovichi Petru"
+  ],
+  "category": "Desemnare Ucraina",
+  "summary": "Petru Sadnic, cetățean al Republicii Moldova, născut în 1962, este inclus în lista sancțiunilor Ucrainei. Decizia aparține Consiliului Securității Naționale și Apărării (CNSA) și datează din 21 mai 2021.",
+  "birth_date": "17.07.1962",
+  "citizenship": "Republica Moldova",
+  "stats": {
+    "links": 0,
+    "sections": 0,
+    "images": 0
+  },
+  "sources": [
+    "https://www.president.gov.ua/documents/2032021-38949",
+    "https://drs.nsdc.gov.ua/"
+  ],
+  "registry_edition": "16.12.2026"
+}

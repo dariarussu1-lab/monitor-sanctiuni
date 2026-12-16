@@ -126,7 +126,8 @@
   "NK-X78nr7pYrfodmMmQoHzEFc": "49-vladimir-bucarski",
   "NK-5nntPTBzCLNFtE6GJHqs5C": "50-ion-gusan",
   "NK-WDRmBsfHtFpsJX8vCvoMpp": "51-petr-galca",
-  "NK-hnNpm5GvKPY4tPLNFvEpuu": "52-socolov-popovici"
+  "NK-hnNpm5GvKPY4tPLNFvEpuu": "52-socolov-popovici",
+  "NK-kdJhLpu7dp8kqefenGiSXx": "53-petru-sadnic"
  },
  "propuneri": {
   "p900001": {
@@ -4920,7 +4921,7 @@
    "id": "NK-kdJhLpu7dp8kqefenGiSXx",
    "msg": 459,
    "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificat cetățeanul RM <b>Petru Sadnic</b> (Поповічі Петру, POPOVICI PETRU), născut la 17.07.1962 în Молдова, sancționat de <b>Ucraina (CNSA)</b> la 21.05.2021 (203/2021), în legătură cu sancțiuni aplicate prin decizia CNSA din 21 mai 2021 (programul 203/2021), cu blocarea activelor, restricții de intrare și de tranzit.\nListele oficiale nu indică persoane sau firme conectate.\n\n🔎 Legătura cu RM: cetățenia RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.president.gov.ua/documents/2032021-38949\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-kdJhLpu7dp8kqefenGiSXx/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în registrul principal (persoane sancționate), cu biografie, surse și monitorizare în știri.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:01+02:00",
    "rec": {
     "id": "NK-kdJhLpu7dp8kqefenGiSXx",
@@ -5009,7 +5010,11 @@
      "categorie": "Desemnare Ucraina",
      "descriere": "Cetățean al Republicii Moldova, născut la 17.07.1962; în listă apare și sub numele Popovici Petru. Datele primite nu indică funcția sau activitatea."
     }
-   }
+   },
+   "decis": "2026-12-16T15:34+02:00",
+   "de": "Purple_venom",
+   "rezultat": "53-petru-sadnic",
+   "word": "fise_word/Fisa_OSINT_53_Petru_Sadnic.docx"
   },
   "p900042": {
    "id": "NK-Fv5GL3hKq8bTxwkivbCoT7",
