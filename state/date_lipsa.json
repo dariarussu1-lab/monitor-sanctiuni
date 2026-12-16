@@ -724,7 +724,8 @@
   "b8b7ce1de63d36",
   "c00cc8a008068a",
   "076e3fb80a3772",
-  "e17a29e6e5a553"
+  "e17a29e6e5a553",
+  "356be7fd5e7b58"
  ],
  "propuneri": {
   "p800001": {
@@ -4287,7 +4288,7 @@
    "cheie": "356be7fd5e7b58",
    "msg": 484,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nBiografie (eveniment nou): <b>19.05.2022</b> — Este reținut în România în baza unui mandat european de arestare emis de Franța.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:39+02:00",
    "rec": {
     "camp": "eveniment",
@@ -4302,7 +4303,9 @@
     "cheie": "356be7fd5e7b58",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "478"
+   "raspuns_la": "478",
+   "decis": "2026-12-16T15:45+02:00",
+   "de": "Purple_venom"
   },
   "p70004786": {
    "cheie": "076e3fb80a3772",
