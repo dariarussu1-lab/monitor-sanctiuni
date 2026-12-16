@@ -756,7 +756,8 @@
   "9fea16664f3646",
   "d85731bcb38033",
   "e55281314dbf3c",
-  "587fc84555f0bc"
+  "587fc84555f0bc",
+  "c6e1519312c264"
  ],
  "propuneri": {
   "p800001": {
@@ -5240,7 +5241,7 @@
    "cheie": "c6e1519312c264",
    "msg": 534,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>02.12.2021</b> — Curtea Europeană a Drepturilor Omului a pronunțat decizia în cauza Popovici (Gîlcă) v. Republica Moldova (nr. 4853/12).\n📎 Sursa: <a href=\"https://agent.gov.md/comunicate-de-presa/popovici-gilca-v-republica-moldova/\">agent.gov.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T16:01+02:00",
    "rec": {
     "camp": "eveniment",
@@ -5255,7 +5256,9 @@
     "cheie": "c6e1519312c264",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "522"
+   "raspuns_la": "522",
+   "decis": "2026-12-16T16:02+02:00",
+   "de": "Purple_venom"
   },
   "p70005223": {
    "cheie": "5b58aa5d66b0f5",
