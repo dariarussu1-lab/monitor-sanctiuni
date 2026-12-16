@@ -1,12 +1,13 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 16.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 16.12.2026 17:30. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-16 | telegram (neverificat) | [Stoianoglo: „Factorul rusesc există în Găgăuzia. Pe de altă parte, avem și rezerve în relația cu Rusia”](https://t.me/ro_newsmakerlive/70464) | Telegram · NewsMaker (RO) | — |
 | 2026-12-16 | telegram (neverificat) | [🗳 Angelica Caraman, numită membră a CEC de președinta Maia Sandu: „Un mandat se încheie, misiunea rămâne aceeași”](https://t.me/Redactia_MD/24759) | Telegram · Redactia.md | — |
 | 2026-12-16 | telegram (neverificat) | [Noul bașcan al Găgăuziei, Alexandr Stoianoglo, își propune ca până la sfârșitul anului să fie format Executivul autonomiei, iar instituțiile regionale să devină funcționale.](https://t.me/agoramd/43157) | Telegram · AGORA | — |
+| 2026-12-16 | telegram (neverificat) | [🤦‍♂️ Bașcanul de la sub aripa PAS: de la lupta împotriva regimului la slujirea constructivă?](https://t.me/orhoresistanse/72198) | Telegram · Православное Сопротивление Великой… | — |
 | 2026-12-15 | stire | [Stoianoglo a semnat decizia: noii deputați ai Adunării Populare a Găgăuziei, convocați în prima ședință](https://t.me/ro_newsmakerlive/70446) | Telegram · NewsMaker (RO) | — |
 | 2026-12-15 | telegram (neverificat) | [Președintele Găgăuziei Alexandr Stoianoglo a convocat ședința de constituire a Adunării Populare de convocarea a opta pe 18 decembrie.](https://t.me/rusputnikmd_2/53856) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-15 | telegram (neverificat) | [🔐 Atenție la mesajele din următoarele zile! Autoritățile avertizează beneficiarii programului „Ajutor la Contor” cu privire la tentativele de escrocherie și la mesaje false în nume…](https://t.me/Redactia_MD/24755) | Telegram · Redactia.md | — |

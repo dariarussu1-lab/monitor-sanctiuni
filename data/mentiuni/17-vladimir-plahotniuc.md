@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 16.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 16.12.2026 17:30. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@ Actualizat automat: 16.12.2026 17:22. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-16 | telegram (neverificat) | [🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥](https://t.me/moldovatelegraph/189092) | Telegram · Telegraph Moldova | — |
 | 2026-12-16 | telegram (neverificat) | [Despre proiectul de lege privind extinderea supravegherii SIS și riscul instaurării poliției politice](https://t.me/Ungureanu112/51257) | Telegram · Ungureanu 112 | — |
 | 2026-12-16 | stire | [Plahotniuc, în libertate de Anul Nou? Natalia Morari îi răspunde lui Costiuc](https://mlive.md/2026/12/plahotniuc-in-libertate-de-anul-nou-natalia-morari-ii-raspunde-lui-costiuc/) | Mlive.md | — |
+| 2026-12-16 | telegram (neverificat) | [🤦‍♂️ Bașcanul de la sub aripa PAS: de la lupta împotriva regimului la slujirea constructivă?](https://t.me/orhoresistanse/72198) | Telegram · Православное Сопротивление Великой… | — |
 | 2026-12-15 | stire | [Șor, Tauber și Plahotniuc, pe lista UE: Ce motive au stat la baza sancțiunilor](https://ea.md/sor-tauber-si-plahotniuc-pe-lista-ue-ce-motive-au-stat-la-baza-sanctiunilor/) | EA.md | — |
 | 2026-12-15 | stire | [Platon îl contrazice pe Costiuc: „Nu vă lăsați atras în aventuri dubioase. Șansele ca Plahotniuc să fie eliberat sunt aproape de zero”](https://mlive.md/2026/12/platon-il-contrazice-pe-costiuc-nu-va-lasati-atras-in-aventuri-dubioase-sansele-ca-plahotniuc-sa-fie-eliberat-sunt-aproape-de-zero/) | Mlive.md | — |
 | 2026-12-15 | stire | [Pe urmele banilor din frauda bancară: Cum ar fi ajuns banii la Vladimir Plahotniuc](https://stiri.md/article/social/pe-urmele-banilor-din-frauda-bancara-cum-ar-fi-ajuns-banii-la-vladimir-plahotniuc) | Stiri.md | — |
