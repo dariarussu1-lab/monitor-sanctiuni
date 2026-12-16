@@ -752,7 +752,8 @@
   "765f63959bf79b",
   "0e451e1ca58b62",
   "e396cb5ee7adf0",
-  "84d10d274ea8e8"
+  "84d10d274ea8e8",
+  "9fea16664f3646"
  ],
  "propuneri": {
   "p800001": {
@@ -5101,7 +5102,7 @@
    "cheie": "9fea16664f3646",
    "msg": 529,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>05.2018</b> — Este reținut în Germania pentru ședere ilegală și deportat la Chișinău.\n📎 Sursa: <a href=\"http://Știri.md/\">Știri.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T16:01+02:00",
    "rec": {
     "camp": "eveniment",
@@ -5116,7 +5117,9 @@
     "cheie": "9fea16664f3646",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "519"
+   "raspuns_la": "519",
+   "decis": "2026-12-16T16:02+02:00",
+   "de": "Purple_venom"
   },
   "p70005197": {
    "cheie": "74f52944087c32",
