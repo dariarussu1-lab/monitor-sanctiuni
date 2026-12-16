@@ -358,6 +358,22 @@ for title, want in [("В чем дело? Гуцул ответила журна
                     ("Restricțiile de activitate impuse Partidului „Inima Moldovei” vor expira", True)]:
     check(f"despre sancțiuni? „{title[:45]}”", m.sanctions_related(title), want)
 
+# 24. (16.12.2026) postări Telegram fără legătură cu sancțiunile, care treceau doar prin „procuror”, „CNA”, „dosar”…
+P1 = ("Procurorul din Troyes a anunțat rezultatele percheziților din Cipru: pierderi de 48 de milioane de euro în Europa, "
+      "circa 2.600 de victime și bunuri sechestrate de 5,6–6,8 milioane de euro. Schemă de investiții crypto.")
+P2 = ("Proiectul privind atribuțiile SIS nu are avize pozitive de la Ministerul Justiției, Guvern și CNA. "
+      "Dosarul a fost depus în Parlament.")
+P3 = "Adunarea Populară din Comrat își începe activitatea pe 18 decembrie. Procesul de constituire a fost anunțat de bașcan."
+check("Troyes/crypto, nimeni numit → doar în dosar", m.tg_sanctions_related(P1, None, []), False)
+check("SIS (CNA, dosar), nimeni numit → doar în dosar", m.tg_sanctions_related(P2, None, []), False)
+check("Adunarea Populară (doar_dosar nu e „numit”) → doar în dosar", m.tg_sanctions_related(P3, None, []), False)
+check("„CNA” singur nu mai e sancțiune nici cu persoană numită", m.tg_sanctions_related("Plahotniuc a vorbit despre CNA", None, [17]), False)
+check("dosarul unei persoane numite trece", m.tg_sanctions_related("Instanța de apel a fixat ședințe în dosarul Plahotniuc", None, [17]), True)
+check("percheziții la o persoană numită trec", m.tg_sanctions_related("Procurorii au făcut percheziții la Guțul", None, [5]), True)
+check("sancțiunile trec și fără persoană numită", m.tg_sanctions_related("UE a adoptat sancțiuni noi", None, []), True)
+check("Уголовное дело: trece doar cu persoană numită", [m.tg_sanctions_related("Уголовное дело передано в суд", None, []),
+      m.tg_sanctions_related("Уголовное дело против Гуцул передано в суд", None, [5])], [False, True])
+
 # 22. EUR-Lex: doar tabelul „Modificat prin”, nu meniurile; traducere în română; Canal5/Канал5 la ore diferite
 pagina = ["Regulament - 2023/888 - EN - EUR-Lex", "Skip to main content", "Log in", "My EUR-Lex", "English",
           "Modified by:", "Relation", "Comment", "Subdivision concerned", "From",

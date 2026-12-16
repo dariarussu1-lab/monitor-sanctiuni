@@ -1058,10 +1058,13 @@ def run_rss(src, matcher, state):
                     # rezumat de pe canalul propriu fără niciun rând relevant: rămâne întreg, doar în dosar
                     it["title"], it["summary"] = it.pop("digest_title"), it["digest_all"]
                     blob = it["title"] + " " + it["summary"]
+            named = [n for n in hits if n not in matcher.doar_dosar]  # numite în text (fără canalul propriu)
+            sr = ((lambda extra=None: tg_sanctions_related(blob, extra, named)) if tg
+                  else (lambda extra=None: sanctions_related(blob)))
             threats = national_threats(blob) if tg else []  # 03.12: eticheta 🛡 doar pe postările Telegram, nu pe presă
             if threats:
                 it["sna"] = threats
-            kw_hit = ((sanctions_related(blob, src.get("keywords")) or bool(threats)) if tg
+            kw_hit = ((sr(src.get("keywords")) or bool(threats)) if tg
                       else any(norm(k) in norm(blob) for k in src.get("keywords", [])))
             observe_candidates(state, it, hits, matcher, pub)
             quiet = False
@@ -1084,12 +1087,12 @@ def run_rss(src, matcher, state):
                 # canal descoperit automat, neaprobat: nu ajunge în canalul public, doar în dosar și în canalul de ciorne
                 quiet = "descoperit"
             if (not quiet and hits and not (tg and pn.get("owner")) and all(n in matcher.doar_dosar for n in hits)
-                    and not sanctions_related(blob)):
+                    and not sr()):
                 # 04.12: entitate monitorizată doar pentru legături (ex. Adunarea Populară a Găgăuziei): activitatea ei
                 # obișnuită rămâne în dosar; în canal doar știrile despre sancțiuni/dosare sau cu o persoană din registru
                 quiet = True
             if (not quiet and hits and CANAL_DOAR_SANCTIUNI and not src.get("publish_all")
-                    and not sanctions_related(blob, src.get("keywords") if tg else None)):
+                    and not (sr(src.get("keywords")) if tg else sanctions_related(blob))):
                 # 11.12.2026 (cerut de utilizatoare, după știrea despre învestirea bașcanului): în canal DOAR știrile
                 # despre sancțiuni, dosare, procese, restricții; restul (inclusiv „interes național”) doar în dosare
                 quiet = True
@@ -1164,6 +1167,31 @@ def sanctions_related(text, extra=None):
         return True
     stems = SANCTION_STEMS + [norm(k) + (" " if k.endswith(" ") else "") for k in (extra or [])]
     return any(" " + st in t for st in stems if st.strip())
+
+
+# 16.12.2026 (cerut de utilizatoare): postările Telegram despre alte dosare/anchete (ex. fraudă crypto în Franța, atribuțiile SIS,
+# începutul activității unei adunări) treceau doar fiindcă textul conținea „procuror”, „percheziții”, „CNA”, „dosar”.
+# Pentru Telegram: cuvintele de sancțiuni propriu-zise (CORE) trec singure; cele judiciare trec doar dacă postarea
+# NUMEȘTE în text o persoană/organizație urmărită (nu doar canalul ei propriu, nu entitățile „doar_dosar”);
+# cele vagi (WEAK: „CNA”, „UE a …”, „нац”) nu mai contează deloc.
+_SC_END = SANCTION_STEMS.index("dosar")
+SANCTION_WEAK = {"cna ", "нац ", "ue a ", "uniunea europeana a", "consiliul ue", "евросоюз ввел", "ес ввел"}
+SANCTION_CORE = [x for x in SANCTION_STEMS[:_SC_END]
+                 if x not in ("confisc", "sechest", "interdictie de", "конфиск", "арестован")]
+SANCTION_JUDICIAL = [x for x in SANCTION_STEMS if x not in SANCTION_CORE and x not in SANCTION_WEAK]
+
+
+def tg_sanctions_related(text, extra=None, named=()):
+    """Variantă strictă pentru postările Telegram: vezi comentariul de mai sus."""
+    t = " " + norm(text) + " "
+    stems = SANCTION_CORE + [norm(k) + (" " if k.endswith(" ") else "") for k in (extra or [])]
+    if any(" " + st in t for st in stems if st.strip()):
+        return True
+    if not named:
+        return False
+    if t.startswith((" дело ", " дела ")):
+        return True
+    return any(" " + st in t for st in SANCTION_JUDICIAL if st.strip())
 
 
 # Comportament care subminează interesul național al RM / promovează interesul Federației Ruse.
