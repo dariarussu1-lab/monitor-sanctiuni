@@ -542,35 +542,6 @@
    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (126/2018), 14.05.2018. Motivările aparțin autorităților care au sancționat.",
    "cheie": "3a833f43760f75",
    "gasit": "2026-12-16"
-  },
-  {
-   "id": "52-socolov-popovici",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-hnNpm5GvKPY4tPLNFvEpuu/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "Молдова",
-   "cheie": "52f5426c465305",
-   "gasit": "2026-12-16"
-  },
-  {
-   "id": "52-socolov-popovici",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://drs.nsdc.gov.ua/",
-   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Ucraina (CNSA)",
-   "data": "21.05.2021",
-   "sursa2": "https://www.opensanctions.org/entities/NK-hnNpm5GvKPY4tPLNFvEpuu/",
-   "regimuri": [
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (203/2021), 21.05.2021. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "2141902f42fdb7",
-   "gasit": "2026-12-16"
   }
  ],
  "respinse": [
@@ -5518,9 +5489,6 @@
   "51-petr-galca": {
    "wikidata": "2026-12-16"
   },
-  "52-socolov-popovici": {
-   "wikidata": "2026-12-16"
-  },
   "49-vladimir-bucarski": {
    "wikidata": "2026-12-16"
   }
@@ -5640,10 +5608,6 @@
   },
   "471": {
    "id": "51-petr-galca",
-   "zi": "2026-12-16"
-  },
-  "472": {
-   "id": "52-socolov-popovici",
    "zi": "2026-12-16"
   }
  },
