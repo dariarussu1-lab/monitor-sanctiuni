@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "97034534655f",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-16 15:30 UTC",
+ "_actualizat": "2026-12-16 20:20 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -938,6 +938,15 @@
  "https://mlive.md/ru/2026/12/gibridnye-prishli-scheta-za-nezavisimost-bumazhnaya-oppozitsiya-chto-opyat-s-plahotnyukom/": {
   "ton": "neg",
   "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
+ "https://mlive.md/ru/2026/12/ya-v-etot-sluh-ne-veryu-morar-o-prognoze-kostyuka-i-politicheskom-budushhem-plahotnyuka/": {
+  "ton": "neu",
+  "incredere": 0.7,
   "subiecte": [
    "Politic",
    "corupție"
@@ -2643,6 +2652,26 @@
    "Promovarea narativelor anti-UE"
   ]
  },
+ "https://t.me/CAVCALIUC/5253": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/LeoAnalitics/1260": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-UE",
+   "Promovarea narativelor pro-Kremlin"
+  ]
+ },
  "https://t.me/Marina_Tauber/23175": {
   "ton": "poz",
   "incredere": 0.7,
@@ -3723,6 +3752,16 @@
    "Tactică de apărare bazată pe victimizare"
   ]
  },
+ "https://t.me/gagauzreal/46383": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/irinavlahofficial/4177": {
   "ton": "neu",
   "incredere": 0.75,
@@ -4052,6 +4091,14 @@
   "subiecte": [
    "Politic",
    "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4291": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -4491,6 +4538,15 @@
   ],
   "narative": []
  },
+ "https://t.me/moldovatelegraph/189175": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://t.me/mr_buimistr/2119": {
   "ton": "neu",
   "incredere": 0.4,
@@ -4710,6 +4766,15 @@
    "Politic",
    "Alegeri",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://t.me/nokta_live/57792": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Cultural",
+   "Politic"
   ],
   "narative": []
  },
@@ -5110,6 +5175,15 @@
  "https://t.me/rusputnikmd_2/53856": {
   "ton": "neu",
   "incredere": 0.95,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/rusputnikmd_2/54040": {
+  "ton": "neu",
+  "incredere": 0.8,
   "subiecte": [
    "Politic",
    "Alegeri"
@@ -5899,6 +5973,38 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118430": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118431": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Sănătate"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118433": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118436": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -6221,6 +6327,14 @@
   "narative": [
    "Strategia procesuală de apărare"
   ]
+ },
+ "https://tv8.md/2026/12/16/doc-filip-kirkorov-pierde-definitiv-procesul-cu-politia-de-frontiera-artistul-rus-ramane-cu-interdictie-de-intrare-in-moldova/314588": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
  },
  "https://tv8.md/ru/2026/11/02/ocherednoe-zasedanie-po-delu-plakhotnyuka-advokati-potrebovali-snyat-arest-s-chasti-aktivov-i-otstranit-prokurora/311889": {
   "ton": "neu",

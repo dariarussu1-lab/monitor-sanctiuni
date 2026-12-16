@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 16.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 16.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Actualizat automat: 16.12.2026 17:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-16 | stire | [UNInterviu cu Irina Vlah despre restartul „Inimii Moldovei”, speranțele noului bașcan, facturi și alegeri: Va fi o iarnă foarte grea pentru oameni](https://unimedia.info/ro/news/2aa6758ad8fb5a95/uninterviu-cu-irina-vlah-despre-restartul-inimii-moldovei-sperantele-noului-bascan-facturi-si-alegeri-va-fi-o-iarna-foarte-grea-pentru-oameni) | Unimedia | — |
 | 2026-12-16 | stire | [„Mai avem în discuție doi candidați”: Țintește sau nu Irina Vlah fotoliul de primar al Chișinăului](https://unimedia.info/ro/news/d6527d6a20951829/mai-avem-in-discutie-doi-candidati-tinteste-sau-nu-irina-vlah-fotoliul-de-primar-al-chisinaului.html?utm_source) | Unimedia | — |
 | 2026-12-16 | telegram (neverificat) | [INIMA MOLDOVEI nu se limitează la critica puterii. Propunem soluții concrete la problemele cu care se confruntă cetățenii. Un exemplu](https://t.me/irinavlahofficial/4290) | Telegram · Irina Vlah | — |
+| 2026-12-16 | telegram (neverificat) | [Îi mulțumesc ambasadorului Qatarului, E.S. Dr. Turki Abdullah Zaid Al-Mahmoud, pentru invitație și primirea călduroasă cu ocazia Zilei Naționale a țării.](https://t.me/irinavlahofficial/4291) | Telegram · Irina Vlah | — |
 | 2026-12-15 | telegram (neverificat) | [Din ce să trăiască oamenii, dacă jumătate din bugetul familiei se duce pe plata facturilor?!](https://t.me/irinavlahofficial/4288) | Telegram · Irina Vlah | — |
 | 2026-12-15 | telegram (neverificat) | [Vlah a cerut cetățenilor să trimită chitanțele lor pentru încălzire, pentru a le prezenta apoi pe toate la ANRE și Guvern.](https://t.me/rusputnikmd_2/53841) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-14 | telegram (neverificat) | [Astăzi, la ora 10:30, Partidul INIMA MOLDOVEI va organiza un briefing, în cadrul căruia va prezenta planul anticriză „Căldură pentru toți”.](https://t.me/irinavlahofficial/4277) | Telegram · Irina Vlah | — |

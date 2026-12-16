@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 16.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 16.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -14,6 +14,10 @@ Actualizat automat: 16.12.2026 17:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-16 | telegram (neverificat) | [Ambasadorul SUA a fost văzut în clădirea SIS.](https://t.me/tirdea/118421) | Telegram · tirdea | — |
 | 2026-12-16 | telegram (neverificat) | [📈 Uniunea Europeană a majorat cu 16% achizițiile de gaz rusesc prin conducte și GNL în primele 10 luni ale anului curent](https://t.me/tirdea/118422) | Telegram · tirdea | — |
 | 2026-12-16 | telegram (neverificat) | [În Kiev, o rachetă a distrus complet sediul companiei IT O-Digital.](https://t.me/tirdea/118425) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [🆒 🔔 ❌ Casa de Nebuni:](https://t.me/tirdea/118433) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [⚡️ În Moldova se propun reducerea numărului de deputați de la 101 la 61.](https://t.me/tirdea/118430) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [🅾️ Viitorul spital regional din Bălți ar putea reduce numărul de paturi de la 340 la 200.](https://t.me/tirdea/118431) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [✍ Volkswagen va începe să introducă electronice auto chinezești în mașinile europene](https://t.me/tirdea/118436) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [Radu Marian l-a atacat pe Costiuk, dar a primit replica de la propriii abonați.](https://t.me/tirdea/118364) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [🔔 🔥 🎙 Șeful Ministerului rus de Externe, Serghei Lavrov, a fost întâmpinat personal de Trump și de soția sa.](https://t.me/tirdea/118374) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [Curtea Constituțională a Moldovei nu a aprobat inițiativa de abrogare a serviciului militar obligatoriu.](https://t.me/tirdea/118378) | Telegram · tirdea | — |
