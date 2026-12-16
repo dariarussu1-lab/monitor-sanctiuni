@@ -4474,6 +4474,63 @@
    "decis": "2026-12-16T15:46+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70004940": {
+   "cheie": "862dd4ccf22e3e",
+   "msg": 495,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nSursă nouă: <a href=\"https://tv8.md/2026/02/02/celebrul-mafiot-ion-gusan-cunoscut-ca-nicu-patron-a-fost-prins-la-londra-franta-a-cerut-extradarea/296586\">https://tv8.md/2026/02/02/celebrul-mafiot-ion-gusan-cunoscut-ca-nicu-patron-a-fost-prins-l</a>\n📎 Sursa: <a href=\"https://tv8.md/2026/02/02/celebrul-mafiot-ion-gusan-cunoscut-ca-nicu-patron-a-fost-prins-la-londra-franta-a-cerut-extradarea/296586\">tv8.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:47+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://tv8.md/2026/02/02/celebrul-mafiot-ion-gusan-cunoscut-ca-nicu-patron-a-fost-prins-la-londra-franta-a-cerut-extradarea/296586",
+    "url": "https://tv8.md/2026/02/02/celebrul-mafiot-ion-gusan-cunoscut-ca-nicu-patron-a-fost-prins-la-londra-franta-a-cerut-extradarea/296586",
+    "titlu_sursa": "tv8.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "50-ion-gusan",
+    "cheie": "862dd4ccf22e3e",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "494"
+  },
+  "p70004941": {
+   "cheie": "c065d9135174d4",
+   "msg": 496,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nSursă nouă: <a href=\"https://www.rise.md/wp-content/uploads/2016/03/Rechizitoriu-Gruparea-Patron-Fabrici-de-tigari.pdf\">https://www.rise.md/wp-content/uploads/2016/03/Rechizitoriu-Gruparea-Patron-Fabrici-de-tig</a>\n📎 Sursa: <a href=\"https://www.rise.md/wp-content/uploads/2016/03/Rechizitoriu-Gruparea-Patron-Fabrici-de-tigari.pdf\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:47+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.rise.md/wp-content/uploads/2016/03/Rechizitoriu-Gruparea-Patron-Fabrici-de-tigari.pdf",
+    "url": "https://www.rise.md/wp-content/uploads/2016/03/Rechizitoriu-Gruparea-Patron-Fabrici-de-tigari.pdf",
+    "titlu_sursa": "www.rise.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "50-ion-gusan",
+    "cheie": "c065d9135174d4",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "494"
+  },
+  "p70004942": {
+   "cheie": "8a59cd25a99956",
+   "msg": 497,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nSursă nouă: <a href=\"https://www.zdg.md/en/patron-and-his-lieutenants-convicted-in-romania/\">https://www.zdg.md/en/patron-and-his-lieutenants-convicted-in-romania/</a>\n📎 Sursa: <a href=\"https://www.zdg.md/en/patron-and-his-lieutenants-convicted-in-romania/\">www.zdg.md</a> · Trimis de utilizatoare\n⚠️ Textul vorbește de condamnare: verifică dacă e definitivă (altfel „acuzat”).\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:47+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.zdg.md/en/patron-and-his-lieutenants-convicted-in-romania/",
+    "url": "https://www.zdg.md/en/patron-and-his-lieutenants-convicted-in-romania/",
+    "titlu_sursa": "www.zdg.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "50-ion-gusan",
+    "cheie": "8a59cd25a99956",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "494"
   }
  },
  "verificat_la": {
@@ -4709,7 +4766,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.6013
+  "2026-12": 1.6097
  },
  "deep_jurnal": [
   {
@@ -4874,6 +4931,7 @@
   "453",
   "478",
   "489",
-  "491"
+  "491",
+  "494"
  ]
 }
