@@ -746,7 +746,8 @@
   "413b158c6a85d9",
   "283b0bbaffc1a3",
   "a067efa1e6149b",
-  "48a7c9189395da"
+  "48a7c9189395da",
+  "a6b446b67f45c4"
  ],
  "propuneri": {
   "p800001": {
@@ -4957,7 +4958,7 @@
    "cheie": "a6b446b67f45c4",
    "msg": 523,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nLocul nașterii: <b>Codreanca, raionul Strășeni, Republica Moldova</b>\n📎 Sursa: <a href=\"https://www.rise.md/cv-ul-unui-hot-in-lege/\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T16:01+02:00",
    "rec": {
     "camp": "loc_nasterii",
@@ -4970,7 +4971,9 @@
     "cheie": "a6b446b67f45c4",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "519"
+   "raspuns_la": "519",
+   "decis": "2026-12-16T16:01+02:00",
+   "de": "Purple_venom"
   },
   "p70005191": {
    "cheie": "765f63959bf79b",
