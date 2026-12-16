@@ -31,8 +31,12 @@
     "https://www.irsem.fr/en/publications/the-last-mile-of-russian-interference-an-ethnographic-and-digital-investigation-in-southern-moldova",
     "https://www.lemonde.fr/societe/article/2023/11/07/pochoirs-d-etoiles-de-david-a-paris-la-piste-d-une-operation-d-ingerence-russe-privilegiee_6198775_3224.html",
     "https://www.opensanctions.org/entities/NK-cyYGRysb3BrcpJeSAsu78V/",
-    "https://www.procuratura.md/pccocs/comunicate/comunicate-de-presa/recrutorul-participantilor-la-instruiri-bosnia-si-hertegovina-pentru"
+    "https://www.procuratura.md/pccocs/comunicate/comunicate-de-presa/recrutorul-participantilor-la-instruiri-bosnia-si-hertegovina-pentru",
+    "https://drs.nsdc.gov.ua/"
   ],
   "registry_edition": "30.11.2026",
-  "birth_place": "RSS Moldovenească (azi Republica Moldova)"
+  "birth_place": "RSS Moldovenească (azi Republica Moldova)",
+  "regimuri_extra": [
+    "Ucraina (CNSA)"
+  ]
 }

@@ -714,7 +714,8 @@
   "2faf34f3cb2e8d",
   "5536a900c99725",
   "05f13ef1594a0a",
-  "923c0ccbbead0e"
+  "923c0ccbbead0e",
+  "e7ee0ecfb24827"
  ],
  "propuneri": {
   "p800001": {
@@ -4058,7 +4059,7 @@
    "cheie": "e7ee0ecfb24827",
    "msg": 466,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Anatoli Prizenko</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/21-anatoli-prizenko/\">21-anatoli-prizenko</a>\n\nRegim de sancțiuni lipsă: <b>08.07.2025</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (471/2025), 08.07.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-cyYGRysb3BrcpJeSAsu78V/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:04+02:00",
    "rec": {
     "id": "21-anatoli-prizenko",
@@ -4077,7 +4078,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (471/2025), 08.07.2025. Motivările aparțin autorităților care au sancționat.",
     "cheie": "e7ee0ecfb24827",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-16T15:36+02:00",
+   "de": "Purple_venom"
   },
   "p800047": {
    "cheie": "956168a492f3ea",
