@@ -740,7 +740,8 @@
   "06ea9a5b4d6521",
   "52324202342897",
   "543440a44c23b4",
-  "33fcb223eff886"
+  "33fcb223eff886",
+  "800859259c9968"
  ],
  "propuneri": {
   "p800001": {
@@ -4638,7 +4639,7 @@
    "cheie": "800859259c9968",
    "msg": 503,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>01.03.2004</b> — Curtea Supremă de Justiție îl condamnă la detenție pe viață prin cumul de pedepse.\n📎 Sursa: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">www.moldova.org</a> · Trimis de utilizatoare\n⚠️ Textul vorbește de condamnare: verifică dacă e definitivă (altfel „acuzat”).\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:50+02:00",
    "rec": {
     "camp": "eveniment",
@@ -4653,7 +4654,9 @@
     "cheie": "800859259c9968",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "498"
+   "raspuns_la": "498",
+   "decis": "2026-12-16T15:51+02:00",
+   "de": "Purple_venom"
   },
   "p70004985": {
    "cheie": "52324202342897",
