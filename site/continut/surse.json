@@ -3354,7 +3354,8 @@
    "52-socolov-popovici",
    "53-petru-sadnic",
    "O38-jet4u-s-r-l",
-   "O39-uzina-metalurgica-moldoveneasca-sa"
+   "O39-uzina-metalurgica-moldoveneasca-sa",
+   "54-pavel-gavrilov"
   ]
  },
  {
@@ -4684,6 +4685,24 @@
   "url": "https://www.opensanctions.org/entities/ua-nsdc-13105-vat-moldovskij-metalurgijnij-zavod/",
   "fise": [
    "O39-uzina-metalurgica-moldoveneasca-sa"
+  ]
+ },
+ {
+  "url": "https://www.president.gov.ua/documents/2242016-20107",
+  "fise": [
+   "54-pavel-gavrilov"
+  ]
+ },
+ {
+  "url": "https://www.president.gov.ua/documents/1332017-21850",
+  "fise": [
+   "54-pavel-gavrilov"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/ua-nsdc-27409-gavrilov-pavlo/",
+  "fise": [
+   "54-pavel-gavrilov"
   ]
  }
 ]

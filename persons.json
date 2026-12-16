@@ -836,5 +836,18 @@
     "context_required": [],
     "surnames": [],
     "context_moldova": true
+  },
+  {
+    "n": 54,
+    "id": "54-pavel-gavrilov",
+    "name": "Pavel Gavrilov",
+    "variants": [
+      "Pavel Gavrilov",
+      "Гаврилов Павло",
+      "Havrylov Pavlo"
+    ],
+    "context_required": [],
+    "surnames": [],
+    "context_moldova": true
   }
 ]
