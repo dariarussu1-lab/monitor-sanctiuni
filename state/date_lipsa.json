@@ -721,7 +721,8 @@
   "64a6e707b16a93",
   "de4c19df3821bf",
   "6b6e1ab85b4962",
-  "b8b7ce1de63d36"
+  "b8b7ce1de63d36",
+  "c00cc8a008068a"
  ],
  "propuneri": {
   "p800001": {
@@ -4193,7 +4194,7 @@
    "cheie": "c00cc8a008068a",
    "msg": 480,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nCetățenie: <b>Republica Moldova; România</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: Republica Moldova\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Cetățenie).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:38+02:00",
    "rec": {
     "camp": "cetatenie",
@@ -4207,7 +4208,9 @@
     "gasit": "2026-12-16",
     "vechi_val": "Republica Moldova"
    },
-   "raspuns_la": "478"
+   "raspuns_la": "478",
+   "decis": "2026-12-16T15:44+02:00",
+   "de": "Purple_venom"
   },
   "p70004782": {
    "cheie": "6b6e1ab85b4962",
