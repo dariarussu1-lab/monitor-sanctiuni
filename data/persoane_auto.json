@@ -1510,6 +1510,34 @@
    "auto": false,
    "since": "2026-12-14",
    "aprobat": true
+  },
+  {
+   "name": "JET4U S.R.L.",
+   "variants": [
+    "Jet4U S.R.L."
+   ],
+   "context_required": [
+    "srl",
+    "sanct",
+    "санкц",
+    "moldov",
+    "молдов",
+    "chisin",
+    "кишин",
+    "ofac"
+   ],
+   "propus": "2026-12-16",
+   "linked_to": [],
+   "motiv": [
+    "Aprobat de utilizatoare la 16.12.2026: firmă sancționată (Ucraina (CNSA)), propusă de căutarea zilnică în listele oficiale."
+   ],
+   "articole": [],
+   "n": "O38",
+   "id": "O38-jet4u-s-r-l",
+   "organizatie": true,
+   "auto": false,
+   "since": "2026-12-16",
+   "aprobat": true
   }
  ],
  "propuse": [

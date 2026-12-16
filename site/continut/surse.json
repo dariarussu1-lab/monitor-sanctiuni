@@ -3352,7 +3352,8 @@
    "50-ion-gusan",
    "51-petr-galca",
    "52-socolov-popovici",
-   "53-petru-sadnic"
+   "53-petru-sadnic",
+   "O38-jet4u-s-r-l"
   ]
  },
  {
@@ -4670,6 +4671,12 @@
   "url": "https://www.opensanctions.org/entities/NK-kdJhLpu7dp8kqefenGiSXx/",
   "fise": [
    "53-petru-sadnic"
+  ]
+ },
+ {
+  "url": "https://www.opensanctions.org/entities/NK-Fv5GL3hKq8bTxwkivbCoT7/",
+  "fise": [
+   "O38-jet4u-s-r-l"
   ]
  }
 ]
