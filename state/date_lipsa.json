@@ -712,7 +712,8 @@
   "5eb7047d8199f2",
   "11010f3a05d9d4",
   "2faf34f3cb2e8d",
-  "5536a900c99725"
+  "5536a900c99725",
+  "05f13ef1594a0a"
  ],
  "propuneri": {
   "p800001": {
@@ -4003,7 +4004,7 @@
    "cheie": "05f13ef1594a0a",
    "msg": 464,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Viktor Baranskyi</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/35-viktor-baranskyi/\">35-viktor-baranskyi</a>\n\nRegim de sancțiuni lipsă: <b>12.05.2023</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (279/2023), 12.05.2023. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-cw6TVnA8avkxWGii2bUSTG/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:04+02:00",
    "rec": {
     "id": "35-viktor-baranskyi",
@@ -4022,7 +4023,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (279/2023), 12.05.2023. Motivările aparțin autorităților care au sancționat.",
     "cheie": "05f13ef1594a0a",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-16T15:35+02:00",
+   "de": "Purple_venom"
   },
   "p800045": {
    "cheie": "923c0ccbbead0e",

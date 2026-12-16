@@ -23,8 +23,12 @@
   },
   "sources": [
     "https://home.treasury.gov/news/press-releases/sb0706",
-    "https://ofac.treasury.gov/recent-actions/20261208"
+    "https://ofac.treasury.gov/recent-actions/20261208",
+    "https://drs.nsdc.gov.ua/"
   ],
   "registry_edition": "08.12.2026",
-  "birth_place": "Odesa, Ucraina"
+  "birth_place": "Odesa, Ucraina",
+  "regimuri_extra": [
+    "Ucraina (CNSA)"
+  ]
 }
