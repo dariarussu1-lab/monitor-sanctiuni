@@ -737,7 +737,8 @@
   "c065d9135174d4",
   "d9207d8ca9a140",
   "b00ef56bed6516",
-  "06ea9a5b4d6521"
+  "06ea9a5b4d6521",
+  "52324202342897"
  ],
  "propuneri": {
   "p800001": {
@@ -4656,7 +4657,7 @@
    "cheie": "52324202342897",
    "msg": 504,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>27.11.2007</b> — CEDO constată, în cauza Gîlcă vs. Moldova, încălcarea dreptului la un proces echitabil; pedeapsa pe viață este ulterior casată, rămânând o condamnare de 13 ani.\n📎 Sursa: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">www.moldova.org</a> · Trimis de utilizatoare\n⚠️ Textul vorbește de condamnare: verifică dacă e definitivă (altfel „acuzat”).\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:50+02:00",
    "rec": {
     "camp": "eveniment",
@@ -4671,7 +4672,9 @@
     "cheie": "52324202342897",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "498"
+   "raspuns_la": "498",
+   "decis": "2026-12-16T15:50+02:00",
+   "de": "Purple_venom"
   },
   "p70004986": {
    "cheie": "543440a44c23b4",
