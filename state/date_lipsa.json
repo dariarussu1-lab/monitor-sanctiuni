@@ -751,7 +751,8 @@
   "86ba032d87f5e6",
   "765f63959bf79b",
   "0e451e1ca58b62",
-  "e396cb5ee7adf0"
+  "e396cb5ee7adf0",
+  "84d10d274ea8e8"
  ],
  "propuneri": {
   "p800001": {
@@ -5076,7 +5077,7 @@
    "cheie": "84d10d274ea8e8",
    "msg": 528,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>03.2015</b> — După eliberarea din penitenciar, se căsătorește cu Tatiana Sadnic, își schimbă numele în Petru Sadnic și părăsește Republica Moldova cu un pașaport pe noua identitate.\n📎 Sursa: <a href=\"https://www.rise.md/cv-ul-unui-hot-in-lege/\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T16:01+02:00",
    "rec": {
     "camp": "eveniment",
@@ -5091,7 +5092,9 @@
     "cheie": "84d10d274ea8e8",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "519"
+   "raspuns_la": "519",
+   "decis": "2026-12-16T16:02+02:00",
+   "de": "Purple_venom"
   },
   "p70005196": {
    "cheie": "9fea16664f3646",
