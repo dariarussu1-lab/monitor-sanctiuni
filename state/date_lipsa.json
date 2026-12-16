@@ -732,7 +732,8 @@
   "e1a95be4cea862",
   "b68d6fa451da58",
   "c759b7a6b2e012",
-  "862dd4ccf22e3e"
+  "862dd4ccf22e3e",
+  "8a59cd25a99956"
  ],
  "propuneri": {
   "p800001": {
@@ -4521,7 +4522,7 @@
    "cheie": "8a59cd25a99956",
    "msg": 497,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nSursă nouă: <a href=\"https://www.zdg.md/en/patron-and-his-lieutenants-convicted-in-romania/\">https://www.zdg.md/en/patron-and-his-lieutenants-convicted-in-romania/</a>\n📎 Sursa: <a href=\"https://www.zdg.md/en/patron-and-his-lieutenants-convicted-in-romania/\">www.zdg.md</a> · Trimis de utilizatoare\n⚠️ Textul vorbește de condamnare: verifică dacă e definitivă (altfel „acuzat”).\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:47+02:00",
    "rec": {
     "camp": "sursa",
@@ -4534,7 +4535,9 @@
     "cheie": "8a59cd25a99956",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "494"
+   "raspuns_la": "494",
+   "decis": "2026-12-16T15:48+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
