@@ -739,7 +739,8 @@
   "b00ef56bed6516",
   "06ea9a5b4d6521",
   "52324202342897",
-  "543440a44c23b4"
+  "543440a44c23b4",
+  "33fcb223eff886"
  ],
  "propuneri": {
   "p800001": {
@@ -4751,7 +4752,7 @@
    "cheie": "33fcb223eff886",
    "msg": 508,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nSursă nouă: <a href=\"https://protv.md/actualitate/asa-zisul-hot-in-lege-petru-galca-alias-micu-s-ar-afla-deja-in---927541.html\">https://protv.md/actualitate/asa-zisul-hot-in-lege-petru-galca-alias-micu-s-ar-afla-deja-i</a>\n📎 Sursa: <a href=\"https://protv.md/actualitate/asa-zisul-hot-in-lege-petru-galca-alias-micu-s-ar-afla-deja-in---927541.html\">protv.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:50+02:00",
    "rec": {
     "camp": "sursa",
@@ -4764,7 +4765,9 @@
     "cheie": "33fcb223eff886",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "498"
+   "raspuns_la": "498",
+   "decis": "2026-12-16T15:51+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
