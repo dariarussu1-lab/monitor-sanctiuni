@@ -4780,6 +4780,44 @@
    "decis": "2026-12-16T15:51+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70005090": {
+   "cheie": "cb56b132bee3bb",
+   "msg": 510,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nSursă nouă: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-</a>\n📎 Sursa: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">www.moldova.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:53+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/",
+    "url": "https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/",
+    "titlu_sursa": "www.moldova.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "51-petr-galca",
+    "cheie": "cb56b132bee3bb",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "509"
+  },
+  "p70005091": {
+   "cheie": "283b0bbaffc1a3",
+   "msg": 511,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nSursă nouă: <a href=\"https://www.rise.md/cv-ul-unui-hot-in-lege/\">https://www.rise.md/cv-ul-unui-hot-in-lege/</a>\n📎 Sursa: <a href=\"https://www.rise.md/cv-ul-unui-hot-in-lege/\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:53+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.rise.md/cv-ul-unui-hot-in-lege/",
+    "url": "https://www.rise.md/cv-ul-unui-hot-in-lege/",
+    "titlu_sursa": "www.rise.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "51-petr-galca",
+    "cheie": "283b0bbaffc1a3",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "509"
   }
  },
  "verificat_la": {
@@ -5015,7 +5053,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.6315
+  "2026-12": 1.6377
  },
  "deep_jurnal": [
   {
@@ -5182,6 +5220,7 @@
   "489",
   "491",
   "494",
-  "498"
+  "498",
+  "509"
  ]
 }
