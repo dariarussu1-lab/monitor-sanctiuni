@@ -753,7 +753,8 @@
   "0e451e1ca58b62",
   "e396cb5ee7adf0",
   "84d10d274ea8e8",
-  "9fea16664f3646"
+  "9fea16664f3646",
+  "d85731bcb38033"
  ],
  "propuneri": {
   "p800001": {
@@ -5187,7 +5188,7 @@
    "cheie": "d85731bcb38033",
    "msg": 530,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>28.11.2013</b> — Colegiul penal al Curții de Apel Chișinău a pronunțat o decizie în cauza penală privindu-i pe Popovici (Gîlcă) Petru Tudor și Severin Sergiu Petru.\n📎 Sursa: <a href=\"https://jurisprudenta.csj.md/search_col_penal.php?id=2112\">jurisprudenta.csj.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T16:01+02:00",
    "rec": {
     "camp": "eveniment",
@@ -5202,7 +5203,9 @@
     "cheie": "d85731bcb38033",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "522"
+   "raspuns_la": "522",
+   "decis": "2026-12-16T16:02+02:00",
+   "de": "Purple_venom"
   },
   "p70005221": {
    "cheie": "e55281314dbf3c",
