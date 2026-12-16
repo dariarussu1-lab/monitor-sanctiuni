@@ -745,7 +745,8 @@
   "765f63959bf79b",
   "413b158c6a85d9",
   "283b0bbaffc1a3",
-  "a067efa1e6149b"
+  "a067efa1e6149b",
+  "48a7c9189395da"
  ],
  "propuneri": {
   "p800001": {
@@ -4855,7 +4856,7 @@
    "cheie": "48a7c9189395da",
    "msg": 515,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nSursă nouă: <a href=\"https://www.zdg.md/investigatii/ancheta/micu-sperietoarea-lui-tkaciuk-ii/\">https://www.zdg.md/investigatii/ancheta/micu-sperietoarea-lui-tkaciuk-ii/</a>\n📎 Sursa: <a href=\"https://www.zdg.md/investigatii/ancheta/micu-sperietoarea-lui-tkaciuk-ii/\">www.zdg.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T15:55+02:00",
    "rec": {
     "camp": "sursa",
@@ -4868,7 +4869,9 @@
     "cheie": "48a7c9189395da",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "514"
+   "raspuns_la": "514",
+   "decis": "2026-12-16T15:56+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
