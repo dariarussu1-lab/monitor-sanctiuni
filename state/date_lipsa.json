@@ -1,60 +1,6 @@
 {
  "coada": [
   {
-   "id": "35-viktor-baranskyi",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://drs.nsdc.gov.ua/",
-   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Ucraina (CNSA)",
-   "data": "12.05.2023",
-   "sursa2": "https://www.opensanctions.org/entities/NK-cw6TVnA8avkxWGii2bUSTG/",
-   "regimuri": [
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (279/2023), 12.05.2023. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "05f13ef1594a0a",
-   "gasit": "2026-12-12"
-  },
-  {
-   "id": "21-anatoli-prizenko",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://drs.nsdc.gov.ua/",
-   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Ucraina (CNSA)",
-   "data": "08.07.2025",
-   "sursa2": "https://www.opensanctions.org/entities/NK-cyYGRysb3BrcpJeSAsu78V/",
-   "regimuri": [
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (471/2025), 08.07.2025. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "e7ee0ecfb24827",
-   "gasit": "2026-12-12"
-  },
-  {
-   "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://drs.nsdc.gov.ua/",
-   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Ucraina (CNSA)",
-   "data": "07.12.2023",
-   "sursa2": "https://www.opensanctions.org/entities/NK-ejbdYJT95GHXDDz6mx7zw7/",
-   "regimuri": [
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (813/2023), 07.12.2023. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "62cdec4a8e2d53",
-   "gasit": "2026-12-12"
-  },
-  {
    "id": "O05-blocul-victorie",
    "sursa_tip": "OpenSanctions",
    "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
@@ -73,6 +19,19 @@
    "gasit": "2026-12-12"
   },
   {
+   "id": "50-ion-gusan",
+   "camp": "loc_nasterii",
+   "valoare": "Republica Moldova",
+   "url": "https://sanctions.nazk.gov.ua/ru/sanction-person/13901/",
+   "titlu_sursa": "ГУШАН Ион - биография, досье, активы (ANPC/NAZK Ucraina)",
+   "citat": "17.12.1971 Республика Молдова",
+   "sursa_tip": "Claude + web",
+   "verificat": false,
+   "pagina_deschisa": false,
+   "cheie": "db5d9474b7e28c",
+   "gasit": "2026-12-16"
+  },
+  {
    "id": "O29-thermex-mld-s-r-l",
    "sursa_tip": "OpenSanctions",
    "url": "https://drs.nsdc.gov.ua/",
@@ -89,6 +48,21 @@
    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (773/2023), 23.11.2023. Motivările aparțin autorităților care au sancționat.",
    "cheie": "2dd69a45e3413c",
    "gasit": "2026-12-12"
+  },
+  {
+   "id": "50-ion-gusan",
+   "camp": "eveniment",
+   "valoare": "Ion Gușan, zis „Gusan Ivan”, a fost inclus pe lista persoanelor căutate (most wanted) a Poliției Române, în baza unui mandat european de arestare.",
+   "url": "https://politiaromana.ro/ro/most-wanted/gusan-ion-17121971",
+   "titlu_sursa": "Poliția Română - GUSAN ION",
+   "citat": "Motivul: mandat european de arestare",
+   "sursa_tip": "Claude + web",
+   "verificat": false,
+   "pagina_deschisa": false,
+   "data": "12.2022",
+   "text": "Ion Gușan, zis „Gusan Ivan”, a fost inclus pe lista persoanelor căutate (most wanted) a Poliției Române, în baza unui mandat european de arestare.",
+   "cheie": "6edefd290a7297",
+   "gasit": "2026-12-16"
   },
   {
    "id": "42-alexandr-kalinin",
@@ -327,17 +301,6 @@
   {
    "id": "48-mihail-kusakov",
    "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/Q141668260/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "USSR",
-   "cheie": "fc5fb3e41e2b2f",
-   "gasit": "2026-12-14"
-  },
-  {
-   "id": "48-mihail-kusakov",
-   "sursa_tip": "OpenSanctions",
    "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html",
    "titlu_sursa": "Japonia — lista oficială",
    "verificat": true,
@@ -492,6 +455,122 @@
    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
    "cheie": "5dd3db612d8812",
    "gasit": "2026-12-15"
+  },
+  {
+   "id": "50-ion-gusan",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/NK-5nntPTBzCLNFtE6GJHqs5C/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "Республіка Молдова",
+   "cheie": "3fd4ef2a2eed92",
+   "gasit": "2026-12-16"
+  },
+  {
+   "id": "50-ion-gusan",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/2032021-38949",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "21.05.2021",
+   "sursa2": "https://www.opensanctions.org/entities/NK-5nntPTBzCLNFtE6GJHqs5C/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (203/2021), 21.05.2021. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "760bc19a091c72",
+   "gasit": "2026-12-16"
+  },
+  {
+   "id": "51-petr-galca",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/NK-WDRmBsfHtFpsJX8vCvoMpp/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "Республіка Молдова",
+   "cheie": "5cdb68bd6feb43",
+   "gasit": "2026-12-16"
+  },
+  {
+   "id": "51-petr-galca",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.president.gov.ua/documents/2032021-38949",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "21.05.2021",
+   "sursa2": "https://www.opensanctions.org/entities/NK-WDRmBsfHtFpsJX8vCvoMpp/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (203/2021), 21.05.2021. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "f00631454f46de",
+   "gasit": "2026-12-16"
+  },
+  {
+   "id": "49-vladimir-bucarski",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "м. Кишинев, Молдова",
+   "cheie": "f8ab758b76721b",
+   "gasit": "2026-12-16"
+  },
+  {
+   "id": "49-vladimir-bucarski",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "14.05.2018",
+   "sursa2": "https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (126/2018), 14.05.2018. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "3a833f43760f75",
+   "gasit": "2026-12-16"
+  },
+  {
+   "id": "52-socolov-popovici",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://www.opensanctions.org/entities/NK-hnNpm5GvKPY4tPLNFvEpuu/",
+   "titlu_sursa": "OpenSanctions (liste oficiale)",
+   "verificat": true,
+   "camp": "loc_nasterii",
+   "valoare": "Молдова",
+   "cheie": "52f5426c465305",
+   "gasit": "2026-12-16"
+  },
+  {
+   "id": "52-socolov-popovici",
+   "sursa_tip": "OpenSanctions",
+   "url": "https://drs.nsdc.gov.ua/",
+   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+   "verificat": true,
+   "camp": "regim",
+   "valoare": "Ucraina (CNSA)",
+   "data": "21.05.2021",
+   "sursa2": "https://www.opensanctions.org/entities/NK-hnNpm5GvKPY4tPLNFvEpuu/",
+   "regimuri": [
+    "Ucraina (CNSA)"
+   ],
+   "surse_extra": [],
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (203/2021), 21.05.2021. Motivările aparțin autorităților care au sancționat.",
+   "cheie": "2141902f42fdb7",
+   "gasit": "2026-12-16"
   }
  ],
  "respinse": [
@@ -3919,6 +3998,147 @@
    "decis": "2026-12-15T15:58+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p800044": {
+   "cheie": "05f13ef1594a0a",
+   "msg": 464,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Viktor Baranskyi</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/35-viktor-baranskyi/\">35-viktor-baranskyi</a>\n\nRegim de sancțiuni lipsă: <b>12.05.2023</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (279/2023), 12.05.2023. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-cw6TVnA8avkxWGii2bUSTG/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:04+02:00",
+   "rec": {
+    "id": "35-viktor-baranskyi",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://drs.nsdc.gov.ua/",
+    "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Ucraina (CNSA)",
+    "data": "12.05.2023",
+    "sursa2": "https://www.opensanctions.org/entities/NK-cw6TVnA8avkxWGii2bUSTG/",
+    "regimuri": [
+     "Ucraina (CNSA)"
+    ],
+    "surse_extra": [],
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (279/2023), 12.05.2023. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "05f13ef1594a0a",
+    "gasit": "2026-12-12"
+   }
+  },
+  "p800045": {
+   "cheie": "923c0ccbbead0e",
+   "msg": 465,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nBiografie (eveniment nou): <b>09.12.2022</b> — Potrivit presei, procesele penale împotriva lui Ion Gușan în România au fost închise printr-o hotărâre a Înaltei Curți de Casație și Justiție, iar el a fost achitat.\n📎 Sursa: <a href=\"https://esp.md/ru/sobytiya/2022/12/14/moldavskiy-kriminalnyy-avtoritet-niku-patron-obyavlen-v-rozysk-rumynskoy\">Молдавский криминальный авторитет Нику Патрон объявлен в розыск румынской полицией</a> · Claude + web\n<i>„Ион Гушан был оправдан.”</i>\n✔️ Verificat automat: valoarea apare în pagina sursei.\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:04+02:00",
+   "rec": {
+    "id": "50-ion-gusan",
+    "camp": "eveniment",
+    "valoare": "Potrivit presei, procesele penale împotriva lui Ion Gușan în România au fost închise printr-o hotărâre a Înaltei Curți de Casație și Justiție, iar el a fost achitat.",
+    "url": "https://esp.md/ru/sobytiya/2022/12/14/moldavskiy-kriminalnyy-avtoritet-niku-patron-obyavlen-v-rozysk-rumynskoy",
+    "titlu_sursa": "Молдавский криминальный авторитет Нику Патрон объявлен в розыск румынской полицией",
+    "citat": "Ион Гушан был оправдан.",
+    "sursa_tip": "Claude + web",
+    "verificat": true,
+    "pagina_deschisa": true,
+    "data": "09.12.2022",
+    "text": "Potrivit presei, procesele penale împotriva lui Ion Gușan în România au fost închise printr-o hotărâre a Înaltei Curți de Casație și Justiție, iar el a fost achitat.",
+    "cheie": "923c0ccbbead0e",
+    "gasit": "2026-12-16"
+   }
+  },
+  "p800046": {
+   "cheie": "e7ee0ecfb24827",
+   "msg": 466,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Anatoli Prizenko</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/21-anatoli-prizenko/\">21-anatoli-prizenko</a>\n\nRegim de sancțiuni lipsă: <b>08.07.2025</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (471/2025), 08.07.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-cyYGRysb3BrcpJeSAsu78V/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:04+02:00",
+   "rec": {
+    "id": "21-anatoli-prizenko",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://drs.nsdc.gov.ua/",
+    "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Ucraina (CNSA)",
+    "data": "08.07.2025",
+    "sursa2": "https://www.opensanctions.org/entities/NK-cyYGRysb3BrcpJeSAsu78V/",
+    "regimuri": [
+     "Ucraina (CNSA)"
+    ],
+    "surse_extra": [],
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (471/2025), 08.07.2025. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "e7ee0ecfb24827",
+    "gasit": "2026-12-12"
+   }
+  },
+  "p800047": {
+   "cheie": "956168a492f3ea",
+   "msg": 467,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nBiografie (eveniment nou): <b>2025</b> — Potrivit presei, Ion Gușan a fost condamnat în lipsă în Franța la zece ani de închisoare pentru acuzații de jaf armat, extorcare, racket, contrabandă, spălare de bani și apartenență la un grup criminal organizat.\n📎 Sursa: <a href=\"https://tv8.md/2026/02/02/celebrul-mafiot-ion-gusan-cunoscut-ca-nicu-patron-a-fost-prins-la-londra-franta-a-cerut-extradarea/296586\">Celebrul mafiot Ion Gușan, cunoscut ca „Nicu Patron”, a fost prins la Londra: Franța a cerut extrădarea</a> · Claude + web\n<i>„condamnat în lipsă la zece ani de închisoare pentru jaf armat”</i>\n✔️ Verificat automat: valoarea apare în pagina sursei.\n⚠️ Textul vorbește de condamnare: verifică dacă e definitivă (altfel „acuzat”).\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:04+02:00",
+   "rec": {
+    "id": "50-ion-gusan",
+    "camp": "eveniment",
+    "valoare": "Potrivit presei, Ion Gușan a fost condamnat în lipsă în Franța la zece ani de închisoare pentru acuzații de jaf armat, extorcare, racket, contrabandă, spălare de bani și apartenență la un grup criminal organizat.",
+    "url": "https://tv8.md/2026/02/02/celebrul-mafiot-ion-gusan-cunoscut-ca-nicu-patron-a-fost-prins-la-londra-franta-a-cerut-extradarea/296586",
+    "titlu_sursa": "Celebrul mafiot Ion Gușan, cunoscut ca „Nicu Patron”, a fost prins la Londra: Franța a cerut extrădarea",
+    "citat": "condamnat în lipsă la zece ani de închisoare pentru jaf armat",
+    "sursa_tip": "Claude + web",
+    "verificat": true,
+    "pagina_deschisa": true,
+    "data": "2025",
+    "text": "Potrivit presei, Ion Gușan a fost condamnat în lipsă în Franța la zece ani de închisoare pentru acuzații de jaf armat, extorcare, racket, contrabandă, spălare de bani și apartenență la un grup criminal organizat.",
+    "cheie": "956168a492f3ea",
+    "gasit": "2026-12-16"
+   }
+  },
+  "p800048": {
+   "cheie": "62cdec4a8e2d53",
+   "msg": 468,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nRegim de sancțiuni lipsă: <b>07.12.2023</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (813/2023), 07.12.2023. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-ejbdYJT95GHXDDz6mx7zw7/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:04+02:00",
+   "rec": {
+    "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://drs.nsdc.gov.ua/",
+    "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Ucraina (CNSA)",
+    "data": "07.12.2023",
+    "sursa2": "https://www.opensanctions.org/entities/NK-ejbdYJT95GHXDDz6mx7zw7/",
+    "regimuri": [
+     "Ucraina (CNSA)"
+    ],
+    "surse_extra": [],
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (813/2023), 07.12.2023. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "62cdec4a8e2d53",
+    "gasit": "2026-12-12"
+   }
+  },
+  "p800049": {
+   "cheie": "64a6e707b16a93",
+   "msg": 469,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nBiografie (eveniment nou): <b>02.2026</b> — Potrivit presei, Ion Gușan a fost reținut la Londra, iar Franța a cerut extrădarea lui.\n📎 Sursa: <a href=\"https://tv8.md/2026/02/02/celebrul-mafiot-ion-gusan-cunoscut-ca-nicu-patron-a-fost-prins-la-londra-franta-a-cerut-extradarea/296586\">Celebrul mafiot Ion Gușan, cunoscut ca „Nicu Patron”, a fost prins la Londra: Franța a cerut extrădarea</a> · Claude + web\n<i>„a fost capturat de ofițerii britanici”</i>\n✔️ Verificat automat: valoarea apare în pagina sursei.\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:04+02:00",
+   "rec": {
+    "id": "50-ion-gusan",
+    "camp": "eveniment",
+    "valoare": "Potrivit presei, Ion Gușan a fost reținut la Londra, iar Franța a cerut extrădarea lui.",
+    "url": "https://tv8.md/2026/02/02/celebrul-mafiot-ion-gusan-cunoscut-ca-nicu-patron-a-fost-prins-la-londra-franta-a-cerut-extradarea/296586",
+    "titlu_sursa": "Celebrul mafiot Ion Gușan, cunoscut ca „Nicu Patron”, a fost prins la Londra: Franța a cerut extrădarea",
+    "citat": "a fost capturat de ofițerii britanici",
+    "sursa_tip": "Claude + web",
+    "verificat": true,
+    "pagina_deschisa": true,
+    "data": "02.2026",
+    "text": "Potrivit presei, Ion Gușan a fost reținut la Londra, iar Franța a cerut extrădarea lui.",
+    "cheie": "64a6e707b16a93",
+    "gasit": "2026-12-16"
+   }
   }
  },
  "verificat_la": {
@@ -3972,32 +4192,32 @@
    "wikidata": "2026-12-10"
   },
   "O12-uniunea-populara-gagauziei": {
-   "wikidata": "2026-12-10",
+   "wikidata": "2026-12-16",
    "web": "2026-12-13"
   },
   "O14-fundatia-ifavis": {
-   "wikidata": "2026-12-10"
+   "wikidata": "2026-12-16"
   },
   "O15-miscarea-uniunea-vamala": {
    "wikidata": "2026-12-10"
   },
   "O22-best-way-tanker-corp": {
-   "wikidata": "2026-12-10"
+   "wikidata": "2026-12-16"
   },
   "03-maria-albot": {
    "wikidata": "2026-12-15"
   },
   "04-ilia-uzun": {
-   "wikidata": "2026-12-10"
+   "wikidata": "2026-12-16"
   },
   "10-nelli-parutenco": {
    "wikidata": "2026-12-15"
   },
   "12-dumitru-chitoroaga": {
-   "wikidata": "2026-12-10"
+   "wikidata": "2026-12-16"
   },
   "13-iurii-cuznetov": {
-   "wikidata": "2026-12-10"
+   "wikidata": "2026-12-16"
   },
   "O24-aerostage-services-s-r-l": {
    "wikidata": "2026-12-11"
@@ -4018,7 +4238,7 @@
    "wikidata": "2026-12-11"
   },
   "33-alina-samson": {
-   "wikidata": "2026-12-11"
+   "wikidata": "2026-12-16"
   },
   "35-viktor-baranskyi": {
    "wikidata": "2026-12-11"
@@ -4030,7 +4250,7 @@
    "wikidata": "2026-12-11"
   },
   "O09-partidul-inima-moldovei": {
-   "wikidata": "2026-12-11"
+   "wikidata": "2026-12-16"
   },
   "O10-partidul-fasm": {
    "wikidata": "2026-12-11"
@@ -4138,10 +4358,23 @@
   },
   "O37-societatea-cu-raspundere-limitata-projec": {
    "wikidata": "2026-12-15"
+  },
+  "50-ion-gusan": {
+   "wikidata": "2026-12-16",
+   "web": "2026-12-16"
+  },
+  "51-petr-galca": {
+   "wikidata": "2026-12-16"
+  },
+  "52-socolov-popovici": {
+   "wikidata": "2026-12-16"
+  },
+  "49-vladimir-bucarski": {
+   "wikidata": "2026-12-16"
   }
  },
  "cost": {
-  "2026-12": 1.4155
+  "2026-12": 1.5773
  },
  "deep_jurnal": [
   {
@@ -4178,11 +4411,16 @@
    "zi": "2026-12-15",
    "id": "48-mihail-kusakov",
    "gasiri": 1
+  },
+  {
+   "zi": "2026-12-16",
+   "id": "50-ion-gusan",
+   "gasiri": 5
   }
  ],
- "n": 800043,
- "ultima_rulare": "2026-12-15T15:03+02:00",
- "nota_zi": "2026-12-15",
+ "n": 800049,
+ "ultima_rulare": "2026-12-16T15:04+02:00",
+ "nota_zi": "2026-12-16",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -4243,6 +4481,18 @@
   "434": {
    "id": "10-nelli-parutenco",
    "zi": "2026-12-15"
+  },
+  "470": {
+   "id": "50-ion-gusan",
+   "zi": "2026-12-16"
+  },
+  "471": {
+   "id": "51-petr-galca",
+   "zi": "2026-12-16"
+  },
+  "472": {
+   "id": "52-socolov-popovici",
+   "zi": "2026-12-16"
   }
  },
  "raspunsuri": [
