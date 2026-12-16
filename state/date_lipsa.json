@@ -758,7 +758,8 @@
   "e55281314dbf3c",
   "587fc84555f0bc",
   "c6e1519312c264",
-  "5b58aa5d66b0f5"
+  "5b58aa5d66b0f5",
+  "74f52944087c32"
  ],
  "propuneri": {
   "p800001": {
@@ -5131,7 +5132,7 @@
    "cheie": "74f52944087c32",
    "msg": 531,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>2021</b> — Autoritățile din Ucraina îl includ pe lista de sancțiuni a Consiliului Național de Securitate și Apărare sub numele Petru Gîlcă, Petru Popovici, Socolov Popovici și Petru Sadnic.\n📎 Sursa: <a href=\"https://www.mold-street.com/noutate/cum-ucraina-scapa-de-liderii-interlopi-ii-trimite-in-tara-de-origine\">www.mold-street.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T16:01+02:00",
    "rec": {
     "camp": "eveniment",
@@ -5146,7 +5147,9 @@
     "cheie": "74f52944087c32",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "519"
+   "raspuns_la": "519",
+   "decis": "2026-12-16T16:03+02:00",
+   "de": "Purple_venom"
   },
   "p70005198": {
    "cheie": "587fc84555f0bc",
