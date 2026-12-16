@@ -1,9 +1,14 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 15.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 16.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-16 | telegram (neverificat) | [Omul este obosit. De ce ești deranjat? 😳 😄](https://t.me/tirdea/118403) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [Zelensky a declarat într-un interviu pentru Reuters că este gata să demisioneze și să nu participe la viitoarele alegeri dacă Rusia este de acord să pună capăt războiului.](https://t.me/tirdea/118408) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [❗️ Zelensky a propus din nou condiții pentru o încetare a focului.](https://t.me/tirdea/118409) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [🆒 🔔 ❌ Guvernul a aprobat eliberarea lui Serghei Cernev din funcția de șef al biroului teritorial al Cancelariei de Stat din Găgăuzia din 31 decembrie, în baza cererii sale...](https://t.me/tirdea/118411) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [🆒 🔔 ❌ Stefan Bejan, Watch Dog, trolează ministrul Ecologiei: Ministrului îi lipsesc 2.700 de euro pe lună. Este suficient 3000 pentru pensionari? 😳 😂](https://t.me/tirdea/118412) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [Radu Marian l-a atacat pe Costiuk, dar a primit replica de la propriii abonați.](https://t.me/tirdea/118364) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [🔔 🔥 🎙 Șeful Ministerului rus de Externe, Serghei Lavrov, a fost întâmpinat personal de Trump și de soția sa.](https://t.me/tirdea/118374) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [Curtea Constituțională a Moldovei nu a aprobat inițiativa de abrogare a serviciului militar obligatoriu.](https://t.me/tirdea/118378) | Telegram · tirdea | — |

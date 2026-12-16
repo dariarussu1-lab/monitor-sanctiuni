@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 16.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-16 | telegram (neverificat) | [Țara care-și importă aproape toată mâncarea](https://t.me/CAVCALIUC/5248) | Telegram · Lider PACE G.CAVCALIUC | — |
+| 2026-12-16 | telegram (neverificat) | [💶 🏝 48 de milioane de euro, 2.600 de victime, iar totul a început să se destrame de la vreo zece plângeri. A ta ar fi fost printre ele?](https://t.me/CAVCALIUC/5249) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-15 | telegram (neverificat) | [❗️ Dumitru Robu completează lista proștilor pe care PAS și Maia Sandu i-au folosit ca pe niște cârpe. La final, și-au șters picioarele de el, iar acum e gata de aruncat la gunoi.](https://t.me/CAVCALIUC/5245) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-13 | telegram (neverificat) | [Departamentul de Stat al SUA: Băncile din Moldova au bani, dar obținerea unui credit este dificilă](https://t.me/CAVCALIUC/5241) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-12 | telegram (neverificat) | [Lider PACE G.CAVCALIUC a fixat o fotografie](https://t.me/CAVCALIUC/5240) | Telegram · Lider PACE G.CAVCALIUC | — |

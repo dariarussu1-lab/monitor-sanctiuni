@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 15.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 16.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-16 | telegram (neverificat) | [📺 𝗣𝗲 𝟏𝟔 𝗱𝗲𝗰𝗲𝗺𝗯𝗿𝗶𝗲 𝟐𝟎𝟐𝟐, 𝗴𝘂𝘃𝗲𝗿𝗻𝗮𝗿𝗲𝗮 𝗴𝗮𝗹𝗯𝗲𝗻𝗮 𝗮 𝘀𝘂𝘀𝗽𝗲𝗻𝗱𝗮𝘁 𝗹𝗶𝗰𝗲𝗻𝘁𝗲𝗹𝗲 𝗮 𝘀𝗮𝘀𝗲 𝘁𝗲𝗹𝗲𝘃𝗶𝘇𝗶𝘂𝗻𝗶. 𝗢 𝗺𝗲𝘁𝗼𝗱𝗮 𝗱𝗲 𝗿𝗲𝗴𝗶𝗺 𝗮𝘂𝘁𝗼𝗿𝗶𝘁𝗮𝗿, 𝘃𝗮𝗻𝗱𝘂𝘁𝗮 𝗻𝗼𝘂𝗮 𝗱𝗿𝗲𝗽𝘁 𝗴𝗿𝗶𝗷𝗮 𝘀𝗶 𝗽𝗿𝗼𝘁𝗲𝗰𝘁𝗶𝗲.](https://t.me/observatorul/17707) | Telegram · Observatorul | — |
+| 2026-12-16 | telegram (neverificat) | [🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥](https://t.me/moldovatelegraph/189092) | Telegram · Telegraph Moldova | — |
+| 2026-12-16 | telegram (neverificat) | [Despre proiectul de lege privind extinderea supravegherii SIS și riscul instaurării poliției politice](https://t.me/Ungureanu112/51257) | Telegram · Ungureanu 112 | — |
 | 2026-12-15 | stire | [Șor, Tauber și Plahotniuc, pe lista UE: Ce motive au stat la baza sancțiunilor](https://ea.md/sor-tauber-si-plahotniuc-pe-lista-ue-ce-motive-au-stat-la-baza-sanctiunilor/) | EA.md | — |
 | 2026-12-15 | stire | [Platon îl contrazice pe Costiuc: „Nu vă lăsați atras în aventuri dubioase. Șansele ca Plahotniuc să fie eliberat sunt aproape de zero”](https://mlive.md/2026/12/platon-il-contrazice-pe-costiuc-nu-va-lasati-atras-in-aventuri-dubioase-sansele-ca-plahotniuc-sa-fie-eliberat-sunt-aproape-de-zero/) | Mlive.md | — |
 | 2026-12-15 | stire | [Pe urmele banilor din frauda bancară: Cum ar fi ajuns banii la Vladimir Plahotniuc](https://stiri.md/article/social/pe-urmele-banilor-din-frauda-bancara-cum-ar-fi-ajuns-banii-la-vladimir-plahotniuc) | Stiri.md | — |
@@ -154,6 +157,7 @@ Actualizat automat: 15.12.2026 22:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-04-14 | stire | [Avocatul lui Plahotniuc cere recuzarea a două judecătoare din dosarul fostului lider democrat. MOTIVUL](https://realitatea.md/avocatul-lui-plahotniuc-cere-recuzarea-a-doua-judecatoare-din-dosarul-fostului-lider-democrat-motivul/?utm_source) | realitatea.md | — |
 | 2026-01-06 | stire | [VIDEO Dosarul Plahotniuc, într-o fază avansată: procurorii speră la finalizarea cauzei în acest an](https://realitatea.md/video-dosarul-plahotniuc-intr-o-faza-avansata-procurorii-spera-la-finalizarea-cauzei-in-acest-an/?utm_source) | realitatea.md | — |
 | 2025-09-12 | stire | [OFICIAL! Ministerul Justiției a recepționat decizia autorităților din Grecia privind extrădarea lui Vladimir Plahotniuc](https://realitatea.md/oficial-ministerul-justitiei-a-receptionat-decizia-autoritatilor-din-grecia-privind-extradarea-lui-vladimir-plahotniuc/?utm_source) | realitatea.md | — |
+| 2025-07-29 | stire | [Procuratura Generală: Plahotniuc și-a exprimat consimțământul pentru extrădare abia pe 29 iulie](https://realitatea.md/procuratura-generala-plahotniuc-si-a-exprimat-consimtamantul-pentru-extradare-abia-pe-29-iulie/?utm_source) | realitatea.md | — |
 | 2025-07-24 | stire | [Identitățile lui Plahotniuc și Țuțu, dezvăluite de Poliție. LISTA actelor ridicate de autoritățile elene](https://realitatea.md/identitatile-lui-plahotniuc-si-tutu-dezvaluite-de-politie-lista-actelor-ridicate-de-autoritatile-elene/?utm_source) | realitatea.md | — |
 | 2023-06-08 | stire | [Revine Plahotniuc în Moldova? Usatîi: Primari și președinți de raion fac pelerinaj la fostul președinte](http://realitatea.md/revine-plahotniuc-in-moldova-usatii-primari-si-presedinti-de-raion-fac-pelerinaj-la-fostul-presedinte?utm_source) | realitatea.md | — |
 | 2018-03-27 | stire | [Plahotniuc: Evaluăm constant, pentru ca fiecare om să simtă efectele pozitive ale proiectelor](https://www.ava.md/ru/stati/election/plahotnyuk-my-postoyanno-provodim-ocenku/) | AVA.MD | — |
