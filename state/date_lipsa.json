@@ -4543,6 +4543,211 @@
    "decis": "2026-12-16T15:48+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70004980": {
+   "cheie": "a6b446b67f45c4",
+   "msg": 499,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nLocul nașterii: <b>Codreanca, raionul Strășeni, Republica Moldova</b>\n📎 Sursa: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">www.moldova.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:50+02:00",
+   "rec": {
+    "camp": "loc_nasterii",
+    "valoare": "Codreanca, raionul Strășeni, Republica Moldova",
+    "url": "https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/",
+    "titlu_sursa": "www.moldova.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "51-petr-galca",
+    "cheie": "a6b446b67f45c4",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "498"
+  },
+  "p70004981": {
+   "cheie": "765f63959bf79b",
+   "msg": 500,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nData nașterii: <b>17.07.1962</b>\n📎 Sursa: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">www.moldova.org</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: 17.07.1962\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:50+02:00",
+   "rec": {
+    "camp": "data_nasterii",
+    "valoare": "17.07.1962",
+    "url": "https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/",
+    "titlu_sursa": "www.moldova.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "51-petr-galca",
+    "cheie": "765f63959bf79b",
+    "gasit": "2026-12-16",
+    "vechi_val": "17.07.1962"
+   },
+   "raspuns_la": "498"
+  },
+  "p70004982": {
+   "cheie": "d9207d8ca9a140",
+   "msg": 501,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>1993</b> — Este încoronat la Moscova cu titlul de „hoț în lege”; ulterior statutul i-a fost retras de lumea interlopă pentru implicarea în asasinarea lui Eugeniu Grișenco („Jeka”).\n📎 Sursa: <a href=\"https://www.rise.md/cv-ul-unui-hot-in-lege/\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:50+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Este încoronat la Moscova cu titlul de „hoț în lege”; ulterior statutul i-a fost retras de lumea interlopă pentru implicarea în asasinarea lui Eugeniu Grișenco („Jeka”).",
+    "url": "https://www.rise.md/cv-ul-unui-hot-in-lege/",
+    "titlu_sursa": "www.rise.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "1993",
+    "text": "Este încoronat la Moscova cu titlul de „hoț în lege”; ulterior statutul i-a fost retras de lumea interlopă pentru implicarea în asasinarea lui Eugeniu Grișenco („Jeka”).",
+    "id": "51-petr-galca",
+    "cheie": "d9207d8ca9a140",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "498"
+  },
+  "p70004983": {
+   "cheie": "413b158c6a85d9",
+   "msg": 502,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>12.11.2001</b> — Este arestat la Chișinău, fiind învinuit de constituirea și conducerea unei grupări criminale, omor, tentativă de omor, privare ilegală de libertate, șantaj și deținere ilegală de arme.\n📎 Sursa: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">www.moldova.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:50+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Este arestat la Chișinău, fiind învinuit de constituirea și conducerea unei grupări criminale, omor, tentativă de omor, privare ilegală de libertate, șantaj și deținere ilegală de arme.",
+    "url": "https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/",
+    "titlu_sursa": "www.moldova.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "12.11.2001",
+    "text": "Este arestat la Chișinău, fiind învinuit de constituirea și conducerea unei grupări criminale, omor, tentativă de omor, privare ilegală de libertate, șantaj și deținere ilegală de arme.",
+    "id": "51-petr-galca",
+    "cheie": "413b158c6a85d9",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "498"
+  },
+  "p70004984": {
+   "cheie": "800859259c9968",
+   "msg": 503,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>01.03.2004</b> — Curtea Supremă de Justiție îl condamnă la detenție pe viață prin cumul de pedepse.\n📎 Sursa: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">www.moldova.org</a> · Trimis de utilizatoare\n⚠️ Textul vorbește de condamnare: verifică dacă e definitivă (altfel „acuzat”).\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:50+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Curtea Supremă de Justiție îl condamnă la detenție pe viață prin cumul de pedepse.",
+    "url": "https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/",
+    "titlu_sursa": "www.moldova.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "01.03.2004",
+    "text": "Curtea Supremă de Justiție îl condamnă la detenție pe viață prin cumul de pedepse.",
+    "id": "51-petr-galca",
+    "cheie": "800859259c9968",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "498"
+  },
+  "p70004985": {
+   "cheie": "52324202342897",
+   "msg": 504,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>27.11.2007</b> — CEDO constată, în cauza Gîlcă vs. Moldova, încălcarea dreptului la un proces echitabil; pedeapsa pe viață este ulterior casată, rămânând o condamnare de 13 ani.\n📎 Sursa: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">www.moldova.org</a> · Trimis de utilizatoare\n⚠️ Textul vorbește de condamnare: verifică dacă e definitivă (altfel „acuzat”).\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:50+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "CEDO constată, în cauza Gîlcă vs. Moldova, încălcarea dreptului la un proces echitabil; pedeapsa pe viață este ulterior casată, rămânând o condamnare de 13 ani.",
+    "url": "https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/",
+    "titlu_sursa": "www.moldova.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "27.11.2007",
+    "text": "CEDO constată, în cauza Gîlcă vs. Moldova, încălcarea dreptului la un proces echitabil; pedeapsa pe viață este ulterior casată, rămânând o condamnare de 13 ani.",
+    "id": "51-petr-galca",
+    "cheie": "52324202342897",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "498"
+  },
+  "p70004986": {
+   "cheie": "543440a44c23b4",
+   "msg": 505,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>2011</b> — Primește o diplomă arhierească din partea Mitropoliei Chișinăului în timp ce se afla în detenție.\n📎 Sursa: <a href=\"https://www.rise.md/cv-ul-unui-hot-in-lege/\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:50+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Primește o diplomă arhierească din partea Mitropoliei Chișinăului în timp ce se afla în detenție.",
+    "url": "https://www.rise.md/cv-ul-unui-hot-in-lege/",
+    "titlu_sursa": "www.rise.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2011",
+    "text": "Primește o diplomă arhierească din partea Mitropoliei Chișinăului în timp ce se afla în detenție.",
+    "id": "51-petr-galca",
+    "cheie": "543440a44c23b4",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "498"
+  },
+  "p70004987": {
+   "cheie": "06ea9a5b4d6521",
+   "msg": 506,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>04.2015</b> — Este eliberat după expirarea pedepsei de 13 ani și părăsește Republica Moldova sub o nouă identitate, Petru Sadnic.\n📎 Sursa: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">www.moldova.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:50+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Este eliberat după expirarea pedepsei de 13 ani și părăsește Republica Moldova sub o nouă identitate, Petru Sadnic.",
+    "url": "https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/",
+    "titlu_sursa": "www.moldova.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "04.2015",
+    "text": "Este eliberat după expirarea pedepsei de 13 ani și părăsește Republica Moldova sub o nouă identitate, Petru Sadnic.",
+    "id": "51-petr-galca",
+    "cheie": "06ea9a5b4d6521",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "498"
+  },
+  "p70004988": {
+   "cheie": "b00ef56bed6516",
+   "msg": 507,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nBiografie (eveniment nou): <b>05.2018</b> — Este reținut de poliția germană la München și deportat în Republica Moldova, primind interdicție de intrare în UE.\n📎 Sursa: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">www.moldova.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:50+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Este reținut de poliția germană la München și deportat în Republica Moldova, primind interdicție de intrare în UE.",
+    "url": "https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/",
+    "titlu_sursa": "www.moldova.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "05.2018",
+    "text": "Este reținut de poliția germană la München și deportat în Republica Moldova, primind interdicție de intrare în UE.",
+    "id": "51-petr-galca",
+    "cheie": "b00ef56bed6516",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "498"
+  },
+  "p70004989": {
+   "cheie": "33fcb223eff886",
+   "msg": 508,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nSursă nouă: <a href=\"https://protv.md/actualitate/asa-zisul-hot-in-lege-petru-galca-alias-micu-s-ar-afla-deja-in---927541.html\">https://protv.md/actualitate/asa-zisul-hot-in-lege-petru-galca-alias-micu-s-ar-afla-deja-i</a>\n📎 Sursa: <a href=\"https://protv.md/actualitate/asa-zisul-hot-in-lege-petru-galca-alias-micu-s-ar-afla-deja-in---927541.html\">protv.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-16T15:50+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://protv.md/actualitate/asa-zisul-hot-in-lege-petru-galca-alias-micu-s-ar-afla-deja-in---927541.html",
+    "url": "https://protv.md/actualitate/asa-zisul-hot-in-lege-petru-galca-alias-micu-s-ar-afla-deja-in---927541.html",
+    "titlu_sursa": "protv.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "51-petr-galca",
+    "cheie": "33fcb223eff886",
+    "gasit": "2026-12-16"
+   },
+   "raspuns_la": "498"
   }
  },
  "verificat_la": {
@@ -4778,7 +4983,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.6097
+  "2026-12": 1.6315
  },
  "deep_jurnal": [
   {
@@ -4944,6 +5149,7 @@
   "478",
   "489",
   "491",
-  "494"
+  "494",
+  "498"
  ]
 }
