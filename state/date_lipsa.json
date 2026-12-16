@@ -747,7 +747,8 @@
   "283b0bbaffc1a3",
   "a067efa1e6149b",
   "48a7c9189395da",
-  "a6b446b67f45c4"
+  "a6b446b67f45c4",
+  "86ba032d87f5e6"
  ],
  "propuneri": {
   "p800001": {
@@ -5000,7 +5001,7 @@
    "cheie": "86ba032d87f5e6",
    "msg": 525,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nCetățenie: <b>Republica Moldova</b>\n📎 Sursa: <a href=\"https://www.rise.md/wp-content/uploads/2016/02/Dosarul-nr.-4-1-re-11-Popovici-G%C3%AElc%C4%83-P.-Guzun-D.doc.pdf\">www.rise.md</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: Republica Moldova\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Cetățenie).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T16:01+02:00",
    "rec": {
     "camp": "cetatenie",
@@ -5014,7 +5015,9 @@
     "gasit": "2026-12-16",
     "vechi_val": "Republica Moldova"
    },
-   "raspuns_la": "519"
+   "raspuns_la": "519",
+   "decis": "2026-12-16T16:01+02:00",
+   "de": "Purple_venom"
   },
   "p70005193": {
    "cheie": "0e451e1ca58b62",
