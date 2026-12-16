@@ -5175,7 +5175,7 @@
    "cheie": "cb56b132bee3bb",
    "msg": 535,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-petr-galca/\">51-petr-galca</a>\n\nSursă nouă: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-</a>\n📎 Sursa: <a href=\"https://www.moldova.org/cv-ul-unui-hot-in-lege-biografia-criminala-a-unuia-dintre-cei-mai-temuti-lideri-interlopi-care-a-condus-brigada-micu/\">www.moldova.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-16T16:01+02:00",
    "rec": {
     "camp": "sursa",
@@ -5188,7 +5188,10 @@
     "cheie": "cb56b132bee3bb",
     "gasit": "2026-12-16"
    },
-   "raspuns_la": "519"
+   "raspuns_la": "519",
+   "decis": "2026-12-16T16:02+02:00",
+   "de": "Purple_venom",
+   "nota": "sursa era deja în fișă"
   },
   "p70005220": {
    "cheie": "d85731bcb38033",
