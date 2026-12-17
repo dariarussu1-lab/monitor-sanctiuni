@@ -710,7 +710,8 @@
   "df6da7f8bea999",
   "2f3fbbdf9322d3",
   "bfaf34b88df656",
-  "c9cf77e0ec7be7"
+  "c9cf77e0ec7be7",
+  "607e6261b6be9d"
  ],
  "propuneri": {
   "p800001": {
@@ -5790,7 +5791,7 @@
    "cheie": "607e6261b6be9d",
    "msg": 578,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nÎnregistrare (IDNO, nr. registru): <b>19.04.1995</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T16:30+02:00",
    "rec": {
     "camp": "inregistrare",
@@ -5803,7 +5804,9 @@
     "cheie": "607e6261b6be9d",
     "gasit": "2026-12-17"
    },
-   "raspuns_la": "576"
+   "raspuns_la": "576",
+   "decis": "2026-12-17T16:31+02:00",
+   "de": "Purple_venom"
   },
   "p70005761": {
    "cheie": "bfaf34b88df656",
