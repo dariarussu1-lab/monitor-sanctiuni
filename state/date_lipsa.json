@@ -693,7 +693,8 @@
   "1ca6cc725d04fe",
   "2dd69a45e3413c",
   "db5d9474b7e28c",
-  "6edefd290a7297"
+  "6edefd290a7297",
+  "92f955998c1124"
  ],
  "propuneri": {
   "p800001": {
@@ -5369,7 +5370,7 @@
    "cheie": "92f955998c1124",
    "msg": 550,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Alexandr Kalinin</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/42-alexandr-kalinin/\">42-alexandr-kalinin</a>\n\nRegim de sancțiuni lipsă: <b>29.06.2025</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (445/2025), 29.06.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/4452025-55521\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q124257594/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T15:03+02:00",
    "rec": {
     "id": "42-alexandr-kalinin",
@@ -5388,7 +5389,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (445/2025), 29.06.2025. Motivările aparțin autorităților care au sancționat.",
     "cheie": "92f955998c1124",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-17T16:20+02:00",
+   "de": "Purple_venom"
   },
   "p800055": {
    "cheie": "6edefd290a7297",
