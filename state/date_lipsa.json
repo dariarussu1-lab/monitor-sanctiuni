@@ -5417,6 +5417,67 @@
    },
    "decis": "2026-12-17T16:20+02:00",
    "de": "Purple_venom"
+  },
+  "p70005560": {
+   "cheie": "767881b0b22a14",
+   "msg": 557,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Pavel Gavrilov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/54-pavel-gavrilov/\">54-pavel-gavrilov</a>\n\nBiografie (eveniment nou): <b>04.10.2012</b> — A fost atacat din spate de trei persoane necunoscute în orașul Rezina, în apropierea locuinței soacrei sale.\n📎 Sursa: <a href=\"http://point.md/\">point.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:22+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "A fost atacat din spate de trei persoane necunoscute în orașul Rezina, în apropierea locuinței soacrei sale.",
+    "url": "http://point.md/",
+    "titlu_sursa": "point.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "04.10.2012",
+    "text": "A fost atacat din spate de trei persoane necunoscute în orașul Rezina, în apropierea locuinței soacrei sale.",
+    "id": "54-pavel-gavrilov",
+    "cheie": "767881b0b22a14",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "556"
+  },
+  "p70005561": {
+   "cheie": "e6c5bb3f9b66a0",
+   "msg": 558,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Pavel Gavrilov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/54-pavel-gavrilov/\">54-pavel-gavrilov</a>\n\nBiografie (eveniment nou): <b>16.09.2015</b> — Prin decretul președintelui ucrainean Petro Poroșenko a fost inclus pe lista persoanelor vizate de sancțiuni și interdicții de intrare în Ucraina, alături de alți trei jurnaliști din Republica Moldova.\n📎 Sursa: <a href=\"http://noi.md/\">noi.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:22+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Prin decretul președintelui ucrainean Petro Poroșenko a fost inclus pe lista persoanelor vizate de sancțiuni și interdicții de intrare în Ucraina, alături de alți trei jurnaliști din Republica Moldova.",
+    "url": "http://noi.md/",
+    "titlu_sursa": "noi.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "16.09.2015",
+    "text": "Prin decretul președintelui ucrainean Petro Poroșenko a fost inclus pe lista persoanelor vizate de sancțiuni și interdicții de intrare în Ucraina, alături de alți trei jurnaliști din Republica Moldova.",
+    "id": "54-pavel-gavrilov",
+    "cheie": "e6c5bb3f9b66a0",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "556"
+  },
+  "p70005562": {
+   "cheie": "c657fae0825169",
+   "msg": 559,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Pavel Gavrilov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/54-pavel-gavrilov/\">54-pavel-gavrilov</a>\n\nSursă nouă: <a href=\"http://moldova.org/\">http://moldova.org/</a>\n📎 Sursa: <a href=\"http://moldova.org/\">moldova.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:22+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "http://moldova.org/",
+    "url": "http://moldova.org/",
+    "titlu_sursa": "moldova.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "54-pavel-gavrilov",
+    "cheie": "c657fae0825169",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "556"
   }
  },
  "verificat_la": {
@@ -5659,7 +5720,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.8685
+  "2026-12": 1.8778
  },
  "deep_jurnal": [
   {
@@ -5846,6 +5907,7 @@
   "516",
   "519",
   "522",
-  "537"
+  "537",
+  "556"
  ]
 }
