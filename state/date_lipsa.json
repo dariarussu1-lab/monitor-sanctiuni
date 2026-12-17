@@ -692,7 +692,8 @@
   "ca61b3bc727354",
   "1ca6cc725d04fe",
   "2dd69a45e3413c",
-  "db5d9474b7e28c"
+  "db5d9474b7e28c",
+  "6edefd290a7297"
  ],
  "propuneri": {
   "p800001": {
@@ -5393,7 +5394,7 @@
    "cheie": "6edefd290a7297",
    "msg": 551,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nBiografie (eveniment nou): <b>12.2022</b> — Ion Gușan, zis „Gusan Ivan”, a fost inclus pe lista persoanelor căutate (most wanted) a Poliției Române, în baza unui mandat european de arestare.\n📎 Sursa: <a href=\"https://politiaromana.ro/ro/most-wanted/gusan-ion-17121971\">Poliția Română - GUSAN ION</a> · Claude + web\n<i>„Motivul: mandat european de arestare”</i>\n⚠️ Pagina sursei nu a putut fi deschisă automat (sau nu conține citatul): verifică linkul înainte de „Aprob”.\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T15:03+02:00",
    "rec": {
     "id": "50-ion-gusan",
@@ -5409,7 +5410,9 @@
     "text": "Ion Gușan, zis „Gusan Ivan”, a fost inclus pe lista persoanelor căutate (most wanted) a Poliției Române, în baza unui mandat european de arestare.",
     "cheie": "6edefd290a7297",
     "gasit": "2026-12-16"
-   }
+   },
+   "decis": "2026-12-17T16:20+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
