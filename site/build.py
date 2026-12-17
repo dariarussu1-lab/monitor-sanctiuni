@@ -739,7 +739,8 @@ def build_person(i, c, conex=False, org=False):
 BAR = ('<div id="topbar-osint" style="position:sticky;top:0;z-index:99;background:linear-gradient(120deg,#0b1020,#171847 70%%,#312e81);'
        'color:#fff;font:500 14px Inter,system-ui,sans-serif;padding:9px 18px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;'
        'box-shadow:0 6px 20px -12px rgba(15,23,42,.6)"><a style="color:#fff!important;font-weight:700;text-decoration:none" href="/">← %s</a>%s</div>')
-THEME = '<link rel="stylesheet" href="/fonturi.css"><style>%s</style>' % DOC_CSS
+import profil  # noqa: E402
+THEME = '<link rel="stylesheet" href="/fonturi.css"><style>%s</style><script>%s</script>' % (DOC_CSS, profil.CRON_JS)
 
 
 def tema(doc):
@@ -1525,7 +1526,16 @@ def build_organizatii():
             '<div class="note">Includerea aici nu înseamnă o sancțiune și nici o constatare proprie a registrului. Legăturile sunt cele afirmate în '
             'sursele citate în fiecare fișă. Organizațiile noi intră doar după aprobarea ta; fiecare are o dată de revizuire.</div>'
             '<div class="stats"><div class="stat"><b>%d</b>organizații</div></div>'
-            '<div class="grid">%s</div>' % (len(ORGS), "".join(cards) or '<p class="muted">Nicio organizație încă.</p>'))
+            '<div class="flt"><input type="search" id="oq" placeholder="Caută organizația după nume…" aria-label="Caută organizația după nume" '
+            'style="width:100%%;max-width:420px;padding:10px 14px;border:1px solid #c7d2fe;border-radius:12px;font:500 15px system-ui,sans-serif;margin:6px 0 4px">'
+            '<span class="muted small" id="oqi" aria-live="polite" style="margin-left:10px"></span></div>'
+            '<div class="grid" id="og">%s</div>'
+            '<script>(function(){var q=document.getElementById("oq"),i=document.getElementById("oqi"),c=[].slice.call(document.querySelectorAll("#og>.card"));'
+            'function n(s){return(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}'
+            'var t=c.map(function(e){var h=e.querySelector("h3");return n(h?h.textContent:e.textContent)});'
+            'q.oninput=function(){var v=n(q.value.trim()),k=0;c.forEach(function(e,j){var ok=!v||t[j].indexOf(v)>=0;e.style.display=ok?"":"none";if(ok)k++});'
+            'i.textContent=v?k+" din "+c.length:""}})();</script>'
+            % (len(ORGS), "".join(cards) or '<p class="muted">Nicio organizație încă.</p>'))
     write("organizatii/index.html", page("Organizații", body, "Organizații monitorizate pentru legăturile cu persoanele din registru"))
 
 

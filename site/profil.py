@@ -320,8 +320,46 @@ def build(i, n_total, c, p, ms, n30, cx, fisa_doc, avatar_html, news_item, regis
         head = head.replace('<div class="dos-code">DOSAR %s' % E(cod_dosar(c)), '<div class="dos-code">PERSOANĂ CONEXĂ %s' % E(str(c["n"])), 1)
     return ('<div class="dossier"><p class="small"><a href="%s">← %s</a></p>%s%s'
             '<div class="note">%s</div><div class="tabs" role="tablist">%s</div>%s</div>'
-            '<script src="/js/cytoscape.min.js"></script><script>%s</script><script>%s</script>'
-            % ("/organizatii/" if org else ("/conexe/" if conex else "/"), "Organizații" if org else ("Persoane conexe" if conex else "Toate persoanele"), head, kpi, E(disclaimer), nav, panes, JS, ton.JS))
+            '<script src="/js/cytoscape.min.js"></script><script>%s</script><script>%s</script><script>%s</script>'
+            % ("/organizatii/" if org else ("/conexe/" if conex else "/"), "Organizații" if org else ("Persoane conexe" if conex else "Toate persoanele"), head, kpi, E(disclaimer), nav, panes, JS, ton.JS, CRON_JS))
+
+
+# Butonul de ordine (crescător/descrescător) pentru toate cronologiile: profil (biografie, cronologie), fișe (secțiunile cu evenimente).
+# Alegerea se păstrează în browser și se aplică peste tot; elementele fără dată rămân la sfârșit.
+CRON_JS = r"""
+(function(){function run(){
+ var LS='cronOrd',ord=null;try{ord=localStorage.getItem(LS)}catch(e){}
+ var L={asc:'↑ Cele mai vechi întâi',desc:'↓ Cele mai noi întâi'};
+ function key(t){t=(t||'').replace(/\s+/g,' ');var m=t.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/);if(m)return +m[3]*10000+m[2]*100+ +m[1];
+  m=t.match(/(\d{1,2})\.(\d{4})/);if(m)return +m[2]*10000+m[1]*100+1;m=t.match(/\b(1[89]\d\d|20\d\d)\b/);return m?+m[1]*10000+101:null}
+ var groups=[];
+ function add(items,head){if(items.length>1)groups.push({items:items,head:head})}
+ Array.prototype.forEach.call(document.querySelectorAll('.tl'),function(tl){
+  add(Array.prototype.filter.call(tl.children,function(c){return c.classList.contains('tl-i')}),function(){return tl});
+ });
+ Array.prototype.forEach.call(document.querySelectorAll('section.panel,section'),function(sec){
+  var ev=Array.prototype.filter.call(sec.children,function(c){return c.classList.contains('event')});
+  add(ev,function(){return ev[0]});
+ });
+ groups=groups.filter(function(g){return g.items.some(function(i){return key((i.querySelector('.tl-d,strong')||i).textContent)!==null})});
+ var btns=[];
+ groups.forEach(function(g){g.items.forEach(function(i,n){i.__o=n});
+  var b=document.createElement('button');b.type='button';b.className='cron-ord';b.style.cssText='margin:6px 0 10px;padding:5px 12px;border:1px solid #c7d2fe;border-radius:999px;background:#eef2ff;color:#3730a3;font:600 12.5px system-ui,sans-serif;cursor:pointer';
+  g.btn=b;btns.push(b);var h=g.head();
+  h.parentNode.insertBefore(b,h);
+  b.onclick=function(){ord=(ord==='asc')?'desc':(ord==='desc'?'asc':(g.cur==='asc'?'desc':'asc'));try{localStorage.setItem(LS,ord)}catch(e){}apply()}});
+ function sortG(g,o){var it=g.items.slice();
+  it.sort(function(a,b){var x=key((a.querySelector('.tl-d,strong')||a).textContent),y=key((b.querySelector('.tl-d,strong')||b).textContent);
+   if(x===null&&y===null)return a.__o-b.__o;if(x===null)return 1;if(y===null)return -1;return (o==='asc'?x-y:y-x)||a.__o-b.__o});
+  var par=g.items[0].parentNode,ref=g.items[g.items.length-1].nextSibling;it.forEach(function(i){par.insertBefore(i,ref)});g.cur=o;
+  g.btn.textContent='Ordine: '+(o==='asc'?'crescător (vechi → nou)':'descrescător (nou → vechi)')+' · schimbă'}
+ function apply(){groups.forEach(function(g){sortG(g,ord)})}
+ groups.forEach(function(g){var f=key((g.items[0].querySelector('.tl-d,strong')||g.items[0]).textContent),l=key((g.items[g.items.length-1].querySelector('.tl-d,strong')||g.items[g.items.length-1]).textContent);
+  g.cur=(f!==null&&l!==null&&f>l)?'desc':'asc';g.btn.textContent='Ordine: '+(g.cur==='asc'?'crescător (vechi → nou)':'descrescător (nou → vechi)')+' · schimbă'});
+ if(ord)apply();
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run()})();
+"""
 
 
 JS = r"""
