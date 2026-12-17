@@ -1350,12 +1350,78 @@ def reports():
     return out
 
 
+def stiri_luna_rows():
+    """Știrile (subiectele consolidate) pe persoană și lună: aceleași ca în Trend știri, cu ton și nivelul sursei."""
+    rows = []
+    for c in sorted(CATALOG, key=lambda c: c["n"]) + CONEXE + ORGS:
+        for x in subiecte_p(c["id"]):
+            d = (x.get("data") or "")[:10]
+            if not re.match(r"\d{4}-\d\d-\d\d$", d) or not x.get("titlu") or ton.propriu(x, c["nume"]):
+                continue
+            link = x.get("link", "")
+            pub = x.get("publicatie") or domain(link)
+            alte = "; ".join("%s (%s)" % (y.get("publicatie") or domain(y.get("link", "")), y.get("link", "")) for y in (x.get("_alte") or [])[:6])
+            rows.append({"luna": d[:7], "data": d, "id": str(c.get("n", c["id"])).zfill(2) if str(c.get("n", "")).isdigit() else str(c.get("n", c["id"])),
+                         "pid": c["id"], "persoana": c["nume"], "titlu": x["titlu"], "titlu_original": x.get("titlu_original", ""),
+                         "publicatie": pub + (" (presă de stat rusă)" if stat_rus(x.get("publicatie", ""), link) else ""),
+                         "nivel": nivel(x.get("publicatie", ""), link), "ton": ton.ETICHETA[ton.ton(x)[0]], "telegram": bool(x.get("neverificat") or x.get("tip") == "telegram"),
+                         "link": link, "alte": alte})
+    rows.sort(key=lambda r: (r["data"], r["persoana"]), reverse=True)
+    return rows
+
+
+def build_stiri_persoana():
+    """Secțiunea „Știri pe persoană” din Sumare lunare: alegi persoana și luna, vezi știrile ei și le exporți în Excel;
+    plus fișierul complet registru/Stiri_pe_persoana.xlsx."""
+    import excel
+    rows = stiri_luna_rows()
+    os.makedirs(os.path.join(OUT, "registru"), exist_ok=True)
+    excel.build_stiri(os.path.join(OUT, "registru", "Stiri_pe_persoana.xlsx"), rows, TITLU)
+    pers = [(r["pid"], r["persoana"]) for r in rows]
+    pers = sorted(dict.fromkeys(pers), key=lambda t: t[1])
+    luni = sorted({r["luna"] for r in rows}, reverse=True)
+    data = [[r["luna"], r["data"], r["pid"], r["id"], r["persoana"], r["titlu"], r["titlu_original"], r["publicatie"], r["nivel"], r["ton"],
+             1 if r["telegram"] else 0, r["link"], r["alte"]] for r in rows]
+    opt_p = "".join('<option value="%s">%s</option>' % (E(i), E(n)) for i, n in pers)
+    opt_l = "".join('<option value="%s">%s</option>' % (l, l) for l in luni)
+    js = ("const D=%s;" % json.dumps(data, ensure_ascii=False).replace("</", "<\\/")) + """
+const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let cur=[];
+function filt(){const p=$('sp-p').value,l=$('sp-l').value,t=$('sp-t').value,q=$('sp-q').value.toLowerCase();
+ cur=D.filter(r=>(!p||r[2]===p)&&(!l||r[0]===l)&&(!t||r[9]===t)&&(!q||(r[5]+' '+r[6]+' '+r[7]).toLowerCase().includes(q)));
+ $('sp-n').textContent=cur.length+' știri'+(p?'':' (toate persoanele)');
+ $('sp-r').innerHTML=cur.slice(0,300).map(r=>'<li><span class="tr-dot '+({negativ:'neg',neutru:'neu',pozitiv:'poz'}[r[9]])+'" title="Ton: '+r[9]+'"></span>'
+  +(r[11]?'<a href="'+esc(r[11])+'" rel="noopener" target="_blank">'+esc(r[5])+'</a>':esc(r[5]))
+  +'<div class="meta">'+r[1].split('-').reverse().join('.')+' · '+esc(r[7])+(r[8]?' · '+esc(r[8]):'')+(p?'':' · '+esc(r[4]))+'</div></li>').join('')
+  +(cur.length>300?'<li class="muted">… încă '+(cur.length-300)+'. Exportul în Excel le conține pe toate.</li>':'');}
+function xl(){const H=['Luna','Data','Persoana','ID','Titlu','Titlu_original','Publicație','Nivel_sursă','Ton','Telegram','Link','Alte_publicații'];
+ const c=v=>'<Cell><Data ss:Type="String">'+esc(v)+'</Data></Cell>';
+ const row=a=>'<Row>'+a.map(c).join('')+'</Row>';
+ const body=[row(H)].concat(cur.map(r=>row([r[0],r[1],r[4],r[3],r[5],r[6],r[7],r[8],r[9],r[10]?'da':'',r[11],r[12]]))).join('');
+ const x='<?xml version="1.0" encoding="UTF-8"?><?mso-application progid="Excel.Sheet"?><Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"><Worksheet ss:Name="Stiri"><Table>'+body+'</Table></Worksheet></Workbook>';
+ const p=$('sp-p').selectedOptions[0].text.replace(/[^\\w]+/g,'_'),l=$('sp-l').value;
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([x],{type:'application/vnd.ms-excel'}));
+ a.download='Stiri_'+($('sp-p').value?p:'toate')+'_'+(l||'toate-lunile')+'.xls';a.click();}
+['sp-p','sp-l','sp-t'].forEach(i=>$(i).onchange=filt);$('sp-q').oninput=filt;$('sp-x').onclick=xl;filt();
+"""
+    return ('<h2 id="stiri-persoana">Știri pe persoană</h2><p class="muted">Alege persoana și luna: apar doar știrile ei din perioada aleasă '
+            '(aceleași subiecte consolidate ca în „Trend știri”, cu tonul și nivelul sursei). Rezultatul se descarcă în Excel, curat, pentru analiză separată.</p>'
+            '<div class="note"><label>Persoana <select id="sp-p"><option value="">Toate persoanele</option>%s</select></label> '
+            '<label>Luna <select id="sp-l"><option value="">Toate lunile</option>%s</select></label> '
+            '<label>Ton <select id="sp-t"><option value="">Orice</option><option>negativ</option><option>neutru</option><option>pozitiv</option></select></label> '
+            '<input id="sp-q" type="search" placeholder="Caută în titlu / publicație"> '
+            '<button id="sp-x" type="button">⬇ Descarcă Excel (selecția)</button> '
+            '<a href="/registru/Stiri_pe_persoana.xlsx" download>⬇ Tot, pe persoane (foaie pe persoană)</a></div>'
+            '<p class="small" id="sp-n"></p><ul class="news" id="sp-r"></ul><script>%s</script>' % (opt_p, opt_l, js))
+
+
 def build_reports():
     rs = reports()
     items = "".join('<li><a href="/rapoarte/%s.html">%s</a></li>' % (r["slug"], E(r["titlu"])) for r in rs)
     write("rapoarte/index.html", page("Sumare lunare",
           '<h1>Sumare lunare</h1><p class="muted">Sumarele publicate de monitorizare (cu evaluarea RAV).</p>'
-          + ('<ul class="news">%s</ul>' % items if items else '<p class="muted">Niciun sumar încă.</p>')))
+          + ('<ul class="news">%s</ul>' % items if items else '<p class="muted">Niciun sumar încă.</p>')
+          + build_stiri_persoana()))
     for r in rs:
         write("rapoarte/%s.html" % r["slug"], page(r["titlu"],
               '<p class="small"><a href="/rapoarte/">← Toate sumarele</a></p><div class="prose">%s</div>' % md_to_html(r["text"])))

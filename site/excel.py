@@ -312,3 +312,29 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
     sheets.append(ct)
     write_xlsx(path, sheets, title)
     return len(sheets)
+
+
+def build_stiri(path, rows, title=""):
+    """Excel „Știri pe persoană”: foaia „Toate” (plată, cu coloanele Luna/Persoana/Ton, pentru filtrare și analiză separată)
+    + câte o foaie pe persoană. rows: dict-uri cu cheile luna, id, persoana, data, titlu, titlu_original, publicatie, nivel,
+    ton, telegram, link, alte."""
+    heads = ["Luna", "Data", "Persoana", "ID", "Titlu", "Titlu_original", "Publicație", "Nivel_sursă", "Ton", "Telegram", "Link", "Alte_publicații"]
+    widths = [9, 12, 24, 6, 90, 60, 22, 10, 10, 9, 16, 50]
+
+    def vals(r):
+        return [r["luna"], ro(r["data"]), r["persoana"], r["id"], r["titlu"], r.get("titlu_original", ""), r["publicatie"], r["nivel"],
+                r["ton"], "da" if r.get("telegram") else "", ("link", r["link"]) if r.get("link") else "", r.get("alte", "")]
+    allsh = Sheet("Toate", heads, widths, wrap=(4, 5, 11))
+    sheets = [allsh]
+    used = {"toate"}
+    by = {}
+    for r in rows:
+        allsh.add(*vals(r))
+        by.setdefault((r["id"], r["persoana"]), []).append(r)
+    for (pid, nume), lst in by.items():
+        sh = Sheet(sheet_name("%s %s" % (pid, nume), used), heads, widths, wrap=(4, 5, 11))
+        for r in lst:
+            sh.add(*vals(r))
+        sheets.append(sh)
+    write_xlsx(path, sheets, title)
+    return len(sheets)
