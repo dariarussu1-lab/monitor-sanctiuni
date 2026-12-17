@@ -1089,6 +1089,20 @@
       "url": "https://vk.ru/bukarski"
      }
     ]
+   },
+   {
+    "platforma": "youtube.com",
+    "nume": "@Bukarskii",
+    "url": "https://www.youtube.com/@Bukarskii",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "dovada": "Indicat de www.youtube.com; aprobat de utilizatoare la 17.12.2026.",
+    "surse": [
+     {
+      "titlu": "www.youtube.com",
+      "url": "https://www.youtube.com/@Bukarskii"
+     }
+    ]
    }
   ]
  }
