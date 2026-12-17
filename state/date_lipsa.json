@@ -720,7 +720,8 @@
   "59d7a0f0015bd1",
   "fe00b4e14f2596",
   "fc212e5feef41a",
-  "206aecdc450908"
+  "206aecdc450908",
+  "73a6544b589062"
  ],
  "propuneri": {
   "p800001": {
@@ -6077,7 +6078,7 @@
    "cheie": "73a6544b589062",
    "msg": 591,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>2016</b> — Alexandr Boștanar este director general interimar al uzinei, după Talgat Baitaziev, care a condus uzina în perioada de tranziție 2015–2016.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T16:31+02:00",
    "rec": {
     "camp": "eveniment",
@@ -6092,7 +6093,9 @@
     "cheie": "73a6544b589062",
     "gasit": "2026-12-17"
    },
-   "raspuns_la": "589"
+   "raspuns_la": "589",
+   "decis": "2026-12-17T16:32+02:00",
+   "de": "Purple_venom"
   },
   "p70005892": {
    "cheie": "fe00b4e14f2596",
