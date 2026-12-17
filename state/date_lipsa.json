@@ -706,7 +706,8 @@
   "2df8f35c3b67f3",
   "a472a304232514",
   "022810d1e59174",
-  "f6ea5be795a63f"
+  "f6ea5be795a63f",
+  "df6da7f8bea999"
  ],
  "propuneri": {
   "p800001": {
@@ -5756,7 +5757,7 @@
    "cheie": "df6da7f8bea999",
    "msg": 575,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Vladimir Bucarski</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/49-vladimir-bucarski/\">49-vladimir-bucarski</a>\n\nPortret: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în portretul de pe site.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T16:28+02:00",
    "rec": {
     "camp": "portret",
@@ -5770,7 +5771,9 @@
     "cheie": "df6da7f8bea999",
     "gasit": "2026-12-17"
    },
-   "raspuns_la": "571"
+   "raspuns_la": "571",
+   "decis": "2026-12-17T16:29+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
