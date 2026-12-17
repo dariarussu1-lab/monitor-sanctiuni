@@ -691,7 +691,8 @@
   "fef79802dc11d1",
   "ca61b3bc727354",
   "1ca6cc725d04fe",
-  "2dd69a45e3413c"
+  "2dd69a45e3413c",
+  "db5d9474b7e28c"
  ],
  "propuneri": {
   "p800001": {
@@ -5344,7 +5345,7 @@
    "cheie": "db5d9474b7e28c",
    "msg": 549,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-ion-gusan/\">50-ion-gusan</a>\n\nLocul nașterii: <b>Republica Moldova</b>\n📎 Sursa: <a href=\"https://sanctions.nazk.gov.ua/ru/sanction-person/13901/\">ГУШАН Ион - биография, досье, активы (ANPC/NAZK Ucraina)</a> · Claude + web\n<i>„17.12.1971 Республика Молдова”</i>\n⚠️ Pagina sursei nu a putut fi deschisă automat (sau nu conține citatul): verifică linkul înainte de „Aprob”.\n⚠️ Alte surse indică: Республіка Молдова (OpenSanctions)\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T15:03+02:00",
    "rec": {
     "id": "50-ion-gusan",
@@ -5358,7 +5359,9 @@
     "pagina_deschisa": false,
     "cheie": "db5d9474b7e28c",
     "gasit": "2026-12-16"
-   }
+   },
+   "decis": "2026-12-17T16:20+02:00",
+   "de": "Purple_venom"
   },
   "p800054": {
    "cheie": "92f955998c1124",
