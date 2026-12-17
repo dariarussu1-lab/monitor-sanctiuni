@@ -1247,7 +1247,8 @@
   "insigne": [],
   "regimuri": [
    "UE",
-   "Canada"
+   "Canada",
+   "Elveția"
   ],
   "sigla": "sigla transmisă de utilizatoare la 04.12.2026",
   "adaugat": "2026-12-04",
@@ -1364,6 +1365,21 @@
      {
       "titlu": "Canada Gazette — SOR/2025-163 (în vigoare la 26.08.2025)",
       "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-09-10/html/sor-dors163-eng.html"
+     }
+    ]
+   },
+   {
+    "data": "12.08.2025",
+    "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 12.08.2025. Motivările aparțin autorităților care au sancționat.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Elveția (SECO) — lista oficială",
+      "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html"
+     },
+     {
+      "titlu": "OpenSanctions",
+      "url": "https://www.opensanctions.org/entities/NK-h3RfELovW6nxbZhsTRwXzp/"
      }
     ]
    },

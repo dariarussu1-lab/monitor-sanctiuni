@@ -688,7 +688,8 @@
   "a6b446b67f45c4",
   "765f63959bf79b",
   "b89a0ad63c1f61",
-  "fef79802dc11d1"
+  "fef79802dc11d1",
+  "ca61b3bc727354"
  ],
  "propuneri": {
   "p800001": {
@@ -5260,7 +5261,7 @@
    "cheie": "ca61b3bc727354",
    "msg": 546,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Blocul politic „Victorie/Pobeda”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O05-blocul-victorie/\">O05-blocul-victorie</a>\n\nRegim de sancțiuni lipsă: <b>12.08.2025</b> — Desemnare pe listele de sancțiuni: Elveția (SECO), 12.08.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-h3RfELovW6nxbZhsTRwXzp/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T15:03+02:00",
    "rec": {
     "id": "O05-blocul-victorie",
@@ -5279,7 +5280,9 @@
     "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 12.08.2025. Motivările aparțin autorităților care au sancționat.",
     "cheie": "ca61b3bc727354",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-17T16:18+02:00",
+   "de": "Purple_venom"
   },
   "p800051": {
    "cheie": "1ca6cc725d04fe",
