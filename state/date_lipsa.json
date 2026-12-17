@@ -5991,6 +5991,26 @@
     "gasit": "2026-12-17"
    },
    "raspuns_la": "576"
+  },
+  "p70005770": {
+   "cheie": "206aecdc450908",
+   "msg": 588,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nSiglă: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în sigla organizației de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:30+02:00",
+   "rec": {
+    "camp": "sigla",
+    "valoare": "fotografie trimisă",
+    "fisier": "state/primite/O39-uzina-metalurgica-moldoveneasca-sa-577.jpg",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "206aecdc450908",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "577"
   }
  },
  "verificat_la": {
@@ -6426,6 +6446,7 @@
   "563",
   "562",
   "571",
-  "576"
+  "576",
+  "577"
  ]
 }
