@@ -5783,6 +5783,214 @@
    "decis": "2026-12-17T16:29+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70005760": {
+   "cheie": "607e6261b6be9d",
+   "msg": 578,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nÎnregistrare (IDNO, nr. registru): <b>19.04.1995</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:30+02:00",
+   "rec": {
+    "camp": "inregistrare",
+    "valoare": "19.04.1995",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "607e6261b6be9d",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "576"
+  },
+  "p70005761": {
+   "cheie": "bfaf34b88df656",
+   "msg": 579,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>08.1981</b> — Începe construcția uzinei; prima șarjă de oțel este turnată în octombrie 1984.\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/Uzina_Metalurgic%C4%83_Moldoveneasc%C4%83\">ro.wikipedia.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:30+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Începe construcția uzinei; prima șarjă de oțel este turnată în octombrie 1984.",
+    "url": "https://ro.wikipedia.org/wiki/Uzina_Metalurgic%C4%83_Moldoveneasc%C4%83",
+    "titlu_sursa": "ro.wikipedia.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "08.1981",
+    "text": "Începe construcția uzinei; prima șarjă de oțel este turnată în octombrie 1984.",
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "bfaf34b88df656",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "576"
+  },
+  "p70005762": {
+   "cheie": "c9cf77e0ec7be7",
+   "msg": 580,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>29.01.1985</b> — Uzina este dată oficial în exploatare, având ca scop principal reciclarea fierului uzat din regiune.\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/Uzina_Metalurgic%C4%83_Moldoveneasc%C4%83\">ro.wikipedia.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:30+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Uzina este dată oficial în exploatare, având ca scop principal reciclarea fierului uzat din regiune.",
+    "url": "https://ro.wikipedia.org/wiki/Uzina_Metalurgic%C4%83_Moldoveneasc%C4%83",
+    "titlu_sursa": "ro.wikipedia.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "29.01.1985",
+    "text": "Uzina este dată oficial în exploatare, având ca scop principal reciclarea fierului uzat din regiune.",
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "c9cf77e0ec7be7",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "576"
+  },
+  "p70005763": {
+   "cheie": "56a13830afa828",
+   "msg": 581,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>1998</b> — Pachetul de acțiuni al uzinei este preluat de grupul Itera.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:30+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Pachetul de acțiuni al uzinei este preluat de grupul Itera.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "1998",
+    "text": "Pachetul de acțiuni al uzinei este preluat de grupul Itera.",
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "56a13830afa828",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "576"
+  },
+  "p70005764": {
+   "cheie": "eff9d5309ff146",
+   "msg": 582,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>2004</b> — 90% din acțiuni ajung la grupul austro-ucrainean Hares Group și la un consorțiu de oameni de afaceri ruși și ucraineni.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:30+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "90% din acțiuni ajung la grupul austro-ucrainean Hares Group și la un consorțiu de oameni de afaceri ruși și ucraineni.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2004",
+    "text": "90% din acțiuni ajung la grupul austro-ucrainean Hares Group și la un consorțiu de oameni de afaceri ruși și ucraineni.",
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "eff9d5309ff146",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "576"
+  },
+  "p70005765": {
+   "cheie": "59d7a0f0015bd1",
+   "msg": 583,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>2015</b> — Proprietarii privați cedează acțiunile administrației de la Tiraspol pentru o sumă simbolică, iar uzina devine proprietate de stat a regiunii transnistrene.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:30+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Proprietarii privați cedează acțiunile administrației de la Tiraspol pentru o sumă simbolică, iar uzina devine proprietate de stat a regiunii transnistrene.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2015",
+    "text": "Proprietarii privați cedează acțiunile administrației de la Tiraspol pentru o sumă simbolică, iar uzina devine proprietate de stat a regiunii transnistrene.",
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "59d7a0f0015bd1",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "576"
+  },
+  "p70005766": {
+   "cheie": "c728a82c9f5c23",
+   "msg": 584,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>14.05.2018</b> — Guvernul Ucrainei include uzina pe lista de sancțiuni, blocând exportul de fier uzat către Rîbnița.\n📎 Sursa: <a href=\"https://m.radiochisinau.md/uzina-metalurgica-moldoveneasca-a-fost-scoasa-din-lista-de-sanctiuni-a-ucrainei---84348.html\">m.radiochisinau.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:30+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Guvernul Ucrainei include uzina pe lista de sancțiuni, blocând exportul de fier uzat către Rîbnița.",
+    "url": "https://m.radiochisinau.md/uzina-metalurgica-moldoveneasca-a-fost-scoasa-din-lista-de-sanctiuni-a-ucrainei---84348.html",
+    "titlu_sursa": "m.radiochisinau.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "14.05.2018",
+    "text": "Guvernul Ucrainei include uzina pe lista de sancțiuni, blocând exportul de fier uzat către Rîbnița.",
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "c728a82c9f5c23",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "576"
+  },
+  "p70005767": {
+   "cheie": "1dc751776646ec",
+   "msg": 585,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>19.03.2019</b> — Uzina este exclusă de pe lista de sancțiuni a Ucrainei, în urma demersurilor autorităților de la Chișinău.\n📎 Sursa: <a href=\"https://m.radiochisinau.md/uzina-metalurgica-moldoveneasca-a-fost-scoasa-din-lista-de-sanctiuni-a-ucrainei---84348.html\">m.radiochisinau.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:30+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Uzina este exclusă de pe lista de sancțiuni a Ucrainei, în urma demersurilor autorităților de la Chișinău.",
+    "url": "https://m.radiochisinau.md/uzina-metalurgica-moldoveneasca-a-fost-scoasa-din-lista-de-sanctiuni-a-ucrainei---84348.html",
+    "titlu_sursa": "m.radiochisinau.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "19.03.2019",
+    "text": "Uzina este exclusă de pe lista de sancțiuni a Ucrainei, în urma demersurilor autorităților de la Chișinău.",
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "1dc751776646ec",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "576"
+  },
+  "p70005768": {
+   "cheie": "4326a7426efc00",
+   "msg": 586,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>2022</b> — Din primăvară, activitatea uzinei este condiționată de autorizațiile de mediu eliberate de Agenția de Mediu a Republicii Moldova, prelungite temporar în mai multe etape.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:30+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Din primăvară, activitatea uzinei este condiționată de autorizațiile de mediu eliberate de Agenția de Mediu a Republicii Moldova, prelungite temporar în mai multe etape.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2022",
+    "text": "Din primăvară, activitatea uzinei este condiționată de autorizațiile de mediu eliberate de Agenția de Mediu a Republicii Moldova, prelungite temporar în mai multe etape.",
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "4326a7426efc00",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "576"
+  },
+  "p70005769": {
+   "cheie": "c76d8118023469",
+   "msg": 587,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>10.2026</b> — Autorizația de mediu a uzinei expiră, iar emiterea uneia noi este amânată din cauza neconformităților din rapoartele depuse.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:30+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Autorizația de mediu a uzinei expiră, iar emiterea uneia noi este amânată din cauza neconformităților din rapoartele depuse.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "10.2026",
+    "text": "Autorizația de mediu a uzinei expiră, iar emiterea uneia noi este amânată din cauza neconformităților din rapoartele depuse.",
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "c76d8118023469",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "576"
   }
  },
  "verificat_la": {
@@ -6025,7 +6233,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.8916
+  "2026-12": 1.9097
  },
  "deep_jurnal": [
   {
@@ -6217,6 +6425,7 @@
   "560",
   "563",
   "562",
-  "571"
+  "571",
+  "576"
  ]
 }
