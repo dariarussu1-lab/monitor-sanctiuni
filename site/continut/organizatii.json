@@ -4995,6 +4995,17 @@
       "url": "https://drs.nsdc.gov.ua/"
      }
     ]
+   },
+   {
+    "data": "19.03.2019",
+    "text": "Uzina este exclusă de pe lista de sancțiuni a Ucrainei, în urma demersurilor autorităților de la Chișinău.",
+    "acuzare": false,
+    "surse": [
+     {
+      "titlu": "m.radiochisinau.md",
+      "url": "https://m.radiochisinau.md/uzina-metalurgica-moldoveneasca-a-fost-scoasa-din-lista-de-sanctiuni-a-ucrainei---84348.html"
+     }
+    ]
    }
   ],
   "auto_noi_sanctionati": "ua-nsdc-13105-vat-moldovskij-metalurgijnij-zavod"
