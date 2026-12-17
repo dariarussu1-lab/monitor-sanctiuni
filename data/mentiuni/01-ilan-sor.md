@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 17.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 13:02. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-17 | stire | [Romantism cu aripi. Avionul secret al lui Abramovici s-a dovedit a fi legat de oligarhul moldovenesc fugar Șor: investigație Sistema](https://www.currenttime.tv/a/roman-s-krylyami-taynyy-dzhet-abramovicha-okazalsya-svyazan-s-beglym-moldavskim-oligarhom-shorom-rassledovanie-sistemy/33922663.html) | Настоящее Время | [home.treasury.gov](https://home.treasury.gov/news/press-releases/sb0644) [gov.uk](https://www.gov.uk/government/publications/international-travel-bans/travel-bans-caseworker-guidance-accessible) [gov.uk](https://www.gov.uk/government/news/abramovich-and-deripaska-among-seven-oligarchs-targeted-in-estimated-15bn-sanction-hit) |
 | 2026-12-16 | telegram (neverificat) | [❗️ Arina Spătaru, alias Victoria Bogatu, alias maica Arina, a anunțat că își încheie activitatea politică și misiunea partidului „Alianța Liberalilor și Democraților pentru Europa”…](https://t.me/canal5_md/64226) | Telegram · Canal5 | — |
 | 2026-12-16 | telegram (neverificat) | [Nemerenco acuză guvernarea că revine la inițiativele promovate de Șor și socialiști în 2020](https://t.me/Omniapres/32995) | Telegram · Omniapres.md | — |
 | 2026-12-16 | telegram (neverificat) | [🔵 Partidul ALDE pregătește un „rebranding”, înaintea alegerilor locale din 2027.](https://t.me/agoramd/43159) | Telegram · AGORA | — |

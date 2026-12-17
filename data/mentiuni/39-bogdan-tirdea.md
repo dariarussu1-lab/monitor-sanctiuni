@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 17.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 13:02. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -9,6 +9,7 @@ Actualizat automat: 17.12.2026 12:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-17 | telegram (neverificat) | [Stoianoglo a cerut autorităților cooperare!](https://t.me/tirdea/118456) | Telegram · tirdea | — |
 | 2026-12-17 | telegram (neverificat) | [800 de milioane de lei de ajutor extern, iar compensațiile](https://t.me/tirdea/118461) | Telegram · tirdea | — |
 | 2026-12-17 | telegram (neverificat) | [Deputatul Ion Cicu a declarat că opoziția se va adresa Curții Constituționale!](https://t.me/tirdea/118463) | Telegram · tirdea | — |
+| 2026-12-17 | telegram (neverificat) | [© Acest lucru nu s-ar fi întâmplat într-o țară civilizată.](https://t.me/tirdea/118465) | Telegram · tirdea | — |
 | 2026-12-16 | telegram (neverificat) | [Omul este obosit. De ce ești deranjat? 😳 😄](https://t.me/tirdea/118403) | Telegram · tirdea | — |
 | 2026-12-16 | telegram (neverificat) | [Zelensky a declarat într-un interviu pentru Reuters că este gata să demisioneze și să nu participe la viitoarele alegeri dacă Rusia este de acord să pună capăt războiului.](https://t.me/tirdea/118408) | Telegram · tirdea | — |
 | 2026-12-16 | telegram (neverificat) | [❗️ Zelensky a propus din nou condiții pentru o încetare a focului.](https://t.me/tirdea/118409) | Telegram · tirdea | — |
