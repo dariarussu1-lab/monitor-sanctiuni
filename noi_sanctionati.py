@@ -264,6 +264,16 @@ def md_basis(e):
     return ""
 
 
+def active(sanctions):
+    """Doar sancționați ACTIVI: respinge entitatea dacă toate sancțiunile ei (din seturile admise) au dată de sfârșit trecută
+    (istorici, scoși de pe liste). Fără nicio sancțiune cunoscută sau cu cel puțin una fără sfârșit = activă."""
+    live = [s for s in sanctions if s.get("seturi")]
+    if not live:
+        return True
+    t = today().isoformat()
+    return any(not s.get("sfarsit") or (iso(s["sfarsit"]) or "9999") >= t for s in live)
+
+
 def scan(path, excluded_sets):
     """Citește fișierul FollowTheMoney (o entitate JSON pe rând) și întoarce (candidați, sancțiuni, relații, nume)."""
     cand, sanc, rels, names = {}, {}, [], {}
@@ -305,6 +315,7 @@ def scan(path, excluded_sets):
     # ținta unei sancțiuni: marcată „target” sau cu subiectul „sanction”, ori cu o sancțiune (din seturile admise) pe numele ei
     cand = {k: e for k, e in cand.items()
             if e.get("target") or "sanction" in props(e, "topics") or any(s["seturi"] for s in sanc.get(k, []))}
+    cand = {k: e for k, e in cand.items() if active(sanc.get(k, []))}  # fără istorici (sancțiune încheiată)
     return cand, sanc, rels, names
 
 

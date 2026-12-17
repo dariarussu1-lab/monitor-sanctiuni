@@ -33,6 +33,7 @@ check("aprobat → fișa următoare (%d) în registrul principal" % urm, rid.sta
 check("aprobat → fișa HTML + biografie + monitorizare", os.path.exists(os.path.join(T, "site", "continut", "fise", rid + ".html"))
       and rid in json.load(open(os.path.join(T, "site", "continut", "biografii.json"), encoding="utf-8"))
       and any(p["id"] == rid for p in pers))
+check("sancționat ISTORIC (sancțiune încheiată) nu e propus, doar activii", "Vechiul" not in log and "VECHIUL" not in log and len(st["vazute"]) >= 1)
 check("respins → nu mai e propus", "NK-firma" in st["respinse"] and log.count("<b>Alfa Trans SRL</b>") == 1)
 check("după aprobare nu se mai propune nimic", st["ramase"] == 0)
 sys.exit(1 if fail else 0)
