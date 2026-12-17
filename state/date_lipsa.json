@@ -716,7 +716,8 @@
   "eff9d5309ff146",
   "1dc751776646ec",
   "4326a7426efc00",
-  "c76d8118023469"
+  "c76d8118023469",
+  "59d7a0f0015bd1"
  ],
  "propuneri": {
   "p800001": {
@@ -5911,7 +5912,7 @@
    "cheie": "59d7a0f0015bd1",
    "msg": 583,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>2015</b> — Proprietarii privați cedează acțiunile administrației de la Tiraspol pentru o sumă simbolică, iar uzina devine proprietate de stat a regiunii transnistrene.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T16:30+02:00",
    "rec": {
     "camp": "eveniment",
@@ -5926,7 +5927,9 @@
     "cheie": "59d7a0f0015bd1",
     "gasit": "2026-12-17"
    },
-   "raspuns_la": "576"
+   "raspuns_la": "576",
+   "decis": "2026-12-17T16:32+02:00",
+   "de": "Purple_venom"
   },
   "p70005766": {
    "cheie": "c728a82c9f5c23",
