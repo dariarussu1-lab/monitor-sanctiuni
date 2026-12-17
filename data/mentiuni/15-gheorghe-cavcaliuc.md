@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 16.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-17 | stire | [(video) Imagini rare cu fiul lui Gheorghe Cavcaliuc. Cezar a împlinit 20 de ani: „Sunt mândru pentru omul care devii!”](http://unimedia.info/ro/news/fbc7e1f136be984a/video-imagini-rare-cu-fiul-lui-gheorghe-cavcaliuc-cezar-a-implinit-20-de-ani-sunt-mandru-pentru-omul-care-devii.html?utm_source) | Unimedia | — |
+| 2026-12-17 | telegram (neverificat) | [POLITICĂ. Reforma teritorial-administrativă ar avea drept scop depopularea satelor și preluarea terenurilor agricole de către interese private, susține liderul comuniștilor, Vladim…](https://t.me/CAVCALIUC/5254) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-16 | telegram (neverificat) | [Țara care-și importă aproape toată mâncarea](https://t.me/CAVCALIUC/5248) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-16 | telegram (neverificat) | [💶 🏝 48 de milioane de euro, 2.600 de victime, iar totul a început să se destrame de la vreo zece plângeri. A ta ar fi fost printre ele?](https://t.me/CAVCALIUC/5249) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-16 | telegram (neverificat) | [😬 Burnham nu mai este sigur că Regatul Unit ar trebui să revină în UE: „Europa se schimbă. Trebuie să fim pragmatici”](https://t.me/CAVCALIUC/5251) | Telegram · Lider PACE G.CAVCALIUC | — |

@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "97034534655f",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-17 05:19 UTC",
+ "_actualizat": "2026-12-17 10:22 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -17,6 +17,14 @@
   "subiecte": [
    "Economic",
    "Politic"
+  ],
+  "narative": []
+ },
+ "http://unimedia.info/ro/news/fbc7e1f136be984a/video-imagini-rare-cu-fiul-lui-gheorghe-cavcaliuc-cezar-a-implinit-20-de-ani-sunt-mandru-pentru-omul-care-devii.html?utm_source": {
+  "ton": "poz",
+  "incredere": 0.75,
+  "subiecte": [
+   "Social"
   ],
   "narative": []
  },
@@ -1436,6 +1444,15 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/politica/bogdan-tirdea-a-solicitat-audierea-ministrului-muncii-si-protectiei-sociale-in-legatura-cu-valoarea-compensatiilor-la-energie": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Energetic"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/politica/dodon-sustine-ca-plahotniuc-ar-fi-angajat-asasini-din-odesa-pentru-a-se-mentine-la-putere-in-2019?prev": {
   "ton": "neg",
   "incredere": 0.8,
@@ -2659,6 +2676,17 @@
    "Altele"
   ],
   "narative": []
+ },
+ "https://t.me/CAVCALIUC/5254": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "Agricultura"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/LeoAnalitics/1260": {
   "ton": "neu",
@@ -4122,6 +4150,34 @@
   ],
   "narative": []
  },
+ "https://t.me/irinavlahofficial/4292": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4293": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/irinavlahofficial/4294": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "corupție",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
   "incredere": 0.5,
@@ -4441,6 +4497,23 @@
   "incredere": 0.5,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7159": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Energetic",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7160": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -6028,6 +6101,39 @@
  "https://t.me/tirdea/118443": {
   "ton": "neu",
   "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118448": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118456": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118461": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Economic",
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118463": {
+  "ton": "neu",
+  "incredere": 0.85,
   "subiecte": [
    "Politic"
   ],

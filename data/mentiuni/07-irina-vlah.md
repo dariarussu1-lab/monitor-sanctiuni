@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 16.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-17 | telegram (neverificat) | [În cartea «Drept în inimă» am povestit sincer despre ceea ce s-a întâmplat în culisele politicii în ultimii câțiva ani. Oamenilor le este important să știe cum și de ce se iau deciziile, pentru ca să facă…](https://t.me/irinavlahofficial/4292) | Telegram · Irina Vlah | — |
+| 2026-12-17 | telegram (neverificat) | [Încercarea de a lua bisericile de la Mitropolia Moldovei poate duce la conflicte serioase în societatea noastră. Lăsați enoriașii să decidă singuri soarta bisericilor lor. Autoritățile trebuie să lase biserica...](https://t.me/irinavlahofficial/4293) | Telegram · Irina Vlah | — |
+| 2026-12-17 | telegram (neverificat) | [În recentul scandal de corupție din Ministerul Apărării s-a vorbit despre comisioane de 15%. Partidul INIMA MOLDOVEI a studiat planurile de achiziții ale departamentului din ultimii șase ani](https://t.me/irinavlahofficial/4294) | Telegram · Irina Vlah | — |
 | 2026-12-16 | stire | [VIDEO Irina Vlah cere Guvernului să respecte voința credincioșilor: „Decizia privind apartenența unei biserici la o mitropolie sau alta trebuie luată în cadrul adunării generale a enoriașilor”](https://telegraph.md/video-irina-vlah-cere-guvernului-sa-respecte-vointa-credinciosilor-decizia-privind-apartenenta-unei-biserici-la-o-mitropolie-sau-alta-trebuie-luata-in-cadrul-adunarii-generale-a-enoriasil/) | Telegraph.md | — |
 | 2026-12-16 | stire | [„Situația se dezvoltă după un scenariu provocator”: Irina Vlah a înaintat cereri Ministerului Culturii al Republicii Moldova pe tema bisericilor](https://www.md.kp.media/daily/277842/5342936/) | MD.KP.MEDIA | — |
 | 2026-12-16 | telegram (neverificat) | [Evenimentele din jurul Bisericii continuă să evolueze după un scenariu provocator. Autoritățile pregătesc reguli privind transmiterea bisericilor care până acum s-au aflat în admin…](https://t.me/irinavlahofficial/4289) | Telegram · Irina Vlah | — |

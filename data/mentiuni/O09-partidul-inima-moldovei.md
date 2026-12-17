@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Partidul Inima Moldovei
 
-Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-17 | telegram (neverificat) | [În recentul scandal de corupție din Ministerul Apărării s-a vorbit despre comisioane de 15%. Partidul INIMA MOLDOVEI a studiat planurile de achiziții ale departamentului din ultimii șase ani](https://t.me/irinavlahofficial/4294) | Telegram · Irina Vlah | — |
 | 2026-12-15 | telegram (neverificat) | [Din ce să trăiască oamenii, dacă jumătate din bugetul familiei se duce pe plata facturilor?!](https://t.me/irinavlahofficial/4288) | Telegram · Irina Vlah | — |
 | 2026-12-15 | telegram (neverificat) | [❗️ INIMA MOLDOVEI a lansat campania „Facturile pentru ANRE”: partidul colectează facturile la gaz, electricitate și încălzire](https://t.me/canal5_md/64115) | Telegram · Canal5 | — |
 | 2026-12-15 | telegram (neverificat) | [Vlah a cerut cetățenilor să trimită chitanțele lor pentru încălzire, pentru a le prezenta apoi pe toate la ANRE și Guvern.](https://t.me/rusputnikmd_2/53841) | Telegram · Sputnik Moldova 2.0 | — |
