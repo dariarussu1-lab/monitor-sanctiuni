@@ -689,7 +689,8 @@
   "765f63959bf79b",
   "b89a0ad63c1f61",
   "fef79802dc11d1",
-  "ca61b3bc727354"
+  "ca61b3bc727354",
+  "1ca6cc725d04fe"
  ],
  "propuneri": {
   "p800001": {
@@ -5289,7 +5290,7 @@
    "cheie": "1ca6cc725d04fe",
    "msg": 547,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Pavel Gavrilov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/54-pavel-gavrilov/\">54-pavel-gavrilov</a>\n\nBiografie (eveniment nou): <b>27.05.2016</b> — Președintele Ucrainei a scos jurnalistul de pe lista sancțiunilor, împreună cu alți 29 de jurnaliști străini.\n📎 Sursa: <a href=\"https://www.pravda.com.ua/rus/news/2016/05/27/7109979/\">Порошенко снял санкции с 29 журналистов</a> · Claude + web\n<i>„Из списка исключены молдавский журналист, один из ведущих проекта &quot;Трехлинейка&quot; и модераторов сайта 57.md”</i>\n✔️ Verificat automat: valoarea apare în pagina sursei.\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T15:03+02:00",
    "rec": {
     "id": "54-pavel-gavrilov",
@@ -5305,7 +5306,9 @@
     "text": "Președintele Ucrainei a scos jurnalistul de pe lista sancțiunilor, împreună cu alți 29 de jurnaliști străini.",
     "cheie": "1ca6cc725d04fe",
     "gasit": "2026-12-17"
-   }
+   },
+   "decis": "2026-12-17T16:19+02:00",
+   "de": "Purple_venom"
   },
   "p800052": {
    "cheie": "2dd69a45e3413c",
