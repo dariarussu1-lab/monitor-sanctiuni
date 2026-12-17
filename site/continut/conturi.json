@@ -1075,6 +1075,20 @@
       "url": "https://www.facebook.com/v.bucarschi/"
      }
     ]
+   },
+   {
+    "platforma": "vk.ru",
+    "nume": "bukarski",
+    "url": "https://vk.ru/bukarski",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "dovada": "Indicat de vk.ru; aprobat de utilizatoare la 17.12.2026.",
+    "surse": [
+     {
+      "titlu": "vk.ru",
+      "url": "https://vk.ru/bukarski"
+     }
+    ]
    }
   ]
  }
