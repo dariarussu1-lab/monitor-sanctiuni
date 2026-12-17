@@ -1,0 +1,34 @@
+{
+  "n": 34,
+  "id": "34-viktor-baranskyi",
+  "name": "Viktor Baranskyi",
+  "variants": [
+    "Viktor Baranskyi",
+    "Viktor Baranskiy",
+    "Viktor Baransky",
+    "Victor Baransky",
+    "Victor Baranski",
+    "Viktor Baranski",
+    "Віктор Баранський",
+    "Виктор Баранский"
+  ],
+  "category": "Desemnare SUA (Iran)",
+  "summary": "Sancționat de SUA (OFAC) la 08.12.2026 în regimul privind Iranul, pentru operațiuni în sectorul petrolier iranian. Potrivit Trezoreriei SUA, coordonează rețeaua de firme-paravan din care fac parte Alina Samson, Ludmila Romanovscaia și Zolos Shipping. OFAC îi indică și cetățenia Republicii Moldova. Nicio condamnare.",
+  "birth_date": "07.05.1985",
+  "citizenship": "Ucraina, Republica Moldova, România, Federația Rusă (potrivit OFAC)",
+  "stats": {
+    "links": 0,
+    "sections": 0,
+    "images": 0
+  },
+  "sources": [
+    "https://home.treasury.gov/news/press-releases/sb0706",
+    "https://ofac.treasury.gov/recent-actions/20261208",
+    "https://drs.nsdc.gov.ua/"
+  ],
+  "registry_edition": "08.12.2026",
+  "birth_place": "Odesa, Ucraina",
+  "regimuri_extra": [
+    "Ucraina (CNSA)"
+  ]
+}

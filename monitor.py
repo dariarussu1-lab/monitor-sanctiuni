@@ -370,7 +370,7 @@ def run_sanctions_list(src, matcher, state):
     fsig = "|".join(src.get("text_filter", []))
     filtru_nou = state.get(fkey, "") != fsig
     state[fkey] = fsig
-    # 11.12.2026: variantele de nume / expresiile excluse ale unei persoane s-au schimbat (ex. fișa 42 completată):
+    # 11.12.2026: variantele de nume / expresiile excluse ale unei persoane s-au schimbat (ex. fișa 41 completată):
     # înregistrările care abia acum se potrivesc (sau nu se mai potrivesc) NU sunt desemnări noi sau radieri
     skey = "listsig:" + src["key"]
     cur_sig = {str(p["n"]): person_sig(p) for p in matcher.persons}
@@ -4593,13 +4593,13 @@ def main():
     if "repar-20261211-kalinin" not in state["reparatii"]:
         try:
             _bad = ("Details.aspx?id=50294", "Details.aspx?id=50949")
-            _pth = os.path.join(DATA, "mentiuni", "42-alexandr-kalinin.json")
+            _pth = os.path.join(DATA, "mentiuni", "41-alexandr-kalinin.json")
             _lst = load_json(_pth, None)
             if _lst is not None:
                 _new = [x for x in _lst if not any(b in (x.get("link") or "") for b in _bad)]
                 if len(_new) != len(_lst):
                     save_json(_pth, _new)
-                    write_mentions_md("42-alexandr-kalinin", "Alexandr Kalinin", _new)
+                    write_mentions_md("41-alexandr-kalinin", "Alexandr Kalinin", _new)
             state["reparatii"].append("repar-20261211-kalinin")
         except Exception as e:  # noqa: BLE001
             print(f"⚠ Reparația Kalinin: {e}", file=sys.stderr)

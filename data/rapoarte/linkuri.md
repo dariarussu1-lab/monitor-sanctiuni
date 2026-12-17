@@ -22,7 +22,7 @@
 - https://gov.md/sites/default/files/media/documents/2026-03/Decizia%20CIS%20nr.%2022%20consolidata%CC%86.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: biografie 26-iurie-neculiti, biografie 27-ivan-neculiti, fișa 26-iurie-neculiti, fișa 27-ivan-neculiti
 - https://gov.md/sites/default/files/media/documents/2026-04/Decizia%20CIS%20nr.%2022%20consolidata%CC%86%20%281%29.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: fișa 27-ivan-neculiti
 - https://mfa.lt/en/news/928/lithuania-imposes-national-sanctions-against-the-moldovan-citizen-irina-vlah%3A44783 (403) · în: biografie 07-irina-vlah, fișa 07-irina-vlah
-- https://mo.gov.md/ro/monitor/3288 ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: fișa 31-ruslan-garbali
+- https://mo.gov.md/ro/monitor/3288 ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: fișa 30-ruslan-garbali
 - https://monitorul.fisc.md/editorial/presedintele_camerei_de_comert_valeriu_lazar_si-a_dat_demisia.html (403) · în: fișa A02-valeriu-lazar, persoană conexă A02-valeriu-lazar
 - https://nokta.md/dva-cheloveka-iz-komandy-gutsul-poluchili-dolzhnosti-v-ispolkome-gagauzii/ (403) · în: biografie 13-iurii-cuznetov, fișa 13-iurii-cuznetov
 - https://nokta.md/ilya-uzun-prizval-bojkotirovat-vybory-bashkana-gagauzii-eto-pozvolit-emu-ostavatsya-na-postu-do-leta-2027-goda/ (403) · în: biografie 04-ilia-uzun, fișa 04-ilia-uzun
@@ -33,9 +33,9 @@
 - https://oficial.md/politica/maria-albot-despre-renuntarea-la-mandatul-de-deputat-si-legatura-cu-liderul-formatiunii-sor (403) · în: biografie 03-maria-albot, fișa 03-maria-albot
 - https://old.gov.md/ro/content/comisia-pentru-situatii-exceptionale-actualizat-lista-persoanelor-supuse-sanctiunilor ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: biografie 15-gheorghe-cavcaliuc, biografie 20-grigore-caramalac, fișa 15-gheorghe-cavcaliuc, fișa 20-grigore-caramalac
 - https://op.europa.eu/en/publication-detail/-/publication/195b9fbe-d0e1-11f1-9458-01aa75ed71a1/language-en (403) · în: fișa 07-irina-vlah
-- https://radiochisinau.md/doc-resursele-economice-ale-unor-persoane-vizate-de-sanctiuni-internationale-blocate-de-fisc---226195.html (403) · în: fișa 30-iuri-vitneanski
+- https://radiochisinau.md/doc-resursele-economice-ale-unor-persoane-vizate-de-sanctiuni-internationale-blocate-de-fisc---226195.html (403) · în: fișa 29-iuri-vitneanski
 - https://radiochisinau.md/marina-tauber-ramane-condamnata-la-7-ani-si-6-luni-de-inchisoare-decizia-curtii-de-apel---225077.html (403) · în: fișa 06-marina-tauber
-- https://radiochisinau.md/serviciul-fiscal-de-stat-a-dispus-blocarea-fondurilor-a-trei-persoane-vizate-de-sanctiuni-internationale---226055.html (403) · în: biografie 28-alina-juc, fișa 28-alina-juc, fișa 30-iuri-vitneanski, fișa 31-ruslan-garbali
+- https://radiochisinau.md/serviciul-fiscal-de-stat-a-dispus-blocarea-fondurilor-a-trei-persoane-vizate-de-sanctiuni-internationale---226055.html (403) · în: biografie 28-alina-juc, fișa 28-alina-juc, fișa 29-iuri-vitneanski, fișa 30-ruslan-garbali
 - https://skribi.consilium.europa.eu/ro/press/press-releases/2026/06/15/republic-of-moldova-council-lists-six-individuals-for-actions-destabilising-the-country/ (403) · în: fișa 28-alina-juc
 - https://stopfals.md/ro/article/vybory-v-gagauzii-kto-i-kak-vnov-prodviгаet-narrativy-o-politicheskom-filtre-i-nezakonnom-cis-181582 (UnicodeEncodeError) · în: fișa 08-mihail-vlah
 - https://tv6.live/ro/2026/06/09/mihail-vlah-gagauzia-nu-cere-drepturi-noi-ci-respectarea-legii/ ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ) · în: biografie 08-mihail-vlah, fișa 08-mihail-vlah

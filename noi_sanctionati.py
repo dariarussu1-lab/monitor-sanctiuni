@@ -634,8 +634,8 @@ def next_org_n():
 
 
 def _template_head():
-    """Stilul fișelor existente (aceeași foaie de stil ca fișa 33), ca fișa nouă să arate la fel."""
-    for f in ("33-alina-samson.html", "O18-zolos-shipping.html"):
+    """Stilul fișelor existente (aceeași foaie de stil ca fișa 32), ca fișa nouă să arate la fel."""
+    for f in ("32-alina-samson.html", "O18-zolos-shipping.html"):
         p = os.path.join(CONT, "fise", f)
         if os.path.exists(p):
             t = open(p, encoding="utf-8").read()

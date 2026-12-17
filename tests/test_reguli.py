@@ -56,10 +56,10 @@ for title, want in [("Rothenburg ob der Tauber, orașul bavarez cu o casă strâ
     check(f"context Moldova „{title[:45]}”", mt.in_text(title), want)
 check("lista de sancțiuni nu folosește numele de familie singur", mt.in_name("SHOR, David"), [])
 check("lista de sancțiuni: Ilan Shor", mt.in_name("SHOR, Ilan"), [1])
-mk_ = m.Matcher([{"n": 42, "id": "42-alexandr-kalinin", "name": "Alexandr Kalinin", "variants": ["Aleksandr Kalinin"],
+mk_ = m.Matcher([{"n": 41, "id": "41-alexandr-kalinin", "name": "Alexandr Kalinin", "variants": ["Aleksandr Kalinin"],
                   "excluse_text": ["Aleksandr Olegovich Kalinin"]}])
 check("lista de sancțiuni: omonimul Kalinin cu alt patronimic nu e luat", mk_.in_name("KALININ, Aleksandr Olegovich"), [])
-check("lista de sancțiuni: Aleksandr Kalinin", mk_.in_name("Aleksandr Kalinin"), [42])
+check("lista de sancțiuni: Aleksandr Kalinin", mk_.in_name("Aleksandr Kalinin"), [41])
 
 # 2. extragerea numelor: fără funcții (procuror, judecător...) și fără sancționați declinați
 names = m.extract_names("Procurorul Ion Munteanu cere confiscarea averii Marinei Tauber; judecătoarea Ana Popescu a decis")
@@ -703,7 +703,7 @@ _recs.append({"id": "M2", "names": ["ZOLOS SHIPPING SRL"], "programme": "IRAN-EO
 _ev, _ = m.run_sanctions_list(_srcm, mt, _st)
 check("filtru Moldova: firmă moldovenească nouă publicată", (len(_ev), "ZOLOS SHIPPING SRL" in _ev[0]["text"],
       "legată de Republica Moldova" in _ev[0]["text"]), (1, True, True))
-# 11.12.2026: eroarea Kalinin — fișa 42 (n. 16.02.1977) completată cu variante noi a potrivit doi omonimi de pe lista SUA
+# 11.12.2026: eroarea Kalinin — fișa 41 (n. 16.02.1977) completată cu variante noi a potrivit doi omonimi de pe lista SUA
 # („inclus” Alexander Vladimirovich n. 1974, „scos” Aleksandr Olegovich n. 1983, deși ambii erau de mult în listă)
 _srck = dict(_src, key="ofac")
 _kal = [{"id": "OFAC-50294", "names": ["KALININ, Aleksandr Olegovich"], "programme": "RUSSIA-EO14024", "date": "", "url": "https://o/k1",
@@ -713,12 +713,12 @@ _kal = [{"id": "OFAC-50294", "names": ["KALININ, Aleksandr Olegovich"], "program
         {"id": "OFAC-39597", "names": ["SHOR, Ilan Mironovich"], "programme": "RUSSIA-EO14024", "date": "", "url": "https://o/s",
          "details": {"tip": "individual", "observații": "DOB 06 Mar 1987; nationality Israel"}}]
 _recs[:] = [dict(r) for r in _kal]
-_p42 = [dict(p) for p in persons if p["n"] in (1, 42)]
-_k_old = dict(next(p for p in _p42 if p["n"] == 42), variants=["Aleksandr Kalinin"], excluse_text=[])
+_p42 = [dict(p) for p in persons if p["n"] in (1, 41)]
+_k_old = dict(next(p for p in _p42 if p["n"] == 41), variants=["Aleksandr Kalinin"], excluse_text=[])
 _st = {}
 _ev, _note = m.run_sanctions_list(_srck, m.Matcher([_p42[0], _k_old]), _st)  # instantaneu (codul vechi l-ar fi potrivit pe 50294)
 check("omonim cu altă dată a nașterii: nu e atribuit fișei", ("OFAC-50294" in _st["list:ofac"], _ev), (False, []))
-_ev, _note = m.run_sanctions_list(_srck, m.Matcher(_p42), _st)  # fișa 42 completată (variante noi, expresie exclusă)
+_ev, _note = m.run_sanctions_list(_srck, m.Matcher(_p42), _st)  # fișa 41 completată (variante noi, expresie exclusă)
 check("Kalinin: fără „inclus”/„scos” în canal după completarea fișei (omonimul doar semnalat în ciorne)",
       ([e for e in _ev if not e.get("quiet")], [e.get("quiet") for e in _ev], "omonimi ignorați" in _note), ([], ["identitate"], True))
 _recs.append({"id": "OFAC-61000", "names": ["KALININ, Aleksandr Petrovich"], "programme": "RUSSIA-EO14024", "date": "",
@@ -906,13 +906,13 @@ _rss = ("<rss><channel>"
         "</channel></rss>") % (_now, _now, _now)
 _fetch2 = m.fetch
 m.fetch = lambda url, timeout=60, retries=3: _rss.encode()
-_ps = [p for p in persons if p["n"] == 33]
+_ps = [p for p in persons if p["n"] == 32]
 _srcg = {"key": "gn", "label": "Știri", "type": "rss", "per_person": True, "url": "https://news.google.com/rss/search?q={q}"}
 _stg = {"rss:gn": {"init": True, "ids": []}}
 _evg = m.run_rss(_srcg, m.Matcher(_ps), _stg)[0]
 m.fetch = _fetch2
 check("Google News după nume: articol despre Moldova și sancțiuni atribuit persoanei căutate",
-      sorted(e["item"]["link"] for e in _evg if e.get("persons") == [33]), ["https://nm.md/1"])
+      sorted(e["item"]["link"] for e in _evg if e.get("persons") == [32]), ["https://nm.md/1"])
 # 11.12.2026: în canal doar știrile despre sancțiuni/dosare; învestirea bașcanului (cu Irina Vlah printre invitați) → doar dosar
 _rss = ("<rss><channel>"
         "<item><title>La Comrat a avut loc ceremonia de învestire a bașcanului; prezenți Irina Vlah și Ion Ceban</title>"
