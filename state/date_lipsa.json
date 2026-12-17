@@ -5630,7 +5630,7 @@
    "cheie": "11e42adc8cabc6",
    "msg": 568,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Vladimir Bucarski</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/49-vladimir-bucarski/\">49-vladimir-bucarski</a>\n\nCont public (Telegram/rețele): vk.ru <a href=\"https://vk.ru/bukarski\">https://vk.ru/bukarski</a>\n📎 Sursa: <a href=\"https://vk.ru/bukarski\">vk.ru</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T16:27+02:00",
    "rec": {
     "camp": "cont",
@@ -5647,7 +5647,10 @@
     "cheie": "11e42adc8cabc6",
     "gasit": "2026-12-17"
    },
-   "raspuns_la": "562"
+   "raspuns_la": "562",
+   "decis": "2026-12-17T16:29+02:00",
+   "de": "Purple_venom",
+   "nota": "contul era deja pe site"
   },
   "p70005624": {
    "cheie": "a472a304232514",
