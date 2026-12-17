@@ -709,7 +709,8 @@
   "f6ea5be795a63f",
   "df6da7f8bea999",
   "2f3fbbdf9322d3",
-  "bfaf34b88df656"
+  "bfaf34b88df656",
+  "c9cf77e0ec7be7"
  ],
  "propuneri": {
   "p800001": {
@@ -5832,7 +5833,7 @@
    "cheie": "c9cf77e0ec7be7",
    "msg": 580,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>29.01.1985</b> — Uzina este dată oficial în exploatare, având ca scop principal reciclarea fierului uzat din regiune.\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/Uzina_Metalurgic%C4%83_Moldoveneasc%C4%83\">ro.wikipedia.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T16:30+02:00",
    "rec": {
     "camp": "eveniment",
@@ -5847,7 +5848,9 @@
     "cheie": "c9cf77e0ec7be7",
     "gasit": "2026-12-17"
    },
-   "raspuns_la": "576"
+   "raspuns_la": "576",
+   "decis": "2026-12-17T16:31+02:00",
+   "de": "Purple_venom"
   },
   "p70005763": {
    "cheie": "56a13830afa828",
