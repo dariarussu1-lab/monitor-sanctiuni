@@ -6011,6 +6011,69 @@
     "gasit": "2026-12-17"
    },
    "raspuns_la": "577"
+  },
+  "p70005890": {
+   "cheie": "fc212e5feef41a",
+   "msg": 590,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>2015</b> — Pachetul majoritar de acțiuni ajunge sub controlul administrației nerecunoscute de la Tiraspol, prin așa-numitul „Minister al Dezvoltării Economice”.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:31+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Pachetul majoritar de acțiuni ajunge sub controlul administrației nerecunoscute de la Tiraspol, prin așa-numitul „Minister al Dezvoltării Economice”.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2015",
+    "text": "Pachetul majoritar de acțiuni ajunge sub controlul administrației nerecunoscute de la Tiraspol, prin așa-numitul „Minister al Dezvoltării Economice”.",
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "fc212e5feef41a",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "589"
+  },
+  "p70005891": {
+   "cheie": "73a6544b589062",
+   "msg": 591,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>2016</b> — Alexandr Boștanar este director general interimar al uzinei, după Talgat Baitaziev, care a condus uzina în perioada de tranziție 2015–2016.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:31+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Alexandr Boștanar este director general interimar al uzinei, după Talgat Baitaziev, care a condus uzina în perioada de tranziție 2015–2016.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2016",
+    "text": "Alexandr Boștanar este director general interimar al uzinei, după Talgat Baitaziev, care a condus uzina în perioada de tranziție 2015–2016.",
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "73a6544b589062",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "589"
+  },
+  "p70005892": {
+   "cheie": "fe00b4e14f2596",
+   "msg": 592,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>2017</b> — Serghei Valentinovici Cornev ocupă funcția de director general al uzinei.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:31+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Serghei Valentinovici Cornev ocupă funcția de director general al uzinei.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2017",
+    "text": "Serghei Valentinovici Cornev ocupă funcția de director general al uzinei.",
+    "id": "O39-uzina-metalurgica-moldoveneasca-sa",
+    "cheie": "fe00b4e14f2596",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "589"
   }
  },
  "verificat_la": {
@@ -6253,7 +6316,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.9097
+  "2026-12": 1.9173
  },
  "deep_jurnal": [
   {
@@ -6447,6 +6510,7 @@
   "562",
   "571",
   "576",
-  "577"
+  "577",
+  "589"
  ]
 }
