@@ -714,7 +714,8 @@
   "607e6261b6be9d",
   "c728a82c9f5c23",
   "eff9d5309ff146",
-  "1dc751776646ec"
+  "1dc751776646ec",
+  "4326a7426efc00"
  ],
  "propuneri": {
   "p800001": {
@@ -5976,7 +5977,7 @@
    "cheie": "4326a7426efc00",
    "msg": 586,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>2022</b> — Din primăvară, activitatea uzinei este condiționată de autorizațiile de mediu eliberate de Agenția de Mediu a Republicii Moldova, prelungite temporar în mai multe etape.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T16:30+02:00",
    "rec": {
     "camp": "eveniment",
@@ -5991,7 +5992,9 @@
     "cheie": "4326a7426efc00",
     "gasit": "2026-12-17"
    },
-   "raspuns_la": "576"
+   "raspuns_la": "576",
+   "decis": "2026-12-17T16:32+02:00",
+   "de": "Purple_venom"
   },
   "p70005769": {
    "cheie": "c76d8118023469",
