@@ -1704,6 +1704,9 @@ def main():
     # Cloudflare: nimic nu se indexează, nimic nu se păstrează în cache-uri publice
     write("_headers", "/*\n  X-Robots-Tag: noindex, nofollow\n  Cache-Control: private, no-cache\n  Referrer-Policy: no-referrer\n")
     write("robots.txt", "User-agent: *\nDisallow: /\n")
+    # redirecționări de la adresele vechi (după renumerotarea din 17.12.2026), ca marcajele și linkurile vechi să meargă
+    _red = load(os.path.join(CONT, "redirectari_id.json"), {})
+    write("_redirects", "".join("/persoane/%s/ /persoane/%s/ 301\n/fise/%s.html /fise/%s.html 301\n" % (o, n, o, n) for o, n in _red.items()))
     # căutarea „în textul fișelor” găsește și titlurile de presă din fișe (secțiunea „Evoluții recente din presă”)
     caut = load(os.path.join(CONT, "cautare.json"), {}) or {}
     for c in CATALOG + CONEXE + ORGS:

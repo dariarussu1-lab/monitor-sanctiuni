@@ -94,43 +94,43 @@
   "NK-7HcSXatXDdnwEDtnMp9DiK"
  ],
  "aprobate": {
-  "ua-nsdc-33649-konstantinov-dmitrij": "36-dmitrii-konstantinov",
-  "Q20821033": "37-vasile-bolea",
-  "ua-nsdc-33650-mahu-ion": "38-ion-mahu",
-  "Q19916913": "39-bogdan-tirdea",
-  "Q18278173": "40-constantin-staris",
-  "ua-nsdc-33656-cofu-urie": "41-iurie-ciofu",
+  "ua-nsdc-33649-konstantinov-dmitrij": "35-dmitrii-konstantinov",
+  "Q20821033": "36-vasile-bolea",
+  "ua-nsdc-33650-mahu-ion": "37-ion-mahu",
+  "Q19916913": "38-bogdan-tirdea",
+  "Q18278173": "39-constantin-staris",
+  "ua-nsdc-33656-cofu-urie": "40-iurie-ciofu",
   "NK-KLdy7Jzda3mTjqCN4dKTPW": "O21-asociatia-obsteasca-asociatia-oamenilor-",
-  "Q124257594": "42-alexandr-kalinin",
+  "Q124257594": "41-alexandr-kalinin",
   "NK-HQAR5MKnWwExdXWxnTMdyA": "O22-best-way-tanker-corp",
-  "ua-nsdc-33657-sornikov-igor": "43-igor-sornikov",
-  "Q136665782": "44-artem-kramarenko",
+  "ua-nsdc-33657-sornikov-igor": "42-igor-sornikov",
+  "Q136665782": "43-artem-kramarenko",
   "ua-nsdc-12743-avtonomna-nekomercijna-organizacia-dnistrovsko-prutskij-informacijno-analiticnij-centr-rosijskogo-institutu-strategicnih-doslidzen": "O23-organizatia-autonoma-necomerciala-centru",
   "NK-C8ZSsqEGCf3HUj9MSCwYvc": "O24-aerostage-services-s-r-l",
   "NK-Yu6MUyb4oFVHLXhYPEYaKS": "O25-max-jet-service-srl",
   "NK-iid59npbdGKq3rEPaTtrai": "O26-airrock-solutions-srl",
-  "NK-4wQhmJRArjhhbnHnp7YoMN": "45-inna-linnik",
+  "NK-4wQhmJRArjhhbnHnp7YoMN": "44-inna-linnik",
   "NK-ejbdYJT95GHXDDz6mx7zw7": "O28-intreprinderea-mixta-uzina-topaz-s-a",
   "NK-jzjLXC3da85rAAnRGycuxt": "O29-thermex-mld-s-r-l",
   "NK-8zT7X5yBSCh64scmoPJ8tD": "O30-rtr-moldova",
-  "Q2035045": "46-vladimir-antiufeev",
+  "Q2035045": "45-vladimir-antiufeev",
   "NK-DYaPuMjLZjJuWxufocCYaz": "O31-evil-corp",
-  "NK-gnVJ9x6WzjGSQpZTsqtWjc": "47-alexandr-okulov",
-  "Q141668260": "48-mihail-kusakov",
+  "NK-gnVJ9x6WzjGSQpZTsqtWjc": "46-alexandr-okulov",
+  "Q141668260": "47-mihail-kusakov",
   "NK-C7nkvSGvpgjFFpFB6MGkiw": "O32-societatea-pe-actiuni-de-tip-deschis-tir",
   "NK-KQsPeTSmCjpEgCdsXavbWA": "O33-agent-de-asigurare-lider-asig-societate-",
   "NK-R7fyw3iLptD7y4Cq8UTwYz": "O34-organizatia-de-creditare-nebancara-lider",
   "NK-ZJXC3z8bb2kmHCnZFsuiTQ": "O35-novastal-prim-srl",
   "NK-ZzY2N6PvC3vQcGTZkNSYM6": "O36-okaf-trading-societatea-cu-raspundere-li",
   "NK-h7Uj7tzUdkzwKv9kf3BZRY": "O37-societatea-cu-raspundere-limitata-projec",
-  "NK-X78nr7pYrfodmMmQoHzEFc": "49-vladimir-bucarski",
-  "NK-5nntPTBzCLNFtE6GJHqs5C": "50-ion-gusan",
-  "NK-WDRmBsfHtFpsJX8vCvoMpp": "51-petr-galca",
-  "NK-hnNpm5GvKPY4tPLNFvEpuu": "51-petr-galca",
-  "NK-kdJhLpu7dp8kqefenGiSXx": "51-petr-galca",
+  "NK-X78nr7pYrfodmMmQoHzEFc": "48-vladimir-bucarski",
+  "NK-5nntPTBzCLNFtE6GJHqs5C": "49-ion-gusan",
+  "NK-WDRmBsfHtFpsJX8vCvoMpp": "50-petr-galca",
+  "NK-hnNpm5GvKPY4tPLNFvEpuu": "50-petr-galca",
+  "NK-kdJhLpu7dp8kqefenGiSXx": "50-petr-galca",
   "NK-Fv5GL3hKq8bTxwkivbCoT7": "O38-jet4u-s-r-l",
   "ua-nsdc-13105-vat-moldovskij-metalurgijnij-zavod": "O39-uzina-metalurgica-moldoveneasca-sa",
-  "ua-nsdc-27409-gavrilov-pavlo": "52-pavel-gavrilov"
+  "ua-nsdc-27409-gavrilov-pavlo": "51-pavel-gavrilov"
  },
  "propuneri": {
   "p900001": {
@@ -209,7 +209,7 @@
    },
    "decis": "2026-12-09T09:09+02:00",
    "de": "Purple_venom",
-   "rezultat": "40-constantin-staris",
+   "rezultat": "39-constantin-staris",
    "word": "fise_word/Fisa_OSINT_40_Constantin_Staris.docx",
    "anuntat": true
   },
@@ -288,7 +288,7 @@
    },
    "decis": "2026-12-09T09:09+02:00",
    "de": "Purple_venom",
-   "rezultat": "39-bogdan-tirdea",
+   "rezultat": "38-bogdan-tirdea",
    "word": "fise_word/Fisa_OSINT_39_Bogdan_Tirdea.docx",
    "anuntat": true
   },
@@ -369,7 +369,7 @@
    },
    "decis": "2026-12-09T09:09+02:00",
    "de": "Purple_venom",
-   "rezultat": "37-vasile-bolea",
+   "rezultat": "36-vasile-bolea",
    "word": "fise_word/Fisa_OSINT_37_Vasile_Bolea.docx"
   },
   "p900004": {
@@ -447,7 +447,7 @@
    },
    "decis": "2026-12-09T09:09+02:00",
    "de": "Purple_venom",
-   "rezultat": "36-dmitrii-konstantinov",
+   "rezultat": "35-dmitrii-konstantinov",
    "word": "fise_word/Fisa_OSINT_36_Dmitrii_Konstantinov.docx",
    "anuntat": true
   },
@@ -526,7 +526,7 @@
    },
    "decis": "2026-12-09T09:09+02:00",
    "de": "Purple_venom",
-   "rezultat": "38-ion-mahu",
+   "rezultat": "37-ion-mahu",
    "word": "fise_word/Fisa_OSINT_38_Ion_Mahu.docx",
    "anuntat": true
   },
@@ -606,7 +606,7 @@
    },
    "decis": "2026-12-09T15:04+02:00",
    "de": "Purple_venom",
-   "rezultat": "41-iurie-ciofu",
+   "rezultat": "40-iurie-ciofu",
    "word": "fise_word/Fisa_OSINT_41_Iurie_Ciofu.docx",
    "anuntat": true
   },
@@ -686,7 +686,7 @@
    },
    "decis": "2026-12-09T15:05+02:00",
    "de": "Purple_venom",
-   "rezultat": "43-igor-sornikov",
+   "rezultat": "42-igor-sornikov",
    "word": "fise_word/Fisa_OSINT_43_Igor_Sornikov.docx"
   },
   "p900008": {
@@ -1150,7 +1150,7 @@
    },
    "decis": "2026-12-09T15:04+02:00",
    "de": "Purple_venom",
-   "rezultat": "42-alexandr-kalinin",
+   "rezultat": "41-alexandr-kalinin",
    "word": "fise_word/Fisa_OSINT_42_Alexandr_Kalinin.docx",
    "anuntat": true
   },
@@ -1569,7 +1569,7 @@
    },
    "decis": "2026-12-10T15:57+02:00",
    "de": "Purple_venom",
-   "rezultat": "44-artem-kramarenko",
+   "rezultat": "43-artem-kramarenko",
    "word": "fise_word/Fisa_OSINT_44_Artem_Kramarenko.docx",
    "anuntat": true
   },
@@ -2148,7 +2148,7 @@
    },
    "decis": "2026-12-11T15:04+02:00",
    "de": "Purple_venom",
-   "rezultat": "45-inna-linnik",
+   "rezultat": "44-inna-linnik",
    "word": "fise_word/Fisa_OSINT_45_Inna_Linnik.docx",
    "anuntat": true
   },
@@ -3088,7 +3088,7 @@
    },
    "decis": "2026-12-14T06:09+02:00",
    "de": "Purple_venom",
-   "rezultat": "46-vladimir-antiufeev",
+   "rezultat": "45-vladimir-antiufeev",
    "word": "fise_word/Fisa_OSINT_46_Vladimir_Antiufeev.docx",
    "anuntat": true
   },
@@ -3422,7 +3422,7 @@
    },
    "decis": "2026-12-14T06:11+02:00",
    "de": "Purple_venom",
-   "rezultat": "47-alexandr-okulov",
+   "rezultat": "46-alexandr-okulov",
    "word": "fise_word/Fisa_OSINT_47_Alexandr_Okulov.docx",
    "anuntat": true
   },
@@ -3747,7 +3747,7 @@
    },
    "decis": "2026-12-14T06:12+02:00",
    "de": "Purple_venom",
-   "rezultat": "48-mihail-kusakov",
+   "rezultat": "47-mihail-kusakov",
    "word": "fise_word/Fisa_OSINT_48_Mihail_Kusakov.docx"
   },
   "p900030": {
@@ -3832,7 +3832,7 @@
   "p900031": {
    "id": "NK-KQsPeTSmCjpEgCdsXavbWA",
    "msg": 319,
-   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Agent de Asigurare Lider Asig Societate cu Răspundere Limitată</b> (nr. de înregistrare 1010600030711; înființată la 02.09.2010), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu măsuri de blocare a activelor impuse în cadrul programului american RUSSIA-EO14024 (OFAC) și prin decizia CNSA a Ucrainei nr. 726/2022.\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-KQsPeTSmCjpEgCdsXavbWA/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Agent de Asigurare Lider Asig Societate cu Răspundere Limitată</b> (nr. de înregistrare 1010600030711; înființată la 02.09.2010), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu măsuri de blocare a activelor impuse în cadrul programului american RUSSIA-EO14024 (OFAC) și prin decizia CNSA a Ucrainei nr. 726/2022.\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/46-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-KQsPeTSmCjpEgCdsXavbWA/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
    "stare": "a",
    "trimis": "2026-12-14T15:01+02:00",
    "rec": {
@@ -3949,7 +3949,7 @@
   "p900032": {
    "id": "NK-R7fyw3iLptD7y4Cq8UTwYz",
    "msg": 320,
-   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Organizația de Creditare Nebancară Lider Leasing SRL</b> (nr. de înregistrare 101160001911; înființată la 24.05.2011), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu măsuri de blocare a activelor impuse de SUA (OFAC, EO 14024) și de Ucraina (CNSA, decretul 726/2022).\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-R7fyw3iLptD7y4Cq8UTwYz/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Organizația de Creditare Nebancară Lider Leasing SRL</b> (nr. de înregistrare 101160001911; înființată la 24.05.2011), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu măsuri de blocare a activelor impuse de SUA (OFAC, EO 14024) și de Ucraina (CNSA, decretul 726/2022).\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/46-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-R7fyw3iLptD7y4Cq8UTwYz/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
    "stare": "a",
    "trimis": "2026-12-14T15:01+02:00",
    "rec": {
@@ -4165,7 +4165,7 @@
   "p900034": {
    "id": "NK-ZzY2N6PvC3vQcGTZkNSYM6",
    "msg": 322,
-   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Okaf Trading Societatea cu Răspundere Limitată</b> (nr. de înregistrare 1015600042010; înființată la 17.12.2015), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu Executive Order 14024 (Rusia), în cazul OFAC, și măsuri de blocare a activelor dispuse de Ucraina prin decizia CNSA din 19.10.2022.\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-ZzY2N6PvC3vQcGTZkNSYM6/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Okaf Trading Societatea cu Răspundere Limitată</b> (nr. de înregistrare 1015600042010; înființată la 17.12.2015), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu Executive Order 14024 (Rusia), în cazul OFAC, și măsuri de blocare a activelor dispuse de Ucraina prin decizia CNSA din 19.10.2022.\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/46-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-ZzY2N6PvC3vQcGTZkNSYM6/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
    "stare": "a",
    "trimis": "2026-12-14T15:01+02:00",
    "rec": {
@@ -4284,7 +4284,7 @@
   "p900035": {
    "id": "NK-h7Uj7tzUdkzwKv9kf3BZRY",
    "msg": 323,
-   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Societatea cu Răspundere Limitată Project Invest Company</b> (nr. de înregistrare 1017600005284; înființată la 01.01.2017), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu măsuri de blocare a activelor aplicate societății de OFAC (SUA, EO 14024) și de CNSA al Ucrainei (decizia din 19 octombrie 2022).\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-h7Uj7tzUdkzwKv9kf3BZRY/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
+   "text": "🆕 <b>Propunere: fișă OSINT nouă</b>\n\nA fost identificată firma din Republica Moldova <b>Societatea cu Răspundere Limitată Project Invest Company</b> (nr. de înregistrare 1017600005284; înființată la 01.01.2017), sancționată de <b>Ucraina (CNSA)</b> la 19.10.2022 (726/2022) și <b>SUA (OFAC)</b> (RUSSIA-EO14024), în legătură cu măsuri de blocare a activelor aplicate societății de OFAC (SUA, EO 14024) și de CNSA al Ucrainei (decizia din 19 octombrie 2022).\nEste conectată cu următoarele persoane fizice: <a href=\"https://monitor-sanctiuni.pages.dev/persoane/46-alexandr-okulov/\">Alexandr Okulov</a> (proprietar; în registru).\n\n🔎 Legătura cu RM: înregistrarea în RM, potrivit listei.\n📎 Surse oficiale: <a href=\"https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx\">SUA (OFAC) — actul/pagina listei</a> · <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — actul/pagina listei</a> · <a href=\"https://www.trade.gov/consolidated-screening-list\">SUA — lista oficială</a> · <a href=\"https://sanctionssearch.ofac.treas.gov/\">SUA (OFAC) — lista oficială</a>\nVerificare încrucișată: <a href=\"https://www.opensanctions.org/entities/NK-h7Uj7tzUdkzwKv9kf3BZRY/\">OpenSanctions</a>\n\nLa „Aprob”, fișa intră pe site în Organizații, cu biografie, surse și monitorizare în știri.",
    "stare": "a",
    "trimis": "2026-12-14T15:01+02:00",
    "rec": {
@@ -4673,7 +4673,7 @@
    },
    "decis": "2026-12-15T15:41+02:00",
    "de": "Purple_venom",
-   "rezultat": "49-vladimir-bucarski",
+   "rezultat": "48-vladimir-bucarski",
    "word": "fise_word/Fisa_OSINT_49_Vladimir_Bucarski.docx",
    "anuntat": true
   },
@@ -4754,7 +4754,7 @@
    },
    "decis": "2026-12-15T15:42+02:00",
    "de": "Purple_venom",
-   "rezultat": "50-ion-gusan",
+   "rezultat": "49-ion-gusan",
    "word": "fise_word/Fisa_OSINT_50_Ion_Gusan.docx",
    "anuntat": true
   },
@@ -4835,7 +4835,7 @@
    },
    "decis": "2026-12-15T15:43+02:00",
    "de": "Purple_venom",
-   "rezultat": "51-petr-galca",
+   "rezultat": "50-petr-galca",
    "word": "fise_word/Fisa_OSINT_51_Petr_Galca.docx",
    "anuntat": true
   },
@@ -4916,7 +4916,7 @@
    },
    "decis": "2026-12-15T15:45+02:00",
    "de": "Purple_venom",
-   "rezultat": "51-petr-galca",
+   "rezultat": "50-petr-galca",
    "word": "fise_word/Fisa_OSINT_51_Petr_Galca.docx",
    "anuntat": true
   },
@@ -5016,7 +5016,7 @@
    },
    "decis": "2026-12-16T15:34+02:00",
    "de": "Purple_venom",
-   "rezultat": "51-petr-galca",
+   "rezultat": "50-petr-galca",
    "word": "fise_word/Fisa_OSINT_51_Petr_Galca.docx",
    "anuntat": true
   },
@@ -5320,7 +5320,7 @@
    },
    "decis": "2026-12-16T15:35+02:00",
    "de": "Purple_venom",
-   "rezultat": "52-pavel-gavrilov",
+   "rezultat": "51-pavel-gavrilov",
    "word": "fise_word/Fisa_OSINT_54_Pavel_Gavrilov.docx",
    "anuntat": true
   }

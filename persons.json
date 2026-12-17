@@ -409,8 +409,8 @@
     "context_moldova": true
   },
   {
-    "n": 30,
-    "id": "30-iuri-vitneanski",
+    "n": 29,
+    "id": "29-iuri-vitneanski",
     "name": "Iuri Vitneanski",
     "variants": [
       "Iuri Vitneanski",
@@ -424,8 +424,8 @@
     ]
   },
   {
-    "n": 31,
-    "id": "31-ruslan-garbali",
+    "n": 30,
+    "id": "30-ruslan-garbali",
     "name": "Ruslan Garbalî",
     "variants": [
       "Ruslan Garbalî",
@@ -441,8 +441,8 @@
     "context_moldova": true
   },
   {
-    "n": 32,
-    "id": "32-veaceslav-valico",
+    "n": 31,
+    "id": "31-veaceslav-valico",
     "name": "Veaceslav Valico",
     "variants": [
       "Veaceslav Valico",
@@ -457,8 +457,8 @@
     ]
   },
   {
-    "n": 33,
-    "id": "33-alina-samson",
+    "n": 32,
+    "id": "32-alina-samson",
     "name": "Alina Samson",
     "variants": [
       "Alina Samson",
@@ -472,8 +472,8 @@
     "context_moldova": true
   },
   {
-    "n": 34,
-    "id": "34-ludmila-romanovscaia",
+    "n": 33,
+    "id": "33-ludmila-romanovscaia",
     "name": "Ludmila Romanovscaia",
     "variants": [
       "Ludmila Romanovscaia",
@@ -486,8 +486,8 @@
     "context_moldova": true
   },
   {
-    "n": 35,
-    "id": "35-viktor-baranskyi",
+    "n": 34,
+    "id": "34-viktor-baranskyi",
     "name": "Viktor Baranskyi",
     "variants": [
       "Viktor Baranskyi",
@@ -504,8 +504,8 @@
     "context_moldova": true
   },
   {
-    "n": 36,
-    "id": "36-dmitrii-konstantinov",
+    "n": 35,
+    "id": "35-dmitrii-konstantinov",
     "name": "Dmitri Constantinov",
     "variants": [
       "Dmitri Constantinov",
@@ -525,8 +525,8 @@
     "context_moldova": true
   },
   {
-    "n": 37,
-    "id": "37-vasile-bolea",
+    "n": 36,
+    "id": "36-vasile-bolea",
     "name": "Vasile Bolea",
     "variants": [
       "Vasile Bolea",
@@ -543,8 +543,8 @@
     "context_moldova": true
   },
   {
-    "n": 38,
-    "id": "38-ion-mahu",
+    "n": 37,
+    "id": "37-ion-mahu",
     "name": "Ion Mahu",
     "variants": [
       "Ion Mahu",
@@ -559,8 +559,8 @@
     "context_moldova": true
   },
   {
-    "n": 39,
-    "id": "39-bogdan-tirdea",
+    "n": 38,
+    "id": "38-bogdan-tirdea",
     "name": "Bogdan Țîrdea",
     "variants": [
       "Bogdan Țîrdea",
@@ -580,8 +580,8 @@
     "context_moldova": true
   },
   {
-    "n": 40,
-    "id": "40-constantin-staris",
+    "n": 39,
+    "id": "39-constantin-staris",
     "name": "Constantin Starîș",
     "variants": [
       "Constantin Starîș",
@@ -599,8 +599,8 @@
     "context_moldova": true
   },
   {
-    "n": 41,
-    "id": "41-iurie-ciofu",
+    "n": 40,
+    "id": "40-iurie-ciofu",
     "name": "Iurie Ciofu",
     "variants": [
       "Iurie Ciofu",
@@ -620,8 +620,8 @@
     "context_moldova": true
   },
   {
-    "n": 42,
-    "id": "42-alexandr-kalinin",
+    "n": 41,
+    "id": "41-alexandr-kalinin",
     "name": "Alexandr Kalinin",
     "variants": [
       "Alexandr Kalinin",
@@ -650,8 +650,8 @@
     ]
   },
   {
-    "n": 43,
-    "id": "43-igor-sornikov",
+    "n": 42,
+    "id": "42-igor-sornikov",
     "name": "Igor Șornikov",
     "variants": [
       "Igor Șornikov",
@@ -676,8 +676,8 @@
     "context_moldova": true
   },
   {
-    "n": 44,
-    "id": "44-artem-kramarenko",
+    "n": 43,
+    "id": "43-artem-kramarenko",
     "name": "Artiom Kramarenko",
     "variants": [
       "Artiom Kramarenko",
@@ -701,8 +701,8 @@
     "context_moldova": true
   },
   {
-    "n": 45,
-    "id": "45-inna-linnik",
+    "n": 44,
+    "id": "44-inna-linnik",
     "name": "Inna Linnik",
     "variants": [
       "Inna Linnik",
@@ -716,8 +716,8 @@
     "context_moldova": true
   },
   {
-    "n": 46,
-    "id": "46-vladimir-antiufeev",
+    "n": 45,
+    "id": "45-vladimir-antiufeev",
     "name": "Vladimir Antiufeev",
     "variants": [
       "Vladimir Antiufeev",
@@ -734,8 +734,8 @@
     "context_moldova": true
   },
   {
-    "n": 47,
-    "id": "47-alexandr-okulov",
+    "n": 46,
+    "id": "46-alexandr-okulov",
     "name": "Alexandr Okulov",
     "variants": [
       "Alexandr Okulov",
@@ -747,8 +747,8 @@
     "context_moldova": true
   },
   {
-    "n": 48,
-    "id": "48-mihail-kusakov",
+    "n": 47,
+    "id": "47-mihail-kusakov",
     "name": "Mihail Kușakov",
     "variants": [
       "Mihail Kușakov",
@@ -765,8 +765,8 @@
     "context_moldova": true
   },
   {
-    "n": 49,
-    "id": "49-vladimir-bucarski",
+    "n": 48,
+    "id": "48-vladimir-bucarski",
     "name": "Vladimir Bucarski",
     "variants": [
       "Vladimir Bucarski",
@@ -779,8 +779,8 @@
     "context_moldova": true
   },
   {
-    "n": 50,
-    "id": "50-ion-gusan",
+    "n": 49,
+    "id": "49-ion-gusan",
     "name": "Ion Gușan",
     "variants": [
       "Ion Gușan",
@@ -793,8 +793,8 @@
     "context_moldova": true
   },
   {
-    "n": 51,
-    "id": "51-petr-galca",
+    "n": 50,
+    "id": "50-petr-galca",
     "name": "Petr Gâlca",
     "variants": [
       "Petr Gâlca",
@@ -818,8 +818,8 @@
     "context_moldova": true
   },
   {
-    "n": 52,
-    "id": "52-pavel-gavrilov",
+    "n": 51,
+    "id": "51-pavel-gavrilov",
     "name": "Pavel Gavrilov",
     "variants": [
       "Pavel Gavrilov",

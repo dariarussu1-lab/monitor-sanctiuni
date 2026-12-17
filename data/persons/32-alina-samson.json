@@ -1,0 +1,26 @@
+{
+  "n": 32,
+  "id": "32-alina-samson",
+  "name": "Alina Samson",
+  "variants": [
+    "Alina Samson",
+    "Алина Самсон",
+    "Alina Romanovscaia",
+    "Alina Romanovskaya",
+    "Алина Романовская"
+  ],
+  "category": "Desemnare SUA (Iran)",
+  "summary": "Sancționată de SUA (OFAC) la 08.12.2026 în regimul privind Iranul. Potrivit Trezoreriei SUA, verișoară a lui Viktor Baranskyi, a înființat firme-paravan de administrare a navelor și de recrutare a echipajelor. Nicio condamnare.",
+  "birth_date": "13.07.1979",
+  "citizenship": "Republica Moldova",
+  "stats": {
+    "links": 0,
+    "sections": 0,
+    "images": 0
+  },
+  "sources": [
+    "https://home.treasury.gov/news/press-releases/sb0706",
+    "https://ofac.treasury.gov/recent-actions/20261208"
+  ],
+  "registry_edition": "08.12.2026"
+}
