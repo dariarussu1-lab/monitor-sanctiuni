@@ -10,3 +10,5 @@
 {"id":"r1","schema":"Ownership","datasets":["us_ofac_sdn"],"properties":{"owner":["NK-ion"],"asset":["NK-firma"]}}
 {"id":"r2","schema":"UnknownLink","datasets":["us_ofac_sdn"],"properties":{"subject":["NK-firma"],"object":["NK-boss"]}}
 {"id":"r3","schema":"Associate","datasets":["eu_fsf"],"properties":{"person":["NK-ion"],"associate":["NK-samson"]}}
+{"id":"NK-vechi","schema":"Person","target":true,"caption":"Pavel VECHIUL","datasets":["us_ofac_sdn"],"properties":{"name":["Pavel VECHIUL"],"citizenship":["md"],"birthDate":["1982-03-05"]}}
+{"id":"s9","schema":"Sanction","datasets":["us_ofac_sdn"],"properties":{"entity":["NK-vechi"],"authority":["OFAC"],"program":["TEST"],"startDate":["2015-09-16"],"endDate":["2016-09-16"]}}
