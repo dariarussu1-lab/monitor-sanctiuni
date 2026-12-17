@@ -703,7 +703,8 @@
   "11e42adc8cabc6",
   "3df4649ddb8ee2",
   "379fd00b9591a2",
-  "2df8f35c3b67f3"
+  "2df8f35c3b67f3",
+  "a472a304232514"
  ],
  "propuneri": {
   "p800001": {
@@ -5644,7 +5645,7 @@
    "cheie": "a472a304232514",
    "msg": 569,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Vladimir Bucarski</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/49-vladimir-bucarski/\">49-vladimir-bucarski</a>\n\nSursă nouă: <a href=\"https://svpressa.ru/experts/vladimir-bukarskiy/\">https://svpressa.ru/experts/vladimir-bukarskiy/</a>\n📎 Sursa: <a href=\"https://svpressa.ru/experts/vladimir-bukarskiy/\">svpressa.ru</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T16:27+02:00",
    "rec": {
     "camp": "sursa",
@@ -5657,7 +5658,9 @@
     "cheie": "a472a304232514",
     "gasit": "2026-12-17"
    },
-   "raspuns_la": "562"
+   "raspuns_la": "562",
+   "decis": "2026-12-17T16:28+02:00",
+   "de": "Purple_venom"
   },
   "p70005625": {
    "cheie": "379fd00b9591a2",
