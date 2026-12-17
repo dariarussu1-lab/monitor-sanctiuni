@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 16.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Actualizat automat: 16.12.2026 22:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-16 | stire | [Filip Kirkorov pierde definitiv procesul cu Poliția de Frontieră: Artistul rus rămâne cu interdicție de intrare în Moldova](https://tv8.md/2026/12/16/doc-filip-kirkorov-pierde-definitiv-procesul-cu-politia-de-frontiera-artistul-rus-ramane-cu-interdictie-de-intrare-in-moldova/314588) | TV8.md | — |
 | 2026-12-16 | telegram (neverificat) | [În noul episod al podcastului „Nu e pentru tine să porți genți”, Mihail Sirkeli și Ivan Svyatchenko discută despre ce ar putea decide Moldova să acorde cetățenia regizorilor Andrei Zvyagintsev...](https://t.me/nokta_live/57792) | Telegram · Nokta | — |
 | 2026-12-16 | telegram (neverificat) | [Maia Sandu, despre Alexandr Stoianoglo, în ordine cronologică:](https://t.me/moldovatelegraph/189175) | Telegram · Telegraph Moldova | — |
+| 2026-12-16 | stire | [„Toată lumea știe despre asta”: Stoyanoglo a recunoscut existența clanurilor în Găgăuzia și a vorbit despre Șor și Platon](https://tv8.md/ru/2026/12/16/video-vse-ob-etom-znayut-stoyanoglo-priznal-nalichie-klanov-v-gagauzii-i-viskazalsya-o-shore-i-platone/314589) | TV8.md | — |
 | 2026-12-15 | stire | [Șor, Tauber și Plahotniuc, pe lista UE: Ce motive au stat la baza sancțiunilor](https://ea.md/sor-tauber-si-plahotniuc-pe-lista-ue-ce-motive-au-stat-la-baza-sanctiunilor/) | EA.md | — |
 | 2026-12-15 | stire | [Natalia Șor: Pentru Gilda dramaturgilor, anul a fost foarte rodnic și extrem de intens](https://rusnewsday.ru/index.php/kultura/item/15797-natalya-shor-dlya-gildii-dramaturgov-god-byl-ochen-plodotvornym-i-krajne-nasyshchennym) | Реальная Россия | — |
 | 2026-12-15 | stire | [Cele patru partide recunoscute drept succesori ai Partidului Șor rămân dizolvate. Soluție VSP](https://newsmaker.md/ru/chetyre-partii-priznannye-preemnikami-partii-shor-ostayutsya-raspushennymi-reshenie-vsp) | NewsMaker.md | — |

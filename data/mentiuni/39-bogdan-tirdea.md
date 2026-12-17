@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 16.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Actualizat automat: 16.12.2026 22:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-16 | telegram (neverificat) | [⚡️ În Moldova se propun reducerea numărului de deputați de la 101 la 61.](https://t.me/tirdea/118430) | Telegram · tirdea | — |
 | 2026-12-16 | telegram (neverificat) | [🅾️ Viitorul spital regional din Bălți ar putea reduce numărul de paturi de la 340 la 200.](https://t.me/tirdea/118431) | Telegram · tirdea | — |
 | 2026-12-16 | telegram (neverificat) | [✍ Volkswagen va începe să introducă electronice auto chinezești în mașinile europene](https://t.me/tirdea/118436) | Telegram · tirdea | — |
+| 2026-12-16 | telegram (neverificat) | [Când am ascultat discursul lui Grigorievna timp de 5 minute. 😳 ☺️](https://t.me/tirdea/118443) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [Radu Marian l-a atacat pe Costiuk, dar a primit replica de la propriii abonați.](https://t.me/tirdea/118364) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [🔔 🔥 🎙 Șeful Ministerului rus de Externe, Serghei Lavrov, a fost întâmpinat personal de Trump și de soția sa.](https://t.me/tirdea/118374) | Telegram · tirdea | — |
 | 2026-12-15 | telegram (neverificat) | [Curtea Constituțională a Moldovei nu a aprobat inițiativa de abrogare a serviciului militar obligatoriu.](https://t.me/tirdea/118378) | Telegram · tirdea | — |
