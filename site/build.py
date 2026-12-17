@@ -600,7 +600,36 @@ def jurisdictii(c):
     return out
 
 
+PERS_IDS = set()
+
+
+def stats_panouri(total30, pers30, art30):
+    """Cifrele de pe prima pagină, calculate la fiecare build din date; fiecare cartelă deschide lista de dedesubt."""
+    persoane = "".join('<li><a href="/persoane/%s/"><b>%02d.</b> %s</a> <span class="muted small">%s</span></li>'
+                       % (c["id"], c["n"], E(c["nume"]), E(c["categorie"])) for c in sorted(CATALOG, key=lambda c: c["n"]))
+    mentionate = "".join('<li><a href="/persoane/%s/"><b>%s</b></a> <span class="muted small">%d articole în 30 de zile</span></li>'
+                         % (c["id"], E(c["nume"]), n) for n, c in pers30)
+    articole = "".join(news_item(x, ps) for x, ps in art30)
+    def card(k, n, t):
+        return ('<button type="button" class="stat stat-b" data-p="%s" aria-expanded="false"><b>%d</b>%s</button>' % (k, n, t))
+    return ('<div class="stats">%s%s%s</div>'
+            '<div class="stat-p" id="sp-pers" hidden><h3>Persoane din registru (%d)</h3><ol class="plain-l">%s</ol></div>'
+            '<div class="stat-p" id="sp-art" hidden><h3>Articole în presă în ultimele 30 de zile (%d)</h3><ul class="news">%s</ul></div>'
+            '<div class="stat-p" id="sp-men" hidden><h3>Persoane menționate în ultimele 30 de zile (%d)</h3><ol class="plain-l">%s</ol></div>'
+            '<style>.stat-b{font:inherit;text-align:left;cursor:pointer;color:inherit}.stat-b:hover,.stat-b[aria-expanded=true]{border-color:#818cf8}'
+            '.stat-p{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 18px;margin:0 0 14px;max-height:480px;overflow:auto}'
+            '.stat-p h3{margin:0 0 8px}.plain-l{margin:0;padding-left:0;list-style:none;columns:2 280px}.plain-l li{padding:2px 0;break-inside:avoid}</style>'
+            '<script>(function(){var b=[].slice.call(document.querySelectorAll(".stat-b")),m={pers:"sp-pers",art:"sp-art",men:"sp-men"};'
+            'b.forEach(function(x){x.onclick=function(){var id=m[x.dataset.p],o=document.getElementById(id).hidden;'
+            'Object.keys(m).forEach(function(k){document.getElementById(m[k]).hidden=true});b.forEach(function(y){y.setAttribute("aria-expanded","false")});'
+            'if(o){document.getElementById(id).hidden=false;x.setAttribute("aria-expanded","true")}}})})();</script>'
+            % (card("pers", len(CATALOG), "persoane"), card("art", len(art30), "articole în presă în ultimele 30 de zile"),
+               card("men", len(pers30), "persoane menționate în 30 de zile"),
+               len(CATALOG), persoane, len(art30), articole, len(pers30), mentionate))
+
+
 def build_index():
+    PERS_IDS.update(c["id"] for c in CATALOG)
     cats = sorted({c["categorie"] for c in CATALOG if c["categorie"]})
     jur = {c["id"]: jurisdictii(c) for c in CATALOG}
     jurs = [j for j in ("Desemnare UE", "Desemnare SUA", "Desemnare UA", "Desemnare Regatul Unit", "Desemnare Canada")
@@ -619,14 +648,19 @@ def build_index():
             '<div><h3>%02d. %s</h3><p>%s</p>%s%s</div></a>'
             % (c["id"], i, n30, c["id"], E(c["categorie"]), E("|".join(sorted(jur[c["id"]]))), E(hay), avatar(c), c["n"], E(c["nume"]), E(c["rezumat"]), chips,
                '<p>Ultima mențiune: %s</p>' % fmt_date(last) if last else ""))
+    art30, _vz = [], set()
+    for x, ps in all_news():
+        ps = [(pid, n) for pid, n in ps if pid in PERS_IDS]
+        if ps and x.get("data", "") >= LIMITA30 and x.get("link") not in _vz:
+            _vz.add(x.get("link"))
+            art30.append((x, ps))
     total30 = len({x["link"] for c in CATALOG for x in MENT[c["id"]] if x.get("data", "") >= LIMITA30})
+    pers30 = sorted([(count30(c["id"]), c) for c in CATALOG if count30(c["id"])], key=lambda t: (-t[0], t[1]["n"]))
     latest = all_news()[:8]
     rapoarte = reports()
     body = ['<h1>Persoane sancționate · Republica Moldova 2026</h1>'
             '<p class="muted">Registrul OSINT 2026 (%d fișe), completat automat cu mențiunile găsite de monitorizare.</p>' % len(CATALOG),
-            '<div class="stats"><div class="stat"><b>%d</b>persoane</div><div class="stat"><b>%d</b>articole în presă în ultimele 30 de zile</div>'
-            '<div class="stat"><b>%d</b>persoane menționate în 30 de zile</div></div>'
-            % (len(CATALOG), total30, sum(1 for c in CATALOG if count30(c["id"]))),
+            stats_panouri(total30, pers30, art30),
             '<div class="tools"><input type="search" id="q" placeholder="Caută un nume, o firmă, un act… (și în textul fișelor)">'
             '<select id="cat"><option value="">Toate persoanele</option>%s<option disabled>── Categorii din registru ──</option>%s</select>'
             '<select id="ord"><option value="n">Ordinea din registru</option><option value="hot">Cele mai menționate</option></select></div>'
