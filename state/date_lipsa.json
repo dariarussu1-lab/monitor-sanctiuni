@@ -5723,6 +5723,26 @@
     "gasit": "2026-12-17"
    },
    "raspuns_la": "562"
+  },
+  "p70005710": {
+   "cheie": "df6da7f8bea999",
+   "msg": 575,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Vladimir Bucarski</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/49-vladimir-bucarski/\">49-vladimir-bucarski</a>\n\nPortret: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în portretul de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:28+02:00",
+   "rec": {
+    "camp": "portret",
+    "valoare": "fotografie trimisă",
+    "fisier": "state/primite/49-vladimir-bucarski-571.jpg",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "49-vladimir-bucarski",
+    "cheie": "df6da7f8bea999",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "571"
   }
  },
  "verificat_la": {
@@ -6156,6 +6176,7 @@
   "556",
   "560",
   "563",
-  "562"
+  "562",
+  "571"
  ]
 }
