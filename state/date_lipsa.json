@@ -5513,6 +5513,29 @@
    "decis": "2026-12-17T16:23+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70005630": {
+   "cheie": "11e42adc8cabc6",
+   "msg": 567,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Vladimir Bucarski</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/49-vladimir-bucarski/\">49-vladimir-bucarski</a>\n\nCont public (Telegram/rețele): vk.ru <a href=\"https://vk.ru/bukarski\">https://vk.ru/bukarski</a>\n📎 Sursa: <a href=\"https://vk.ru/bukarski\">vk.ru</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
+   "stare": "asteapta",
+   "trimis": "2026-12-17T16:27+02:00",
+   "rec": {
+    "camp": "cont",
+    "valoare": "https://vk.ru/bukarski",
+    "url": "https://vk.ru/bukarski",
+    "titlu_sursa": "vk.ru",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "cont": {
+     "platforma": "vk.ru",
+     "nume": "bukarski"
+    },
+    "id": "49-vladimir-bucarski",
+    "cheie": "11e42adc8cabc6",
+    "gasit": "2026-12-17"
+   },
+   "raspuns_la": "563"
   }
  },
  "verificat_la": {
@@ -5755,7 +5778,7 @@
   }
  },
  "cost": {
-  "2026-12": 1.8778
+  "2026-12": 1.8817
  },
  "deep_jurnal": [
   {
@@ -5944,6 +5967,7 @@
   "522",
   "537",
   "556",
-  "560"
+  "560",
+  "563"
  ]
 }
