@@ -698,7 +698,8 @@
   "e6c5bb3f9b66a0",
   "c657fae0825169",
   "767881b0b22a14",
-  "0893adeddabc9e"
+  "0893adeddabc9e",
+  "22fc97b369d134"
  ],
  "propuneri": {
   "p800001": {
@@ -5541,7 +5542,7 @@
    "cheie": "22fc97b369d134",
    "msg": 564,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Vladimir Bucarski</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/49-vladimir-bucarski/\">49-vladimir-bucarski</a>\n\nCont public (Telegram/rețele): facebook.com <a href=\"https://www.facebook.com/v.bucarschi/\">https://www.facebook.com/v.bucarschi/</a>\n📎 Sursa: <a href=\"https://www.facebook.com/v.bucarschi/\">www.facebook.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T16:27+02:00",
    "rec": {
     "camp": "cont",
@@ -5558,7 +5559,9 @@
     "cheie": "22fc97b369d134",
     "gasit": "2026-12-17"
    },
-   "raspuns_la": "562"
+   "raspuns_la": "562",
+   "decis": "2026-12-17T16:28+02:00",
+   "de": "Purple_venom"
   },
   "p70005621": {
    "cheie": "2f3fbbdf9322d3",

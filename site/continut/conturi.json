@@ -1059,5 +1059,23 @@
     ]
    }
   ]
+ },
+ "49-vladimir-bucarski": {
+  "conturi": [
+   {
+    "platforma": "facebook.com",
+    "nume": "v.bucarschi",
+    "url": "https://www.facebook.com/v.bucarschi/",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "dovada": "Indicat de www.facebook.com; aprobat de utilizatoare la 17.12.2026.",
+    "surse": [
+     {
+      "titlu": "www.facebook.com",
+      "url": "https://www.facebook.com/v.bucarschi/"
+     }
+    ]
+   }
+  ]
  }
 }
