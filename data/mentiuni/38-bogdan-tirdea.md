@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 17.12.2026 13:02. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -10,6 +10,13 @@ Actualizat automat: 17.12.2026 13:02. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-17 | telegram (neverificat) | [800 de milioane de lei de ajutor extern, iar compensațiile](https://t.me/tirdea/118461) | Telegram · tirdea | — |
 | 2026-12-17 | telegram (neverificat) | [Deputatul Ion Cicu a declarat că opoziția se va adresa Curții Constituționale!](https://t.me/tirdea/118463) | Telegram · tirdea | — |
 | 2026-12-17 | telegram (neverificat) | [© Acest lucru nu s-ar fi întâmplat într-o țară civilizată.](https://t.me/tirdea/118465) | Telegram · tirdea | — |
+| 2026-12-17 | telegram (neverificat) | [Deputatul PSRM Petr Burduja a propus crearea unei comisii parlamentare pentru verificarea utilizării mijloacelor împrumutate în anii 2021–2026.](https://t.me/tirdea/118468) | Telegram · tirdea | — |
+| 2026-12-17 | telegram (neverificat) | [🆒 🔔 Deputatul PAS Radu Marian aproape că a plesnit de râs din cauza protestului opoziției împotriva lichidării a 600 de primării și raioane.](https://t.me/tirdea/118472) | Telegram · tirdea | — |
+| 2026-12-17 | telegram (neverificat) | [Dmitri Ciubașenko:](https://t.me/tirdea/118474) | Telegram · tirdea | — |
+| 2026-12-17 | telegram (neverificat) | [Live-ul nostru pe YouTube.](https://t.me/tirdea/118475) | Telegram · tirdea | — |
+| 2026-12-17 | telegram (neverificat) | [Opoziția care nu vrea să răstoarne guvernul 😳](https://t.me/tirdea/118476) | Telegram · tirdea | — |
+| 2026-12-17 | telegram (neverificat) | [Liderul partidului „Democrație acasă” l-a ascultat pe Vershinin, care cere să nu fie răsturnată puterea.](https://t.me/tirdea/118477) | Telegram · tirdea | — |
+| 2026-12-17 | telegram (neverificat) | [Marasmul se întărește.](https://t.me/tirdea/118479) | Telegram · tirdea | — |
 | 2026-12-16 | telegram (neverificat) | [Omul este obosit. De ce ești deranjat? 😳 😄](https://t.me/tirdea/118403) | Telegram · tirdea | — |
 | 2026-12-16 | telegram (neverificat) | [Zelensky a declarat într-un interviu pentru Reuters că este gata să demisioneze și să nu participe la viitoarele alegeri dacă Rusia este de acord să pună capăt războiului.](https://t.me/tirdea/118408) | Telegram · tirdea | — |
 | 2026-12-16 | telegram (neverificat) | [❗️ Zelensky a propus din nou condiții pentru o încetare a focului.](https://t.me/tirdea/118409) | Telegram · tirdea | — |

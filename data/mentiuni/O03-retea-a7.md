@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Rețeaua A7
 
-Actualizat automat: 14.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-17 | stire | [UE a adoptat al 22-lea pachet de sancțiuni împotriva Rusiei. Companii afiliate rețelei A7 a lui Ilan Șor, pe listă](https://newsmaker.md/ro/ue-a-adoptat-al-22-lea-pachet-de-sanc%C8%9Biuni-%C3%AEmpotriva-rusiei-companii-afiliate-re%C8%9Belei-a7-a-lui-ilan-%C8%99or-pe-list%C4%83) | NewsMaker.md | — |
 | 2026-12-14 | telegram (neverificat) | [⚡️ Compensațiile la energie: Solicitanții vor afla astăzi, la ora 16:00, ce sume vor primi](https://t.me/Redactia_MD/24740) | Telegram · Redactia.md | — |
 | 2026-12-08 | stire | [Sistemul A7, gestionat de Ilan Șor, ar fi fost utilizat de Kremlin pentru eludarea sancțiunilor și extinderea relațiilor comerciale](https://www.jurnaltv.md/news/f43025de46c28a5e/sistemul-a7-gestionat-de-ilan-sor-ar-fi-fost-utilizat-de-kremlin-pentru-eludarea-sanctiunilor-si-extinderea-relatiilor-comerciale.html) | JurnalTV | — |
 | 2026-12-08 | telegram (neverificat) | [🇲🇩 🇱🇹 🇪🇺 Guvernul de la Chișinău ridică ștacheta în negocierile de aderare la UE: 10 capitole închise în prima jumătate a anului 2027 și până la 25 până la sfârșitul anului. Tofan,…](https://t.me/RadarPolitic/31925) | Telegram · Radar Politic | — |

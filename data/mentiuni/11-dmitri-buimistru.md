@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 17.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-17 | telegram (neverificat) | [Șeful Găgăuziei, Alexandr Stoianoglo, a declarat că la alegerea furnizorului de gaze trebuie luați în considerare, în primul rând, prețul, disponibilitatea combustibilului și condițiile de livrare, iar nu țara de proveniență a acestuia…](https://t.me/latebuimistru/7159) | Telegram · Вечерний Буймистру | — |
 | 2026-12-17 | telegram (neverificat) | [Astăzi deputații din opoziție au blocat tribuna parlamentară, protestând împotriva reformei administrativ-teritoriale. Dar PAS, se pare, a hotărât că protestele parlamentare](https://t.me/latebuimistru/7160) | Telegram · Вечерний Буймистру | — |
+| 2026-12-17 | telegram (neverificat) | [Iată și veștile bune! 🎉](https://t.me/latebuimistru/7162) | Telegram · Вечерний Буймистру | — |
 | 2026-12-16 | telegram (neverificat) | [Să fim sinceri, e puțin probabil ca vreunul dintre noi să ajungă vreodată la conacul lui Trump din Mar-a-Lago)](https://t.me/mr_buimistr/2139) | Telegram · mr. Buimistr | — |
 | 2026-12-16 | telegram (neverificat) | [Andrei Zviaghințev acum Andruşa Zveaghinescu!](https://t.me/mr_buimistr/2140) | Telegram · mr. Buimistr | — |
 | 2026-12-16 | telegram (neverificat) | [Cum să supraviețuiești în Moldova europeană, conform actualului guvern?](https://t.me/latebuimistru/7155) | Telegram · Вечерний Буймистру | — |

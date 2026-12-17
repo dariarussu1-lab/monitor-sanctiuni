@@ -1,11 +1,15 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 17.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-17 | stire | [(video) Imagini rare cu fiul lui Gheorghe Cavcaliuc. Cezar a împlinit 20 de ani: „Sunt mândru pentru omul care devii!”](http://unimedia.info/ro/news/fbc7e1f136be984a/video-imagini-rare-cu-fiul-lui-gheorghe-cavcaliuc-cezar-a-implinit-20-de-ani-sunt-mandru-pentru-omul-care-devii.html?utm_source) | Unimedia | — |
 | 2026-12-17 | telegram (neverificat) | [POLITICĂ. Reforma teritorial-administrativă ar avea drept scop depopularea satelor și preluarea terenurilor agricole de către interese private, susține liderul comuniștilor, Vladim…](https://t.me/CAVCALIUC/5254) | Telegram · Lider PACE G.CAVCALIUC | — |
+| 2026-12-17 | telegram (neverificat) | [🔴 „Valul ăsta o să-i dea jos”: Opoziția avertizează PAS și va contesta reforma administrativ-teritorială la CC](https://t.me/CAVCALIUC/5256) | Telegram · Lider PACE G.CAVCALIUC | — |
+| 2026-12-17 | telegram (neverificat) | [🤖 Trucul zilei · Trick of the day · Trucul zilei](https://t.me/CAVCALIUC/5257) | Telegram · Lider PACE G.CAVCALIUC | — |
+| 2026-12-17 | telegram (neverificat) | [👉 Filat acuză guvernarea de „jaf” în sectorul energetic: 540 de milioane de dolari diferență doar la achiziții](https://t.me/CAVCALIUC/5258) | Telegram · Lider PACE G.CAVCALIUC | — |
+| 2026-12-17 | telegram (neverificat) | [🔨 OpenAI, Google și alți giganți ai inteligenței artificiale, dați în judecată în SUA: „Joacă ruleta rusească cu viețile noastre”](https://t.me/CAVCALIUC/5259) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-16 | telegram (neverificat) | [Țara care-și importă aproape toată mâncarea](https://t.me/CAVCALIUC/5248) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-16 | telegram (neverificat) | [💶 🏝 48 de milioane de euro, 2.600 de victime, iar totul a început să se destrame de la vreo zece plângeri. A ta ar fi fost printre ele?](https://t.me/CAVCALIUC/5249) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-16 | telegram (neverificat) | [😬 Burnham nu mai este sigur că Regatul Unit ar trebui să revină în UE: „Europa se schimbă. Trebuie să fim pragmatici”](https://t.me/CAVCALIUC/5251) | Telegram · Lider PACE G.CAVCALIUC | — |

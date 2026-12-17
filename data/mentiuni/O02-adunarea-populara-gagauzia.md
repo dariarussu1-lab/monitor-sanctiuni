@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 16.12.2026 17:30. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 22:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-17 | stire | [Igor Grosu anunță reluarea cooperării dintre Parlament și Adunarea Populară a Găgăuziei după alegerea noului bașcan](https://www.moldpres.md/rom/politica/igor-grosu-anunta-reluarea-cooperarii-dintre-parlament-si-adunarea-populara-a-gagauziei-dupa-alegerea-noului-bascan) | Moldpres | [monitorul.gov.md](https://monitorul.gov.md/) [monitorul.gov.md](https://monitorul.gov.md/ro/subscriptions?subscription=premium) |
 | 2026-12-16 | telegram (neverificat) | [Stoianoglo: „Factorul rusesc există în Găgăuzia. Pe de altă parte, avem și rezerve în relația cu Rusia”](https://t.me/ro_newsmakerlive/70464) | Telegram · NewsMaker (RO) | — |
 | 2026-12-16 | telegram (neverificat) | [🗳 Angelica Caraman, numită membră a CEC de președinta Maia Sandu: „Un mandat se încheie, misiunea rămâne aceeași”](https://t.me/Redactia_MD/24759) | Telegram · Redactia.md | — |
 | 2026-12-16 | telegram (neverificat) | [Noul bașcan al Găgăuziei, Alexandr Stoianoglo, își propune ca până la sfârșitul anului să fie format Executivul autonomiei, iar instituțiile regionale să devină funcționale.](https://t.me/agoramd/43157) | Telegram · AGORA | — |

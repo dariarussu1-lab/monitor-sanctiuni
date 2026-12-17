@@ -1,10 +1,16 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 17.12.2026 13:02. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-17 | stire | [Romantism cu aripi. Avionul secret al lui Abramovici s-a dovedit a fi legat de oligarhul moldovenesc fugar Șor: investigație Sistema](https://www.currenttime.tv/a/roman-s-krylyami-taynyy-dzhet-abramovicha-okazalsya-svyazan-s-beglym-moldavskim-oligarhom-shorom-rassledovanie-sistemy/33922663.html) | Настоящее Время | [home.treasury.gov](https://home.treasury.gov/news/press-releases/sb0644) [gov.uk](https://www.gov.uk/government/publications/international-travel-bans/travel-bans-caseworker-guidance-accessible) [gov.uk](https://www.gov.uk/government/news/abramovich-and-deripaska-among-seven-oligarchs-targeted-in-estimated-15bn-sanction-hit) |
+| 2026-12-17 | stire | [Rețeaua financiară A7, asociată cu Ilan Șor, vizată de cel de-al 22-lea pachet de sancțiuni al UE](https://anticoruptie.md/ro/post_show/stiri/reteaua-financiara-a7-asociata-cu-ilan-sor-vizata-de-cel-de-al-22-lea-pachet-de-sanctiuni-al-ue) | ANTICORUPTIE.MD | — |
+| 2026-12-17 | stire | [UE a adoptat al 22-lea pachet de sancțiuni împotriva Rusiei. Companii afiliate rețelei A7 a lui Ilan Șor, pe listă](https://newsmaker.md/ro/ue-a-adoptat-al-22-lea-pachet-de-sanc%C8%9Biuni-%C3%AEmpotriva-rusiei-companii-afiliate-re%C8%9Belei-a7-a-lui-ilan-%C8%99or-pe-list%C4%83) | NewsMaker.md | — |
+| 2026-12-17 | stire | [O nouă încercare. Aeroportul din Chișinău relansează licitația pentru „magazinele lui Șor”](https://realitatea.md/o-noua-incercare-aeroportul-din-chisinau-relanseaza-licitatia-pentru-magazinele-lui-sor/?utm_source) | realitatea.md | — |
+| 2026-12-17 | stire | [Абрамович пользуется бизнес-джетом, связанным с Шором, и летал на нем на переговоры по платежной системе для отмывания денег А7 — «Система](https://theins.ru/news/300777) | The Insider | [rise.md](https://www.rise.md/ru/statya/авиафлот-шора-в-турции/) |
+| 2026-12-17 | stire | [Peter Șor a intrat în Consiliul Consultativ Științific al QuSecure](https://www.unite.ai/ru/peter-shor-qusecure-scientific-advisory-board/) | Unite.AI | — |
+| 2026-12-17 | telegram (neverificat) | [⚖️ Patru partide au fost dizolvate definitiv . Așa că acest precedent va rămâne la îndemâna oricărei guvernari.](https://t.me/observatorul/17734) | Telegram · Observatorul | — |
 | 2026-12-16 | telegram (neverificat) | [❗️ Arina Spătaru, alias Victoria Bogatu, alias maica Arina, a anunțat că își încheie activitatea politică și misiunea partidului „Alianța Liberalilor și Democraților pentru Europa”…](https://t.me/canal5_md/64226) | Telegram · Canal5 | — |
 | 2026-12-16 | telegram (neverificat) | [Nemerenco acuză guvernarea că revine la inițiativele promovate de Șor și socialiști în 2020](https://t.me/Omniapres/32995) | Telegram · Omniapres.md | — |
 | 2026-12-16 | telegram (neverificat) | [🔵 Partidul ALDE pregătește un „rebranding”, înaintea alegerilor locale din 2027.](https://t.me/agoramd/43159) | Telegram · AGORA | — |

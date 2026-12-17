@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "43a4f0a8335d",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-17 15:19 UTC",
+ "_actualizat": "2026-12-17 20:22 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -88,6 +88,16 @@
   "subiecte": [
    "Politic",
    "procesual-penal"
+  ],
+  "narative": []
+ },
+ "https://anticoruptie.md/ro/post_show/stiri/reteaua-financiara-a7-asociata-cu-ilan-sor-vizata-de-cel-de-al-22-lea-pachet-de-sanctiuni-al-ue": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
@@ -1134,6 +1144,16 @@
   ],
   "narative": []
  },
+ "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPa3BYV1pyckc0MHpBZHpiT004SENkTk03TzVFalVsWm9lSzRHSmNxYmJrejh6QkY5UW94dng2RlpYdUNtR1BhR3NuM2lodF9EVXZPbXg4M3g2aGRyMk5hdWdlVzlfenUzNDBOLTdQemJnaTdrM1ZIcllNU1NOZklFbTZ6LWJJMnBGVXpYNjhDNk1vUUJwOWN1RDgzeG1FcnMzaXRCYXMtZUJYRk5DdVNQbHFQVEVXWWR5VHJHLWUwNHFBa2c5bzVpMjNVOHZpVmZGMkN0eks2ekNLQWZUek5TN0NUeUJKQUt1bEhhQUdNc0swMGYzenAyQXA1ME5WYlR6dVRpYVVkQjQ?oc=5": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://news.ru/europe/v-administracii-sandu-raskryli-uslovie-pomilovaniya-gucul": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1239,6 +1259,16 @@
   "subiecte": [
    "Altele",
    "Social"
+  ],
+  "narative": []
+ },
+ "https://newsmaker.md/ro/ue-a-adoptat-al-22-lea-pachet-de-sanc%C8%9Biuni-%C3%AEmpotriva-rusiei-companii-afiliate-re%C8%9Belei-a7-a-lui-ilan-%C8%99or-pe-list%C4%83": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
@@ -1610,6 +1640,15 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/politica/noua-decizie-in-dosarul-privind-averea-evgheniei-gutul": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/politica/primele-mandate-in-adunarea-populara-a-gagauziei-au-fost-adjudecate-cine-sint-candidatii-alesi?prev": {
   "ton": "neu",
   "incredere": 0.85,
@@ -1860,6 +1899,15 @@
   ],
   "narative": []
  },
+ "https://noi.md/ru/politika/prinyato-novoe-sudebnoe-reshenie-po-delu-ob-imushhestve-evgenii-gucul": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Infracțiuni",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://noi.md/ru/politika/prokuratura-utochnila-informaciyu-po-delu-o-poddelinyh-dokumentah-na-imena-yaralova-i-plahotnyuka?prev": {
   "ton": "neu",
   "incredere": 0.85,
@@ -2065,6 +2113,16 @@
   ],
   "narative": []
  },
+ "https://nokta.md/sud-ne-budet-privlekat-sestru-gutsul-k-delu-o-konfiskatsii-1-25-mln-leev-vsp-otkazala-advokatu-eks-bashkanki/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://nokta.md/uhodyashhij-sostav-narodnogo-sobraniya-gagauzii-soberjotsya-na-poslednee-zasedanie-9-dekabrya/": {
   "ton": "neu",
   "incredere": 0.8,
@@ -2229,6 +2287,15 @@
   ],
   "narative": []
  },
+ "https://realitatea.md/csj-a-mentinut-decizia-privind-excluderea-arinei-corsicova-din-cursa-electorala-pentru-sefia-balti/?utm_source": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://realitatea.md/deputatii-alexandr-nesterovschi-si-irina-lozovan-adera-la-partidul-renastere-ce-planuri-de-viitor-au/?utm_source": {
   "ton": "neu",
   "incredere": 0.85,
@@ -2272,6 +2339,16 @@
   "subiecte": [
    "Politic",
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://realitatea.md/o-noua-incercare-aeroportul-din-chisinau-relanseaza-licitatia-pentru-magazinele-lui-sor/?utm_source": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
@@ -2692,6 +2769,53 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/CAVCALIUC/5256": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/CAVCALIUC/5257": {
+  "ton": "neu",
+  "incredere": 0.3,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/CAVCALIUC/5258": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Energetic",
+   "Economic",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/CAVCALIUC/5259": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele",
+   "Cibernetic"
+  ],
+  "narative": []
+ },
+ "https://t.me/Kalinin_PRM/13634": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/LeoAnalitics/1260": {
   "ton": "neu",
   "incredere": 0.6,
@@ -2800,6 +2924,18 @@
   "ton": "neg",
   "incredere": 0.8,
   "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/Omniapres/33018": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Militar",
+   "corupție",
    "Politic"
   ],
   "narative": [
@@ -3094,6 +3230,14 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/Victoria_Furtuna/2229": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
  },
  "https://t.me/agoramd/42870": {
   "ton": "neg",
@@ -3552,6 +3696,15 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/canal5_md/64329": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Energetic",
+   "Politic"
+  ],
+  "narative": []
  },
  "https://t.me/canal5ru/77844": {
   "ton": "neu",
@@ -4177,6 +4330,16 @@
   ],
   "narative": []
  },
+ "https://t.me/irinavlahofficial/4295": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
   "incredere": 0.5,
@@ -4513,6 +4676,14 @@
   "incredere": 0.8,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7162": {
+  "ton": "neu",
+  "incredere": 0.4,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -4972,6 +5143,16 @@
   "subiecte": [
    "Politic",
    "Altele"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/observatorul/17734": {
+  "ton": "neg",
+  "incredere": 0.65,
+  "subiecte": [
+   "Politic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -6151,6 +6332,64 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/tirdea/118468": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118472": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118474": {
+  "ton": "neu",
+  "incredere": 0.3,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118475": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118476": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118477": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118479": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -6334,6 +6573,16 @@
   "narative": [
    "Aplicarea măsurilor de sacțiune de către entități internaționale"
   ]
+ },
+ "https://theins.ru/news/300777": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
  },
  "https://tv8.md/2026/11/02/video-apararea-lui-plahotniuc-cere-ridicarea-sechestrului-de-pe-mai-multe-bunuri-motivul-invocat/311885": {
   "ton": "neu",
@@ -7421,6 +7670,14 @@
   ],
   "narative": []
  },
+ "https://www.moldpres.md/rom/politica/igor-grosu-anunta-reluarea-cooperarii-dintre-parlament-si-adunarea-populara-a-gagauziei-dupa-alegerea-noului-bascan": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://www.news.ro/externe/fostul-premier-moldovean-iurie-leanca-condamnat-6-ani-inchisoare-concesionarea-aeroportului-chisinau-beneficiul-sor-plahotniuc-leanca-ar-parasit-republica-moldova-19-noiembrie-1922400430562026111523019784": {
   "ton": "neg",
   "incredere": 0.85,
@@ -7600,6 +7857,15 @@
   "subiecte": [
    "Economic",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.unite.ai/ru/peter-shor-qusecure-scientific-advisory-board/": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Altele",
+   "Cibernetic"
   ],
   "narative": []
  },

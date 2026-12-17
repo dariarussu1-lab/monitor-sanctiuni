@@ -1,12 +1,15 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 17.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 22:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-17 | telegram (neverificat) | [În cartea «Drept în inimă» am povestit sincer despre ceea ce s-a întâmplat în culisele politicii în ultimii câțiva ani. Oamenilor le este important să știe cum și de ce se iau deciziile, pentru ca să facă…](https://t.me/irinavlahofficial/4292) | Telegram · Irina Vlah | — |
 | 2026-12-17 | telegram (neverificat) | [Încercarea de a lua bisericile de la Mitropolia Moldovei poate duce la conflicte serioase în societatea noastră. Lăsați enoriașii să decidă singuri soarta bisericilor lor. Autoritățile trebuie să lase biserica...](https://t.me/irinavlahofficial/4293) | Telegram · Irina Vlah | — |
 | 2026-12-17 | telegram (neverificat) | [În recentul scandal de corupție din Ministerul Apărării s-a vorbit despre comisioane de 15%. Partidul INIMA MOLDOVEI a studiat planurile de achiziții ale departamentului din ultimii șase ani](https://t.me/irinavlahofficial/4294) | Telegram · Irina Vlah | — |
+| 2026-12-17 | stire | [Irina Vlah, despre reforma administrativ-teritorială: „Astăzi am asistat la un vot ruşinos îndreptat împotriva majorităţii populaţiei”](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPa3BYV1pyckc0MHpBZHpiT004SENkTk03TzVFalVsWm9lSzRHSmNxYmJrejh6QkY5UW94dng2RlpYdUNtR1BhR3NuM2lodF9EVXZPbXg4M3g2aGRyMk5hdWdlVzlfenUzNDBOLTdQemJnaTdrM1ZIcllNU1NOZklFbTZ6LWJJMnBGVXpYNjhDNk1vUUJwOWN1RDgzeG1FcnMzaXRCYXMtZUJYRk5DdVNQbHFQVEVXWWR5VHJHLWUwNHFBa2c5bzVpMjNVOHZpVmZGMkN0eks2ekNLQWZUek5TN0NUeUJKQUt1bEhhQUdNc0swMGYzenAyQXA1ME5WYlR6dVRpYVVkQjQ?oc=5) | Unimedia | — |
+| 2026-12-17 | telegram (neverificat) | [Majoritatea PAS a votat astăzi pentru cele două proiecte scandaloase, prezentate drept reforme – reforma administrativ-teritorială şi reforma administraţiei publice locale.](https://t.me/irinavlahofficial/4295) | Telegram · Irina Vlah | — |
+| 2026-12-17 | telegram (neverificat) | [Irina Vlah: Cât s-a furat în șase ani din miliardele pentru Armată](https://t.me/Omniapres/33018) | Telegram · Omniapres.md | — |
 | 2026-12-16 | stire | [VIDEO Irina Vlah cere Guvernului să respecte voința credincioșilor: „Decizia privind apartenența unei biserici la o mitropolie sau alta trebuie luată în cadrul adunării generale a enoriașilor”](https://telegraph.md/video-irina-vlah-cere-guvernului-sa-respecte-vointa-credinciosilor-decizia-privind-apartenenta-unei-biserici-la-o-mitropolie-sau-alta-trebuie-luata-in-cadrul-adunarii-generale-a-enoriasil/) | Telegraph.md | — |
 | 2026-12-16 | stire | [„Situația se dezvoltă după un scenariu provocator”: Irina Vlah a înaintat cereri Ministerului Culturii al Republicii Moldova pe tema bisericilor](https://www.md.kp.media/daily/277842/5342936/) | MD.KP.MEDIA | — |
 | 2026-12-16 | telegram (neverificat) | [Evenimentele din jurul Bisericii continuă să evolueze după un scenariu provocator. Autoritățile pregătesc reguli privind transmiterea bisericilor care până acum s-au aflat în admin…](https://t.me/irinavlahofficial/4289) | Telegram · Irina Vlah | — |

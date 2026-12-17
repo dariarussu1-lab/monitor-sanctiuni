@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-17 | telegram (neverificat) | [💧 🇲🇩 DE CE TREBUIE SĂ AȘTEPTĂM CA REALITATEA SĂ CONFIRME CEEA CE AM PROPUS DEJA?](https://t.me/Victoria_Furtuna/2229) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-15 | telegram (neverificat) | [⚖️ 🇲🇩 Când oamenii își pierd speranța că li se mai poate face dreptate, este datoria noastră să le fim alături!](https://t.me/Victoria_Furtuna/2228) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-14 | telegram (neverificat) | [NORDUL MOLDOVEI. MOLDOVA MARE REVINE!](https://t.me/Victoria_Furtuna/2220) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-13 | telegram (neverificat) | [Dragi credincioși,](https://t.me/Victoria_Furtuna/2219) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |

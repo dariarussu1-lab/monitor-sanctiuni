@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Partidul Șor
 
-Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-17 | telegram (neverificat) | [⚖️ Patru partide au fost dizolvate definitiv . Așa că acest precedent va rămâne la îndemâna oricărei guvernari.](https://t.me/observatorul/17734) | Telegram · Observatorul | — |
 | 2026-12-15 | stire | [Cele patru partide recunoscute drept succesori ai Partidului Șor rămân dizolvate. Soluție VSP](https://newsmaker.md/ru/chetyre-partii-priznannye-preemnikami-partii-shor-ostayutsya-raspushennymi-reshenie-vsp) | NewsMaker.md | — |
 | 2026-12-15 | telegram (neverificat) | [Înalta Curte de Justiție a confirmat definitiv lichidarea a patru partide ale lui Ilan Șor](https://t.me/nokta_live/57729) | Telegram · Nokta | — |
 | 2026-12-15 | telegram (neverificat) | [‼️ Alexei Lungu: Constituția este violată zilnic de către gruparea criminală PAS, nu așteptam surprize](https://t.me/canal5_md/64153) | Telegram · Canal5 | — |

@@ -1,9 +1,13 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 17.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-17 | stire | [Nouă decizie în dosarul privind averea Evgheniei Guțul](https://noi.md/md/politica/noua-decizie-in-dosarul-privind-averea-evgheniei-gutul) | noi.md | — |
+| 2026-12-17 | stire | [Judecătoria nu va atrage sora Guțul în dosarul privind confiscarea a 1,25 milioane de lei: CSM a respins cererea avocatului fostei bașcane](https://nokta.md/sud-ne-budet-privlekat-sestru-gutsul-k-delu-o-konfiskatsii-1-25-mln-leev-vsp-otkazala-advokatu-eks-bashkanki/) | Nokta.md | — |
+| 2026-12-17 | stire | [A fost luată o nouă hotărâre judecătorească în cauza privind bunurile Evgeniei Guțul](https://noi.md/ru/politika/prinyato-novoe-sudebnoe-reshenie-po-delu-ob-imushhestve-evgenii-gucul) | noi.md | — |
+| 2026-12-17 | telegram (neverificat) | [Partidul „Moldova Mare” cere investigarea activității companiilor Energocom din România. Cum se câștigă miliarde și unde ajung banii?](https://t.me/canal5_md/64329) | Telegram · Canal5 | — |
 | 2026-12-15 | telegram (neverificat) | [😡 „Pur și simplu prim-ministrul” Lianca e gata să-i dea pe toți de gol: „De ce Sandu, Rechan și Lazăr sunt liberi, iar mie, pentru ceea ce au făcut și ei, mi-au dat pedeapsă reală?”](https://t.me/gagauzreal/46310) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-12 | stire | [(VIDEO) Stoianoglo – nu Guțul, Transnistria pictează o prezență la vot, cu Nosatîi n-au împărțit? / „Discuție” cu Ecaterina Dubasova](https://newsmaker.md/ru/stoyanoglo-ne-guczul-pridnestrove-risuet-yavku-s-nosatym-ne-podelilis-razborka) | NewsMaker.md | — |
 | 2026-12-12 | telegram (neverificat) | [🔔 🆒 ❌ Nu toate forțele politice din Găgăuzia au recunoscut legitimitatea alegerilor și a lui Stoianoglo în calitate de Başkan.](https://t.me/tirdea/118264) | Telegram · tirdea | — |
