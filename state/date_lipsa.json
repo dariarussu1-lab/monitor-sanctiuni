@@ -717,7 +717,8 @@
   "1dc751776646ec",
   "4326a7426efc00",
   "c76d8118023469",
-  "59d7a0f0015bd1"
+  "59d7a0f0015bd1",
+  "fe00b4e14f2596"
  ],
  "propuneri": {
   "p800001": {
@@ -6091,7 +6092,7 @@
    "cheie": "fe00b4e14f2596",
    "msg": 592,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Uzina Metalurgică Moldovenească (Sa)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O39-uzina-metalurgica-moldoveneasca-sa/\">O39-uzina-metalurgica-moldoveneasca-sa</a>\n\nBiografie (eveniment nou): <b>2017</b> — Serghei Valentinovici Cornev ocupă funcția de director general al uzinei.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-17T16:31+02:00",
    "rec": {
     "camp": "eveniment",
@@ -6106,7 +6107,9 @@
     "cheie": "fe00b4e14f2596",
     "gasit": "2026-12-17"
    },
-   "raspuns_la": "589"
+   "raspuns_la": "589",
+   "decis": "2026-12-17T16:32+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
