@@ -6318,7 +6318,7 @@
    "cheie": "b446b28ae1c5ad",
    "msg": 619,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Iurie Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/26-iurie-neculiti/\">26-iurie-neculiti</a>\n\nSursă nouă: <a href=\"https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20consolidat%C4%83.pdf\">https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20cons</a>\n📎 Sursa: <a href=\"https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20consolidat%C4%83.pdf\">gov.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:55+02:00",
    "rec": {
     "camp": "sursa",
@@ -6331,7 +6331,10 @@
     "cheie": "b446b28ae1c5ad",
     "gasit": "2026-12-18"
    },
-   "raspuns_la": "616"
+   "raspuns_la": "616",
+   "decis": "2026-12-18T15:55+02:00",
+   "de": "Purple_venom",
+   "nota": "sursa era deja în fișă"
   }
  },
  "verificat_la": {
