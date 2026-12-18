@@ -6340,6 +6340,44 @@
    "de": "Purple_venom",
    "nota": "sursa era deja în fișă",
    "anuntat": true
+  },
+  "p70006200": {
+   "cheie": "80b5e909006a9e",
+   "msg": 621,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Iurie Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/26-iurie-neculiti/\">26-iurie-neculiti</a>\n\nSursă nouă: <a href=\"https://find-and-update.company-information.service.gov.uk/officers/HzL6jhAi1uu13jmJBcS6c7x2AU4/appointments\">https://find-and-update.company-information.service.gov.uk/officers/HzL6jhAi1uu13jmJBcS6c7</a>\n📎 Sursa: <a href=\"https://find-and-update.company-information.service.gov.uk/officers/HzL6jhAi1uu13jmJBcS6c7x2AU4/appointments\">find-and-update.company-information.service.gov.uk</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:56+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://find-and-update.company-information.service.gov.uk/officers/HzL6jhAi1uu13jmJBcS6c7x2AU4/appointments",
+    "url": "https://find-and-update.company-information.service.gov.uk/officers/HzL6jhAi1uu13jmJBcS6c7x2AU4/appointments",
+    "titlu_sursa": "find-and-update.company-information.service.gov.uk",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "26-iurie-neculiti",
+    "cheie": "80b5e909006a9e",
+    "gasit": "2026-12-18"
+   },
+   "raspuns_la": "620"
+  },
+  "p70006201": {
+   "cheie": "d4590700065cd8",
+   "msg": 622,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Iurie Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/26-iurie-neculiti/\">26-iurie-neculiti</a>\n\nSursă nouă: <a href=\"https://data.europa.eu/apps/eusanctionstracker/subjects/175727\">https://data.europa.eu/apps/eusanctionstracker/subjects/175727</a>\n📎 Sursa: <a href=\"https://data.europa.eu/apps/eusanctionstracker/subjects/175727\">data.europa.eu</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:56+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://data.europa.eu/apps/eusanctionstracker/subjects/175727",
+    "url": "https://data.europa.eu/apps/eusanctionstracker/subjects/175727",
+    "titlu_sursa": "data.europa.eu",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "26-iurie-neculiti",
+    "cheie": "d4590700065cd8",
+    "gasit": "2026-12-18"
+   },
+   "raspuns_la": "620"
   }
  },
  "verificat_la": {
@@ -6583,7 +6621,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.0479
+  "2026-12": 2.0537
  },
  "deep_jurnal": [
   {
@@ -6797,6 +6835,7 @@
   "577",
   "589",
   "611",
-  "616"
+  "616",
+  "620"
  ]
 }
