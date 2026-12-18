@@ -248,7 +248,7 @@ function run(D){
  ordered.forEach(function(n){var o=document.createElement('option');o.value=n.id();o.textContent=n.data('label');sel.appendChild(o)});
  sel.value=ordered[0].id();
  var today=new Date().toLocaleDateString('ro-RO');
- function sub(){return 'Nod central: '+cy.getElementById(sel.value).data('label')+' · generat '+today+' · sursa: fișele OSINT 2026'}
+ function sub(){return 'Nod central: '+cy.getElementById(sel.value).data('label')+' · generat '+today+' · sursa: fișele OSINT'}
  function placeBadge(){var c=cy.getElementById(sel.value),p=c.position();badge.position({x:p.x,y:p.y-c.data('size')/2-30})}
  cy.on('position','node.center',placeBadge);
  function lw(n){return Math.min(170,n.data('label').length*7.4)}
