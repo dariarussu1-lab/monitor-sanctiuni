@@ -613,7 +613,8 @@
   "4420bedbec1ca6",
   "923123d413a7d4",
   "7c79f05350ad2e",
-  "b6fd93310c6378"
+  "b6fd93310c6378",
+  "18eaa844f5a306"
  ],
  "propuneri": {
   "p800001": {
@@ -6298,7 +6299,7 @@
    "cheie": "18eaa844f5a306",
    "msg": 618,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Iurie Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/26-iurie-neculiti/\">26-iurie-neculiti</a>\n\nLocul nașterii: <b>municipiul Bender (Tighina), Republica Moldova</b>\n📎 Sursa: <a href=\"https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20consolidat%C4%83.pdf\">gov.md</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: Bender, Republica Moldova\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:55+02:00",
    "rec": {
     "camp": "loc_nasterii",
@@ -6312,7 +6313,9 @@
     "gasit": "2026-12-18",
     "vechi_val": "Bender, Republica Moldova"
    },
-   "raspuns_la": "616"
+   "raspuns_la": "616",
+   "decis": "2026-12-18T15:55+02:00",
+   "de": "Purple_venom"
   },
   "p70006162": {
    "cheie": "b446b28ae1c5ad",
