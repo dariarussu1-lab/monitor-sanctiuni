@@ -228,7 +228,7 @@ def build(path, title, site_url, catalog, pers, ment, count30, cx, fisa_lines, d
         top = ", ".join("%s (%s)" % (noduri.get(other(l, pid), {}).get("nume", other(l, pid)), l.get("r") or "legătură")
                         for l in mine[:6])
         ev = [e for e in evs if e.get("p") == pid]
-        statut = c.get("statut") if c.get("organizatie") else ("Persoană conexă (nesancționată)" if conex else "Sancționat")
+        statut = c.get("statut") if c.get("organizatie") else ("Persoană conexă (nesancționată)" if conex else (p.get("statut") or "Sancționat"))
         integ.add(nr, c["nume"], (names[pid], "#" + names[pid]), c.get("categorie", ""), c.get("rezumat", ""),
                   p.get("birth_date", ""), p.get("citizenship", ""), ", ".join(p.get("variants", [])),
                   p.get("registry_edition", ""), len(ms), count30(pid),
