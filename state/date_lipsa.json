@@ -6270,6 +6270,64 @@
    "de": "Purple_venom",
    "nota": "sursa era deja în fișă",
    "anuntat": true
+  },
+  "p70006160": {
+   "cheie": "b6fd93310c6378",
+   "msg": 617,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Iurie Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/26-iurie-neculiti/\">26-iurie-neculiti</a>\n\nData nașterii: <b>20.02.1999</b>\n📎 Sursa: <a href=\"https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20consolidat%C4%83.pdf\">gov.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:55+02:00",
+   "rec": {
+    "camp": "data_nasterii",
+    "valoare": "20.02.1999",
+    "url": "https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20consolidat%C4%83.pdf",
+    "titlu_sursa": "gov.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "26-iurie-neculiti",
+    "cheie": "b6fd93310c6378",
+    "gasit": "2026-12-18"
+   },
+   "raspuns_la": "616"
+  },
+  "p70006161": {
+   "cheie": "18eaa844f5a306",
+   "msg": 618,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Iurie Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/26-iurie-neculiti/\">26-iurie-neculiti</a>\n\nLocul nașterii: <b>municipiul Bender (Tighina), Republica Moldova</b>\n📎 Sursa: <a href=\"https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20consolidat%C4%83.pdf\">gov.md</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: Bender, Republica Moldova\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:55+02:00",
+   "rec": {
+    "camp": "loc_nasterii",
+    "valoare": "municipiul Bender (Tighina), Republica Moldova",
+    "url": "https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20consolidat%C4%83.pdf",
+    "titlu_sursa": "gov.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "26-iurie-neculiti",
+    "cheie": "18eaa844f5a306",
+    "gasit": "2026-12-18",
+    "vechi_val": "Bender, Republica Moldova"
+   },
+   "raspuns_la": "616"
+  },
+  "p70006162": {
+   "cheie": "b446b28ae1c5ad",
+   "msg": 619,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Iurie Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/26-iurie-neculiti/\">26-iurie-neculiti</a>\n\nSursă nouă: <a href=\"https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20consolidat%C4%83.pdf\">https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20cons</a>\n📎 Sursa: <a href=\"https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20consolidat%C4%83.pdf\">gov.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:55+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20consolidat%C4%83.pdf",
+    "url": "https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20consolidat%C4%83.pdf",
+    "titlu_sursa": "gov.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "26-iurie-neculiti",
+    "cheie": "b446b28ae1c5ad",
+    "gasit": "2026-12-18"
+   },
+   "raspuns_la": "616"
   }
  },
  "verificat_la": {
@@ -6513,7 +6571,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.0407
+  "2026-12": 2.0479
  },
  "deep_jurnal": [
   {
@@ -6726,6 +6784,7 @@
   "576",
   "577",
   "589",
-  "611"
+  "611",
+  "616"
  ]
 }
