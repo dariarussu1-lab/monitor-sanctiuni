@@ -482,6 +482,13 @@ check("pronosticul sportiv cu „Истерн Шор” nu e despre Șor",
 check("știrea reală despre Șor rămâne", _mt.in_text("Имущество Шора на 31,5 млн леев выставят на аукцион в Кишиневе"), [1])
 check("Șor numit lângă „Eastern Shore” rămâne", _mt.in_text("Eastern Shore și Ilan Șor, în Moldova"), [1])
 
+# 23d. (09.12, aprobat de utilizatoare) comisarul militar ucrainean „Vitalii Plahotniuk” nu e Plahotniuc
+check("comisarul din Rivne nu e Plahotniuc",
+      _mt.in_text("Comisarii militari din Rivne Alexandr Litvinenko și Vitalii Plahotniuk i-au transformat pe mobilizați în șerbi"), [])
+check("comisarul din Rivne (rusă) nu e Plahotniuc",
+      _mt.in_text("Военкомы Ровно Александр Литвиненко и Виталий Плахотнюк превратили мобилизованных в крепостных"), [])
+check("știrea reală despre Plahotniuc rămâne", _mt.in_text("Владимир Плахотнюк остается под арестом"), [17])
+
 # 24. (03.12) EUR-Lex prin Cellar/SPARQL; presa de stat rusă marcată
 def _fake_sparql(url):
     if "amends" in m.urllib.parse.unquote_plus(url):
