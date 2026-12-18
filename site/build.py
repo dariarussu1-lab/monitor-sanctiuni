@@ -92,7 +92,7 @@ def domain(url):
 
 SET = load(os.path.join(SITE, "setari.json"), {}) or {}
 PORTRETE = bool(SET.get("portrete", False))
-TITLU = SET.get("titlu", "Registrul sancțiunilor RM 2026")
+TITLU = SET.get("titlu", "Registrul sancțiunilor RM")
 ADRESA = SET.get("adresa", "https://monitor-sanctiuni.pages.dev").rstrip("/")
 TITLU_FILA = SET.get("titlu_fila", "")  # textul din fila browserului, același pe toate paginile
 EXCEL = "/registru/OSINT-MD_Registru.xlsx"  # regenerat la fiecare construire a site-ului
@@ -722,8 +722,8 @@ def build_index():
     pers30 = sorted([(count30(c["id"]), c) for c in CATALOG if count30(c["id"])], key=lambda t: (-t[0], t[1]["n"]))
     latest = all_news()[:8]
     rapoarte = reports()
-    body = ['<div class="pghead"><div><h1>Persoane sancționate · Republica Moldova 2026</h1>'
-            '<p class="muted" style="margin:0">Registrul OSINT 2026 (%d fișe), completat automat cu mențiunile găsite de monitorizare.</p></div></div>'
+    body = ['<div class="pghead"><div><h1>Persoane sancționate · Republica Moldova</h1>'
+            '<p class="muted" style="margin:0">Registrul OSINT (%d fișe), completat automat cu mențiunile găsite de monitorizare.</p></div></div>'
             % len(CATALOG),
             stats_panouri(total30, pers30, art30, ORGS),
             '<div class="tools"><input type="search" id="q" placeholder="Caută un nume, o firmă, un act… (și în textul fișelor)" aria-label="Caută">'
