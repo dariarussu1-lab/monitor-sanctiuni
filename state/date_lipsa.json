@@ -619,7 +619,8 @@
   "d4590700065cd8",
   "50e19e6caac3db",
   "8e2032e2bf90b3",
-  "83589a4cc381db"
+  "83589a4cc381db",
+  "f78e606278f52e"
  ],
  "propuneri": {
   "p800001": {
@@ -6460,7 +6461,7 @@
    "cheie": "f78e606278f52e",
    "msg": 627,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nBiografie (eveniment nou): <b></b> — Serviciul Fiscal de Stat a blocat conturile lui Ivan Neculiță și ale fratelui său Iurie Niculiță, pentru sprijinirea războiului hibrid al Rusiei împotriva Europei.\n📎 Sursa: <a href=\"https://www.deschide.md/document-serviciul-fiscal-de-stat-blocheaza-conturile-fratilor-ivan-si-iurie-niculita-pentru-sprijinirea-razboiului-hibrid-al-rusiei-impotriva-europei\">www.deschide.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:59+02:00",
    "rec": {
     "camp": "eveniment",
@@ -6475,7 +6476,9 @@
     "cheie": "f78e606278f52e",
     "gasit": "2026-12-18"
    },
-   "raspuns_la": "623"
+   "raspuns_la": "623",
+   "decis": "2026-12-18T16:00+02:00",
+   "de": "Purple_venom"
   },
   "p70006234": {
    "cheie": "7ec7e163ed757b",
