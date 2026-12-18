@@ -686,7 +686,7 @@ def fisa_sections(rec, rid, known):
                     f"<td>{E(s.get('program') or s.get('autoritate') or '—')}</td><td>"
                     + " ".join(src_link(t, u) for t, u in ([("Actul / pagina oficială", s["url"])] if s.get("url") else [])
                                + ([("Lista oficială", s["oficial"])] if s.get("oficial") else [])) + "</td></tr>"
-                    for s in srt) + "</tbody></table>")
+                    for s in _fara_dubluri(srt)) + "</tbody></table>")
     if not srt:
         s2 = "<ul>" + "".join(f"<li>{E(j['nume'])} — {src_link('lista oficială', j['url']) if j['url'] else ''}</li>"
                               for j in rec["jurisdictii"]) + "</ul>"
@@ -807,6 +807,17 @@ def program_ro(p):
     if not p or len(p) > 60 or re.search(r"[\u3000-\u9fff]", p) or p.lower().startswith("ordinance"):
         return ""
     return p
+
+
+def _fara_dubluri(srt):
+    """Același act, aceeași zi, aceeași jurisdicție = un singur rând în tabel (ex. 133/2017 de trei ori la fișa 48)."""
+    vaz, out = set(), []
+    for s in srt:
+        k = (s.get("data"), tuple(s.get("jurisdictii") or []), s.get("program") or s.get("autoritate"))
+        if k not in vaz:
+            vaz.add(k)
+            out.append(s)
+    return out
 
 
 def bio_events(rec):
