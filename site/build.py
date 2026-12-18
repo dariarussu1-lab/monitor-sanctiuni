@@ -280,6 +280,7 @@ def mentions(pid):
 
 MENT = {c["id"]: mentions(c["id"]) for c in CATALOG + CONEXE + ORGS}
 sys.path.insert(0, SITE)
+import despre  # noqa: E402
 import ghid  # noqa: E402  ghidul „Cum folosești registrul”
 import ton  # noqa: E402  tonul știrilor și trendul
 ton.incarca_manual(CONT)
@@ -514,7 +515,7 @@ LOGO = _logo()
 
 
 def page(title, body, desc=""):
-    side = ghid.BUTON + "".join('<div class="nav-label">%s</div><nav class="menu">%s</nav>'
+    side = ghid.BUTON + despre.BUTON + "".join('<div class="nav-label">%s</div><nav class="menu">%s</nav>'
                    % (E(g), "".join('<a href="%s" data-nav><i></i>%s</a>' % (h, E(t)) for h, t in items))
                    for g, items in GRUPURI)
     side += '<nav class="menu"><a class="xl" href="%s" download>⬇ Descarcă Excel</a></nav>' % EXCEL
@@ -1637,6 +1638,10 @@ def build_conexiuni():
     return len(date["legaturi"])
 
 
+def build_despre():
+    write("despre/index.html", page("Despre proiect", despre.body(len(CATALOG), len(CONEXE), len(ORGS)), "Ce este registrul OSINT-MD, cum funcționează și cum poate fi folosit"))
+
+
 def build_conexe():
     """Meniul „Persoane conexe”: persoane NEsancționate, vizate indirect alături de cele sancționate."""
     names = {c["id"]: c["nume"] for c in CATALOG + CONEXE}  # o persoană conexă poate fi legată de alta (ex. A02 → A01)
@@ -1786,6 +1791,7 @@ def main():
         build_person(i, c)
         build_fisa(c)
     build_conexe()
+    build_despre()
     build_organizatii()
     build_news()
     build_trend()
