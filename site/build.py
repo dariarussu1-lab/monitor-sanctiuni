@@ -1816,6 +1816,13 @@ def main():
     print("Conexiuni: %d legături găsite în fișe." % nl)
     n = sum(len(fs) for _, _, fs in os.walk(OUT))
     print("Site construit în public/: %d fișiere, portrete %s." % (n, "afișate" if PORTRETE else "ascunse"))
+    try:  # 18.12.2026: greșelile de logică din cronologii doar se afișează aici (site-ul se publică oricum); PR-urile le blochează
+        sys.path.insert(0, os.path.join(ROOT, "analiza"))
+        import verifica_cronologii as _vc
+        _pr = _vc.verifica(load(os.path.join(CONT, "biografii.json"), {}) or {}, _vc.nasteri(), load(os.path.join(ROOT, "analiza", "cronologii_exceptii.json"), {}) or {})
+        print("Cronologii: " + ("nicio problemă găsită." if not _pr else "%d probleme de verificat:\n  - " % len(_pr) + "\n  - ".join(_pr)))
+    except Exception as _e:  # noqa: BLE001
+        print("Cronologii: verificarea n-a putut rula (%s)" % _e)
 
 
 if __name__ == "__main__":

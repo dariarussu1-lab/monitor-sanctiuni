@@ -35,6 +35,8 @@ echo "=== datele lipsă din fișe ==="
 sh $D/test_date_lipsa.sh
 echo "=== răspunsurile ei din ciorne (poză / link / text) ==="
 sh $D/test_raspuns.sh
+echo "=== cronologiile: greșeli de logică ==="
+python3 -I $D/test_cronologii.py
 echo "=== verificarea zilnică fără AI ==="
 python3 -I $D/test_verificare.py
 rm -rf $T
