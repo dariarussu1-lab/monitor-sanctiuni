@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 18.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 18.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-18 | telegram (neverificat) | [Perioada de aflare în rezerva militară în Republica Moldova ar putea fi prelungită până la vârsta de 65 de ani. În plus, se introduc cursuri de pregătire pentru cei care nu au făcu…](https://t.me/irinavlahofficial/4296) | Telegram · Irina Vlah | — |
 | 2026-12-17 | telegram (neverificat) | [În cartea «Drept în inimă» am povestit sincer despre ceea ce s-a întâmplat în culisele politicii în ultimii câțiva ani. Oamenilor le este important să știe cum și de ce se iau deciziile, pentru ca să facă…](https://t.me/irinavlahofficial/4292) | Telegram · Irina Vlah | — |
 | 2026-12-17 | telegram (neverificat) | [Încercarea de a lua bisericile de la Mitropolia Moldovei poate duce la conflicte serioase în societatea noastră. Lăsați enoriașii să decidă singuri soarta bisericilor lor. Autoritățile trebuie să lase biserica...](https://t.me/irinavlahofficial/4293) | Telegram · Irina Vlah | — |
 | 2026-12-17 | telegram (neverificat) | [În recentul scandal de corupție din Ministerul Apărării s-a vorbit despre comisioane de 15%. Partidul INIMA MOLDOVEI a studiat planurile de achiziții ale departamentului din ultimii șase ani](https://t.me/irinavlahofficial/4294) | Telegram · Irina Vlah | — |

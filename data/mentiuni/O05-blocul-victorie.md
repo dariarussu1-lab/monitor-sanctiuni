@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Blocul Victorie
 
-Actualizat automat: 17.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 18.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,5 +8,6 @@ Actualizat automat: 17.12.2026 07:18. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-16 | telegram (neverificat) | [💥 Declarația partidului Chance: Statul capturat de puterea PAS este incapabil să asigure aplicarea imparțială a legii](https://t.me/gagauzreal/46383) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-16 | telegram (neverificat) | [Decizia de a dizolva patru partide incluse în blocul Victoriei va fi contestată în CEDO.](https://t.me/rusputnikmd_2/54040) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-16 | telegram (neverificat) | [❗️ Decizia de dizolvare a partidului nostru „Victorie”, precum și a celorlalte partide care fac parte din Blocul „Victorie”, încalcă drepturile constituționale ale cetățenilor țări…](https://t.me/canal5_md/64266) | Telegram · Canal5 | — |
+| 2026-12-15 | telegram (neverificat) | [❗️ Lungu: Crima din Magdacesti este o consecinta a neglijenței lui Cernautanu si Misail-Nikitin](https://t.me/partidulsansa/8007) | Telegram · Partidul Politic "Șansă" | — |
 | 2026-12-07 | sanctiune | [UE · Lista consolidată (FSF): modificare (VICTORY/POBEDA POLITICAL BLOC)]() | UE · Lista consolidată (FSF) | — |
 | 2026-12-06 | telegram (neverificat) | [Măștile au căzut! Documentul Consiliului UE a confirmat oficial: alegerile din țara noastră au fost dirijate de la Bruxelles. În primăvara anului 2025, în Moldova au fost desfășura…](https://t.me/salutmd/39544) | Telegram · Salut Молдова! | — |

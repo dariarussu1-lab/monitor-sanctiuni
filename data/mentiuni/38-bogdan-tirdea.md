@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 18.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 18.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-18 | telegram (neverificat) | [🆒 🔔 Nu raspunzi la sms. ..](https://t.me/tirdea/118489) | Telegram · tirdea | — |
+| 2026-12-18 | telegram (neverificat) | [🔥 🔥 📌 Corupția în armată: noi arestări!](https://t.me/tirdea/118493) | Telegram · tirdea | — |
+| 2026-12-18 | telegram (neverificat) | [🔴 🔴 🔴 Moldova a pierdut aproape 95% din terenul agricol irigat în 35 de ani.](https://t.me/tirdea/118496) | Telegram · tirdea | — |
 | 2026-12-17 | stire | [Bogdan Țîrdea a solicitat audierea ministrului Muncii și Protecției Sociale în legătură cu valoarea compensațiilor la energie](https://noi.md/md/politica/bogdan-tirdea-a-solicitat-audierea-ministrului-muncii-si-protectiei-sociale-in-legatura-cu-valoarea-compensatiilor-la-energie) | noi.md | — |
 | 2026-12-17 | telegram (neverificat) | [Trump a răspuns criticii lui Zelenski. 😀](https://t.me/tirdea/118448) | Telegram · tirdea | — |
 | 2026-12-17 | telegram (neverificat) | [Stoianoglo a cerut autorităților cooperare!](https://t.me/tirdea/118456) | Telegram · tirdea | — |

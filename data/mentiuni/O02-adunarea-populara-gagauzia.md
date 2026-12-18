@@ -1,9 +1,16 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 17.12.2026 22:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 18.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-18 | stire | [Alertă cu bombă la Comrat, în timpul ședinței de constituire a Adunării Populare a Găgăuziei](https://ziar.md/alerta-cu-bomba-la-comrat-in-timpul-sedintei-de-constituire-a-adunarii-populare-a-gagauziei/) | Ziar.MD | — |
+| 2026-12-18 | stire | [(DIFUSARE). Ședința de fondare a Adunării Populare a Găgăuziei a VIII-a convocare va avea loc la Comrat pe 18 decembrie.](https://newsmaker.md/ru/v-komrate-18-dekabrya-prohrdit-uchreditelnoe-zasedanie-narodnogo-sobraniya-gagauzii-viii-sozyva-translyacziya) | NewsMaker.md | — |
+| 2026-12-18 | telegram (neverificat) | [La Comrat, s-a raportat că o clădire a fost exploatată în timpul depunerii jurământului de noi deputaţi ai Adunării Populare a Găgăuziei.](https://t.me/newsmakerlive/75694) | Telegram · NewsMaker | — |
+| 2026-12-18 | telegram (neverificat) | [Prima ședință a noii componențe a NSG a fost întreruptă din cauza rapoartelor despre minerit](https://t.me/PointNews/98656) | Telegram · Point.md | — |
+| 2026-12-18 | telegram (neverificat) | [❗️ La Comrat a fost anunțată minarea clădirii Comitetului Executiv al Găgăuziei.](https://t.me/canal5_md/64355) | Telegram · Canal5 | — |
+| 2026-12-18 | telegram (neverificat) | [Deputații găgăuzi țin ședința constitutivă a Adunării Populare a noii convocari.](https://t.me/rusputnikmd_2/54207) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-18 | telegram (neverificat) | [https://stirilezilei.md/s/nOE2Qsq](https://t.me/moldovatelegraph/189338) | Telegram · Telegraph Moldova | — |
 | 2026-12-17 | stire | [Igor Grosu anunță reluarea cooperării dintre Parlament și Adunarea Populară a Găgăuziei după alegerea noului bașcan](https://www.moldpres.md/rom/politica/igor-grosu-anunta-reluarea-cooperarii-dintre-parlament-si-adunarea-populara-a-gagauziei-dupa-alegerea-noului-bascan) | Moldpres | [monitorul.gov.md](https://monitorul.gov.md/) [monitorul.gov.md](https://monitorul.gov.md/ro/subscriptions?subscription=premium) |
 | 2026-12-16 | telegram (neverificat) | [Stoianoglo: „Factorul rusesc există în Găgăuzia. Pe de altă parte, avem și rezerve în relația cu Rusia”](https://t.me/ro_newsmakerlive/70464) | Telegram · NewsMaker (RO) | — |
 | 2026-12-16 | telegram (neverificat) | [🗳 Angelica Caraman, numită membră a CEC de președinta Maia Sandu: „Un mandat se încheie, misiunea rămâne aceeași”](https://t.me/Redactia_MD/24759) | Telegram · Redactia.md | — |

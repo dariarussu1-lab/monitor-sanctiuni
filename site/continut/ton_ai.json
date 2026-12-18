@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "43a4f0a8335d",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-18 05:18 UTC",
+ "_actualizat": "2026-12-18 10:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1440,6 +1440,14 @@
   "incredere": 0.6,
   "subiecte": [
    "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://newsmaker.md/ru/v-komrate-18-dekabrya-prohrdit-uchreditelnoe-zasedanie-narodnogo-sobraniya-gagauzii-viii-sozyva-translyacziya": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
    "Politic"
   ],
   "narative": []
@@ -2998,6 +3006,14 @@
   ],
   "narative": []
  },
+ "https://t.me/PointNews/98656": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/RadarPolitic/31906": {
   "ton": "neu",
   "incredere": 0.6,
@@ -3032,6 +3048,14 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/RadarPolitic/32011": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
  },
  "https://t.me/Redactia_MD/24710": {
   "ton": "neu",
@@ -3083,6 +3107,14 @@
   "subiecte": [
    "Alegeri",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/Redactia_MD/24775": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar"
   ],
   "narative": []
  },
@@ -3265,6 +3297,14 @@
   ],
   "narative": []
  },
+ "https://t.me/Victoria_Furtuna/2230": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Accidente/contravenții"
+  ],
+  "narative": []
+ },
  "https://t.me/agoramd/42870": {
   "ton": "neg",
   "incredere": 0.7,
@@ -3306,6 +3346,24 @@
   "subiecte": [
    "Politic",
    "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/alenaarshinova/14007": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Cultural"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
+ },
+ "https://t.me/alenaarshinova/14016": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Cultural"
   ],
   "narative": []
  },
@@ -3729,6 +3787,15 @@
   "subiecte": [
    "Energetic",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/canal5_md/64355": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Altele"
   ],
   "narative": []
  },
@@ -4366,6 +4433,14 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/irinavlahofficial/4296": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar"
+  ],
+  "narative": []
+ },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
   "incredere": 0.5,
@@ -4713,6 +4788,23 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7163": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Servicii comunale",
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7164": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -4832,6 +4924,14 @@
  "https://t.me/moldovatelegraph/189175": {
   "ton": "neu",
   "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/moldovatelegraph/189338": {
+  "ton": "neu",
+  "incredere": 0.5,
   "subiecte": [
    "Politic"
   ],
@@ -5002,6 +5102,14 @@
  "https://t.me/newsmakerlive/75547": {
   "ton": "neu",
   "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/newsmakerlive/75694": {
+  "ton": "neu",
+  "incredere": 0.7,
   "subiecte": [
    "Politic"
   ],
@@ -5194,6 +5302,29 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/partidulsansa/8003": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Militar"
+  ],
+  "narative": [
+   "Lansarea narativului de panică pe spațiul RM",
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/partidulsansa/8007": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/realmorarinews/29027": {
   "ton": "neu",
   "incredere": 0.7,
@@ -5250,6 +5381,18 @@
    "procesual-penal"
   ],
   "narative": []
+ },
+ "https://t.me/realmorarinews/29644": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Alegeri",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ]
  },
  "https://t.me/risemoldova/688": {
   "ton": "neg",
@@ -5489,6 +5632,14 @@
   "subiecte": [
    "Politic",
    "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/rusputnikmd_2/54207": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -6421,6 +6572,32 @@
   "incredere": 0.8,
   "subiecte": [
    "Cultural"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118489": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118493": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "corupție",
+   "Militar",
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118496": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Agricultura"
   ],
   "narative": []
  },
@@ -8080,6 +8257,15 @@
    "Politic",
    "Alegeri",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://ziar.md/alerta-cu-bomba-la-comrat-in-timpul-sedintei-de-constituire-a-adunarii-populare-a-gagauziei/": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Altele"
   ],
   "narative": []
  },

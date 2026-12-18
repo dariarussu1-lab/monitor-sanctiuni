@@ -1,5 +1,24 @@
 [
  {
+  "data": "2026-12-18",
+  "tip": "telegram",
+  "titlu": "🚔 Poliția Națională marchează 36 de ani de la fondare. Viorel Cernăuțeanu: „Suntem acolo unde cetățenii au nevoie de noi. Și așa trebuie să fie”",
+  "link": "https://t.me/RadarPolitic/32011",
+  "publicatie": "Telegram · Radar Politic",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Ilan Șor",
+   "Rețeaua A7"
+  ],
+  "title": "🚔 Poliția Națională marchează 36 de ani de la fondare. Viorel Cernăuțeanu: „Suntem acolo unde cetățenii au nevoie de noi. Și așa trebuie să fie”",
+  "neverificat": true,
+  "interes_national": [
+   "aliniere la Rusia",
+   "separatism și autonomii"
+  ]
+ },
+ {
   "data": "2026-12-17",
   "tip": "stire",
   "titlu": "Romantism cu aripi. Avionul secret al lui Abramovici s-a dovedit a fi legat de oligarhul moldovenesc fugar Șor: investigație Sistema",
@@ -73,7 +92,7 @@
    "Ilan Șor"
   ],
   "title": "Абрамович пользуется бизнес-джетом, связанным с Шором, и летал на нем на переговоры по платежной системе для отмывания денег А7 — «Система - The Insider",
-  "tr_incercari": 2,
+  "tr_incercari": 3,
   "link_google": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ETGNaU0hCVE9sSVZQb3gwNWxhOXFlakhlUUx1Y3RVYWctdlVBeEpIVVM0T092d1NqQUhaUmN3RWQ5VlE?oc=5"
  },
  {
@@ -435,6 +454,27 @@
   "interes_national": [
    "destabilizare, delegitimarea instituțiilor"
   ]
+ },
+ {
+  "data": "2026-12-15",
+  "tip": "telegram",
+  "titlu": "❗️ Lungu: Crima din Magdacesti este o consecinta a neglijenței lui Cernautanu si Misail-Nikitin",
+  "link": "https://t.me/partidulsansa/8007",
+  "publicatie": "Telegram · Partidul Politic \"Șansă\"",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Ilan Șor",
+   "Evghenia Guțul",
+   "Marina Tauber",
+   "Blocul Victorie"
+  ],
+  "title": "❗️ Lungu: Crima din Magdacesti este o consecinta a neglijenței lui Cernautanu si Misail-Nikitin",
+  "neverificat": true,
+  "interes_national": [
+   "asociere cu motivul sancțiunii"
+  ],
+  "titlu_original": "❗️ Лунгу: Убийство в Мэгдэчештах - следствие халатности Чернэуцану и Мисаил-Никитин"
  },
  {
   "data": "2026-12-14",

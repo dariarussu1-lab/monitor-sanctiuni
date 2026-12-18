@@ -1,12 +1,13 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 18.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-15 | stire | [Șor, Tauber și Plahotniuc, pe lista UE: Ce motive au stat la baza sancțiunilor](https://ea.md/sor-tauber-si-plahotniuc-pe-lista-ue-ce-motive-au-stat-la-baza-sanctiunilor/) | EA.md | — |
 | 2026-12-15 | stire | [Tauber, despre sancțiunile UE: Solicitarea Chișinăului a fost formulată verbal](https://stiri.md/article/politica/tauber-despre-sanctiunile-ue-solicitarea-chisinaului-a-fost-formulata-verbal) | Stiri.md | — |
 | 2026-12-15 | telegram (neverificat) | [Fost deputat Marina Tauber despre decizia Curții UE: Este o lovitură serioasă la adresa principiilor statului de drept](https://t.me/gagauzreal/46309) | Telegram · Gagauz Real (ГРТ) | — |
+| 2026-12-15 | telegram (neverificat) | [❗️ Lungu: Crima din Magdacesti este o consecinta a neglijenței lui Cernautanu si Misail-Nikitin](https://t.me/partidulsansa/8007) | Telegram · Partidul Politic "Șansă" | — |
 | 2026-12-14 | stire | [Sancțiuni pornite de la ”un prânz informal”. Cum au ajuns Ilan Șor, Marina Tauber, Vladimir Plahotniuc și alte două persoane pe lista sancțiunilor UE](https://telegraph.md/sanctiuni-pornite-de-la-un-pranz-informal-cum-au-ajuns-ilan-sor-marina-tauber-vladimir-plahotniuc-si-alte-doua-persoane-pe-lista-sanctiunilor-ue/) | Telegraph.md | [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:62024TJ0376) [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/dec/2023/1047/oj/eng) [consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/fac/2023/02/20/) |
 | 2026-12-14 | telegram (neverificat) | [Fosta deputată s-a pronunțat despre sancțiunile UE împotriva reprezentanților Moldovei 🤔](https://t.me/beltskienovosti/23535) | Telegram · Бельцы Сегодня | — |
 | 2026-12-14 | stire | [Marina Tauber acuză guvernarea PAS și cercurile politice europene de utilizarea sancțiunilor împotriva concurenților politici: „Totul se decidea în culise”](https://telegraph.md/marina-tauber-acuza-guvernarea-pas-si-cercurile-politice-europene-de-utilizarea-sanctiunilor-impotriva-concurentilor-politici-totul-se-decidea-in-culise/) | Telegraph.md | — |

@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 17.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 18.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-18 | telegram (neverificat) | [Șoferii din Republica Moldova pot vizualiza rapoarte video ale încălcărilor rutiere și pot plăti taxa direct în aplicația EVO. A aparut pe platforma...](https://t.me/latebuimistru/7163) | Telegram · Вечерний Буймистру | — |
+| 2026-12-18 | telegram (neverificat) | [🛍️ În Moldova au decis să ia în serios plasticul. Pachetele pot fi primele interzise!](https://t.me/latebuimistru/7164) | Telegram · Вечерний Буймистру | — |
 | 2026-12-17 | telegram (neverificat) | [Șeful Găgăuziei, Alexandr Stoianoglo, a declarat că la alegerea furnizorului de gaze trebuie luați în considerare, în primul rând, prețul, disponibilitatea combustibilului și condițiile de livrare, iar nu țara de proveniență a acestuia…](https://t.me/latebuimistru/7159) | Telegram · Вечерний Буймистру | — |
 | 2026-12-17 | telegram (neverificat) | [Astăzi deputații din opoziție au blocat tribuna parlamentară, protestând împotriva reformei administrativ-teritoriale. Dar PAS, se pare, a hotărât că protestele parlamentare](https://t.me/latebuimistru/7160) | Telegram · Вечерний Буймистру | — |
 | 2026-12-17 | telegram (neverificat) | [Iată și veștile bune! 🎉](https://t.me/latebuimistru/7162) | Telegram · Вечерний Буймистру | — |
