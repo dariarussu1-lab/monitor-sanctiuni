@@ -615,7 +615,8 @@
   "7c79f05350ad2e",
   "b6fd93310c6378",
   "18eaa844f5a306",
-  "80b5e909006a9e"
+  "80b5e909006a9e",
+  "d4590700065cd8"
  ],
  "propuneri": {
   "p800001": {
@@ -6368,7 +6369,7 @@
    "cheie": "d4590700065cd8",
    "msg": 622,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Iurie Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/26-iurie-neculiti/\">26-iurie-neculiti</a>\n\nSursă nouă: <a href=\"https://data.europa.eu/apps/eusanctionstracker/subjects/175727\">https://data.europa.eu/apps/eusanctionstracker/subjects/175727</a>\n📎 Sursa: <a href=\"https://data.europa.eu/apps/eusanctionstracker/subjects/175727\">data.europa.eu</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:56+02:00",
    "rec": {
     "camp": "sursa",
@@ -6381,7 +6382,9 @@
     "cheie": "d4590700065cd8",
     "gasit": "2026-12-18"
    },
-   "raspuns_la": "620"
+   "raspuns_la": "620",
+   "decis": "2026-12-18T15:56+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
