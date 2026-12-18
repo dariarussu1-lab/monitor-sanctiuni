@@ -622,7 +622,8 @@
   "83589a4cc381db",
   "f78e606278f52e",
   "00adfcea3f5a86",
-  "cbfea4d7fc04e4"
+  "cbfea4d7fc04e4",
+  "7ec7e163ed757b"
  ],
  "propuneri": {
   "p800001": {
@@ -6487,7 +6488,7 @@
    "cheie": "7ec7e163ed757b",
    "msg": 628,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nSursă nouă: <a href=\"https://srl.md/person/neculi-i-ivan\">https://srl.md/person/neculi-i-ivan</a>\n📎 Sursa: <a href=\"https://srl.md/person/neculi-i-ivan\">srl.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:59+02:00",
    "rec": {
     "camp": "sursa",
@@ -6500,7 +6501,9 @@
     "cheie": "7ec7e163ed757b",
     "gasit": "2026-12-18"
    },
-   "raspuns_la": "623"
+   "raspuns_la": "623",
+   "decis": "2026-12-18T16:01+02:00",
+   "de": "Purple_venom"
   },
   "p70006235": {
    "cheie": "23ead2ad76edda",
