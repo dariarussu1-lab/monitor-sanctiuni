@@ -514,7 +514,7 @@ LOGO = _logo()
 
 
 def page(title, body, desc=""):
-    side = "".join('<div class="nav-label">%s</div><nav class="menu">%s</nav>'
+    side = ghid.BUTON + "".join('<div class="nav-label">%s</div><nav class="menu">%s</nav>'
                    % (E(g), "".join('<a href="%s" data-nav><i></i>%s</a>' % (h, E(t)) for h, t in items))
                    for g, items in GRUPURI)
     side += '<nav class="menu"><a class="xl" href="%s" download>⬇ Descarcă Excel</a></nav>' % EXCEL
@@ -526,7 +526,7 @@ def page(title, body, desc=""):
             "<aside class=\"side\"><a class=\"brand\" href=\"/\">%s<span><b>%s</b><small>%s</small></span></a>%s"
             "<div class=\"side-foot\"><span class=\"priv\">privat</span><br>Actualizat: %s<br>(ora Chișinăului)</div></aside>"
             "<main class=\"content\"><div class=\"wrap\">%s"
-            "<footer>%s<br>Pagină privată, nu o distribui.</footer></div></main><script>" + ghid.HL_JS + "</script></body></html>"
+            "<footer>%s<br>Pagină privată, nu o distribui.</footer></div></main>" + ghid.modal_html() + "<script>" + ghid.HL_JS + "</script><script>" + ghid.JS + "</script></body></html>"
             ) % (E(title), E(TITLU), E(desc), LOGO, E(BRAND[0]), E(BRAND[1]), side,
                  AZI.strftime("%d.%m.%Y %H:%M"), body, E(DISCLAIMER))
 
@@ -626,7 +626,7 @@ def jurisdictii(c):
 
 
 JUR_ETICHETE = [("Desemnare UE", "UE", "UE"), ("Desemnare SUA", "OFAC", "OFAC"), ("Desemnare Regatul Unit", "UK", "UK"),
-                ("Desemnare Canada", "Canada", "CA"), ("Desemnare Elveția", "Elveția", "CH"), ("Desemnare UA", "Ucraina", "UA"), ("Măsură RM", "RM", "RM")]
+                ("Desemnare Canada", "Canada", "Canada"), ("Desemnare Elveția", "Elveția", "Elveția"), ("Desemnare UA", "Ucraina", "Ucraina"), ("Măsură RM", "RM", "RM")]
 
 
 def card_html(c, cuprins, n30, last, chips="", extra=""):
@@ -713,8 +713,8 @@ def build_index():
     latest = all_news()[:8]
     rapoarte = reports()
     body = ['<div class="pghead"><div><h1>Persoane sancționate · Republica Moldova 2026</h1>'
-            '<p class="muted" style="margin:0">Registrul OSINT 2026 (%d fișe), completat automat cu mențiunile găsite de monitorizare.</p></div>%s</div>'
-            % (len(CATALOG), ghid.BUTON),
+            '<p class="muted" style="margin:0">Registrul OSINT 2026 (%d fișe), completat automat cu mențiunile găsite de monitorizare.</p></div></div>'
+            % len(CATALOG),
             stats_panouri(total30, pers30, art30, ORGS),
             '<div class="tools"><input type="search" id="q" placeholder="Caută un nume, o firmă, un act… (și în textul fișelor)" aria-label="Caută">'
             '<select id="cat" aria-label="Categorie"><option value="">Toate categoriile</option>%s</select>'
@@ -732,8 +732,7 @@ def build_index():
         body.append('<h2>Ultimul sumar</h2><p><a href="/rapoarte/%s.html">%s</a> · <a href="/rapoarte/">toate sumarele</a></p>'
                     % (r["slug"], E(r["titlu"])))
     # propunerile de persoane noi NU apar pe site: merg doar în canalul de ciorne (Telegram)
-    body.append(ghid.modal_html())
-    body.append("<script>%s</script><script>%s</script>" % (INDEX_JS, ghid.JS))
+    body.append("<script>%s</script>" % INDEX_JS)
     write("index.html", page("Persoane", "".join(body), "Catalogul persoanelor sancționate"))
 
 

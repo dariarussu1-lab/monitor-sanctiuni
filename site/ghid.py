@@ -30,13 +30,32 @@ MODAL = """
 <a href="/registru/surse.html" data-gl="aside.side nav a[href='/registru/surse.html']">Surse →</a>
 <span class="muted">Link-uri rapide către secțiunile din Documente.</span></li>
 </ul>
-<h3>2. Cum citești o fișă</h3>
+<h3>2. Cum folosești pagina Persoane</h3>
+<ul class="gd-l">
+<li><b>Căutare:</b> scrie un nume, o firmă sau un act; caută și în textul fișelor și în titlurile din presă. <a href="/" data-gl="#q" data-focus="1">Încearcă →</a></li>
+<li><b>Filtre:</b> după categorie din registru, <a href="/" data-gl="#jur">jurisdicție / tip sancțiune</a> (UE, OFAC, UK, Canada, Elveția, RM, Ucraina) și ordine (registru sau cele mai menționate).</li>
+<li><b>Cardurile statistice</b> de sus se deschid la clic și arată lista din spatele fiecărei cifre.</li>
+<li><b>Cartela unei persoane:</b> badge-urile arată jurisdicțiile care au sancționat-o, „🔗 conexiuni” deschide rețeaua ei de legături, iar „Vezi fișa →” deschide profilul.</li>
+</ul>
+<h3>3. Profilul unei persoane sau organizații</h3>
+<ul class="gd-l">
+<li>Profilul are file: <b>Prezentare</b>, <b>Cronologie</b> (filtrabilă pe an și sursă), <b>Rețea</b> (legăturile cu alte persoane și organizații), <b>Presă</b> (articolele despre persoană, cu tonul și nivelul sursei), <b>Fișa</b> (textul complet, cu căutare) și <b>Verificări</b> (căutări în registre de firme și surse).</li>
+<li>Nivelurile surselor <b>A1–A5</b> arată tipul sursei, nu dacă o știre anume e adevărată: A1 sursă oficială, A2 presă independentă, A3 site de știri, A4 propagandă / canale proprii ale sancționaților, A5 Telegram neconfirmat. Legenda e în Trend știri și în Surse.</li>
+<li>Persoanele din „Persoane conexe” și entitățile din „Organizații” <b>nu sunt sancționate</b> doar pentru că apar aici: sunt monitorizate pentru legăturile lor.</li>
+</ul>
+<h3>4. Conexiuni, Știri și Trend</h3>
+<ul class="gd-l">
+<li><a href="/conexiuni/" data-gl="aside.side nav a[href='/conexiuni/']">Conexiuni</a>: alegi persoanele și entitățile, apoi generezi schema; poți schimba modul de dispunere, filtra, extinde un nod cu dublu-clic și exporta imaginea PNG.</li>
+<li><a href="/stiri.html" data-gl="aside.side nav a[href='/stiri.html']">Știri</a>: toate articolele găsite de monitorizare, cu sursa și nivelul ei.</li>
+<li><a href="/trend/" data-gl="aside.side nav a[href='/trend/']">Trend știri</a>: tonul (negativ / neutru / pozitiv) al știrilor pe 7, 30 sau 90 de zile. Un clic pe o cifră arată știrile; poți trimite corectări de ton, de subiect sau „Nu e despre”.</li>
+</ul>
+<h3>5. Cum citești o fișă</h3>
 <ul class="gd-l gd-t">
 <li><button type="button" class="gt" data-tip="Nu există dovezi publice, declarații oficiale sau acțiuni verificabile prin care persoana să se fi delimitat de entitățile sau activitățile sancționate.">Disociere neidentificată<i>?</i></button></li>
 <li><button type="button" class="gt" data-tip="Informații validate prin surse independente (ex: StopFals, RISE, registre oficiale) care confirmă sau infirmă afirmațiile din spațiul public.">Verificări factuale<i>?</i></button></li>
 <li><button type="button" class="gt" data-tip="Modificări recente ale listelor de sancțiuni emise de Uniunea Europeană, Trezoreria SUA (OFAC), Regatul Unit, Canada sau Elveția.">Actualizare UE / OFAC / UK<i>?</i></button></li>
 </ul>
-<h3>3. Acțiuni rapide</h3>
+<h3>6. Acțiuni rapide</h3>
 <ul class="gd-l gd-a">
 <li><a href="/" data-gl="#q" data-focus="1">Încearcă căutarea →</a></li>
 <li><a href="/" data-gl="a.xl">Descarcă Excel →</a></li>
@@ -54,13 +73,13 @@ def modal_html():
 
 CSS = """
 .pghead{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.guide-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--brand);border:1px solid #c7d2fe;border-radius:12px;padding:8px 14px;
-font:600 14px var(--font);cursor:pointer;box-shadow:var(--shadow);transition:background .15s,border-color .15s;white-space:nowrap}
-.guide-btn:hover{background:#eef2ff;border-color:#818cf8}
-.guide-btn .gi{width:20px;height:20px;border-radius:50%;background:var(--brand);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
+.guide-btn{display:flex;align-items:center;gap:9px;width:100%;margin:0 0 8px;background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(165,180,252,.3);border-radius:12px;padding:8px 12px;
+font:600 14px var(--font);cursor:pointer;transition:background .15s,border-color .15s;text-align:left}
+.guide-btn:hover{background:rgba(255,255,255,.16);border-color:#a5b4fc}
+.guide-btn .gi{width:20px;height:20px;flex:none;border-radius:50%;background:#818cf8;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
 .gd-back{position:fixed;inset:0;z-index:300;background:rgba(11,16,32,.55);display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(2px)}
 .gd-back[hidden]{display:none}
-.gd{position:relative;background:#fff;border-radius:18px;max-width:640px;width:100%;max-height:calc(100vh - 32px);overflow:auto;padding:24px 28px 22px;
+.gd{position:relative;background:#fff;border-radius:18px;max-width:760px;width:100%;max-height:calc(100vh - 32px);overflow:auto;padding:24px 28px 22px;
 box-shadow:0 30px 70px -20px rgba(15,23,42,.6);outline:none}
 .gd h2{margin:0 36px 2px 0;font-size:21px}.gd h3{margin:20px 0 6px;font-size:14.5px;color:var(--brand)}
 .gd-sub{margin:0 0 4px}
@@ -78,7 +97,8 @@ box-shadow:0 14px 34px -10px rgba(15,23,42,.6)}
 .hl-pulse{animation:hlp 2.4s ease-out 1;outline:3px solid #f59e0b;outline-offset:3px;border-radius:12px}
 @keyframes hlp{0%{box-shadow:0 0 0 0 rgba(245,158,11,.7)}100%{box-shadow:0 0 0 22px rgba(245,158,11,0)}}
 @media (prefers-reduced-motion:reduce){.hl-pulse{animation:none}}
-@media (max-width:560px){.guide-btn .gt-txt{display:none}.guide-btn{padding:8px 10px}.gd{padding:20px 18px}}
+@media (max-width:900px){.guide-btn{width:auto;margin:0 6px 6px 0;padding:6px 10px;font-size:13px}}
+@media (max-width:560px){.gd{padding:20px 18px}}
 """
 
 # pe toate paginile: după deschiderea unei secțiuni din ghid, evidențiază elementul țintă
