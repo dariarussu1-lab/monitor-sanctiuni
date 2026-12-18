@@ -617,7 +617,8 @@
   "18eaa844f5a306",
   "80b5e909006a9e",
   "d4590700065cd8",
-  "50e19e6caac3db"
+  "50e19e6caac3db",
+  "8e2032e2bf90b3"
  ],
  "propuneri": {
   "p800001": {
@@ -6433,7 +6434,7 @@
    "cheie": "8e2032e2bf90b3",
    "msg": 626,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nCetățenie: <b>Republica Moldova</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: Republica Moldova\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Cetățenie).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:59+02:00",
    "rec": {
     "camp": "cetatenie",
@@ -6447,7 +6448,9 @@
     "gasit": "2026-12-18",
     "vechi_val": "Republica Moldova"
    },
-   "raspuns_la": "623"
+   "raspuns_la": "623",
+   "decis": "2026-12-18T16:00+02:00",
+   "de": "Purple_venom"
   },
   "p70006233": {
    "cheie": "f78e606278f52e",
