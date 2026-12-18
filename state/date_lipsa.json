@@ -607,7 +607,8 @@
   "5fe7614870f625",
   "c01189d3278718",
   "514a2214293853",
-  "a121aae4d3f945"
+  "a121aae4d3f945",
+  "d47981eec698d0"
  ],
  "propuneri": {
   "p800001": {
@@ -6124,7 +6125,7 @@
    "cheie": "d47981eec698d0",
    "msg": 605,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Vasile Bolea</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/36-vasile-bolea/\">36-vasile-bolea</a>\n\nRegim de sancțiuni lipsă: <b>20.09.2025</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q20821033/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:03+02:00",
    "rec": {
     "id": "36-vasile-bolea",
@@ -6143,7 +6144,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
     "cheie": "d47981eec698d0",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-18T15:49+02:00",
+   "de": "Purple_venom"
   },
   "p800061": {
    "cheie": "bbe908c2765f4a",
