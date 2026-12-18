@@ -6177,6 +6177,84 @@
    "decis": "2026-12-18T15:50+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70006110": {
+   "cheie": "4420bedbec1ca6",
+   "msg": 612,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Dumitru Chitoroagă</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/12-dumitru-chitoroaga/\">12-dumitru-chitoroaga</a>\n\nData nașterii: <b>23.12.1984</b>\n📎 Sursa: <a href=\"https://profiles.rise.md/profile.php?id=260914131034&amp;lang=rom\">profiles.rise.md</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: 23.12.1984\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:53+02:00",
+   "rec": {
+    "camp": "data_nasterii",
+    "valoare": "23.12.1984",
+    "url": "https://profiles.rise.md/profile.php?id=260914131034&lang=rom",
+    "titlu_sursa": "profiles.rise.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "12-dumitru-chitoroaga",
+    "cheie": "4420bedbec1ca6",
+    "gasit": "2026-12-18",
+    "vechi_val": "23.12.1984"
+   },
+   "raspuns_la": "611"
+  },
+  "p70006111": {
+   "cheie": "923123d413a7d4",
+   "msg": 613,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Dumitru Chitoroagă</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/12-dumitru-chitoroaga/\">12-dumitru-chitoroaga</a>\n\nLocul nașterii: <b>Chișinău, Republica Moldova</b>\n📎 Sursa: <a href=\"https://profiles.rise.md/profile.php?id=260914131034&amp;lang=rom\">profiles.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:53+02:00",
+   "rec": {
+    "camp": "loc_nasterii",
+    "valoare": "Chișinău, Republica Moldova",
+    "url": "https://profiles.rise.md/profile.php?id=260914131034&lang=rom",
+    "titlu_sursa": "profiles.rise.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "12-dumitru-chitoroaga",
+    "cheie": "923123d413a7d4",
+    "gasit": "2026-12-18"
+   },
+   "raspuns_la": "611"
+  },
+  "p70006112": {
+   "cheie": "7c79f05350ad2e",
+   "msg": 614,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Dumitru Chitoroagă</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/12-dumitru-chitoroaga/\">12-dumitru-chitoroaga</a>\n\nCetățenie: <b>Republica Moldova</b>\n📎 Sursa: <a href=\"https://profiles.rise.md/profile.php?id=260914131034&amp;lang=rom\">profiles.rise.md</a> · Trimis de utilizatoare\n♻️ Înlocuiește ce e acum pe site: Republica Moldova\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Cetățenie).",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:53+02:00",
+   "rec": {
+    "camp": "cetatenie",
+    "valoare": "Republica Moldova",
+    "url": "https://profiles.rise.md/profile.php?id=260914131034&lang=rom",
+    "titlu_sursa": "profiles.rise.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "12-dumitru-chitoroaga",
+    "cheie": "7c79f05350ad2e",
+    "gasit": "2026-12-18",
+    "vechi_val": "Republica Moldova"
+   },
+   "raspuns_la": "611"
+  },
+  "p70006113": {
+   "cheie": "c01c8b7f6d8e5d",
+   "msg": 615,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Dumitru Chitoroagă</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/12-dumitru-chitoroaga/\">12-dumitru-chitoroaga</a>\n\nSursă nouă: <a href=\"https://profiles.rise.md/profile.php?id=260914131034&amp;lang=rom\">https://profiles.rise.md/profile.php?id=260914131034&amp;lang=rom</a>\n📎 Sursa: <a href=\"https://profiles.rise.md/profile.php?id=260914131034&amp;lang=rom\">profiles.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:53+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://profiles.rise.md/profile.php?id=260914131034&lang=rom",
+    "url": "https://profiles.rise.md/profile.php?id=260914131034&lang=rom",
+    "titlu_sursa": "profiles.rise.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "12-dumitru-chitoroaga",
+    "cheie": "c01c8b7f6d8e5d",
+    "gasit": "2026-12-18"
+   },
+   "raspuns_la": "611"
   }
  },
  "verificat_la": {
@@ -6420,7 +6498,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.0344
+  "2026-12": 2.0407
  },
  "deep_jurnal": [
   {
@@ -6632,6 +6710,7 @@
   "571",
   "576",
   "577",
-  "589"
+  "589",
+  "611"
  ]
 }
