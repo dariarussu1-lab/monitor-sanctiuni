@@ -1,11 +1,13 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 18.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 18.12.2026 17:23. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-18 | telegram (neverificat) | [👉 – V-ați exprimat despre Guțul, dar și Stoianoglo are dosare penale.](https://t.me/realmorarinews/29644) | Telegram · Morari.news | — |
 | 2026-12-18 | telegram (neverificat) | [🛡 Armata Națională va fi dotată cu sisteme de apărare antiaeriană cu rază scurtă SAAB. A fost semnat „primul contract de achiziție a unui asemenea sistem”](https://t.me/Redactia_MD/24775) | Telegram · Redactia.md | — |
+| 2026-12-18 | stire | [În Moldova a fost demis un judecător care a participat la judecarea cauzei Guțul](https://life.ru/p/v-moldavii-uvolili-sudyu-uchastvovavshego-v-rassmotrenii-dela-gutsul) | Life.ru | — |
+| 2026-12-18 | telegram (neverificat) | [PAS a demonstrat încă o dată cum se comportă cu oamenii de serviciile cărora nu mai are nevoie.](https://t.me/alexeilungu/7685) | Telegram · Alexei Lungu | — |
 | 2026-12-17 | stire | [Nouă decizie în dosarul privind averea Evgheniei Guțul](https://noi.md/md/politica/noua-decizie-in-dosarul-privind-averea-evgheniei-gutul) | noi.md | — |
 | 2026-12-17 | stire | [Judecătoria nu va atrage sora Guțul în dosarul privind confiscarea a 1,25 milioane de lei: CSM a respins cererea avocatului fostei bașcane](https://nokta.md/sud-ne-budet-privlekat-sestru-gutsul-k-delu-o-konfiskatsii-1-25-mln-leev-vsp-otkazala-advokatu-eks-bashkanki/) | Nokta.md | — |
 | 2026-12-17 | stire | [A fost luată o nouă hotărâre judecătorească în cauza privind bunurile Evgeniei Guțul](https://noi.md/ru/politika/prinyato-novoe-sudebnoe-reshenie-po-delu-ob-imushhestve-evgenii-gucul) | noi.md | — |

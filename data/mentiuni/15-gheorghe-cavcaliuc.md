@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 17.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 18.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-18 | telegram (neverificat) | [🇲🇩 La mulți ani, Poliția Națională a Republicii Moldova!](https://t.me/CAVCALIUC/5261) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-17 | stire | [(video) Imagini rare cu fiul lui Gheorghe Cavcaliuc. Cezar a împlinit 20 de ani: „Sunt mândru pentru omul care devii!”](http://unimedia.info/ro/news/fbc7e1f136be984a/video-imagini-rare-cu-fiul-lui-gheorghe-cavcaliuc-cezar-a-implinit-20-de-ani-sunt-mandru-pentru-omul-care-devii.html?utm_source) | Unimedia | — |
 | 2026-12-17 | telegram (neverificat) | [POLITICĂ. Reforma teritorial-administrativă ar avea drept scop depopularea satelor și preluarea terenurilor agricole de către interese private, susține liderul comuniștilor, Vladim…](https://t.me/CAVCALIUC/5254) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-17 | telegram (neverificat) | [🔴 „Valul ăsta o să-i dea jos”: Opoziția avertizează PAS și va contesta reforma administrativ-teritorială la CC](https://t.me/CAVCALIUC/5256) | Telegram · Lider PACE G.CAVCALIUC | — |

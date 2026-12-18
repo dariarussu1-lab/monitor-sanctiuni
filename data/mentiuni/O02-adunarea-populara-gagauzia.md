@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 18.12.2026 12:38. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 18.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -10,7 +10,14 @@ Actualizat automat: 18.12.2026 12:38. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-18 | telegram (neverificat) | [Prima ședință a noii componențe a NSG a fost întreruptă din cauza rapoartelor despre minerit](https://t.me/PointNews/98656) | Telegram · Point.md | — |
 | 2026-12-18 | telegram (neverificat) | [❗️ La Comrat a fost anunțată minarea clădirii Comitetului Executiv al Găgăuziei.](https://t.me/canal5_md/64355) | Telegram · Canal5 | — |
 | 2026-12-18 | telegram (neverificat) | [Deputații găgăuzi țin ședința constitutivă a Adunării Populare a noii convocari.](https://t.me/rusputnikmd_2/54207) | Telegram · Sputnik Moldova 2.0 | — |
-| 2026-12-18 | telegram (neverificat) | [https://stirilezilei.md/s/nOE2Qsq](https://t.me/moldovatelegraph/189338) | Telegram · Telegraph Moldova | — |
+| 2026-12-18 | telegram (neverificat) | [Nu pot accesa linkuri, așa că nu văd titlul din adresa pe care ați trimis-o. Copiați titlul în mesaj și îl traduc.](https://t.me/moldovatelegraph/189338) | Telegram · Telegraph Moldova | — |
+| 2026-12-18 | telegram (neverificat) | [Cui îi este de folos blocarea activității Adunării Populare a Găgăuziei?](https://t.me/tirdea/118512) | Telegram · tirdea | — |
+| 2026-12-18 | telegram (neverificat) | [Președintele Găgăuziei, Alexandr Stoianoglo, a comentat situația din jurul şedinţei constitutive a Adunării Populare, care nu a avut loc astăzi din cauza unei serii de anunţuri despre „minări” ale „V…](https://t.me/nokta_live/57838) | Telegram · Nokta | — |
+| 2026-12-18 | telegram (neverificat) | [În Comrat, se pare că nu a fost găsită nicio bombă.](https://t.me/rusputnikmd_2/54254) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-18 | telegram (neverificat) | [La sediul Comitetului Executiv a sosit șeful (bașcanul) Alexandru Stoianoglo.](https://t.me/rusputnikmd_2/54267) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-18 | telegram (neverificat) | ["Эта спецоперация под названием "блокирование избрания руководства Народного собрания" — депутаты перед зданием Исполкома Гагаузии в Комрате высказывают недовольство присутствующим…](https://t.me/rusputnikmd_2/54271) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-18 | telegram (neverificat) | [Ședința Adunării Populare a Găgăuziei este planificată să fie reluată la ora 14:00](https://t.me/mirgagauzia/23609) | Telegram · Мир Гагаузии | — |
+| 2026-12-18 | telegram (neverificat) | [🚂 Premieră pentru Moldova, prima porțiune de cale ferată va fi electrificată pe tronsonul Iași–Ungheni](https://t.me/Redactia_MD/24781) | Telegram · Redactia.md | — |
 | 2026-12-17 | stire | [Igor Grosu anunță reluarea cooperării dintre Parlament și Adunarea Populară a Găgăuziei după alegerea noului bașcan](https://www.moldpres.md/rom/politica/igor-grosu-anunta-reluarea-cooperarii-dintre-parlament-si-adunarea-populara-a-gagauziei-dupa-alegerea-noului-bascan) | Moldpres | [monitorul.gov.md](https://monitorul.gov.md/) [monitorul.gov.md](https://monitorul.gov.md/ro/subscriptions?subscription=premium) |
 | 2026-12-16 | telegram (neverificat) | [Stoianoglo: „Factorul rusesc există în Găgăuzia. Pe de altă parte, avem și rezerve în relația cu Rusia”](https://t.me/ro_newsmakerlive/70464) | Telegram · NewsMaker (RO) | — |
 | 2026-12-16 | telegram (neverificat) | [🗳 Angelica Caraman, numită membră a CEC de președinta Maia Sandu: „Un mandat se încheie, misiunea rămâne aceeași”](https://t.me/Redactia_MD/24759) | Telegram · Redactia.md | — |

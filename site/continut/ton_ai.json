@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-18 11:30 UTC",
+ "_actualizat": "2026-12-18 15:23 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -816,6 +816,16 @@
   "incredere": 0.8,
   "subiecte": [
    "Politic",
+   "procesual-penal"
+  ],
+  "narative": []
+ },
+ "https://life.ru/p/v-moldavii-uvolili-sudyu-uchastvovavshego-v-rassmotrenii-dela-gutsul": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni",
    "procesual-penal"
   ],
   "narative": []
@@ -2839,6 +2849,14 @@
   ],
   "narative": []
  },
+ "https://t.me/CAVCALIUC/5261": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/Kalinin_PRM/13634": {
   "ton": "neu",
   "incredere": 0.6,
@@ -3114,6 +3132,14 @@
   ],
   "narative": []
  },
+ "https://t.me/Redactia_MD/24781": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/Ungureanu112/50712": {
   "ton": "neg",
   "incredere": 0.6,
@@ -3298,6 +3324,33 @@
   "incredere": 0.6,
   "subiecte": [
    "Accidente/contravenții"
+  ],
+  "narative": []
+ },
+ "https://t.me/Victoria_Furtuna/2231": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/Victoria_Furtuna/2233": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/Victoria_Furtuna/2234": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -3506,6 +3559,16 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/alexeilungu/7685": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/beltskienovosti/23461": {
   "ton": "poz",
@@ -4763,6 +4826,26 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7165": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Economic",
+   "Alimentație"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7166": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -4823,6 +4906,14 @@
   "subiecte": [
    "Politic",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://t.me/mirgagauzia/23609": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -5128,6 +5219,15 @@
   "incredere": 0.7,
   "subiecte": [
    "Cultural",
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/nokta_live/57838": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
    "Altele"
   ],
   "narative": []
@@ -5594,6 +5694,33 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/rusputnikmd_2/54254": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/rusputnikmd_2/54267": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/rusputnikmd_2/54271": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
@@ -6555,6 +6682,40 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118499": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118503": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118512": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118516": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar",
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -7230,6 +7391,17 @@
    "Strategia procesuală de apărare"
   ]
  },
+ "https://unimedia.info/ro/news/6c86e40e36918844/irina-vlah-autoritatile-vor-sa-inaspreasca-regulile-privind-serviciul-militar-de-aceasta-are-nevoie-moldova-acum": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://unimedia.info/ro/news/711be6a021471b1c/uninterviu-cu-stanislav-pavlovschi-despre-situatia-din-justitie-vetting-presiune-publica-plahotniuc-leanca-si-cedo-orice-proces-trebuie-sa-se-bazeze-strict-pe-probe-si-lege.html": {
   "ton": "neu",
   "incredere": 0.7,
@@ -7509,6 +7681,16 @@
    "Politic",
    "corupție",
    "procesual-penal"
+  ],
+  "narative": []
+ },
+ "https://www.europalibera.md/a/noile-sanctiuni-ale-ue-scot-la-iveala-reteaua-cripto-prin-care-rusia-ocoleste-restrictiile-occidentale-legaturile-cu-ilan-sor/33923322.html": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
@@ -7828,6 +8010,17 @@
   "subiecte": [
    "Politic",
    "Cultural"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://www.md.kp.media/daily/277843.5/5344099/": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic",
+   "Militar"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
