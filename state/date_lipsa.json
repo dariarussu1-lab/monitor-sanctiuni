@@ -6386,6 +6386,162 @@
    "decis": "2026-12-18T15:56+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70006230": {
+   "cheie": "50e19e6caac3db",
+   "msg": 624,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nData nașterii: <b>10.06.1992</b>\n📎 Sursa: <a href=\"https://data.europa.eu/apps/eusanctionstracker/subjects/175734\">data.europa.eu</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:59+02:00",
+   "rec": {
+    "camp": "data_nasterii",
+    "valoare": "10.06.1992",
+    "url": "https://data.europa.eu/apps/eusanctionstracker/subjects/175734",
+    "titlu_sursa": "data.europa.eu",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "27-ivan-neculiti",
+    "cheie": "50e19e6caac3db",
+    "gasit": "2026-12-18"
+   },
+   "raspuns_la": "623"
+  },
+  "p70006231": {
+   "cheie": "83589a4cc381db",
+   "msg": 625,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nLocul nașterii: <b>Bender (Tighina), Republica Moldova</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: Bender, Republica Moldova\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:59+02:00",
+   "rec": {
+    "camp": "loc_nasterii",
+    "valoare": "Bender (Tighina), Republica Moldova",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "27-ivan-neculiti",
+    "cheie": "83589a4cc381db",
+    "gasit": "2026-12-18",
+    "vechi_val": "Bender, Republica Moldova"
+   },
+   "raspuns_la": "623"
+  },
+  "p70006232": {
+   "cheie": "8e2032e2bf90b3",
+   "msg": 626,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nCetățenie: <b>Republica Moldova</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: Republica Moldova\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Cetățenie).",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:59+02:00",
+   "rec": {
+    "camp": "cetatenie",
+    "valoare": "Republica Moldova",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "27-ivan-neculiti",
+    "cheie": "8e2032e2bf90b3",
+    "gasit": "2026-12-18",
+    "vechi_val": "Republica Moldova"
+   },
+   "raspuns_la": "623"
+  },
+  "p70006233": {
+   "cheie": "f78e606278f52e",
+   "msg": 627,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nBiografie (eveniment nou): <b></b> — Serviciul Fiscal de Stat a blocat conturile lui Ivan Neculiță și ale fratelui său Iurie Niculiță, pentru sprijinirea războiului hibrid al Rusiei împotriva Europei.\n📎 Sursa: <a href=\"https://www.deschide.md/document-serviciul-fiscal-de-stat-blocheaza-conturile-fratilor-ivan-si-iurie-niculita-pentru-sprijinirea-razboiului-hibrid-al-rusiei-impotriva-europei\">www.deschide.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:59+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Serviciul Fiscal de Stat a blocat conturile lui Ivan Neculiță și ale fratelui său Iurie Niculiță, pentru sprijinirea războiului hibrid al Rusiei împotriva Europei.",
+    "url": "https://www.deschide.md/document-serviciul-fiscal-de-stat-blocheaza-conturile-fratilor-ivan-si-iurie-niculita-pentru-sprijinirea-razboiului-hibrid-al-rusiei-impotriva-europei",
+    "titlu_sursa": "www.deschide.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "",
+    "text": "Serviciul Fiscal de Stat a blocat conturile lui Ivan Neculiță și ale fratelui său Iurie Niculiță, pentru sprijinirea războiului hibrid al Rusiei împotriva Europei.",
+    "id": "27-ivan-neculiti",
+    "cheie": "f78e606278f52e",
+    "gasit": "2026-12-18"
+   },
+   "raspuns_la": "623"
+  },
+  "p70006234": {
+   "cheie": "7ec7e163ed757b",
+   "msg": 628,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nSursă nouă: <a href=\"https://srl.md/person/neculi-i-ivan\">https://srl.md/person/neculi-i-ivan</a>\n📎 Sursa: <a href=\"https://srl.md/person/neculi-i-ivan\">srl.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T15:59+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://srl.md/person/neculi-i-ivan",
+    "url": "https://srl.md/person/neculi-i-ivan",
+    "titlu_sursa": "srl.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "27-ivan-neculiti",
+    "cheie": "7ec7e163ed757b",
+    "gasit": "2026-12-18"
+   },
+   "raspuns_la": "623"
+  },
+  "p70006235": {
+   "cheie": "23ead2ad76edda",
+   "msg": 629,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nSursă nouă: <a href=\"https://www.europalibera.md/a/ue-pregateste-sanctiuni-contra-a-doi-frati-de-la-bender-acuzati-ca-lupta-in-razboiul-hibrid-al-rusiei-impotriva-europei/33407343.html\">https://www.europalibera.md/a/ue-pregateste-sanctiuni-contra-a-doi-frati-de-la-bender-acuz</a>\n📎 Sursa: <a href=\"https://www.europalibera.md/a/ue-pregateste-sanctiuni-contra-a-doi-frati-de-la-bender-acuzati-ca-lupta-in-razboiul-hibrid-al-rusiei-impotriva-europei/33407343.html\">www.europalibera.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T16:00+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.europalibera.md/a/ue-pregateste-sanctiuni-contra-a-doi-frati-de-la-bender-acuzati-ca-lupta-in-razboiul-hibrid-al-rusiei-impotriva-europei/33407343.html",
+    "url": "https://www.europalibera.md/a/ue-pregateste-sanctiuni-contra-a-doi-frati-de-la-bender-acuzati-ca-lupta-in-razboiul-hibrid-al-rusiei-impotriva-europei/33407343.html",
+    "titlu_sursa": "www.europalibera.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "27-ivan-neculiti",
+    "cheie": "23ead2ad76edda",
+    "gasit": "2026-12-18"
+   },
+   "raspuns_la": "623"
+  },
+  "p70006236": {
+   "cheie": "00adfcea3f5a86",
+   "msg": 630,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nSursă nouă: <a href=\"https://www.opensanctions.org/entities/NK-QjxCZxmVmGZjtYMAmRugYX/\">https://www.opensanctions.org/entities/NK-QjxCZxmVmGZjtYMAmRugYX/</a>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-QjxCZxmVmGZjtYMAmRugYX/\">www.opensanctions.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T16:00+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.opensanctions.org/entities/NK-QjxCZxmVmGZjtYMAmRugYX/",
+    "url": "https://www.opensanctions.org/entities/NK-QjxCZxmVmGZjtYMAmRugYX/",
+    "titlu_sursa": "www.opensanctions.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "27-ivan-neculiti",
+    "cheie": "00adfcea3f5a86",
+    "gasit": "2026-12-18"
+   },
+   "raspuns_la": "623"
+  },
+  "p70006237": {
+   "cheie": "cbfea4d7fc04e4",
+   "msg": 631,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nSursă nouă: <a href=\"https://mirotvorets.info/category/show/443\">https://mirotvorets.info/category/show/443</a>\n📎 Sursa: <a href=\"https://mirotvorets.info/category/show/443\">mirotvorets.info</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-18T16:00+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://mirotvorets.info/category/show/443",
+    "url": "https://mirotvorets.info/category/show/443",
+    "titlu_sursa": "mirotvorets.info",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "27-ivan-neculiti",
+    "cheie": "cbfea4d7fc04e4",
+    "gasit": "2026-12-18"
+   },
+   "raspuns_la": "623"
   }
  },
  "verificat_la": {
@@ -6629,7 +6785,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.0537
+  "2026-12": 2.0673
  },
  "deep_jurnal": [
   {
@@ -6844,6 +7000,7 @@
   "589",
   "611",
   "616",
-  "620"
+  "620",
+  "623"
  ]
 }
