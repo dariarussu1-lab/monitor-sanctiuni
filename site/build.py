@@ -280,6 +280,7 @@ def mentions(pid):
 
 MENT = {c["id"]: mentions(c["id"]) for c in CATALOG + CONEXE + ORGS}
 sys.path.insert(0, SITE)
+import ghid  # noqa: E402  ghidul „Cum folosești registrul”
 import ton  # noqa: E402  tonul știrilor și trendul
 ton.incarca_manual(CONT)
 
@@ -442,8 +443,28 @@ main.content{padding:20px 16px 0}}
 @media (max-width:560px){aside.side{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:10px 12px 8px}
 .brand{flex:1;margin:0 0 6px}.brand .logo{width:36px;height:36px;border-radius:10px}.brand b{font-size:16px}.brand small{display:none}
 nav.menu{width:100%;order:3}nav.menu:last-of-type{width:auto;order:1;margin:0 0 6px}nav.menu a.xl{padding:6px 10px;font-size:13px}
-h1{font-size:22px}.av.big{width:92px;height:92px}.stats{grid-template-columns:repeat(3,1fr);gap:8px}.stat{padding:12px;font-size:10px;letter-spacing:.03em}.stat b{font-size:21px}}
-"""
+h1{font-size:22px}.av.big{width:92px;height:92px}.stats{grid-template-columns:repeat(2,1fr);gap:8px}.stat{padding:10px 12px;font-size:10px;letter-spacing:.03em}.stat b{font-size:21px}}
+/* ---------- layout lat, compact (18.12.2026) ---------- */
+.wrap{max-width:1680px}
+main.content{padding:20px 28px 0}
+aside.side{padding:18px 14px 14px}.brand{margin:0 4px 14px}.nav-label{margin:10px 12px 4px}
+nav.menu a{padding:7px 12px}nav.menu a.xl{margin:10px 4px 0}
+h1{font-size:24px;margin:0 0 2px}h2{margin:24px 0 10px}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:12px 0}
+.stat{padding:11px 16px}.stat b{font-size:24px;margin-bottom:0}
+.tools{display:grid;grid-template-columns:minmax(220px,2.2fr) repeat(3,minmax(150px,1fr));gap:12px;margin:12px 0}
+.tools input[type=search],.tools select{width:100%;min-width:0;padding:11px 14px}
+.grid{grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.card{flex-direction:column;gap:10px}
+.card .cb{display:flex;gap:13px;flex:1;min-width:0}.card .cb>div{min-width:0}
+.card .cb p.rz{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.card .cf{display:flex;flex-wrap:wrap;align-items:center;gap:6px;border-top:1px solid var(--line2);padding-top:9px;font-size:12px;color:var(--muted)}
+.card .cf .jb{background:#eef2ff;color:#3730a3;border-radius:6px;padding:1px 7px;font-weight:700;font-size:11px;letter-spacing:.03em}
+.card .cf .cx{color:var(--brand);font-weight:600;cursor:pointer;border-radius:6px;padding:1px 4px}.card .cf .cx:hover,.card .cf .cx:focus-visible{background:#eef2ff;text-decoration:underline}
+.card .cf .fr{margin-left:auto;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;justify-content:flex-end}.card .cf .lm{white-space:nowrap}.card .cf .vf{color:var(--brand);font-weight:600;white-space:nowrap}
+@media (max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.tools{grid-template-columns:1fr 1fr}.tools input[type=search]{grid-column:1/-1}main.content{padding:16px 14px 0}}
+@media (max-width:560px){.tools{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
+""" + ghid.CSS
 
 # tema aplicată și documentelor importate (fișe, raport, acte, evenimente), peste stilul lor propriu
 DOC_CSS = """
@@ -493,7 +514,7 @@ LOGO = _logo()
 
 
 def page(title, body, desc=""):
-    side = "".join('<div class="nav-label">%s</div><nav class="menu">%s</nav>'
+    side = ghid.BUTON + "".join('<div class="nav-label">%s</div><nav class="menu">%s</nav>'
                    % (E(g), "".join('<a href="%s" data-nav><i></i>%s</a>' % (h, E(t)) for h, t in items))
                    for g, items in GRUPURI)
     side += '<nav class="menu"><a class="xl" href="%s" download>⬇ Descarcă Excel</a></nav>' % EXCEL
@@ -505,7 +526,7 @@ def page(title, body, desc=""):
             "<aside class=\"side\"><a class=\"brand\" href=\"/\">%s<span><b>%s</b><small>%s</small></span></a>%s"
             "<div class=\"side-foot\"><span class=\"priv\">privat</span><br>Actualizat: %s<br>(ora Chișinăului)</div></aside>"
             "<main class=\"content\"><div class=\"wrap\">%s"
-            "<footer>%s<br>Pagină privată, nu o distribui.</footer></div></main></body></html>"
+            "<footer>%s<br>Pagină privată, nu o distribui.</footer></div></main>" + ghid.modal_html() + "<script>" + ghid.HL_JS + "</script><script>" + ghid.JS + "</script></body></html>"
             ) % (E(title), E(TITLU), E(desc), LOGO, E(BRAND[0]), E(BRAND[1]), side,
                  AZI.strftime("%d.%m.%Y %H:%M"), body, E(DISCLAIMER))
 
@@ -597,13 +618,44 @@ def jurisdictii(c):
         out.add("Desemnare Regatul Unit")
     if "Canada" in cat or "Canada" in reg:
         out.add("Desemnare Canada")
+    if re.search(r"Elve[țt]ia|SECO", cat) or "Elveția" in reg:
+        out.add("Desemnare Elveția")
+    if re.search(r"Măsură administrativă|Moldova|\bRM\b", cat):
+        out.add("Măsură RM")
     return out
+
+
+JUR_ETICHETE = [("Desemnare UE", "UE", "UE"), ("Desemnare SUA", "OFAC", "OFAC"), ("Desemnare Regatul Unit", "UK", "UK"),
+                ("Desemnare Canada", "Canada", "Canada"), ("Desemnare Elveția", "Elveția", "Elveția"), ("Desemnare UA", "Ucraina", "Ucraina"), ("Măsură RM", "RM", "RM")]
+
+
+def card_html(c, cuprins, n30, last, chips="", extra=""):
+    """Cartela unei persoane/organizații: corp (avatar + text) și subsol (jurisdicții, conexiuni, ultima mențiune, „Vezi fișa →”)."""
+    jur = jurisdictii(c) if c in CATALOG else {{"SUA": "Desemnare SUA", "UE": "Desemnare UE", "Canada": "Desemnare Canada", "Regatul Unit": "Desemnare Regatul Unit", "Elveția": "Desemnare Elveția"}.get(r, "") for r in c.get("regimuri", [])}
+    badges = "".join('<span class="jb" title="%s">%s</span>' % (E(t), E(b)) for k, t, b in JUR_ETICHETE if k in jur)
+    nc = CONN.get(c["id"], 0)
+    cx = ('<span class="cx" role="link" tabindex="0" data-href="/persoane/%s/#retea" title="Deschide rețeaua de legături">🔗 %d conexiuni</span>' % (c["id"], nc)) if nc else ""
+    lm = '<span class="lm">Ultima mențiune: %s</span>' % fmt_date(last) if last else ""
+    return ('<a class="card" href="/persoane/%s/"%s><div class="cb">%s<div><h3>%s</h3><p class="rz">%s</p>%s%s</div></div>'
+            '<div class="cf">%s%s<span class="fr">%s<span class="vf">Vezi fișa →</span></span></div></a>'
+            % (c["id"], extra, avatar(c), cuprins[0], cuprins[1], chips, "", badges, cx, lm))
+
+
+CONN = {}
+
+
+def conn_counts():
+    """Numărul de legături per nod, din schema conexiunilor (CX), pentru indicatorul „🔗 X conexiuni” de pe cartele."""
+    CONN.clear()
+    for l in CX.get("legaturi", []):
+        for k in (l["s"], l["t"]):
+            CONN[k] = CONN.get(k, 0) + 1
 
 
 PERS_IDS = set()
 
 
-def stats_panouri(total30, pers30, art30):
+def stats_panouri(total30, pers30, art30, orgs=None):
     """Cifrele de pe prima pagină, calculate la fiecare build din date; fiecare cartelă deschide lista de dedesubt."""
     persoane = "".join('<li><a href="/persoane/%s/"><b>%02d.</b> %s</a> <span class="muted small">%s</span></li>'
                        % (c["id"], c["n"], E(c["nume"]), E(c["categorie"])) for c in sorted(CATALOG, key=lambda c: c["n"]))
@@ -612,20 +664,24 @@ def stats_panouri(total30, pers30, art30):
     articole = "".join(news_item(x, ps) for x, ps in art30)
     def card(k, n, t):
         return ('<button type="button" class="stat stat-b" data-p="%s" aria-expanded="false"><b>%d</b>%s</button>' % (k, n, t))
-    return ('<div class="stats">%s%s%s</div>'
+    orgs = orgs or []
+    organizatii = "".join('<li><a href="/persoane/%s/"><b>%s</b></a> <span class="muted small">%s</span></li>'
+                          % (o["id"], E(o["nume"]), E(o["categorie"])) for o in orgs)
+    return ('<div class="stats">%s%s%s%s</div>'
             '<div class="stat-p" id="sp-pers" hidden><h3>Persoane din registru (%d)</h3><ol class="plain-l">%s</ol></div>'
             '<div class="stat-p" id="sp-art" hidden><h3>Articole în presă în ultimele 30 de zile (%d)</h3><ul class="news">%s</ul></div>'
+            '<div class="stat-p" id="sp-org" hidden><h3>Organizații monitorizate (%d)</h3><ol class="plain-l">%s</ol></div>'
             '<div class="stat-p" id="sp-men" hidden><h3>Persoane menționate în ultimele 30 de zile (%d)</h3><ol class="plain-l">%s</ol></div>'
             '<style>.stat-b{font:inherit;text-align:left;cursor:pointer;color:inherit}.stat-b:hover,.stat-b[aria-expanded=true]{border-color:#818cf8}'
             '.stat-p{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 18px;margin:0 0 14px;max-height:480px;overflow:auto}'
             '.stat-p h3{margin:0 0 8px}.plain-l{margin:0;padding-left:0;list-style:none;columns:2 280px}.plain-l li{padding:2px 0;break-inside:avoid}</style>'
-            '<script>(function(){var b=[].slice.call(document.querySelectorAll(".stat-b")),m={pers:"sp-pers",art:"sp-art",men:"sp-men"};'
+            '<script>(function(){var b=[].slice.call(document.querySelectorAll(".stat-b")),m={pers:"sp-pers",art:"sp-art",men:"sp-men",org:"sp-org"};'
             'b.forEach(function(x){x.onclick=function(){var id=m[x.dataset.p],o=document.getElementById(id).hidden;'
             'Object.keys(m).forEach(function(k){document.getElementById(m[k]).hidden=true});b.forEach(function(y){y.setAttribute("aria-expanded","false")});'
             'if(o){document.getElementById(id).hidden=false;x.setAttribute("aria-expanded","true")}}})})();</script>'
             % (card("pers", len(CATALOG), "persoane"), card("art", len(art30), "articole în presă în ultimele 30 de zile"),
-               card("men", len(pers30), "persoane menționate în 30 de zile"),
-               len(CATALOG), persoane, len(art30), articole, len(pers30), mentionate))
+               card("men", len(pers30), "persoane menționate în 30 de zile"), card("org", len(orgs), "organizații / entități active"),
+               len(CATALOG), persoane, len(art30), articole, len(orgs), organizatii, len(pers30), mentionate))
 
 
 def build_index():
@@ -643,11 +699,9 @@ def build_index():
         chips = '<span class="chip">%s</span>' % E(c["categorie"])
         if n30:
             chips += '<span class="chip%s" title="articole din presă care o menționează; același subiect poate apărea în mai multe articole">%d articole / 30 zile</span>' % (" hot" if n30 >= 10 else "", n30)
-        cards.append(
-            '<a class="card" href="/persoane/%s/" data-n="%d" data-hot="%d" data-id="%s" data-cat="%s" data-jur="%s" data-text="%s">%s'
-            '<div><h3>%02d. %s</h3><p>%s</p>%s%s</div></a>'
-            % (c["id"], i, n30, c["id"], E(c["categorie"]), E("|".join(sorted(jur[c["id"]]))), E(hay), avatar(c), c["n"], E(c["nume"]), E(c["rezumat"]), chips,
-               '<p>Ultima mențiune: %s</p>' % fmt_date(last) if last else ""))
+        cards.append(card_html(c, ("%02d. %s" % (c["n"], E(c["nume"])), E(c["rezumat"])), n30, last, chips,
+                               ' data-n="%d" data-hot="%d" data-id="%s" data-cat="%s" data-jur="%s" data-text="%s"'
+                               % (i, n30, c["id"], E(c["categorie"]), E("|".join(sorted(jur[c["id"]]))), E(hay))))
     art30, _vz = [], set()
     for x, ps in all_news():
         ps = [(pid, n) for pid, n in ps if pid in PERS_IDS]
@@ -658,14 +712,17 @@ def build_index():
     pers30 = sorted([(count30(c["id"]), c) for c in CATALOG if count30(c["id"])], key=lambda t: (-t[0], t[1]["n"]))
     latest = all_news()[:8]
     rapoarte = reports()
-    body = ['<h1>Persoane sancționate · Republica Moldova 2026</h1>'
-            '<p class="muted">Registrul OSINT 2026 (%d fișe), completat automat cu mențiunile găsite de monitorizare.</p>' % len(CATALOG),
-            stats_panouri(total30, pers30, art30),
-            '<div class="tools"><input type="search" id="q" placeholder="Caută un nume, o firmă, un act… (și în textul fișelor)">'
-            '<select id="cat"><option value="">Toate persoanele</option>%s<option disabled>── Categorii din registru ──</option>%s</select>'
-            '<select id="ord"><option value="n">Ordinea din registru</option><option value="hot">Cele mai menționate</option></select></div>'
-            % ("".join('<option value="j:%s">%s (%d)</option>' % (E(j), E(j), sum(1 for v in jur.values() if j in v)) for j in jurs),
-               "".join('<option value="%s">%s</option>' % (E(c), E(c)) for c in cats)),
+    body = ['<div class="pghead"><div><h1>Persoane sancționate · Republica Moldova 2026</h1>'
+            '<p class="muted" style="margin:0">Registrul OSINT 2026 (%d fișe), completat automat cu mențiunile găsite de monitorizare.</p></div></div>'
+            % len(CATALOG),
+            stats_panouri(total30, pers30, art30, ORGS),
+            '<div class="tools"><input type="search" id="q" placeholder="Caută un nume, o firmă, un act… (și în textul fișelor)" aria-label="Caută">'
+            '<select id="cat" aria-label="Categorie"><option value="">Toate categoriile</option>%s</select>'
+            '<select id="jur" aria-label="Jurisdicție / tip sancțiune"><option value="">Toate jurisdicțiile</option>%s</select>'
+            '<select id="ord" aria-label="Ordine"><option value="n">Ordinea din registru</option><option value="hot">Cele mai menționate</option></select></div>'
+            % ("".join('<option value="%s">%s</option>' % (E(c), E(c)) for c in cats),
+               "".join('<option value="%s">%s (%d)</option>' % (E(k), E(t), sum(1 for v in jur.values() if k in v))
+                       for k, t, _b in JUR_ETICHETE if any(k in v for v in jur.values()))),
             '<p id="info" class="muted small"></p><div class="grid" id="grid">%s</div>' % "".join(cards)]
     if latest:
         body.append('<h2>Ultimele știri</h2><ul class="news">%s</ul><p><a href="/stiri.html">Toate știrile →</a></p>'
@@ -680,18 +737,20 @@ def build_index():
 
 
 INDEX_JS = r"""
-(function(){var q=document.getElementById('q'),cat=document.getElementById('cat'),ord=document.getElementById('ord'),
+(function(){var q=document.getElementById('q'),cat=document.getElementById('cat'),jur=document.getElementById('jur'),ord=document.getElementById('ord'),
 grid=document.getElementById('grid'),info=document.getElementById('info'),cards=[].slice.call(grid.children),full=null,loading=false;
 function norm(s){return (s||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase()}
-function run(){var t=norm(q.value.trim()),c=cat.value,shown=0,inText=0;
+function run(){var t=norm(q.value.trim()),c=cat.value,jv=jur.value,shown=0,inText=0;
  if(t.length>2&&!full&&!loading){loading=true;fetch('/cautare.json').then(function(r){return r.json()}).then(function(j){full={};for(var k in j)full[k]=norm(j[k]);run()})}
- cards.forEach(function(el){var ok=(!c||(c.indexOf('j:')===0?(('|'+el.dataset.jur+'|').indexOf('|'+c.slice(2)+'|')>=0):el.dataset.cat===c)),hit=!t||el.dataset.text.indexOf(t)>=0;
+ cards.forEach(function(el){var ok=(!c||el.dataset.cat===c)&&(!jv||('|'+el.dataset.jur+'|').indexOf('|'+jv+'|')>=0),hit=!t||el.dataset.text.indexOf(t)>=0;
   if(!hit&&t.length>2&&full&&full[el.dataset.id]&&full[el.dataset.id].indexOf(t)>=0){hit=true;inText++}
   ok=ok&&hit;el.classList.toggle('hidden',!ok);if(ok)shown++});
- info.textContent=(t||c)?(shown+' rezultate'+(inText?' ('+inText+' găsite în textul fișelor)':'')):'';}
+ info.textContent=(t||c||jv)?(shown+' rezultate'+(inText?' ('+inText+' găsite în textul fișelor)':'')):'';}
 function sort(){var k=ord.value;cards.sort(function(a,b){return k==='hot'?(b.dataset.hot-a.dataset.hot)||(a.dataset.n-b.dataset.n):a.dataset.n-b.dataset.n});
  cards.forEach(function(el){grid.appendChild(el)})}
-q.addEventListener('input',run);cat.addEventListener('change',run);ord.addEventListener('change',sort);})();
+q.addEventListener('input',run);cat.addEventListener('change',run);jur.addEventListener('change',run);ord.addEventListener('change',sort);
+document.addEventListener('click',function(e){var x=e.target.closest&&e.target.closest('.cx');if(x){e.preventDefault();e.stopPropagation();location.href=x.dataset.href}});
+document.addEventListener('keydown',function(e){var x=e.target.classList&&e.target.classList.contains('cx');if(x&&(e.key==='Enter'||e.key===' ')){e.preventDefault();location.href=e.target.dataset.href}});})();
 """
 
 
@@ -1588,9 +1647,9 @@ def build_conexe():
         chips = '<span class="chip">%s</span>' % E(c["categorie"])
         if n30:
             chips += '<span class="chip">%d articole / 30 zile</span>' % n30
-        cards.append('<a class="card" href="/persoane/%s/">%s<div><h3>%s. %s</h3><p>%s</p>%s%s</div></a>'
-                     % (c["id"], avatar(c), E(c["n"]), E(c["nume"]), E(c["rezumat"]), chips,
-                        '<p>Legat de: %s</p>' % E(legat) if legat else ""))
+        cards.append(card_html(c, ("%s. %s" % (E(c["n"]), E(c["nume"])), E(c["rezumat"])), n30,
+                               MENT[c["id"]][0]["data"] if MENT[c["id"]] else "",
+                               chips + ('<p>Legat de: %s</p>' % E(legat) if legat else "")))
         build_person(i, c, conex=True)
         build_fisa(c)
     body = ('<h1>Persoane conexe</h1><p class="muted">Persoane care <b>nu sunt sancționate</b>, dar sunt vizate indirect alături de persoanele '
@@ -1616,9 +1675,9 @@ def build_organizatii():
             chips += '<span class="chip">Sancțiuni %s</span>' % E(", ".join(c["regimuri"]))
         if n30:
             chips += '<span class="chip">%d articole / 30 zile</span>' % n30
-        cards.append('<a class="card" href="/persoane/%s/">%s<div><h3>%s. %s</h3><p>%s</p>%s%s</div></a>'
-                     % (c["id"], avatar(c), E(c["n"]), E(c["nume"]), E(c["rezumat"]), chips,
-                        '<p>Legată de: %s</p>' % E(legat) if legat else ""))
+        cards.append(card_html(c, ("%s. %s" % (E(c["n"]), E(c["nume"])), E(c["rezumat"])), n30,
+                               MENT[c["id"]][0]["data"] if MENT[c["id"]] else "",
+                               chips + ('<p>Legată de: %s</p>' % E(legat) if legat else "")))
         build_person(i, c, org=True)
         build_fisa(c)
     body = ('<h1>Organizații</h1><p class="muted">Partide, instituții și asociații <b>monitorizate</b> pentru legăturile lor cu persoanele din '
@@ -1720,8 +1779,9 @@ def main():
     if os.path.exists(xlsx):
         os.makedirs(os.path.join(OUT, "registru"), exist_ok=True)
         shutil.copy(xlsx, os.path.join(OUT, "registru", "registru_original.xlsx"))
-    build_index()
     nl = build_conexiuni()
+    conn_counts()
+    build_index()
     for i, c in enumerate(sorted(CATALOG, key=lambda c: c["n"]), 1):
         build_person(i, c)
         build_fisa(c)

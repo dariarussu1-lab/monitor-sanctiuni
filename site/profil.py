@@ -379,6 +379,7 @@ $('[role=tablist]').addEventListener('keydown',function(e){var t=$$('.tab'),i=t.
  if(j<0)return;e.preventDefault();t[j].focus();show(t[j].dataset.tab)});
 $$('[data-go]').forEach(function(b){b.onclick=function(){show(b.dataset.go);$('.tabs').scrollIntoView({behavior:red?'auto':'smooth'})}});
 if(/^#(stiri|presa)$/.test(location.hash))show('presa');
+if(location.hash==='#retea')show('retea');
 // cronologie
 var fy='',fs='';function cf(){$$('.pane .tl-i').forEach(function(i){i.style.display=(!fy||i.dataset.y===fy)&&(!fs||i.dataset.s===fs)?'':'none'})}
 $$('.yr').forEach(function(b){b.onclick=function(){$$('.yr').forEach(function(x){x.classList.toggle('on',x===b)});fy=b.dataset.y;cf()}});
