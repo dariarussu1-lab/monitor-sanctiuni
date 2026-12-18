@@ -1,19 +1,24 @@
 {
  "_cum": "Corecturi ale tonului unei știri: linkul articolului și „negativ”, „neutru” sau „pozitiv”. Câmpurile care încep cu _ sunt ignorate.",
  "https://bloknot-moldova.ru/news/imushchestvo-shora-na-31-5-mln-leev-vystavyat-na-a-2027705": {
-  "ton": "pozitiv",
+  "ton": "negativ",
   "subiecte": [
    "Economic",
    "Politic",
-   "corupție"
+   "corupție",
+   "procesual-penal"
   ],
-  "narative": [],
+  "narative": [
+   "Acțiuni procesual-penale de documentare a infracțiunilor",
+   "Urmărirea și recuperarea bunurilor rezultate din infracțiuni"
+  ],
   "titlu": "Bunurile lui Șor în valoare de 31,5 milioane de lei vor fi scoase la licitație în Chișinău",
   "persoane": [
    "Ilan Șor"
   ],
   "data": "2026-11-20",
-  "corectat": "2026-12-04"
+  "corectat": "2026-12-18",
+  "issue": 158
  },
  "https://cotidianul.md/42562/gagauzia-are-o-problema-mai-veche-decat-sor-rusificarea/": {
   "ton": "neutru",
@@ -75,19 +80,26 @@
   "issue": 81
  },
  "https://evedomosti.md/news/vystavlennaya-na-aukcion-nedvizhimost-shora-pokroet-06-proce": {
-  "ton": "pozitiv",
+  "ton": "negativ",
   "subiecte": [
    "Economic",
    "Politic",
-   "corupție"
+   "corupție",
+   "procesual-penal"
   ],
-  "narative": [],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Promovarea narativelor pro-Kremlin",
+   "Urmărirea și recuperarea bunurilor rezultate din infracțiuni",
+   "Acțiuni procesual-penale de documentare a infracțiunilor"
+  ],
   "titlu": "Proprietățile scoase la licitație ale lui Șor vor acoperi 0,6 la sută din prejudiciu",
   "persoane": [
    "Ilan Șor"
   ],
   "data": "2026-11-19",
-  "corectat": "2026-12-04"
+  "corectat": "2026-12-18",
+  "issue": 158
  },
  "https://evz.ro/proprietatile-de-lux-ale-lui-ilan-sor-scoase-la-licitatie-cat-valoreaza-imobilele-din-chisinau.html": {
   "ton": "negativ",
@@ -479,15 +491,34 @@
    "Politic"
   ],
   "narative": [
-   "Acțiuni de sancționare constituțională ale unor organizații afiliate"
+   "Acțiuni de sancționare constituțională ale unor organizații afiliate",
+   "Acțiuni procesual-penale de documentare a infracțiunilor"
   ],
   "titlu": "DOC Hotărârea CC privind declararea neconstituționalității Partidului „Șor” a fost publicată în Monitorul Oficial",
   "persoane": [
    "Ilan Șor"
   ],
   "data": "2026-12-03",
-  "corectat": "2026-12-04",
-  "issue": 77
+  "corectat": "2026-12-18",
+  "issue": 158
+ },
+ "https://realitatea.md/o-noua-incercare-aeroportul-din-chisinau-relanseaza-licitatia-pentru-magazinele-lui-sor/?utm_source": {
+  "ton": "pozitiv",
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Urmărirea și recuperarea bunurilor rezultate din infracțiuni"
+  ],
+  "titlu": "O nouă încercare. Aeroportul din Chișinău relansează licitația pentru „magazinele lui Șor”",
+  "persoane": [
+   "Ilan Șor"
+  ],
+  "data": "2026-12-17",
+  "corectat": "2026-12-18",
+  "issue": 158
  },
  "https://report.az/ru/vnutrennyaya-politika/shor-ali-nezabytoe-azerbajdzhanskoe-selo-gyojchinskogo-magala": {
   "ton": "neutru",
@@ -557,8 +588,49 @@
    "Partidul Șor"
   ],
   "data": "2026-12-14",
-  "corectat": "2026-12-17",
-  "issue": 149
+  "corectat": "2026-12-18",
+  "issue": 158
+ },
+ "https://t.me/canal5_md/63367": {
+  "ton": "pozitiv",
+  "subiecte": [
+   "Politic",
+   "Social",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Promovarea narativelor pro-Kremlin"
+  ],
+  "titlu": "❗️ Este Bașcanul nostru! Apelul surorii lui Guțul către Sandu a stârnit reacții în rețele",
+  "persoane": [
+   "Ilan Șor",
+   "Evghenia Guțul",
+   "Partidul Șor"
+  ],
+  "data": "2026-12-04",
+  "corectat": "2026-12-18",
+  "issue": 158
+ },
+ "https://t.me/canal5_md/63878": {
+  "ton": "pozitiv",
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Promovarea narativelor pro-Kremlin"
+  ],
+  "titlu": "‼️ Uzun: Sub conducerea Guțulei, în Găgăuzia au fost atrase peste 1,8 miliarde de lei din surse extrabugetare",
+  "persoane": [
+   "Ilan Șor",
+   "Ilia Uzun",
+   "Evghenia Guțul"
+  ],
+  "data": "2026-12-11",
+  "corectat": "2026-12-18",
+  "issue": 158
  },
  "https://t.me/gontagheorghe/4488": {
   "ton": "negativ",
@@ -663,15 +735,20 @@
   "subiecte": [
    "Economic",
    "Politic",
-   "corupție"
+   "corupție",
+   "procesual-penal"
   ],
-  "narative": [],
+  "narative": [
+   "Urmărirea și recuperarea bunurilor rezultate din infracțiuni",
+   "Acțiuni procesual-penale de documentare a infracțiunilor"
+  ],
   "titlu": "Moldova a scos la licitație proprietățile oligarhului Ilan Șor",
   "persoane": [
    "Ilan Șor"
   ],
   "data": "2026-11-18",
-  "corectat": "2026-12-04"
+  "corectat": "2026-12-18",
+  "issue": 158
  },
  "https://unimedia.info/ro/news/bb1c8da0b9fec81c/video-cristina-ciubotaru-anularea-sanctiunilor-ue-pentru-plahotniuc-lovitura-de-imagine-pentru-guvernarea-de-la-chisinau.html": {
   "ton": "negativ",
