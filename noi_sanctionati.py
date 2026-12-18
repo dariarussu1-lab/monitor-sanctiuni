@@ -314,7 +314,7 @@ def scan(path, excluded_sets):
                         cand[eid] = e
     # ținta unei sancțiuni: marcată „target” sau cu subiectul „sanction”, ori cu o sancțiune (din seturile admise) pe numele ei
     cand = {k: e for k, e in cand.items()
-            if e.get("target") or "sanction" in props(e, "topics") or any(s["seturi"] for s in sanc.get(k, []))}
+            if e.get("target") or "sanction" in props(e, "topics")}  # 18.12.2026: fără țintă/subiect „sanction” = istoric (ex. Gavrilov, exclus 2016)
     cand = {k: e for k, e in cand.items() if active(sanc.get(k, []))}  # fără istorici (sancțiune încheiată)
     return cand, sanc, rels, names
 
@@ -767,28 +767,87 @@ def fisa_html(rec, rid, n, known):
             f"{hero}{body}</main></div></body></html>")
 
 
+# Autoritățile din listele OpenSanctions vin în engleză/franceză/japoneză; pe site totul e în română (18.12.2026).
+AUT_RO = {
+    "national security and defense council": "",  # = CNSA, deja în „Ucraina (CNSA)”
+    "global affairs canada": "Ministerul Afacerilor Externe al Canadei",
+    "directorate‑general for financial stability, financial services and capital markets union": "Comisia Europeană (DG FISMA)",
+    "directorate-general for financial stability, financial services and capital markets union": "Comisia Europeană (DG FISMA)",
+    "council of the european union": "Consiliul Uniunii Europene",
+    "state secretariat for economic affairs": "",  # = SECO, deja în „Elveția (SECO)”
+    "財務省": "Ministerul Finanțelor al Japoniei",
+    "uk": "", "principauté de monaco": "",
+    "ministry of foreign affairs and trade": "Ministerul Afacerilor Externe și Comerțului",
+    "department of foreign affairs and trade": "Departamentul Afacerilor Externe și Comerțului",
+    "federal public service finance": "Serviciul Public Federal Finanțe",
+    "direction générale du trésor": "Direcția Generală a Trezoreriei",
+    "office of foreign assets control": "",
+}
+
+
+def aut_ro(aut):
+    a = (aut or "").strip()
+    return AUT_RO.get(a.lower(), a)
+
+
+def text_ro(t):
+    """Curăță fragmentele în franceză din actele copiate în liste: „du 13/09/2023” → „din 13.09.2023”."""
+    t = re.sub(r"\bdu (\d{2})/(\d{2})/(\d{4})", r"din \1.\2.\3", t or "")
+    for a, b in (("intégrité territoriale", "integritate teritorială"), ("Moldavie", "Moldova"), ("  ", " ")):
+        t = t.replace(a, b)
+    return t
+
+
+def program_ro(p):
+    """Programul se arată doar când e scurt și în alfabet latin (fără texte lungi în engleză sau japoneză)."""
+    p = text_ro((p or "").strip())
+    m = re.match(r"(\(UE\) \d{4}/\d+ din \d{2}\.\d{2}\.\d{4})", p)  # Franța: „(UE) 2023/1765 du 13/09/2023 (…)”
+    if m:
+        return "Regulamentul " + m.group(1)
+    if not p or len(p) > 60 or re.search(r"[\u3000-\u9fff]", p) or p.lower().startswith("ordinance"):
+        return ""
+    return p
+
+
 def bio_events(rec):
-    """Biografia cronologică: desemnările (din liste) + înființarea firmei; fiecare cu sursa oficială."""
+    """Biografia cronologică: desemnările (din liste) + înființarea firmei; fiecare cu sursa oficială.
+    18.12.2026: pentru Ucraina, doar primul act e „Sancționat”; actele ulterioare din registrul CNSA pot fi prelungiri,
+    modificări sau excluderi (ex. Decretul 224/2016 a scos 29 de jurnaliști), deci sunt descrise neutru. Data de sfârșit se afișează."""
     ev = []
     if rec["tip"] == "organizatie" and rec["infiintare"]:
         ev.append({"data": rec["infiintare"], "text": "Firma este înregistrată în Republica Moldova, potrivit listelor de sancțiuni.",
                    "acuzare": False, "surse": [{"titlu": t, "url": u} for t, u in official_links(rec, 1)]})
     gen = (rec.get("ro") or {}).get("gen")
     word = "Sancționată" if rec["tip"] == "organizatie" or gen == "f" else ("Sancționat" if gen == "m" else "Sancționat(ă)")
+    vazut = set()
     for s in sorted(rec["sanctiuni"], key=lambda s: s.get("data") or "9999"):
         j = ", ".join(s.get("jurisdictii") or []) or s.get("autoritate") or "autoritate"
         surse = ([{"titlu": f"{j} — actul/pagina oficială", "url": s["url"]}] if s.get("url") else []) + \
                 ([{"titlu": f"{j} — lista oficială", "url": s["oficial"]}] if s.get("oficial") else [])
-        ev.append({"data": fmt_date(s.get("data")) or "nedatat", "text": f"{word} de {j}" + (f" ({s['program']})" if s.get("program") else "")
-                   + ((f"; la propunerea: {s['autoritate']}" if "Україн" in s["autoritate"] or "Ukrain" in s["autoritate"] or "Ucrain" in j
-                       else f"; autoritatea: {s['autoritate']}") if s.get("autoritate") and s["autoritate"] not in j else "") + ".",
+        prog, aut = program_ro(s.get("program")), aut_ro(s.get("autoritate"))
+        ua = "Ucrain" in j
+        if ua and j in vazut:
+            txt = (f"Act ulterior în registrul de sancțiuni al Ucrainei (CNSA): Decretul {prog}" if prog else
+                   "Act ulterior în registrul de sancțiuni al Ucrainei (CNSA)") + \
+                  " (poate fi prelungire, modificare sau excludere; conținutul se verifică în decret)"
+        else:
+            txt = f"{word} de {j}" + (f" ({prog})" if prog else "") + \
+                  (f"; autoritatea: {aut}" if aut and aut not in j else "")
+        vazut.add(j)
+        if s.get("sfarsit"):
+            txt += f"; măsură încheiată la {fmt_date(s['sfarsit']) or s['sfarsit']}"
+        ev.append({"data": fmt_date(s.get("data")) or "nedatat", "text": text_ro(txt) + ".",
                    "acuzare": False, "surse": surse or [{"titlu": "OpenSanctions — înregistrarea", "url": rec["opensanctions"]}]})
-    seen, out = set(), []
-    for e in ev:
-        k = (e["data"], e["text"])
-        if k not in seen:
-            seen.add(k)
-            out.append(e)
+    seen, out = {}, []
+    for e in ev:  # aceeași jurisdicție, aceeași zi (ex. UE din două seturi: UKR și EU-UKR) = un singur eveniment, sursele unite
+        k = (e["data"], e["text"].split(" (")[0].split(";")[0])
+        if k in seen:
+            for s in e["surse"]:
+                if s["url"] not in [x["url"] for x in seen[k]["surse"]]:
+                    seen[k]["surse"].append(s)
+            continue
+        seen[k] = e
+        out.append(e)
     return out
 
 

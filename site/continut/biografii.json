@@ -317,7 +317,7 @@
   },
   {
    "data": "",
-   "text": "Desemnare pe lista de sancțiuni: Franța ((UE) 2026/898 du 21/04/2026 (UE Moldavie  - R (UE) 2023/888)). Motivarea aparține autorității care a sancționat.",
+   "text": "Desemnare pe lista de sancțiuni: Franța ((UE) 2026/898 din 21.04.2026 (UE Moldova - R (UE) 2023/888)). Motivarea aparține autorității care a sancționat.",
    "acuzare": true,
    "surse": [
     {
@@ -2471,7 +2471,7 @@
   },
   {
    "data": "",
-   "text": "Desemnare pe lista de sancțiuni: Franța ((UE) 2024/739 du 22/02/2024 (UE Moldavie  - R (UE) 2023/888)). Motivarea aparține autorității care a sancționat.",
+   "text": "Desemnare pe lista de sancțiuni: Franța ((UE) 2024/739 din 22.02.2024 (UE Moldova - R (UE) 2023/888)). Motivarea aparține autorității care a sancționat.",
    "acuzare": true,
    "surse": [
     {
@@ -5587,7 +5587,7 @@
  "45-vladimir-antiufeev": [
   {
    "data": "24.07.2014",
-   "text": "Sancționat de Canada (Ukraine); autoritatea: Global Affairs Canada.",
+   "text": "Sancționat de Canada (Ukraine); autoritatea: Ministerul Afacerilor Externe al Canadei.",
    "acuzare": false,
    "surse": [
     {
@@ -5602,22 +5602,7 @@
   },
   {
    "data": "25.07.2014",
-   "text": "Sancționat de Uniunea Europeană (UKR); autoritatea: Directorate‑General for Financial Stability, Financial Services and Capital Markets Union.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "Uniunea Europeană — actul/pagina oficială",
-     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1765"
-    },
-    {
-     "titlu": "Uniunea Europeană — lista oficială",
-     "url": "https://www.sanctionsmap.eu/"
-    }
-   ]
-  },
-  {
-   "data": "25.07.2014",
-   "text": "Sancționat de Uniunea Europeană (EU-UKR); autoritatea: Council of the European Union.",
+   "text": "Sancționat de Uniunea Europeană (EU-UKR); autoritatea: Consiliul Uniunii Europene.",
    "acuzare": false,
    "surse": [
     {
@@ -5627,12 +5612,16 @@
     {
      "titlu": "Uniunea Europeană — lista oficială",
      "url": "https://www.sanctionsmap.eu/"
+    },
+    {
+     "titlu": "Uniunea Europeană — actul/pagina oficială",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1765"
     }
    ]
   },
   {
    "data": "05.08.2014",
-   "text": "Sancționat de Elveția (SECO) (Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41); autoritatea: State Secretariat for Economic Affairs.",
+   "text": "Sancționat de Elveția (SECO).",
    "acuzare": false,
    "surse": [
     {
@@ -5647,7 +5636,7 @@
   },
   {
    "data": "09.12.2014",
-   "text": "Sancționat de Japonia (クリミア自治共和国及びセヴァストーポリ特別市のロシア連邦への「併合」又はウクライナ東部の不安定化に直接関与していると判断される者並びにロシア連邦による「編入」と称する行為に直接関与していると判断されるウクライナの東部・南部地域の関係者と判断される者（個人）); autoritatea: 財務省.",
+   "text": "Sancționat de Japonia; autoritatea: Ministerul Finanțelor al Japoniei.",
    "acuzare": false,
    "surse": [
     {
@@ -5662,7 +5651,7 @@
   },
   {
    "data": "31.12.2020",
-   "text": "Sancționat de Regatul Unit (The Russia (Sanctions) (EU Exit) Regulations 2019); autoritatea: UK.",
+   "text": "Sancționat de Regatul Unit (The Russia (Sanctions) (EU Exit) Regulations 2019).",
    "acuzare": false,
    "surse": [
     {
@@ -5677,7 +5666,7 @@
   },
   {
    "data": "18.03.2022",
-   "text": "Sancționat de Noua Zeelandă (NZ-RSA2022); autoritatea: Ministry of Foreign Affairs and Trade.",
+   "text": "Sancționat de Noua Zeelandă (NZ-RSA2022); autoritatea: Ministerul Afacerilor Externe și Comerțului.",
    "acuzare": false,
    "surse": [
     {
@@ -5692,7 +5681,7 @@
   },
   {
    "data": "27.08.2023",
-   "text": "Sancționat de Australia (Autonomous (Russia)); autoritatea: Department of Foreign Affairs and Trade.",
+   "text": "Sancționat de Australia (Autonomous (Russia)); autoritatea: Departamentul Afacerilor Externe și Comerțului.",
    "acuzare": false,
    "surse": [
     {
@@ -5707,7 +5696,7 @@
   },
   {
    "data": "14.09.2023",
-   "text": "Sancționat de Belgia (EU-UKR); autoritatea: Federal Public Service Finance.",
+   "text": "Sancționat de Belgia (EU-UKR); autoritatea: Serviciul Public Federal Finanțe.",
    "acuzare": false,
    "surse": [
     {
@@ -5722,7 +5711,7 @@
   },
   {
    "data": "nedatat",
-   "text": "Sancționat de Uniunea Europeană; autoritatea: Directorate‑General for Financial Stability, Financial Services and Capital Markets Union.",
+   "text": "Sancționat de Uniunea Europeană; autoritatea: Comisia Europeană (DG FISMA).",
    "acuzare": false,
    "surse": [
     {
@@ -5737,7 +5726,7 @@
   },
   {
    "data": "nedatat",
-   "text": "Sancționat de Franța ((UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014)); autoritatea: Direction Générale du Trésor.",
+   "text": "Sancționat de Franța (Regulamentul (UE) 2023/1765 din 13.09.2023); autoritatea: Direcția Generală a Trezoreriei.",
    "acuzare": false,
    "surse": [
     {
@@ -5752,7 +5741,7 @@
   },
   {
    "data": "nedatat",
-   "text": "Sancționat de Monaco; autoritatea: Principauté de Monaco.",
+   "text": "Sancționat de Monaco.",
    "acuzare": false,
    "surse": [
     {
@@ -5827,7 +5816,7 @@
  "47-mihail-kusakov": [
   {
    "data": "03.03.2022",
-   "text": "Sancționat de Japonia (クリミア自治共和国及びセヴァストーポリ特別市のロシア連邦への「併合」又はウクライナ東部の不安定化に直接関与していると判断される者並びにロシア連邦による「編入」と称する行為に直接関与していると判断されるウクライナの東部・南部地域の関係者と判断される者（個人）); autoritatea: 財務省.",
+   "text": "Sancționat de Japonia; autoritatea: Ministerul Finanțelor al Japoniei.",
    "acuzare": false,
    "surse": [
     {
@@ -5842,22 +5831,7 @@
   },
   {
    "data": "08.04.2022",
-   "text": "Sancționat de Uniunea Europeană (UKR); autoritatea: Directorate‑General for Financial Stability, Financial Services and Capital Markets Union.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "Uniunea Europeană — actul/pagina oficială",
-     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1765"
-    },
-    {
-     "titlu": "Uniunea Europeană — lista oficială",
-     "url": "https://www.sanctionsmap.eu/"
-    }
-   ]
-  },
-  {
-   "data": "08.04.2022",
-   "text": "Sancționat de Uniunea Europeană (EU-UKR); autoritatea: Council of the European Union.",
+   "text": "Sancționat de Uniunea Europeană (EU-UKR); autoritatea: Consiliul Uniunii Europene.",
    "acuzare": false,
    "surse": [
     {
@@ -5867,12 +5841,16 @@
     {
      "titlu": "Uniunea Europeană — lista oficială",
      "url": "https://www.sanctionsmap.eu/"
+    },
+    {
+     "titlu": "Uniunea Europeană — actul/pagina oficială",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1765"
     }
    ]
   },
   {
    "data": "13.04.2022",
-   "text": "Sancționat de Elveția (SECO) (Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41); autoritatea: State Secretariat for Economic Affairs.",
+   "text": "Sancționat de Elveția (SECO).",
    "acuzare": false,
    "surse": [
     {
@@ -5887,7 +5865,7 @@
   },
   {
    "data": "13.04.2022",
-   "text": "Sancționat de Regatul Unit (The Russia (Sanctions) (EU Exit) Regulations 2019); autoritatea: UK.",
+   "text": "Sancționat de Regatul Unit (The Russia (Sanctions) (EU Exit) Regulations 2019).",
    "acuzare": false,
    "surse": [
     {
@@ -5902,7 +5880,7 @@
   },
   {
    "data": "26.04.2022",
-   "text": "Sancționat de Canada (Ukraine); autoritatea: Global Affairs Canada.",
+   "text": "Sancționat de Canada (Ukraine); autoritatea: Ministerul Afacerilor Externe al Canadei.",
    "acuzare": false,
    "surse": [
     {
@@ -5917,7 +5895,7 @@
   },
   {
    "data": "04.05.2022",
-   "text": "Sancționat de Australia (Autonomous (Ukraine)); autoritatea: Department of Foreign Affairs and Trade.",
+   "text": "Sancționat de Australia (Autonomous (Ukraine)); autoritatea: Departamentul Afacerilor Externe și Comerțului.",
    "acuzare": false,
    "surse": [
     {
@@ -5932,7 +5910,7 @@
   },
   {
    "data": "23.08.2022",
-   "text": "Sancționat de Noua Zeelandă (NZ-RSA2022); autoritatea: Ministry of Foreign Affairs and Trade.",
+   "text": "Sancționat de Noua Zeelandă (NZ-RSA2022); autoritatea: Ministerul Afacerilor Externe și Comerțului.",
    "acuzare": false,
    "surse": [
     {
@@ -5947,7 +5925,7 @@
   },
   {
    "data": "14.03.2023",
-   "text": "Sancționat de Belgia (EU-UKR); autoritatea: Federal Public Service Finance.",
+   "text": "Sancționat de Belgia (EU-UKR); autoritatea: Serviciul Public Federal Finanțe.",
    "acuzare": false,
    "surse": [
     {
@@ -5962,7 +5940,7 @@
   },
   {
    "data": "nedatat",
-   "text": "Sancționat de Uniunea Europeană; autoritatea: Directorate‑General for Financial Stability, Financial Services and Capital Markets Union.",
+   "text": "Sancționat de Uniunea Europeană; autoritatea: Comisia Europeană (DG FISMA).",
    "acuzare": false,
    "surse": [
     {
@@ -5977,7 +5955,7 @@
   },
   {
    "data": "nedatat",
-   "text": "Sancționat de Franța ((UE) 2022/581 du 08/04/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014)); autoritatea: Direction Générale du Trésor.",
+   "text": "Sancționat de Franța (Regulamentul (UE) 2022/581 din 08.04.2022); autoritatea: Direcția Generală a Trezoreriei.",
    "acuzare": false,
    "surse": [
     {
@@ -5992,7 +5970,7 @@
   },
   {
    "data": "nedatat",
-   "text": "Sancționat de Monaco; autoritatea: Principauté de Monaco.",
+   "text": "Sancționat de Monaco.",
    "acuzare": false,
    "surse": [
     {
@@ -6009,7 +5987,7 @@
  "48-vladimir-bucarski": [
   {
    "data": "16.09.2015",
-   "text": "Sancționat de Ucraina (CNSA) (549/2015); la propunerea: National Security and Defense Council.",
+   "text": "Sancționat de Ucraina (CNSA) (549/2015).",
    "acuzare": false,
    "surse": [
     {
@@ -6024,7 +6002,7 @@
   },
   {
    "data": "17.10.2016",
-   "text": "Sancționat de Ucraina (CNSA) (467/2016); la propunerea: National Security and Defense Council.",
+   "text": "Act ulterior în registrul de sancțiuni al Ucrainei (CNSA): Decretul 467/2016 (poate fi prelungire, modificare sau excludere; conținutul se verifică în decret).",
    "acuzare": false,
    "surse": [
     {
@@ -6039,7 +6017,7 @@
   },
   {
    "data": "15.05.2017",
-   "text": "Sancționat de Ucraina (CNSA) (133/2017); la propunerea: National Security and Defense Council.",
+   "text": "Act ulterior în registrul de sancțiuni al Ucrainei (CNSA): Decretul 133/2017 (poate fi prelungire, modificare sau excludere; conținutul se verifică în decret).",
    "acuzare": false,
    "surse": [
     {
@@ -6054,7 +6032,7 @@
   },
   {
    "data": "14.05.2018",
-   "text": "Sancționat de Ucraina (CNSA) (126/2018); la propunerea: National Security and Defense Council.",
+   "text": "Act ulterior în registrul de sancțiuni al Ucrainei (CNSA): Decretul 126/2018 (poate fi prelungire, modificare sau excludere; conținutul se verifică în decret).",
    "acuzare": false,
    "surse": [
     {
@@ -6069,7 +6047,7 @@
   },
   {
    "data": "21.06.2018",
-   "text": "Sancționat de Ucraina (CNSA) (176/2018); la propunerea: National Security and Defense Council.",
+   "text": "Act ulterior în registrul de sancțiuni al Ucrainei (CNSA): Decretul 176/2018 (poate fi prelungire, modificare sau excludere; conținutul se verifică în decret).",
    "acuzare": false,
    "surse": [
     {
@@ -6084,7 +6062,7 @@
   },
   {
    "data": "24.06.2021",
-   "text": "Sancționat de Ucraina (CNSA) (265/2021); la propunerea: National Security and Defense Council.",
+   "text": "Act ulterior în registrul de sancțiuni al Ucrainei (CNSA): Decretul 265/2021 (poate fi prelungire, modificare sau excludere; conținutul se verifică în decret).",
    "acuzare": false,
    "surse": [
     {
@@ -6101,7 +6079,7 @@
  "49-ion-gusan": [
   {
    "data": "21.05.2021",
-   "text": "Sancționat de Ucraina (CNSA) (203/2021); la propunerea: National Security and Defense Council.",
+   "text": "Sancționat de Ucraina (CNSA) (203/2021).",
    "acuzare": false,
    "surse": [
     {
@@ -6239,7 +6217,7 @@
  "50-petr-galca": [
   {
    "data": "21.05.2021",
-   "text": "Sancționat de Ucraina (CNSA) (203/2021); la propunerea: National Security and Defense Council.",
+   "text": "Sancționat de Ucraina (CNSA) (203/2021).",
    "acuzare": false,
    "surse": [
     {
@@ -6454,7 +6432,7 @@
  "51-pavel-gavrilov": [
   {
    "data": "16.09.2015",
-   "text": "Sancționat de Ucraina (CNSA) (549/2015); la propunerea: National Security and Defense Council.",
+   "text": "Sancționat de Ucraina (CNSA) (549/2015).",
    "acuzare": false,
    "surse": [
     {
@@ -6469,42 +6447,31 @@
   },
   {
    "data": "27.05.2016",
-   "text": "Sancționat de Ucraina (CNSA) (224/2016); la propunerea: National Security and Defense Council.",
+   "text": "Decretul președintelui Ucrainei nr. 224/2016 (pct. 4) îl exclude de pe lista de sancțiuni din Decretul 549/2015, împreună cu alți 28 de jurnaliști și bloggeri străini.",
    "acuzare": false,
    "surse": [
     {
-     "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+     "titlu": "Decretul 224/2016 (president.gov.ua)",
      "url": "https://www.president.gov.ua/documents/2242016-20107"
     },
     {
-     "titlu": "Ucraina (CNSA) — lista oficială",
-     "url": "https://drs.nsdc.gov.ua/"
+     "titlu": "Ukrainska Pravda: «Порошенко снял санкции с 29 журналистов»",
+     "url": "https://www.pravda.com.ua/rus/news/2016/05/27/7109979/"
     }
    ]
   },
   {
    "data": "15.05.2017",
-   "text": "Sancționat de Ucraina (CNSA) (133/2017); la propunerea: National Security and Defense Council.",
+   "text": "Decretul 133/2017 abrogă decretele 549/2015 și 224/2016 și introduce o listă nouă de sancțiuni (anexa 1). Registrul de sancțiuni al Ucrainei asociază acest decret numelui său, dar includerea lui în anexa 1 nu a fost confirmată; OpenSanctions (verificare 18.12.2026) nu îl mai marchează ca persoană sancționată.",
    "acuzare": false,
    "surse": [
     {
-     "titlu": "Ucraina (CNSA) — actul/pagina oficială",
+     "titlu": "Decretul 133/2017 (president.gov.ua)",
      "url": "https://www.president.gov.ua/documents/1332017-21850"
     },
     {
-     "titlu": "Ucraina (CNSA) — lista oficială",
-     "url": "https://drs.nsdc.gov.ua/"
-    }
-   ]
-  },
-  {
-   "data": "27.05.2016",
-   "text": "Președintele Ucrainei a scos jurnalistul de pe lista sancțiunilor, împreună cu alți 29 de jurnaliști străini.",
-   "acuzare": false,
-   "surse": [
-    {
-     "titlu": "Порошенко снял санкции с 29 журналистов",
-     "url": "https://www.pravda.com.ua/rus/news/2016/05/27/7109979/"
+     "titlu": "OpenSanctions — înregistrarea",
+     "url": "https://www.opensanctions.org/entities/ua-nsdc-27409-gavrilov-pavlo/"
     }
    ]
   },
