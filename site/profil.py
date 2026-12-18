@@ -330,8 +330,11 @@ CRON_JS = r"""
 (function(){function run(){
  var LS='cronOrd',ord=null;try{ord=localStorage.getItem(LS)}catch(e){}
  var L={asc:'↑ Cele mai vechi întâi',desc:'↓ Cele mai noi întâi'};
- function key(t){t=(t||'').replace(/\s+/g,' ');var m=t.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/);if(m)return +m[3]*10000+m[2]*100+ +m[1];
-  m=t.match(/(\d{1,2})\.(\d{4})/);if(m)return +m[2]*10000+m[1]*100+1;m=t.match(/\b(1[89]\d\d|20\d\d)\b/);return m?+m[1]*10000+101:null}
+ var LUNI={ianuarie:1,februarie:2,martie:3,aprilie:4,mai:5,iunie:6,iulie:7,august:8,septembrie:9,octombrie:10,noiembrie:11,decembrie:12,'începutul':1,'inceputul':1,'primăvara':4,'primavara':4,vara:7,'toamna':10,'sfârșitul':12,'sfarsitul':12};
+ function key(t){t=(t||'').replace(/\s+/g,' ').toLowerCase();var m=t.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/);if(m)return +m[3]*10000+m[2]*100+ +m[1];
+  m=t.match(/(\d{1,2})\.(\d{4})/);if(m)return +m[2]*10000+m[1]*100+1;
+  m=t.match(/([a-zăâîșțş]+)\s+(?:lui\s+)?(1[89]\d\d|20\d\d)/);if(m&&LUNI[m[1]])return +m[2]*10000+LUNI[m[1]]*100+1;
+  m=t.match(/\b(1[89]\d\d|20\d\d)\b/);return m?+m[1]*10000+101:null}
  var groups=[];
  function add(items,head){if(items.length>1)groups.push({items:items,head:head})}
  Array.prototype.forEach.call(document.querySelectorAll('.tl'),function(tl){
@@ -344,6 +347,8 @@ CRON_JS = r"""
  groups=groups.filter(function(g){return g.items.some(function(i){return key((i.querySelector('.tl-d,strong')||i).textContent)!==null})});
  var btns=[];
  groups.forEach(function(g){g.items.forEach(function(i,n){i.__o=n});
+  // reper fix după ultimul element: sortarea nu mai inserează față de un element care se mută și el (cauza ordinii greșite, 18.12.2026)
+  var last=g.items[g.items.length-1];g.end=document.createComment('cron-end');last.parentNode.insertBefore(g.end,last.nextSibling);
   var b=document.createElement('button');b.type='button';b.className='cron-ord';b.style.cssText='margin:6px 0 10px;padding:5px 12px;border:1px solid #c7d2fe;border-radius:999px;background:#eef2ff;color:#3730a3;font:600 12.5px system-ui,sans-serif;cursor:pointer';
   g.btn=b;btns.push(b);var h=g.head();
   h.parentNode.insertBefore(b,h);
@@ -351,7 +356,7 @@ CRON_JS = r"""
  function sortG(g,o){var it=g.items.slice();
   it.sort(function(a,b){var x=key((a.querySelector('.tl-d,strong')||a).textContent),y=key((b.querySelector('.tl-d,strong')||b).textContent);
    if(x===null&&y===null)return a.__o-b.__o;if(x===null)return 1;if(y===null)return -1;return (o==='asc'?x-y:y-x)||a.__o-b.__o});
-  var par=g.items[0].parentNode,ref=g.items[g.items.length-1].nextSibling;it.forEach(function(i){par.insertBefore(i,ref)});g.cur=o;
+  var par=g.items[0].parentNode;it.forEach(function(i){par.insertBefore(i,g.end)});g.cur=o;
   g.btn.textContent='Ordine: '+(o==='asc'?'crescător (vechi → nou)':'descrescător (nou → vechi)')+' · schimbă'}
  function apply(){groups.forEach(function(g){sortG(g,ord)})}
  groups.forEach(function(g){var f=key((g.items[0].querySelector('.tl-d,strong')||g.items[0]).textContent),l=key((g.items[g.items.length-1].querySelector('.tl-d,strong')||g.items[g.items.length-1]).textContent);

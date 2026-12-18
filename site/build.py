@@ -111,18 +111,26 @@ BIO = load(os.path.join(CONT, "biografii.json"), {}) or {}
 for _c in CATALOG:
     if BIO.get(_c["id"]):
         _c["biografie"] = BIO[_c["id"]]
-_LUNI_DU = re.compile(r"\bdu (\d{2})/(\d{2})/(\d{4})")
+_LUNI_DU = re.compile(r"\b(?:du|din) (\d{2})[/.](\d{2})[/.](\d{4})")
+
+
+_LUNI_RO = {"ianuarie": 1, "februarie": 2, "martie": 3, "aprilie": 4, "mai": 5, "iunie": 6, "iulie": 7, "august": 8,
+            "septembrie": 9, "octombrie": 10, "noiembrie": 11, "decembrie": 12, "începutul": 1, "inceputul": 1,
+            "primăvara": 4, "primavara": 4, "vara": 7, "toamna": 10, "sfârșitul": 12, "sfarsitul": 12}
 
 
 def _cheie_data(d):
     """Cheie de ordonare pentru „20.04.2022”, „04.2022”, „2022”, „2014–2016”; fără dată = la final."""
-    d = (d or "").strip()
-    m = re.match(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", d)
+    d = (d or "").strip().lower()
+    m = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", d)
     if m:
         return (int(m.group(3)), int(m.group(2)), int(m.group(1)))
-    m = re.match(r"(\d{1,2})\.(\d{4})", d)
+    m = re.search(r"(\d{1,2})\.(\d{4})", d)
     if m:
         return (int(m.group(2)), int(m.group(1)), 0)
+    m = re.search(r"([a-zăâîșțş]+)\s+(?:lui\s+)?(1[89]\d\d|20\d\d)", d)
+    if m and m.group(1) in _LUNI_RO:  # „mai 2023”, „vara 2023”, „decembrie 2025 – ianuarie 2026”
+        return (int(m.group(2)), _LUNI_RO[m.group(1)], 0)
     m = re.search(r"(1[89]\d\d|20\d\d)", d)
     if m:
         return (int(m.group(1)), 0, 0)
