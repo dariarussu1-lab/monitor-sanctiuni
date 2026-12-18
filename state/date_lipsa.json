@@ -616,7 +616,8 @@
   "b6fd93310c6378",
   "18eaa844f5a306",
   "80b5e909006a9e",
-  "d4590700065cd8"
+  "d4590700065cd8",
+  "50e19e6caac3db"
  ],
  "propuneri": {
   "p800001": {
@@ -6391,7 +6392,7 @@
    "cheie": "50e19e6caac3db",
    "msg": 624,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nData nașterii: <b>10.06.1992</b>\n📎 Sursa: <a href=\"https://data.europa.eu/apps/eusanctionstracker/subjects/175734\">data.europa.eu</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:59+02:00",
    "rec": {
     "camp": "data_nasterii",
@@ -6404,7 +6405,9 @@
     "cheie": "50e19e6caac3db",
     "gasit": "2026-12-18"
    },
-   "raspuns_la": "623"
+   "raspuns_la": "623",
+   "decis": "2026-12-18T16:00+02:00",
+   "de": "Purple_venom"
   },
   "p70006231": {
    "cheie": "83589a4cc381db",
