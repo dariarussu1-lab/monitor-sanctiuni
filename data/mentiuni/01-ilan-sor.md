@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 17.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 18.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -11,6 +11,8 @@ Actualizat automat: 17.12.2026 22:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-17 | stire | [Абрамович пользуется бизнес-джетом, связанным с Шором, и летал на нем на переговоры по платежной системе для отмывания денег А7 — «Система](https://theins.ru/news/300777) | The Insider | [rise.md](https://www.rise.md/ru/statya/авиафлот-шора-в-турции/) |
 | 2026-12-17 | stire | [Peter Șor a intrat în Consiliul Consultativ Științific al QuSecure](https://www.unite.ai/ru/peter-shor-qusecure-scientific-advisory-board/) | Unite.AI | — |
 | 2026-12-17 | telegram (neverificat) | [⚖️ Patru partide au fost dizolvate definitiv . Așa că acest precedent va rămâne la îndemâna oricărei guvernari.](https://t.me/observatorul/17734) | Telegram · Observatorul | — |
+| 2026-12-17 | stire | [Ies din umbră candidații de rezervă ai lui Șor, dacă Lungu și Șapa vor fi excluși din lupta pentru Bălți și Orhei](https://realitatea.md/ies-din-umbra-candidatii-de-rezerva-ai-lui-sor-daca-lungu-si-sapa-vor-fi-exclusi-din-lupta-pentru-balti-si-orhei/?utm_source) | realitatea.md | — |
+| 2026-12-17 | stire | [Boicotarea ședințelor Parlamentului de către PSRM și PP „ȘOR” nu au făcut bine nimănui. Ce spune Promo-LEX](https://realitatea.md/boicotarea-sedintelor-parlamentului-de-catre-psrm-si-pp-sor-nu-au-facut-bine-nimanui-ce-spune-promo-lex/?utm_source) | realitatea.md | — |
 | 2026-12-16 | telegram (neverificat) | [❗️ Arina Spătaru, alias Victoria Bogatu, alias maica Arina, a anunțat că își încheie activitatea politică și misiunea partidului „Alianța Liberalilor și Democraților pentru Europa”…](https://t.me/canal5_md/64226) | Telegram · Canal5 | — |
 | 2026-12-16 | telegram (neverificat) | [Nemerenco acuză guvernarea că revine la inițiativele promovate de Șor și socialiști în 2020](https://t.me/Omniapres/32995) | Telegram · Omniapres.md | — |
 | 2026-12-16 | telegram (neverificat) | [🔵 Partidul ALDE pregătește un „rebranding”, înaintea alegerilor locale din 2027.](https://t.me/agoramd/43159) | Telegram · AGORA | — |

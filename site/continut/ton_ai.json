@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "43a4f0a8335d",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-17 20:22 UTC",
+ "_actualizat": "2026-12-18 05:18 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -34,6 +34,15 @@
   "subiecte": [
    "Altele",
    "Social"
+  ],
+  "narative": []
+ },
+ "https://a1.ro/galerie/cine-este-elizaveta-cuznetova-miss-international-2026-a-fost-surprinsa-alaturi-de-vladimir-plahotniuc-cand-a-fost-retinut-id1167922-play2257473.html": {
+  "ton": "neg",
+  "incredere": 0.65,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic"
   ],
   "narative": []
  },
@@ -2287,6 +2296,14 @@
   ],
   "narative": []
  },
+ "https://realitatea.md/boicotarea-sedintelor-parlamentului-de-catre-psrm-si-pp-sor-nu-au-facut-bine-nimanui-ce-spune-promo-lex/?utm_source": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://realitatea.md/csj-a-mentinut-decizia-privind-excluderea-arinei-corsicova-din-cursa-electorala-pentru-sefia-balti/?utm_source": {
   "ton": "neg",
   "incredere": 0.8,
@@ -2310,6 +2327,15 @@
   "subiecte": [
    "Alegeri",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://realitatea.md/ies-din-umbra-candidatii-de-rezerva-ai-lui-sor-daca-lungu-si-sapa-vor-fi-exclusi-din-lupta-pentru-balti-si-orhei/?utm_source": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
@@ -6390,6 +6416,14 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118480": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Cultural"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -7023,6 +7057,16 @@
    "Social"
   ],
   "narative": []
+ },
+ "https://unimedia.info/ro/news/4225c20aec139b40/irina-vlah-despre-reforma-administrativ-teritoriala-astazi-am-asistat-la-un-vot-rusinos-indreptat-impotriva-majoritatii-populatiei": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://unimedia.info/ro/news/4b058fe4138cd87a/video-spatari-datoria-de-stat-o-vor-plati-copiii-si-nepotii-nostri-chicu-cui-ii-citesti-lectii-sefinea-ta-a-votat-14-miliarde-garantii-pentru-bancile-lui-sor-in-2014.html": {
   "ton": "neg",
