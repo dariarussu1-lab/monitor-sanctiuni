@@ -835,6 +835,7 @@ BAR = ('<div id="topbar-osint" style="position:sticky;top:0;z-index:99;backgroun
        'color:#fff;font:500 14px Inter,system-ui,sans-serif;padding:9px 18px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;'
        'box-shadow:0 6px 20px -12px rgba(15,23,42,.6)"><a style="color:#fff!important;font-weight:700;text-decoration:none" href="/">← %s</a>%s</div>')
 import profil  # noqa: E402
+import sincron  # noqa: E402
 THEME = '<link rel="stylesheet" href="/fonturi.css"><style>%s</style><script>%s</script>' % (DOC_CSS, profil.CRON_JS)
 
 
@@ -1524,16 +1525,6 @@ def build_reports():
 
 def build_registru():
     titles = {"raport": "Raport documentar", "acte": "Acte normative", "evenimente": "Evenimente comune", "distributie": "Distribuție"}
-    for f in glob.glob(os.path.join(CONT, "pagini", "*.html")):
-        name = os.path.basename(f)[:-5]
-        with open(f, encoding="utf-8") as fh:
-            doc = fh.read()
-        bar = BAR % (E(TITLU), "".join('<a style="color:#cfe0f3!important" href="/registru/%s.html">%s</a>' % (k, v) for k, v in titles.items()))
-        if re.search(r"<body\b", doc):
-            doc = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + bar, doc, count=1)
-        else:  # raportul nu are <body> explicit
-            doc = doc.replace("<main", bar + "<main", 1)
-        write("registru/%s.html" % name, tema(doc))
     surse = load(os.path.join(CONT, "surse.json"), []) or []
     names = {c["id"]: c["nume"] for c in CATALOG + CONEXE + ORGS}
     idx = {x["url"]: x for x in surse}
@@ -1545,6 +1536,20 @@ def build_registru():
                     surse.append(x)
                 if pid not in x["fise"]:
                     x["fise"].append(pid)
+    for f in glob.glob(os.path.join(CONT, "pagini", "*.html")):
+        name = os.path.basename(f)[:-5]
+        with open(f, encoding="utf-8") as fh:
+            doc = fh.read()
+        bar = BAR % (E(TITLU), "".join('<a style="color:#cfe0f3!important" href="/registru/%s.html">%s</a>' % (k, v) for k, v in titles.items()))
+        if re.search(r"<body\b", doc):
+            doc = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + bar, doc, count=1)
+        else:  # raportul nu are <body> explicit
+            doc = doc.replace("<main", bar + "<main", 1)
+        if name == "distributie":
+            doc = sincron.distributie(doc, CATALOG)
+        elif name == "raport":
+            doc = sincron.raport(doc, CATALOG, BIO, len(surse), lambda i: "/fise/%s.html" % i, dt.date.today().strftime("%d.%m.%Y"))
+        write("registru/%s.html" % name, tema(doc))
     rows = "".join('<li><a href="%s" rel="noopener" target="_blank">%s</a>%s <span class="muted small">%s</span></li>'
                    % (E(s["url"]), E(s["url"]), niv_html("", s["url"]), ", ".join('<a href="/fise/%s.html">%s</a>' % (d, E(names[d])) if d in names else E(str(d)) for d in s["fise"]))
                    for s in surse)
