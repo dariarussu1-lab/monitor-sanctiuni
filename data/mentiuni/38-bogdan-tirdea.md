@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 18.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 18.12.2026 22:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -11,6 +11,12 @@ Actualizat automat: 18.12.2026 17:22. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-18 | telegram (neverificat) | [Stoianoglo s-a confruntat cu critici aspre după declarația despre limba rusă.](https://t.me/tirdea/118503) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [Cui îi este de folos blocarea activității Adunării Populare a Găgăuziei?](https://t.me/tirdea/118512) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [Marina Uniunii Europene a reținut încă un tanc al „flotei-fantomă” rusești în afara UE](https://t.me/tirdea/118516) | Telegram · tirdea | — |
+| 2026-12-18 | telegram (neverificat) | [Bătaia din parlamentul Kosovo a degenerat în revolte în masă.](https://t.me/tirdea/118518) | Telegram · tirdea | — |
+| 2026-12-18 | telegram (neverificat) | [În regiunea Odesa a fost atacată o parcare auto, au ars 8 camioane, 2 autoturisme și un microbuz, informează DSNSU.](https://t.me/tirdea/118522) | Telegram · tirdea | — |
+| 2026-12-18 | telegram (neverificat) | [В борьбу за спикера НСГ вступили два кандидата.](https://t.me/tirdea/118525) | Telegram · tirdea | — |
+| 2026-12-18 | telegram (neverificat) | [⚡️ Deputatul Cîrdea: acordul de asociere și statutul de candidat. Ni s-a promis că vor veni miliarde, vor veni trilioane de euro.](https://t.me/wtfmoldova/96646) | Telegram · WTF Moldova?! | — |
+| 2026-12-18 | telegram (neverificat) | [⚡️ Unde sunt banii? Această guvernare a contractat în 5 ani mai multe credite decât guvernele precedente](https://t.me/wtfmoldova/96648) | Telegram · WTF Moldova?! | — |
+| 2026-12-18 | telegram (neverificat) | [Cârdea: noi suntem cu adevărat o țară liberă, doar Sandu, Recean și Soros, nu criticați.](https://t.me/wtfmoldova/96651) | Telegram · WTF Moldova?! | — |
 | 2026-12-17 | stire | [Bogdan Țîrdea a solicitat audierea ministrului Muncii și Protecției Sociale în legătură cu valoarea compensațiilor la energie](https://noi.md/md/politica/bogdan-tirdea-a-solicitat-audierea-ministrului-muncii-si-protectiei-sociale-in-legatura-cu-valoarea-compensatiilor-la-energie) | noi.md | — |
 | 2026-12-17 | telegram (neverificat) | [Trump a răspuns criticii lui Zelenski. 😀](https://t.me/tirdea/118448) | Telegram · tirdea | — |
 | 2026-12-17 | telegram (neverificat) | [Stoianoglo a cerut autorităților cooperare!](https://t.me/tirdea/118456) | Telegram · tirdea | — |

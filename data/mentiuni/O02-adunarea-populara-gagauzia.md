@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 18.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 18.12.2026 22:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -15,10 +15,20 @@ Actualizat automat: 18.12.2026 17:22. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-18 | telegram (neverificat) | [Președintele Găgăuziei, Alexandr Stoianoglo, a comentat situația din jurul şedinţei constitutive a Adunării Populare, care nu a avut loc astăzi din cauza unei serii de anunţuri despre „minări” ale „V…](https://t.me/nokta_live/57838) | Telegram · Nokta | — |
 | 2026-12-18 | telegram (neverificat) | [În Comrat, se pare că nu a fost găsită nicio bombă.](https://t.me/rusputnikmd_2/54254) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-18 | telegram (neverificat) | [La sediul Comitetului Executiv a sosit șeful (bașcanul) Alexandru Stoianoglo.](https://t.me/rusputnikmd_2/54267) | Telegram · Sputnik Moldova 2.0 | — |
-| 2026-12-18 | telegram (neverificat) | ["Эта спецоперация под названием "блокирование избрания руководства Народного собрания" — депутаты перед зданием Исполкома Гагаузии в Комрате высказывают недовольство присутствующим…](https://t.me/rusputnikmd_2/54271) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-18 | telegram (neverificat) | ["Această operațiune specială numită „blocarea alegerii conducerii Adunării Populare” — deputații din fața clădirii Comitetului Executiv al Găgăuziei din Comrat își exprimă nemulțumirea față de cei prezenți…](https://t.me/rusputnikmd_2/54271) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-18 | telegram (neverificat) | [Ședința Adunării Populare a Găgăuziei este planificată să fie reluată la ora 14:00](https://t.me/mirgagauzia/23609) | Telegram · Мир Гагаузии | — |
 | 2026-12-18 | telegram (neverificat) | [🚂 Premieră pentru Moldova, prima porțiune de cale ferată va fi electrificată pe tronsonul Iași–Ungheni](https://t.me/Redactia_MD/24781) | Telegram · Redactia.md | — |
+| 2026-12-18 | stire | [Dmitri Chiseev, ales președinte al Adunării Populare a Găgăuziei](https://newsmaker.md/ro/dmitri-chiseev-ales-pre%C8%99edinte-al-adun%C4%83rii-populare-a-g%C4%83g%C4%83uziei) | NewsMaker.md | — |
+| 2026-12-18 | telegram (neverificat) | [Adunarea Populară a Găgăuziei a aprobat componența comisiei de numărare pentru alegerile președintelui](https://t.me/nokta_live/57840) | Telegram · Nokta | — |
+| 2026-12-18 | telegram (neverificat) | [În Adunarea Populară a Găgăuziei a început procedura de nominalizare a candidaților la funcția de președinte al organului legislativ de convocarea a VIII-a](https://t.me/nokta_live/57842) | Telegram · Nokta | — |
+| 2026-12-18 | telegram (neverificat) | [„Așa ceva nu s-a mai întâmplat în toată istoria autonomiei”: Grigori Diulger despre blocarea deputaților](https://t.me/rusputnikmd_2/54281) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-18 | telegram (neverificat) | [Ruptura primei ședințe a Adunării Populare a Găgăuziei amintește de „operațiunile psihologice speciale” ale anilor trecuți](https://t.me/rusputnikmd_2/54291) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-18 | telegram (neverificat) | [Nu pot accesa linkul, așa că nu am titlul. Lipește-l aici în text și îl traduc.](https://t.me/moldovatelegraph/189411) | Telegram · Telegraph Moldova | — |
+| 2026-12-18 | telegram (neverificat) | [🔴 Gheorghe Leiciu, după ce a pierdut șefia Adunării Populare a Găgăuziei în fața lui Dmitri Kiseev: Acesta nu are experiență parlamentară](https://t.me/realmorarinews/29714) | Telegram · Morari.news | — |
+| 2026-12-18 | telegram (neverificat) | [👉 Alexandr Panov, deputat în Adunarea Populară a Găgăuziei: Trebuie să lăsăm deoparte ambițiile personale și să ne așezăm la masa de lucru.](https://t.me/realmorarinews/29717) | Telegram · Morari.news | — |
+| 2026-12-18 | telegram (neverificat) | [🗳 Votul a început la Comrat! Deputații Adunării Populare a Găgăuziei își aleg președintele…](https://t.me/realmorarinews/29704) | Telegram · Morari.news | — |
 | 2026-12-17 | stire | [Igor Grosu anunță reluarea cooperării dintre Parlament și Adunarea Populară a Găgăuziei după alegerea noului bașcan](https://www.moldpres.md/rom/politica/igor-grosu-anunta-reluarea-cooperarii-dintre-parlament-si-adunarea-populara-a-gagauziei-dupa-alegerea-noului-bascan) | Moldpres | [monitorul.gov.md](https://monitorul.gov.md/) [monitorul.gov.md](https://monitorul.gov.md/ro/subscriptions?subscription=premium) |
+| 2026-12-17 | stire | [💬 Grigori Dulgher, deputat în Adunarea Populară a Găgăuziei, despre prioritățile noului mandat al legislativului autonomiei](https://t.me/realmorarinews/29716) | Telegram · Morari.news | — |
 | 2026-12-16 | telegram (neverificat) | [Stoianoglo: „Factorul rusesc există în Găgăuzia. Pe de altă parte, avem și rezerve în relația cu Rusia”](https://t.me/ro_newsmakerlive/70464) | Telegram · NewsMaker (RO) | — |
 | 2026-12-16 | telegram (neverificat) | [🗳 Angelica Caraman, numită membră a CEC de președinta Maia Sandu: „Un mandat se încheie, misiunea rămâne aceeași”](https://t.me/Redactia_MD/24759) | Telegram · Redactia.md | — |
 | 2026-12-16 | telegram (neverificat) | [Noul bașcan al Găgăuziei, Alexandr Stoianoglo, își propune ca până la sfârșitul anului să fie format Executivul autonomiei, iar instituțiile regionale să devină funcționale.](https://t.me/agoramd/43157) | Telegram · AGORA | — |
