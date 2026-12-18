@@ -621,7 +621,8 @@
   "8e2032e2bf90b3",
   "83589a4cc381db",
   "f78e606278f52e",
-  "00adfcea3f5a86"
+  "00adfcea3f5a86",
+  "cbfea4d7fc04e4"
  ],
  "propuneri": {
   "p800001": {
@@ -6546,7 +6547,7 @@
    "cheie": "cbfea4d7fc04e4",
    "msg": 631,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nSursă nouă: <a href=\"https://mirotvorets.info/category/show/443\">https://mirotvorets.info/category/show/443</a>\n📎 Sursa: <a href=\"https://mirotvorets.info/category/show/443\">mirotvorets.info</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T16:00+02:00",
    "rec": {
     "camp": "sursa",
@@ -6559,7 +6560,9 @@
     "cheie": "cbfea4d7fc04e4",
     "gasit": "2026-12-18"
    },
-   "raspuns_la": "623"
+   "raspuns_la": "623",
+   "decis": "2026-12-18T16:01+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
