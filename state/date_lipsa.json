@@ -614,7 +614,8 @@
   "923123d413a7d4",
   "7c79f05350ad2e",
   "b6fd93310c6378",
-  "18eaa844f5a306"
+  "18eaa844f5a306",
+  "80b5e909006a9e"
  ],
  "propuneri": {
   "p800001": {
@@ -6345,7 +6346,7 @@
    "cheie": "80b5e909006a9e",
    "msg": 621,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Iurie Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/26-iurie-neculiti/\">26-iurie-neculiti</a>\n\nSursă nouă: <a href=\"https://find-and-update.company-information.service.gov.uk/officers/HzL6jhAi1uu13jmJBcS6c7x2AU4/appointments\">https://find-and-update.company-information.service.gov.uk/officers/HzL6jhAi1uu13jmJBcS6c7</a>\n📎 Sursa: <a href=\"https://find-and-update.company-information.service.gov.uk/officers/HzL6jhAi1uu13jmJBcS6c7x2AU4/appointments\">find-and-update.company-information.service.gov.uk</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:56+02:00",
    "rec": {
     "camp": "sursa",
@@ -6358,7 +6359,9 @@
     "cheie": "80b5e909006a9e",
     "gasit": "2026-12-18"
    },
-   "raspuns_la": "620"
+   "raspuns_la": "620",
+   "decis": "2026-12-18T15:56+02:00",
+   "de": "Purple_venom"
   },
   "p70006201": {
    "cheie": "d4590700065cd8",
