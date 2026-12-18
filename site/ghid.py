@@ -73,8 +73,8 @@ def modal_html():
 
 CSS = """
 .pghead{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.guide-btn{display:flex;align-items:center;justify-content:center;gap:9px;width:calc(100% - 8px);margin:0 4px 8px;color:#fff;border:0;border-radius:12px;padding:9px 12px;
-font:600 14.5px var(--font);cursor:pointer;background:linear-gradient(135deg,#e11d48,#be123c);box-shadow:0 8px 18px -8px rgba(225,29,72,.75);text-decoration:none}
+.guide-btn{display:flex;align-items:center;justify-content:center;gap:9px;width:calc(100% - 8px);margin:0 4px 8px;color:#fff;border:0;border-radius:12px;padding:7px 12px;line-height:1.55;
+font:600 14.5px/1.55 var(--font);cursor:pointer;background:linear-gradient(135deg,#e11d48,#be123c);box-shadow:0 8px 18px -8px rgba(225,29,72,.75);text-decoration:none}
 .guide-btn:hover{filter:brightness(1.07);text-decoration:none;color:#fff}
 .guide-btn .gi{width:20px;height:20px;flex:none;border-radius:50%;background:rgba(255,255,255,.25);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
 .gd-back{position:fixed;inset:0;z-index:300;background:rgba(11,16,32,.55);display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(2px)}

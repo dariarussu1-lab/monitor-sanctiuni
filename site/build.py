@@ -515,7 +515,7 @@ LOGO = _logo()
 
 
 def page(title, body, desc=""):
-    side = ghid.BUTON + despre.BUTON + "".join('<div class="nav-label">%s</div><nav class="menu">%s</nav>'
+    side = despre.BUTON + ghid.BUTON + "".join('<div class="nav-label">%s</div><nav class="menu">%s</nav>'
                    % (E(g), "".join('<a href="%s" data-nav><i></i>%s</a>' % (h, E(t)) for h, t in items))
                    for g, items in GRUPURI)
     side += '<nav class="menu"><a class="xl" href="%s" download>⬇ Descarcă Excel</a></nav>' % EXCEL
