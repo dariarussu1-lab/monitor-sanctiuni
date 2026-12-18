@@ -73,10 +73,10 @@ def modal_html():
 
 CSS = """
 .pghead{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.guide-btn{display:flex;align-items:center;gap:9px;width:100%;margin:0 0 8px;background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(165,180,252,.3);border-radius:12px;padding:8px 12px;
-font:600 14px var(--font);cursor:pointer;transition:background .15s,border-color .15s;text-align:left}
-.guide-btn:hover{background:rgba(255,255,255,.16);border-color:#a5b4fc}
-.guide-btn .gi{width:20px;height:20px;flex:none;border-radius:50%;background:#818cf8;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
+.guide-btn{display:flex;align-items:center;justify-content:center;gap:9px;width:calc(100% - 8px);margin:0 4px 8px;color:#fff;border:0;border-radius:12px;padding:9px 12px;
+font:600 14.5px var(--font);cursor:pointer;background:linear-gradient(135deg,#e11d48,#be123c);box-shadow:0 8px 18px -8px rgba(225,29,72,.75);text-decoration:none}
+.guide-btn:hover{filter:brightness(1.07);text-decoration:none;color:#fff}
+.guide-btn .gi{width:20px;height:20px;flex:none;border-radius:50%;background:rgba(255,255,255,.25);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
 .gd-back{position:fixed;inset:0;z-index:300;background:rgba(11,16,32,.55);display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(2px)}
 .gd-back[hidden]{display:none}
 .gd{position:relative;background:#fff;border-radius:18px;max-width:760px;width:100%;max-height:calc(100vh - 32px);overflow:auto;padding:24px 28px 22px;
