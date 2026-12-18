@@ -472,6 +472,11 @@ h1{font-size:24px;margin:0 0 2px}h2{margin:24px 0 10px}
 .card .cf .jb{background:#eef2ff;color:#3730a3;border-radius:6px;padding:1px 7px;font-weight:700;font-size:11px;letter-spacing:.03em}
 .card .cf .cx{color:var(--brand);font-weight:600;cursor:pointer;border-radius:6px;padding:1px 4px}.card .cf .cx:hover,.card .cf .cx:focus-visible{background:#eef2ff;text-decoration:underline}
 .card .cf .fr{margin-left:auto;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;justify-content:flex-end}.card .cf .lm{white-space:nowrap}.card .cf .vf{color:var(--brand);font-weight:600;white-space:nowrap}
+/* 18.12.2026 (cerut): fișele din liste ies în evidență cu umbră bleumarin rgb(0,45,97); portretele mari, cu contur, ca în fișa OSINT (140 px) */
+.card{box-shadow:0 2px 4px rgba(0,45,97,.10),0 10px 24px -8px rgba(0,45,97,.45)}
+.card:hover{box-shadow:0 2px 6px rgba(0,45,97,.16),0 18px 36px -10px rgba(0,45,97,.60)}
+.card .av{width:140px;height:140px;border-radius:12px;border:3px solid rgb(0,45,97);box-shadow:none;box-sizing:border-box;font-size:30px}
+@media (max-width:640px){.card .av{width:96px;height:96px;font-size:22px}}
 @media (max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.tools{grid-template-columns:1fr 1fr}.tools input[type=search]{grid-column:1/-1}main.content{padding:16px 14px 0}}
 @media (max-width:560px){.tools{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
 """ + ghid.CSS
