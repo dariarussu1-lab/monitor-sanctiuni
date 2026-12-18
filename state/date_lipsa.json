@@ -6252,7 +6252,7 @@
    "cheie": "c01c8b7f6d8e5d",
    "msg": 615,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Dumitru Chitoroagă</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/12-dumitru-chitoroaga/\">12-dumitru-chitoroaga</a>\n\nSursă nouă: <a href=\"https://profiles.rise.md/profile.php?id=260914131034&amp;lang=rom\">https://profiles.rise.md/profile.php?id=260914131034&amp;lang=rom</a>\n📎 Sursa: <a href=\"https://profiles.rise.md/profile.php?id=260914131034&amp;lang=rom\">profiles.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:53+02:00",
    "rec": {
     "camp": "sursa",
@@ -6265,7 +6265,10 @@
     "cheie": "c01c8b7f6d8e5d",
     "gasit": "2026-12-18"
    },
-   "raspuns_la": "611"
+   "raspuns_la": "611",
+   "decis": "2026-12-18T15:53+02:00",
+   "de": "Purple_venom",
+   "nota": "sursa era deja în fișă"
   }
  },
  "verificat_la": {
