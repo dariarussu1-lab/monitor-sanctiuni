@@ -623,7 +623,8 @@
   "f78e606278f52e",
   "00adfcea3f5a86",
   "cbfea4d7fc04e4",
-  "7ec7e163ed757b"
+  "7ec7e163ed757b",
+  "23ead2ad76edda"
  ],
  "propuneri": {
   "p800001": {
@@ -6510,7 +6511,7 @@
    "cheie": "23ead2ad76edda",
    "msg": 629,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nSursă nouă: <a href=\"https://www.europalibera.md/a/ue-pregateste-sanctiuni-contra-a-doi-frati-de-la-bender-acuzati-ca-lupta-in-razboiul-hibrid-al-rusiei-impotriva-europei/33407343.html\">https://www.europalibera.md/a/ue-pregateste-sanctiuni-contra-a-doi-frati-de-la-bender-acuz</a>\n📎 Sursa: <a href=\"https://www.europalibera.md/a/ue-pregateste-sanctiuni-contra-a-doi-frati-de-la-bender-acuzati-ca-lupta-in-razboiul-hibrid-al-rusiei-impotriva-europei/33407343.html\">www.europalibera.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T16:00+02:00",
    "rec": {
     "camp": "sursa",
@@ -6523,7 +6524,9 @@
     "cheie": "23ead2ad76edda",
     "gasit": "2026-12-18"
    },
-   "raspuns_la": "623"
+   "raspuns_la": "623",
+   "decis": "2026-12-18T16:01+02:00",
+   "de": "Purple_venom"
   },
   "p70006236": {
    "cheie": "00adfcea3f5a86",
