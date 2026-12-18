@@ -603,7 +603,8 @@
   "fc212e5feef41a",
   "206aecdc450908",
   "73a6544b589062",
-  "56a13830afa828"
+  "56a13830afa828",
+  "5fe7614870f625"
  ],
  "propuneri": {
   "p800001": {
@@ -6009,7 +6010,7 @@
    "cheie": "5fe7614870f625",
    "msg": 601,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Irina Vlah</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/07-irina-vlah/\">07-irina-vlah</a>\n\nRegim de sancțiuni lipsă: <b>01.01.2018</b> — Desemnare pe listele de sancțiuni: Lituania, 01.01.2018. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.migracija.lt/app/nam\">Lituania — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q12731069/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:03+02:00",
    "rec": {
     "id": "07-irina-vlah",
@@ -6028,7 +6029,9 @@
     "text": "Desemnare pe listele de sancțiuni: Lituania, 01.01.2018. Motivările aparțin autorităților care au sancționat.",
     "cheie": "5fe7614870f625",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-18T15:49+02:00",
+   "de": "Purple_venom"
   },
   "p800057": {
    "cheie": "c01189d3278718",
