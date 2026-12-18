@@ -610,7 +610,8 @@
   "a121aae4d3f945",
   "d47981eec698d0",
   "bbe908c2765f4a",
-  "4420bedbec1ca6"
+  "4420bedbec1ca6",
+  "923123d413a7d4"
  ],
  "propuneri": {
   "p800001": {
@@ -6206,7 +6207,7 @@
    "cheie": "923123d413a7d4",
    "msg": 613,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Dumitru Chitoroagă</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/12-dumitru-chitoroaga/\">12-dumitru-chitoroaga</a>\n\nLocul nașterii: <b>Chișinău, Republica Moldova</b>\n📎 Sursa: <a href=\"https://profiles.rise.md/profile.php?id=260914131034&amp;lang=rom\">profiles.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:53+02:00",
    "rec": {
     "camp": "loc_nasterii",
@@ -6219,7 +6220,9 @@
     "cheie": "923123d413a7d4",
     "gasit": "2026-12-18"
    },
-   "raspuns_la": "611"
+   "raspuns_la": "611",
+   "decis": "2026-12-18T15:53+02:00",
+   "de": "Purple_venom"
   },
   "p70006112": {
    "cheie": "7c79f05350ad2e",
