@@ -281,7 +281,7 @@ def mentions(pid):
 MENT = {c["id"]: mentions(c["id"]) for c in CATALOG + CONEXE + ORGS}
 sys.path.insert(0, SITE)
 import despre  # noqa: E402
-import voce  # noqa: E402
+import sunet  # noqa: E402
 import ghid  # noqa: E402  ghidul „Cum folosești registrul”
 import ton  # noqa: E402  tonul știrilor și trendul
 ton.incarca_manual(CONT)
@@ -438,7 +438,7 @@ footer{color:var(--muted);font-size:12.5px;padding:22px 0 30px;margin-top:34px;b
 @media (max-width:900px){body.app{flex-direction:column}
 aside.side{width:auto;height:auto;position:static;padding:14px 14px 10px;gap:0}
 .brand{margin:0 0 10px}.brand .logo{width:42px;height:42px;border-radius:12px}.brand b{font-size:17px}
-.nav-label,.side-foot{display:none}
+.nav-label{display:none}.side-foot{padding:6px 0 0}.side-foot .foot-txt{display:none}
 nav.menu{flex-direction:row;flex-wrap:wrap;gap:4px}nav.menu a{padding:6px 10px;font-size:13.5px}nav.menu a i{display:none}
 nav.menu a.xl{margin:0}
 main.content{padding:20px 16px 0}}
@@ -516,7 +516,7 @@ LOGO = _logo()
 
 
 def page(title, body, desc=""):
-    side = despre.BUTON + ghid.BUTON + voce.BUTON + "".join('<div class="nav-label">%s</div><nav class="menu">%s</nav>'
+    side = despre.BUTON + ghid.BUTON + "".join('<div class="nav-label">%s</div><nav class="menu">%s</nav>'
                    % (E(g), "".join('<a href="%s" data-nav><i></i>%s</a>' % (h, E(t)) for h, t in items))
                    for g, items in GRUPURI)
     side += '<nav class="menu"><a class="xl" href="%s" download>⬇ Descarcă Excel</a></nav>' % EXCEL
@@ -524,11 +524,11 @@ def page(title, body, desc=""):
             "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
             "<meta name=\"robots\" content=\"noindex,nofollow\">"
             "<title>%s · %s</title><meta name=\"description\" content=\"%s\">"
-            "<link rel=\"stylesheet\" href=\"/fonturi.css\"><link rel=\"stylesheet\" href=\"/stil.css\"></head><body class=\"app\">" + voce.TOP +
+            "<link rel=\"stylesheet\" href=\"/fonturi.css\"><link rel=\"stylesheet\" href=\"/stil.css\"></head><body class=\"app\">"
             "<aside class=\"side\"><a class=\"brand\" href=\"/\">%s<span><b>%s</b><small>%s</small></span></a>%s"
-            "<div class=\"side-foot\"><span class=\"priv\">privat</span><br>Actualizat: %s<br>(ora Chișinăului)</div></aside>"
+            "<div class=\"side-foot\"><span class=\"priv\">privat</span>" + sunet.BUTON + "<br><span class=\"foot-txt\">Actualizat: %s<br>(ora Chișinăului)</span></div></aside>"
             "<main class=\"content\"><div class=\"wrap\">%s"
-            "<footer>%s<br>Pagină privată, nu o distribui.</footer></div></main>" + ghid.modal_html() + "<script>" + ghid.HL_JS + "</script><script>" + ghid.JS + "</script><script>" + voce.JS + "</script></body></html>"
+            "<footer>%s<br>Pagină privată, nu o distribui.</footer></div></main>" + ghid.modal_html() + "<script>" + ghid.HL_JS + "</script><script>" + ghid.JS + "</script><script>" + sunet.JS + "</script></body></html>"
             ) % (E(title), E(TITLU), E(desc), LOGO, E(BRAND[0]), E(BRAND[1]), side,
                  AZI.strftime("%d.%m.%Y %H:%M"), body, E(DISCLAIMER))
 
@@ -1764,7 +1764,7 @@ def main():
     sys.path.insert(0, SITE)
     import profil
     profil.NIV_TITLU = {k: "%s · %s: %s" % (k, v.get("nume", ""), v.get("descriere", "")) for k, v in ((_mon._niv_cfg()["cfg"].get("niveluri") or {}) if _mon else {}).items()}
-    write("stil.css", CSS + profil.CSS + ton.CSS + NIV_CSS + voce.CSS)
+    write("stil.css", CSS + profil.CSS + ton.CSS + NIV_CSS + sunet.CSS)
     shutil.copy(os.path.join(SITE, "fonturi.css"), os.path.join(OUT, "fonturi.css"))
     # Cloudflare: nimic nu se indexează, nimic nu se păstrează în cache-uri publice
     write("_headers", "/*\n  X-Robots-Tag: noindex, nofollow\n  Cache-Control: private, no-cache\n  Referrer-Policy: no-referrer\n")
