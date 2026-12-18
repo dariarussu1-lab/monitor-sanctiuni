@@ -605,7 +605,8 @@
   "73a6544b589062",
   "56a13830afa828",
   "5fe7614870f625",
-  "c01189d3278718"
+  "c01189d3278718",
+  "514a2214293853"
  ],
  "propuneri": {
   "p800001": {
@@ -6067,7 +6068,7 @@
    "cheie": "514a2214293853",
    "msg": 603,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Constantin Starîș</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/39-constantin-staris/\">39-constantin-staris</a>\n\nRegim de sancțiuni lipsă: <b>20.09.2025</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q18278173/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:03+02:00",
    "rec": {
     "id": "39-constantin-staris",
@@ -6086,7 +6087,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
     "cheie": "514a2214293853",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-18T15:49+02:00",
+   "de": "Purple_venom"
   },
   "p800059": {
    "cheie": "a121aae4d3f945",
