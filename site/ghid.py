@@ -51,9 +51,9 @@ MODAL = """
 </ul>
 <h3>5. Cum citești o fișă</h3>
 <ul class="gd-l gd-t">
-<li><button type="button" class="gt" data-tip="Nu există dovezi publice, declarații oficiale sau acțiuni verificabile prin care persoana să se fi delimitat de entitățile sau activitățile sancționate.">Disociere neidentificată<i>?</i></button></li>
-<li><button type="button" class="gt" data-tip="Informații validate prin surse independente (ex: StopFals, RISE, registre oficiale) care confirmă sau infirmă afirmațiile din spațiul public.">Verificări factuale<i>?</i></button></li>
-<li><button type="button" class="gt" data-tip="Modificări recente ale listelor de sancțiuni emise de Uniunea Europeană, Trezoreria SUA (OFAC), Regatul Unit, Canada sau Elveția.">Actualizare UE / OFAC / UK<i>?</i></button></li>
+<li><button type="button" class="gt" data-tip="Nu există dovezi publice, declarații oficiale sau acțiuni verificabile prin care persoana să se fi delimitat de entitățile sau activitățile sancționate.">Disociere neidentificată<i>?</i></button><span class="gd-def">Nu există dovezi publice, declarații oficiale sau acțiuni verificabile prin care persoana să se fi delimitat de entitățile sau activitățile sancționate.</span></li>
+<li><button type="button" class="gt" data-tip="Informații validate prin surse independente (ex: StopFals, RISE, registre oficiale) care confirmă sau infirmă afirmațiile din spațiul public.">Verificări factuale<i>?</i></button><span class="gd-def">Informații validate prin surse independente (ex: StopFals, RISE, registre oficiale) care confirmă sau infirmă afirmațiile din spațiul public.</span></li>
+<li><button type="button" class="gt" data-tip="Modificări recente ale listelor de sancțiuni emise de Uniunea Europeană, Trezoreria SUA (OFAC), Regatul Unit, Canada sau Elveția.">Actualizare UE / OFAC / UK<i>?</i></button><span class="gd-def">Modificări recente ale listelor de sancțiuni emise de Uniunea Europeană, Trezoreria SUA (OFAC), Regatul Unit, Canada sau Elveția.</span></li>
 </ul>
 <h3>6. Acțiuni rapide</h3>
 <ul class="gd-l gd-a">
@@ -91,6 +91,7 @@ box-shadow:0 30px 70px -20px rgba(15,23,42,.6);outline:none}
 .gt i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-left:5px;border-radius:50%;
 background:#eef2ff;color:var(--brand);font-size:11px;font-weight:700;vertical-align:1px}
 .gt:hover i,.gt:focus-visible i{background:var(--brand);color:#fff}
+.gd-def{display:block;margin-top:3px;color:var(--ink2);font-size:13.5px;line-height:1.5}
 .gt-pop{position:fixed;z-index:400;max-width:320px;background:#0f172a;color:#f1f5f9;font-size:13.5px;line-height:1.5;padding:10px 13px;border-radius:12px;
 box-shadow:0 14px 34px -10px rgba(15,23,42,.6)}
 .gt-pop[hidden]{display:none}
@@ -122,8 +123,9 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!back.hidde
   if(e.shiftKey&&(document.activeElement===a||document.activeElement===dlg)){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
 [].forEach.call(dlg.querySelectorAll('.gt'),function(b){
  b.addEventListener('mouseenter',function(){showPop(b)});b.addEventListener('mouseleave',hidePop);
- b.addEventListener('focus',function(){showPop(b)});b.addEventListener('blur',hidePop);
- b.addEventListener('click',function(e){e.stopPropagation();cur===b&&!pop.hidden?hidePop():showPop(b)})});
+ b.addEventListener('blur',hidePop);
+ b.addEventListener('click',function(e){e.stopPropagation();cur=null;showPop(b)})});
+dlg.addEventListener('click',function(e){if(!e.target.closest('.gt'))hidePop()});
 dlg.addEventListener('scroll',hidePop);
 [].forEach.call(dlg.querySelectorAll('a[data-gl]'),function(a){a.addEventListener('click',function(e){
  e.preventDefault();var o={s:a.dataset.gl,f:!!a.dataset.focus},href=a.getAttribute('href');hide();
