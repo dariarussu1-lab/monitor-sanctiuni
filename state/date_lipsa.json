@@ -618,7 +618,8 @@
   "80b5e909006a9e",
   "d4590700065cd8",
   "50e19e6caac3db",
-  "8e2032e2bf90b3"
+  "8e2032e2bf90b3",
+  "83589a4cc381db"
  ],
  "propuneri": {
   "p800001": {
@@ -6414,7 +6415,7 @@
    "cheie": "83589a4cc381db",
    "msg": 625,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ivan Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/27-ivan-neculiti/\">27-ivan-neculiti</a>\n\nLocul nașterii: <b>Bender (Tighina), Republica Moldova</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: Bender, Republica Moldova\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:59+02:00",
    "rec": {
     "camp": "loc_nasterii",
@@ -6428,7 +6429,9 @@
     "gasit": "2026-12-18",
     "vechi_val": "Bender, Republica Moldova"
    },
-   "raspuns_la": "623"
+   "raspuns_la": "623",
+   "decis": "2026-12-18T16:00+02:00",
+   "de": "Purple_venom"
   },
   "p70006232": {
    "cheie": "8e2032e2bf90b3",
