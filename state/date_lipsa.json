@@ -612,7 +612,8 @@
   "bbe908c2765f4a",
   "4420bedbec1ca6",
   "923123d413a7d4",
-  "7c79f05350ad2e"
+  "7c79f05350ad2e",
+  "b6fd93310c6378"
  ],
  "propuneri": {
   "p800001": {
@@ -6275,7 +6276,7 @@
    "cheie": "b6fd93310c6378",
    "msg": 617,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Iurie Neculițî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/26-iurie-neculiti/\">26-iurie-neculiti</a>\n\nData nașterii: <b>20.02.1999</b>\n📎 Sursa: <a href=\"https://gov.md/sites/default/files/media/documents/2026-01/Decizia%20CIS%20nr.%2022%20consolidat%C4%83.pdf\">gov.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:55+02:00",
    "rec": {
     "camp": "data_nasterii",
@@ -6288,7 +6289,9 @@
     "cheie": "b6fd93310c6378",
     "gasit": "2026-12-18"
    },
-   "raspuns_la": "616"
+   "raspuns_la": "616",
+   "decis": "2026-12-18T15:55+02:00",
+   "de": "Purple_venom"
   },
   "p70006161": {
    "cheie": "18eaa844f5a306",
