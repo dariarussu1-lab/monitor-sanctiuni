@@ -524,7 +524,7 @@ def page(title, body, desc=""):
             "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
             "<meta name=\"robots\" content=\"noindex,nofollow\">"
             "<title>%s · %s</title><meta name=\"description\" content=\"%s\">"
-            "<link rel=\"stylesheet\" href=\"/fonturi.css\"><link rel=\"stylesheet\" href=\"/stil.css\"></head><body class=\"app\">"
+            "<link rel=\"stylesheet\" href=\"/fonturi.css\"><link rel=\"stylesheet\" href=\"/stil.css\"></head><body class=\"app\">" + voce.TOP +
             "<aside class=\"side\"><a class=\"brand\" href=\"/\">%s<span><b>%s</b><small>%s</small></span></a>%s"
             "<div class=\"side-foot\"><span class=\"priv\">privat</span><br>Actualizat: %s<br>(ora Chișinăului)</div></aside>"
             "<main class=\"content\"><div class=\"wrap\">%s"

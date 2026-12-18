@@ -7,7 +7,13 @@ BUTON = ('<button type="button" class="voce-btn" id="voce-btn" aria-pressed="fal
          'title="Citire cu voce: pornește / oprește"><span class="vi" aria-hidden="true">🔇</span>'
          '<span class="vt">Citire cu voce: oprită</span></button>')
 
+TOP = ('<button type="button" class="voce-top" id="voce-top" aria-pressed="false" '
+       'title="Citire cu voce: pornește / oprește" aria-label="Citire cu voce"><span class="vi" aria-hidden="true">🔇</span></button>')
+
 CSS = """
+.voce-top{position:fixed;top:10px;right:12px;z-index:60;width:42px;height:42px;border-radius:50%;border:1px solid #c9ced6;background:#fff;
+color:#123;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.voce-top.on{border-color:#3fb67a;background:#e7f7ef}
 .voce-btn{display:flex;align-items:center;gap:8px;width:calc(100% - 24px);margin:6px 12px;padding:8px 12px;border:1px solid rgba(255,255,255,.25);
 border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:.9em;cursor:pointer;text-align:left}
 .voce-btn:hover,.voce-btn:focus-visible{background:rgba(255,255,255,.1)}
@@ -15,9 +21,9 @@ border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:.
 """
 
 JS = r"""(function(){
-var K='voce',syn=window.speechSynthesis,btn=document.getElementById('voce-btn');
+var K='voce',syn=window.speechSynthesis,btn=document.getElementById('voce-btn'),top=document.getElementById('voce-top');
 if(!btn)return;
-if(!syn||!window.SpeechSynthesisUtterance){btn.disabled=true;btn.querySelector('.vt').textContent='Citire cu voce: indisponibilă';return}
+if(!syn||!window.SpeechSynthesisUtterance){btn.disabled=true;if(top)top.disabled=true;btn.querySelector('.vt').textContent='Citire cu voce: indisponibilă';return}
 var on=false,voice=null,pend=null;
 try{on=localStorage.getItem(K)==='1'}catch(e){}
 function pick(){var v=syn.getVoices()||[];voice=null;
@@ -30,10 +36,12 @@ function say(t,force){t=clean(t);if(!t||(!on&&!force))return;
   u.onerror=function(e){if(e&&e.error==='not-allowed')pend=t};
   pend=null;syn.speak(u)}catch(e){}}
 function paint(){btn.classList.toggle('on',on);btn.setAttribute('aria-pressed',on?'true':'false');
- btn.querySelector('.vi').textContent=on?'🔊':'🔇';btn.querySelector('.vt').textContent='Citire cu voce: '+(on?'pornită':'oprită')}
+ btn.querySelector('.vi').textContent=on?'🔊':'🔇';
+ if(top){top.classList.toggle('on',on);top.setAttribute('aria-pressed',on?'true':'false');top.querySelector('.vi').textContent=on?'🔊':'🔇'}btn.querySelector('.vt').textContent='Citire cu voce: '+(on?'pornită':'oprită')}
 paint();
-btn.addEventListener('click',function(){on=!on;try{localStorage.setItem(K,on?'1':'0')}catch(e){}paint();
- if(on)say('Citirea cu voce este pornită',true);else{syn.cancel()}});
+function flip(){on=!on;try{localStorage.setItem(K,on?'1':'0')}catch(e){}paint();
+ if(on)say('Citirea cu voce este pornită',true);else{syn.cancel()}}
+btn.addEventListener('click',flip);if(top)top.addEventListener('click',flip);
 // la prima atingere, citește ce a fost blocat de browser până la primul gest al utilizatorului
 document.addEventListener('click',function(){if(pend&&on){var t=pend;pend=null;say(t)}},true);
 // secțiunea curentă
@@ -41,7 +49,7 @@ if(on){var h=document.querySelector('main h1')||document.querySelector('h1');
  say('Secțiunea: '+(h?h.textContent:document.title.split('·')[0]))}
 // acțiuni (delegare)
 var qt;
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a||a===btn)return;
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a||a===btn||a===top)return;
  if(a.matches('.xl'))return say('Se descarcă fișierul Excel');
  if(a.id==='guide-open')return say('Ghidul este deschis');
  if(a.id==='guide-close')return say('Ghidul este închis');
