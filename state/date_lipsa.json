@@ -608,7 +608,8 @@
   "c01189d3278718",
   "514a2214293853",
   "a121aae4d3f945",
-  "d47981eec698d0"
+  "d47981eec698d0",
+  "bbe908c2765f4a"
  ],
  "propuneri": {
   "p800001": {
@@ -6153,7 +6154,7 @@
    "cheie": "bbe908c2765f4a",
    "msg": 606,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Vladimir Plahotniuc</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/17-vladimir-plahotniuc/\">17-vladimir-plahotniuc</a>\n\nRegim de sancțiuni lipsă: <b>28.06.2023</b> — Desemnare pe listele de sancțiuni: Elveția (SECO), 28.06.2023. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q4364752/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-18T15:03+02:00",
    "rec": {
     "id": "17-vladimir-plahotniuc",
@@ -6172,7 +6173,9 @@
     "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 28.06.2023. Motivările aparțin autorităților care au sancționat.",
     "cheie": "bbe908c2765f4a",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-18T15:50+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
