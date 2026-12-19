@@ -46,8 +46,12 @@
     "https://www.legislation.gov.uk/uksi/2021/488/contents",
     "https://www.moldova1.md/p/77748/curtea-de-apel-mentine-condamnarea-marinei-tauber-la-7-ani-si-6-luni-de-inchisoare-in-dosarul-finantarii-ilegale-a-fostului-partid-sor-",
     "https://www.moldpres.md/rom/societate/curtea-de-apel-a-mentinut-condamnarea-marinei-tauber-la-7-ani-si-6-luni-de-inchisoare",
-    "https://www.opensanctions.org/entities/Q97763578/"
+    "https://www.opensanctions.org/entities/Q97763578/",
+    "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html"
   ],
   "registry_edition": "30.11.2026",
-  "birth_place": "Chișinău, Republica Moldova"
+  "birth_place": "Chișinău, Republica Moldova",
+  "regimuri_extra": [
+    "Elveția"
+  ]
 }
