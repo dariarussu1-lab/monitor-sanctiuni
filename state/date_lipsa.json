@@ -520,7 +520,8 @@
   "c9460d71fe20c4",
   "14fbbaef982c24",
   "73640f986e0d42",
-  "a0f1e44b085fc2"
+  "a0f1e44b085fc2",
+  "1f6f8074df4e90"
  ],
  "propuneri": {
   "p800001": {
@@ -6584,7 +6585,7 @@
    "cheie": "1f6f8074df4e90",
    "msg": 646,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Iurie Ciofu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/40-iurie-ciofu/\">40-iurie-ciofu</a>\n\nRegim de sancțiuni lipsă: <b>20.09.2025</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/ua-nsdc-33656-cofu-urie/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-19T15:03+02:00",
    "rec": {
     "id": "40-iurie-ciofu",
@@ -6603,7 +6604,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
     "cheie": "1f6f8074df4e90",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-19T20:52+02:00",
+   "de": "Purple_venom"
   },
   "p800067": {
    "cheie": "ff171c729f058a",
