@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 19.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Actualizat automat: 19.12.2026 12:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-17 | stire | [Judecătoria nu va atrage sora Guțul în dosarul privind confiscarea a 1,25 milioane de lei: CSM a respins cererea avocatului fostei bașcane](https://nokta.md/sud-ne-budet-privlekat-sestru-gutsul-k-delu-o-konfiskatsii-1-25-mln-leev-vsp-otkazala-advokatu-eks-bashkanki/) | Nokta.md | — |
 | 2026-12-17 | stire | [A fost luată o nouă hotărâre judecătorească în cauza privind bunurile Evgeniei Guțul](https://noi.md/ru/politika/prinyato-novoe-sudebnoe-reshenie-po-delu-ob-imushhestve-evgenii-gucul) | noi.md | — |
 | 2026-12-17 | telegram (neverificat) | [Partidul „Moldova Mare” cere investigarea activității companiilor Energocom din România. Cum se câștigă miliarde și unde ajung banii?](https://t.me/canal5_md/64329) | Telegram · Canal5 | — |
+| 2026-12-17 | stire | [CSJ a respins recursul Evgheniei Guțul în dosarul averii nejustificate](https://stiri.md/article/social/csj-a-respins-recursul-evgheniei-gutul-in-dosarul-averii-nejustificate) | Stiri.md | — |
 | 2026-12-15 | telegram (neverificat) | [😡 „Pur și simplu prim-ministrul” Lianca e gata să-i dea pe toți de gol: „De ce Sandu, Rechan și Lazăr sunt liberi, iar mie, pentru ceea ce au făcut și ei, mi-au dat pedeapsă reală?”](https://t.me/gagauzreal/46310) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-15 | telegram (neverificat) | [❗️ Lungu: Crima din Magdacesti este o consecinta a neglijenței lui Cernautanu si Misail-Nikitin](https://t.me/partidulsansa/8007) | Telegram · Partidul Politic "Șansă" | — |
 | 2026-12-12 | stire | [(VIDEO) Stoianoglo – nu Guțul, Transnistria pictează o prezență la vot, cu Nosatîi n-au împărțit? / „Discuție” cu Ecaterina Dubasova](https://newsmaker.md/ru/stoyanoglo-ne-guczul-pridnestrove-risuet-yavku-s-nosatym-ne-podelilis-razborka) | NewsMaker.md | — |

@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 19.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -9,6 +9,11 @@ Actualizat automat: 19.12.2026 12:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-19 | telegram (neverificat) | [Și dumneavoastră, stimate domn, ați ocupat funcția în urma pseudoalegerilor.](https://t.me/tirdea/118540) | Telegram · tirdea | — |
 | 2026-12-19 | telegram (neverificat) | [Sorokin Dmitri Sergheevici,](https://t.me/tirdea/118544) | Telegram · tirdea | — |
 | 2026-12-19 | telegram (neverificat) | [Încă o represalii împotriva unui judecător incomod?](https://t.me/tirdea/118547) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [⚡️ În Moldova a apărut o listă cu artiști nedoriți. Mai exact, aceasta s-a extins. Anterior, pe ea figurau 26 de persoane, acum](https://t.me/tirdea/118550) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [Kievul a fost inundat. A cedat canalizarea. 😱](https://t.me/tirdea/118552) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [🔔 🆒 🔥 În Franța a luat foc o fabrică a gigantului industriei de apărare Safran, care livrează armament Ucrainei.](https://t.me/tirdea/118554) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [Ieri, parlamentul, cu voturile deputaților PAS, a aprobat numirea a trei noi membri ai Comisiei Electorale Centrale. Este vorba despre Rita Lefter-Simașko, Dana Muntean și Natalia Țurcan…](https://t.me/tirdea/118556) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [Este în curs o revoluție în Marea Britanie?](https://t.me/tirdea/118560) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [🆒 🔔 Nu raspunzi la sms. ..](https://t.me/tirdea/118489) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [🔥 🔥 📌 Corupția în armată: noi arestări!](https://t.me/tirdea/118493) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [🔴 🔴 🔴 Moldova a pierdut aproape 95% din terenul agricol irigat în 35 de ani.](https://t.me/tirdea/118496) | Telegram · tirdea | — |

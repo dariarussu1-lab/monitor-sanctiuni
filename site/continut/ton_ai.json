@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-19 10:21 UTC",
+ "_actualizat": "2026-12-19 15:22 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1708,6 +1708,14 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/politika/irina-vlah-kazhdyj-narod-dorozhit-svoim-suverenitetom-mirom-i-pravom-samomu-reshati-svoyo-budushhee?prev": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/politika/kto-pretenduet-na-mesta-v-narodnom-sobranii-gagauzii-ot-aliyansa-moldavan?prev": {
   "ton": "neu",
   "incredere": 0.85,
@@ -2621,6 +2629,15 @@
   ],
   "narative": []
  },
+ "https://stiri.md/article/politica/cna-va-examina-sesizarea-victoriei-furtuna-privind-utilizarea-fondurilor-usaid": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://stiri.md/article/politica/condamnata-la-chisinau-marina-tauber-acuza-la-moscova-incalcarea-drepturilor-omului": {
   "ton": "neg",
   "incredere": 0.75,
@@ -2707,6 +2724,16 @@
   "incredere": 0.75,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://stiri.md/article/social/csj-a-respins-recursul-evgheniei-gutul-in-dosarul-averii-nejustificate": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Infracțiuni",
+   "corupție",
+   "procesual-penal"
   ],
   "narative": []
  },
@@ -2916,6 +2943,14 @@
   "incredere": 0.8,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/CAVCALIUC/5262": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "corupție"
   ],
   "narative": []
  },
@@ -4575,6 +4610,22 @@
   "incredere": 0.8,
   "subiecte": [
    "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4297": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4306": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Social"
   ],
   "narative": []
  },
@@ -7021,6 +7072,49 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/tirdea/118550": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Cultural",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118552": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Servicii comunale"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118554": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar",
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118556": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118560": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
  },
  "https://t.me/tv8md/31214": {
   "ton": "neu",

@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 18.12.2026 17:23. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-19 | stire | [Irina Vlah: „Fiecare popor își prețuiește suveranitatea, pacea și dreptul de a-și decide singur viitorul”](https://noi.md/md/politika/irina-vlah-kazhdyj-narod-dorozhit-svoim-suverenitetom-mirom-i-pravom-samomu-reshati-svoyo-budushhee?prev) | noi.md | — |
+| 2026-12-19 | telegram (neverificat) | [Ziua Sfântului Nicolae Făcătorul de Minuni — la Bauerci, printre oamenii dragi inimii mele. Fie ca rugăciunile noastre să fie auzite, iar inimile să fie mereu deschise binelui!](https://t.me/irinavlahofficial/4297) | Telegram · Irina Vlah | — |
+| 2026-12-19 | telegram (neverificat) | [Astăzi este o zi deosebită pentru toți cei care cred în puterea faptelor bune. Împreună cu băurcenii am sărbătorit Ziua Sfântului Nicolae Făcătorul de Minuni printr-o rugăciune pentru pacea în țara noastră.](https://t.me/irinavlahofficial/4306) | Telegram · Irina Vlah | — |
 | 2026-12-18 | telegram (neverificat) | [Perioada de aflare în rezerva militară în Republica Moldova ar putea fi prelungită până la vârsta de 65 de ani. În plus, se introduc cursuri de pregătire pentru cei care nu au făcu…](https://t.me/irinavlahofficial/4296) | Telegram · Irina Vlah | — |
 | 2026-12-18 | stire | [Irina Vlah: Autoritățile vor să înăsprească regulile privind serviciul militar. De aceasta are nevoie Moldova acum?](https://unimedia.info/ro/news/6c86e40e36918844/irina-vlah-autoritatile-vor-sa-inaspreasca-regulile-privind-serviciul-militar-de-aceasta-are-nevoie-moldova-acum) | Unimedia | — |
 | 2026-12-18 | stire | [Irina Vlah: Trebuie să deschidem întreprinderi în sate, să creăm locuri de muncă, nu să organizăm adunări militare](https://www.md.kp.media/daily/277843.5/5344099/) | MD.KP.MEDIA | — |
