@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 18.12.2026 22:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -27,6 +27,8 @@ Actualizat automat: 18.12.2026 22:22. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-18 | telegram (neverificat) | [🔴 Gheorghe Leiciu, după ce a pierdut șefia Adunării Populare a Găgăuziei în fața lui Dmitri Kiseev: Acesta nu are experiență parlamentară](https://t.me/realmorarinews/29714) | Telegram · Morari.news | — |
 | 2026-12-18 | telegram (neverificat) | [👉 Alexandr Panov, deputat în Adunarea Populară a Găgăuziei: Trebuie să lăsăm deoparte ambițiile personale și să ne așezăm la masa de lucru.](https://t.me/realmorarinews/29717) | Telegram · Morari.news | — |
 | 2026-12-18 | telegram (neverificat) | [🗳 Votul a început la Comrat! Deputații Adunării Populare a Găgăuziei își aleg președintele…](https://t.me/realmorarinews/29704) | Telegram · Morari.news | — |
+| 2026-12-18 | stire | [Un personaj din anturajul oamenilor lui Șor, ales în fruntea Adunării Populare din Găgăuzia](https://www.deschide.md/un-personaj-din-anturajul-oamenilor-lui-sor-ales-in-fruntea-adunarii-populare-din-gagauzia) | Deschide.md | — |
+| 2026-12-18 | telegram (neverificat) | [Deputații Adunării Populare din Găgăuzia (PAG) aproape au încheiat formarea organelor de lucru.](https://t.me/rusputnikmd_2/54304) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-17 | stire | [Igor Grosu anunță reluarea cooperării dintre Parlament și Adunarea Populară a Găgăuziei după alegerea noului bașcan](https://www.moldpres.md/rom/politica/igor-grosu-anunta-reluarea-cooperarii-dintre-parlament-si-adunarea-populara-a-gagauziei-dupa-alegerea-noului-bascan) | Moldpres | [monitorul.gov.md](https://monitorul.gov.md/) [monitorul.gov.md](https://monitorul.gov.md/ro/subscriptions?subscription=premium) |
 | 2026-12-17 | stire | [💬 Grigori Dulgher, deputat în Adunarea Populară a Găgăuziei, despre prioritățile noului mandat al legislativului autonomiei](https://t.me/realmorarinews/29716) | Telegram · Morari.news | — |
 | 2026-12-16 | telegram (neverificat) | [Stoianoglo: „Factorul rusesc există în Găgăuzia. Pe de altă parte, avem și rezerve în relația cu Rusia”](https://t.me/ro_newsmakerlive/70464) | Telegram · NewsMaker (RO) | — |

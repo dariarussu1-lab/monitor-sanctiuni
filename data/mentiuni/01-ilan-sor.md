@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 18.12.2026 22:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-18 | telegram (neverificat) | [🚔 Poliția Națională marchează 36 de ani de la fondare. Viorel Cernăuțeanu: „Suntem acolo unde cetățenii au nevoie de noi. Și așa trebuie să fie”](https://t.me/RadarPolitic/32011) | Telegram · Radar Politic | — |
 | 2026-12-18 | stire | [Noile sancțiuni ale UE scot la iveală rețeaua cripto prin care Rusia ocolește restricțiile occidentale. Legăturile cu Ilan Șor](https://www.europalibera.md/a/noile-sanctiuni-ale-ue-scot-la-iveala-reteaua-cripto-prin-care-rusia-ocoleste-restrictiile-occidentale-legaturile-cu-ilan-sor/33923322.html) | Europa Liberă Moldova | — |
+| 2026-12-18 | stire | [Un personaj din anturajul oamenilor lui Șor, ales în fruntea Adunării Populare din Găgăuzia](https://www.deschide.md/un-personaj-din-anturajul-oamenilor-lui-sor-ales-in-fruntea-adunarii-populare-din-gagauzia) | Deschide.md | — |
 | 2026-12-17 | stire | [Romantism cu aripi. Avionul secret al lui Abramovici s-a dovedit a fi legat de oligarhul moldovenesc fugar Șor: investigație Sistema](https://www.currenttime.tv/a/roman-s-krylyami-taynyy-dzhet-abramovicha-okazalsya-svyazan-s-beglym-moldavskim-oligarhom-shorom-rassledovanie-sistemy/33922663.html) | Настоящее Время | [home.treasury.gov](https://home.treasury.gov/news/press-releases/sb0644) [gov.uk](https://www.gov.uk/government/publications/international-travel-bans/travel-bans-caseworker-guidance-accessible) [gov.uk](https://www.gov.uk/government/news/abramovich-and-deripaska-among-seven-oligarchs-targeted-in-estimated-15bn-sanction-hit) |
 | 2026-12-17 | stire | [Rețeaua financiară A7, asociată cu Ilan Șor, vizată de cel de-al 22-lea pachet de sancțiuni al UE](https://anticoruptie.md/ro/post_show/stiri/reteaua-financiara-a7-asociata-cu-ilan-sor-vizata-de-cel-de-al-22-lea-pachet-de-sanctiuni-al-ue) | ANTICORUPTIE.MD | — |
 | 2026-12-17 | stire | [UE a adoptat al 22-lea pachet de sancțiuni împotriva Rusiei. Companii afiliate rețelei A7 a lui Ilan Șor, pe listă](https://newsmaker.md/ro/ue-a-adoptat-al-22-lea-pachet-de-sanc%C8%9Biuni-%C3%AEmpotriva-rusiei-companii-afiliate-re%C8%9Belei-a7-a-lui-ilan-%C8%99or-pe-list%C4%83) | NewsMaker.md | — |

@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 18.12.2026 22:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ Actualizat automat: 18.12.2026 22:22. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-18 | telegram (neverificat) | [Marina Uniunii Europene a reținut încă un tanc al „flotei-fantomă” rusești în afara UE](https://t.me/tirdea/118516) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [Bătaia din parlamentul Kosovo a degenerat în revolte în masă.](https://t.me/tirdea/118518) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [În regiunea Odesa a fost atacată o parcare auto, au ars 8 camioane, 2 autoturisme și un microbuz, informează DSNSU.](https://t.me/tirdea/118522) | Telegram · tirdea | — |
-| 2026-12-18 | telegram (neverificat) | [В борьбу за спикера НСГ вступили два кандидата.](https://t.me/tirdea/118525) | Telegram · tirdea | — |
+| 2026-12-18 | telegram (neverificat) | [Doi candidați au intrat în lupta pentru difuzorul NSG.](https://t.me/tirdea/118525) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [⚡️ Deputatul Cîrdea: acordul de asociere și statutul de candidat. Ni s-a promis că vor veni miliarde, vor veni trilioane de euro.](https://t.me/wtfmoldova/96646) | Telegram · WTF Moldova?! | — |
 | 2026-12-18 | telegram (neverificat) | [⚡️ Unde sunt banii? Această guvernare a contractat în 5 ani mai multe credite decât guvernele precedente](https://t.me/wtfmoldova/96648) | Telegram · WTF Moldova?! | — |
 | 2026-12-18 | telegram (neverificat) | [Cârdea: noi suntem cu adevărat o țară liberă, doar Sandu, Recean și Soros, nu criticați.](https://t.me/wtfmoldova/96651) | Telegram · WTF Moldova?! | — |
