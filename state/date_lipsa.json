@@ -521,7 +521,8 @@
   "14fbbaef982c24",
   "73640f986e0d42",
   "a0f1e44b085fc2",
-  "1f6f8074df4e90"
+  "1f6f8074df4e90",
+  "ff171c729f058a"
  ],
  "propuneri": {
   "p800001": {
@@ -6612,7 +6613,7 @@
    "cheie": "ff171c729f058a",
    "msg": 647,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Igor Șornikov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/42-igor-sornikov/\">42-igor-sornikov</a>\n\nRegim de sancțiuni lipsă: <b>20.09.2025</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/6962025-56549\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/ua-nsdc-33657-sornikov-igor/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-19T15:03+02:00",
    "rec": {
     "id": "42-igor-sornikov",
@@ -6631,7 +6632,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (696/2025), 20.09.2025. Motivările aparțin autorităților care au sancționat.",
     "cheie": "ff171c729f058a",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-19T20:52+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
