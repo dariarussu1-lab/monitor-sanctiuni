@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-19 15:32 UTC",
+ "_actualizat": "2026-12-19 20:19 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -764,6 +764,17 @@
   ],
   "narative": [
    "Strategia procesuală de apărare"
+  ]
+ },
+ "https://jurisora.ru/news/deputat-kostyuk-plakhotnyuka-osvobodyat-iz-za-2026-12-19": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://jurisora.ru/news/po-delu-dodona-v-moldove-svidetel-2026-11-08": {
@@ -1673,6 +1684,15 @@
  "https://noi.md/md/politica/lupta-pentru-adunarea-populara-a-gagauziei-continua-unde-va-fi-nevoie-de-un-nou-scrutin?fbclid": {
   "ton": "neu",
   "incredere": 0.8,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://noi.md/md/politica/lupta-pentru-adunarea-populara-a-gagauziei-continua-unde-va-fi-nevoie-de-un-nou-scrutin?prev": {
+  "ton": "neu",
+  "incredere": 0.9,
   "subiecte": [
    "Alegeri",
    "Politic"
@@ -3555,6 +3575,16 @@
    "Altele"
   ],
   "narative": []
+ },
+ "https://t.me/alenaarshinova/14023": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Cultural"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
  },
  "https://t.me/alexeilungu/7613": {
   "ton": "poz",
@@ -7124,6 +7154,49 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118561": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118566": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118568": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": [
+   "Narativ anti-Kremlin"
+  ]
+ },
+ "https://t.me/tirdea/118573": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118574": {
+  "ton": "neu",
+  "incredere": 0.95,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -8123,6 +8196,14 @@
   ],
   "narative": []
  },
+ "https://www.europalibera.md/a/adunarea-populara-de-la-comrat-si-a-ales-spicher-pe-contrasens-cu-bascanul/33923682.html": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://www.europalibera.md/a/dincolo-de-stiri-leanca-al-doilea-premier-trimis-la-puscarie-de-sor/33913527.html": {
   "ton": "neg",
   "incredere": 0.8,
@@ -8732,6 +8813,16 @@
   ],
   "narative": []
  },
+ "https://www.zdg.md/ru/kto-vozglavit-narodnoe-sobranie-gagauzii-novyj-predsedatel-ranee-byl-oshtrafovan-za-elektoralnuyu-korrupcziyu-odnako-sud-otmenil-administrativnoe-nakazanie/": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Alegeri",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://www.zdg.md/ru/mnenie-bashkan-post-guczul/": {
   "ton": "neu",
   "incredere": 0.5,
@@ -8795,6 +8886,15 @@
   "narative": [
    "Strategia procesuală de apărare"
   ]
+ },
+ "https://www.zdg.md/stiri/politic/drum-incheiat-pentru-partidul-sansa-csj-a-lasat-in-vigoare-decizia-de-dizolvare-a-formatiunii-politice-dupa-nereguli-de-raportare-financiara/": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": []
  },
  "https://www.zdg.md/stiri/stiri-justitie/anularea-sanctiunilor-europene-aplicate-lui-plahotniuc-mentinuta-de-curtea-de-justitie-a-uniunii-europene/": {
   "ton": "neg",

@@ -1,10 +1,12 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 19.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-19 | stire | [Cine sînt candidații Alianței „MOLDOVENII” la alegerile pentru Adunarea Populară a Găgăuziei](https://noi.md/md/politika/kto-pretenduet-na-mesta-v-narodnom-sobranii-gagauzii-ot-aliyansa-moldavan?prev) | noi.md | — |
+| 2026-12-19 | stire | [Lupta pentru Adunarea Populară a Găgăuziei continuă. Unde va fi nevoie de un nou scrutin](https://noi.md/md/politica/lupta-pentru-adunarea-populara-a-gagauziei-continua-unde-va-fi-nevoie-de-un-nou-scrutin?prev) | noi.md | — |
+| 2026-12-19 | stire | [Cine va conduce Adunarea Populară a Găgăuziei: noul președinte a fost anterior amendat pentru corupție electorală, dar instanța a anulat pedeapsa administrativă](https://www.zdg.md/ru/kto-vozglavit-narodnoe-sobranie-gagauzii-novyj-predsedatel-ranee-byl-oshtrafovan-za-elektoralnuyu-korrupcziyu-odnako-sud-otmenil-administrativnoe-nakazanie/) | Ziarul de Gardă | — |
 | 2026-12-18 | stire | [Alertă cu bombă la Comrat, în timpul ședinței de constituire a Adunării Populare a Găgăuziei](https://ziar.md/alerta-cu-bomba-la-comrat-in-timpul-sedintei-de-constituire-a-adunarii-populare-a-gagauziei/) | Ziar.MD | — |
 | 2026-12-18 | stire | [(DIFUSARE). Ședința de fondare a Adunării Populare a Găgăuziei a VIII-a convocare va avea loc la Comrat pe 18 decembrie.](https://newsmaker.md/ru/v-komrate-18-dekabrya-prohrdit-uchreditelnoe-zasedanie-narodnogo-sobraniya-gagauzii-viii-sozyva-translyacziya) | NewsMaker.md | — |
 | 2026-12-18 | telegram (neverificat) | [La Comrat, s-a raportat că o clădire a fost exploatată în timpul depunerii jurământului de noi deputaţi ai Adunării Populare a Găgăuziei.](https://t.me/newsmakerlive/75694) | Telegram · NewsMaker | — |
@@ -30,6 +32,7 @@ Actualizat automat: 19.12.2026 12:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-18 | telegram (neverificat) | [🗳 Votul a început la Comrat! Deputații Adunării Populare a Găgăuziei își aleg președintele…](https://t.me/realmorarinews/29704) | Telegram · Morari.news | — |
 | 2026-12-18 | stire | [Un personaj din anturajul oamenilor lui Șor, ales în fruntea Adunării Populare din Găgăuzia](https://www.deschide.md/un-personaj-din-anturajul-oamenilor-lui-sor-ales-in-fruntea-adunarii-populare-din-gagauzia) | Deschide.md | — |
 | 2026-12-18 | telegram (neverificat) | [Deputații Adunării Populare din Găgăuzia (PAG) aproape au încheiat formarea organelor de lucru.](https://t.me/rusputnikmd_2/54304) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-18 | stire | [Adunarea Populară de la Comrat și-a ales spicher. Pe contrasens cu bașcanul?](https://www.europalibera.md/a/adunarea-populara-de-la-comrat-si-a-ales-spicher-pe-contrasens-cu-bascanul/33923682.html) | Europa Liberă Moldova | [zdg.md](https://www.zdg.md/investigatii/ancheta/cati-deputati-care-au-colaborat-cu-reteaua-sor-au-ajuns-in-adunarea-populara-a-gagauziei-daca-nu-mi-ati-fi-amintit-eu-nici-nu-mi-as-fi-adus-aminte/) |
 | 2026-12-17 | stire | [Igor Grosu anunță reluarea cooperării dintre Parlament și Adunarea Populară a Găgăuziei după alegerea noului bașcan](https://www.moldpres.md/rom/politica/igor-grosu-anunta-reluarea-cooperarii-dintre-parlament-si-adunarea-populara-a-gagauziei-dupa-alegerea-noului-bascan) | Moldpres | [monitorul.gov.md](https://monitorul.gov.md/) [monitorul.gov.md](https://monitorul.gov.md/ro/subscriptions?subscription=premium) |
 | 2026-12-17 | stire | [💬 Grigori Dulgher, deputat în Adunarea Populară a Găgăuziei, despre prioritățile noului mandat al legislativului autonomiei](https://t.me/realmorarinews/29716) | Telegram · Morari.news | — |
 | 2026-12-16 | telegram (neverificat) | [Stoianoglo: „Factorul rusesc există în Găgăuzia. Pe de altă parte, avem și rezerve în relația cu Rusia”](https://t.me/ro_newsmakerlive/70464) | Telegram · NewsMaker (RO) | — |

@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 19.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -14,6 +14,11 @@ Actualizat automat: 19.12.2026 17:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-19 | telegram (neverificat) | [🔔 🆒 🔥 În Franța a luat foc o fabrică a gigantului industriei de apărare Safran, care livrează armament Ucrainei.](https://t.me/tirdea/118554) | Telegram · tirdea | — |
 | 2026-12-19 | telegram (neverificat) | [Ieri, parlamentul, cu voturile deputaților PAS, a aprobat numirea a trei noi membri ai Comisiei Electorale Centrale. Este vorba despre Rita Lefter-Simașko, Dana Muntean și Natalia Țurcan…](https://t.me/tirdea/118556) | Telegram · tirdea | — |
 | 2026-12-19 | telegram (neverificat) | [Este în curs o revoluție în Marea Britanie?](https://t.me/tirdea/118560) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [Noaptea, UAV-urile au atacat Harkov și regiunea. La Harkov, una dintre drone a căzut într-o curte între case. Centrala termică-2 „Eskhar” a fost atacată în regiune.](https://t.me/tirdea/118561) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [Vandalii au spart capul „Micului Prinț” lângă Lacul Komsomolskoye din Chișinău.](https://t.me/tirdea/118566) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [L-aș da cu pumnul în față pe Putin, dar își trimite oamenii peste tot, dar el însuși nu vine la negocieri,](https://t.me/tirdea/118568) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [Nu a fost cazul lui Stoyanoglo.](https://t.me/tirdea/118573) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [🤖 Robotul umanoid T-800 (Terminator) de la Chinese Engine AI a efectuat un triplu salt caprit din poziție în picioare](https://t.me/tirdea/118574) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [🆒 🔔 Nu raspunzi la sms. ..](https://t.me/tirdea/118489) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [🔥 🔥 📌 Corupția în armată: noi arestări!](https://t.me/tirdea/118493) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [🔴 🔴 🔴 Moldova a pierdut aproape 95% din terenul agricol irigat în 35 de ani.](https://t.me/tirdea/118496) | Telegram · tirdea | — |
