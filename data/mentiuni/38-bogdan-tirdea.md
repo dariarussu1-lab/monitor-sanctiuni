@@ -1,9 +1,14 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 19.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-19 | telegram (neverificat) | [Congresmenii americani au cerut Londrei să se pregătească pentru un referendum privind reunificarea Irlandei.](https://t.me/tirdea/118530) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [Videoclipuri noi cu controale în masă ale TCC pe drumurile din Liov și Ternopil.](https://t.me/tirdea/118537) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [Și dumneavoastră, stimate domn, ați ocupat funcția în urma pseudoalegerilor.](https://t.me/tirdea/118540) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [Sorokin Dmitri Sergheevici,](https://t.me/tirdea/118544) | Telegram · tirdea | — |
+| 2026-12-19 | telegram (neverificat) | [Încă o represalii împotriva unui judecător incomod?](https://t.me/tirdea/118547) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [🆒 🔔 Nu raspunzi la sms. ..](https://t.me/tirdea/118489) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [🔥 🔥 📌 Corupția în armată: noi arestări!](https://t.me/tirdea/118493) | Telegram · tirdea | — |
 | 2026-12-18 | telegram (neverificat) | [🔴 🔴 🔴 Moldova a pierdut aproape 95% din terenul agricol irigat în 35 de ani.](https://t.me/tirdea/118496) | Telegram · tirdea | — |

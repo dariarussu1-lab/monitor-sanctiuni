@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-19 05:18 UTC",
+ "_actualizat": "2026-12-19 10:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -240,6 +240,14 @@
   "subiecte": [
    "Politic",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://cotidianul.md/44941/alianta-sor-dodon-a-impartit-functiile-in-adunarea-populara-cine-sunt-noii-vicepresedinti-si-sefii-de-comisii/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -1700,6 +1708,15 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/politika/kto-pretenduet-na-mesta-v-narodnom-sobranii-gagauzii-ot-aliyansa-moldavan?prev": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/societate/apararea-lui-vladimir-plahotniuc-a-serut-inlocuirea-procurorului-de-caz?prev": {
   "ton": "neu",
   "incredere": 0.75,
@@ -1778,6 +1795,17 @@
    "Politic",
    "Economic",
    "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://noi.md/md/societate/maia-sandu-voteaza-video-publicat-de-iurie-leanca-despre-concesionarea-aeroportului?prev": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Economic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -2102,6 +2130,15 @@
   ],
   "narative": []
  },
+ "https://nokta.md/novyj-spiker-narodnogo-sobraniya-gagauzii-dmitrij-kiseev-chto-izvestno-o-ego-svyazyah-s-shorom-nokta-live-text/": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://nokta.md/prezidentura-otkazalas-rassmatrivat-prosbu-dodona-o-pomilovanii-gutsul/": {
   "ton": "neu",
   "incredere": 0.8,
@@ -2274,6 +2311,15 @@
    "Politic",
    "corupție",
    "Economic"
+  ],
+  "narative": []
+ },
+ "https://protv.md/politic/dmitri-kiseev-asociat-cu-reteaua-lui-sor-ales-presedinte-al-adunarii-populare-a-gagauziei---2774523.html": {
+  "ton": "neg",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
@@ -2586,6 +2632,14 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău",
    "Promovarea narativelor pro-Kremlin"
   ]
+ },
+ "https://stiri.md/article/politica/dmitri-kiseev-asociat-in-spatiul-public-cu-oamenii-lui-sor-ales-sef-al-apg": {
+  "ton": "neg",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
  },
  "https://stiri.md/article/politica/ilia-uzun-isi-depune-demisia-si-acuza-pas-ca-vrea-sa-controleze-gagauzia": {
   "ton": "neu",
@@ -2997,6 +3051,16 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/Pobeda_9_45/2614": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
+ },
  "https://t.me/PointNews/98174": {
   "ton": "neg",
   "incredere": 0.85,
@@ -3372,6 +3436,14 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/Victoria_Furtuna/2236": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/agoramd/42870": {
   "ton": "neg",
   "incredere": 0.6,
@@ -3430,6 +3502,14 @@
   "incredere": 0.7,
   "subiecte": [
    "Cultural"
+  ],
+  "narative": []
+ },
+ "https://t.me/alenaarshinova/14018": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -3587,6 +3667,14 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/alexeilungu/7690": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
  },
  "https://t.me/beltskienovosti/23461": {
   "ton": "poz",
@@ -4094,6 +4182,16 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/gagauzreal/46485": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/irinavlahofficial/4177": {
   "ton": "neu",
   "incredere": 0.75,
@@ -4477,6 +4575,14 @@
   "incredere": 0.8,
   "subiecte": [
    "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/ispirr/1011": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -5832,6 +5938,26 @@
   ],
   "narative": []
  },
+ "https://t.me/rusputnikmd_2/54320": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Altele"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/rusputnikmd_2/54330": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
   "incredere": 0.8,
@@ -6850,6 +6976,51 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/tirdea/118530": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118537": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Social"
+  ],
+  "narative": [
+   "Narativ anti-Ucraina"
+  ]
+ },
+ "https://t.me/tirdea/118540": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118544": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118547": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/tv8md/31214": {
   "ton": "neu",

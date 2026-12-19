@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 19.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-19 | stire | [Cine sînt candidații Alianței „MOLDOVENII” la alegerile pentru Adunarea Populară a Găgăuziei](https://noi.md/md/politika/kto-pretenduet-na-mesta-v-narodnom-sobranii-gagauzii-ot-aliyansa-moldavan?prev) | noi.md | — |
 | 2026-12-18 | stire | [Alertă cu bombă la Comrat, în timpul ședinței de constituire a Adunării Populare a Găgăuziei](https://ziar.md/alerta-cu-bomba-la-comrat-in-timpul-sedintei-de-constituire-a-adunarii-populare-a-gagauziei/) | Ziar.MD | — |
 | 2026-12-18 | stire | [(DIFUSARE). Ședința de fondare a Adunării Populare a Găgăuziei a VIII-a convocare va avea loc la Comrat pe 18 decembrie.](https://newsmaker.md/ru/v-komrate-18-dekabrya-prohrdit-uchreditelnoe-zasedanie-narodnogo-sobraniya-gagauzii-viii-sozyva-translyacziya) | NewsMaker.md | — |
 | 2026-12-18 | telegram (neverificat) | [La Comrat, s-a raportat că o clădire a fost exploatată în timpul depunerii jurământului de noi deputaţi ai Adunării Populare a Găgăuziei.](https://t.me/newsmakerlive/75694) | Telegram · NewsMaker | — |

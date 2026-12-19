@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 15.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-19 | stire | [„Maia Sandu votează”: video publicat de Iurie Leancă despre concesionarea aeroportului](https://noi.md/md/societate/maia-sandu-voteaza-video-publicat-de-iurie-leanca-despre-concesionarea-aeroportului?prev) | noi.md | — |
 | 2026-12-15 | stire | [„Represalii politice electorale”. Iurie Leancă a contestat verdictul în dosarul concesionării aeroportului](https://newsmaker.md/ru/izbiratelnaya-politicheskaya-rasprava-yurie-lyanke-objaloval-prigovor-po-delu-o-konczessii-aeroporta) | NewsMaker.md | [gov.md](https://gov.md/index.php/en/comunicate-de-presa-bpr/european-union-remains-main-destination-goods-exports-carried-out-economic) |
 | 2026-12-15 | telegram (neverificat) | [😡 „Pur și simplu prim-ministrul” Lianca e gata să-i dea pe toți de gol: „De ce Sandu, Rechan și Lazăr sunt liberi, iar mie, pentru ceea ce au făcut și ei, mi-au dat pedeapsă reală?”](https://t.me/gagauzreal/46310) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-15 | telegram (neverificat) | [Surse, și le avem pe cele mai bune, raportează că „eminența grisă” a centrelor de apel frauduloase și a altor scheme monetare, Dorin Rechan, care a pierdut legătura cu realitatea, s-a dobândit în Lo...](https://t.me/alexeilungu/7677) | Telegram · Alexei Lungu | — |

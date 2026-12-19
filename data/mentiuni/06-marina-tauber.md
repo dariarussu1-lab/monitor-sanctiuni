@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 18.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-19 | telegram (neverificat) | [Fost deputat Marina Tauber: PAS a demonstrat încă o dată cum procedează cu cei ale căror servicii nu mai sunt necesare](https://t.me/gagauzreal/46485) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-15 | stire | [Șor, Tauber și Plahotniuc, pe lista UE: Ce motive au stat la baza sancțiunilor](https://ea.md/sor-tauber-si-plahotniuc-pe-lista-ue-ce-motive-au-stat-la-baza-sanctiunilor/) | EA.md | — |
 | 2026-12-15 | stire | [Tauber, despre sancțiunile UE: Solicitarea Chișinăului a fost formulată verbal](https://stiri.md/article/politica/tauber-despre-sanctiunile-ue-solicitarea-chisinaului-a-fost-formulata-verbal) | Stiri.md | — |
 | 2026-12-15 | telegram (neverificat) | [Fost deputat Marina Tauber despre decizia Curții UE: Este o lovitură serioasă la adresa principiilor statului de drept](https://t.me/gagauzreal/46309) | Telegram · Gagauz Real (ГРТ) | — |

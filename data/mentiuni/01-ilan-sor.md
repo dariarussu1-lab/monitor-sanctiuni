@@ -1,9 +1,13 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 19.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-19 | stire | [Alianța Șor-Dodon a împărțit funcțiile în Adunarea Populară. Cine sunt noii vicepreședinți și șefii de comisii](https://cotidianul.md/44941/alianta-sor-dodon-a-impartit-functiile-in-adunarea-populara-cine-sunt-noii-vicepresedinti-si-sefii-de-comisii/) | cotidianul.md | — |
+| 2026-12-19 | stire | [Dmitri Kiseev, asociat în spațiul public cu oamenii lui Șor, ales șef al APG](https://stiri.md/article/politica/dmitri-kiseev-asociat-in-spatiul-public-cu-oamenii-lui-sor-ales-sef-al-apg) | Stiri.md | — |
+| 2026-12-19 | stire | [Cine este Dmitri Chiseev, noul lider al Găgăuziei, și ce legături ar avea cu rețeaua lui Șor](https://protv.md/politic/dmitri-kiseev-asociat-cu-reteaua-lui-sor-ales-presedinte-al-adunarii-populare-a-gagauziei---2774523.html) | PRO TV Chișinău | — |
+| 2026-12-19 | stire | [Kiseev a devenit vorbitor al NSG: legăturile cu Șor și riscurile pentru Moldova](https://nokta.md/novyj-spiker-narodnogo-sobraniya-gagauzii-dmitrij-kiseev-chto-izvestno-o-ego-svyazyah-s-shorom-nokta-live-text/) | Nokta.md | — |
 | 2026-12-18 | telegram (neverificat) | [🚔 Poliția Națională marchează 36 de ani de la fondare. Viorel Cernăuțeanu: „Suntem acolo unde cetățenii au nevoie de noi. Și așa trebuie să fie”](https://t.me/RadarPolitic/32011) | Telegram · Radar Politic | — |
 | 2026-12-18 | stire | [Noile sancțiuni ale UE scot la iveală rețeaua cripto prin care Rusia ocolește restricțiile occidentale. Legăturile cu Ilan Șor](https://www.europalibera.md/a/noile-sanctiuni-ale-ue-scot-la-iveala-reteaua-cripto-prin-care-rusia-ocoleste-restrictiile-occidentale-legaturile-cu-ilan-sor/33923322.html) | Europa Liberă Moldova | — |
 | 2026-12-18 | stire | [Un personaj din anturajul oamenilor lui Șor, ales în fruntea Adunării Populare din Găgăuzia](https://www.deschide.md/un-personaj-din-anturajul-oamenilor-lui-sor-ales-in-fruntea-adunarii-populare-din-gagauzia) | Deschide.md | — |

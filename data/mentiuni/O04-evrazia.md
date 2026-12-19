@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Organizația Evrazia
 
-Actualizat automat: 18.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 19.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-19 | telegram (neverificat) | [❤️ Stimați locuitori, astăzi deschidem Grădina noastră orășenească de iarnă!](https://t.me/alenaarshinova/14018) | Telegram · Алёна Аршинова Z | — |
+| 2026-12-18 | telegram (neverificat) | [Marea Victorie](https://t.me/Pobeda_9_45/2614) | Telegram · Победа 9/45 | — |
 | 2026-12-17 | telegram (neverificat) | [❤️ Împreună cu ANO „Eurasia” continuăm să transformăm Grădina Orașului pentru Anul Nou! Din 19 decembrie, în Grădina Orașului va începe un adevărat basm de Anul Nou! 🎄](https://t.me/alenaarshinova/14016) | Telegram · Алёна Аршинова Z | — |
 | 2026-12-15 | telegram (neverificat) | [🎙 REZIDENȚII EUROPENI PLATĂ PENTRU SANCȚIUNI. CONCLUZII LA CARE NIMENI NU LE AȘTEPTA 🎥](https://t.me/LeoAnalitics/1260) | Telegram · Аналитика Леонкова | — |
 | 2026-12-15 | telegram (neverificat) | [Peste un milion de oameni s-au unit pentru a păstra memoria Marii Victorii ❤️](https://t.me/alenaarshinova/14007) | Telegram · Алёна Аршинова Z | — |
