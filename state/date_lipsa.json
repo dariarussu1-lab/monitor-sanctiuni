@@ -517,7 +517,8 @@
   "cbfea4d7fc04e4",
   "7ec7e163ed757b",
   "23ead2ad76edda",
-  "c9460d71fe20c4"
+  "c9460d71fe20c4",
+  "14fbbaef982c24"
  ],
  "propuneri": {
   "p800001": {
@@ -6497,7 +6498,7 @@
    "cheie": "14fbbaef982c24",
    "msg": 643,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Maria Albot</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/03-maria-albot/\">03-maria-albot</a>\n\nRegim de sancțiuni lipsă: <b>05.03.2024</b> — Desemnare pe listele de sancțiuni: Elveția (SECO), 05.03.2024. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html\">Elveția (SECO) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q97981588/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-19T15:03+02:00",
    "rec": {
     "id": "03-maria-albot",
@@ -6516,7 +6517,9 @@
     "text": "Desemnare pe listele de sancțiuni: Elveția (SECO), 05.03.2024. Motivările aparțin autorităților care au sancționat.",
     "cheie": "14fbbaef982c24",
     "gasit": "2026-12-12"
-   }
+   },
+   "decis": "2026-12-19T20:51+02:00",
+   "de": "Purple_venom"
   },
   "p800064": {
    "cheie": "73640f986e0d42",
