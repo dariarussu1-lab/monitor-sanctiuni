@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 20.12.2026 17:45. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 20.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -14,6 +14,10 @@ Actualizat automat: 20.12.2026 17:45. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-20 | telegram (neverificat) | [La protest au venit și eurobunicile Sandu.](https://t.me/tirdea/118600) | Telegram · tirdea | — |
 | 2026-12-20 | telegram (neverificat) | [💨 Furtună Diana lovește coasta Portugaliei](https://t.me/tirdea/118603) | Telegram · tirdea | — |
 | 2026-12-20 | telegram (neverificat) | [⚡️ Generalul Nikolai Alexei ar fi fost găsit mort în locuința sa din raionul Strășeni.](https://t.me/tirdea/118606) | Telegram · tirdea | — |
+| 2026-12-20 | telegram (neverificat) | [Cel puțin doi protestatari din Beirut au fost uciși după ce un atacator necunoscut a deschis focul asupra mulțimii](https://t.me/tirdea/118607) | Telegram · tirdea | — |
+| 2026-12-20 | telegram (neverificat) | [Piața de Crăciun din orașul francez Caen a fost împodobită cu interesante mori de vânt.](https://t.me/tirdea/118613) | Telegram · tirdea | — |
+| 2026-12-20 | telegram (neverificat) | [Ucraina. Zaporojie.](https://t.me/tirdea/118614) | Telegram · tirdea | — |
+| 2026-12-20 | telegram (neverificat) | [🔥 Tragedie la Fălești: două persoane au murit într-un incendiu într-un magazin de pirotehnică.](https://t.me/tirdea/118617) | Telegram · tirdea | — |
 | 2026-12-19 | telegram (neverificat) | [Congresmenii americani au cerut Londrei să se pregătească pentru un referendum privind reunificarea Irlandei.](https://t.me/tirdea/118530) | Telegram · tirdea | — |
 | 2026-12-19 | telegram (neverificat) | [Videoclipuri noi cu controale în masă ale TCC pe drumurile din Liov și Ternopil.](https://t.me/tirdea/118537) | Telegram · tirdea | — |
 | 2026-12-19 | telegram (neverificat) | [Și dumneavoastră, stimate domn, ați ocupat funcția în urma pseudoalegerilor.](https://t.me/tirdea/118540) | Telegram · tirdea | — |

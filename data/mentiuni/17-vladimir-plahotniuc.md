@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 20.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 20.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-20 | telegram (neverificat) | [Kostyuk: documentele din cazul Plahotniuc ar fi putut fi înlocuite](https://t.me/salutmd/39695) | Telegram · Salut Молдова! | — |
 | 2026-12-19 | stire | [Deputat Costiuc: Plahotniuc va fi eliberat din cauza falsificării actelor](https://jurisora.ru/news/deputat-kostyuk-plakhotnyuka-osvobodyat-iz-za-2026-12-19) | jurisora.ru | — |
 | 2026-12-19 | stire | [Dodon susține că Plahotniuc ar fi angajat asasini din Odesa pentru a se menține la putere în 2019](https://noi.md/md/politica/dodon-sustine-ca-plahotniuc-ar-fi-angajat-asasini-din-odesa-pentru-a-se-mentine-la-putere-in-2019?prev) | noi.md | — |
 | 2026-12-19 | stire | [Vlad Plahotniuc nu își va schimba numele de familie](https://evedomosti.md/news/Vlad_Plahotnyuk_Ne_Budet_Menyat_Svoyu_Familiyu) | Молдавские Ведомости | — |
