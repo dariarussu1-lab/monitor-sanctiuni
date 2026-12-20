@@ -419,7 +419,8 @@
   "a0f1e44b085fc2",
   "1f6f8074df4e90",
   "ff171c729f058a",
-  "7245ff90618f44"
+  "7245ff90618f44",
+  "971efaa458aaf0"
  ],
  "propuneri": {
   "p800001": {
@@ -6582,7 +6583,7 @@
    "cheie": "971efaa458aaf0",
    "msg": 662,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nBiografie (eveniment nou): <b>2023</b> — Este director general al uzinei „Topaz” din Chișinău, controlată de grupul rus Rostec. Potrivit presei, a fost viceministru al Dezvoltării Economice în regiunea transnistreană.\n📎 Sursa: <a href=\"https://www.eurointegration.com.ua/rus/news/2023/12/8/7175243/\">Под санкции Украины попал завод &#x27;&#x27;Ростеха&#x27;&#x27; в Кишиневе</a> · Claude + web\n<i>„гендиректора завода, бывшего заместителя министра экономического развития Приднестровья Инну Линник”</i>\n✔️ Verificat automat: valoarea apare în pagina sursei.\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-20T15:03+02:00",
    "rec": {
     "id": "44-inna-linnik",
@@ -6598,7 +6599,9 @@
     "text": "Este director general al uzinei „Topaz” din Chișinău, controlată de grupul rus Rostec. Potrivit presei, a fost viceministru al Dezvoltării Economice în regiunea transnistreană.",
     "cheie": "971efaa458aaf0",
     "gasit": "2026-12-20"
-   }
+   },
+   "decis": "2026-12-20T16:47+02:00",
+   "de": "Purple_venom"
   },
   "p800070": {
    "cheie": "26f58a92a73db6",
