@@ -418,7 +418,8 @@
   "73640f986e0d42",
   "a0f1e44b085fc2",
   "1f6f8074df4e90",
-  "ff171c729f058a"
+  "ff171c729f058a",
+  "7245ff90618f44"
  ],
  "propuneri": {
   "p800001": {
@@ -6537,7 +6538,7 @@
    "cheie": "7245ff90618f44",
    "msg": 661,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Mihail Kușakov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-mihail-kusakov/\">47-mihail-kusakov</a>\n\nRegim de sancțiuni lipsă: <b>03.03.2022</b> — Desemnare pe listele de sancțiuni: Japonia, 03.03.2022; Australia (Autonomous (Ukraine)), 04.05.2022; Noua Zeelandă, 23.08.2022; Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html\">Japonia — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q141668260/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-20T15:03+02:00",
    "rec": {
     "id": "47-mihail-kusakov",
@@ -6572,7 +6573,9 @@
     "text": "Desemnare pe listele de sancțiuni: Japonia, 03.03.2022; Australia (Autonomous (Ukraine)), 04.05.2022; Noua Zeelandă, 23.08.2022; Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
     "cheie": "7245ff90618f44",
     "gasit": "2026-12-14"
-   }
+   },
+   "decis": "2026-12-20T16:46+02:00",
+   "de": "Purple_venom"
   },
   "p800069": {
    "cheie": "971efaa458aaf0",

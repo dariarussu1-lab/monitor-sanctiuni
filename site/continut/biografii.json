@@ -6173,6 +6173,33 @@
      "url": "https://geldefonds.gouv.mc/"
     }
    ]
+  },
+  {
+   "data": "03.03.2022",
+   "text": "Desemnare pe listele de sancțiuni: Japonia, 03.03.2022; Australia (Autonomous (Ukraine)), 04.05.2022; Noua Zeelandă, 23.08.2022; Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Japonia — lista oficială",
+     "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html"
+    },
+    {
+     "titlu": "Australia — lista oficială",
+     "url": "https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions"
+    },
+    {
+     "titlu": "Noua Zeelandă — lista oficială",
+     "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/"
+    },
+    {
+     "titlu": "Ucraina (CNSA) — lista oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    },
+    {
+     "titlu": "OpenSanctions",
+     "url": "https://www.opensanctions.org/entities/Q141668260/"
+    }
+   ]
   }
  ],
  "48-vladimir-bucarski": [
