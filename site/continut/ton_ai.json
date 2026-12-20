@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-20 05:25 UTC",
+ "_actualizat": "2026-12-20 10:19 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1753,6 +1753,15 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/politika/irina-vlah-progolosovala-na-vyborah-v-gagauzii-vazhnyj-deni-dlya-avtonomii?prev": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/politika/kto-pretenduet-na-mesta-v-narodnom-sobranii-gagauzii-ot-aliyansa-moldavan?prev": {
   "ton": "neu",
   "incredere": 0.85,
@@ -2988,6 +2997,14 @@
   "incredere": 0.6,
   "subiecte": [
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://t.me/CAVCALIUC/5264": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Social"
   ],
   "narative": []
  },
@@ -4671,6 +4688,14 @@
  "https://t.me/irinavlahofficial/4306": {
   "ton": "poz",
   "incredere": 0.7,
+  "subiecte": [
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4307": {
+  "ton": "neu",
+  "incredere": 0.6,
   "subiecte": [
    "Social"
   ],
@@ -7206,6 +7231,31 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118578": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118585": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118589": {
+  "ton": "neg",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -8578,6 +8628,15 @@
   "incredere": 0.8,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.moldpres.md/rom/politica/tofan-influenta-rusa-in-gagauzia-ramane-mare-iar-regiunea-nu-trebuie-izolata": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },

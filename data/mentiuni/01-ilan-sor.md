@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 20.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 20.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-20 | stire | [Premierul Vasile Tofan, despre dialogul cu autonomia găgăuză și influența lui Șor: „Găgăuzia trebuie apropiată de restul țării”](https://www.moldpres.md/rom/politica/tofan-influenta-rusa-in-gagauzia-ramane-mare-iar-regiunea-nu-trebuie-izolata) | Moldpres | [monitorul.gov.md](https://monitorul.gov.md/) [monitorul.gov.md](https://monitorul.gov.md/ro/subscriptions?subscription=premium) |
 | 2026-12-19 | stire | [Alianța Șor-Dodon a împărțit funcțiile în Adunarea Populară. Cine sunt noii vicepreședinți și șefii de comisii](https://cotidianul.md/44941/alianta-sor-dodon-a-impartit-functiile-in-adunarea-populara-cine-sunt-noii-vicepresedinti-si-sefii-de-comisii/) | cotidianul.md | — |
 | 2026-12-19 | stire | [Dmitri Kiseev, asociat în spațiul public cu oamenii lui Șor, ales șef al APG](https://stiri.md/article/politica/dmitri-kiseev-asociat-in-spatiul-public-cu-oamenii-lui-sor-ales-sef-al-apg) | Stiri.md | — |
 | 2026-12-19 | stire | [Cine este Dmitri Chiseev, noul lider al Găgăuziei, și ce legături ar avea cu rețeaua lui Șor](https://protv.md/politic/dmitri-kiseev-asociat-cu-reteaua-lui-sor-ales-presedinte-al-adunarii-populare-a-gagauziei---2774523.html) | PRO TV Chișinău | — |

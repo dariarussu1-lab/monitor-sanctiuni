@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 19.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 20.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-20 | telegram (neverificat) | [⚠️ Trump Times:](https://t.me/tirdea/118585) | Telegram · tirdea | — |
+| 2026-12-20 | telegram (neverificat) | [Dieta](https://t.me/tirdea/118578) | Telegram · tirdea | — |
+| 2026-12-20 | telegram (neverificat) | [🇮🇱 Fostul ministru israelian al Securității Naționale Itamar Ben-Gvir a fost și el doborât în ​​timpul protestelor din Israel.](https://t.me/tirdea/118589) | Telegram · tirdea | — |
 | 2026-12-19 | telegram (neverificat) | [Congresmenii americani au cerut Londrei să se pregătească pentru un referendum privind reunificarea Irlandei.](https://t.me/tirdea/118530) | Telegram · tirdea | — |
 | 2026-12-19 | telegram (neverificat) | [Videoclipuri noi cu controale în masă ale TCC pe drumurile din Liov și Ternopil.](https://t.me/tirdea/118537) | Telegram · tirdea | — |
 | 2026-12-19 | telegram (neverificat) | [Și dumneavoastră, stimate domn, ați ocupat funcția în urma pseudoalegerilor.](https://t.me/tirdea/118540) | Telegram · tirdea | — |
