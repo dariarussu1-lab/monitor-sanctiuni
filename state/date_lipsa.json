@@ -421,7 +421,8 @@
   "ff171c729f058a",
   "7245ff90618f44",
   "971efaa458aaf0",
-  "26f58a92a73db6"
+  "26f58a92a73db6",
+  "a192f2547698da"
  ],
  "propuneri": {
   "p800001": {
@@ -6652,7 +6653,7 @@
    "cheie": "a192f2547698da",
    "msg": 664,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nBiografie (eveniment nou): <b>02.05.2025</b> — Este în conflict cu noua conducere a uzinei „Topaz” din Chișinău. Potrivit TV8, în ziua aceea paza nu a lăsat-o să intre în întreprindere, din dispoziția noii conduceri.\n📎 Sursa: <a href=\"https://tv8.md/ru/2025/05/02/video-skandal-na-zavode-topaz-v-kishineve-staraya-i-novaya-administratsiya-vstupili-v-konflikt/280760\">Скандал на заводе &quot;Топаз&quot; в Кишиневе: старая и новая администрация вступили в конфликт</a> · Claude + web\n<i>„Генерального директора Инну Линник 2 мая охранники не пустили на предприятие”</i>\n✔️ Verificat automat: valoarea apare în pagina sursei.\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-20T15:03+02:00",
    "rec": {
     "id": "44-inna-linnik",
@@ -6668,7 +6669,9 @@
     "text": "Este în conflict cu noua conducere a uzinei „Topaz” din Chișinău. Potrivit TV8, în ziua aceea paza nu a lăsat-o să intre în întreprindere, din dispoziția noii conduceri.",
     "cheie": "a192f2547698da",
     "gasit": "2026-12-20"
-   }
+   },
+   "decis": "2026-12-20T16:47+02:00",
+   "de": "Purple_venom"
   },
   "p800072": {
    "cheie": "ad9e3b30429066",
