@@ -5977,6 +5977,33 @@
      "url": ""
     }
    ]
+  },
+  {
+   "data": "09.12.2014",
+   "text": "Desemnare pe listele de sancțiuni: Japonia, 09.12.2014; Ucraina (CNSA) (133/2017), 15.05.2017; Noua Zeelandă, 18.03.2022; Australia (Autonomous (Russia)), 27.08.2023. Motivările aparțin autorităților care au sancționat.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Japonia — lista oficială",
+     "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html"
+    },
+    {
+     "titlu": "Ucraina (CNSA) — lista oficială",
+     "url": "https://drs.nsdc.gov.ua/"
+    },
+    {
+     "titlu": "Noua Zeelandă — lista oficială",
+     "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/"
+    },
+    {
+     "titlu": "Australia — lista oficială",
+     "url": "https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions"
+    },
+    {
+     "titlu": "OpenSanctions",
+     "url": "https://www.opensanctions.org/entities/Q2035045/"
+    }
+   ]
   }
  ],
  "46-alexandr-okulov": [

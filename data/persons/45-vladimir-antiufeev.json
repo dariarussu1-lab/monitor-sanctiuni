@@ -32,8 +32,15 @@
     "https://gels-avoirs.dgtresor.gouv.fr/",
     "https://ro.wikipedia.org/wiki/Vladimir_Antiufeev",
     "https://www.opensanctions.org/entities/Q2035045/",
-    "https://www.europalibera.md/a/25480740.html"
+    "https://www.europalibera.md/a/25480740.html",
+    "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html"
   ],
   "registry_edition": "14.12.2026",
-  "birth_place": "Novosibirsk, Federația Rusă"
+  "birth_place": "Novosibirsk, Federația Rusă",
+  "regimuri_extra": [
+    "Japonia",
+    "Ucraina (CNSA)",
+    "Noua Zeelandă",
+    "Australia"
+  ]
 }

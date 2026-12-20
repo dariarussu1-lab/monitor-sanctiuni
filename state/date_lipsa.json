@@ -420,7 +420,8 @@
   "1f6f8074df4e90",
   "ff171c729f058a",
   "7245ff90618f44",
-  "971efaa458aaf0"
+  "971efaa458aaf0",
+  "26f58a92a73db6"
  ],
  "propuneri": {
   "p800001": {
@@ -6607,7 +6608,7 @@
    "cheie": "26f58a92a73db6",
    "msg": 663,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Vladimir Antiufeev</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/45-vladimir-antiufeev/\">45-vladimir-antiufeev</a>\n\nRegim de sancțiuni lipsă: <b>09.12.2014</b> — Desemnare pe listele de sancțiuni: Japonia, 09.12.2014; Ucraina (CNSA) (133/2017), 15.05.2017; Noua Zeelandă, 18.03.2022; Australia (Autonomous (Russia)), 27.08.2023. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html\">Japonia — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q2035045/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-20T15:03+02:00",
    "rec": {
     "id": "45-vladimir-antiufeev",
@@ -6642,7 +6643,9 @@
     "text": "Desemnare pe listele de sancțiuni: Japonia, 09.12.2014; Ucraina (CNSA) (133/2017), 15.05.2017; Noua Zeelandă, 18.03.2022; Australia (Autonomous (Russia)), 27.08.2023. Motivările aparțin autorităților care au sancționat.",
     "cheie": "26f58a92a73db6",
     "gasit": "2026-12-14"
-   }
+   },
+   "decis": "2026-12-20T16:47+02:00",
+   "de": "Purple_venom"
   },
   "p800071": {
    "cheie": "a192f2547698da",
