@@ -423,7 +423,8 @@
   "971efaa458aaf0",
   "26f58a92a73db6",
   "a192f2547698da",
-  "ad9e3b30429066"
+  "ad9e3b30429066",
+  "46f0507d343676"
  ],
  "propuneri": {
   "p800001": {
@@ -6707,7 +6708,7 @@
    "cheie": "46f0507d343676",
    "msg": 666,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Organizația de Creditare Nebancară Lider Leasing SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O34-organizatia-de-creditare-nebancara-lider/\">O34-organizatia-de-creditare-nebancara-lider</a>\n\nRegim de sancțiuni lipsă: <b>19.10.2022</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-R7fyw3iLptD7y4Cq8UTwYz/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-20T15:03+02:00",
    "rec": {
     "id": "O34-organizatia-de-creditare-nebancara-lider",
@@ -6726,7 +6727,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
     "cheie": "46f0507d343676",
     "gasit": "2026-12-15"
-   }
+   },
+   "decis": "2026-12-20T16:48+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
