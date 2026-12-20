@@ -422,7 +422,8 @@
   "7245ff90618f44",
   "971efaa458aaf0",
   "26f58a92a73db6",
-  "a192f2547698da"
+  "a192f2547698da",
+  "ad9e3b30429066"
  ],
  "propuneri": {
   "p800001": {
@@ -6678,7 +6679,7 @@
    "cheie": "ad9e3b30429066",
    "msg": 665,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Agent de Asigurare Lider Asig Societate cu Răspundere Limitată</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O33-agent-de-asigurare-lider-asig-societate-/\">O33-agent-de-asigurare-lider-asig-societate-</a>\n\nRegim de sancțiuni lipsă: <b>19.10.2022</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-KQsPeTSmCjpEgCdsXavbWA/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-20T15:03+02:00",
    "rec": {
     "id": "O33-agent-de-asigurare-lider-asig-societate-",
@@ -6697,7 +6698,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
     "cheie": "ad9e3b30429066",
     "gasit": "2026-12-15"
-   }
+   },
+   "decis": "2026-12-20T16:47+02:00",
+   "de": "Purple_venom"
   },
   "p800073": {
    "cheie": "46f0507d343676",
