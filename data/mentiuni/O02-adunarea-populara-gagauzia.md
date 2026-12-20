@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 19.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 20.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-20 | telegram (neverificat) | [Ce se propune să se schimbe după alegerile din Găgăuzia: liste deschise, restricții pentru primari și interzicerea campaniilor anticipate](https://t.me/nokta_live/57877) | Telegram · Nokta | — |
 | 2026-12-19 | stire | [Cine sînt candidații Alianței „MOLDOVENII” la alegerile pentru Adunarea Populară a Găgăuziei](https://noi.md/md/politika/kto-pretenduet-na-mesta-v-narodnom-sobranii-gagauzii-ot-aliyansa-moldavan?prev) | noi.md | — |
 | 2026-12-19 | stire | [Lupta pentru Adunarea Populară a Găgăuziei continuă. Unde va fi nevoie de un nou scrutin](https://noi.md/md/politica/lupta-pentru-adunarea-populara-a-gagauziei-continua-unde-va-fi-nevoie-de-un-nou-scrutin?prev) | noi.md | — |
 | 2026-12-19 | stire | [Cine va conduce Adunarea Populară a Găgăuziei: noul președinte a fost anterior amendat pentru corupție electorală, dar instanța a anulat pedeapsa administrativă](https://www.zdg.md/ru/kto-vozglavit-narodnoe-sobranie-gagauzii-novyj-predsedatel-ranee-byl-oshtrafovan-za-elektoralnuyu-korrupcziyu-odnako-sud-otmenil-administrativnoe-nakazanie/) | Ziarul de Gardă | — |

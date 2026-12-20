@@ -1,12 +1,19 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 20.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 20.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-20 | telegram (neverificat) | [⚠️ Trump Times:](https://t.me/tirdea/118585) | Telegram · tirdea | — |
 | 2026-12-20 | telegram (neverificat) | [Dieta](https://t.me/tirdea/118578) | Telegram · tirdea | — |
 | 2026-12-20 | telegram (neverificat) | [🇮🇱 Fostul ministru israelian al Securității Naționale Itamar Ben-Gvir a fost și el doborât în ​​timpul protestelor din Israel.](https://t.me/tirdea/118589) | Telegram · tirdea | — |
+| 2026-12-20 | telegram (neverificat) | [Констатация. 
+
+И ведь права.](https://t.me/tirdea/118595) | Telegram · tirdea | — |
+| 2026-12-20 | telegram (neverificat) | [Și dacă nu includeți deloc gazul, factura va fi probabil și mai mică. 😊](https://t.me/tirdea/118596) | Telegram · tirdea | — |
+| 2026-12-20 | telegram (neverificat) | [La protest au venit și eurobunicile Sandu.](https://t.me/tirdea/118600) | Telegram · tirdea | — |
+| 2026-12-20 | telegram (neverificat) | [💨 Furtună Diana lovește coasta Portugaliei](https://t.me/tirdea/118603) | Telegram · tirdea | — |
+| 2026-12-20 | telegram (neverificat) | [⚡️ Generalul Nikolai Alexei ar fi fost găsit mort în locuința sa din raionul Strășeni.](https://t.me/tirdea/118606) | Telegram · tirdea | — |
 | 2026-12-19 | telegram (neverificat) | [Congresmenii americani au cerut Londrei să se pregătească pentru un referendum privind reunificarea Irlandei.](https://t.me/tirdea/118530) | Telegram · tirdea | — |
 | 2026-12-19 | telegram (neverificat) | [Videoclipuri noi cu controale în masă ale TCC pe drumurile din Liov și Ternopil.](https://t.me/tirdea/118537) | Telegram · tirdea | — |
 | 2026-12-19 | telegram (neverificat) | [Și dumneavoastră, stimate domn, ați ocupat funcția în urma pseudoalegerilor.](https://t.me/tirdea/118540) | Telegram · tirdea | — |

@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Partidul Inima Moldovei
 
-Actualizat automat: 17.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 20.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-20 | stire | [Irina Vlah: „Partidul «Inima Moldovei» își reia activitatea politică”](https://noi.md/md/politica/irina-vlah-partidul-inima-moldovei-isi-reia-activitatea-politica?prev) | noi.md | — |
+| 2026-12-20 | telegram (neverificat) | [Întâlnire cu oameni care împărtășesc aceleași valori și cu echipa partidului INIMA MOLDOVEI la Fălești. Am discutat despre problemele stringente cu care se confruntă astăzi locuito…](https://t.me/irinavlahofficial/4308) | Telegram · Irina Vlah | — |
 | 2026-12-17 | telegram (neverificat) | [În recentul scandal de corupție din Ministerul Apărării s-a vorbit despre comisioane de 15%. Partidul INIMA MOLDOVEI a studiat planurile de achiziții ale departamentului din ultimii șase ani](https://t.me/irinavlahofficial/4294) | Telegram · Irina Vlah | — |
 | 2026-12-15 | telegram (neverificat) | [Din ce să trăiască oamenii, dacă jumătate din bugetul familiei se duce pe plata facturilor?!](https://t.me/irinavlahofficial/4288) | Telegram · Irina Vlah | — |
 | 2026-12-15 | telegram (neverificat) | [❗️ INIMA MOLDOVEI a lansat campania „Facturile pentru ANRE”: partidul colectează facturile la gaz, electricitate și încălzire](https://t.me/canal5_md/64115) | Telegram · Canal5 | — |

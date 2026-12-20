@@ -1,10 +1,13 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 20.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 20.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-20 | telegram (neverificat) | [În acea zi, fiica mea a decis să-mi îndeplinească vechiul vis - să mă învețe să patinez. Îmi voi aminti ce s-a întâmplat mai departe pentru tot restul vieții mele.](https://t.me/irinavlahofficial/4307) | Telegram · Irina Vlah | — |
+| 2026-12-20 | stire | [Irina Vlah: „Cetățenii sînt nevoiți să plătească de trei ori pentru una și aceeași greșeală a autorităților”](https://noi.md/md/politica/irina-vlah-cetatenii-sint-nevoiti-sa-plateasca-de-trei-ori-pentru-una-si-aceeasi-greseala-a-autoritatilor?prev) | noi.md | — |
+| 2026-12-20 | stire | [Irina Vlah: „Partidul «Inima Moldovei» își reia activitatea politică”](https://noi.md/md/politica/irina-vlah-partidul-inima-moldovei-isi-reia-activitatea-politica?prev) | noi.md | — |
+| 2026-12-20 | telegram (neverificat) | [Întâlnire cu oameni care împărtășesc aceleași valori și cu echipa partidului INIMA MOLDOVEI la Fălești. Am discutat despre problemele stringente cu care se confruntă astăzi locuito…](https://t.me/irinavlahofficial/4308) | Telegram · Irina Vlah | — |
 | 2026-12-19 | stire | [Irina Vlah: „Fiecare popor își prețuiește suveranitatea, pacea și dreptul de a-și decide singur viitorul”](https://noi.md/md/politika/irina-vlah-kazhdyj-narod-dorozhit-svoim-suverenitetom-mirom-i-pravom-samomu-reshati-svoyo-budushhee?prev) | noi.md | — |
 | 2026-12-19 | telegram (neverificat) | [Ziua Sfântului Nicolae Făcătorul de Minuni — la Bauerci, printre oamenii dragi inimii mele. Fie ca rugăciunile noastre să fie auzite, iar inimile să fie mereu deschise binelui!](https://t.me/irinavlahofficial/4297) | Telegram · Irina Vlah | — |
 | 2026-12-19 | telegram (neverificat) | [Astăzi este o zi deosebită pentru toți cei care cred în puterea faptelor bune. Împreună cu băurcenii am sărbătorit Ziua Sfântului Nicolae Făcătorul de Minuni printr-o rugăciune pentru pacea în țara noastră.](https://t.me/irinavlahofficial/4306) | Telegram · Irina Vlah | — |

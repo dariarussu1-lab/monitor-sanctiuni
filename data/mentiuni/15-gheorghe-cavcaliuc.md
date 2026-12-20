@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 20.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 20.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-20 | telegram (neverificat) | [PROTESTE. Aproximativ 370 de persoane au fost reținute în timpul protestelor din Franța, relatează Sky News. La Paris, Marsilia, Lyon, Rennes și în alte orașe au avut loc ciocniri …](https://t.me/CAVCALIUC/5264) | Telegram · Lider PACE G.CAVCALIUC | — |
+| 2026-12-20 | telegram (neverificat) | [💬 „Am ieșit pentru că mă doare sufletul pentru țara noastră, pentru copiii noștri și pentru viitorul lor. Întrebați orice tânăr dacă știe ce perspective are în această țară”](https://t.me/CAVCALIUC/5267) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-19 | telegram (neverificat) | [Frauda zilei · Frauda zilei · Frauda zilei](https://t.me/CAVCALIUC/5262) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-18 | telegram (neverificat) | [🇲🇩 La mulți ani, Poliția Națională a Republicii Moldova!](https://t.me/CAVCALIUC/5261) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-17 | stire | [(video) Imagini rare cu fiul lui Gheorghe Cavcaliuc. Cezar a împlinit 20 de ani: „Sunt mândru pentru omul care devii!”](http://unimedia.info/ro/news/fbc7e1f136be984a/video-imagini-rare-cu-fiul-lui-gheorghe-cavcaliuc-cezar-a-implinit-20-de-ani-sunt-mandru-pentru-omul-care-devii.html?utm_source) | Unimedia | — |
