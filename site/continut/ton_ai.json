@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-19 20:19 UTC",
+ "_actualizat": "2026-12-20 05:25 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1590,6 +1590,15 @@
   "narative": [
    "Lansarea narativului de panică pe spațiul RM"
   ]
+ },
+ "https://noi.md/md/politica/irina-vlah-autoritatile-trebuie-sa-ia-masuri-si-sa-reduca-deficitul-bugetar-minimum-in-jumatate?prev": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Economic",
+   "Politic"
+  ],
+  "narative": []
  },
  "https://noi.md/md/politica/irina-vlah-cetatenii-sint-nevoiti-sa-plateasca-de-trei-ori-pentru-una-si-aceeasi-greseala-a-autoritatilor": {
   "ton": "neu",

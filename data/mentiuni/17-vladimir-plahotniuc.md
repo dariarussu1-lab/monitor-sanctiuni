@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 19.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 20.12.2026 07:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-19 | stire | [Deputat Costiuc: Plahotniuc va fi eliberat din cauza falsificării actelor](https://jurisora.ru/news/deputat-kostyuk-plakhotnyuka-osvobodyat-iz-za-2026-12-19) | jurisora.ru | — |
+| 2026-12-19 | stire | [Dodon susține că Plahotniuc ar fi angajat asasini din Odesa pentru a se menține la putere în 2019](https://noi.md/md/politica/dodon-sustine-ca-plahotniuc-ar-fi-angajat-asasini-din-odesa-pentru-a-se-mentine-la-putere-in-2019?prev) | noi.md | — |
 | 2026-12-17 | stire | [De ce este convins Costiuc că Plahotniuc va ieși în curând din închisoare? Deputatul susține că actele bancare din dosar au fost modificate](https://mlive.md/2026/12/de-ce-este-convins-costiuc-ca-plahotniuc-va-iesi-in-curand-din-inchisoare-deputatul-sustine-ca-actele-bancare-din-dosar-au-fost-modificate/) | Mlive.md | — |
 | 2026-12-16 | telegram (neverificat) | [📺 𝗣𝗲 𝟏𝟔 𝗱𝗲𝗰𝗲𝗺𝗯𝗿𝗶𝗲 𝟐𝟎𝟐𝟐, 𝗴𝘂𝘃𝗲𝗿𝗻𝗮𝗿𝗲𝗮 𝗴𝗮𝗹𝗯𝗲𝗻𝗮 𝗮 𝘀𝘂𝘀𝗽𝗲𝗻𝗱𝗮𝘁 𝗹𝗶𝗰𝗲𝗻𝘁𝗲𝗹𝗲 𝗮 𝘀𝗮𝘀𝗲 𝘁𝗲𝗹𝗲𝘃𝗶𝘇𝗶𝘂𝗻𝗶. 𝗢 𝗺𝗲𝘁𝗼𝗱𝗮 𝗱𝗲 𝗿𝗲𝗴𝗶𝗺 𝗮𝘂𝘁𝗼𝗿𝗶𝘁𝗮𝗿, 𝘃𝗮𝗻𝗱𝘂𝘁𝗮 𝗻𝗼𝘂𝗮 𝗱𝗿𝗲𝗽𝘁 𝗴𝗿𝗶𝗷𝗮 𝘀𝗶 𝗽𝗿𝗼𝘁𝗲𝗰𝘁𝗶𝗲.](https://t.me/observatorul/17707) | Telegram · Observatorul | — |
 | 2026-12-16 | telegram (neverificat) | [🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥](https://t.me/moldovatelegraph/189092) | Telegram · Telegraph Moldova | — |
