@@ -1,110 +1,6 @@
 {
  "coada": [
   {
-   "id": "47-mihail-kusakov",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html",
-   "titlu_sursa": "Japonia — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Japonia, Australia, Noua Zeelandă, Ucraina (CNSA)",
-   "data": "03.03.2022",
-   "sursa2": "https://www.opensanctions.org/entities/Q141668260/",
-   "regimuri": [
-    "Japonia",
-    "Australia",
-    "Noua Zeelandă",
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [
-    {
-     "titlu": "Australia — lista oficială",
-     "url": "https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions"
-    },
-    {
-     "titlu": "Noua Zeelandă — lista oficială",
-     "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/"
-    },
-    {
-     "titlu": "Ucraina (CNSA) — lista oficială",
-     "url": "https://drs.nsdc.gov.ua/"
-    }
-   ],
-   "text": "Desemnare pe listele de sancțiuni: Japonia, 03.03.2022; Australia (Autonomous (Ukraine)), 04.05.2022; Noua Zeelandă, 23.08.2022; Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "7245ff90618f44",
-   "gasit": "2026-12-14"
-  },
-  {
-   "id": "45-vladimir-antiufeev",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html",
-   "titlu_sursa": "Japonia — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Japonia, Ucraina (CNSA), Noua Zeelandă, Australia",
-   "data": "09.12.2014",
-   "sursa2": "https://www.opensanctions.org/entities/Q2035045/",
-   "regimuri": [
-    "Japonia",
-    "Ucraina (CNSA)",
-    "Noua Zeelandă",
-    "Australia"
-   ],
-   "surse_extra": [
-    {
-     "titlu": "Ucraina (CNSA) — lista oficială",
-     "url": "https://drs.nsdc.gov.ua/"
-    },
-    {
-     "titlu": "Noua Zeelandă — lista oficială",
-     "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/"
-    },
-    {
-     "titlu": "Australia — lista oficială",
-     "url": "https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions"
-    }
-   ],
-   "text": "Desemnare pe listele de sancțiuni: Japonia, 09.12.2014; Ucraina (CNSA) (133/2017), 15.05.2017; Noua Zeelandă, 18.03.2022; Australia (Autonomous (Russia)), 27.08.2023. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "26f58a92a73db6",
-   "gasit": "2026-12-14"
-  },
-  {
-   "id": "O33-agent-de-asigurare-lider-asig-societate-",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://drs.nsdc.gov.ua/",
-   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Ucraina (CNSA)",
-   "data": "19.10.2022",
-   "sursa2": "https://www.opensanctions.org/entities/NK-KQsPeTSmCjpEgCdsXavbWA/",
-   "regimuri": [
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "ad9e3b30429066",
-   "gasit": "2026-12-15"
-  },
-  {
-   "id": "O34-organizatia-de-creditare-nebancara-lider",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://drs.nsdc.gov.ua/",
-   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Ucraina (CNSA)",
-   "data": "19.10.2022",
-   "sursa2": "https://www.opensanctions.org/entities/NK-R7fyw3iLptD7y4Cq8UTwYz/",
-   "regimuri": [
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "46f0507d343676",
-   "gasit": "2026-12-15"
-  },
-  {
    "id": "O35-novastal-prim-srl",
    "sursa_tip": "OpenSanctions",
    "url": "https://drs.nsdc.gov.ua/",
@@ -6636,6 +6532,182 @@
    "decis": "2026-12-19T20:52+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p800068": {
+   "cheie": "7245ff90618f44",
+   "msg": 661,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Mihail Kușakov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/47-mihail-kusakov/\">47-mihail-kusakov</a>\n\nRegim de sancțiuni lipsă: <b>03.03.2022</b> — Desemnare pe listele de sancțiuni: Japonia, 03.03.2022; Australia (Autonomous (Ukraine)), 04.05.2022; Noua Zeelandă, 23.08.2022; Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html\">Japonia — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q141668260/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-20T15:03+02:00",
+   "rec": {
+    "id": "47-mihail-kusakov",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html",
+    "titlu_sursa": "Japonia — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Japonia, Australia, Noua Zeelandă, Ucraina (CNSA)",
+    "data": "03.03.2022",
+    "sursa2": "https://www.opensanctions.org/entities/Q141668260/",
+    "regimuri": [
+     "Japonia",
+     "Australia",
+     "Noua Zeelandă",
+     "Ucraina (CNSA)"
+    ],
+    "surse_extra": [
+     {
+      "titlu": "Australia — lista oficială",
+      "url": "https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions"
+     },
+     {
+      "titlu": "Noua Zeelandă — lista oficială",
+      "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/"
+     },
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     }
+    ],
+    "text": "Desemnare pe listele de sancțiuni: Japonia, 03.03.2022; Australia (Autonomous (Ukraine)), 04.05.2022; Noua Zeelandă, 23.08.2022; Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "7245ff90618f44",
+    "gasit": "2026-12-14"
+   }
+  },
+  "p800069": {
+   "cheie": "971efaa458aaf0",
+   "msg": 662,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nBiografie (eveniment nou): <b>2023</b> — Este director general al uzinei „Topaz” din Chișinău, controlată de grupul rus Rostec. Potrivit presei, a fost viceministru al Dezvoltării Economice în regiunea transnistreană.\n📎 Sursa: <a href=\"https://www.eurointegration.com.ua/rus/news/2023/12/8/7175243/\">Под санкции Украины попал завод &#x27;&#x27;Ростеха&#x27;&#x27; в Кишиневе</a> · Claude + web\n<i>„гендиректора завода, бывшего заместителя министра экономического развития Приднестровья Инну Линник”</i>\n✔️ Verificat automat: valoarea apare în pagina sursei.\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-20T15:03+02:00",
+   "rec": {
+    "id": "44-inna-linnik",
+    "camp": "eveniment",
+    "valoare": "Este director general al uzinei „Topaz” din Chișinău, controlată de grupul rus Rostec. Potrivit presei, a fost viceministru al Dezvoltării Economice în regiunea transnistreană.",
+    "url": "https://www.eurointegration.com.ua/rus/news/2023/12/8/7175243/",
+    "titlu_sursa": "Под санкции Украины попал завод ''Ростеха'' в Кишиневе",
+    "citat": "гендиректора завода, бывшего заместителя министра экономического развития Приднестровья Инну Линник",
+    "sursa_tip": "Claude + web",
+    "verificat": true,
+    "pagina_deschisa": true,
+    "data": "2023",
+    "text": "Este director general al uzinei „Topaz” din Chișinău, controlată de grupul rus Rostec. Potrivit presei, a fost viceministru al Dezvoltării Economice în regiunea transnistreană.",
+    "cheie": "971efaa458aaf0",
+    "gasit": "2026-12-20"
+   }
+  },
+  "p800070": {
+   "cheie": "26f58a92a73db6",
+   "msg": 663,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Vladimir Antiufeev</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/45-vladimir-antiufeev/\">45-vladimir-antiufeev</a>\n\nRegim de sancțiuni lipsă: <b>09.12.2014</b> — Desemnare pe listele de sancțiuni: Japonia, 09.12.2014; Ucraina (CNSA) (133/2017), 15.05.2017; Noua Zeelandă, 18.03.2022; Australia (Autonomous (Russia)), 27.08.2023. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html\">Japonia — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/Q2035045/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-20T15:03+02:00",
+   "rec": {
+    "id": "45-vladimir-antiufeev",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/gaiyou.html",
+    "titlu_sursa": "Japonia — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Japonia, Ucraina (CNSA), Noua Zeelandă, Australia",
+    "data": "09.12.2014",
+    "sursa2": "https://www.opensanctions.org/entities/Q2035045/",
+    "regimuri": [
+     "Japonia",
+     "Ucraina (CNSA)",
+     "Noua Zeelandă",
+     "Australia"
+    ],
+    "surse_extra": [
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "titlu": "Noua Zeelandă — lista oficială",
+      "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/"
+     },
+     {
+      "titlu": "Australia — lista oficială",
+      "url": "https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions"
+     }
+    ],
+    "text": "Desemnare pe listele de sancțiuni: Japonia, 09.12.2014; Ucraina (CNSA) (133/2017), 15.05.2017; Noua Zeelandă, 18.03.2022; Australia (Autonomous (Russia)), 27.08.2023. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "26f58a92a73db6",
+    "gasit": "2026-12-14"
+   }
+  },
+  "p800071": {
+   "cheie": "a192f2547698da",
+   "msg": 664,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nBiografie (eveniment nou): <b>02.05.2025</b> — Este în conflict cu noua conducere a uzinei „Topaz” din Chișinău. Potrivit TV8, în ziua aceea paza nu a lăsat-o să intre în întreprindere, din dispoziția noii conduceri.\n📎 Sursa: <a href=\"https://tv8.md/ru/2025/05/02/video-skandal-na-zavode-topaz-v-kishineve-staraya-i-novaya-administratsiya-vstupili-v-konflikt/280760\">Скандал на заводе &quot;Топаз&quot; в Кишиневе: старая и новая администрация вступили в конфликт</a> · Claude + web\n<i>„Генерального директора Инну Линник 2 мая охранники не пустили на предприятие”</i>\n✔️ Verificat automat: valoarea apare în pagina sursei.\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-20T15:03+02:00",
+   "rec": {
+    "id": "44-inna-linnik",
+    "camp": "eveniment",
+    "valoare": "Este în conflict cu noua conducere a uzinei „Topaz” din Chișinău. Potrivit TV8, în ziua aceea paza nu a lăsat-o să intre în întreprindere, din dispoziția noii conduceri.",
+    "url": "https://tv8.md/ru/2025/05/02/video-skandal-na-zavode-topaz-v-kishineve-staraya-i-novaya-administratsiya-vstupili-v-konflikt/280760",
+    "titlu_sursa": "Скандал на заводе \"Топаз\" в Кишиневе: старая и новая администрация вступили в конфликт",
+    "citat": "Генерального директора Инну Линник 2 мая охранники не пустили на предприятие",
+    "sursa_tip": "Claude + web",
+    "verificat": true,
+    "pagina_deschisa": true,
+    "data": "02.05.2025",
+    "text": "Este în conflict cu noua conducere a uzinei „Topaz” din Chișinău. Potrivit TV8, în ziua aceea paza nu a lăsat-o să intre în întreprindere, din dispoziția noii conduceri.",
+    "cheie": "a192f2547698da",
+    "gasit": "2026-12-20"
+   }
+  },
+  "p800072": {
+   "cheie": "ad9e3b30429066",
+   "msg": 665,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Agent de Asigurare Lider Asig Societate cu Răspundere Limitată</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O33-agent-de-asigurare-lider-asig-societate-/\">O33-agent-de-asigurare-lider-asig-societate-</a>\n\nRegim de sancțiuni lipsă: <b>19.10.2022</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-KQsPeTSmCjpEgCdsXavbWA/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-20T15:03+02:00",
+   "rec": {
+    "id": "O33-agent-de-asigurare-lider-asig-societate-",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://drs.nsdc.gov.ua/",
+    "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Ucraina (CNSA)",
+    "data": "19.10.2022",
+    "sursa2": "https://www.opensanctions.org/entities/NK-KQsPeTSmCjpEgCdsXavbWA/",
+    "regimuri": [
+     "Ucraina (CNSA)"
+    ],
+    "surse_extra": [],
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "ad9e3b30429066",
+    "gasit": "2026-12-15"
+   }
+  },
+  "p800073": {
+   "cheie": "46f0507d343676",
+   "msg": 666,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Organizația de Creditare Nebancară Lider Leasing SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O34-organizatia-de-creditare-nebancara-lider/\">O34-organizatia-de-creditare-nebancara-lider</a>\n\nRegim de sancțiuni lipsă: <b>19.10.2022</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-R7fyw3iLptD7y4Cq8UTwYz/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-20T15:03+02:00",
+   "rec": {
+    "id": "O34-organizatia-de-creditare-nebancara-lider",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://drs.nsdc.gov.ua/",
+    "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Ucraina (CNSA)",
+    "data": "19.10.2022",
+    "sursa2": "https://www.opensanctions.org/entities/NK-R7fyw3iLptD7y4Cq8UTwYz/",
+    "regimuri": [
+     "Ucraina (CNSA)"
+    ],
+    "surse_extra": [],
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "46f0507d343676",
+    "gasit": "2026-12-15"
+   }
   }
  },
  "verificat_la": {
@@ -6651,19 +6723,19 @@
    "web": "2026-12-11"
   },
   "20-grigore-caramalac": {
-   "wikidata": "2026-12-14"
+   "wikidata": "2026-12-20"
   },
   "21-anatoli-prizenko": {
-   "wikidata": "2026-12-14"
+   "wikidata": "2026-12-20"
   },
   "23-vadim-grozavu": {
    "wikidata": "2026-12-15"
   },
   "26-iurie-neculiti": {
-   "wikidata": "2026-12-14"
+   "wikidata": "2026-12-20"
   },
   "27-ivan-neculiti": {
-   "wikidata": "2026-12-14"
+   "wikidata": "2026-12-20"
   },
   "28-alina-juc": {
    "wikidata": "2026-12-15"
@@ -6702,7 +6774,7 @@
    "wikidata": "2026-12-16"
   },
   "03-maria-albot": {
-   "wikidata": "2026-12-15",
+   "wikidata": "2026-12-20",
    "web": "2026-12-18"
   },
   "04-ilia-uzun": {
@@ -6758,7 +6830,8 @@
    "wikidata": "2026-12-18"
   },
   "44-inna-linnik": {
-   "wikidata": "2026-12-17"
+   "wikidata": "2026-12-17",
+   "web": "2026-12-20"
   },
   "O13-fundatia-miron-sor": {
    "wikidata": "2026-12-17"
@@ -6831,29 +6904,29 @@
    "web": "2026-12-14"
   },
   "O31-evil-corp": {
-   "wikidata": "2026-12-14"
+   "wikidata": "2026-12-20"
   },
   "45-vladimir-antiufeev": {
-   "wikidata": "2026-12-14"
+   "wikidata": "2026-12-20"
   },
   "47-mihail-kusakov": {
-   "wikidata": "2026-12-14",
+   "wikidata": "2026-12-20",
    "web": "2026-12-15"
   },
   "O32-societatea-pe-actiuni-de-tip-deschis-tir": {
    "wikidata": "2026-12-19"
   },
   "O33-agent-de-asigurare-lider-asig-societate-": {
-   "wikidata": "2026-12-15"
+   "wikidata": "2026-12-20"
   },
   "O34-organizatia-de-creditare-nebancara-lider": {
-   "wikidata": "2026-12-15"
+   "wikidata": "2026-12-20"
   },
   "O35-novastal-prim-srl": {
-   "wikidata": "2026-12-15"
+   "wikidata": "2026-12-20"
   },
   "O36-okaf-trading-societatea-cu-raspundere-li": {
-   "wikidata": "2026-12-15"
+   "wikidata": "2026-12-20"
   },
   "O37-societatea-cu-raspundere-limitata-projec": {
    "wikidata": "2026-12-15"
@@ -6880,7 +6953,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.201
+  "2026-12": 2.4146
  },
  "deep_jurnal": [
   {
@@ -6937,11 +7010,16 @@
    "zi": "2026-12-19",
    "id": "32-alina-samson",
    "gasiri": 0
+  },
+  {
+   "zi": "2026-12-20",
+   "id": "44-inna-linnik",
+   "gasiri": 2
   }
  ],
- "n": 800067,
- "ultima_rulare": "2026-12-19T15:03+02:00",
- "nota_zi": "2026-12-19",
+ "n": 800073,
+ "ultima_rulare": "2026-12-20T15:03+02:00",
+ "nota_zi": "2026-12-20",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -7046,6 +7124,18 @@
   "650": {
    "id": "O09-partidul-inima-moldovei",
    "zi": "2026-12-19"
+  },
+  "667": {
+   "id": "O10-partidul-fasm",
+   "zi": "2026-12-20"
+  },
+  "668": {
+   "id": "O13-fundatia-miron-sor",
+   "zi": "2026-12-20"
+  },
+  "669": {
+   "id": "O16-media-resurse",
+   "zi": "2026-12-20"
   }
  },
  "raspunsuri": [
