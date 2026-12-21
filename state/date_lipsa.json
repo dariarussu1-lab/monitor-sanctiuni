@@ -378,7 +378,8 @@
   "6675ddfd2ce9dd",
   "2ea933fe6fc0d6",
   "7c7a37dbd82ee1",
-  "76e981dd42e3f8"
+  "76e981dd42e3f8",
+  "576e85e801df02"
  ],
  "propuneri": {
   "p800001": {
@@ -7297,7 +7298,7 @@
    "cheie": "576e85e801df02",
    "msg": 712,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Novastal Prim SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O35-novastal-prim-srl/\">O35-novastal-prim-srl</a>\n\nRegim de sancțiuni lipsă: <b>19.03.2019</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (82/2019), 19.03.2019. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-ZJXC3z8bb2kmHCnZFsuiTQ/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:04+02:00",
    "rec": {
     "id": "O35-novastal-prim-srl",
@@ -7316,7 +7317,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (82/2019), 19.03.2019. Motivările aparțin autorităților care au sancționat.",
     "cheie": "576e85e801df02",
     "gasit": "2026-12-15"
-   }
+   },
+   "decis": "2026-12-21T15:45+02:00",
+   "de": "Purple_venom"
   },
   "p800075": {
    "cheie": "fea323d63f0c23",

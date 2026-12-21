@@ -4692,7 +4692,8 @@
   "organizatie": true,
   "insigne": [],
   "regimuri": [
-   "Ucraina"
+   "Ucraina",
+   "Ucraina (CNSA)"
   ],
   "adaugat": "2026-12-14",
   "revizuire": "2027-06-14",
@@ -4732,6 +4733,21 @@
      {
       "titlu": "Ucraina (CNSA) — lista oficială",
       "url": "https://drs.nsdc.gov.ua/"
+     }
+    ]
+   },
+   {
+    "data": "19.03.2019",
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (82/2019), 19.03.2019. Motivările aparțin autorităților care au sancționat.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "titlu": "OpenSanctions",
+      "url": "https://www.opensanctions.org/entities/NK-ZJXC3z8bb2kmHCnZFsuiTQ/"
      }
     ]
    },
