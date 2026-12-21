@@ -7198,6 +7198,84 @@
     "gasit": "2026-12-21"
    },
    "raspuns_la": "692"
+  },
+  "p70007010": {
+   "cheie": "76e981dd42e3f8",
+   "msg": 703,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Fundația „Miron Șor”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O13-fundatia-miron-sor/\">O13-fundatia-miron-sor</a>\n\nÎnregistrare (IDNO, nr. registru): <b>30.11.2011</b>\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1011620008399/fundatie-miron-shor/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:31+02:00",
+   "rec": {
+    "camp": "inregistrare",
+    "valoare": "30.11.2011",
+    "url": "https://data2b.md/ro/companies/1011620008399/fundatie-miron-shor/",
+    "titlu_sursa": "data2b.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O13-fundatia-miron-sor",
+    "cheie": "76e981dd42e3f8",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "701"
+  },
+  "p70007011": {
+   "cheie": "c76c941e86ca36",
+   "msg": 704,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Fundația „Miron Șor”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O13-fundatia-miron-sor/\">O13-fundatia-miron-sor</a>\n\nÎnființare: <b>30.11.2011</b>\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1011620008399/fundatie-miron-shor/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:31+02:00",
+   "rec": {
+    "camp": "infiintare",
+    "valoare": "30.11.2011",
+    "url": "https://data2b.md/ro/companies/1011620008399/fundatie-miron-shor/",
+    "titlu_sursa": "data2b.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O13-fundatia-miron-sor",
+    "cheie": "c76c941e86ca36",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "701"
+  },
+  "p70007012": {
+   "cheie": "2ea933fe6fc0d6",
+   "msg": 705,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Fundația „Miron Șor”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O13-fundatia-miron-sor/\">O13-fundatia-miron-sor</a>\n\nBiografie (eveniment nou): <b>30.11.2011</b> — Fundația „Miron Shor” a fost înființată (înregistrată) în Republica Moldova.\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1011620008399/fundatie-miron-shor/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:31+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Fundația „Miron Shor” a fost înființată (înregistrată) în Republica Moldova.",
+    "url": "https://data2b.md/ro/companies/1011620008399/fundatie-miron-shor/",
+    "titlu_sursa": "data2b.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "30.11.2011",
+    "text": "Fundația „Miron Shor” a fost înființată (înregistrată) în Republica Moldova.",
+    "id": "O13-fundatia-miron-sor",
+    "cheie": "2ea933fe6fc0d6",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "701"
+  },
+  "p70007013": {
+   "cheie": "6675ddfd2ce9dd",
+   "msg": 706,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Fundația „Miron Șor”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O13-fundatia-miron-sor/\">O13-fundatia-miron-sor</a>\n\nSursă nouă: <a href=\"https://infobiz.md/1011620008399/fundatie-miron-shor\">https://infobiz.md/1011620008399/fundatie-miron-shor</a>\n📎 Sursa: <a href=\"https://infobiz.md/1011620008399/fundatie-miron-shor\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:31+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://infobiz.md/1011620008399/fundatie-miron-shor",
+    "url": "https://infobiz.md/1011620008399/fundatie-miron-shor",
+    "titlu_sursa": "infobiz.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O13-fundatia-miron-sor",
+    "cheie": "6675ddfd2ce9dd",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "701"
   }
  },
  "verificat_la": {
@@ -7697,6 +7775,7 @@
   "677",
   "679",
   "681",
-  "692"
+  "692",
+  "701"
  ]
 }
