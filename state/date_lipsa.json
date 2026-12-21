@@ -440,7 +440,8 @@
   "dfcac3f1fccf6d",
   "81318eded666f2",
   "70e685aff7dadb",
-  "63e4e8d9fcbee4"
+  "63e4e8d9fcbee4",
+  "52cb2212a40459"
  ],
  "propuneri": {
   "p800001": {
@@ -7160,7 +7161,7 @@
    "cheie": "52cb2212a40459",
    "msg": 699,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Partidul „Forța de Alternativă și de Salvare a Moldovei” (FASM)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O10-partidul-fasm/\">O10-partidul-fasm</a>\n\nSursă nouă: <a href=\"https://data2b.md/ro/companies/1022620002362/partidul-politic-forta-de-alternativa-si-de-salvare-a-moldovei/\">https://data2b.md/ro/companies/1022620002362/partidul-politic-forta-de-alternativa-si-de-s</a>\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1022620002362/partidul-politic-forta-de-alternativa-si-de-salvare-a-moldovei/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T08:30+02:00",
    "rec": {
     "camp": "sursa",
@@ -7173,7 +7174,9 @@
     "cheie": "52cb2212a40459",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "692"
+   "raspuns_la": "692",
+   "decis": "2026-12-21T08:33+02:00",
+   "de": "Purple_venom"
   },
   "p70006927": {
    "cheie": "665eb1ba396469",
