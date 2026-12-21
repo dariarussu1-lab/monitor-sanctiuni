@@ -386,7 +386,8 @@
   "5dd3db612d8812",
   "760bc19a091c72",
   "992c8cf33c2735",
-  "8c1346923d8038"
+  "8c1346923d8038",
+  "c4ea1143b55c45"
  ],
  "propuneri": {
   "p800001": {
@@ -7548,7 +7549,7 @@
    "cheie": "c4ea1143b55c45",
    "msg": 727,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Sync Solution SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O20-sync-solution/\">O20-sync-solution</a>\n\nBiografie (eveniment nou): <b>12.2026</b> — Potrivit Departamentului Trezoreriei SUA și investigațiilor jurnalistice, Sync Solution SRL, controlată de Alina Samson, ar fi funcționat ca firmă-paravan pentru managementul navelor și recrutarea echipajelor implicate în transportul de petrol iranian și rusesc prin „flota din umbră”.\n📎 Sursa: <a href=\"https://www.rise.md/flota-rusa-din-moldova-sanctionata-de-sua-dupa-dezvaluirile-rise/\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:48+02:00",
    "rec": {
     "camp": "eveniment",
@@ -7563,7 +7564,9 @@
     "cheie": "c4ea1143b55c45",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "722"
+   "raspuns_la": "722",
+   "decis": "2026-12-21T15:55+02:00",
+   "de": "Purple_venom"
   },
   "p70007225": {
    "cheie": "bb6a53a439b86e",
