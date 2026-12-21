@@ -7455,6 +7455,145 @@
    "decis": "2026-12-21T15:46+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70007220": {
+   "cheie": "8c1346923d8038",
+   "msg": 723,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Sync Solution SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O20-sync-solution/\">O20-sync-solution</a>\n\nÎnregistrare (IDNO, nr. registru): <b>23.01.2026</b>\n📎 Sursa: <a href=\"https://indice.md/company/315199/\">indice.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T15:48+02:00",
+   "rec": {
+    "camp": "inregistrare",
+    "valoare": "23.01.2026",
+    "url": "https://indice.md/company/315199/",
+    "titlu_sursa": "indice.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O20-sync-solution",
+    "cheie": "8c1346923d8038",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "722"
+  },
+  "p70007221": {
+   "cheie": "992c8cf33c2735",
+   "msg": 724,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Sync Solution SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O20-sync-solution/\">O20-sync-solution</a>\n\nÎnființare: <b>23.01.2026</b>\n📎 Sursa: <a href=\"https://indice.md/company/315199/\">indice.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T15:48+02:00",
+   "rec": {
+    "camp": "infiintare",
+    "valoare": "23.01.2026",
+    "url": "https://indice.md/company/315199/",
+    "titlu_sursa": "indice.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O20-sync-solution",
+    "cheie": "992c8cf33c2735",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "722"
+  },
+  "p70007222": {
+   "cheie": "2ac48b585b0513",
+   "msg": 725,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Sync Solution SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O20-sync-solution/\">O20-sync-solution</a>\n\nBiografie (eveniment nou): <b>23.01.2026</b> — Sync Solution SRL este înregistrată la Agenția Servicii Publice ca societate cu răspundere limitată cu asociat unic și administrator Alina Samson.\n📎 Sursa: <a href=\"https://indice.md/company/315199/\">indice.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T15:48+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Sync Solution SRL este înregistrată la Agenția Servicii Publice ca societate cu răspundere limitată cu asociat unic și administrator Alina Samson.",
+    "url": "https://indice.md/company/315199/",
+    "titlu_sursa": "indice.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "23.01.2026",
+    "text": "Sync Solution SRL este înregistrată la Agenția Servicii Publice ca societate cu răspundere limitată cu asociat unic și administrator Alina Samson.",
+    "id": "O20-sync-solution",
+    "cheie": "2ac48b585b0513",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "722"
+  },
+  "p70007223": {
+   "cheie": "5b53accb8c9a98",
+   "msg": 726,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Sync Solution SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O20-sync-solution/\">O20-sync-solution</a>\n\nBiografie (eveniment nou): <b>08.12.2026</b> — Biroul pentru Controlul Activelor Străine (OFAC) al Departamentului Trezoreriei SUA a impus sancțiuni companiei Sync Solution SRL, alături de Zolos Shipping SRL, MRK Shipmanagement SRL, Alina Samson și Ludmila Romanovscaia, în cadrul operațiunii „Economic Outcast”.\n📎 Sursa: <a href=\"https://www.zdg.md/stiri/politic/doua-persoane-si-trei-companii-din-r-moldova-sanctionate-de-sua-pentru-intermedierea-transportului-de-petrol-iranian/\">www.zdg.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T15:48+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Biroul pentru Controlul Activelor Străine (OFAC) al Departamentului Trezoreriei SUA a impus sancțiuni companiei Sync Solution SRL, alături de Zolos Shipping SRL, MRK Shipmanagement SRL, Alina Samson și Ludmila Romanovscaia, în cadrul operațiunii „Economic Outcast”.",
+    "url": "https://www.zdg.md/stiri/politic/doua-persoane-si-trei-companii-din-r-moldova-sanctionate-de-sua-pentru-intermedierea-transportului-de-petrol-iranian/",
+    "titlu_sursa": "www.zdg.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "08.12.2026",
+    "text": "Biroul pentru Controlul Activelor Străine (OFAC) al Departamentului Trezoreriei SUA a impus sancțiuni companiei Sync Solution SRL, alături de Zolos Shipping SRL, MRK Shipmanagement SRL, Alina Samson și Ludmila Romanovscaia, în cadrul operațiunii „Economic Outcast”.",
+    "id": "O20-sync-solution",
+    "cheie": "5b53accb8c9a98",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "722"
+  },
+  "p70007224": {
+   "cheie": "c4ea1143b55c45",
+   "msg": 727,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Sync Solution SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O20-sync-solution/\">O20-sync-solution</a>\n\nBiografie (eveniment nou): <b>12.2026</b> — Potrivit Departamentului Trezoreriei SUA și investigațiilor jurnalistice, Sync Solution SRL, controlată de Alina Samson, ar fi funcționat ca firmă-paravan pentru managementul navelor și recrutarea echipajelor implicate în transportul de petrol iranian și rusesc prin „flota din umbră”.\n📎 Sursa: <a href=\"https://www.rise.md/flota-rusa-din-moldova-sanctionata-de-sua-dupa-dezvaluirile-rise/\">www.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T15:48+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Potrivit Departamentului Trezoreriei SUA și investigațiilor jurnalistice, Sync Solution SRL, controlată de Alina Samson, ar fi funcționat ca firmă-paravan pentru managementul navelor și recrutarea echipajelor implicate în transportul de petrol iranian și rusesc prin „flota din umbră”.",
+    "url": "https://www.rise.md/flota-rusa-din-moldova-sanctionata-de-sua-dupa-dezvaluirile-rise/",
+    "titlu_sursa": "www.rise.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "12.2026",
+    "text": "Potrivit Departamentului Trezoreriei SUA și investigațiilor jurnalistice, Sync Solution SRL, controlată de Alina Samson, ar fi funcționat ca firmă-paravan pentru managementul navelor și recrutarea echipajelor implicate în transportul de petrol iranian și rusesc prin „flota din umbră”.",
+    "id": "O20-sync-solution",
+    "cheie": "c4ea1143b55c45",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "722"
+  },
+  "p70007225": {
+   "cheie": "bb6a53a439b86e",
+   "msg": 728,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Sync Solution SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O20-sync-solution/\">O20-sync-solution</a>\n\nSursă nouă: <a href=\"https://infodebit.md/ru/1026600002656/societatea-cu-raspundere-limitata-sync-solution\">https://infodebit.md/ru/1026600002656/societatea-cu-raspundere-limitata-sync-solution</a>\n📎 Sursa: <a href=\"https://infodebit.md/ru/1026600002656/societatea-cu-raspundere-limitata-sync-solution\">infodebit.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T15:48+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://infodebit.md/ru/1026600002656/societatea-cu-raspundere-limitata-sync-solution",
+    "url": "https://infodebit.md/ru/1026600002656/societatea-cu-raspundere-limitata-sync-solution",
+    "titlu_sursa": "infodebit.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O20-sync-solution",
+    "cheie": "bb6a53a439b86e",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "722"
+  },
+  "p70007226": {
+   "cheie": "ee1c245f3aa534",
+   "msg": 729,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Sync Solution SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O20-sync-solution/\">O20-sync-solution</a>\n\nSursă nouă: <a href=\"https://tvrmoldova.md/article/aecb846f19844806/sua-sanctioneaza-3-companii-din-moldova-pentru-transport-de-petrol-iranian-cine-sunt-persoanele.html\">https://tvrmoldova.md/article/aecb846f19844806/sua-sanctioneaza-3-companii-din-moldova-pen</a>\n📎 Sursa: <a href=\"https://tvrmoldova.md/article/aecb846f19844806/sua-sanctioneaza-3-companii-din-moldova-pentru-transport-de-petrol-iranian-cine-sunt-persoanele.html\">tvrmoldova.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T15:48+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://tvrmoldova.md/article/aecb846f19844806/sua-sanctioneaza-3-companii-din-moldova-pentru-transport-de-petrol-iranian-cine-sunt-persoanele.html",
+    "url": "https://tvrmoldova.md/article/aecb846f19844806/sua-sanctioneaza-3-companii-din-moldova-pentru-transport-de-petrol-iranian-cine-sunt-persoanele.html",
+    "titlu_sursa": "tvrmoldova.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O20-sync-solution",
+    "cheie": "ee1c245f3aa534",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "722"
   }
  },
  "verificat_la": {
@@ -7701,7 +7840,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.6261
+  "2026-12": 2.6428
  },
  "deep_jurnal": [
   {
@@ -7974,6 +8113,7 @@
   "681",
   "692",
   "701",
-  "707"
+  "707",
+  "722"
  ]
 }
