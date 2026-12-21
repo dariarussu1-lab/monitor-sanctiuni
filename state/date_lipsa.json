@@ -7276,6 +7276,44 @@
     "gasit": "2026-12-21"
    },
    "raspuns_la": "701"
+  },
+  "p70007070": {
+   "cheie": "7c7a37dbd82ee1",
+   "msg": 708,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Media Resurse SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O16-media-resurse/\">O16-media-resurse</a>\n\nÎnregistrare (IDNO, nr. registru): <b>1014600030199</b>\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1014600030199/srl-media-resurse/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:31+02:00",
+   "rec": {
+    "camp": "inregistrare",
+    "valoare": "1014600030199",
+    "url": "https://data2b.md/ro/companies/1014600030199/srl-media-resurse/",
+    "titlu_sursa": "data2b.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O16-media-resurse",
+    "cheie": "7c7a37dbd82ee1",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "707"
+  },
+  "p70007071": {
+   "cheie": "f3d0de1c24d5e1",
+   "msg": 709,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Media Resurse SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O16-media-resurse/\">O16-media-resurse</a>\n\nÎnființare: <b>03.09.2014</b>\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1014600030199/srl-media-resurse/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:31+02:00",
+   "rec": {
+    "camp": "infiintare",
+    "valoare": "03.09.2014",
+    "url": "https://data2b.md/ro/companies/1014600030199/srl-media-resurse/",
+    "titlu_sursa": "data2b.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O16-media-resurse",
+    "cheie": "f3d0de1c24d5e1",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "707"
   }
  },
  "verificat_la": {
@@ -7521,7 +7559,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.457
+  "2026-12": 2.462
  },
  "deep_jurnal": [
   {
@@ -7776,6 +7814,7 @@
   "679",
   "681",
   "692",
-  "701"
+  "701",
+  "707"
  ]
 }
