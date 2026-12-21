@@ -446,7 +446,8 @@
   "b9eafa6d978cb8",
   "0d849e63169142",
   "c76c941e86ca36",
-  "abcc58eac5027f"
+  "abcc58eac5027f",
+  "6675ddfd2ce9dd"
  ],
  "propuneri": {
   "p800001": {
@@ -7297,7 +7298,7 @@
    "cheie": "6675ddfd2ce9dd",
    "msg": 706,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Fundația „Miron Șor”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O13-fundatia-miron-sor/\">O13-fundatia-miron-sor</a>\n\nSursă nouă: <a href=\"https://infobiz.md/1011620008399/fundatie-miron-shor\">https://infobiz.md/1011620008399/fundatie-miron-shor</a>\n📎 Sursa: <a href=\"https://infobiz.md/1011620008399/fundatie-miron-shor\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T08:31+02:00",
    "rec": {
     "camp": "sursa",
@@ -7310,7 +7311,9 @@
     "cheie": "6675ddfd2ce9dd",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "701"
+   "raspuns_la": "701",
+   "decis": "2026-12-21T08:33+02:00",
+   "de": "Purple_venom"
   },
   "p70007070": {
    "cheie": "7c7a37dbd82ee1",
