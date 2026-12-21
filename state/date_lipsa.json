@@ -449,7 +449,8 @@
   "abcc58eac5027f",
   "6675ddfd2ce9dd",
   "2ea933fe6fc0d6",
-  "7c7a37dbd82ee1"
+  "7c7a37dbd82ee1",
+  "76e981dd42e3f8"
  ],
  "propuneri": {
   "p800001": {
@@ -7238,7 +7239,7 @@
    "cheie": "76e981dd42e3f8",
    "msg": 703,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Fundația „Miron Șor”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O13-fundatia-miron-sor/\">O13-fundatia-miron-sor</a>\n\nÎnregistrare (IDNO, nr. registru): <b>30.11.2011</b>\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1011620008399/fundatie-miron-shor/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T08:31+02:00",
    "rec": {
     "camp": "inregistrare",
@@ -7251,7 +7252,9 @@
     "cheie": "76e981dd42e3f8",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "701"
+   "raspuns_la": "701",
+   "decis": "2026-12-21T08:34+02:00",
+   "de": "Purple_venom"
   },
   "p70007011": {
    "cheie": "c76c941e86ca36",
