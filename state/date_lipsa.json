@@ -391,7 +391,8 @@
   "5b53accb8c9a98",
   "2ac48b585b0513",
   "bb6a53a439b86e",
-  "1983526f093cd2"
+  "1983526f093cd2",
+  "e519062e10cd83"
  ],
  "propuneri": {
   "p800001": {
@@ -7662,7 +7663,7 @@
    "cheie": "e519062e10cd83",
    "msg": 733,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Organizația autonomă necomercială „Centrul informațional-analitic Nistru-Prut al Institutului Rus de Studii Strategice”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O23-organizatia-autonoma-necomerciala-centru/\">O23-organizatia-autonoma-necomerciala-centru</a>\n\nBiografie (eveniment nou): <b>03.2016</b> — Directorul centrului, Serghei Mokșanțev, a fost declarat persona non grata și expulzat din Republica Moldova.\n📎 Sursa: <a href=\"https://mid.gospmr.org/ru/zPs\">mid.gospmr.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:50+02:00",
    "rec": {
     "camp": "eveniment",
@@ -7677,7 +7678,9 @@
     "cheie": "e519062e10cd83",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "730"
+   "raspuns_la": "730",
+   "decis": "2026-12-21T15:55+02:00",
+   "de": "Purple_venom"
   },
   "p70007303": {
    "cheie": "6f94c75ebff9b8",
