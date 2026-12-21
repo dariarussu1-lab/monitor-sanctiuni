@@ -383,7 +383,8 @@
   "fea323d63f0c23",
   "294d6b1b0eb5f2",
   "1c1ec3e7932950",
-  "5dd3db612d8812"
+  "5dd3db612d8812",
+  "760bc19a091c72"
  ],
  "propuneri": {
   "p800001": {
@@ -7431,7 +7432,7 @@
    "cheie": "760bc19a091c72",
    "msg": 717,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Ion Gușan</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/49-ion-gusan/\">49-ion-gusan</a>\n\nRegim de sancțiuni lipsă: <b>21.05.2021</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (203/2021), 21.05.2021. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/2032021-38949\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-5nntPTBzCLNFtE6GJHqs5C/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:04+02:00",
    "rec": {
     "id": "49-ion-gusan",
@@ -7450,7 +7451,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (203/2021), 21.05.2021. Motivările aparțin autorităților care au sancționat.",
     "cheie": "760bc19a091c72",
     "gasit": "2026-12-16"
-   }
+   },
+   "decis": "2026-12-21T15:46+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
