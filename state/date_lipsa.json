@@ -393,7 +393,8 @@
   "bb6a53a439b86e",
   "1983526f093cd2",
   "e519062e10cd83",
-  "6f94c75ebff9b8"
+  "6f94c75ebff9b8",
+  "e279cb379e5241"
  ],
  "propuneri": {
   "p800001": {
@@ -7624,7 +7625,7 @@
    "cheie": "e279cb379e5241",
    "msg": 731,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Organizația autonomă necomercială „Centrul informațional-analitic Nistru-Prut al Institutului Rus de Studii Strategice”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O23-organizatia-autonoma-necomerciala-centru/\">O23-organizatia-autonoma-necomerciala-centru</a>\n\nÎnființare: <b>11.03.2014</b>\n📎 Sursa: <a href=\"https://riss.ru/news/smi/dva-goda-nazad-v-pridnestrovye-poyavilsya-dnestrovsko-prutskiy-tsentr-risi/\">riss.ru</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:50+02:00",
    "rec": {
     "camp": "infiintare",
@@ -7637,7 +7638,9 @@
     "cheie": "e279cb379e5241",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "730"
+   "raspuns_la": "730",
+   "decis": "2026-12-21T15:56+02:00",
+   "de": "Purple_venom"
   },
   "p70007301": {
    "cheie": "1983526f093cd2",
