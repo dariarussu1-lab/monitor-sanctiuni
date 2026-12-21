@@ -387,7 +387,8 @@
   "760bc19a091c72",
   "992c8cf33c2735",
   "8c1346923d8038",
-  "c4ea1143b55c45"
+  "c4ea1143b55c45",
+  "5b53accb8c9a98"
  ],
  "propuneri": {
   "p800001": {
@@ -7528,7 +7529,7 @@
    "cheie": "5b53accb8c9a98",
    "msg": 726,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Sync Solution SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O20-sync-solution/\">O20-sync-solution</a>\n\nBiografie (eveniment nou): <b>08.12.2026</b> — Biroul pentru Controlul Activelor Străine (OFAC) al Departamentului Trezoreriei SUA a impus sancțiuni companiei Sync Solution SRL, alături de Zolos Shipping SRL, MRK Shipmanagement SRL, Alina Samson și Ludmila Romanovscaia, în cadrul operațiunii „Economic Outcast”.\n📎 Sursa: <a href=\"https://www.zdg.md/stiri/politic/doua-persoane-si-trei-companii-din-r-moldova-sanctionate-de-sua-pentru-intermedierea-transportului-de-petrol-iranian/\">www.zdg.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:48+02:00",
    "rec": {
     "camp": "eveniment",
@@ -7543,7 +7544,9 @@
     "cheie": "5b53accb8c9a98",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "722"
+   "raspuns_la": "722",
+   "decis": "2026-12-21T15:55+02:00",
+   "de": "Purple_venom"
   },
   "p70007224": {
    "cheie": "c4ea1143b55c45",
