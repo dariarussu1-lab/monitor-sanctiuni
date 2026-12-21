@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 18.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 21.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-21 | telegram (neverificat) | [În Moldova continuă pregătirile pentru reforma administrației publice locale, care prevede schimbări în structura administrativ-teritorială a țării.](https://t.me/latebuimistru/7167) | Telegram · Вечерний Буймистру | — |
 | 2026-12-18 | telegram (neverificat) | [Șoferii din Republica Moldova pot vizualiza rapoarte video ale încălcărilor rutiere și pot plăti taxa direct în aplicația EVO. A aparut pe platforma...](https://t.me/latebuimistru/7163) | Telegram · Вечерний Буймистру | — |
 | 2026-12-18 | telegram (neverificat) | [🛍️ În Moldova au decis să ia în serios plasticul. Pachetele pot fi primele interzise!](https://t.me/latebuimistru/7164) | Telegram · Вечерний Буймистру | — |
 | 2026-12-18 | telegram (neverificat) | [Locuitorii Moldovei cheltuie aproximativ 40% din bugetul familial pentru produse alimentare](https://t.me/latebuimistru/7165) | Telegram · Вечерний Буймистру | — |

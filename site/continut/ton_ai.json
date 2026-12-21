@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-20 20:19 UTC",
+ "_actualizat": "2026-12-21 10:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -118,6 +118,15 @@
    "Economic",
    "corupție",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://ava.md/ru/stati/analitika_i_kommentarii/gagauziya_narodnoe_sobranie_pod_kontrolem_shoristov_i_sotsialistov_porazmyishlyaem_nad_perspektivami": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
@@ -2493,6 +2502,16 @@
   ],
   "narative": []
  },
+ "https://realitatea.md/financial-times-roman-abramovici-ar-fi-garantat-functionarea-retelei-a7-creata-de-ilan-sor/": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://realitatea.md/gagauzia-evghenia-gutul-si-grigorii-uzun-vor-lupta-in-turul-doi/?utm_source": {
   "ton": "neu",
   "incredere": 0.85,
@@ -2701,6 +2720,16 @@
   "subiecte": [
    "Economic",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://sotaproject.com/news/122474": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
@@ -3055,6 +3084,15 @@
   ],
   "narative": []
  },
+ "https://t.me/CAVCALIUC/5268": {
+  "ton": "neg",
+  "incredere": 0.5,
+  "subiecte": [
+   "corupție",
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
  "https://t.me/Kalinin_PRM/13634": {
   "ton": "neu",
   "incredere": 0.6,
@@ -3235,6 +3273,17 @@
   ],
   "narative": []
  },
+ "https://t.me/PointNews/98755": {
+  "ton": "neg",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/RadarPolitic/31906": {
   "ton": "neu",
   "incredere": 0.6,
@@ -3273,6 +3322,14 @@
  "https://t.me/RadarPolitic/32011": {
   "ton": "neu",
   "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/RadarPolitic/32025": {
+  "ton": "neg",
+  "incredere": 0.5,
   "subiecte": [
    "Politic"
   ],
@@ -3345,6 +3402,17 @@
   "incredere": 0.7,
   "subiecte": [
    "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/Redactia_MD/24791": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Infracțiuni",
+   "corupție",
+   "Militar",
+   "procesual-penal"
   ],
   "narative": []
  },
@@ -5160,6 +5228,14 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/latebuimistru/7167": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -5936,6 +6012,24 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/rodicacravcenco7zile/5600": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://t.me/rodicacravcenco7zile/5606": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
  },
  "https://t.me/rusputnikmd_2/52716": {
   "ton": "neg",
@@ -7425,6 +7519,49 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118623": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118629": {
+  "ton": "neu",
+  "incredere": 0.95,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118636": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118637": {
+  "ton": "neg",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118640": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Militar"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -7646,6 +7783,14 @@
    "Economic",
    "Politic",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://theins.ru/news/300894": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -8367,6 +8512,14 @@
   ],
   "narative": []
  },
+ "https://www.anticoruptie.md/ru/post_show/stiri/adunarea-populara-a-gagauziei-fara-conducator-presedintele-interimar-nicolai-ormanji-si-a-anuntat-demisia-ru": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://www.currenttime.tv/a/roman-s-krylyami-taynyy-dzhet-abramovicha-okazalsya-svyazan-s-beglym-moldavskim-oligarhom-shorom-rassledovanie-sistemy/33922663.html": {
   "ton": "neg",
   "incredere": 0.85,
@@ -8920,6 +9073,15 @@
   "incredere": 0.8,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.rfi.fr/ro/republica-moldova/20261221-mihail-sirkeli-la-rfi-despre-revan%C8%99a-moscovei-%C3%AEn-g%C4%83g%C4%83uzia-noua-majoritate-de-la-comrat-consolideaz%C4%83-influen%C8%9Ba-re%C8%9Belei-%C8%99or-stoianoglo-ar-putea-miza-pe-neutralitate-fa%C8%9B%C4%83-de-rusia": {
+  "ton": "neg",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },

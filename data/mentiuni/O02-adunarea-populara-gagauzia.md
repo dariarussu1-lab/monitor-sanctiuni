@@ -1,13 +1,15 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 20.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 21.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-21 | stire | [Adunarea Populară a Găgăuziei, fără conducător. Președintele interimar, Nicolai Ormanji, și-a anunțat demisia](https://www.anticoruptie.md/ru/post_show/stiri/adunarea-populara-a-gagauziei-fara-conducator-presedintele-interimar-nicolai-ormanji-si-a-anuntat-demisia-ru) | ANTICORUPTIE.MD | — |
 | 2026-12-20 | telegram (neverificat) | [Ce se propune să se schimbe după alegerile din Găgăuzia: liste deschise, restricții pentru primari și interzicerea campaniilor anticipate](https://t.me/nokta_live/57877) | Telegram · Nokta | — |
 | 2026-12-19 | stire | [Cine sînt candidații Alianței „MOLDOVENII” la alegerile pentru Adunarea Populară a Găgăuziei](https://noi.md/md/politika/kto-pretenduet-na-mesta-v-narodnom-sobranii-gagauzii-ot-aliyansa-moldavan?prev) | noi.md | — |
 | 2026-12-19 | stire | [Lupta pentru Adunarea Populară a Găgăuziei continuă. Unde va fi nevoie de un nou scrutin](https://noi.md/md/politica/lupta-pentru-adunarea-populara-a-gagauziei-continua-unde-va-fi-nevoie-de-un-nou-scrutin?prev) | noi.md | — |
 | 2026-12-19 | stire | [Cine va conduce Adunarea Populară a Găgăuziei: noul președinte a fost anterior amendat pentru corupție electorală, dar instanța a anulat pedeapsa administrativă](https://www.zdg.md/ru/kto-vozglavit-narodnoe-sobranie-gagauzii-novyj-predsedatel-ranee-byl-oshtrafovan-za-elektoralnuyu-korrupcziyu-odnako-sud-otmenil-administrativnoe-nakazanie/) | Ziarul de Gardă | — |
+| 2026-12-19 | stire | [Găgăuzia. Adunarea Populară se află sub controlul șoriștilor și socialiștilor. Să ne gândim la perspective](https://ava.md/ru/stati/analitika_i_kommentarii/gagauziya_narodnoe_sobranie_pod_kontrolem_shoristov_i_sotsialistov_porazmyishlyaem_nad_perspektivami) | AVA.MD | — |
 | 2026-12-18 | stire | [Alertă cu bombă la Comrat, în timpul ședinței de constituire a Adunării Populare a Găgăuziei](https://ziar.md/alerta-cu-bomba-la-comrat-in-timpul-sedintei-de-constituire-a-adunarii-populare-a-gagauziei/) | Ziar.MD | — |
 | 2026-12-18 | stire | [(DIFUSARE). Ședința de fondare a Adunării Populare a Găgăuziei a VIII-a convocare va avea loc la Comrat pe 18 decembrie.](https://newsmaker.md/ru/v-komrate-18-dekabrya-prohrdit-uchreditelnoe-zasedanie-narodnogo-sobraniya-gagauzii-viii-sozyva-translyacziya) | NewsMaker.md | — |
 | 2026-12-18 | telegram (neverificat) | [La Comrat, s-a raportat că o clădire a fost exploatată în timpul depunerii jurământului de noi deputaţi ai Adunării Populare a Găgăuziei.](https://t.me/newsmakerlive/75694) | Telegram · NewsMaker | — |
