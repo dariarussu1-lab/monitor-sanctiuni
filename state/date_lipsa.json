@@ -436,7 +436,8 @@
   "4f5465aa20b95a",
   "a521a83ca59ad0",
   "e49d604cbef5f5",
-  "7561f33a07cb72"
+  "7561f33a07cb72",
+  "dfcac3f1fccf6d"
  ],
  "propuneri": {
   "p800001": {
@@ -7022,7 +7023,7 @@
    "cheie": "dfcac3f1fccf6d",
    "msg": 693,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Partidul „Forța de Alternativă și de Salvare a Moldovei” (FASM)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O10-partidul-fasm/\">O10-partidul-fasm</a>\n\nÎnregistrare (IDNO, nr. registru): <b>22.03.2022</b>\n📎 Sursa: <a href=\"https://tribuna.md/2022/03/26/un-nou-partid-in-republica-moldova-forta-de-alternativa-si-de-salvare-a-moldovei/\">tribuna.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T08:30+02:00",
    "rec": {
     "camp": "inregistrare",
@@ -7035,7 +7036,9 @@
     "cheie": "dfcac3f1fccf6d",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "692"
+   "raspuns_la": "692",
+   "decis": "2026-12-21T08:32+02:00",
+   "de": "Purple_venom"
   },
   "p70006921": {
    "cheie": "b9eafa6d978cb8",
