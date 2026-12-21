@@ -399,7 +399,8 @@
   "1e9e13064909cd",
   "8fd34810049107",
   "bf9a7479dd4aa1",
-  "1ae89bd8eb7932"
+  "1ae89bd8eb7932",
+  "18135890304064"
  ],
  "propuneri": {
   "p800001": {
@@ -7828,7 +7829,7 @@
    "cheie": "18135890304064",
    "msg": 741,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Max Jet Service SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O25-max-jet-service-srl/\">O25-max-jet-service-srl</a>\n\nBiografie (eveniment nou): <b>06.2024</b> — Consiliul pentru promovarea proiectelor investiționale de importanță națională obligă compania să depună actele pentru verificarea investițiilor în domenii strategice pentru securitatea statului.\n📎 Sursa: <a href=\"https://www.zdg.md/stiri/stiri-economice/activitatea-unui-companii-media-suspendata-de-consiliul-pentru-promovarea-proiectelor-investitionale-alte-trei-companii-care-ar-fi-furnizat-piese-de-schimb-pentru-avioane-rusesti-nu-au-primit-avizar/\">www.zdg.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:52+02:00",
    "rec": {
     "camp": "eveniment",
@@ -7843,7 +7844,9 @@
     "cheie": "18135890304064",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "736"
+   "raspuns_la": "736",
+   "decis": "2026-12-21T15:56+02:00",
+   "de": "Purple_venom"
   },
   "p70007365": {
    "cheie": "1ae89bd8eb7932",
