@@ -428,7 +428,8 @@
   "ffc2144f5eba09",
   "ff1bb599a2365e",
   "a17e4d5f23777b",
-  "ff1bb599a2365e"
+  "ff1bb599a2365e",
+  "f998ba844a567a"
  ],
  "propuneri": {
   "p800001": {
@@ -6932,7 +6933,7 @@
    "cheie": "f998ba844a567a",
    "msg": 689,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nBiografie (eveniment nou): <b>2019</b> — Inna Linnik a preluat funcția de director general al Î.M. Uzina „Topaz” S.A. din Chișinău, întreprindere controlată de corporația rusă Odk-Klimov / Rostec.\n📎 Sursa: <a href=\"http://privesc.eu/\">privesc.eu</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T08:25+02:00",
    "rec": {
     "camp": "eveniment",
@@ -6947,7 +6948,9 @@
     "cheie": "f998ba844a567a",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "681"
+   "raspuns_la": "681",
+   "decis": "2026-12-21T08:25+02:00",
+   "de": "Purple_venom"
   },
   "p70006818": {
    "cheie": "5b2dbfcb0dd8d8",
