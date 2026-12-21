@@ -439,7 +439,8 @@
   "7561f33a07cb72",
   "dfcac3f1fccf6d",
   "81318eded666f2",
-  "70e685aff7dadb"
+  "70e685aff7dadb",
+  "63e4e8d9fcbee4"
  ],
  "propuneri": {
   "p800001": {
@@ -7114,7 +7115,7 @@
    "cheie": "63e4e8d9fcbee4",
    "msg": 697,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Partidul „Forța de Alternativă și de Salvare a Moldovei” (FASM)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O10-partidul-fasm/\">O10-partidul-fasm</a>\n\nBiografie (eveniment nou): <b>19.08.2025</b> — Curtea de Apel Centru a dispus limitarea activității partidului, alături de alte formațiuni asociate rețelei politice a lui Ilan Șor.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T08:30+02:00",
    "rec": {
     "camp": "eveniment",
@@ -7129,7 +7130,9 @@
     "cheie": "63e4e8d9fcbee4",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "692"
+   "raspuns_la": "692",
+   "decis": "2026-12-21T08:32+02:00",
+   "de": "Purple_venom"
   },
   "p70006925": {
    "cheie": "abcc58eac5027f",
