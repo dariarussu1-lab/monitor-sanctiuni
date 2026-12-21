@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-21 15:23 UTC",
+ "_actualizat": "2026-12-21 20:20 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -547,6 +547,17 @@
    "Social"
   ],
   "narative": []
+ },
+ "https://evedomosti.md/news/zal-dlya-podgotovki-bojcov-chastnoj-armii-plahotnyuka-gosuda": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://evz.ro/cum-a-ajutat-reteaua-lui-ilan-sor-rusia-sa-transfere-peste-10-miliarde-de-dolari-in-criptomonede-si-sa-evite-sanctiunile-occidentale-ft.html": {
   "ton": "neg",
@@ -1324,6 +1335,14 @@
   ],
   "narative": []
  },
+ "https://newsmaker.md/ro/maia-sandu-despre-rela%c8%9bia-cu-noua-conducere-de-la-comrat-ar-fi-dramatic-s%c4%83-vedem-c%c4%83-autonomia-ajunge-iar%c4%83%c8%99i-%c3%aen-m%c3%a2inile-lui-%c8%99or": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://newsmaker.md/ro/moscova-%C3%AEi-%C3%AEntinde-o-capcan%C4%83-lui-krasnoselski-12-mln-lua%C8%9Bi-de-la-gu%C8%9Bulcine-isterizeaz%C4%83-moldova": {
   "ton": "neg",
   "incredere": 0.7,
@@ -1410,6 +1429,16 @@
   "subiecte": [
    "Politic",
    "procesual-penal"
+  ],
+  "narative": []
+ },
+ "https://newsmaker.md/ru/formalnyi-progress-est-na-kakom-etape-glavnye-ugolovnye-dela-moldovy-v-koncze-2026-goda": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "procesual-penal",
+   "corupție"
   ],
   "narative": []
  },
@@ -3969,6 +3998,16 @@
   ],
   "narative": []
  },
+ "https://t.me/beltskienovosti/23613": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/blocul_victoriei/10972": {
   "ton": "poz",
   "incredere": 0.8,
@@ -4370,6 +4409,15 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/canal5ru/79409": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Sport",
+   "Politic"
+  ],
+  "narative": []
  },
  "https://t.me/dragosgalbur/4664": {
   "ton": "neg",
@@ -7714,6 +7762,48 @@
   "subiecte": [
    "Politic",
    "procesual-penal"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118651": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118653": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Energetic",
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118655": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118657": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118660": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },

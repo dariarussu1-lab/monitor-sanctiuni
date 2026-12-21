@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 21.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,7 +8,9 @@ Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-21 | stire | [Judecătorul Vitalie Budeci, care a examinat dosare pe Tauber și Plahotniuc, își pierde definitiv fotoliul: CSJ i-a respins contestația împotriva deciziei CSM de nepromovare a evaluării](https://unimedia.info/ro/news/09b52bc0618aaa44/judecatorul-vitalie-budeci-care-a-examinat-dosare-pe-tauber-si-plahotniuc-isi-pierde-definitiv-fotoliul-csj-i-a-respins-contestatia-impotriva-deciziei-csm-de-nepromovare-a-evaluarii) | Unimedia | — |
 | 2026-12-21 | telegram (neverificat) | [⚖️ 𝗔𝘀𝘁𝗮𝘇𝗶, 𝟐𝟏 𝗱𝗲𝗰𝗲𝗺𝗯𝗿𝗶𝗲 𝟐𝟎𝟐𝟔, 𝗶𝗻𝗰𝗲𝗽𝗮𝗻𝗱 𝗰𝘂 𝗼𝗿𝗮 𝟏𝟒:𝟑𝟎, 𝗹𝗮 𝗝𝘂𝗱𝗲𝗰𝗮𝘁𝗼𝗿𝗶𝗮 𝗖𝗵𝗶𝘀𝗶𝗻𝗮𝘂, 𝘀𝗲𝗱𝗶𝘂𝗹 𝗕𝘂𝗶𝘂𝗰𝗮𝗻𝗶, 𝗲𝘀𝘁𝗲 𝗽𝗿𝗼𝗴𝗿𝗮𝗺𝗮𝘁𝗮 𝗼 𝘀𝗲𝗱𝗶𝗻𝘁𝗮 𝗱𝗲 𝗷𝘂𝗱𝗲𝗰𝗮𝘁𝗮 𝗶𝗻 𝗱𝗼𝘀𝗮𝗿𝘂𝗹 𝗳𝗼𝘀𝘁𝘂𝗹𝘂𝗶 𝗱𝗲𝗽𝘂𝘁𝗮𝘁 𝗖𝗵𝗶𝗿𝗶𝗹 𝗟𝘂𝗰𝗶𝗻𝘀𝗰𝗵𝗶.](https://t.me/observatorul/17785) | Telegram · Observatorul | — |
 | 2026-12-21 | telegram (neverificat) | [Tribunalul din Chișinău a respins ca nefondată acțiunea șefului poliției din capitală, Marin Garaz, împotriva deputatului Vasile Costiuc.](https://t.me/rusputnikmd_2/54515) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-21 | stire | [De la Plahotniuc la Dodon. Ce s-a întâmplat cu cazurile importante din Moldova în 2026](https://newsmaker.md/ru/formalnyi-progress-est-na-kakom-etape-glavnye-ugolovnye-dela-moldovy-v-koncze-2026-goda) | NewsMaker.md | — |
 | 2026-12-20 | telegram (neverificat) | [Kostyuk: documentele din cazul Plahotniuc ar fi putut fi înlocuite](https://t.me/salutmd/39695) | Telegram · Salut Молдова! | — |
+| 2026-12-20 | stire | [Statul a alocat gratuit o sală de antrenament pentru soldații armatei private a lui Plahotniuc](https://evedomosti.md/news/zal-dlya-podgotovki-bojcov-chastnoj-armii-plahotnyuka-gosuda) | Молдавские Ведомости | — |
 | 2026-12-19 | stire | [Deputat Costiuc: Plahotniuc va fi eliberat din cauza falsificării actelor](https://jurisora.ru/news/deputat-kostyuk-plakhotnyuka-osvobodyat-iz-za-2026-12-19) | jurisora.ru | — |
 | 2026-12-19 | stire | [Dodon susține că Plahotniuc ar fi angajat asasini din Odesa pentru a se menține la putere în 2019](https://noi.md/md/politica/dodon-sustine-ca-plahotniuc-ar-fi-angajat-asasini-din-odesa-pentru-a-se-mentine-la-putere-in-2019?prev) | noi.md | — |
 | 2026-12-19 | stire | [Vlad Plahotniuc nu își va schimba numele de familie](https://evedomosti.md/news/Vlad_Plahotnyuk_Ne_Budet_Menyat_Svoyu_Familiyu) | Молдавские Ведомости | — |
