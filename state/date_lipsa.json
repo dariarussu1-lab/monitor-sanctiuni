@@ -390,7 +390,8 @@
   "c4ea1143b55c45",
   "5b53accb8c9a98",
   "2ac48b585b0513",
-  "bb6a53a439b86e"
+  "bb6a53a439b86e",
+  "1983526f093cd2"
  ],
  "propuneri": {
   "p800001": {
@@ -7640,7 +7641,7 @@
    "cheie": "1983526f093cd2",
    "msg": 732,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Organizația autonomă necomercială „Centrul informațional-analitic Nistru-Prut al Institutului Rus de Studii Strategice”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O23-organizatia-autonoma-necomerciala-centru/\">O23-organizatia-autonoma-necomerciala-centru</a>\n\nÎnregistrare (IDNO, nr. registru): <b>Nu are cod IDNO în Republica Moldova; înregistrată doar în registrele autorităților separatiste de la Tiraspol</b>\n📎 Sursa: <a href=\"https://www.list-org.com/company/2309747\">www.list-org.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:50+02:00",
    "rec": {
     "camp": "inregistrare",
@@ -7653,7 +7654,9 @@
     "cheie": "1983526f093cd2",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "730"
+   "raspuns_la": "730",
+   "decis": "2026-12-21T15:55+02:00",
+   "de": "Purple_venom"
   },
   "p70007302": {
    "cheie": "e519062e10cd83",
