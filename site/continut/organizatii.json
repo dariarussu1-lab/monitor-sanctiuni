@@ -4891,7 +4891,8 @@
   "insigne": [],
   "regimuri": [
    "SUA",
-   "Ucraina"
+   "Ucraina",
+   "Ucraina (CNSA)"
   ],
   "adaugat": "2026-12-14",
   "revizuire": "2027-06-14",
@@ -4967,6 +4968,21 @@
      {
       "titlu": "SUA (OFAC) — lista oficială",
       "url": "https://sanctionssearch.ofac.treas.gov/"
+     }
+    ]
+   },
+   {
+    "data": "19.10.2022",
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://drs.nsdc.gov.ua/"
+     },
+     {
+      "titlu": "OpenSanctions",
+      "url": "https://www.opensanctions.org/entities/NK-h7Uj7tzUdkzwKv9kf3BZRY/"
      }
     ]
    }

@@ -382,7 +382,8 @@
   "576e85e801df02",
   "fea323d63f0c23",
   "294d6b1b0eb5f2",
-  "1c1ec3e7932950"
+  "1c1ec3e7932950",
+  "5dd3db612d8812"
  ],
  "propuneri": {
   "p800001": {
@@ -7403,7 +7404,7 @@
    "cheie": "5dd3db612d8812",
    "msg": 716,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Societatea cu Răspundere Limitată Project Invest Company</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O37-societatea-cu-raspundere-limitata-projec/\">O37-societatea-cu-raspundere-limitata-projec</a>\n\nRegim de sancțiuni lipsă: <b>19.10.2022</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-h7Uj7tzUdkzwKv9kf3BZRY/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:04+02:00",
    "rec": {
     "id": "O37-societatea-cu-raspundere-limitata-projec",
@@ -7422,7 +7423,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
     "cheie": "5dd3db612d8812",
     "gasit": "2026-12-15"
-   }
+   },
+   "decis": "2026-12-21T15:46+02:00",
+   "de": "Purple_venom"
   },
   "p800079": {
    "cheie": "760bc19a091c72",
