@@ -397,7 +397,8 @@
   "e279cb379e5241",
   "2bcd8924d2a2b7",
   "1e9e13064909cd",
-  "8fd34810049107"
+  "8fd34810049107",
+  "bf9a7479dd4aa1"
  ],
  "propuneri": {
   "p800001": {
@@ -7758,7 +7759,7 @@
    "cheie": "bf9a7479dd4aa1",
    "msg": 738,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Max Jet Service SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O25-max-jet-service-srl/\">O25-max-jet-service-srl</a>\n\nBiografie (eveniment nou): <b>20.01.2011</b> — Compania este înregistrată oficial în Republica Moldova ca societate cu răspundere limitată, cu sediul în orașul Hîncești.\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1010605003286/societatea-cu-raspundere-limitata-max-jet-service/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:51+02:00",
    "rec": {
     "camp": "eveniment",
@@ -7773,7 +7774,9 @@
     "cheie": "bf9a7479dd4aa1",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "736"
+   "raspuns_la": "736",
+   "decis": "2026-12-21T15:56+02:00",
+   "de": "Purple_venom"
   },
   "p70007362": {
    "cheie": "8fd34810049107",
