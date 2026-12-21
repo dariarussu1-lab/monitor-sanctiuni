@@ -6777,6 +6777,212 @@
    "decis": "2026-12-21T08:25+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70006810": {
+   "cheie": "a17e4d5f23777b",
+   "msg": 682,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nData nașterii: <b>21.09.1982</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: 21.09.1982\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Data nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:25+02:00",
+   "rec": {
+    "camp": "data_nasterii",
+    "valoare": "21.09.1982",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "44-inna-linnik",
+    "cheie": "a17e4d5f23777b",
+    "gasit": "2026-12-21",
+    "vechi_val": "21.09.1982"
+   },
+   "raspuns_la": "681"
+  },
+  "p70006811": {
+   "cheie": "ff1bb599a2365e",
+   "msg": 683,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nLocul nașterii: <b>Bender (Tighina), Republica Moldova</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:25+02:00",
+   "rec": {
+    "camp": "loc_nasterii",
+    "valoare": "Bender (Tighina), Republica Moldova",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "44-inna-linnik",
+    "cheie": "ff1bb599a2365e",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "681"
+  },
+  "p70006812": {
+   "cheie": "7561f33a07cb72",
+   "msg": 684,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nCetățenie: <b>Republica Moldova; Federația Rusă</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: Republica Moldova și Federația Rusă\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Cetățenie).",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:25+02:00",
+   "rec": {
+    "camp": "cetatenie",
+    "valoare": "Republica Moldova; Federația Rusă",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "44-inna-linnik",
+    "cheie": "7561f33a07cb72",
+    "gasit": "2026-12-21",
+    "vechi_val": "Republica Moldova și Federația Rusă"
+   },
+   "raspuns_la": "681"
+  },
+  "p70006813": {
+   "cheie": "e49d604cbef5f5",
+   "msg": 685,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nBiografie (eveniment nou): <b>11.2014</b> — Inna Linnik a fost numită viceministru interimar al Dezvoltării Economice în administrația separatistă de la Tiraspol.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:25+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Inna Linnik a fost numită viceministru interimar al Dezvoltării Economice în administrația separatistă de la Tiraspol.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "11.2014",
+    "text": "Inna Linnik a fost numită viceministru interimar al Dezvoltării Economice în administrația separatistă de la Tiraspol.",
+    "id": "44-inna-linnik",
+    "cheie": "e49d604cbef5f5",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "681"
+  },
+  "p70006814": {
+   "cheie": "a521a83ca59ad0",
+   "msg": 686,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nBiografie (eveniment nou): <b>01.2015</b> — Inna Linnik a fost confirmată în funcția de viceministru al Dezvoltării Economice în administrația separatistă de la Tiraspol.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:25+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Inna Linnik a fost confirmată în funcția de viceministru al Dezvoltării Economice în administrația separatistă de la Tiraspol.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "01.2015",
+    "text": "Inna Linnik a fost confirmată în funcția de viceministru al Dezvoltării Economice în administrația separatistă de la Tiraspol.",
+    "id": "44-inna-linnik",
+    "cheie": "a521a83ca59ad0",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "681"
+  },
+  "p70006815": {
+   "cheie": "4f5465aa20b95a",
+   "msg": 687,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nBiografie (eveniment nou): <b>27.10.2015</b> — Inna Linnik a devenit prim-viceministru al Dezvoltării Economice în administrația separatistă de la Tiraspol.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:25+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Inna Linnik a devenit prim-viceministru al Dezvoltării Economice în administrația separatistă de la Tiraspol.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "27.10.2015",
+    "text": "Inna Linnik a devenit prim-viceministru al Dezvoltării Economice în administrația separatistă de la Tiraspol.",
+    "id": "44-inna-linnik",
+    "cheie": "4f5465aa20b95a",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "681"
+  },
+  "p70006816": {
+   "cheie": "9aa78130961f71",
+   "msg": 688,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nBiografie (eveniment nou): <b>2016</b> — Inna Linnik a exercitat atribuțiile de ministru interimar al Dezvoltării Economice în administrația separatistă de la Tiraspol.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:25+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Inna Linnik a exercitat atribuțiile de ministru interimar al Dezvoltării Economice în administrația separatistă de la Tiraspol.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2016",
+    "text": "Inna Linnik a exercitat atribuțiile de ministru interimar al Dezvoltării Economice în administrația separatistă de la Tiraspol.",
+    "id": "44-inna-linnik",
+    "cheie": "9aa78130961f71",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "681"
+  },
+  "p70006817": {
+   "cheie": "f998ba844a567a",
+   "msg": 689,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nBiografie (eveniment nou): <b>2019</b> — Inna Linnik a preluat funcția de director general al Î.M. Uzina „Topaz” S.A. din Chișinău, întreprindere controlată de corporația rusă Odk-Klimov / Rostec.\n📎 Sursa: <a href=\"http://privesc.eu/\">privesc.eu</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:25+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Inna Linnik a preluat funcția de director general al Î.M. Uzina „Topaz” S.A. din Chișinău, întreprindere controlată de corporația rusă Odk-Klimov / Rostec.",
+    "url": "http://privesc.eu/",
+    "titlu_sursa": "privesc.eu",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2019",
+    "text": "Inna Linnik a preluat funcția de director general al Î.M. Uzina „Topaz” S.A. din Chișinău, întreprindere controlată de corporația rusă Odk-Klimov / Rostec.",
+    "id": "44-inna-linnik",
+    "cheie": "f998ba844a567a",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "681"
+  },
+  "p70006818": {
+   "cheie": "5b2dbfcb0dd8d8",
+   "msg": 690,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nBiografie (eveniment nou): <b>07.12.2023</b> — Inna Linnik și Uzina „Topaz” au fost incluse pe lista sancțiunilor Ucrainei prin decretul președintelui Volodimir Zelenski, pentru contribuția la susținerea complexului militaro-industrial rus.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:25+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Inna Linnik și Uzina „Topaz” au fost incluse pe lista sancțiunilor Ucrainei prin decretul președintelui Volodimir Zelenski, pentru contribuția la susținerea complexului militaro-industrial rus.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "07.12.2023",
+    "text": "Inna Linnik și Uzina „Topaz” au fost incluse pe lista sancțiunilor Ucrainei prin decretul președintelui Volodimir Zelenski, pentru contribuția la susținerea complexului militaro-industrial rus.",
+    "id": "44-inna-linnik",
+    "cheie": "5b2dbfcb0dd8d8",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "681"
+  },
+  "p70006819": {
+   "cheie": "13fb66e62ddb64",
+   "msg": 691,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nBiografie (eveniment nou): <b>02.05.2025</b> — Accesul Innei Linnik în sediul Uzinei „Topaz” a fost blocat de o nouă administrație.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:25+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Accesul Innei Linnik în sediul Uzinei „Topaz” a fost blocat de o nouă administrație.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "02.05.2025",
+    "text": "Accesul Innei Linnik în sediul Uzinei „Topaz” a fost blocat de o nouă administrație.",
+    "id": "44-inna-linnik",
+    "cheie": "13fb66e62ddb64",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "681"
   }
  },
  "verificat_la": {
@@ -7022,7 +7228,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.4223
+  "2026-12": 2.4366
  },
  "deep_jurnal": [
   {
@@ -7274,6 +7480,7 @@
   "620",
   "623",
   "677",
-  "679"
+  "679",
+  "681"
  ]
 }
