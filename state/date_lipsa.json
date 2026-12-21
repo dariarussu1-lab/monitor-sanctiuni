@@ -392,7 +392,8 @@
   "2ac48b585b0513",
   "bb6a53a439b86e",
   "1983526f093cd2",
-  "e519062e10cd83"
+  "e519062e10cd83",
+  "6f94c75ebff9b8"
  ],
  "propuneri": {
   "p800001": {
@@ -7687,7 +7688,7 @@
    "cheie": "6f94c75ebff9b8",
    "msg": 734,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Organizația autonomă necomercială „Centrul informațional-analitic Nistru-Prut al Institutului Rus de Studii Strategice”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O23-organizatia-autonoma-necomerciala-centru/\">O23-organizatia-autonoma-necomerciala-centru</a>\n\nSursă nouă: <a href=\"https://www.audit-it.ru/contragent/1037739070071_risi\">https://www.audit-it.ru/contragent/1037739070071_risi</a>\n📎 Sursa: <a href=\"https://www.audit-it.ru/contragent/1037739070071_risi\">www.audit-it.ru</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:51+02:00",
    "rec": {
     "camp": "sursa",
@@ -7700,7 +7701,9 @@
     "cheie": "6f94c75ebff9b8",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "730"
+   "raspuns_la": "730",
+   "decis": "2026-12-21T15:56+02:00",
+   "de": "Purple_venom"
   },
   "p70007304": {
    "cheie": "1e9e13064909cd",
