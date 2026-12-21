@@ -448,7 +448,8 @@
   "c76c941e86ca36",
   "abcc58eac5027f",
   "6675ddfd2ce9dd",
-  "2ea933fe6fc0d6"
+  "2ea933fe6fc0d6",
+  "7c7a37dbd82ee1"
  ],
  "propuneri": {
   "p800001": {
@@ -7324,7 +7325,7 @@
    "cheie": "7c7a37dbd82ee1",
    "msg": 708,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Media Resurse SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O16-media-resurse/\">O16-media-resurse</a>\n\nÎnregistrare (IDNO, nr. registru): <b>1014600030199</b>\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1014600030199/srl-media-resurse/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T08:31+02:00",
    "rec": {
     "camp": "inregistrare",
@@ -7337,7 +7338,9 @@
     "cheie": "7c7a37dbd82ee1",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "707"
+   "raspuns_la": "707",
+   "decis": "2026-12-21T08:34+02:00",
+   "de": "Purple_venom"
   },
   "p70007071": {
    "cheie": "f3d0de1c24d5e1",
