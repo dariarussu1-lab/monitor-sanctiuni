@@ -384,7 +384,8 @@
   "294d6b1b0eb5f2",
   "1c1ec3e7932950",
   "5dd3db612d8812",
-  "760bc19a091c72"
+  "760bc19a091c72",
+  "992c8cf33c2735"
  ],
  "propuneri": {
   "p800001": {
@@ -7479,7 +7480,7 @@
    "cheie": "992c8cf33c2735",
    "msg": 724,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Sync Solution SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O20-sync-solution/\">O20-sync-solution</a>\n\nÎnființare: <b>23.01.2026</b>\n📎 Sursa: <a href=\"https://indice.md/company/315199/\">indice.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:48+02:00",
    "rec": {
     "camp": "infiintare",
@@ -7492,7 +7493,9 @@
     "cheie": "992c8cf33c2735",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "722"
+   "raspuns_la": "722",
+   "decis": "2026-12-21T15:55+02:00",
+   "de": "Purple_venom"
   },
   "p70007222": {
    "cheie": "2ac48b585b0513",
