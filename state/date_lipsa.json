@@ -394,7 +394,8 @@
   "1983526f093cd2",
   "e519062e10cd83",
   "6f94c75ebff9b8",
-  "e279cb379e5241"
+  "e279cb379e5241",
+  "2bcd8924d2a2b7"
  ],
  "propuneri": {
   "p800001": {
@@ -7732,7 +7733,7 @@
    "cheie": "2bcd8924d2a2b7",
    "msg": 737,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Max Jet Service SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O25-max-jet-service-srl/\">O25-max-jet-service-srl</a>\n\nÎnființare: <b>20.01.2011</b>\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1010605003286/societatea-cu-raspundere-limitata-max-jet-service/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:51+02:00",
    "rec": {
     "camp": "infiintare",
@@ -7745,7 +7746,9 @@
     "cheie": "2bcd8924d2a2b7",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "736"
+   "raspuns_la": "736",
+   "decis": "2026-12-21T15:56+02:00",
+   "de": "Purple_venom"
   },
   "p70007361": {
    "cheie": "bf9a7479dd4aa1",
