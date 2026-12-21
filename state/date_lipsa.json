@@ -381,7 +381,8 @@
   "76e981dd42e3f8",
   "576e85e801df02",
   "fea323d63f0c23",
-  "294d6b1b0eb5f2"
+  "294d6b1b0eb5f2",
+  "1c1ec3e7932950"
  ],
  "propuneri": {
   "p800001": {
@@ -7379,7 +7380,7 @@
    "cheie": "1c1ec3e7932950",
    "msg": 715,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Partidul Republican „Inima Moldovei”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O09-partidul-inima-moldovei/\">O09-partidul-inima-moldovei</a>\n\nÎnființare: <b>16.11.2024 (congresul extraordinar de constituire)</b>\n📎 Sursa: <a href=\"https://realitatea.md/partidul-republican-inima-moldovei-constituit-irina-vlah-avem-deja-1191-membri-si-organizatii-in-22-de-raioane/\">Partidul Republican „Inima Moldovei” - constituit. Irina Vlah: Avem deja 1191 membri și organizații în 22 de raioane - R</a> · Claude + web\n<i>„Congresul Extraordinar de constituire a Partidului Republican „Inima Moldovei” (PRIM) a avut loc sâmbătă, 16 noiembrie 2024”</i>\n✔️ Verificat automat: valoarea apare în pagina sursei.\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:04+02:00",
    "rec": {
     "id": "O09-partidul-inima-moldovei",
@@ -7393,7 +7394,9 @@
     "pagina_deschisa": true,
     "cheie": "1c1ec3e7932950",
     "gasit": "2026-12-21"
-   }
+   },
+   "decis": "2026-12-21T15:46+02:00",
+   "de": "Purple_venom"
   },
   "p800078": {
    "cheie": "5dd3db612d8812",
