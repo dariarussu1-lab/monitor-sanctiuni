@@ -434,7 +434,8 @@
   "9aa78130961f71",
   "13fb66e62ddb64",
   "4f5465aa20b95a",
-  "a521a83ca59ad0"
+  "a521a83ca59ad0",
+  "e49d604cbef5f5"
  ],
  "propuneri": {
   "p800001": {
@@ -6854,7 +6855,7 @@
    "cheie": "e49d604cbef5f5",
    "msg": 685,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nBiografie (eveniment nou): <b>11.2014</b> — Inna Linnik a fost numită viceministru interimar al Dezvoltării Economice în administrația separatistă de la Tiraspol.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T08:25+02:00",
    "rec": {
     "camp": "eveniment",
@@ -6869,7 +6870,9 @@
     "cheie": "e49d604cbef5f5",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "681"
+   "raspuns_la": "681",
+   "decis": "2026-12-21T08:26+02:00",
+   "de": "Purple_venom"
   },
   "p70006814": {
    "cheie": "a521a83ca59ad0",
