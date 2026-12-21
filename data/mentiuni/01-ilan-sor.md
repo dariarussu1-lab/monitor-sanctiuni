@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 21.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -9,6 +9,8 @@ Actualizat automat: 21.12.2026 12:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-21 | stire | [Rossotrudnichestvo a anunțat reforma caselor rusești. Organizațiile asociate cu FSB și Ilan Șor au fost implicate în extinderea rețelei lor](https://theins.ru/news/300894) | The Insider | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg_impl/2024/3188/oj/eng) [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg_impl/2024/2700/oj/eng) |
 | 2026-12-21 | stire | [FT: Roman Abramovici a ajutat Kremlinul să creeze un sistem de eludare a sancțiunilor occidentale cu ajutorul lui Ilan Șor, care i-a fost recomandat lui Putin de către rabinul șef al Rusiei](https://sotaproject.com/news/122474) | sotaproject.com | — |
 | 2026-12-21 | telegram (neverificat) | [🔴 Licitații trucate la Ministerul Apărării: Șefa ANSC, Angela Munteanu, plasată în arest la domiciliu pentru 30 de zile](https://t.me/Redactia_MD/24791) | Telegram · Redactia.md | — |
+| 2026-12-21 | stire | [Sursele Financial Times au legat apariția lui Ilan Șor în anturajul lui Putin de Berl Lazar și Alexandr Borodai](https://repost.news/news/151524-istochniki_financial_times_svjazali_pojavlenie_ilana_shora_v_okruhenii_putina_s_berlom_lazarom_i_aleksandrom_borodoj) | Портал РЕПОСТ | — |
+| 2026-12-21 | telegram (neverificat) | [Au fost, au făcut percheziții, au ridicat tot ce au găsit prin casă, au zădărnicit activitatea redacției pentru o perioadă nedeterminată de timp, doar pentru a obține acces la surs…](https://t.me/Ungureanu112/51481) | Telegram · Ungureanu 112 | — |
 | 2026-12-20 | stire | [Premierul Vasile Tofan, despre dialogul cu autonomia găgăuză și influența lui Șor: „Găgăuzia trebuie apropiată de restul țării”](https://www.moldpres.md/rom/politica/tofan-influenta-rusa-in-gagauzia-ramane-mare-iar-regiunea-nu-trebuie-izolata) | Moldpres | [monitorul.gov.md](https://monitorul.gov.md/) [monitorul.gov.md](https://monitorul.gov.md/ro/subscriptions?subscription=premium) |
 | 2026-12-20 | stire | [În Moldova a fost confirmată în cele din urmă lichidarea partidului „Șansa” asociat cu Șor](https://esp.md/ru/sobytiya/2026/12/20/v-moldove-okonchatelno-podtverdili-likvidaciyu-partii-shans-svyazannoy-s-shorom) | СП - Бельцкий независимый портал | [jurisprudenta.csj.md](https://jurisprudenta.csj.md/search_col_civil.php?id=83633) [zdg.md](https://www.zdg.md/stiri/politic/drum-incheiat-pentru-partidul-sansa-csj-a-lasat-in-vigoare-decizia-de-dizolvare-a-formatiunii-politice-dupa-nereguli-de-raportare-financiara/) |
 | 2026-12-19 | stire | [Alianța Șor-Dodon a împărțit funcțiile în Adunarea Populară. Cine sunt noii vicepreședinți și șefii de comisii](https://cotidianul.md/44941/alianta-sor-dodon-a-impartit-functiile-in-adunarea-populara-cine-sunt-noii-vicepresedinti-si-sefii-de-comisii/) | cotidianul.md | — |

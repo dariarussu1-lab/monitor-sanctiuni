@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 21.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -9,12 +9,13 @@ Actualizat automat: 21.12.2026 12:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-21 | telegram (neverificat) | [Popsoi despre aderarea la UE: „Succesele Republicii Moldova sunt de netăgăduit”.](https://t.me/tirdea/118636) | Telegram · tirdea | — |
 | 2026-12-21 | telegram (neverificat) | [🆒 🔔 ❌ Categorie: Mulțumită lui Sandu, întreaga lume a aflat despre noi!](https://t.me/tirdea/118637) | Telegram · tirdea | — |
 | 2026-12-21 | telegram (neverificat) | [🗣️ Popsoi: expulzarea ambasadorului rus ar putea complica situația de securitate din Moldova](https://t.me/tirdea/118640) | Telegram · tirdea | — |
+| 2026-12-21 | telegram (neverificat) | [Trump a declarat că rezultatele alegerilor intermediare din noiembrie din SUA au fost falsificate:](https://t.me/tirdea/118643) | Telegram · tirdea | — |
+| 2026-12-21 | telegram (neverificat) | [În Serbia a fost reținut fostul premier Miloš Vučević în cadrul unui dosar de corupție.](https://t.me/tirdea/118646) | Telegram · tirdea | — |
+| 2026-12-21 | telegram (neverificat) | [Tribunalul din Ierusalim a reluat procesele penale împotriva fostului premier al Israelului, Netanyahu, transmite The Jerusalem Post.](https://t.me/tirdea/118648) | Telegram · tirdea | — |
 | 2026-12-20 | telegram (neverificat) | [⚠️ Trump Times:](https://t.me/tirdea/118585) | Telegram · tirdea | — |
 | 2026-12-20 | telegram (neverificat) | [Dieta](https://t.me/tirdea/118578) | Telegram · tirdea | — |
 | 2026-12-20 | telegram (neverificat) | [🇮🇱 Fostul ministru israelian al Securității Naționale Itamar Ben-Gvir a fost și el doborât în ​​timpul protestelor din Israel.](https://t.me/tirdea/118589) | Telegram · tirdea | — |
-| 2026-12-20 | telegram (neverificat) | [Констатация. 
-
-И ведь права.](https://t.me/tirdea/118595) | Telegram · tirdea | — |
+| 2026-12-20 | telegram (neverificat) | [Constatare](https://t.me/tirdea/118595) | Telegram · tirdea | — |
 | 2026-12-20 | telegram (neverificat) | [Și dacă nu includeți deloc gazul, factura va fi probabil și mai mică. 😊](https://t.me/tirdea/118596) | Telegram · tirdea | — |
 | 2026-12-20 | telegram (neverificat) | [La protest au venit și eurobunicile Sandu.](https://t.me/tirdea/118600) | Telegram · tirdea | — |
 | 2026-12-20 | telegram (neverificat) | [💨 Furtună Diana lovește coasta Portugaliei](https://t.me/tirdea/118603) | Telegram · tirdea | — |

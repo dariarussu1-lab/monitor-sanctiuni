@@ -1,11 +1,13 @@
 # Mențiuni monitorizate: Rețeaua A7
 
-Actualizat automat: 21.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-21 | stire | [Financial Times: Roman Abramovici ar fi garantat funcționarea rețelei A7, creată de Ilan Șor](https://realitatea.md/financial-times-roman-abramovici-ar-fi-garantat-functionarea-retelei-a7-creata-de-ilan-sor/) | Realitatea.md | — |
 | 2026-12-21 | telegram (neverificat) | [🔴 Licitații trucate la Ministerul Apărării: Șefa ANSC, Angela Munteanu, plasată în arest la domiciliu pentru 30 de zile](https://t.me/Redactia_MD/24791) | Telegram · Redactia.md | — |
+| 2026-12-21 | stire | [Abramovici a ajutat compania A7, pe care Trezoreria SUA a recunoscut-o drept „organizație criminală transnațională de importanță majoră”, să devină principalul canal de plăți internaționale al Rusiei](https://sfg.media/a/abramovich-a7-russia-international-payments/) | SFG Media | — |
+| 2026-12-21 | stire | [Irina Akopyan, compania A7: „În decontările internaționale, stabilitatea este importantă”](https://www.forbes.ru/club/574888-irina-akopan-kompania-a7-v-mezdunarodnyh-rascetah-vazna-ustojcivost) | Forbes.ru | — |
 | 2026-12-18 | telegram (neverificat) | [🚔 Poliția Națională marchează 36 de ani de la fondare. Viorel Cernăuțeanu: „Suntem acolo unde cetățenii au nevoie de noi. Și așa trebuie să fie”](https://t.me/RadarPolitic/32011) | Telegram · Radar Politic | — |
 | 2026-12-17 | stire | [UE a adoptat al 22-lea pachet de sancțiuni împotriva Rusiei. Companii afiliate rețelei A7 a lui Ilan Șor, pe listă](https://newsmaker.md/ro/ue-a-adoptat-al-22-lea-pachet-de-sanc%C8%9Biuni-%C3%AEmpotriva-rusiei-companii-afiliate-re%C8%9Belei-a7-a-lui-ilan-%C8%99or-pe-list%C4%83) | NewsMaker.md | — |
 | 2026-12-14 | telegram (neverificat) | [⚡️ Compensațiile la energie: Solicitanții vor afla astăzi, la ora 16:00, ce sume vor primi](https://t.me/Redactia_MD/24740) | Telegram · Redactia.md | — |

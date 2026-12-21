@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 21.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -45,3 +45,4 @@ Actualizat automat: 21.12.2026 12:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-01 | stire | [Lianke, Jardan și Ciutac vor fi declarați în urmărire internațională](https://noi.md/ru/politika/lyankje-zhardan-i-chutak-budut-obiyavleny-v-mezhdunarodnyj-rozysk) | noi.md | — |
 | 2026-12-01 | stire | [Iurie Leancă, surprins la Beijing](https://evz.ro/l-au-gasit-inainte-de-a-fi-dat-in-urmarire-generala-unde-a-fost-vazut-fostul-premier-iurie-leanca-si-ce-sanse-sunt-pentru-a-fi-extradat-la-chisinau.html) | Evenimentul Zilei | — |
 | 2026-12-01 | telegram (neverificat) | [Campania „Moldova pregătită” inițiată de guvern, chiar funcționează! 🔝](https://t.me/dragosgalbur/4664) | Telegram · Dragoș Galbur | PNM | — |
+| 2026-11-30 | stire | [Iurie Leancă, condamnat la șase ani în dosarul concesionării Aeroportului Chișinău](https://noi.md/md/politica/iurie-leanca-condamnat-la-sase-ani-in-dosarul-concesionarii-aeroportului-chisinau?prev) | noi.md | — |

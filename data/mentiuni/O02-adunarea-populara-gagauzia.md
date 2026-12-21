@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 21.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-21 | stire | [Adunarea Populară a Găgăuziei, fără conducător. Președintele interimar, Nicolai Ormanji, și-a anunțat demisia](https://www.anticoruptie.md/ru/post_show/stiri/adunarea-populara-a-gagauziei-fara-conducator-presedintele-interimar-nicolai-ormanji-si-a-anuntat-demisia-ru) | ANTICORUPTIE.MD | — |
 | 2026-12-20 | telegram (neverificat) | [Ce se propune să se schimbe după alegerile din Găgăuzia: liste deschise, restricții pentru primari și interzicerea campaniilor anticipate](https://t.me/nokta_live/57877) | Telegram · Nokta | — |
+| 2026-12-20 | stire | [PREȘEDINTE AL ADUNĂRII POPULARE A GĂGĂUZIEI DEVINE UNUL DINTRE LIDERII „PLATFORMEI 111” PRORUSE, DMITRII KISELEV](http://www.infotag.md/rebellion/336022/) | Infotag | [trade.gov.md](https://trade.gov.md/) |
 | 2026-12-19 | stire | [Cine sînt candidații Alianței „MOLDOVENII” la alegerile pentru Adunarea Populară a Găgăuziei](https://noi.md/md/politika/kto-pretenduet-na-mesta-v-narodnom-sobranii-gagauzii-ot-aliyansa-moldavan?prev) | noi.md | — |
 | 2026-12-19 | stire | [Lupta pentru Adunarea Populară a Găgăuziei continuă. Unde va fi nevoie de un nou scrutin](https://noi.md/md/politica/lupta-pentru-adunarea-populara-a-gagauziei-continua-unde-va-fi-nevoie-de-un-nou-scrutin?prev) | noi.md | — |
 | 2026-12-19 | stire | [Cine va conduce Adunarea Populară a Găgăuziei: noul președinte a fost anterior amendat pentru corupție electorală, dar instanța a anulat pedeapsa administrativă](https://www.zdg.md/ru/kto-vozglavit-narodnoe-sobranie-gagauzii-novyj-predsedatel-ranee-byl-oshtrafovan-za-elektoralnuyu-korrupcziyu-odnako-sud-otmenil-administrativnoe-nakazanie/) | Ziarul de Gardă | — |

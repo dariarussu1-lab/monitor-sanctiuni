@@ -1,10 +1,14 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 21.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-21 | telegram (neverificat) | [Vlad Filat explică de ce a propus-o pe Irina Vlah drept posibil candidat unic al opoziției la prezidențiale: „M-a impresionat tenacitatea și capacitatea de muncă”](https://t.me/rodicacravcenco7zile/5606) | Telegram · Rodica Cravcenco (7zile) | — |
+| 2026-12-21 | stire | [Irina Vlah: «În Moldova, autoritățile justifică reforma administrației publice prin economii, dar ele însele cheltuiesc miliarde pe propriile instituții](https://www.md.kp.media/daily/277843/5345232/) | MD.KP.MEDIA | — |
+| 2026-12-21 | telegram (neverificat) | [Reducerea cheltuielilor publice și îmbunătățirea calității și accesibilității serviciilor pentru cetățeni — acesta ar trebui să fie scopul reformei administrației publice. În cadru…](https://t.me/irinavlahofficial/4318) | Telegram · Irina Vlah | — |
+| 2026-12-21 | telegram (neverificat) | [Guvernarea justifică necesitatea reformei administrației publice prin economisirea banilor de la buget. În același timp, majorează cu miliarde de lei bugetele propriilor instituții…](https://t.me/irinavlahofficial/4328) | Telegram · Irina Vlah | — |
+| 2026-12-21 | telegram (neverificat) | [Opoziția parlamentară și extraparlamentară s-a adunat la masa rotundă organizată de PSRM, pentru a discuta reforma administrației centrale](https://t.me/newsmakerlive/75756) | Telegram · NewsMaker | — |
 | 2026-12-20 | telegram (neverificat) | [În acea zi, fiica mea a decis să-mi îndeplinească vechiul vis - să mă învețe să patinez. Îmi voi aminti ce s-a întâmplat mai departe pentru tot restul vieții mele.](https://t.me/irinavlahofficial/4307) | Telegram · Irina Vlah | — |
 | 2026-12-20 | stire | [Irina Vlah: „Cetățenii sînt nevoiți să plătească de trei ori pentru una și aceeași greșeală a autorităților”](https://noi.md/md/politica/irina-vlah-cetatenii-sint-nevoiti-sa-plateasca-de-trei-ori-pentru-una-si-aceeasi-greseala-a-autoritatilor?prev) | noi.md | — |
 | 2026-12-20 | stire | [Irina Vlah: „Partidul «Inima Moldovei» își reia activitatea politică”](https://noi.md/md/politica/irina-vlah-partidul-inima-moldovei-isi-reia-activitatea-politica?prev) | noi.md | — |

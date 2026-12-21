@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 19.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-21 | stire | [Judecătorul Vitalie Budeci, care a examinat dosare pe Tauber și Plahotniuc, își pierde definitiv fotoliul: CSJ i-a respins contestația împotriva deciziei CSM de nepromovare a evaluării](https://unimedia.info/ro/news/09b52bc0618aaa44/judecatorul-vitalie-budeci-care-a-examinat-dosare-pe-tauber-si-plahotniuc-isi-pierde-definitiv-fotoliul-csj-i-a-respins-contestatia-impotriva-deciziei-csm-de-nepromovare-a-evaluarii) | Unimedia | — |
 | 2026-12-19 | telegram (neverificat) | [Fost deputat Marina Tauber: PAS a demonstrat încă o dată cum procedează cu cei ale căror servicii nu mai sunt necesare](https://t.me/gagauzreal/46485) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-15 | stire | [Șor, Tauber și Plahotniuc, pe lista UE: Ce motive au stat la baza sancțiunilor](https://ea.md/sor-tauber-si-plahotniuc-pe-lista-ue-ce-motive-au-stat-la-baza-sanctiunilor/) | EA.md | — |
 | 2026-12-15 | stire | [Tauber, despre sancțiunile UE: Solicitarea Chișinăului a fost formulată verbal](https://stiri.md/article/politica/tauber-despre-sanctiunile-ue-solicitarea-chisinaului-a-fost-formulata-verbal) | Stiri.md | — |

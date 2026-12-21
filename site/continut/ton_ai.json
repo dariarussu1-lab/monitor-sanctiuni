@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-21 10:21 UTC",
+ "_actualizat": "2026-12-21 15:23 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -34,6 +34,14 @@
   "subiecte": [
    "Altele",
    "Social"
+  ],
+  "narative": []
+ },
+ "http://www.infotag.md/rebellion/336022/": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -1703,6 +1711,16 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/politica/iurie-leanca-condamnat-la-sase-ani-in-dosarul-concesionarii-aeroportului-chisinau?prev": {
+  "ton": "neg",
+  "incredere": 0.95,
+  "subiecte": [
+   "Politic",
+   "corupție",
+   "procesual-penal"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/politica/ivan-diacov-stoianoglo-a-refuzat-sa-urmeze-indicatiile-politice-ale-lui-plahotniuc": {
   "ton": "neg",
   "incredere": 0.7,
@@ -2649,6 +2667,14 @@
   ],
   "narative": []
  },
+ "https://repost.news/news/151524-istochniki_financial_times_svjazali_pojavlenie_ilana_shora_v_okruhenii_putina_s_berlom_lazarom_i_aleksandrom_borodoj": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://rusnewsday.ru/index.php/kultura/item/15797-natalya-shor-dlya-gildii-dramaturgov-god-byl-ochen-plodotvornym-i-krajne-nasyshchennym": {
   "ton": "neu",
   "incredere": 0.7,
@@ -2720,6 +2746,16 @@
   "subiecte": [
    "Economic",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://sfg.media/a/abramovich-a7-russia-international-payments/": {
+  "ton": "neg",
+  "incredere": 0.9,
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
   ],
   "narative": []
  },
@@ -3090,6 +3126,22 @@
   "subiecte": [
    "corupție",
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://t.me/CAVCALIUC/5269": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Cibernetic"
+  ],
+  "narative": []
+ },
+ "https://t.me/CAVCALIUC/5270": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -3490,6 +3542,17 @@
   "incredere": 0.6,
   "subiecte": [
    "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/Ungureanu112/51481": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "procesual-penal"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -4836,6 +4899,26 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/irinavlahofficial/4318": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4328": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/ispirr/1011": {
   "ton": "neu",
   "incredere": 0.5,
@@ -5236,6 +5319,22 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7168": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7169": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Energetic"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -5561,6 +5660,14 @@
   ],
   "narative": []
  },
+ "https://t.me/newsmakerlive/75756": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/nicolaechicu2211/10778": {
   "ton": "neu",
   "incredere": 0.5,
@@ -5771,6 +5878,17 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/observatorul/17785": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "corupție",
+   "procesual-penal"
+  ],
+  "narative": []
  },
  "https://t.me/orhoresistanse/72198": {
   "ton": "neg",
@@ -6248,6 +6366,15 @@
   "subiecte": [
    "Politic",
    "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/rusputnikmd_2/54515": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "procesual-penal"
   ],
   "narative": []
  },
@@ -7562,6 +7689,34 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118643": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118646": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "corupție",
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118648": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "procesual-penal"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -8180,6 +8335,15 @@
   ],
   "narative": []
  },
+ "https://unimedia.info/ro/news/09b52bc0618aaa44/judecatorul-vitalie-budeci-care-a-examinat-dosare-pe-tauber-si-plahotniuc-isi-pierde-definitiv-fotoliul-csj-i-a-respins-contestatia-impotriva-deciziei-csm-de-nepromovare-a-evaluarii": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "procesual-penal"
+  ],
+  "narative": []
+ },
  "https://unimedia.info/ro/news/1196e990370dd885/video-irina-vlah-guvernarea-pas-are-sustinerea-europenilor-dar-de-ce-oamenii-traiesc-mai-rau": {
   "ton": "neu",
   "incredere": 0.75,
@@ -8614,6 +8778,14 @@
   ],
   "narative": []
  },
+ "https://www.forbes.ru/club/574888-irina-akopan-kompania-a7-v-mezdunarodnyh-rascetah-vazna-ustojcivost": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://www.g4media.ro/breaking-fostul-premier-moldovean-iurie-leanca-condamnat-la-6-ani-de-inchisoare-pentru-ca-a-concesionat-aeroportul-chisinau-lui-ilan-sor-oligarhul-fugar-pro-rus-leanca-a-candidat-pe-listele-partid.html": {
   "ton": "neg",
   "incredere": 0.85,
@@ -8932,6 +9104,17 @@
   "subiecte": [
    "Economic",
    "Militar"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://www.md.kp.media/daily/277843/5345232/": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Economic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
