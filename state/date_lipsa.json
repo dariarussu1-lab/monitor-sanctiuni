@@ -6731,6 +6731,25 @@
    "decis": "2026-12-20T16:48+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70006770": {
+   "cheie": "ffc2144f5eba09",
+   "msg": 678,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Alina Samson</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/32-alina-samson/\">32-alina-samson</a>\n\nSursă nouă: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59332\">https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59332</a>\n📎 Sursa: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59332\">sanctionssearch.ofac.treas.gov</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:22+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59332",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59332",
+    "titlu_sursa": "sanctionssearch.ofac.treas.gov",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "32-alina-samson",
+    "cheie": "ffc2144f5eba09",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "677"
   }
  },
  "verificat_la": {
@@ -6976,7 +6995,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.4146
+  "2026-12": 2.4188
  },
  "deep_jurnal": [
   {
@@ -7226,6 +7245,7 @@
   "611",
   "616",
   "620",
-  "623"
+  "623",
+  "677"
  ]
 }
