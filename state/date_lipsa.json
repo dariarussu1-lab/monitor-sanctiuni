@@ -443,7 +443,8 @@
   "63e4e8d9fcbee4",
   "52cb2212a40459",
   "665eb1ba396469",
-  "b9eafa6d978cb8"
+  "b9eafa6d978cb8",
+  "0d849e63169142"
  ],
  "propuneri": {
   "p800001": {
@@ -7208,7 +7209,7 @@
    "cheie": "0d849e63169142",
    "msg": 702,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Partidul „Forța de Alternativă și de Salvare a Moldovei” (FASM)</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O10-partidul-fasm/\">O10-partidul-fasm</a>\n\nSursă nouă: <a href=\"https://moldova1.md/p/81340/un-partid-dizolvat-altele-cu-activitatea-limitata-decizia-curtii-de-apel-in-dosarele-formatiunilor-asociate-fostului-partid-sor-\">https://moldova1.md/p/81340/un-partid-dizolvat-altele-cu-activitatea-limitata-decizia-curt</a>\n📎 Sursa: <a href=\"https://moldova1.md/p/81340/un-partid-dizolvat-altele-cu-activitatea-limitata-decizia-curtii-de-apel-in-dosarele-formatiunilor-asociate-fostului-partid-sor-\">moldova1.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T08:30+02:00",
    "rec": {
     "camp": "sursa",
@@ -7221,7 +7222,9 @@
     "cheie": "0d849e63169142",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "692"
+   "raspuns_la": "692",
+   "decis": "2026-12-21T08:33+02:00",
+   "de": "Purple_venom"
   },
   "p70007010": {
    "cheie": "76e981dd42e3f8",
