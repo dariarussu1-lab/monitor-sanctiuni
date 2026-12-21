@@ -396,7 +396,8 @@
   "6f94c75ebff9b8",
   "e279cb379e5241",
   "2bcd8924d2a2b7",
-  "1e9e13064909cd"
+  "1e9e13064909cd",
+  "8fd34810049107"
  ],
  "propuneri": {
   "p800001": {
@@ -7778,7 +7779,7 @@
    "cheie": "8fd34810049107",
    "msg": 739,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Max Jet Service SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O25-max-jet-service-srl/\">O25-max-jet-service-srl</a>\n\nBiografie (eveniment nou): <b>2024</b> — Potrivit unei investigații jurnalistice din februarie 2024, compania, alături de Aerostage Services SRL și Airrock Solutions SRL, a intermediat în 2022-2023 vânzarea de piese de avion în valoare de peste 15 milioane de dolari către companii din Federația Rusă, ocolind sancțiunile occidentale.\n📎 Sursa: <a href=\"https://www.rferl.org/a/moldova-russia-eu-sanctions-airplane-parts/33076958.html\">www.rferl.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:51+02:00",
    "rec": {
     "camp": "eveniment",
@@ -7793,7 +7794,9 @@
     "cheie": "8fd34810049107",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "736"
+   "raspuns_la": "736",
+   "decis": "2026-12-21T15:56+02:00",
+   "de": "Purple_venom"
   },
   "p70007363": {
    "cheie": "ea172bd16f7013",

@@ -3925,6 +3925,17 @@
       "url": "https://sanctionssearch.ofac.treas.gov/"
      }
     ]
+   },
+   {
+    "data": "2024",
+    "text": "Potrivit unei investigații jurnalistice din februarie 2024, compania, alături de Aerostage Services SRL și Airrock Solutions SRL, a intermediat în 2022-2023 vânzarea de piese de avion în valoare de peste 15 milioane de dolari către companii din Federația Rusă, ocolind sancțiunile occidentale.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "www.rferl.org",
+      "url": "https://www.rferl.org/a/moldova-russia-eu-sanctions-airplane-parts/33076958.html"
+     }
+    ]
    }
   ],
   "auto_noi_sanctionati": "NK-Yu6MUyb4oFVHLXhYPEYaKS"
