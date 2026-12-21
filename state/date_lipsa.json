@@ -401,7 +401,8 @@
   "bf9a7479dd4aa1",
   "1ae89bd8eb7932",
   "18135890304064",
-  "95d9aac615de5a"
+  "95d9aac615de5a",
+  "ea172bd16f7013"
  ],
  "propuneri": {
   "p800001": {
@@ -7809,7 +7810,7 @@
    "cheie": "ea172bd16f7013",
    "msg": 740,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Max Jet Service SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O25-max-jet-service-srl/\">O25-max-jet-service-srl</a>\n\nBiografie (eveniment nou): <b>12.06.2024</b> — Compania este inclusă pe lista de sancțiuni OFAC a SUA (programul RUSSIA-EO14024) pentru sprijinirea sectorului aerospațial și a complexului militar-industrial rus.\n📎 Sursa: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49522\">sanctionssearch.ofac.treas.gov</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:52+02:00",
    "rec": {
     "camp": "eveniment",
@@ -7824,7 +7825,9 @@
     "cheie": "ea172bd16f7013",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "736"
+   "raspuns_la": "736",
+   "decis": "2026-12-21T15:56+02:00",
+   "de": "Purple_venom"
   },
   "p70007364": {
    "cheie": "18135890304064",
