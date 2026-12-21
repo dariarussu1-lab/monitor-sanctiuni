@@ -424,7 +424,8 @@
   "26f58a92a73db6",
   "a192f2547698da",
   "ad9e3b30429066",
-  "46f0507d343676"
+  "46f0507d343676",
+  "ffc2144f5eba09"
  ],
  "propuneri": {
   "p800001": {
@@ -6736,7 +6737,7 @@
    "cheie": "ffc2144f5eba09",
    "msg": 678,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Alina Samson</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/32-alina-samson/\">32-alina-samson</a>\n\nSursă nouă: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59332\">https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59332</a>\n📎 Sursa: <a href=\"https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59332\">sanctionssearch.ofac.treas.gov</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T08:22+02:00",
    "rec": {
     "camp": "sursa",
@@ -6749,7 +6750,9 @@
     "cheie": "ffc2144f5eba09",
     "gasit": "2026-12-21"
    },
-   "raspuns_la": "677"
+   "raspuns_la": "677",
+   "decis": "2026-12-21T08:24+02:00",
+   "de": "Purple_venom"
   },
   "p70006790": {
    "cheie": "ff1bb599a2365e",

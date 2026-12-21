@@ -20,7 +20,8 @@
   },
   "sources": [
     "https://home.treasury.gov/news/press-releases/sb0706",
-    "https://ofac.treasury.gov/recent-actions/20261208"
+    "https://ofac.treasury.gov/recent-actions/20261208",
+    "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59332"
   ],
   "registry_edition": "08.12.2026"
 }
