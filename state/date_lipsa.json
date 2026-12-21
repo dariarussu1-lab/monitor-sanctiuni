@@ -6750,6 +6750,25 @@
     "gasit": "2026-12-21"
    },
    "raspuns_la": "677"
+  },
+  "p70006790": {
+   "cheie": "ff1bb599a2365e",
+   "msg": 680,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Inna Linnik</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/44-inna-linnik/\">44-inna-linnik</a>\n\nLocul nașterii: <b>Bender (Tighina), Republica Moldova</b>\n📎 Sursa: <a href=\"https://www.google.com/search?kgmid=%2Fm%2F029vw8\">www.google.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-21T08:24+02:00",
+   "rec": {
+    "camp": "loc_nasterii",
+    "valoare": "Bender (Tighina), Republica Moldova",
+    "url": "https://www.google.com/search?kgmid=%2Fm%2F029vw8",
+    "titlu_sursa": "www.google.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "44-inna-linnik",
+    "cheie": "ff1bb599a2365e",
+    "gasit": "2026-12-21"
+   },
+   "raspuns_la": "679"
   }
  },
  "verificat_la": {
@@ -6995,7 +7014,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.4188
+  "2026-12": 2.4223
  },
  "deep_jurnal": [
   {
@@ -7246,6 +7265,7 @@
   "616",
   "620",
   "623",
-  "677"
+  "677",
+  "679"
  ]
 }
