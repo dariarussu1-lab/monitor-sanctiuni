@@ -380,7 +380,8 @@
   "7c7a37dbd82ee1",
   "76e981dd42e3f8",
   "576e85e801df02",
-  "fea323d63f0c23"
+  "fea323d63f0c23",
+  "294d6b1b0eb5f2"
  ],
  "propuneri": {
   "p800001": {
@@ -7350,7 +7351,7 @@
    "cheie": "294d6b1b0eb5f2",
    "msg": 714,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Okaf Trading Societatea cu Răspundere Limitată</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O36-okaf-trading-societatea-cu-raspundere-li/\">O36-okaf-trading-societatea-cu-raspundere-li</a>\n\nRegim de sancțiuni lipsă: <b>19.10.2022</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-ZzY2N6PvC3vQcGTZkNSYM6/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-21T15:04+02:00",
    "rec": {
     "id": "O36-okaf-trading-societatea-cu-raspundere-li",
@@ -7369,7 +7370,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (726/2022), 19.10.2022. Motivările aparțin autorităților care au sancționat.",
     "cheie": "294d6b1b0eb5f2",
     "gasit": "2026-12-15"
-   }
+   },
+   "decis": "2026-12-21T15:46+02:00",
+   "de": "Purple_venom"
   },
   "p800077": {
    "cheie": "1c1ec3e7932950",
