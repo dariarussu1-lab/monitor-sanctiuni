@@ -3679,6 +3679,17 @@
       "url": "https://sanctionssearch.ofac.treas.gov/"
      }
     ]
+   },
+   {
+    "data": "17.05.2025",
+    "text": "Potrivit Trezoreriei SUA, nava Valente, în legătură cu care Best Way Tanker Corp. este acuzată că a facilitat livrarea de benzină către portul Ras Isa controlat de Houthi, a părăsit portul Ras Isa după ce a descărcat peste 60.000 de tone metrice de benzină.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Treasury Sanctions Houthi Illicit Oil Trading and Shipping",
+      "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/3e5f055"
+     }
+    ]
    }
   ],
   "auto_noi_sanctionati": "NK-HQAR5MKnWwExdXWxnTMdyA"

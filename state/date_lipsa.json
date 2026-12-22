@@ -328,7 +328,8 @@
   "95d9aac615de5a",
   "ea172bd16f7013",
   "f00631454f46de",
-  "3a833f43760f75"
+  "3a833f43760f75",
+  "8186eed1a34adf"
  ],
  "propuneri": {
   "p800001": {
@@ -7857,7 +7858,7 @@
    "cheie": "8186eed1a34adf",
    "msg": 751,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Best Way Tanker Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O22-best-way-tanker-corp/\">O22-best-way-tanker-corp</a>\n\nBiografie (eveniment nou): <b>17.05.2025</b> — Potrivit Trezoreriei SUA, nava Valente, în legătură cu care Best Way Tanker Corp. este acuzată că a facilitat livrarea de benzină către portul Ras Isa controlat de Houthi, a părăsit portul Ras Isa după ce a descărcat peste 60.000 de tone metrice de benzină.\n📎 Sursa: <a href=\"https://content.govdelivery.com/accounts/USTREAS/bulletins/3e5f055\">Treasury Sanctions Houthi Illicit Oil Trading and Shipping</a> · Claude + web\n<i>„The Valente discharged over 60,000 metric tons of gasoline and departed Ras Isa port on May 17, 2025”</i>\n✔️ Verificat automat: valoarea apare în pagina sursei.\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-22T15:03+02:00",
    "rec": {
     "id": "O22-best-way-tanker-corp",
@@ -7873,7 +7874,9 @@
     "text": "Potrivit Trezoreriei SUA, nava Valente, în legătură cu care Best Way Tanker Corp. este acuzată că a facilitat livrarea de benzină către portul Ras Isa controlat de Houthi, a părăsit portul Ras Isa după ce a descărcat peste 60.000 de tone metrice de benzină.",
     "cheie": "8186eed1a34adf",
     "gasit": "2026-12-22"
-   }
+   },
+   "decis": "2026-12-22T16:57+02:00",
+   "de": "Purple_venom"
   },
   "p800082": {
    "cheie": "f8ab758b76721b",
