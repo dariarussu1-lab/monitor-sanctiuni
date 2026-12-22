@@ -331,7 +331,8 @@
   "3a833f43760f75",
   "8186eed1a34adf",
   "f8ab758b76721b",
-  "6eb73539a3a837"
+  "6eb73539a3a837",
+  "b749de92c67643"
  ],
  "propuneri": {
   "p800001": {
@@ -7961,7 +7962,7 @@
    "cheie": "b749de92c67643",
    "msg": 755,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Pavel Gavrilov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-pavel-gavrilov/\">51-pavel-gavrilov</a>\n\nLocul nașterii: <b>м. Кишинів, Республіка Молдова</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/ua-nsdc-27409-gavrilov-pavlo/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-22T15:03+02:00",
    "rec": {
     "id": "51-pavel-gavrilov",
@@ -7973,7 +7974,9 @@
     "valoare": "м. Кишинів, Республіка Молдова",
     "cheie": "b749de92c67643",
     "gasit": "2026-12-17"
-   }
+   },
+   "decis": "2026-12-22T16:58+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
