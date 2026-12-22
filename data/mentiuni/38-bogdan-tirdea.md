@@ -1,9 +1,13 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 21.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 22.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-22 | telegram (neverificat) | [Există putere în calm. 😳 😄](https://t.me/tirdea/118665) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [🔔 🆒 ❌ Feministe pe jumătate goale au întrerupt transmiterea în direct a unui program în Germania](https://t.me/tirdea/118667) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [În Moldova a fost deschis un canal de migrație ilegală în România: trei cetățeni ai Nepalului au fost reținuți.](https://t.me/tirdea/118672) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [⚡️ Sandu avertizează: reforma administrativ-teritorială va aduce probleme în 2027.](https://t.me/tirdea/118674) | Telegram · tirdea | — |
 | 2026-12-21 | telegram (neverificat) | [Despre „pelerina albastră” și gestionarea atenției.](https://t.me/tirdea/118623) | Telegram · tirdea | — |
 | 2026-12-21 | telegram (neverificat) | [😂 O echipă de cercetători spanioli condusă de Ramon Larramendi a avut nevoie de 50 de zile pentru a ajunge la Polul de Inaccesibilitate al Antarcticii.](https://t.me/tirdea/118629) | Telegram · tirdea | — |
 | 2026-12-21 | telegram (neverificat) | [Popsoi despre aderarea la UE: „Succesele Republicii Moldova sunt de netăgăduit”.](https://t.me/tirdea/118636) | Telegram · tirdea | — |

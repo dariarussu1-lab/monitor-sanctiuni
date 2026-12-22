@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 22.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-22 | telegram (neverificat) | [Maia Sandu intră în opoziție cu propriul ei partid? 😵‍💫](https://t.me/latebuimistru/7170) | Telegram · Вечерний Буймистру | — |
 | 2026-12-21 | telegram (neverificat) | [În Moldova continuă pregătirile pentru reforma administrației publice locale, care prevede schimbări în structura administrativ-teritorială a țării.](https://t.me/latebuimistru/7167) | Telegram · Вечерний Буймистру | — |
 | 2026-12-21 | telegram (neverificat) | [Cele mai neobișnuite nume ale copiilor înregistrate în Moldova în 2026](https://t.me/latebuimistru/7168) | Telegram · Вечерний Буймистру | — |
 | 2026-12-21 | telegram (neverificat) | [⚡️ În Moldova s-a decis prelungirea regimului de alertă sporită în energetică încă cu 30 de zile](https://t.me/latebuimistru/7169) | Telegram · Вечерний Буймистру | — |

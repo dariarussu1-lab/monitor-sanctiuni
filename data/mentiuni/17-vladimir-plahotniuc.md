@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 21.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 22.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-22 | stire | [Plahotniuc – după gratii, Leancă – dat în căutare, Dodon](https://newsmaker.md/ro/plahotniuc-dup%c4%83-gratii-leanc%c4%83-dat-%c3%aen-c%c4%83utare-dodon-%c3%aenc%c4%83-judecat-bilan%c8%9bul-marilor-dosare-penale-din-2026) | NewsMaker | — |
 | 2026-12-21 | telegram (neverificat) | [Filat, despre o posibilă eliberare a lui Plahotniuc: „Omul ăsta nu mai provoacă emoții”](https://t.me/rodicacravcenco7zile/5600) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-21 | stire | [Judecătorul Vitalie Budeci, care a examinat dosare pe Tauber și Plahotniuc, își pierde definitiv fotoliul: CSJ i-a respins contestația împotriva deciziei CSM de nepromovare a evaluării](https://unimedia.info/ro/news/09b52bc0618aaa44/judecatorul-vitalie-budeci-care-a-examinat-dosare-pe-tauber-si-plahotniuc-isi-pierde-definitiv-fotoliul-csj-i-a-respins-contestatia-impotriva-deciziei-csm-de-nepromovare-a-evaluarii) | Unimedia | — |
 | 2026-12-21 | telegram (neverificat) | [⚖️ 𝗔𝘀𝘁𝗮𝘇𝗶, 𝟐𝟏 𝗱𝗲𝗰𝗲𝗺𝗯𝗿𝗶𝗲 𝟐𝟎𝟐𝟔, 𝗶𝗻𝗰𝗲𝗽𝗮𝗻𝗱 𝗰𝘂 𝗼𝗿𝗮 𝟏𝟒:𝟑𝟎, 𝗹𝗮 𝗝𝘂𝗱𝗲𝗰𝗮𝘁𝗼𝗿𝗶𝗮 𝗖𝗵𝗶𝘀𝗶𝗻𝗮𝘂, 𝘀𝗲𝗱𝗶𝘂𝗹 𝗕𝘂𝗶𝘂𝗰𝗮𝗻𝗶, 𝗲𝘀𝘁𝗲 𝗽𝗿𝗼𝗴𝗿𝗮𝗺𝗮𝘁𝗮 𝗼 𝘀𝗲𝗱𝗶𝗻𝘁𝗮 𝗱𝗲 𝗷𝘂𝗱𝗲𝗰𝗮𝘁𝗮 𝗶𝗻 𝗱𝗼𝘀𝗮𝗿𝘂𝗹 𝗳𝗼𝘀𝘁𝘂𝗹𝘂𝗶 𝗱𝗲𝗽𝘂𝘁𝗮𝘁 𝗖𝗵𝗶𝗿𝗶𝗹 𝗟𝘂𝗰𝗶𝗻𝘀𝗰𝗵𝗶.](https://t.me/observatorul/17785) | Telegram · Observatorul | — |

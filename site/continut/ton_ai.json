@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-22 05:19 UTC",
+ "_actualizat": "2026-12-22 10:20 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -705,6 +705,14 @@
   ],
   "narative": []
  },
+ "https://ipn.md/partidul-inima-moldovei-cere-consultarea-comunitatilor-in-procesul-de-reformare-a-administratiei-locale/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://ipn.md/ru/%D0%BF%D0%BB%D0%B0%D1%85%D0%BE%D1%82%D0%BD%D1%8E%D0%BA-%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D0%BE%D0%B2%D0%B0%D0%BB%D1%81%D1%8F-%D0%BD%D0%B0-%D0%B4%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BD/": {
   "ton": "neu",
   "incredere": 0.75,
@@ -1354,6 +1362,16 @@
    "Lansarea narativului de panică pe spațiul RM"
   ]
  },
+ "https://newsmaker.md/ro/plahotniuc-dup%c4%83-gratii-leanc%c4%83-dat-%c3%aen-c%c4%83utare-dodon-%c3%aenc%c4%83-judecat-bilan%c8%9bul-marilor-dosare-penale-din-2026": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni",
+   "procesual-penal"
+  ],
+  "narative": []
+ },
  "https://newsmaker.md/ro/rusia-a-refuzat-s%C4%83-i-comunice-lui-%C8%99or-%C3%AEnvinuirea-%C3%AEn-dosarul-alde-din-motive-de-securitate-oligarhul-fugar-va-fi-judecat-%C3%AEn-lips%C4%83": {
   "ton": "neg",
   "incredere": 0.8,
@@ -1546,6 +1564,15 @@
  "https://newsmaker.md/ru/stoyanoglo-ne-guczul-pridnestrove-risuet-yavku-s-nosatym-ne-podelilis-razborka": {
   "ton": "neu",
   "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://newsmaker.md/ru/tak-shor-ili-ne-shor-chto-oznachaet-izbranie-kiseeva-predsedatelem-nsg": {
+  "ton": "neu",
+  "incredere": 0.75,
   "subiecte": [
    "Politic",
    "Alegeri"
@@ -2349,6 +2376,14 @@
   "subiecte": [
    "procesual-penal",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://nokta.md/tajnyj-sgovor-shora-i-dodona-chto-skryli-ot-gagauzii-nokta-live-text/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -3582,6 +3617,16 @@
   "subiecte": [
    "Politic",
    "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/Ungureanu112/51501": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -5383,6 +5428,14 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7170": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -5808,6 +5861,14 @@
   "incredere": 0.9,
   "subiecte": [
    "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/nokta_live/57918": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
    "Politic"
   ],
   "narative": []
@@ -7802,6 +7863,38 @@
  "https://t.me/tirdea/118660": {
   "ton": "neu",
   "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118665": {
+  "ton": "neu",
+  "incredere": 0.4,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118667": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118672": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118674": {
+  "ton": "neu",
+  "incredere": 0.7,
   "subiecte": [
    "Politic"
   ],
