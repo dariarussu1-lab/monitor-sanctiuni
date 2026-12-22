@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-21 20:20 UTC",
+ "_actualizat": "2026-12-22 05:19 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -8771,6 +8771,15 @@
   "incredere": 0.85,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.anticoruptie.md/ru/post_show/stiri/serghei-cernev-sor-incearca-sa-preia-controlul-in-gagauzia-pentru-urmatorii-8-ani-ru": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
