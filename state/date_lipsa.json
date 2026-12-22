@@ -1,82 +1,6 @@
 {
  "coada": [
   {
-   "id": "50-petr-galca",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.president.gov.ua/documents/2032021-38949",
-   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Ucraina (CNSA)",
-   "data": "21.05.2021",
-   "sursa2": "https://www.opensanctions.org/entities/NK-WDRmBsfHtFpsJX8vCvoMpp/",
-   "regimuri": [
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (203/2021), 21.05.2021. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "f00631454f46de",
-   "gasit": "2026-12-16"
-  },
-  {
-   "id": "48-vladimir-bucarski",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "м. Кишинев, Молдова",
-   "cheie": "f8ab758b76721b",
-   "gasit": "2026-12-16"
-  },
-  {
-   "id": "48-vladimir-bucarski",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://drs.nsdc.gov.ua/",
-   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Ucraina (CNSA)",
-   "data": "14.05.2018",
-   "sursa2": "https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/",
-   "regimuri": [
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (126/2018), 14.05.2018. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "3a833f43760f75",
-   "gasit": "2026-12-16"
-  },
-  {
-   "id": "O38-jet4u-s-r-l",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.president.gov.ua/documents/362021-36425",
-   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Ucraina (CNSA)",
-   "data": "29.01.2021",
-   "sursa2": "https://www.opensanctions.org/entities/NK-Fv5GL3hKq8bTxwkivbCoT7/",
-   "regimuri": [
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (36/2021), 29.01.2021. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "6eb73539a3a837",
-   "gasit": "2026-12-17"
-  },
-  {
-   "id": "51-pavel-gavrilov",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.opensanctions.org/entities/ua-nsdc-27409-gavrilov-pavlo/",
-   "titlu_sursa": "OpenSanctions (liste oficiale)",
-   "verificat": true,
-   "camp": "loc_nasterii",
-   "valoare": "м. Кишинів, Республіка Молдова",
-   "cheie": "b749de92c67643",
-   "gasit": "2026-12-17"
-  },
-  {
    "id": "51-pavel-gavrilov",
    "sursa_tip": "OpenSanctions",
    "url": "https://www.president.gov.ua/documents/5492015-19437",
@@ -7899,6 +7823,139 @@
    "decis": "2026-12-21T15:56+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p800080": {
+   "cheie": "f00631454f46de",
+   "msg": 750,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Petr Gâlca</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/50-petr-galca/\">50-petr-galca</a>\n\nRegim de sancțiuni lipsă: <b>21.05.2021</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (203/2021), 21.05.2021. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/2032021-38949\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-WDRmBsfHtFpsJX8vCvoMpp/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-22T15:03+02:00",
+   "rec": {
+    "id": "50-petr-galca",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.president.gov.ua/documents/2032021-38949",
+    "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Ucraina (CNSA)",
+    "data": "21.05.2021",
+    "sursa2": "https://www.opensanctions.org/entities/NK-WDRmBsfHtFpsJX8vCvoMpp/",
+    "regimuri": [
+     "Ucraina (CNSA)"
+    ],
+    "surse_extra": [],
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (203/2021), 21.05.2021. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "f00631454f46de",
+    "gasit": "2026-12-16"
+   }
+  },
+  "p800081": {
+   "cheie": "8186eed1a34adf",
+   "msg": 751,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Best Way Tanker Corp</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O22-best-way-tanker-corp/\">O22-best-way-tanker-corp</a>\n\nBiografie (eveniment nou): <b>17.05.2025</b> — Potrivit Trezoreriei SUA, nava Valente, în legătură cu care Best Way Tanker Corp. este acuzată că a facilitat livrarea de benzină către portul Ras Isa controlat de Houthi, a părăsit portul Ras Isa după ce a descărcat peste 60.000 de tone metrice de benzină.\n📎 Sursa: <a href=\"https://content.govdelivery.com/accounts/USTREAS/bulletins/3e5f055\">Treasury Sanctions Houthi Illicit Oil Trading and Shipping</a> · Claude + web\n<i>„The Valente discharged over 60,000 metric tons of gasoline and departed Ras Isa port on May 17, 2025”</i>\n✔️ Verificat automat: valoarea apare în pagina sursei.\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-22T15:03+02:00",
+   "rec": {
+    "id": "O22-best-way-tanker-corp",
+    "camp": "eveniment",
+    "valoare": "Potrivit Trezoreriei SUA, nava Valente, în legătură cu care Best Way Tanker Corp. este acuzată că a facilitat livrarea de benzină către portul Ras Isa controlat de Houthi, a părăsit portul Ras Isa după ce a descărcat peste 60.000 de tone metrice de benzină.",
+    "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/3e5f055",
+    "titlu_sursa": "Treasury Sanctions Houthi Illicit Oil Trading and Shipping",
+    "citat": "The Valente discharged over 60,000 metric tons of gasoline and departed Ras Isa port on May 17, 2025",
+    "sursa_tip": "Claude + web",
+    "verificat": true,
+    "pagina_deschisa": true,
+    "data": "17.05.2025",
+    "text": "Potrivit Trezoreriei SUA, nava Valente, în legătură cu care Best Way Tanker Corp. este acuzată că a facilitat livrarea de benzină către portul Ras Isa controlat de Houthi, a părăsit portul Ras Isa după ce a descărcat peste 60.000 de tone metrice de benzină.",
+    "cheie": "8186eed1a34adf",
+    "gasit": "2026-12-22"
+   }
+  },
+  "p800082": {
+   "cheie": "f8ab758b76721b",
+   "msg": 752,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Vladimir Bucarski</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/48-vladimir-bucarski/\">48-vladimir-bucarski</a>\n\nLocul nașterii: <b>м. Кишинев, Молдова</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-22T15:03+02:00",
+   "rec": {
+    "id": "48-vladimir-bucarski",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/",
+    "titlu_sursa": "OpenSanctions (liste oficiale)",
+    "verificat": true,
+    "camp": "loc_nasterii",
+    "valoare": "м. Кишинев, Молдова",
+    "cheie": "f8ab758b76721b",
+    "gasit": "2026-12-16"
+   }
+  },
+  "p800083": {
+   "cheie": "3a833f43760f75",
+   "msg": 753,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Vladimir Bucarski</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/48-vladimir-bucarski/\">48-vladimir-bucarski</a>\n\nRegim de sancțiuni lipsă: <b>14.05.2018</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (126/2018), 14.05.2018. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://drs.nsdc.gov.ua/\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-22T15:03+02:00",
+   "rec": {
+    "id": "48-vladimir-bucarski",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://drs.nsdc.gov.ua/",
+    "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Ucraina (CNSA)",
+    "data": "14.05.2018",
+    "sursa2": "https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/",
+    "regimuri": [
+     "Ucraina (CNSA)"
+    ],
+    "surse_extra": [],
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (126/2018), 14.05.2018. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "3a833f43760f75",
+    "gasit": "2026-12-16"
+   }
+  },
+  "p800084": {
+   "cheie": "6eb73539a3a837",
+   "msg": 754,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>JET4U S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O38-jet4u-s-r-l/\">O38-jet4u-s-r-l</a>\n\nRegim de sancțiuni lipsă: <b>29.01.2021</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (36/2021), 29.01.2021. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/362021-36425\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-Fv5GL3hKq8bTxwkivbCoT7/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-22T15:03+02:00",
+   "rec": {
+    "id": "O38-jet4u-s-r-l",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.president.gov.ua/documents/362021-36425",
+    "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Ucraina (CNSA)",
+    "data": "29.01.2021",
+    "sursa2": "https://www.opensanctions.org/entities/NK-Fv5GL3hKq8bTxwkivbCoT7/",
+    "regimuri": [
+     "Ucraina (CNSA)"
+    ],
+    "surse_extra": [],
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (36/2021), 29.01.2021. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "6eb73539a3a837",
+    "gasit": "2026-12-17"
+   }
+  },
+  "p800085": {
+   "cheie": "b749de92c67643",
+   "msg": 755,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Pavel Gavrilov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-pavel-gavrilov/\">51-pavel-gavrilov</a>\n\nLocul nașterii: <b>м. Кишинів, Республіка Молдова</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/ua-nsdc-27409-gavrilov-pavlo/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
+   "stare": "asteapta",
+   "trimis": "2026-12-22T15:03+02:00",
+   "rec": {
+    "id": "51-pavel-gavrilov",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.opensanctions.org/entities/ua-nsdc-27409-gavrilov-pavlo/",
+    "titlu_sursa": "OpenSanctions (liste oficiale)",
+    "verificat": true,
+    "camp": "loc_nasterii",
+    "valoare": "м. Кишинів, Республіка Молдова",
+    "cheie": "b749de92c67643",
+    "gasit": "2026-12-17"
+   }
   }
  },
  "verificat_la": {
@@ -7956,13 +8013,14 @@
    "web": "2026-12-13"
   },
   "O14-fundatia-ifavis": {
-   "wikidata": "2026-12-16"
+   "wikidata": "2026-12-22"
   },
   "O15-miscarea-uniunea-vamala": {
    "wikidata": "2026-12-10"
   },
   "O22-best-way-tanker-corp": {
-   "wikidata": "2026-12-21"
+   "wikidata": "2026-12-21",
+   "web": "2026-12-22"
   },
   "03-maria-albot": {
    "wikidata": "2026-12-20",
@@ -7978,16 +8036,16 @@
    "wikidata": "2026-12-21"
   },
   "13-iurii-cuznetov": {
-   "wikidata": "2026-12-16"
+   "wikidata": "2026-12-22"
   },
   "O24-aerostage-services-s-r-l": {
-   "wikidata": "2026-12-17"
+   "wikidata": "2026-12-22"
   },
   "O25-max-jet-service-srl": {
    "wikidata": "2026-12-17"
   },
   "O26-airrock-solutions-srl": {
-   "wikidata": "2026-12-17"
+   "wikidata": "2026-12-22"
   },
   "24-irina-lozovan": {
    "wikidata": "2026-12-11"
@@ -8003,13 +8061,13 @@
    "web": "2026-12-19"
   },
   "34-viktor-baranskyi": {
-   "wikidata": "2026-12-17"
+   "wikidata": "2026-12-22"
   },
   "A01-iurie-leanca": {
    "wikidata": "2026-12-11"
   },
   "A02-valeriu-lazar": {
-   "wikidata": "2026-12-17"
+   "wikidata": "2026-12-22"
   },
   "O09-partidul-inima-moldovei": {
    "wikidata": "2026-12-21",
@@ -8029,7 +8087,7 @@
    "wikidata": "2026-12-17"
   },
   "O16-media-resurse": {
-   "wikidata": "2026-12-17"
+   "wikidata": "2026-12-22"
   },
   "O20-sync-solution": {
    "wikidata": "2026-12-18"
@@ -8124,28 +8182,28 @@
    "wikidata": "2026-12-21"
   },
   "49-ion-gusan": {
-   "wikidata": "2026-12-16",
+   "wikidata": "2026-12-22",
    "web": "2026-12-16"
   },
   "50-petr-galca": {
-   "wikidata": "2026-12-16"
+   "wikidata": "2026-12-22"
   },
   "48-vladimir-bucarski": {
-   "wikidata": "2026-12-16"
+   "wikidata": "2026-12-22"
   },
   "51-pavel-gavrilov": {
-   "wikidata": "2026-12-17",
+   "wikidata": "2026-12-22",
    "web": "2026-12-17"
   },
   "O39-uzina-metalurgica-moldoveneasca-sa": {
    "wikidata": "2026-12-17"
   },
   "O38-jet4u-s-r-l": {
-   "wikidata": "2026-12-17"
+   "wikidata": "2026-12-22"
   }
  },
  "cost": {
-  "2026-12": 2.6766
+  "2026-12": 2.8157
  },
  "deep_jurnal": [
   {
@@ -8212,11 +8270,16 @@
    "zi": "2026-12-21",
    "id": "O09-partidul-inima-moldovei",
    "gasiri": 2
+  },
+  {
+   "zi": "2026-12-22",
+   "id": "O22-best-way-tanker-corp",
+   "gasiri": 1
   }
  ],
- "n": 800079,
- "ultima_rulare": "2026-12-21T15:04+02:00",
- "nota_zi": "2026-12-21",
+ "n": 800085,
+ "ultima_rulare": "2026-12-22T15:03+02:00",
+ "nota_zi": "2026-12-22",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -8345,6 +8408,18 @@
   "720": {
    "id": "O25-max-jet-service-srl",
    "zi": "2026-12-21"
+  },
+  "756": {
+   "id": "O26-airrock-solutions-srl",
+   "zi": "2026-12-22"
+  },
+  "757": {
+   "id": "O27-partidul-regiunilor-din-moldova",
+   "zi": "2026-12-22"
+  },
+  "758": {
+   "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+   "zi": "2026-12-22"
   }
  },
  "raspunsuri": [
