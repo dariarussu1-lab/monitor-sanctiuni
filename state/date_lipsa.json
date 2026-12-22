@@ -330,7 +330,8 @@
   "f00631454f46de",
   "3a833f43760f75",
   "8186eed1a34adf",
-  "f8ab758b76721b"
+  "f8ab758b76721b",
+  "6eb73539a3a837"
  ],
  "propuneri": {
   "p800001": {
@@ -7932,7 +7933,7 @@
    "cheie": "6eb73539a3a837",
    "msg": 754,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>JET4U S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O38-jet4u-s-r-l/\">O38-jet4u-s-r-l</a>\n\nRegim de sancțiuni lipsă: <b>29.01.2021</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (36/2021), 29.01.2021. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/362021-36425\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/NK-Fv5GL3hKq8bTxwkivbCoT7/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-22T15:03+02:00",
    "rec": {
     "id": "O38-jet4u-s-r-l",
@@ -7951,7 +7952,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (36/2021), 29.01.2021. Motivările aparțin autorităților care au sancționat.",
     "cheie": "6eb73539a3a837",
     "gasit": "2026-12-17"
-   }
+   },
+   "decis": "2026-12-22T16:58+02:00",
+   "de": "Purple_venom"
   },
   "p800085": {
    "cheie": "b749de92c67643",

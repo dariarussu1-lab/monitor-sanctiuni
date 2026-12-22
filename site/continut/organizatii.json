@@ -5126,7 +5126,8 @@
   "organizatie": true,
   "insigne": [],
   "regimuri": [
-   "Ucraina"
+   "Ucraina",
+   "Ucraina (CNSA)"
   ],
   "adaugat": "2026-12-16",
   "revizuire": "2027-06-16",
@@ -5166,6 +5167,21 @@
      {
       "titlu": "Ucraina (CNSA) — lista oficială",
       "url": "https://drs.nsdc.gov.ua/"
+     }
+    ]
+   },
+   {
+    "data": "29.01.2021",
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (36/2021), 29.01.2021. Motivările aparțin autorităților care au sancționat.",
+    "acuzare": true,
+    "surse": [
+     {
+      "titlu": "Ucraina (CNSA) — lista oficială",
+      "url": "https://www.president.gov.ua/documents/362021-36425"
+     },
+     {
+      "titlu": "OpenSanctions",
+      "url": "https://www.opensanctions.org/entities/NK-Fv5GL3hKq8bTxwkivbCoT7/"
      }
     ]
    }
