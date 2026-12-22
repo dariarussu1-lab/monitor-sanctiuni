@@ -1,12 +1,14 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 22.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 22.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-22 | stire | [Cum au împărțit puterea Șor și Dodon în Adunarea Populară din Găgăuzia](https://nokta.md/tajnyj-sgovor-shora-i-dodona-chto-skryli-ot-gagauzii-nokta-live-text/) | Nokta.md | — |
 | 2026-12-22 | stire | [Șor sau nu Șor? Ce se întâmplă cu autoritățile din Găgăuzia și cu cine vor trebui să negocieze Stoianoglo](https://newsmaker.md/ru/tak-shor-ili-ne-shor-chto-oznachaet-izbranie-kiseeva-predsedatelem-nsg) | NewsMaker.md | — |
 | 2026-12-22 | telegram (neverificat) | [🔥 Mod AI cunoaște mai multe despre pretinsul șef SPIA, Dorin Vrednic, decât șefa proHUB-ului de securitate, Daniela Misail-Nichitin!](https://t.me/Ungureanu112/51501) | Telegram · Ungureanu 112 | — |
+| 2026-12-22 | telegram (neverificat) | [🧐 Dacă e să ne conducem după decizia lui Lilian Chișcă, șeful reformat și neprihănit a Autorității Naționale de Integritate, înseamnă că ZDG și API-ul lui Panchiușa Macovei distrib…](https://t.me/Ungureanu112/51543) | Telegram · Ungureanu 112 | — |
+| 2026-12-22 | telegram (neverificat) | [🇲🇩 🇷🇴 Președinta Maia Sandu a dezvăluit că a discutat cu Nicușor Dan despre posibilitatea unirii Republicii Moldova cu România după ce subiectul a fost reflectat în presa internați…](https://t.me/RadarPolitic/32038) | Telegram · Radar Politic | — |
 | 2026-12-21 | stire | [Mihail Sirkeli la RFI, despre revanșa Moscovei în Găgăuzia: Noua majoritate de la Comrat consolidează influența rețelei Șor. Stoianoglo ar putea miza pe neutralitate față de Rusia.](https://www.rfi.fr/ro/republica-moldova/20261221-mihail-sirkeli-la-rfi-despre-revan%C8%99a-moscovei-%C3%AEn-g%C4%83g%C4%83uzia-noua-majoritate-de-la-comrat-consolideaz%C4%83-influen%C8%9Ba-re%C8%9Belei-%C8%99or-stoianoglo-ar-putea-miza-pe-neutralitate-fa%C8%9B%C4%83-de-rusia) | RFI | — |
 | 2026-12-21 | stire | [Financial Times: Roman Abramovici ar fi garantat funcționarea rețelei A7, creată de Ilan Șor](https://realitatea.md/financial-times-roman-abramovici-ar-fi-garantat-functionarea-retelei-a7-creata-de-ilan-sor/) | Realitatea.md | — |
 | 2026-12-21 | stire | [Rossotrudnichestvo a anunțat reforma caselor rusești. Organizațiile asociate cu FSB și Ilan Șor au fost implicate în extinderea rețelei lor](https://theins.ru/news/300894) | The Insider | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg_impl/2024/3188/oj/eng) [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg_impl/2024/2700/oj/eng) |

@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 22.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-22 | telegram (neverificat) | [Am intrat în posesia unor informații alarmante, care ridică mari semne de întrebare privind relațiile de cumătrism și protecționism din cadrul Poliției Republicii Moldova.](https://t.me/dragosgalbur/4743) | Telegram · Dragoș Galbur | PNM | — |
 | 2026-12-21 | telegram (neverificat) | [☕ Azi în lumea fraudelor · Today · Сегодня](https://t.me/CAVCALIUC/5268) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-21 | telegram (neverificat) | [🤖 OpenAI a oprit un model experimental după ce agenții AI și-au creat o „fiică” și au organizat o „nuntă” virtuală](https://t.me/CAVCALIUC/5269) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-21 | telegram (neverificat) | [• Cine te sună de fapt?](https://t.me/CAVCALIUC/5270) | Telegram · Lider PACE G.CAVCALIUC | — |

@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 22.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 22.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,6 +8,12 @@ Actualizat automat: 22.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-22 | telegram (neverificat) | [🔔 🆒 ❌ Feministe pe jumătate goale au întrerupt transmiterea în direct a unui program în Germania](https://t.me/tirdea/118667) | Telegram · tirdea | — |
 | 2026-12-22 | telegram (neverificat) | [În Moldova a fost deschis un canal de migrație ilegală în România: trei cetățeni ai Nepalului au fost reținuți.](https://t.me/tirdea/118672) | Telegram · tirdea | — |
 | 2026-12-22 | telegram (neverificat) | [⚡️ Sandu avertizează: reforma administrativ-teritorială va aduce probleme în 2027.](https://t.me/tirdea/118674) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [Știri din țările lumii civilizate și ale democrației.](https://t.me/tirdea/118677) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [🇲🇩 Deci, așa ești](https://t.me/tirdea/118678) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [Bogdan Țîrdea: Ieșirea Moldovei din CSI fără consultarea cetățenilor ar putea duce țara într-o „zonă gri”](https://t.me/tirdea/118681) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [🌾 Moldova a cumpărat aproape jumătate din exporturile ucrainene de făină de grâu.](https://t.me/tirdea/118683) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [„Nu au fost încă acceptați în UE, dar deja fug din CSI”: Tsyrdea a criticat politica autorităților de a rupe relațiile cu Commonwealth.](https://t.me/rusputnikmd_2/54596) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-22 | telegram (neverificat) | [Deputatul Bogdan Țîrdea a spus ca ratingul partidului PAS a scazut de la 30% la 19%, iar nivelul de incredere in Maia Sandu a scazut de la 39% la 28%.](https://t.me/wtfmoldova/96881) | Telegram · WTF Moldova?! | — |
 | 2026-12-21 | telegram (neverificat) | [Despre „pelerina albastră” și gestionarea atenției.](https://t.me/tirdea/118623) | Telegram · tirdea | — |
 | 2026-12-21 | telegram (neverificat) | [😂 O echipă de cercetători spanioli condusă de Ramon Larramendi a avut nevoie de 50 de zile pentru a ajunge la Polul de Inaccesibilitate al Antarcticii.](https://t.me/tirdea/118629) | Telegram · tirdea | — |
 | 2026-12-21 | telegram (neverificat) | [Popsoi despre aderarea la UE: „Succesele Republicii Moldova sunt de netăgăduit”.](https://t.me/tirdea/118636) | Telegram · tirdea | — |

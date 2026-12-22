@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 22.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-22 | telegram (neverificat) | [Întâlnire cu echipa și oamenii care împărtășesc aceleași valori în cadrul INIMA MOLDOVEI, la Ocnița. Am discutat despre viitorul satelor noastre, despre problemele care îi preocupă…](https://t.me/irinavlahofficial/4329) | Telegram · Irina Vlah | — |
+| 2026-12-22 | telegram (neverificat) | [O întâlnire amplă la Ocnița. Una dintre principalele preocupări ale locuitorilor raionului este modul în care desființarea primăriilor le va afecta viața. Am discutat despre iniția…](https://t.me/irinavlahofficial/4339) | Telegram · Irina Vlah | — |
 | 2026-12-21 | telegram (neverificat) | [Vlad Filat explică de ce a propus-o pe Irina Vlah drept posibil candidat unic al opoziției la prezidențiale: „M-a impresionat tenacitatea și capacitatea de muncă”](https://t.me/rodicacravcenco7zile/5606) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-21 | stire | [Irina Vlah: «În Moldova, autoritățile justifică reforma administrației publice prin economii, dar ele însele cheltuiesc miliarde pe propriile instituții](https://www.md.kp.media/daily/277843/5345232/) | MD.KP.MEDIA | — |
 | 2026-12-21 | telegram (neverificat) | [Reducerea cheltuielilor publice și îmbunătățirea calității și accesibilității serviciilor pentru cetățeni — acesta ar trebui să fie scopul reformei administrației publice. În cadru…](https://t.me/irinavlahofficial/4318) | Telegram · Irina Vlah | — |

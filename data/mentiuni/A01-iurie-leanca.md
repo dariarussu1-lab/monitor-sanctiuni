@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 22.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-22 | telegram (neverificat) | [Iurii Leancă a fost văzut în București](https://t.me/PointNews/98805) | Telegram · Point.md | — |
 | 2026-12-21 | telegram (neverificat) | [Ponta despre verdictul lui Leancă: Regimul din Moldova este ca în Belarus](https://t.me/PointNews/98755) | Telegram · Point.md | — |
 | 2026-12-21 | telegram (neverificat) | [Ce a fost până la urmă Iurie Leancă?](https://t.me/RadarPolitic/32025) | Telegram · Radar Politic | — |
 | 2026-12-19 | stire | [„Maia Sandu votează”: video publicat de Iurie Leancă despre concesionarea aeroportului](https://noi.md/md/societate/maia-sandu-voteaza-video-publicat-de-iurie-leanca-despre-concesionarea-aeroportului?prev) | noi.md | — |

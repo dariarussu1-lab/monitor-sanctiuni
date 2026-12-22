@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Rețeaua A7
 
-Actualizat automat: 21.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 22.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-22 | telegram (neverificat) | [🇲🇩 🇷🇴 Președinta Maia Sandu a dezvăluit că a discutat cu Nicușor Dan despre posibilitatea unirii Republicii Moldova cu România după ce subiectul a fost reflectat în presa internați…](https://t.me/RadarPolitic/32038) | Telegram · Radar Politic | — |
 | 2026-12-21 | stire | [Financial Times: Roman Abramovici ar fi garantat funcționarea rețelei A7, creată de Ilan Șor](https://realitatea.md/financial-times-roman-abramovici-ar-fi-garantat-functionarea-retelei-a7-creata-de-ilan-sor/) | Realitatea.md | — |
 | 2026-12-21 | telegram (neverificat) | [🔴 Licitații trucate la Ministerul Apărării: Șefa ANSC, Angela Munteanu, plasată în arest la domiciliu pentru 30 de zile](https://t.me/Redactia_MD/24791) | Telegram · Redactia.md | — |
 | 2026-12-21 | stire | [Abramovici a ajutat compania A7, pe care Trezoreria SUA a recunoscut-o drept „organizație criminală transnațională de importanță majoră”, să devină principalul canal de plăți internaționale al Rusiei](https://sfg.media/a/abramovich-a7-russia-international-payments/) | SFG Media | — |

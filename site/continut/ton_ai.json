@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-22 10:20 UTC",
+ "_actualizat": "2026-12-22 15:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -2891,6 +2891,15 @@
   ],
   "narative": []
  },
+ "https://stiri.md/article/politica/partidul-inima-moldovei-cere-consultarea-cetatenilor-inainte-de-comasarea-primariilor": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Servicii comunale"
+  ],
+  "narative": []
+ },
  "https://stiri.md/article/politica/sergiu-mocanu-contesta-autenticitatea-probelor-din-dosarul-lui-plahotniuc": {
   "ton": "neu",
   "incredere": 0.7,
@@ -3258,6 +3267,16 @@
   ],
   "narative": []
  },
+ "https://t.me/Mishavlah1978/9650": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-România"
+  ]
+ },
  "https://t.me/Omniapres/32687": {
   "ton": "neu",
   "incredere": 0.9,
@@ -3400,6 +3419,14 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/PointNews/98805": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/RadarPolitic/31906": {
   "ton": "neu",
   "incredere": 0.6,
@@ -3450,6 +3477,16 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/RadarPolitic/32038": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-România"
+  ]
  },
  "https://t.me/Redactia_MD/24710": {
   "ton": "neu",
@@ -3529,6 +3566,14 @@
    "corupție",
    "Militar",
    "procesual-penal"
+  ],
+  "narative": []
+ },
+ "https://t.me/Redactia_MD/24798": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -3627,6 +3672,17 @@
   "incredere": 0.6,
   "subiecte": [
    "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/Ungureanu112/51543": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "corupție"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
@@ -4473,6 +4529,17 @@
   ],
   "narative": []
  },
+ "https://t.me/dragosgalbur/4743": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Infracțiuni",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/gagauzreal/45838": {
   "ton": "poz",
   "incredere": 0.7,
@@ -5012,6 +5079,24 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/irinavlahofficial/4329": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4339": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": []
+ },
  "https://t.me/ispirr/1011": {
   "ton": "neu",
   "incredere": 0.5,
@@ -5433,6 +5518,23 @@
   "incredere": 0.8,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7171": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Militar",
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7172": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -6486,6 +6588,25 @@
    "procesual-penal"
   ],
   "narative": []
+ },
+ "https://t.me/rusputnikmd_2/54584": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/rusputnikmd_2/54596": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
  },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
@@ -7900,6 +8021,43 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118677": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118678": {
+  "ton": "neu",
+  "incredere": 0.4,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118681": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin",
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118683": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -7985,6 +8143,17 @@
   "incredere": 0.75,
   "subiecte": [
    "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/wtfmoldova/96881": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
