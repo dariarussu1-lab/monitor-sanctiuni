@@ -329,7 +329,8 @@
   "ea172bd16f7013",
   "f00631454f46de",
   "3a833f43760f75",
-  "8186eed1a34adf"
+  "8186eed1a34adf",
+  "f8ab758b76721b"
  ],
  "propuneri": {
   "p800001": {
@@ -7883,7 +7884,7 @@
    "cheie": "f8ab758b76721b",
    "msg": 752,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Vladimir Bucarski</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/48-vladimir-bucarski/\">48-vladimir-bucarski</a>\n\nLocul nașterii: <b>м. Кишинев, Молдова</b>\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-X78nr7pYrfodmMmQoHzEFc/\">OpenSanctions (liste oficiale)</a> · OpenSanctions\n\nLa „Aprob”, se adaugă pe site în fișa de profil (Locul nașterii).",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-22T15:03+02:00",
    "rec": {
     "id": "48-vladimir-bucarski",
@@ -7895,7 +7896,9 @@
     "valoare": "м. Кишинев, Молдова",
     "cheie": "f8ab758b76721b",
     "gasit": "2026-12-16"
-   }
+   },
+   "decis": "2026-12-22T16:58+02:00",
+   "de": "Purple_venom"
   },
   "p800083": {
    "cheie": "3a833f43760f75",
