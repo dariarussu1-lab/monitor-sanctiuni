@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 22.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 22.12.2026 22:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@ Actualizat automat: 22.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-22 | telegram (neverificat) | [Alexandr Stoianoglo a avut astăzi o întrevedere cu vechii membri ai Comitetului Executiv al Găgăuziei](https://t.me/nokta_live/57918) | Telegram · Nokta | — |
 | 2026-12-22 | telegram (neverificat) | [Maia Sandu vorbește din nou despre unirea Moldovei cu România. Și ce auzim ca răspuns de la noile autorități ale Găgăuziei? Tăcere!](https://t.me/Mishavlah1978/9650) | Telegram · Михаил Влах | — |
 | 2026-12-22 | telegram (neverificat) | [Comitetul Executiv al Găgăuziei a aprobat proiectul de buget „fără deficit” pentru anul 2027](https://t.me/rusputnikmd_2/54584) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-22 | telegram (neverificat) | [În Găgăuzia vor avea loc manifestări festive cu prilejul celei de-a 32-a aniversări de la înființarea autonomiei.](https://t.me/rusputnikmd_2/54613) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-21 | stire | [Adunarea Populară a Găgăuziei, fără conducător. Președintele interimar, Nicolai Ormanji, și-a anunțat demisia](https://www.anticoruptie.md/ru/post_show/stiri/adunarea-populara-a-gagauziei-fara-conducator-presedintele-interimar-nicolai-ormanji-si-a-anuntat-demisia-ru) | ANTICORUPTIE.MD | — |
 | 2026-12-20 | telegram (neverificat) | [Ce se propune să se schimbe după alegerile din Găgăuzia: liste deschise, restricții pentru primari și interzicerea campaniilor anticipate](https://t.me/nokta_live/57877) | Telegram · Nokta | — |
 | 2026-12-20 | stire | [PREȘEDINTE AL ADUNĂRII POPULARE A GĂGĂUZIEI DEVINE UNUL DINTRE LIDERII „PLATFORMEI 111” PRORUSE, DMITRII KISELEV](http://www.infotag.md/rebellion/336022/) | Infotag | [trade.gov.md](https://trade.gov.md/) |

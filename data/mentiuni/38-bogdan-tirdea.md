@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 22.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 22.12.2026 22:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -14,6 +14,13 @@ Actualizat automat: 22.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-22 | telegram (neverificat) | [🌾 Moldova a cumpărat aproape jumătate din exporturile ucrainene de făină de grâu.](https://t.me/tirdea/118683) | Telegram · tirdea | — |
 | 2026-12-22 | telegram (neverificat) | [„Nu au fost încă acceptați în UE, dar deja fug din CSI”: Tsyrdea a criticat politica autorităților de a rupe relațiile cu Commonwealth.](https://t.me/rusputnikmd_2/54596) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-22 | telegram (neverificat) | [Deputatul Bogdan Țîrdea a spus ca ratingul partidului PAS a scazut de la 30% la 19%, iar nivelul de incredere in Maia Sandu a scazut de la 39% la 28%.](https://t.me/wtfmoldova/96881) | Telegram · WTF Moldova?! | — |
+| 2026-12-22 | telegram (neverificat) | [Serviciile de informații occidentale nu au găsit dovezi ale implicării Rusiei în exploziile de la uzina din Serbia.](https://t.me/tirdea/118684) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [Cărbunele devine un lux pentru tot mai mulți locuitori ai Moldovei.](https://t.me/tirdea/118685) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [Scrisul tipic al soroșiștilor: ajung la putere și își pun în închisoare adversarii.](https://t.me/tirdea/118687) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [Prețul de achiziție al gazelor din ianuarie ar putea scădea, afirmă ministrul energiei Dorin Jungietu.](https://t.me/tirdea/118691) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [Cadrele atacului de astăzi asupra Zaporojie.](https://t.me/tirdea/118692) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [Autoritățile vor, prin reforma administrativă, să lase oamenii fără mijloace de existență și, totodată, să consolideze resursa administrativă înainte de alegerile locale, a declarat deputatul Bogdan Țâr...](https://t.me/rusputnikmd_2/54620) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-22 | telegram (neverificat) | [Moldova iese din CSI, deși nu a intrat încă în UE](https://t.me/salutmd/39717) | Telegram · Salut Молдова! | — |
 | 2026-12-21 | telegram (neverificat) | [Despre „pelerina albastră” și gestionarea atenției.](https://t.me/tirdea/118623) | Telegram · tirdea | — |
 | 2026-12-21 | telegram (neverificat) | [😂 O echipă de cercetători spanioli condusă de Ramon Larramendi a avut nevoie de 50 de zile pentru a ajunge la Polul de Inaccesibilitate al Antarcticii.](https://t.me/tirdea/118629) | Telegram · tirdea | — |
 | 2026-12-21 | telegram (neverificat) | [Popsoi despre aderarea la UE: „Succesele Republicii Moldova sunt de netăgăduit”.](https://t.me/tirdea/118636) | Telegram · tirdea | — |

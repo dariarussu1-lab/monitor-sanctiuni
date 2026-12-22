@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Organizația Evrazia
 
-Actualizat automat: 19.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 22.12.2026 22:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-22 | telegram (neverificat) | [Întâmpinăm în Grădina noastră de iarnă pe copiii din raioanele regiunii Tver! 🎄](https://t.me/alenaarshinova/14041) | Telegram · Алёна Аршинова Z | — |
 | 2026-12-19 | telegram (neverificat) | [❤️ Stimați locuitori, astăzi deschidem Grădina noastră orășenească de iarnă!](https://t.me/alenaarshinova/14018) | Telegram · Алёна Аршинова Z | — |
 | 2026-12-19 | telegram (neverificat) | [❤️ Pe scena noastră mare pentru locuitorii din Tver „Orașul 312”!](https://t.me/alenaarshinova/14023) | Telegram · Алёна Аршинова Z | — |
 | 2026-12-18 | telegram (neverificat) | [Marea Victorie](https://t.me/Pobeda_9_45/2614) | Telegram · Победа 9/45 | — |
