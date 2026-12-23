@@ -8668,6 +8668,27 @@
     "gasit": "2026-12-23"
    },
    "raspuns_la": "801"
+  },
+  "p70008110": {
+   "cheie": "857b17f60c1e87",
+   "msg": 813,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nBiografie (eveniment nou): <b>2025</b> — În vara și toamna anului 2025, Serviciul Fiscal de Stat a înghețat activele și acțiunile deținute de ODK la Topaz, CNPF a intervenit asupra blocajelor din registrul acționarilor, iar Consiliul pentru Examinarea Investițiilor de Importanță pentru Securitatea Statului a respins aprobarea investițiilor și a tranzacțiilor, invocând riscuri la adresa securității naționale.\n📎 Sursa: <a href=\"http://deschide.md/\">deschide.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:29+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "În vara și toamna anului 2025, Serviciul Fiscal de Stat a înghețat activele și acțiunile deținute de ODK la Topaz, CNPF a intervenit asupra blocajelor din registrul acționarilor, iar Consiliul pentru Examinarea Investițiilor de Importanță pentru Securitatea Statului a respins aprobarea investițiilor și a tranzacțiilor, invocând riscuri la adresa securității naționale.",
+    "url": "http://deschide.md/",
+    "titlu_sursa": "deschide.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2025",
+    "text": "În vara și toamna anului 2025, Serviciul Fiscal de Stat a înghețat activele și acțiunile deținute de ODK la Topaz, CNPF a intervenit asupra blocajelor din registrul acționarilor, iar Consiliul pentru Examinarea Investițiilor de Importanță pentru Securitatea Statului a respins aprobarea investițiilor și a tranzacțiilor, invocând riscuri la adresa securității naționale.",
+    "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+    "cheie": "857b17f60c1e87",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "811"
   }
  },
  "verificat_la": {
@@ -8915,7 +8936,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.8808
+  "2026-12": 2.8865
  },
  "deep_jurnal": [
   {
@@ -9217,6 +9238,7 @@
   "790",
   "791",
   "799",
-  "801"
+  "801",
+  "811"
  ]
 }
