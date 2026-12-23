@@ -335,7 +335,8 @@
   "b749de92c67643",
   "e64286722edeea",
   "c5b461e954b4f4",
-  "e3cccc6287f150"
+  "e3cccc6287f150",
+  "cfd6f1b2048cd2"
  ],
  "propuneri": {
   "p800001": {
@@ -8358,7 +8359,7 @@
    "cheie": "cfd6f1b2048cd2",
    "msg": 789,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nBiografie (eveniment nou): <b>24.11.2021</b> — Airrock Solutions SRL este înregistrată, cu Ivan Melnicov ca fondator (100%) și administrator.\n📎 Sursa: <a href=\"https://infobiz.md/en/company/advanced?name=MELNICOV%20IVAN\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:26+02:00",
    "rec": {
     "camp": "eveniment",
@@ -8373,7 +8374,9 @@
     "cheie": "cfd6f1b2048cd2",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "783"
+   "raspuns_la": "783",
+   "decis": "2026-12-23T08:31+02:00",
+   "de": "Purple_venom"
   },
   "p70007910": {
    "cheie": "ca1ebb65e29d65",
