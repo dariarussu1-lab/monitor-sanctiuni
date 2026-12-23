@@ -355,7 +355,8 @@
   "79088cba136de2",
   "27d5a1cdbea105",
   "857b17f60c1e87",
-  "04f06307a5386a"
+  "04f06307a5386a",
+  "5270f1f0cbb2a4"
  ],
  "propuneri": {
   "p800001": {
@@ -8859,7 +8860,7 @@
    "cheie": "5270f1f0cbb2a4",
    "msg": 818,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Partidul Regiunilor din Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O27-partidul-regiunilor-din-moldova/\">O27-partidul-regiunilor-din-moldova</a>\n\nSiglă: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în sigla organizației de pe site.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:44+02:00",
    "rec": {
     "camp": "sigla",
@@ -8873,7 +8874,9 @@
     "cheie": "5270f1f0cbb2a4",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "817"
+   "raspuns_la": "817",
+   "decis": "2026-12-23T08:45+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
