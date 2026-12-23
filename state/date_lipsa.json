@@ -340,7 +340,8 @@
   "fb99ebd7d7d976",
   "d1a8e0874648ee",
   "567431d5e13a83",
-  "5a3c14161f4498"
+  "5a3c14161f4498",
+  "087ba7139e5599"
  ],
  "propuneri": {
   "p800001": {
@@ -8497,7 +8498,7 @@
    "cheie": "087ba7139e5599",
    "msg": 798,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Partidul Regiunilor din Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O27-partidul-regiunilor-din-moldova/\">O27-partidul-regiunilor-din-moldova</a>\n\nSursă nouă: <a href=\"https://ro.wikipedia.org/wiki/Partidul_Regiunilor_din_Moldova\">https://ro.wikipedia.org/wiki/Partidul_Regiunilor_din_Moldova</a>\n📎 Sursa: <a href=\"https://ro.wikipedia.org/wiki/Partidul_Regiunilor_din_Moldova\">ro.wikipedia.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:27+02:00",
    "rec": {
     "camp": "sursa",
@@ -8510,7 +8511,9 @@
     "cheie": "087ba7139e5599",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "791"
+   "raspuns_la": "791",
+   "decis": "2026-12-23T08:31+02:00",
+   "de": "Purple_venom"
   },
   "p70007990": {
    "cheie": "a983b3cae80f49",
