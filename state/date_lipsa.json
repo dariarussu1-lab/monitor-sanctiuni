@@ -352,7 +352,8 @@
   "e6a84e9ef83cf7",
   "f12a8ffa0f08b6",
   "bd9b46de3b415b",
-  "79088cba136de2"
+  "79088cba136de2",
+  "27d5a1cdbea105"
  ],
  "propuneri": {
   "p800001": {
@@ -8783,7 +8784,7 @@
    "cheie": "27d5a1cdbea105",
    "msg": 814,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nBiografie (eveniment nou): <b>12.2023</b> — Uzina Topaz și Inna Linnic au fost incluse pe lista de sancțiuni a Ucrainei.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:29+02:00",
    "rec": {
     "camp": "eveniment",
@@ -8798,7 +8799,9 @@
     "cheie": "27d5a1cdbea105",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "810"
+   "raspuns_la": "810",
+   "decis": "2026-12-23T08:33+02:00",
+   "de": "Purple_venom"
   },
   "p70008102": {
    "cheie": "79088cba136de2",
