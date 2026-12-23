@@ -342,7 +342,8 @@
   "567431d5e13a83",
   "5a3c14161f4498",
   "087ba7139e5599",
-  "8ef6db566ea356"
+  "8ef6db566ea356",
+  "9dae8d669c3ece"
  ],
  "propuneri": {
   "p800001": {
@@ -8562,7 +8563,7 @@
    "cheie": "9dae8d669c3ece",
    "msg": 803,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nÎnființare: <b>1978</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:28+02:00",
    "rec": {
     "camp": "infiintare",
@@ -8575,7 +8576,9 @@
     "cheie": "9dae8d669c3ece",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "801"
+   "raspuns_la": "801",
+   "decis": "2026-12-23T08:31+02:00",
+   "de": "Purple_venom"
   },
   "p70008012": {
    "cheie": "19e6d3ec8f3a90",
