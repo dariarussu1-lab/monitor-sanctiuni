@@ -336,7 +336,8 @@
   "e64286722edeea",
   "c5b461e954b4f4",
   "e3cccc6287f150",
-  "cfd6f1b2048cd2"
+  "cfd6f1b2048cd2",
+  "fb99ebd7d7d976"
  ],
  "propuneri": {
   "p800001": {
@@ -8338,7 +8339,7 @@
    "cheie": "fb99ebd7d7d976",
    "msg": 788,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nBiografie (eveniment nou): <b>07.08.2024</b> — Activitatea Airrock Solutions SRL este suspendată de autoritățile din Republica Moldova.\n📎 Sursa: <a href=\"https://infobiz.md/en/company/advanced?name=MELNICOV%20IVAN\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:26+02:00",
    "rec": {
     "camp": "eveniment",
@@ -8353,7 +8354,9 @@
     "cheie": "fb99ebd7d7d976",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "783"
+   "raspuns_la": "783",
+   "decis": "2026-12-23T08:31+02:00",
+   "de": "Purple_venom"
   },
   "p70007833": {
    "cheie": "cfd6f1b2048cd2",
