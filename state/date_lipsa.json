@@ -345,7 +345,8 @@
   "8ef6db566ea356",
   "9dae8d669c3ece",
   "19e6d3ec8f3a90",
-  "a983b3cae80f49"
+  "a983b3cae80f49",
+  "161e86009c760c"
  ],
  "propuneri": {
   "p800001": {
@@ -8612,7 +8613,7 @@
    "cheie": "161e86009c760c",
    "msg": 805,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nBiografie (eveniment nou): <b>16.08.1995</b> — Întreprinderea este înregistrată oficial ca societate pe acțiuni de tip deschis, cu capital majoritar de stat.\n📎 Sursa: <a href=\"https://infobiz.md/10026\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:28+02:00",
    "rec": {
     "camp": "eveniment",
@@ -8627,7 +8628,9 @@
     "cheie": "161e86009c760c",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "801"
+   "raspuns_la": "801",
+   "decis": "2026-12-23T08:32+02:00",
+   "de": "Purple_venom"
   },
   "p70008014": {
    "cheie": "91361b9c1e1780",
