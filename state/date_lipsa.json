@@ -334,7 +334,8 @@
   "6eb73539a3a837",
   "b749de92c67643",
   "e64286722edeea",
-  "c5b461e954b4f4"
+  "c5b461e954b4f4",
+  "e3cccc6287f150"
  ],
  "propuneri": {
   "p800001": {
@@ -8292,7 +8293,7 @@
    "cheie": "e3cccc6287f150",
    "msg": 785,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nÎnregistrare (IDNO, nr. registru): <b>24.11.2021</b>\n📎 Sursa: <a href=\"https://infobiz.md/en/company/advanced?name=MELNICOV%20IVAN\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:26+02:00",
    "rec": {
     "camp": "inregistrare",
@@ -8305,7 +8306,9 @@
     "cheie": "e3cccc6287f150",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "783"
+   "raspuns_la": "783",
+   "decis": "2026-12-23T08:31+02:00",
+   "de": "Purple_venom"
   },
   "p70007831": {
    "cheie": "e64286722edeea",
