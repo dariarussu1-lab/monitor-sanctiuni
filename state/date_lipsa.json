@@ -8484,6 +8484,26 @@
     "gasit": "2026-12-23"
    },
    "raspuns_la": "791"
+  },
+  "p70007990": {
+   "cheie": "a983b3cae80f49",
+   "msg": 800,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nSiglă: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în sigla organizației de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:28+02:00",
+   "rec": {
+    "camp": "sigla",
+    "valoare": "fotografie trimisă",
+    "fisier": "state/primite/O28-intreprinderea-mixta-uzina-topaz-s-a-799.jpg",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+    "cheie": "a983b3cae80f49",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "799"
   }
  },
  "verificat_la": {
@@ -9031,6 +9051,7 @@
   "784",
   "783",
   "790",
-  "791"
+  "791",
+  "799"
  ]
 }
