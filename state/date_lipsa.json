@@ -337,7 +337,8 @@
   "c5b461e954b4f4",
   "e3cccc6287f150",
   "cfd6f1b2048cd2",
-  "fb99ebd7d7d976"
+  "fb99ebd7d7d976",
+  "d1a8e0874648ee"
  ],
  "propuneri": {
   "p800001": {
@@ -8427,7 +8428,7 @@
    "cheie": "d1a8e0874648ee",
    "msg": 795,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Partidul Regiunilor din Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O27-partidul-regiunilor-din-moldova/\">O27-partidul-regiunilor-din-moldova</a>\n\nBiografie (eveniment nou): <b>17.04.2025</b> — Judecătoria Bălți a dispus dizolvarea partidului la cererea Ministerului Justiției (dosar nr. 2-25043267-09-2-01042025).\n📎 Sursa: <a href=\"https://www.justice.gov.md/ro/content/partidul-regiunilor-din-moldova-ar-putea-fi-dizolvat\">www.justice.gov.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:27+02:00",
    "rec": {
     "camp": "eveniment",
@@ -8442,7 +8443,9 @@
     "cheie": "d1a8e0874648ee",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "791"
+   "raspuns_la": "791",
+   "decis": "2026-12-23T08:31+02:00",
+   "de": "Purple_venom"
   },
   "p70007913": {
    "cheie": "567431d5e13a83",
