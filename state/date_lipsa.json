@@ -354,7 +354,8 @@
   "bd9b46de3b415b",
   "79088cba136de2",
   "27d5a1cdbea105",
-  "857b17f60c1e87"
+  "857b17f60c1e87",
+  "04f06307a5386a"
  ],
  "propuneri": {
   "p800001": {
@@ -8834,7 +8835,7 @@
    "cheie": "04f06307a5386a",
    "msg": 816,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nBiografie (eveniment nou): <b>25.02.2025</b> — Curtea de Apel Chișinău a anulat procedura de insolvabilitate a Uzinei Topaz.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:29+02:00",
    "rec": {
     "camp": "eveniment",
@@ -8849,7 +8850,9 @@
     "cheie": "04f06307a5386a",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "810"
+   "raspuns_la": "810",
+   "decis": "2026-12-23T08:33+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
