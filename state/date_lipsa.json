@@ -338,7 +338,8 @@
   "e3cccc6287f150",
   "cfd6f1b2048cd2",
   "fb99ebd7d7d976",
-  "d1a8e0874648ee"
+  "d1a8e0874648ee",
+  "567431d5e13a83"
  ],
  "propuneri": {
   "p800001": {
@@ -8451,7 +8452,7 @@
    "cheie": "567431d5e13a83",
    "msg": 796,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Partidul Regiunilor din Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O27-partidul-regiunilor-din-moldova/\">O27-partidul-regiunilor-din-moldova</a>\n\nBiografie (eveniment nou): <b>14.06.2021</b> — Sigla partidului a fost înregistrată ca simbol electoral prin Hotărârea CEC nr. 4990.\n📎 Sursa: <a href=\"http://www.legis.md/UserFiles/Image/RO/2021/mo168-174md/an2_4990.docx\">www.legis.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:27+02:00",
    "rec": {
     "camp": "eveniment",
@@ -8466,7 +8467,9 @@
     "cheie": "567431d5e13a83",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "791"
+   "raspuns_la": "791",
+   "decis": "2026-12-23T08:31+02:00",
+   "de": "Purple_venom"
   },
   "p70007914": {
    "cheie": "5a3c14161f4498",
