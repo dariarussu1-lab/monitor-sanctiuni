@@ -1,24 +1,5 @@
 {
- "coada": [
-  {
-   "id": "51-pavel-gavrilov",
-   "sursa_tip": "OpenSanctions",
-   "url": "https://www.president.gov.ua/documents/5492015-19437",
-   "titlu_sursa": "Ucraina (CNSA) — lista oficială",
-   "verificat": true,
-   "camp": "regim",
-   "valoare": "Ucraina (CNSA)",
-   "data": "16.09.2015",
-   "sursa2": "https://www.opensanctions.org/entities/ua-nsdc-27409-gavrilov-pavlo/",
-   "regimuri": [
-    "Ucraina (CNSA)"
-   ],
-   "surse_extra": [],
-   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (549/2015), 16.09.2015. Motivările aparțin autorităților care au sancționat.",
-   "cheie": "6b927d53a701e9",
-   "gasit": "2026-12-17"
-  }
- ],
+ "coada": [],
  "respinse": [
   "844a83bdee5a3d",
   "0727d9fbdf97ab",
@@ -8928,6 +8909,31 @@
    "decis": "2026-12-23T08:46+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p800086": {
+   "cheie": "6b927d53a701e9",
+   "msg": 824,
+   "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Pavel Gavrilov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-pavel-gavrilov/\">51-pavel-gavrilov</a>\n\nRegim de sancțiuni lipsă: <b>16.09.2015</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (549/2015), 16.09.2015. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/5492015-19437\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/ua-nsdc-27409-gavrilov-pavlo/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T15:03+02:00",
+   "rec": {
+    "id": "51-pavel-gavrilov",
+    "sursa_tip": "OpenSanctions",
+    "url": "https://www.president.gov.ua/documents/5492015-19437",
+    "titlu_sursa": "Ucraina (CNSA) — lista oficială",
+    "verificat": true,
+    "camp": "regim",
+    "valoare": "Ucraina (CNSA)",
+    "data": "16.09.2015",
+    "sursa2": "https://www.opensanctions.org/entities/ua-nsdc-27409-gavrilov-pavlo/",
+    "regimuri": [
+     "Ucraina (CNSA)"
+    ],
+    "surse_extra": [],
+    "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (549/2015), 16.09.2015. Motivările aparțin autorităților care au sancționat.",
+    "cheie": "6b927d53a701e9",
+    "gasit": "2026-12-17"
+   }
   }
  },
  "verificat_la": {
@@ -9011,10 +9017,11 @@
    "wikidata": "2026-12-22"
   },
   "O24-aerostage-services-s-r-l": {
-   "wikidata": "2026-12-22"
+   "wikidata": "2026-12-22",
+   "web": "2026-12-23"
   },
   "O25-max-jet-service-srl": {
-   "wikidata": "2026-12-17"
+   "wikidata": "2026-12-23"
   },
   "O26-airrock-solutions-srl": {
    "wikidata": "2026-12-22"
@@ -9049,7 +9056,7 @@
    "wikidata": "2026-12-17"
   },
   "O30-rtr-moldova": {
-   "wikidata": "2026-12-18"
+   "wikidata": "2026-12-23"
   },
   "44-inna-linnik": {
    "wikidata": "2026-12-17",
@@ -9062,25 +9069,25 @@
    "wikidata": "2026-12-22"
   },
   "O20-sync-solution": {
-   "wikidata": "2026-12-18"
+   "wikidata": "2026-12-23"
   },
   "O23-organizatia-autonoma-necomerciala-centru": {
-   "wikidata": "2026-12-18"
+   "wikidata": "2026-12-23"
   },
   "O27-partidul-regiunilor-din-moldova": {
-   "wikidata": "2026-12-18"
+   "wikidata": "2026-12-23"
   },
   "O28-intreprinderea-mixta-uzina-topaz-s-a": {
    "wikidata": "2026-12-18"
   },
   "O29-thermex-mld-s-r-l": {
-   "wikidata": "2026-12-18"
+   "wikidata": "2026-12-23"
   },
   "02-arina-corsicova": {
-   "wikidata": "2026-12-18"
+   "wikidata": "2026-12-23"
   },
   "08-mihail-vlah": {
-   "wikidata": "2026-12-18"
+   "wikidata": "2026-12-23"
   },
   "11-dmitri-buimistru": {
    "wikidata": "2026-12-12"
@@ -9089,16 +9096,16 @@
    "wikidata": "2026-12-13"
   },
   "37-ion-mahu": {
-   "wikidata": "2026-12-18"
+   "wikidata": "2026-12-23"
   },
   "43-artem-kramarenko": {
-   "wikidata": "2026-12-18"
+   "wikidata": "2026-12-23"
   },
   "O01-partidul-sor": {
-   "wikidata": "2026-12-18"
+   "wikidata": "2026-12-23"
   },
   "O02-adunarea-populara-gagauzia": {
-   "wikidata": "2026-12-18"
+   "wikidata": "2026-12-23"
   },
   "O04-evrazia": {
    "wikidata": "2026-12-19"
@@ -9175,7 +9182,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.8918
+  "2026-12": 3.0102
  },
  "deep_jurnal": [
   {
@@ -9247,11 +9254,16 @@
    "zi": "2026-12-22",
    "id": "O22-best-way-tanker-corp",
    "gasiri": 1
+  },
+  {
+   "zi": "2026-12-23",
+   "id": "O24-aerostage-services-s-r-l",
+   "gasiri": 0
   }
  ],
- "n": 800085,
- "ultima_rulare": "2026-12-22T15:03+02:00",
- "nota_zi": "2026-12-22",
+ "n": 800086,
+ "ultima_rulare": "2026-12-23T15:03+02:00",
+ "nota_zi": "2026-12-23",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -9392,6 +9404,18 @@
   "758": {
    "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
    "zi": "2026-12-22"
+  },
+  "825": {
+   "id": "O29-thermex-mld-s-r-l",
+   "zi": "2026-12-23"
+  },
+  "826": {
+   "id": "O30-rtr-moldova",
+   "zi": "2026-12-23"
+  },
+  "827": {
+   "id": "O32-societatea-pe-actiuni-de-tip-deschis-tir",
+   "zi": "2026-12-23"
   }
  },
  "raspunsuri": [
