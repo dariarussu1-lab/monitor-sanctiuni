@@ -333,7 +333,8 @@
   "f8ab758b76721b",
   "6eb73539a3a837",
   "b749de92c67643",
-  "e64286722edeea"
+  "e64286722edeea",
+  "c5b461e954b4f4"
  ],
  "propuneri": {
   "p800001": {
@@ -8268,7 +8269,7 @@
    "cheie": "c5b461e954b4f4",
    "msg": 787,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nSiglă: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în sigla organizației de pe site.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:26+02:00",
    "rec": {
     "camp": "sigla",
@@ -8282,7 +8283,9 @@
     "cheie": "c5b461e954b4f4",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "784"
+   "raspuns_la": "784",
+   "decis": "2026-12-23T08:31+02:00",
+   "de": "Purple_venom"
   },
   "p70007830": {
    "cheie": "e3cccc6287f150",
