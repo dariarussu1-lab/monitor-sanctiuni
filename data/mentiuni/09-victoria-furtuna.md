@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 19.12.2026 17:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 23.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-23 | telegram (neverificat) | [❌ Sandu retrage cetățenia pentru „nerecunoașterea Moldovei”. Oponenții cer aplicarea acelorași criterii și în cazul președintei](https://t.me/canal5_md/64733) | Telegram · Canal5 | — |
 | 2026-12-19 | telegram (neverificat) | [💖 DE SFÎNTUL NICOLAE, SĂ FIM MAI BUNI! 🇲🇩](https://t.me/Victoria_Furtuna/2236) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-19 | telegram (neverificat) | [Podurile pe care le ard astăzi, mâine vor trebui reconstruite — Victoria Furtună despre ideile guvernului Moldovei de introducere a regimului de vize cu Rusia și Belarus.](https://t.me/rusputnikmd_2/54320) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-19 | stire | [CNA va examina sesizarea Victoriei Furtună privind utilizarea fondurilor USAID](https://stiri.md/article/politica/cna-va-examina-sesizarea-victoriei-furtuna-privind-utilizarea-fondurilor-usaid) | Stiri.md | — |

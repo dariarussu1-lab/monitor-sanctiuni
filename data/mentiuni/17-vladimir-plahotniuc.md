@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 22.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 23.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-23 | telegram (neverificat) | [✍️ Ieri OBSERVATORUL nu a postat nimic. A fost un protest împotriva abuzurilor care se întreprind împotriva vocilor incomode. O zi fără OBSERVATORUL.](https://t.me/observatorul/17797) | Telegram · Observatorul | — |
 | 2026-12-22 | stire | [Plahotniuc – după gratii, Leancă – dat în căutare, Dodon](https://newsmaker.md/ro/plahotniuc-dup%c4%83-gratii-leanc%c4%83-dat-%c3%aen-c%c4%83utare-dodon-%c3%aenc%c4%83-judecat-bilan%c8%9bul-marilor-dosare-penale-din-2026) | NewsMaker | — |
 | 2026-12-21 | telegram (neverificat) | [Filat, despre o posibilă eliberare a lui Plahotniuc: „Omul ăsta nu mai provoacă emoții”](https://t.me/rodicacravcenco7zile/5600) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-21 | stire | [Judecătorul Vitalie Budeci, care a examinat dosare pe Tauber și Plahotniuc, își pierde definitiv fotoliul: CSJ i-a respins contestația împotriva deciziei CSM de nepromovare a evaluării](https://unimedia.info/ro/news/09b52bc0618aaa44/judecatorul-vitalie-budeci-care-a-examinat-dosare-pe-tauber-si-plahotniuc-isi-pierde-definitiv-fotoliul-csj-i-a-respins-contestatia-impotriva-deciziei-csm-de-nepromovare-a-evaluarii) | Unimedia | — |

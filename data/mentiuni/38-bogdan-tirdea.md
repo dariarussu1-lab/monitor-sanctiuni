@@ -1,9 +1,16 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 22.12.2026 22:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 23.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-23 | telegram (neverificat) | [Trump s-a întâlnit pentru prima dată cu noul premier al Israelului, Gadi Eisenkot.](https://t.me/tirdea/118702) | Telegram · tirdea | — |
+| 2026-12-23 | telegram (neverificat) | [🔔 🆒 ❌ Premierul Israelului, Gadi Eizenkot, a declarat că armata își va continua operațiunile în Cisiordania, în Gaza, în Liban și în Siria, chiar dacă Consiliul Păcii, sprijinit de SUA, va cere încetarea acestora…](https://t.me/tirdea/118704) | Telegram · tirdea | — |
+| 2026-12-23 | telegram (neverificat) | [🎄 Elevii liceului din capitală numit după Berezovski i-au felicitat pe deputații Parlamentului cu sărbătorile care vin, interpretând colinde de Crăciun.](https://t.me/tirdea/118707) | Telegram · tirdea | — |
+| 2026-12-23 | telegram (neverificat) | [Guvernul a prelungit din nou regimul de sporită pregătire în sectorul energetic pentru 30 de zile.](https://t.me/tirdea/118710) | Telegram · tirdea | — |
+| 2026-12-23 | telegram (neverificat) | [Sandu l-a decorat pe șefa CEC, pe care opoziția a cerut să fie trasă la răspundere penală! 🔥](https://t.me/tirdea/118719) | Telegram · tirdea | — |
+| 2026-12-23 | telegram (neverificat) | [PSRM cere convocarea ministrului de Externe al Moldovei în Parlament în legătură cu presupusa participare a țării noastre la mecanismul european de mobilitate militară, cunoscut drept „Schengenul militar”.](https://t.me/rusputnikmd_2/54676) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-23 | telegram (neverificat) | [Deputatul PSRM Bogdan Cârdea: sub pretextul reformei economice se pregătește o vânzare masivă a proprietății de stat](https://t.me/wtfmoldova/96942) | Telegram · WTF Moldova?! | — |
 | 2026-12-22 | telegram (neverificat) | [Există putere în calm. 😳 😄](https://t.me/tirdea/118665) | Telegram · tirdea | — |
 | 2026-12-22 | telegram (neverificat) | [🔔 🆒 ❌ Feministe pe jumătate goale au întrerupt transmiterea în direct a unui program în Germania](https://t.me/tirdea/118667) | Telegram · tirdea | — |
 | 2026-12-22 | telegram (neverificat) | [În Moldova a fost deschis un canal de migrație ilegală în România: trei cetățeni ai Nepalului au fost reținuți.](https://t.me/tirdea/118672) | Telegram · tirdea | — |

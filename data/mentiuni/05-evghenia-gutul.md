@@ -1,10 +1,12 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 23.12.2026 07:18. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 23.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-23 | telegram (neverificat) | [Dragi locuitori ai Găgăuziei!](https://t.me/Mishavlah1978/9651) | Telegram · Михаил Влах | — |
+| 2026-12-23 | stire | [Găgăuzia marchează 32 de ani de autonomie: concert festiv și felicitări din partea lui Stoianoglo, Kiseleva și Guțul](https://nokta.md/gagauziya-otmechaet-32-god-avtonomii-prazdnichnyj-kontsert-i-pozdravleniya-stoyanoglo-kiseeva-i-gutsul/) | Nokta.md | — |
+| 2026-12-23 | telegram (neverificat) | [❤️ Evghenia Guțul: „Vom depăși încercările și vom apăra drepturile Gagauz Yeri”](https://t.me/mirgagauzia/23771) | Telegram · Мир Гагаузии | — |
 | 2026-12-19 | telegram (neverificat) | [Fostul candidat la funcția de bașcan al Găgăuziei, Petr Vlah, a susținut majoritatea formată în Adunarea Populară.](https://t.me/rusputnikmd_2/54330) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-18 | telegram (neverificat) | [👉 – V-ați exprimat despre Guțul, dar și Stoianoglo are dosare penale.](https://t.me/realmorarinews/29644) | Telegram · Morari.news | — |
 | 2026-12-18 | telegram (neverificat) | [🛡 Armata Națională va fi dotată cu sisteme de apărare antiaeriană cu rază scurtă SAAB. A fost semnat „primul contract de achiziție a unui asemenea sistem”](https://t.me/Redactia_MD/24775) | Telegram · Redactia.md | — |
