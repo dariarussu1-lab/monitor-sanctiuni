@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 22.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 23.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-23 | telegram (neverificat) | [32 de ani de la înființarea Autonomiei Găgăuzе a fost o reușită a întregii Moldove. Sunt convinsă că ne așteaptă încă multe succese comune. Această convingere mi-o insuflă oamenii din Găgăuzia, hărnicia lor…](https://t.me/irinavlahofficial/4340) | Telegram · Irina Vlah | — |
+| 2026-12-23 | telegram (neverificat) | [Ziua înființării Găgăuziei — prilej de reflecție asupra a ceea ce poate oferi autonomia țării noastre. Investiții mari din statele turcice, noi piețe, experiență a multilingvismului, spirit antreprenorial…](https://t.me/irinavlahofficial/4351) | Telegram · Irina Vlah | — |
 | 2026-12-22 | telegram (neverificat) | [Întâlnire cu echipa și oamenii care împărtășesc aceleași valori în cadrul INIMA MOLDOVEI, la Ocnița. Am discutat despre viitorul satelor noastre, despre problemele care îi preocupă…](https://t.me/irinavlahofficial/4329) | Telegram · Irina Vlah | — |
 | 2026-12-22 | telegram (neverificat) | [O întâlnire amplă la Ocnița. Una dintre principalele preocupări ale locuitorilor raionului este modul în care desființarea primăriilor le va afecta viața. Am discutat despre iniția…](https://t.me/irinavlahofficial/4339) | Telegram · Irina Vlah | — |
 | 2026-12-21 | telegram (neverificat) | [Vlad Filat explică de ce a propus-o pe Irina Vlah drept posibil candidat unic al opoziției la prezidențiale: „M-a impresionat tenacitatea și capacitatea de muncă”](https://t.me/rodicacravcenco7zile/5606) | Telegram · Rodica Cravcenco (7zile) | — |
