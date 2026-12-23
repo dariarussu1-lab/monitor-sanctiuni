@@ -8282,6 +8282,88 @@
     "gasit": "2026-12-23"
    },
    "raspuns_la": "784"
+  },
+  "p70007830": {
+   "cheie": "e3cccc6287f150",
+   "msg": 785,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nÎnregistrare (IDNO, nr. registru): <b>24.11.2021</b>\n📎 Sursa: <a href=\"https://infobiz.md/en/company/advanced?name=MELNICOV%20IVAN\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:26+02:00",
+   "rec": {
+    "camp": "inregistrare",
+    "valoare": "24.11.2021",
+    "url": "https://infobiz.md/en/company/advanced?name=MELNICOV%20IVAN",
+    "titlu_sursa": "infobiz.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O26-airrock-solutions-srl",
+    "cheie": "e3cccc6287f150",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "783"
+  },
+  "p70007831": {
+   "cheie": "e64286722edeea",
+   "msg": 786,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nBiografie (eveniment nou): <b>12.06.2024</b> — Societatea Airrock Solutions SRL este sancționată de SUA (OFAC).\n📎 Sursa: <a href=\"https://infobiz.md/en/company/advanced?name=MELNICOV%20IVAN\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:26+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Societatea Airrock Solutions SRL este sancționată de SUA (OFAC).",
+    "url": "https://infobiz.md/en/company/advanced?name=MELNICOV%20IVAN",
+    "titlu_sursa": "infobiz.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "12.06.2024",
+    "text": "Societatea Airrock Solutions SRL este sancționată de SUA (OFAC).",
+    "id": "O26-airrock-solutions-srl",
+    "cheie": "e64286722edeea",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "783"
+  },
+  "p70007832": {
+   "cheie": "fb99ebd7d7d976",
+   "msg": 788,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nBiografie (eveniment nou): <b>07.08.2024</b> — Activitatea Airrock Solutions SRL este suspendată de autoritățile din Republica Moldova.\n📎 Sursa: <a href=\"https://infobiz.md/en/company/advanced?name=MELNICOV%20IVAN\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:26+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Activitatea Airrock Solutions SRL este suspendată de autoritățile din Republica Moldova.",
+    "url": "https://infobiz.md/en/company/advanced?name=MELNICOV%20IVAN",
+    "titlu_sursa": "infobiz.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "07.08.2024",
+    "text": "Activitatea Airrock Solutions SRL este suspendată de autoritățile din Republica Moldova.",
+    "id": "O26-airrock-solutions-srl",
+    "cheie": "fb99ebd7d7d976",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "783"
+  },
+  "p70007833": {
+   "cheie": "cfd6f1b2048cd2",
+   "msg": 789,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nBiografie (eveniment nou): <b>24.11.2021</b> — Airrock Solutions SRL este înregistrată, cu Ivan Melnicov ca fondator (100%) și administrator.\n📎 Sursa: <a href=\"https://infobiz.md/en/company/advanced?name=MELNICOV%20IVAN\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:26+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Airrock Solutions SRL este înregistrată, cu Ivan Melnicov ca fondator (100%) și administrator.",
+    "url": "https://infobiz.md/en/company/advanced?name=MELNICOV%20IVAN",
+    "titlu_sursa": "infobiz.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "24.11.2021",
+    "text": "Airrock Solutions SRL este înregistrată, cu Ivan Melnicov ca fondator (100%) și administrator.",
+    "id": "O26-airrock-solutions-srl",
+    "cheie": "cfd6f1b2048cd2",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "783"
   }
  },
  "verificat_la": {
@@ -8529,7 +8611,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.8446
+  "2026-12": 2.8525
  },
  "deep_jurnal": [
   {
@@ -8826,6 +8908,7 @@
   "744",
   "767",
   "776",
-  "784"
+  "784",
+  "783"
  ]
 }
