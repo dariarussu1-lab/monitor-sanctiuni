@@ -351,7 +351,8 @@
   "f8db99ded47c4f",
   "e6a84e9ef83cf7",
   "f12a8ffa0f08b6",
-  "bd9b46de3b415b"
+  "bd9b46de3b415b",
+  "79088cba136de2"
  ],
  "propuneri": {
   "p800001": {
@@ -8803,7 +8804,7 @@
    "cheie": "79088cba136de2",
    "msg": 815,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nBiografie (eveniment nou): <b>08.02.2024</b> — Judecătoria Chișinău a deschis procedura de insolvabilitate a Uzinei Topaz, la cererea CPD-Industrial Grup S.R.L.; Veaceslav Stejar a fost desemnat administrator provizoriu.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:29+02:00",
    "rec": {
     "camp": "eveniment",
@@ -8818,7 +8819,9 @@
     "cheie": "79088cba136de2",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "810"
+   "raspuns_la": "810",
+   "decis": "2026-12-23T08:33+02:00",
+   "de": "Purple_venom"
   },
   "p70008103": {
    "cheie": "04f06307a5386a",
