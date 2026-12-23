@@ -332,7 +332,8 @@
   "8186eed1a34adf",
   "f8ab758b76721b",
   "6eb73539a3a837",
-  "b749de92c67643"
+  "b749de92c67643",
+  "e64286722edeea"
  ],
  "propuneri": {
   "p800001": {
@@ -8306,7 +8307,7 @@
    "cheie": "e64286722edeea",
    "msg": 786,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nBiografie (eveniment nou): <b>12.06.2024</b> — Societatea Airrock Solutions SRL este sancționată de SUA (OFAC).\n📎 Sursa: <a href=\"https://infobiz.md/en/company/advanced?name=MELNICOV%20IVAN\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T08:26+02:00",
    "rec": {
     "camp": "eveniment",
@@ -8321,7 +8322,9 @@
     "cheie": "e64286722edeea",
     "gasit": "2026-12-23"
    },
-   "raspuns_la": "783"
+   "raspuns_la": "783",
+   "decis": "2026-12-23T08:31+02:00",
+   "de": "Purple_venom"
   },
   "p70007832": {
    "cheie": "fb99ebd7d7d976",
