@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 23.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 23.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-23 | telegram (neverificat) | [📱 Ai primit azi un SMS ciudat?](https://t.me/CAVCALIUC/5271) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-23 | telegram (neverificat) | [AVERTIZARE. În prag de sărbători, unii consumatori de gaze naturale primesc mesaje de avertizare din partea Energocom, prin care sunt informați că riscă deconectarea de la rețea da…](https://t.me/CAVCALIUC/5273) | Telegram · Lider PACE G.CAVCALIUC | — |
+| 2026-12-23 | telegram (neverificat) | [📉 Coinbase își reduce drastic prognoza pentru stablecoinuri, traderii crypto descoperă noi oportunități pe piețele de acțiuni, aur și petrol, iar Bitcoin se confruntă cu riscul cua…](https://t.me/CAVCALIUC/5277) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-22 | telegram (neverificat) | [Am intrat în posesia unor informații alarmante, care ridică mari semne de întrebare privind relațiile de cumătrism și protecționism din cadrul Poliției Republicii Moldova.](https://t.me/dragosgalbur/4743) | Telegram · Dragoș Galbur | PNM | — |
 | 2026-12-21 | telegram (neverificat) | [☕ Azi în lumea fraudelor · Today · Сегодня](https://t.me/CAVCALIUC/5268) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-21 | telegram (neverificat) | [🤖 OpenAI a oprit un model experimental după ce agenții AI și-au creat o „fiică” și au organizat o „nuntă” virtuală](https://t.me/CAVCALIUC/5269) | Telegram · Lider PACE G.CAVCALIUC | — |

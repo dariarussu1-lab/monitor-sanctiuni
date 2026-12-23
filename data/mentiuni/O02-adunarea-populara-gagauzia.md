@@ -1,11 +1,14 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 23.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 23.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-23 | telegram (neverificat) | [Kiseev a cerut autorităților din Găgăuzia să renunțe la conflictele interne și să se unească](https://t.me/rusputnikmd_2/54675) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-23 | telegram (neverificat) | [❤️ Astăzi Autonomiei Găgăuze i-au fost împliniți 32 de ani](https://t.me/mirgagauzia/23775) | Telegram · Мир Гагаузии | — |
+| 2026-12-23 | telegram (neverificat) | [Pe 23 decembrie, președintele Maia Sandu a felicitat poporul găgăuzi cu ocazia împlinirii a 32 de ani de la adoptarea legii „Cu privire la statutul juridic special al Găgăuziei”. În felicitările sale atât în ​​limba rusă, cât și în limba de stat...](https://t.me/newsmakerlive/75807) | Telegram · NewsMaker | — |
+| 2026-12-23 | telegram (neverificat) | [Kiseev: Autonomia găgăuză a demonstrat că nu toată puterea din Moldova trebuie concentrată la Chișinău.](https://t.me/rusputnikmd_2/54719) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-23 | telegram (neverificat) | [🇷🇺 🇲🇩 Посольство РФ в Молдове: "Особый статус Гагаузии](https://t.me/rusputnikmd_2/54722) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-22 | stire | [Cum au împărțit puterea Șor și Dodon în Adunarea Populară din Găgăuzia](https://nokta.md/tajnyj-sgovor-shora-i-dodona-chto-skryli-ot-gagauzii-nokta-live-text/) | Nokta.md | — |
 | 2026-12-22 | telegram (neverificat) | [Alexandr Stoianoglo a avut astăzi o întrevedere cu vechii membri ai Comitetului Executiv al Găgăuziei](https://t.me/nokta_live/57918) | Telegram · Nokta | — |
 | 2026-12-22 | telegram (neverificat) | [Maia Sandu vorbește din nou despre unirea Moldovei cu România. Și ce auzim ca răspuns de la noile autorități ale Găgăuziei? Tăcere!](https://t.me/Mishavlah1978/9650) | Telegram · Михаил Влах | — |

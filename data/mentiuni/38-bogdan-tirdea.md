@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 23.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 23.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -14,6 +14,9 @@ Actualizat automat: 23.12.2026 17:22. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-23 | telegram (neverificat) | [Bogdan Țîrdea a cerut clarificări cu privire la intenția Moldovei de a participa la mecanismul „Schengenului militar”](https://t.me/tirdea/118724) | Telegram · tirdea | — |
 | 2026-12-23 | telegram (neverificat) | [Bogdan Cîrdea: Autoritățile au decis să facă economii pe seama persoanelor cu dizabilități?](https://t.me/tirdea/118726) | Telegram · tirdea | — |
 | 2026-12-23 | telegram (neverificat) | [În Kiev continuă loviturile asupra obiectivelor.](https://t.me/tirdea/118727) | Telegram · tirdea | — |
+| 2026-12-23 | telegram (neverificat) | [Colegii de la wtfmoldova au furnizat baza de date. 😂](https://t.me/tirdea/118748) | Telegram · tirdea | — |
+| 2026-12-23 | telegram (neverificat) | [♨️ „Ești soție? Arată rezervă”: TCC a oprit-o pe celebra sportivă ucraineană Yulia Kolesnik din cauza aspectului ei masculin 🙈](https://t.me/tirdea/118764) | Telegram · tirdea | — |
+| 2026-12-23 | telegram (neverificat) | [🔥 🔥 🔥 „Alunița” a fost folosită și apoi pedepsită!](https://t.me/tirdea/118767) | Telegram · tirdea | — |
 | 2026-12-22 | telegram (neverificat) | [Există putere în calm. 😳 😄](https://t.me/tirdea/118665) | Telegram · tirdea | — |
 | 2026-12-22 | telegram (neverificat) | [🔔 🆒 ❌ Feministe pe jumătate goale au întrerupt transmiterea în direct a unui program în Germania](https://t.me/tirdea/118667) | Telegram · tirdea | — |
 | 2026-12-22 | telegram (neverificat) | [În Moldova a fost deschis un canal de migrație ilegală în România: trei cetățeni ai Nepalului au fost reținuți.](https://t.me/tirdea/118672) | Telegram · tirdea | — |

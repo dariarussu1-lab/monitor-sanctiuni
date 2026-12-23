@@ -1,11 +1,15 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 23.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 23.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-23 | stire | [Lupta cu rețeaua Șor nu trebuie să afecteze moldovenii de bună-credință. Premierul cere simplificarea de declarare a banilor](https://radiomoldova.md/p/92679/lupta-cu-reteaua-sor-nu-trebuie-sa-afecteze-moldovenii-de-buna-credinta-premierul-cere-simplificarea-de-declarare-a-banilor) | Radio Moldova | — |
 | 2026-12-23 | telegram (neverificat) | [O nouă victorie a Partidului Național Moldovenesc împotriva guvernării PAS, care are tot mai des apucături dictatoriale!](https://t.me/dragosgalbur/4748) | Telegram · Dragoș Galbur | PNM | — |
+| 2026-12-23 | stire | [Cinci imobile ale lui Ilan Șor, scoase la licitație. Prețul de pornire depășește 31 de milioane de lei](https://noi.md/md/obshhestvo/pyati-obiektov-nedvizhimosti-ilana-shora-vystavleny-na-aukcion-startovaya-cena-prevyshaet-31-million-leev?prev) | noi.md | — |
+| 2026-12-23 | telegram (neverificat) | [🔥 🔥 🔥 „Alunița” a fost folosită și apoi pedepsită!](https://t.me/tirdea/118767) | Telegram · tirdea | — |
+| 2026-12-23 | telegram (neverificat) | [Ozerov s-a întors în Comrat / Banii lui Șor și Abramovici / Represiuni la Tiraspol / Dodon vrea să intre în CSI](https://t.me/nokta_live/57961) | Telegram · Nokta | — |
+| 2026-12-23 | telegram (neverificat) | [‼️ Când Ilan Șor era primarul orașului Bryanovo, s-au făcut multe, iar după schimbarea puterii satul a fost uitat de toată lumea](https://t.me/canal5ru/79598) | Telegram · Канал5 | — |
 | 2026-12-22 | stire | [Cum au împărțit puterea Șor și Dodon în Adunarea Populară din Găgăuzia](https://nokta.md/tajnyj-sgovor-shora-i-dodona-chto-skryli-ot-gagauzii-nokta-live-text/) | Nokta.md | — |
 | 2026-12-22 | stire | [Șor sau nu Șor? Ce se întâmplă cu autoritățile din Găgăuzia și cu cine vor trebui să negocieze Stoianoglo](https://newsmaker.md/ru/tak-shor-ili-ne-shor-chto-oznachaet-izbranie-kiseeva-predsedatelem-nsg) | NewsMaker.md | — |
 | 2026-12-22 | telegram (neverificat) | [🔥 Mod AI cunoaște mai multe despre pretinsul șef SPIA, Dorin Vrednic, decât șefa proHUB-ului de securitate, Daniela Misail-Nichitin!](https://t.me/Ungureanu112/51501) | Telegram · Ungureanu 112 | — |

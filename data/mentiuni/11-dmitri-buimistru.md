@@ -1,13 +1,14 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 23.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 23.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-23 | telegram (neverificat) | [Participanții la programul „Prima casă” se plâng în masă de creșterea bruscă a plăților lunare](https://t.me/latebuimistru/7179) | Telegram · Вечерний Буймистру | — |
-| 2026-12-23 | telegram (neverificat) | [Разрешите одну маленькую «гибридную атаку» провести](https://t.me/mr_buimistr/2142) | Telegram · mr. Buimistr | — |
+| 2026-12-23 | telegram (neverificat) | [Permiteți un mic „atac hibrid” să fie efectuat](https://t.me/mr_buimistr/2142) | Telegram · mr. Buimistr | — |
 | 2026-12-23 | telegram (neverificat) | [Puțină tristețe în feed 🤧](https://t.me/latebuimistru/7180) | Telegram · Вечерний Буймистру | — |
 | 2026-12-23 | telegram (neverificat) | [Cosmonautul politicii moldovenești a pornit să brăzdeze întinderile criptouniversului… Și, se pare, a uitat complet de ideea sa răsunătoare de a transforma Moldova într-un Monaco](https://t.me/latebuimistru/7181) | Telegram · Вечерний Буймистру | — |
+| 2026-12-23 | telegram (neverificat) | [Ce te-a speriat mai mult? 😁](https://t.me/latebuimistru/7182) | Telegram · Вечерний Буймистру | — |
 | 2026-12-22 | telegram (neverificat) | [Maia Sandu intră în opoziție cu propriul ei partid? 😵‍💫](https://t.me/latebuimistru/7170) | Telegram · Вечерний Буймистру | — |
 | 2026-12-22 | telegram (neverificat) | [🚫Cetățenilor Moldovei li se oferă bani pentru fotografii cu obiecte strategice](https://t.me/latebuimistru/7171) | Telegram · Вечерний Буймистру | — |
 | 2026-12-22 | telegram (neverificat) | [Acum tendința este să ceri inteligenței artificiale să stabilească cu ce animal te asociezi 🐾](https://t.me/latebuimistru/7172) | Telegram · Вечерний Буймистру | — |

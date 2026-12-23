@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-23 15:23 UTC",
+ "_actualizat": "2026-12-23 20:20 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1635,6 +1635,18 @@
   ],
   "narative": [
    "Strategia procesuală de apărare"
+  ]
+ },
+ "https://noi.md/md/obshhestvo/pyati-obiektov-nedvizhimosti-ilana-shora-vystavleny-na-aukcion-startovaya-cena-prevyshaet-31-million-leev?prev": {
+  "ton": "poz",
+  "incredere": 0.65,
+  "subiecte": [
+   "Economic",
+   "corupție",
+   "Politic"
+  ],
+  "narative": [
+   "Urmărirea și recuperarea bunurilor rezultate din infracțiuni"
   ]
  },
  "https://noi.md/md/politica/bogdan-tirdea-a-solicitat-audierea-ministrului-agriculturii-privind-liberalizarea-pietei-funciare-si-problemele-din-sectorul-agricol": {
@@ -3272,6 +3284,14 @@
   ],
   "narative": []
  },
+ "https://t.me/CAVCALIUC/5277": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/Kalinin_PRM/13634": {
   "ton": "neu",
   "incredere": 0.6,
@@ -3923,6 +3943,14 @@
  "https://t.me/Victoria_Furtuna/2239": {
   "ton": "neu",
   "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/Victoria_Furtuna/2240": {
+  "ton": "poz",
+  "incredere": 0.8,
   "subiecte": [
    "Politic"
   ],
@@ -4623,6 +4651,17 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/canal5ru/79598": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/dragosgalbur/4664": {
   "ton": "neg",
@@ -5699,6 +5738,14 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7182": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -5861,6 +5908,16 @@
   "incredere": 0.9,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/moldovatelegraph/189847": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "corupție",
+   "Economic"
   ],
   "narative": []
  },
@@ -6058,6 +6115,14 @@
   ],
   "narative": []
  },
+ "https://t.me/newsmakerlive/75807": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/nicolaechicu2211/10778": {
   "ton": "neu",
   "incredere": 0.5,
@@ -6159,6 +6224,16 @@
   "incredere": 0.85,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/nokta_live/57961": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Economic",
+   "corupție"
   ],
   "narative": []
  },
@@ -6842,6 +6917,27 @@
    "Militar"
   ],
   "narative": []
+ },
+ "https://t.me/rusputnikmd_2/54719": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Promovarea narativelor pro-Kremlin"
+  ]
+ },
+ "https://t.me/rusputnikmd_2/54722": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
  },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
@@ -8424,6 +8520,34 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118748": {
+  "ton": "neg",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118764": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Sport",
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118767": {
+  "ton": "neg",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -9188,6 +9312,14 @@
    "Politic",
    "procesual-penal",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://unimedia.info/ro/news/8011995b9b3e1bc1/video-irina-vlah-la-comrat-pentru-ca-altii-sa-creada-in-posibilitatile-gagauziei-trebuie-in-primul-rand-sa-credem-noi-insine-in-ele.html": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
