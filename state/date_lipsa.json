@@ -7978,6 +7978,168 @@
    "decis": "2026-12-22T16:58+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70007670": {
+   "cheie": "e3cccc6287f150",
+   "msg": 768,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nÎnregistrare (IDNO, nr. registru): <b>24.11.2021</b>\n📎 Sursa: <a href=\"https://infobiz.md/en/1021600048015/societatea-cu-raspundere-limitata-airrock-solutions\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:24+02:00",
+   "rec": {
+    "camp": "inregistrare",
+    "valoare": "24.11.2021",
+    "url": "https://infobiz.md/en/1021600048015/societatea-cu-raspundere-limitata-airrock-solutions",
+    "titlu_sursa": "infobiz.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O26-airrock-solutions-srl",
+    "cheie": "e3cccc6287f150",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "767"
+  },
+  "p70007671": {
+   "cheie": "94690f4c2c0891",
+   "msg": 769,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nÎnființare: <b>24.11.2021</b>\n📎 Sursa: <a href=\"https://infobiz.md/en/1021600048015/societatea-cu-raspundere-limitata-airrock-solutions\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:24+02:00",
+   "rec": {
+    "camp": "infiintare",
+    "valoare": "24.11.2021",
+    "url": "https://infobiz.md/en/1021600048015/societatea-cu-raspundere-limitata-airrock-solutions",
+    "titlu_sursa": "infobiz.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O26-airrock-solutions-srl",
+    "cheie": "94690f4c2c0891",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "767"
+  },
+  "p70007672": {
+   "cheie": "b8bfb93a3dc4ff",
+   "msg": 770,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nBiografie (eveniment nou): <b>24.11.2021</b> — Compania este înregistrată în Republica Moldova de fondatorul unic și administratorul Ivan Melnicov.\n📎 Sursa: <a href=\"https://infobiz.md/en/1021600048015/societatea-cu-raspundere-limitata-airrock-solutions\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:24+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Compania este înregistrată în Republica Moldova de fondatorul unic și administratorul Ivan Melnicov.",
+    "url": "https://infobiz.md/en/1021600048015/societatea-cu-raspundere-limitata-airrock-solutions",
+    "titlu_sursa": "infobiz.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "24.11.2021",
+    "text": "Compania este înregistrată în Republica Moldova de fondatorul unic și administratorul Ivan Melnicov.",
+    "id": "O26-airrock-solutions-srl",
+    "cheie": "b8bfb93a3dc4ff",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "767"
+  },
+  "p70007673": {
+   "cheie": "b3142d5f283279",
+   "msg": 771,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nBiografie (eveniment nou): <b>2022</b> — Compania este acuzată că a intermediat livrarea de piese de avion occidentale către companii din Rusia, printre care Pobeda și S7 Engineering, în perioada 2022-2023.\n📎 Sursa: <a href=\"https://profiles.rise.md/mobile/profile.php?id=240930142626&amp;lang=rom\">profiles.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:24+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Compania este acuzată că a intermediat livrarea de piese de avion occidentale către companii din Rusia, printre care Pobeda și S7 Engineering, în perioada 2022-2023.",
+    "url": "https://profiles.rise.md/mobile/profile.php?id=240930142626&lang=rom",
+    "titlu_sursa": "profiles.rise.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2022",
+    "text": "Compania este acuzată că a intermediat livrarea de piese de avion occidentale către companii din Rusia, printre care Pobeda și S7 Engineering, în perioada 2022-2023.",
+    "id": "O26-airrock-solutions-srl",
+    "cheie": "b3142d5f283279",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "767"
+  },
+  "p70007674": {
+   "cheie": "649ce1fbab37ac",
+   "msg": 772,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nBiografie (eveniment nou): <b>01.02.2024</b> — O investigație Radio Europa Liberă arată că Airrock Solutions, alături de Aerostage Services și Maxjet Service, ar fi intermediat vânzări de piese de avion în Rusia de peste 15 milioane USD în 2022-2023.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:24+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "O investigație Radio Europa Liberă arată că Airrock Solutions, alături de Aerostage Services și Maxjet Service, ar fi intermediat vânzări de piese de avion în Rusia de peste 15 milioane USD în 2022-2023.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "01.02.2024",
+    "text": "O investigație Radio Europa Liberă arată că Airrock Solutions, alături de Aerostage Services și Maxjet Service, ar fi intermediat vânzări de piese de avion în Rusia de peste 15 milioane USD în 2022-2023.",
+    "id": "O26-airrock-solutions-srl",
+    "cheie": "649ce1fbab37ac",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "767"
+  },
+  "p70007675": {
+   "cheie": "8411970aca5867",
+   "msg": 773,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nBiografie (eveniment nou): <b>12.06.2024</b> — Compania este inclusă de SUA (OFAC) pe lista SDN în baza Ordinului Executiv 14024, pentru furnizarea către Rusia de componente electronice și de aviație controlate, în valoare de cel puțin 1,5 milioane USD.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:24+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Compania este inclusă de SUA (OFAC) pe lista SDN în baza Ordinului Executiv 14024, pentru furnizarea către Rusia de componente electronice și de aviație controlate, în valoare de cel puțin 1,5 milioane USD.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "12.06.2024",
+    "text": "Compania este inclusă de SUA (OFAC) pe lista SDN în baza Ordinului Executiv 14024, pentru furnizarea către Rusia de componente electronice și de aviație controlate, în valoare de cel puțin 1,5 milioane USD.",
+    "id": "O26-airrock-solutions-srl",
+    "cheie": "8411970aca5867",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "767"
+  },
+  "p70007676": {
+   "cheie": "68744fe9347b35",
+   "msg": 774,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nBiografie (eveniment nou): <b>07.08.2024</b> — Consiliul pentru promovarea proiectelor investiționale de importanță națională decide suspendarea activității companiei, împreună cu Aerostage Services și Maxjet Service.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:24+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Consiliul pentru promovarea proiectelor investiționale de importanță națională decide suspendarea activității companiei, împreună cu Aerostage Services și Maxjet Service.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "07.08.2024",
+    "text": "Consiliul pentru promovarea proiectelor investiționale de importanță națională decide suspendarea activității companiei, împreună cu Aerostage Services și Maxjet Service.",
+    "id": "O26-airrock-solutions-srl",
+    "cheie": "68744fe9347b35",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "767"
+  },
+  "p70007677": {
+   "cheie": "f4467b9718130c",
+   "msg": 775,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nSursă nouă: <a href=\"https://data2b.md/ro/companies/1021600048015/societatea-cu-raspundere-limitata-airrock-solutions/\">https://data2b.md/ro/companies/1021600048015/societatea-cu-raspundere-limitata-airrock-sol</a>\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1021600048015/societatea-cu-raspundere-limitata-airrock-solutions/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:24+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://data2b.md/ro/companies/1021600048015/societatea-cu-raspundere-limitata-airrock-solutions/",
+    "url": "https://data2b.md/ro/companies/1021600048015/societatea-cu-raspundere-limitata-airrock-solutions/",
+    "titlu_sursa": "data2b.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O26-airrock-solutions-srl",
+    "cheie": "f4467b9718130c",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "767"
   }
  },
  "verificat_la": {
@@ -8225,7 +8387,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.8157
+  "2026-12": 2.8304
  },
  "deep_jurnal": [
   {
@@ -8519,6 +8681,7 @@
   "722",
   "730",
   "736",
-  "744"
+  "744",
+  "767"
  ]
 }
