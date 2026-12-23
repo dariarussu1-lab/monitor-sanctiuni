@@ -8504,6 +8504,170 @@
     "gasit": "2026-12-23"
    },
    "raspuns_la": "799"
+  },
+  "p70008010": {
+   "cheie": "8ef6db566ea356",
+   "msg": 802,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nÎnregistrare (IDNO, nr. registru): <b>16.08.1995</b>\n📎 Sursa: <a href=\"https://infobiz.md/10026\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:28+02:00",
+   "rec": {
+    "camp": "inregistrare",
+    "valoare": "16.08.1995",
+    "url": "https://infobiz.md/10026",
+    "titlu_sursa": "infobiz.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+    "cheie": "8ef6db566ea356",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "801"
+  },
+  "p70008011": {
+   "cheie": "9dae8d669c3ece",
+   "msg": 803,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nÎnființare: <b>1978</b>\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:28+02:00",
+   "rec": {
+    "camp": "infiintare",
+    "valoare": "1978",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+    "cheie": "9dae8d669c3ece",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "801"
+  },
+  "p70008012": {
+   "cheie": "19e6d3ec8f3a90",
+   "msg": 804,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nBiografie (eveniment nou): <b>1978</b> — Uzina este înființată la Chișinău ca parte a complexului industrial-militar al URSS, specializată în echipamente electronice de control și componente pentru motoarele de aviație.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:28+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Uzina este înființată la Chișinău ca parte a complexului industrial-militar al URSS, specializată în echipamente electronice de control și componente pentru motoarele de aviație.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "1978",
+    "text": "Uzina este înființată la Chișinău ca parte a complexului industrial-militar al URSS, specializată în echipamente electronice de control și componente pentru motoarele de aviație.",
+    "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+    "cheie": "19e6d3ec8f3a90",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "801"
+  },
+  "p70008013": {
+   "cheie": "161e86009c760c",
+   "msg": 805,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nBiografie (eveniment nou): <b>16.08.1995</b> — Întreprinderea este înregistrată oficial ca societate pe acțiuni de tip deschis, cu capital majoritar de stat.\n📎 Sursa: <a href=\"https://infobiz.md/10026\">infobiz.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:28+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Întreprinderea este înregistrată oficial ca societate pe acțiuni de tip deschis, cu capital majoritar de stat.",
+    "url": "https://infobiz.md/10026",
+    "titlu_sursa": "infobiz.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "16.08.1995",
+    "text": "Întreprinderea este înregistrată oficial ca societate pe acțiuni de tip deschis, cu capital majoritar de stat.",
+    "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+    "cheie": "161e86009c760c",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "801"
+  },
+  "p70008014": {
+   "cheie": "91361b9c1e1780",
+   "msg": 806,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nBiografie (eveniment nou): <b>2002</b> — Uzina este scoasă la privatizare de guvernul condus de Vasile Tarlev; pachetul majoritar ajunge ulterior la concernul rus Saliut, apoi la Corporația Unită Producătoare de Motoare (ODK), parte a Rostec.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:28+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Uzina este scoasă la privatizare de guvernul condus de Vasile Tarlev; pachetul majoritar ajunge ulterior la concernul rus Saliut, apoi la Corporația Unită Producătoare de Motoare (ODK), parte a Rostec.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2002",
+    "text": "Uzina este scoasă la privatizare de guvernul condus de Vasile Tarlev; pachetul majoritar ajunge ulterior la concernul rus Saliut, apoi la Corporația Unită Producătoare de Motoare (ODK), parte a Rostec.",
+    "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+    "cheie": "91361b9c1e1780",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "801"
+  },
+  "p70008015": {
+   "cheie": "bd9b46de3b415b",
+   "msg": 807,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nBiografie (eveniment nou): <b>2022</b> — După invazia rusă în Ucraina și sancțiunile împotriva ODK/Rostec, livrările către Federația Rusă sunt blocate, iar investigații jurnalistice documentează că uzina producea componente cu destinație militară.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:28+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "După invazia rusă în Ucraina și sancțiunile împotriva ODK/Rostec, livrările către Federația Rusă sunt blocate, iar investigații jurnalistice documentează că uzina producea componente cu destinație militară.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "2022",
+    "text": "După invazia rusă în Ucraina și sancțiunile împotriva ODK/Rostec, livrările către Federația Rusă sunt blocate, iar investigații jurnalistice documentează că uzina producea componente cu destinație militară.",
+    "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+    "cheie": "bd9b46de3b415b",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "801"
+  },
+  "p70008016": {
+   "cheie": "e6a84e9ef83cf7",
+   "msg": 808,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nBiografie (eveniment nou): <b>07.12.2023</b> — Uzina și directoarea sa, Inna Linnik, sunt incluse pe lista de sancțiuni a Ucrainei prin decret al președintelui Zelenski, cu blocarea activelor și interzicerea operațiunilor comerciale.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:29+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Uzina și directoarea sa, Inna Linnik, sunt incluse pe lista de sancțiuni a Ucrainei prin decret al președintelui Zelenski, cu blocarea activelor și interzicerea operațiunilor comerciale.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "07.12.2023",
+    "text": "Uzina și directoarea sa, Inna Linnik, sunt incluse pe lista de sancțiuni a Ucrainei prin decret al președintelui Zelenski, cu blocarea activelor și interzicerea operațiunilor comerciale.",
+    "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+    "cheie": "e6a84e9ef83cf7",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "801"
+  },
+  "p70008017": {
+   "cheie": "f8db99ded47c4f",
+   "msg": 809,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Întreprinderea Mixtă Uzina Topaz S.A.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O28-intreprinderea-mixta-uzina-topaz-s-a/\">O28-intreprinderea-mixta-uzina-topaz-s-a</a>\n\nBiografie (eveniment nou): <b>02.2024</b> — Uzina intră în procedură de insolvabilitate la cererea creditorului CPD-Industrial Grup SRL, pe fondul datoriilor și al disputelor privind terenul din centrul Chișinăului.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:29+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Uzina intră în procedură de insolvabilitate la cererea creditorului CPD-Industrial Grup SRL, pe fondul datoriilor și al disputelor privind terenul din centrul Chișinăului.",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "02.2024",
+    "text": "Uzina intră în procedură de insolvabilitate la cererea creditorului CPD-Industrial Grup SRL, pe fondul datoriilor și al disputelor privind terenul din centrul Chișinăului.",
+    "id": "O28-intreprinderea-mixta-uzina-topaz-s-a",
+    "cheie": "f8db99ded47c4f",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "801"
   }
  },
  "verificat_la": {
@@ -8751,7 +8915,7 @@
   }
  },
  "cost": {
-  "2026-12": 2.8674
+  "2026-12": 2.8808
  },
  "deep_jurnal": [
   {
@@ -9052,6 +9216,7 @@
   "783",
   "790",
   "791",
-  "799"
+  "799",
+  "801"
  ]
 }
