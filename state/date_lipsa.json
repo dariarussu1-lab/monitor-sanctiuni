@@ -8903,6 +8903,27 @@
    "decis": "2026-12-23T08:45+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70008210": {
+   "cheie": "c5b461e954b4f4",
+   "msg": 822,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Airrock Solutions SRL</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O26-airrock-solutions-srl/\">O26-airrock-solutions-srl</a>\n\nSiglă: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: siglăul de acum\n\nLa „Aprob”, se adaugă pe site în sigla organizației de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-23T08:46+02:00",
+   "rec": {
+    "camp": "sigla",
+    "valoare": "fotografie trimisă",
+    "fisier": "state/primite/O26-airrock-solutions-srl-821.jpg",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "vechi_val": "siglăul de acum",
+    "id": "O26-airrock-solutions-srl",
+    "cheie": "c5b461e954b4f4",
+    "gasit": "2026-12-23"
+   },
+   "raspuns_la": "821"
   }
  },
  "verificat_la": {
@@ -9456,6 +9477,7 @@
   "811",
   "810",
   "817",
-  "819"
+  "819",
+  "821"
  ]
 }
