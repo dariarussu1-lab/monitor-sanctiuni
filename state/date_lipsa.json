@@ -350,7 +350,8 @@
   "7ac970cfa7194a",
   "d16ac5ca018964",
   "f792a2a3e6b53d",
-  "bcff0b4dc2a11d"
+  "bcff0b4dc2a11d",
+  "75420539eca4e1"
  ],
  "propuneri": {
   "p800001": {
@@ -9173,7 +9174,7 @@
    "cheie": "75420539eca4e1",
    "msg": 844,
    "text": "📥 <b>Am primit de la tine</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nBiografie (eveniment nou): <b>01.2013</b> — Postul este rebranduit „RTR Moldova” și extins în rețelele de cablu din Republica Moldova.\n📎 Sursa: <a href=\"https://en.wikipedia.org/wiki/RTR_Moldova\">en.wikipedia.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:40+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9188,7 +9189,9 @@
     "cheie": "75420539eca4e1",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "841"
+   "raspuns_la": "841",
+   "decis": "2026-12-24T08:45+02:00",
+   "de": "Purple_venom"
   },
   "p70008413": {
    "cheie": "6c2563d469cd4c",
