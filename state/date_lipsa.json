@@ -9095,6 +9095,151 @@
     "gasit": "2026-12-24"
    },
    "raspuns_la": "833"
+  },
+  "p70008410": {
+   "cheie": "7ac970cfa7194a",
+   "msg": 842,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nÎnregistrare (IDNO, nr. registru): <b>15.09.2010</b>\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1010600032254/srl-tv-comunicatii-grup/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:40+02:00",
+   "rec": {
+    "camp": "inregistrare",
+    "valoare": "15.09.2010",
+    "url": "https://data2b.md/ro/companies/1010600032254/srl-tv-comunicatii-grup/",
+    "titlu_sursa": "data2b.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O30-rtr-moldova",
+    "cheie": "7ac970cfa7194a",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "841"
+  },
+  "p70008411": {
+   "cheie": "19fc4682d87274",
+   "msg": 843,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nBiografie (eveniment nou): <b>15.09.2010</b> — Este înregistrată S.R.L. „TV-COMUNICAȚII GRUP”, care începe inițial retransmisia canalului „RTR-Planeta” sub denumirea „TV COM”.\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1010600032254/srl-tv-comunicatii-grup/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:40+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Este înregistrată S.R.L. „TV-COMUNICAȚII GRUP”, care începe inițial retransmisia canalului „RTR-Planeta” sub denumirea „TV COM”.",
+    "url": "https://data2b.md/ro/companies/1010600032254/srl-tv-comunicatii-grup/",
+    "titlu_sursa": "data2b.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "15.09.2010",
+    "text": "Este înregistrată S.R.L. „TV-COMUNICAȚII GRUP”, care începe inițial retransmisia canalului „RTR-Planeta” sub denumirea „TV COM”.",
+    "id": "O30-rtr-moldova",
+    "cheie": "19fc4682d87274",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "841"
+  },
+  "p70008412": {
+   "cheie": "75420539eca4e1",
+   "msg": 844,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nBiografie (eveniment nou): <b>01.2013</b> — Postul este rebranduit „RTR Moldova” și extins în rețelele de cablu din Republica Moldova.\n📎 Sursa: <a href=\"https://en.wikipedia.org/wiki/RTR_Moldova\">en.wikipedia.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:40+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Postul este rebranduit „RTR Moldova” și extins în rețelele de cablu din Republica Moldova.",
+    "url": "https://en.wikipedia.org/wiki/RTR_Moldova",
+    "titlu_sursa": "en.wikipedia.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "01.2013",
+    "text": "Postul este rebranduit „RTR Moldova” și extins în rețelele de cablu din Republica Moldova.",
+    "id": "O30-rtr-moldova",
+    "cheie": "75420539eca4e1",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "841"
+  },
+  "p70008413": {
+   "cheie": "6c2563d469cd4c",
+   "msg": 845,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nBiografie (eveniment nou): <b>21.06.2019</b> — Consiliul Audiovizualului eliberează companiei „TV-Comunicații Grup” S.R.L. licența de emisie seria AC nr. 000781 pentru postul „RTR Moldova”.\n📎 Sursa: <a href=\"https://www.legis.md/cautare/getResults?doc_id=125681\">www.legis.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:40+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Consiliul Audiovizualului eliberează companiei „TV-Comunicații Grup” S.R.L. licența de emisie seria AC nr. 000781 pentru postul „RTR Moldova”.",
+    "url": "https://www.legis.md/cautare/getResults?doc_id=125681",
+    "titlu_sursa": "www.legis.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "21.06.2019",
+    "text": "Consiliul Audiovizualului eliberează companiei „TV-Comunicații Grup” S.R.L. licența de emisie seria AC nr. 000781 pentru postul „RTR Moldova”.",
+    "id": "O30-rtr-moldova",
+    "cheie": "6c2563d469cd4c",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "841"
+  },
+  "p70008414": {
+   "cheie": "bcff0b4dc2a11d",
+   "msg": 846,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nBiografie (eveniment nou): <b>16.12.2022</b> — Prin dispoziția Comisiei pentru Situații Excepționale, licența de emisie a „RTR Moldova” este suspendată pe durata stării de urgență, alături de alte cinci posturi TV.\n📎 Sursa: <a href=\"https://mediaguard.ngo/comisia-pentru-situatii-exceptionale-a-suspendat-licenta-de-emisie-pentru-sase-posturi-tv-din-r-moldova/\">mediaguard.ngo</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:40+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Prin dispoziția Comisiei pentru Situații Excepționale, licența de emisie a „RTR Moldova” este suspendată pe durata stării de urgență, alături de alte cinci posturi TV.",
+    "url": "https://mediaguard.ngo/comisia-pentru-situatii-exceptionale-a-suspendat-licenta-de-emisie-pentru-sase-posturi-tv-din-r-moldova/",
+    "titlu_sursa": "mediaguard.ngo",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "16.12.2022",
+    "text": "Prin dispoziția Comisiei pentru Situații Excepționale, licența de emisie a „RTR Moldova” este suspendată pe durata stării de urgență, alături de alte cinci posturi TV.",
+    "id": "O30-rtr-moldova",
+    "cheie": "bcff0b4dc2a11d",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "841"
+  },
+  "p70008415": {
+   "cheie": "8a2b32f56e8b14",
+   "msg": 847,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nBiografie (eveniment nou): <b>20.12.2023</b> — „TV-Comunicații Grup” S.R.L. notifică Consiliul Audiovizualului despre renunțarea la difuzarea serviciului.\n📎 Sursa: <a href=\"https://undalibera.md/pagina-principala/consiliul-audiovizualului-posturile-de-televiziune-rtr-moldova-si-bravo-tv-renunta-la-licentele-de-emisie/\">undalibera.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:40+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "„TV-Comunicații Grup” S.R.L. notifică Consiliul Audiovizualului despre renunțarea la difuzarea serviciului.",
+    "url": "https://undalibera.md/pagina-principala/consiliul-audiovizualului-posturile-de-televiziune-rtr-moldova-si-bravo-tv-renunta-la-licentele-de-emisie/",
+    "titlu_sursa": "undalibera.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "20.12.2023",
+    "text": "„TV-Comunicații Grup” S.R.L. notifică Consiliul Audiovizualului despre renunțarea la difuzarea serviciului.",
+    "id": "O30-rtr-moldova",
+    "cheie": "8a2b32f56e8b14",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "841"
+  },
+  "p70008416": {
+   "cheie": "06019274287e84",
+   "msg": 848,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nBiografie (eveniment nou): <b>28.12.2023</b> — Consiliul Audiovizualului aprobă în unanimitate retragerea licenței de emisie a „RTR Moldova”.\n📎 Sursa: <a href=\"https://undalibera.md/pagina-principala/consiliul-audiovizualului-posturile-de-televiziune-rtr-moldova-si-bravo-tv-renunta-la-licentele-de-emisie/\">undalibera.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:40+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Consiliul Audiovizualului aprobă în unanimitate retragerea licenței de emisie a „RTR Moldova”.",
+    "url": "https://undalibera.md/pagina-principala/consiliul-audiovizualului-posturile-de-televiziune-rtr-moldova-si-bravo-tv-renunta-la-licentele-de-emisie/",
+    "titlu_sursa": "undalibera.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "28.12.2023",
+    "text": "Consiliul Audiovizualului aprobă în unanimitate retragerea licenței de emisie a „RTR Moldova”.",
+    "id": "O30-rtr-moldova",
+    "cheie": "06019274287e84",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "841"
   }
  },
  "verificat_la": {
@@ -9343,7 +9488,7 @@
   }
  },
  "cost": {
-  "2026-12": 3.0227
+  "2026-12": 3.0391
  },
  "deep_jurnal": [
   {
@@ -9669,6 +9814,7 @@
   "819",
   "821",
   "831",
-  "833"
+  "833",
+  "841"
  ]
 }
