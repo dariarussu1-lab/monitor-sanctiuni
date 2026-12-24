@@ -9542,6 +9542,65 @@
     "gasit": "2026-12-24"
    },
    "raspuns_la": "858"
+  },
+  "p70008640": {
+   "cheie": "48d7878155609f",
+   "msg": 868,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O32-societatea-pe-actiuni-de-tip-deschis-tir/\">O32-societatea-pe-actiuni-de-tip-deschis-tir</a>\n\nBiografie (eveniment nou): <b>06.2022</b> — Aleksandr Martînov a preluat funcția de director general al Tiraspoltransgaz-Pridnestrovie, la scurt timp după demisia din fruntea administrației executive de la Tiraspol (26–30 mai 2022).\n📎 Sursa: <a href=\"https://www.ttgpmr.com/company/staff/martynov-aleksandr-vladimirovich/\">www.ttgpmr.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:43+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Aleksandr Martînov a preluat funcția de director general al Tiraspoltransgaz-Pridnestrovie, la scurt timp după demisia din fruntea administrației executive de la Tiraspol (26–30 mai 2022).",
+    "url": "https://www.ttgpmr.com/company/staff/martynov-aleksandr-vladimirovich/",
+    "titlu_sursa": "www.ttgpmr.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "06.2022",
+    "text": "Aleksandr Martînov a preluat funcția de director general al Tiraspoltransgaz-Pridnestrovie, la scurt timp după demisia din fruntea administrației executive de la Tiraspol (26–30 mai 2022).",
+    "id": "O32-societatea-pe-actiuni-de-tip-deschis-tir",
+    "cheie": "48d7878155609f",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "864"
+  },
+  "p70008641": {
+   "cheie": "6c03c8776c5baf",
+   "msg": 869,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O32-societatea-pe-actiuni-de-tip-deschis-tir/\">O32-societatea-pe-actiuni-de-tip-deschis-tir</a>\n\nSursă nouă: <a href=\"https://profiles.rise.md/mobile/profile.php?id=200327172804&amp;lang=eng\">https://profiles.rise.md/mobile/profile.php?id=200327172804&amp;lang=eng</a>\n📎 Sursa: <a href=\"https://profiles.rise.md/mobile/profile.php?id=200327172804&amp;lang=eng\">profiles.rise.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:43+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://profiles.rise.md/mobile/profile.php?id=200327172804&lang=eng",
+    "url": "https://profiles.rise.md/mobile/profile.php?id=200327172804&lang=eng",
+    "titlu_sursa": "profiles.rise.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O32-societatea-pe-actiuni-de-tip-deschis-tir",
+    "cheie": "6c03c8776c5baf",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "864"
+  },
+  "p70008642": {
+   "cheie": "611da2ff113040",
+   "msg": 870,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O32-societatea-pe-actiuni-de-tip-deschis-tir/\">O32-societatea-pe-actiuni-de-tip-deschis-tir</a>\n\nSursă nouă: <a href=\"https://slobodzeya.org/1497-martynov-aleksandr-vladimirovich.html\">https://slobodzeya.org/1497-martynov-aleksandr-vladimirovich.html</a>\n📎 Sursa: <a href=\"https://slobodzeya.org/1497-martynov-aleksandr-vladimirovich.html\">slobodzeya.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:43+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://slobodzeya.org/1497-martynov-aleksandr-vladimirovich.html",
+    "url": "https://slobodzeya.org/1497-martynov-aleksandr-vladimirovich.html",
+    "titlu_sursa": "slobodzeya.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O32-societatea-pe-actiuni-de-tip-deschis-tir",
+    "cheie": "611da2ff113040",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "864"
   }
  },
  "verificat_la": {
@@ -10120,6 +10179,7 @@
   "841",
   "849",
   "856",
-  "858"
+  "858",
+  "864"
  ]
 }
