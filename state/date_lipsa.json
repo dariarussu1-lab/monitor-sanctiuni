@@ -349,7 +349,8 @@
   "19fc4682d87274",
   "7ac970cfa7194a",
   "d16ac5ca018964",
-  "f792a2a3e6b53d"
+  "f792a2a3e6b53d",
+  "bcff0b4dc2a11d"
  ],
  "propuneri": {
   "p800001": {
@@ -9214,7 +9215,7 @@
    "cheie": "bcff0b4dc2a11d",
    "msg": 846,
    "text": "📥 <b>Am primit de la tine</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nBiografie (eveniment nou): <b>16.12.2022</b> — Prin dispoziția Comisiei pentru Situații Excepționale, licența de emisie a „RTR Moldova” este suspendată pe durata stării de urgență, alături de alte cinci posturi TV.\n📎 Sursa: <a href=\"https://mediaguard.ngo/comisia-pentru-situatii-exceptionale-a-suspendat-licenta-de-emisie-pentru-sase-posturi-tv-din-r-moldova/\">mediaguard.ngo</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:40+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9229,7 +9230,9 @@
     "cheie": "bcff0b4dc2a11d",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "841"
+   "raspuns_la": "841",
+   "decis": "2026-12-24T08:45+02:00",
+   "de": "Purple_venom"
   },
   "p70008415": {
    "cheie": "8a2b32f56e8b14",
