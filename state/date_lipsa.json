@@ -9240,6 +9240,124 @@
     "gasit": "2026-12-24"
    },
    "raspuns_la": "841"
+  },
+  "p70008490": {
+   "cheie": "bd919332dca089",
+   "msg": 850,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nÎnregistrare (IDNO, nr. registru): <b>HE 169642</b>\n📎 Sursa: <a href=\"https://cyprusregistry.com/companies/HE/169642\">cyprusregistry.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:41+02:00",
+   "rec": {
+    "camp": "inregistrare",
+    "valoare": "HE 169642",
+    "url": "https://cyprusregistry.com/companies/HE/169642",
+    "titlu_sursa": "cyprusregistry.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O29-thermex-mld-s-r-l",
+    "cheie": "bd919332dca089",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "849"
+  },
+  "p70008491": {
+   "cheie": "1d968c6d6d2caa",
+   "msg": 851,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nÎnființare: <b>20.12.2005</b>\n📎 Sursa: <a href=\"https://cyprusregistry.com/companies/HE/169642\">cyprusregistry.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:41+02:00",
+   "rec": {
+    "camp": "infiintare",
+    "valoare": "20.12.2005",
+    "url": "https://cyprusregistry.com/companies/HE/169642",
+    "titlu_sursa": "cyprusregistry.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O29-thermex-mld-s-r-l",
+    "cheie": "1d968c6d6d2caa",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "849"
+  },
+  "p70008492": {
+   "cheie": "668d98b2cd17f4",
+   "msg": 852,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nBiografie (eveniment nou): <b>20.12.2005</b> — Compania THERMEX COPYRIGHTS LIMITED este înregistrată la Limassol, Cipru, sub numărul HE 169642.\n📎 Sursa: <a href=\"https://companiesregistry.cy/company-details/thermex-copyrights-limited-169642/\">companiesregistry.cy</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:41+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "Compania THERMEX COPYRIGHTS LIMITED este înregistrată la Limassol, Cipru, sub numărul HE 169642.",
+    "url": "https://companiesregistry.cy/company-details/thermex-copyrights-limited-169642/",
+    "titlu_sursa": "companiesregistry.cy",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "20.12.2005",
+    "text": "Compania THERMEX COPYRIGHTS LIMITED este înregistrată la Limassol, Cipru, sub numărul HE 169642.",
+    "id": "O29-thermex-mld-s-r-l",
+    "cheie": "668d98b2cd17f4",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "849"
+  },
+  "p70008493": {
+   "cheie": "023f6f0150db1e",
+   "msg": 853,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nBiografie (eveniment nou): <b>05.2025</b> — THERMEX COPYRIGHTS LIMITED apare în baza de date OpenSanctions în legătură cu sancțiunile impuse de Consiliul Național de Securitate și Apărare al Ucrainei (NSDC).\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-dNPhxayUG8L648hzpxyRUj/\">www.opensanctions.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:41+02:00",
+   "rec": {
+    "camp": "eveniment",
+    "valoare": "THERMEX COPYRIGHTS LIMITED apare în baza de date OpenSanctions în legătură cu sancțiunile impuse de Consiliul Național de Securitate și Apărare al Ucrainei (NSDC).",
+    "url": "https://www.opensanctions.org/entities/NK-dNPhxayUG8L648hzpxyRUj/",
+    "titlu_sursa": "www.opensanctions.org",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "data": "05.2025",
+    "text": "THERMEX COPYRIGHTS LIMITED apare în baza de date OpenSanctions în legătură cu sancțiunile impuse de Consiliul Național de Securitate și Apărare al Ucrainei (NSDC).",
+    "id": "O29-thermex-mld-s-r-l",
+    "cheie": "023f6f0150db1e",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "849"
+  },
+  "p70008494": {
+   "cheie": "a8760b63dc14ad",
+   "msg": 854,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nSursă nouă: <a href=\"https://24glo.com/en/cy/company/registrar/thermex-copyrights-limited/206169.html\">https://24glo.com/en/cy/company/registrar/thermex-copyrights-limited/206169.html</a>\n📎 Sursa: <a href=\"https://24glo.com/en/cy/company/registrar/thermex-copyrights-limited/206169.html\">24glo.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:41+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://24glo.com/en/cy/company/registrar/thermex-copyrights-limited/206169.html",
+    "url": "https://24glo.com/en/cy/company/registrar/thermex-copyrights-limited/206169.html",
+    "titlu_sursa": "24glo.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O29-thermex-mld-s-r-l",
+    "cheie": "a8760b63dc14ad",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "849"
+  },
+  "p70008495": {
+   "cheie": "0d6c2be5dcfe56",
+   "msg": 855,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nSursă nouă: <a href=\"https://findbiz.gr/en/company/thermex-copyrights-limited/300000309247\">https://findbiz.gr/en/company/thermex-copyrights-limited/300000309247</a>\n📎 Sursa: <a href=\"https://findbiz.gr/en/company/thermex-copyrights-limited/300000309247\">findbiz.gr</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:41+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://findbiz.gr/en/company/thermex-copyrights-limited/300000309247",
+    "url": "https://findbiz.gr/en/company/thermex-copyrights-limited/300000309247",
+    "titlu_sursa": "findbiz.gr",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O29-thermex-mld-s-r-l",
+    "cheie": "0d6c2be5dcfe56",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "849"
   }
  },
  "verificat_la": {
@@ -9488,7 +9606,7 @@
   }
  },
  "cost": {
-  "2026-12": 3.0391
+  "2026-12": 3.0512
  },
  "deep_jurnal": [
   {
@@ -9815,6 +9933,7 @@
   "821",
   "831",
   "833",
-  "841"
+  "841",
+  "849"
  ]
 }
