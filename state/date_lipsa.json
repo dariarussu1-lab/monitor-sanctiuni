@@ -355,7 +355,8 @@
   "6c2563d469cd4c",
   "06019274287e84",
   "bd919332dca089",
-  "1d968c6d6d2caa"
+  "1d968c6d6d2caa",
+  "023f6f0150db1e"
  ],
  "propuneri": {
   "p800001": {
@@ -9358,7 +9359,7 @@
    "cheie": "023f6f0150db1e",
    "msg": 853,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nBiografie (eveniment nou): <b>05.2025</b> — THERMEX COPYRIGHTS LIMITED apare în baza de date OpenSanctions în legătură cu sancțiunile impuse de Consiliul Național de Securitate și Apărare al Ucrainei (NSDC).\n📎 Sursa: <a href=\"https://www.opensanctions.org/entities/NK-dNPhxayUG8L648hzpxyRUj/\">www.opensanctions.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:41+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9373,7 +9374,9 @@
     "cheie": "023f6f0150db1e",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "849"
+   "raspuns_la": "849",
+   "decis": "2026-12-24T08:46+02:00",
+   "de": "Purple_venom"
   },
   "p70008494": {
    "cheie": "a8760b63dc14ad",
