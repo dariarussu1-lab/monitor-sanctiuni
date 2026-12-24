@@ -356,7 +356,8 @@
   "06019274287e84",
   "bd919332dca089",
   "1d968c6d6d2caa",
-  "023f6f0150db1e"
+  "023f6f0150db1e",
+  "668d98b2cd17f4"
  ],
  "propuneri": {
   "p800001": {
@@ -9338,7 +9339,7 @@
    "cheie": "668d98b2cd17f4",
    "msg": 852,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nBiografie (eveniment nou): <b>20.12.2005</b> — Compania THERMEX COPYRIGHTS LIMITED este înregistrată la Limassol, Cipru, sub numărul HE 169642.\n📎 Sursa: <a href=\"https://companiesregistry.cy/company-details/thermex-copyrights-limited-169642/\">companiesregistry.cy</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:41+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9353,7 +9354,9 @@
     "cheie": "668d98b2cd17f4",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "849"
+   "raspuns_la": "849",
+   "decis": "2026-12-24T08:46+02:00",
+   "de": "Purple_venom"
   },
   "p70008493": {
    "cheie": "023f6f0150db1e",
