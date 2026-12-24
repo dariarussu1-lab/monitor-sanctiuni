@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 23.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 24.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-24 | telegram (neverificat) | [Ipocrizia ei a compromis Programul "Prima Casă" și ruinează mii de familii, care au accesat acest program de stat.](https://t.me/gontagheorghe/4632) | Telegram · Gonța Media | — |
 | 2026-12-23 | stire | [Lupta cu rețeaua Șor nu trebuie să afecteze moldovenii de bună-credință. Premierul cere simplificarea de declarare a banilor](https://radiomoldova.md/p/92679/lupta-cu-reteaua-sor-nu-trebuie-sa-afecteze-moldovenii-de-buna-credinta-premierul-cere-simplificarea-de-declarare-a-banilor) | Radio Moldova | — |
 | 2026-12-23 | telegram (neverificat) | [O nouă victorie a Partidului Național Moldovenesc împotriva guvernării PAS, care are tot mai des apucături dictatoriale!](https://t.me/dragosgalbur/4748) | Telegram · Dragoș Galbur | PNM | — |
 | 2026-12-23 | stire | [Cinci imobile ale lui Ilan Șor, scoase la licitație. Prețul de pornire depășește 31 de milioane de lei](https://noi.md/md/obshhestvo/pyati-obiektov-nedvizhimosti-ilana-shora-vystavleny-na-aukcion-startovaya-cena-prevyshaet-31-million-leev?prev) | noi.md | — |

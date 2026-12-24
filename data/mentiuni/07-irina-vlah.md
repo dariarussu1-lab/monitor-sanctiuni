@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 23.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 24.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-24 | telegram (neverificat) | [Întâlnire la Comrat cu oameni dragi mie. Ne leagă ani de muncă în comun, realizări comune și relații umane sincere. Prețuiesc foarte mult încrederea voastră!](https://t.me/irinavlahofficial/4352) | Telegram · Irina Vlah | — |
+| 2026-12-24 | telegram (neverificat) | [Discuție sinceră cu comrățenii – despre ce ne unește, despre grijile și speranțele oamenilor, despre viitorul Găgăuziei și al Moldovei. Mulțumesc fiecăruia pentru sprijin și încredere!](https://t.me/irinavlahofficial/4362) | Telegram · Irina Vlah | — |
 | 2026-12-23 | telegram (neverificat) | [32 de ani de la înființarea Autonomiei Găgăuzе a fost o reușită a întregii Moldove. Sunt convinsă că ne așteaptă încă multe succese comune. Această convingere mi-o insuflă oamenii din Găgăuzia, hărnicia lor…](https://t.me/irinavlahofficial/4340) | Telegram · Irina Vlah | — |
 | 2026-12-23 | telegram (neverificat) | [Ziua înființării Găgăuziei — prilej de reflecție asupra a ceea ce poate oferi autonomia țării noastre. Investiții mari din statele turcice, noi piețe, experiență a multilingvismului, spirit antreprenorial…](https://t.me/irinavlahofficial/4351) | Telegram · Irina Vlah | — |
 | 2026-12-23 | stire | [(video) Irina Vlah, la Comrat: „Pentru ca alții să creadă în posibilitățile Găgăuziei, trebuie, în primul rând, să credem noi înșine în ele”](https://unimedia.info/ro/news/8011995b9b3e1bc1/video-irina-vlah-la-comrat-pentru-ca-altii-sa-creada-in-posibilitatile-gagauziei-trebuie-in-primul-rand-sa-credem-noi-insine-in-ele.html) | Unimedia | — |

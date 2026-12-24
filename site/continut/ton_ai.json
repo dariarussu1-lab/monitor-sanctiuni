@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-24 05:19 UTC",
+ "_actualizat": "2026-12-24 10:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1878,6 +1878,14 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/politica/surse-iurie-leanca-ar-fi-parasit-moldova?prev": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/politika/irina-vlah-kazhdyj-narod-dorozhit-svoim-suverenitetom-mirom-i-pravom-samomu-reshati-svoyo-budushhee?prev": {
   "ton": "neu",
   "incredere": 0.6,
@@ -3292,6 +3300,15 @@
   ],
   "narative": []
  },
+ "https://t.me/CAVCALIUC/5280": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/Kalinin_PRM/13634": {
   "ton": "neu",
   "incredere": 0.6,
@@ -3665,6 +3682,14 @@
   "incredere": 0.8,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/Redactia_MD/24806": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic"
   ],
   "narative": []
  },
@@ -4782,6 +4807,17 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/gontagheorghe/4632": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/irinavlahofficial/4177": {
   "ton": "neu",
   "incredere": 0.75,
@@ -5271,6 +5307,24 @@
    "Identitate națională"
   ]
  },
+ "https://t.me/irinavlahofficial/4352": {
+  "ton": "poz",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4362": {
+  "ton": "poz",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": []
+ },
  "https://t.me/ispirr/1011": {
   "ton": "neu",
   "incredere": 0.5,
@@ -5746,6 +5800,23 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7183": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7184": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -6044,6 +6115,14 @@
   "incredere": 0.5,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/mr_buimistr/2143": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -6372,6 +6451,18 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău",
    "Tactică de apărare bazată pe victimizare"
+  ]
+ },
+ "https://t.me/observatorul/17813": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://t.me/orhoresistanse/72198": {
@@ -6947,6 +7038,16 @@
    "Alegeri"
   ],
   "narative": []
+ },
+ "https://t.me/rusputnikmd_2/54760": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
  },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
@@ -8557,6 +8658,62 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/tirdea/118772": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118773": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Social",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118778": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Cultural"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118781": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118783": {
+  "ton": "neg",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118784": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic",
+   "Energetic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -10006,6 +10163,15 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://www.mold-street.com/noutate/fiscul-a-blocat-o-tranzactie-imobiliara-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "corupție"
+  ],
+  "narative": []
  },
  "https://www.moldpres.md/rom/politica/chisinaul-este-deschis-pentru-un-dialog-constructiv-cu-autoritatile-din-autonomia-gagauza": {
   "ton": "neu",

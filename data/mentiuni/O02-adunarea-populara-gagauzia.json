@@ -1,5 +1,24 @@
 [
  {
+  "data": "2026-12-24",
+  "tip": "telegram",
+  "titlu": "Găgăuzia intenționează să dezvolte relațiile cu Rusia, în ciuda schimbărilor în situația politică",
+  "link": "https://t.me/rusputnikmd_2/54760",
+  "publicatie": "Telegram · Sputnik Moldova 2.0",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Adunarea Populară a Găgăuziei"
+  ],
+  "title": "Găgăuzia intenționează să dezvolte relațiile cu Rusia, în ciuda schimbărilor în situația politică",
+  "neverificat": true,
+  "interes_national": [
+   "aliniere la Rusia",
+   "separatism și autonomii"
+  ],
+  "titlu_original": "Гагаузия намерена развивать отношения с Россией, несмотря на изменения политической обстановки"
+ },
+ {
   "data": "2026-12-23",
   "tip": "telegram",
   "titlu": "Kiseev a cerut autorităților din Găgăuzia să renunțe la conflictele interne și să se unească",
@@ -87,7 +106,7 @@
    "aliniere la Rusia",
    "separatism și autonomii"
   ],
-  "tr_incercari": 2
+  "tr_incercari": 3
  },
  {
   "data": "2026-12-23",

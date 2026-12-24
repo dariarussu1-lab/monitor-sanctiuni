@@ -1,9 +1,15 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 23.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 24.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-24 | telegram (neverificat) | [O poză frumoasă, vei fi de acord. ☺️](https://t.me/tirdea/118772) | Telegram · tirdea | — |
+| 2026-12-24 | telegram (neverificat) | [Și de ce atâția bani pentru paradele gay? 😃](https://t.me/tirdea/118773) | Telegram · tirdea | — |
+| 2026-12-24 | telegram (neverificat) | [Spectacol de Crăciun, în „biserica” unită a orașului canadian Grosvenor.](https://t.me/tirdea/118778) | Telegram · tirdea | — |
+| 2026-12-24 | telegram (neverificat) | [⚠️ Helsingin Sanomat: Finlanda a doborât o dronă ucraineană.](https://t.me/tirdea/118781) | Telegram · tirdea | — |
+| 2026-12-24 | telegram (neverificat) | [Cernăuțeanu i-a recompensat pe subordonați, declarând anul 2026 „anul realizărilor în Poliția Națională”. Realizările poliției erau din belșug.](https://t.me/tirdea/118783) | Telegram · tirdea | — |
+| 2026-12-24 | telegram (neverificat) | [Gazul în Moldova este aproape de 6 ori mai scump decât în Georgia!](https://t.me/tirdea/118784) | Telegram · tirdea | — |
 | 2026-12-23 | telegram (neverificat) | [Trump s-a întâlnit pentru prima dată cu noul premier al Israelului, Gadi Eisenkot.](https://t.me/tirdea/118702) | Telegram · tirdea | — |
 | 2026-12-23 | telegram (neverificat) | [🔔 🆒 ❌ Premierul Israelului, Gadi Eizenkot, a declarat că armata își va continua operațiunile în Cisiordania, în Gaza, în Liban și în Siria, chiar dacă Consiliul Păcii, sprijinit de SUA, va cere încetarea acestora…](https://t.me/tirdea/118704) | Telegram · tirdea | — |
 | 2026-12-23 | telegram (neverificat) | [🎄 Elevii liceului din capitală numit după Berezovski i-au felicitat pe deputații Parlamentului cu sărbătorile care vin, interpretând colinde de Crăciun.](https://t.me/tirdea/118707) | Telegram · tirdea | — |

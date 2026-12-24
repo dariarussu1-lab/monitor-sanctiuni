@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 23.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 24.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-24 | stire | [Surse: Iurie Leancă ar fi părăsit Moldova](https://noi.md/md/politica/surse-iurie-leanca-ar-fi-parasit-moldova?prev) | noi.md | — |
 | 2026-12-23 | telegram (neverificat) | [❗️ Întrebat de ce și-a asumat răspunderea pentru acel proiect de lege care a permis jaful miliardului, Iurie Leancă a răspuns că acela trebuia adoptat de urgență, deoarece Parlamen…](https://t.me/moldovatelegraph/189847) | Telegram · Telegraph Moldova | — |
 | 2026-12-22 | telegram (neverificat) | [Iurii Leancă a fost văzut în București](https://t.me/PointNews/98805) | Telegram · Point.md | — |
 | 2026-12-21 | telegram (neverificat) | [Ponta despre verdictul lui Leancă: Regimul din Moldova este ca în Belarus](https://t.me/PointNews/98755) | Telegram · Point.md | — |
