@@ -353,7 +353,8 @@
   "bcff0b4dc2a11d",
   "75420539eca4e1",
   "6c2563d469cd4c",
-  "06019274287e84"
+  "06019274287e84",
+  "bd919332dca089"
  ],
  "propuneri": {
   "p800001": {
@@ -9292,7 +9293,7 @@
    "cheie": "bd919332dca089",
    "msg": 850,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nÎnregistrare (IDNO, nr. registru): <b>HE 169642</b>\n📎 Sursa: <a href=\"https://cyprusregistry.com/companies/HE/169642\">cyprusregistry.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:41+02:00",
    "rec": {
     "camp": "inregistrare",
@@ -9305,7 +9306,9 @@
     "cheie": "bd919332dca089",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "849"
+   "raspuns_la": "849",
+   "decis": "2026-12-24T08:46+02:00",
+   "de": "Purple_venom"
   },
   "p70008491": {
    "cheie": "1d968c6d6d2caa",
