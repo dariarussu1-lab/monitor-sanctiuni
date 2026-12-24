@@ -342,7 +342,8 @@
   "c5b461e954b4f4",
   "6b927d53a701e9",
   "f2f71342bc6976",
-  "646d3b3626eb40"
+  "646d3b3626eb40",
+  "0fba25d7e4d3b6"
  ],
  "propuneri": {
   "p800001": {
@@ -8990,7 +8991,7 @@
    "cheie": "0fba25d7e4d3b6",
    "msg": 835,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nBiografie (eveniment nou): <b>08.10.2003</b> — Compania Thermex MLD S.R.L. este înregistrată oficial în Republica Moldova ca societate cu răspundere limitată, cu un capital social de 300.000 MDL.\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1003600105886/srl-thermex-mld/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:39+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9005,7 +9006,9 @@
     "cheie": "0fba25d7e4d3b6",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "833"
+   "raspuns_la": "833",
+   "decis": "2026-12-24T08:45+02:00",
+   "de": "Purple_venom"
   },
   "p70008332": {
    "cheie": "d16ac5ca018964",
