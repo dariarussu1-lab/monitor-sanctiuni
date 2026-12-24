@@ -1,12 +1,15 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 24.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 24.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-24 | telegram (neverificat) | [🍵 Ceaiul, cafeaua, compotul și limonada nu vor fi accizate. Guvernul susține aplicarea TVA de 12% pentru băuturile nealcoolice în HoReCa](https://t.me/Redactia_MD/24806) | Telegram · Redactia.md | — |
+| 2026-12-24 | telegram (neverificat) | [Dragă Maria Vladimirovna! Din toată inima vă felicităm cu ocazia zilei de naștere!](https://t.me/Marina_Tauber/23234) | Telegram · Marina Tauber | — |
+| 2026-12-24 | telegram (neverificat) | [Rusia și cooperarea internațională. Participarea Marinei Tauber la forumurile internaționale rusești, dezvoltarea legăturilor umanitare, economice și sociale.](https://t.me/Marina_Tauber/23235) | Telegram · Marina Tauber | — |
 | 2026-12-23 | stire | [Vitiuc, investigator sub acoperire în dosarul Tauber, a pierdut procesul cu SIS](https://stiri.md/article/social/vitiuc-investigator-sub-acoperire-in-dosarul-tauber-a-pierdut-procesul-cu-sis) | Stiri.md | — |
 | 2026-12-23 | telegram (neverificat) | [🔥 🔥 🔥 „Alunița” a fost folosită și apoi pedepsită!](https://t.me/tirdea/118767) | Telegram · tirdea | — |
+| 2026-12-22 | telegram (neverificat) | [Curtea de Justiție a Uniunii Europene a respins recursul meu împotriva includerii pe lista de sancțiuni. Mi-am explicat deja poziția: consider că aceste restricții reprezintă o răf…](https://t.me/Marina_Tauber/23232) | Telegram · Marina Tauber | — |
 | 2026-12-21 | stire | [Judecătorul Vitalie Budeci, care a examinat dosare pe Tauber și Plahotniuc, își pierde definitiv fotoliul: CSJ i-a respins contestația împotriva deciziei CSM de nepromovare a evaluării](https://unimedia.info/ro/news/09b52bc0618aaa44/judecatorul-vitalie-budeci-care-a-examinat-dosare-pe-tauber-si-plahotniuc-isi-pierde-definitiv-fotoliul-csj-i-a-respins-contestatia-impotriva-deciziei-csm-de-nepromovare-a-evaluarii) | Unimedia | — |
 | 2026-12-21 | telegram (neverificat) | [De la marele sport la politică. Istoria carierei profesionale de tenis a Marinei Tauber, rolul tatălui ei în dezvoltarea ei și importanța valorilor familiei.](https://t.me/canal5ru/79409) | Telegram · Канал5 | — |
 | 2026-12-21 | telegram (neverificat) | [🏛️ Fostul deputat a criticat reforma administrativ-teritorială adoptată de parlament pe 17 decembrie în a doua lectură.](https://t.me/beltskienovosti/23613) | Telegram · Бельцы Сегодня | — |

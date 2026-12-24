@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 24.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 24.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -9,6 +9,7 @@ Actualizat automat: 24.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-24 | stire | [Irina Vlah: Când țara va ajunge în pragul falimentului, oamenilor li se va propune „soluția salvatoare” – unirea cu România?!](https://unimedia.info/ro/news/6d92e00dd77798c4/irina-vlah-cand-tara-va-ajunge-in-pragul-falimentului-oamenilor-li-se-va-propune-solutia-salvatoare-unirea-cu-romania) | Unimedia | — |
 | 2026-12-24 | stire | [Irina Vlah acuză PAS că ar pregăti unirea cu România prin falimentarea Republicii Moldova: „Toate acestea duc la slăbirea statalității”](https://telegraph.md/irina-vlah-acuza-pas-ca-ar-pregati-unirea-cu-romania-prin-falimentarea-republicii-moldova-toate-acestea-duc-la-slabirea-statalitatii/) | Telegraph.md | — |
 | 2026-12-24 | telegram (neverificat) | [Maia Sandu a confirmat că a discutat cu Nicușor Dan despre unirea celor două țări. Ulterior, președintele României a confirmat discuția. În acest context, „planul B” al PAS capătă …](https://t.me/irinavlahofficial/4363) | Telegram · Irina Vlah | — |
+| 2026-12-24 | telegram (neverificat) | [Tradițiile de Crăciun din Republica Moldova pot fi diferite, însă pe toți ne unește credința în bine și dragostea față de cei dragi. Iar cele mai sincere dorințe sunt comune: să-i …](https://t.me/irinavlahofficial/4364) | Telegram · Irina Vlah | — |
 | 2026-12-23 | telegram (neverificat) | [32 de ani de la înființarea Autonomiei Găgăuzе a fost o reușită a întregii Moldove. Sunt convinsă că ne așteaptă încă multe succese comune. Această convingere mi-o insuflă oamenii din Găgăuzia, hărnicia lor…](https://t.me/irinavlahofficial/4340) | Telegram · Irina Vlah | — |
 | 2026-12-23 | telegram (neverificat) | [Ziua înființării Găgăuziei — prilej de reflecție asupra a ceea ce poate oferi autonomia țării noastre. Investiții mari din statele turcice, noi piețe, experiență a multilingvismului, spirit antreprenorial…](https://t.me/irinavlahofficial/4351) | Telegram · Irina Vlah | — |
 | 2026-12-23 | stire | [(video) Irina Vlah, la Comrat: „Pentru ca alții să creadă în posibilitățile Găgăuziei, trebuie, în primul rând, să credem noi înșine în ele”](https://unimedia.info/ro/news/8011995b9b3e1bc1/video-irina-vlah-la-comrat-pentru-ca-altii-sa-creada-in-posibilitatile-gagauziei-trebuie-in-primul-rand-sa-credem-noi-insine-in-ele.html) | Unimedia | — |

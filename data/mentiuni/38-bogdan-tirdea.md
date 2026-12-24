@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 24.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 24.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -14,6 +14,10 @@ Actualizat automat: 24.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-24 | telegram (neverificat) | [Chișinăul oficial desfășoară o monstruoasă pompare antirusă a propriei populații](https://t.me/tirdea/118789) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [Chihuahua a decis să se întoarcă. 😁](https://t.me/tirdea/118792) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [Cât costă deputații să se încălzească? Facturile pentru luna trecută au fost mari chiar și în rândul parlamentarilor. Maxim Potirnike a primit o factură de 3.200 de lei, dar nu a depus despăgubiri: „Nu contează...](https://t.me/newsmakerlive/75830) | Telegram · NewsMaker | — |
+| 2026-12-24 | telegram (neverificat) | [Санду ответили из Украины.](https://t.me/tirdea/118796) | Telegram · tirdea | — |
+| 2026-12-24 | telegram (neverificat) | [Este de ajuns să privești scenele rușinoase ale reînhumării colaboratorilor lui Hitler ca eroi în Ucraina, pentru a înțelege că în această țară există nazism, a declarat Putin.](https://t.me/tirdea/118797) | Telegram · tirdea | — |
+| 2026-12-24 | telegram (neverificat) | [Pe 24 decembrie, la Comitetul Executiv al Găgăuziei a avut loc întâlnirea Bașcanului Alexandr Stoianoglo cu Ambasadorul Federației Ruse în Republica Moldova, Oleg Ozerov.](https://t.me/tirdea/118800) | Telegram · tirdea | — |
+| 2026-12-24 | telegram (neverificat) | [Trenurile din Moldova circulă pe unele porțiuni ale căii ferate cu o viteză de doar 25 km/h.](https://t.me/tirdea/118805) | Telegram · tirdea | — |
 | 2026-12-23 | telegram (neverificat) | [Trump s-a întâlnit pentru prima dată cu noul premier al Israelului, Gadi Eisenkot.](https://t.me/tirdea/118702) | Telegram · tirdea | — |
 | 2026-12-23 | telegram (neverificat) | [🔔 🆒 ❌ Premierul Israelului, Gadi Eizenkot, a declarat că armata își va continua operațiunile în Cisiordania, în Gaza, în Liban și în Siria, chiar dacă Consiliul Păcii, sprijinit de SUA, va cere încetarea acestora…](https://t.me/tirdea/118704) | Telegram · tirdea | — |
 | 2026-12-23 | telegram (neverificat) | [🎄 Elevii liceului din capitală numit după Berezovski i-au felicitat pe deputații Parlamentului cu sărbătorile care vin, interpretând colinde de Crăciun.](https://t.me/tirdea/118707) | Telegram · tirdea | — |
