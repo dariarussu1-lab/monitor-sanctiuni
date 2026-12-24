@@ -345,7 +345,8 @@
   "646d3b3626eb40",
   "0fba25d7e4d3b6",
   "078ecfa9f025d9",
-  "cb49363215f5c0"
+  "cb49363215f5c0",
+  "19fc4682d87274"
  ],
  "propuneri": {
   "p800001": {
@@ -9137,7 +9138,7 @@
    "cheie": "19fc4682d87274",
    "msg": 843,
    "text": "📥 <b>Am primit de la tine</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nBiografie (eveniment nou): <b>15.09.2010</b> — Este înregistrată S.R.L. „TV-COMUNICAȚII GRUP”, care începe inițial retransmisia canalului „RTR-Planeta” sub denumirea „TV COM”.\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1010600032254/srl-tv-comunicatii-grup/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:40+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9152,7 +9153,9 @@
     "cheie": "19fc4682d87274",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "841"
+   "raspuns_la": "841",
+   "decis": "2026-12-24T08:45+02:00",
+   "de": "Purple_venom"
   },
   "p70008412": {
    "cheie": "75420539eca4e1",
