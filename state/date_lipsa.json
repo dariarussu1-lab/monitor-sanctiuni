@@ -346,7 +346,8 @@
   "0fba25d7e4d3b6",
   "078ecfa9f025d9",
   "cb49363215f5c0",
-  "19fc4682d87274"
+  "19fc4682d87274",
+  "7ac970cfa7194a"
  ],
  "propuneri": {
   "p800001": {
@@ -9119,7 +9120,7 @@
    "cheie": "7ac970cfa7194a",
    "msg": 842,
    "text": "📥 <b>Am primit de la tine</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nÎnregistrare (IDNO, nr. registru): <b>15.09.2010</b>\n📎 Sursa: <a href=\"https://data2b.md/ro/companies/1010600032254/srl-tv-comunicatii-grup/\">data2b.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:40+02:00",
    "rec": {
     "camp": "inregistrare",
@@ -9132,7 +9133,9 @@
     "cheie": "7ac970cfa7194a",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "841"
+   "raspuns_la": "841",
+   "decis": "2026-12-24T08:45+02:00",
+   "de": "Purple_venom"
   },
   "p70008411": {
    "cheie": "19fc4682d87274",
