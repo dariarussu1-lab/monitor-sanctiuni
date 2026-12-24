@@ -354,7 +354,8 @@
   "75420539eca4e1",
   "6c2563d469cd4c",
   "06019274287e84",
-  "bd919332dca089"
+  "bd919332dca089",
+  "1d968c6d6d2caa"
  ],
  "propuneri": {
   "p800001": {
@@ -9315,7 +9316,7 @@
    "cheie": "1d968c6d6d2caa",
    "msg": 851,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nÎnființare: <b>20.12.2005</b>\n📎 Sursa: <a href=\"https://cyprusregistry.com/companies/HE/169642\">cyprusregistry.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în datele de identificare ale organizației.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:41+02:00",
    "rec": {
     "camp": "infiintare",
@@ -9328,7 +9329,9 @@
     "cheie": "1d968c6d6d2caa",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "849"
+   "raspuns_la": "849",
+   "decis": "2026-12-24T08:46+02:00",
+   "de": "Purple_venom"
   },
   "p70008492": {
    "cheie": "668d98b2cd17f4",
