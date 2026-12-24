@@ -375,7 +375,8 @@
   "611da2ff113040",
   "72074c316edba3",
   "bb42a44fde4783",
-  "d3425f6e239754"
+  "d3425f6e239754",
+  "d8ec9f4212729a"
  ],
  "propuneri": {
   "p800001": {
@@ -9774,7 +9775,7 @@
    "cheie": "d8ec9f4212729a",
    "msg": 874,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O32-societatea-pe-actiuni-de-tip-deschis-tir/\">O32-societatea-pe-actiuni-de-tip-deschis-tir</a>\n\nBiografie (eveniment nou): <b>29.12.2024</b> — Conducerea „Tiraspoltransgaz” respinge oficial pretențiile financiare privind datoria istorică, susținând că nu a fost parte directă în litigiile dintre „Moldovagaz” și „Gazprom”.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:44+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9789,7 +9790,9 @@
     "cheie": "d8ec9f4212729a",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "871"
+   "raspuns_la": "871",
+   "decis": "2026-12-24T08:50+02:00",
+   "de": "Purple_venom"
   },
   "p70008713": {
    "cheie": "d3425f6e239754",
