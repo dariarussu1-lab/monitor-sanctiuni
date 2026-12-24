@@ -361,7 +361,8 @@
   "a8760b63dc14ad",
   "0d6c2be5dcfe56",
   "8a2b32f56e8b14",
-  "43ecb4f286b9ba"
+  "43ecb4f286b9ba",
+  "f7b92299df30c2"
  ],
  "propuneri": {
   "p800001": {
@@ -9478,7 +9479,7 @@
    "cheie": "f7b92299df30c2",
    "msg": 860,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O32-societatea-pe-actiuni-de-tip-deschis-tir/\">O32-societatea-pe-actiuni-de-tip-deschis-tir</a>\n\nBiografie (eveniment nou): <b>24.10.1967</b> — Direcția este reorganizată în Direcția Raională Chișinău a Gazprom URSS și este pus în funcțiune primul gazoduct magistral din RSS Moldovenească; data este considerată oficial ziua fondării întreprinderii.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:43+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9493,7 +9494,9 @@
     "cheie": "f7b92299df30c2",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "858"
+   "raspuns_la": "858",
+   "decis": "2026-12-24T08:46+02:00",
+   "de": "Purple_venom"
   },
   "p70008582": {
    "cheie": "018f833011de11",
