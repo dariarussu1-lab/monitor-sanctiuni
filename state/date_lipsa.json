@@ -367,7 +367,8 @@
   "018f833011de11",
   "84348c774f58b2",
   "5b9aad478773e2",
-  "1b0c5073b43e41"
+  "1b0c5073b43e41",
+  "ef573075ee43c0"
  ],
  "propuneri": {
   "p800001": {
@@ -9606,7 +9607,7 @@
    "cheie": "ef573075ee43c0",
    "msg": 866,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O32-societatea-pe-actiuni-de-tip-deschis-tir/\">O32-societatea-pe-actiuni-de-tip-deschis-tir</a>\n\nSursă nouă: <a href=\"https://www.ttgpmr.com/company/requisites/\">https://www.ttgpmr.com/company/requisites/</a>\n📎 Sursa: <a href=\"https://www.ttgpmr.com/company/requisites/\">www.ttgpmr.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:43+02:00",
    "rec": {
     "camp": "sursa",
@@ -9619,7 +9620,9 @@
     "cheie": "ef573075ee43c0",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "858"
+   "raspuns_la": "858",
+   "decis": "2026-12-24T08:48+02:00",
+   "de": "Purple_venom"
   },
   "p70008587": {
    "cheie": "4a674a76dbcbac",
