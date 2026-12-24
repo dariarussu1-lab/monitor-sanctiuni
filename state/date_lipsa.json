@@ -369,7 +369,8 @@
   "5b9aad478773e2",
   "1b0c5073b43e41",
   "ef573075ee43c0",
-  "4a674a76dbcbac"
+  "4a674a76dbcbac",
+  "48d7878155609f"
  ],
  "propuneri": {
   "p800001": {
@@ -9652,7 +9653,7 @@
    "cheie": "48d7878155609f",
    "msg": 868,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O32-societatea-pe-actiuni-de-tip-deschis-tir/\">O32-societatea-pe-actiuni-de-tip-deschis-tir</a>\n\nBiografie (eveniment nou): <b>06.2022</b> — Aleksandr Martînov a preluat funcția de director general al Tiraspoltransgaz-Pridnestrovie, la scurt timp după demisia din fruntea administrației executive de la Tiraspol (26–30 mai 2022).\n📎 Sursa: <a href=\"https://www.ttgpmr.com/company/staff/martynov-aleksandr-vladimirovich/\">www.ttgpmr.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:43+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9667,7 +9668,9 @@
     "cheie": "48d7878155609f",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "864"
+   "raspuns_la": "864",
+   "decis": "2026-12-24T08:49+02:00",
+   "de": "Purple_venom"
   },
   "p70008641": {
    "cheie": "6c03c8776c5baf",
