@@ -374,7 +374,8 @@
   "6c03c8776c5baf",
   "611da2ff113040",
   "72074c316edba3",
-  "bb42a44fde4783"
+  "bb42a44fde4783",
+  "d3425f6e239754"
  ],
  "propuneri": {
   "p800001": {
@@ -9794,7 +9795,7 @@
    "cheie": "d3425f6e239754",
    "msg": 875,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O32-societatea-pe-actiuni-de-tip-deschis-tir/\">O32-societatea-pe-actiuni-de-tip-deschis-tir</a>\n\nBiografie (eveniment nou): <b>01.01.2025</b> — Încetează livrările directe de gaze de la „Gazprom”, iar relația cu „Moldovagaz” trece pe baze comerciale cu plată în avans.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:44+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9809,7 +9810,9 @@
     "cheie": "d3425f6e239754",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "871"
+   "raspuns_la": "871",
+   "decis": "2026-12-24T08:49+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
