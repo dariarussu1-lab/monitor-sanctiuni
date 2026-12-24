@@ -343,7 +343,8 @@
   "6b927d53a701e9",
   "f2f71342bc6976",
   "646d3b3626eb40",
-  "0fba25d7e4d3b6"
+  "0fba25d7e4d3b6",
+  "078ecfa9f025d9"
  ],
  "propuneri": {
   "p800001": {
@@ -9093,7 +9094,7 @@
    "cheie": "078ecfa9f025d9",
    "msg": 840,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nSursă nouă: <a href=\"https://md.kompass.com/c/thermex-mld-srl/md033027/\">https://md.kompass.com/c/thermex-mld-srl/md033027/</a>\n📎 Sursa: <a href=\"https://md.kompass.com/c/thermex-mld-srl/md033027/\">md.kompass.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:39+02:00",
    "rec": {
     "camp": "sursa",
@@ -9106,7 +9107,9 @@
     "cheie": "078ecfa9f025d9",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "833"
+   "raspuns_la": "833",
+   "decis": "2026-12-24T08:45+02:00",
+   "de": "Purple_venom"
   },
   "p70008410": {
    "cheie": "7ac970cfa7194a",
