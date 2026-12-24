@@ -8938,6 +8938,26 @@
    "decis": "2026-12-24T08:36+02:00",
    "de": "Purple_venom",
    "anuntat": true
+  },
+  "p70008310": {
+   "cheie": "f2f71342bc6976",
+   "msg": 832,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nSiglă: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în sigla organizației de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-24T08:37+02:00",
+   "rec": {
+    "camp": "sigla",
+    "valoare": "fotografie trimisă",
+    "fisier": "state/primite/O29-thermex-mld-s-r-l-831.jpg",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "O29-thermex-mld-s-r-l",
+    "cheie": "f2f71342bc6976",
+    "gasit": "2026-12-24"
+   },
+   "raspuns_la": "831"
   }
  },
  "verificat_la": {
@@ -9510,6 +9530,7 @@
   "810",
   "817",
   "819",
-  "821"
+  "821",
+  "831"
  ]
 }
