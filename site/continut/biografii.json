@@ -6885,6 +6885,21 @@
      "url": "http://point.md/"
     }
    ]
+  },
+  {
+   "data": "16.09.2015",
+   "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (549/2015), 16.09.2015. Motivările aparțin autorităților care au sancționat.",
+   "acuzare": true,
+   "surse": [
+    {
+     "titlu": "Ucraina (CNSA) — lista oficială",
+     "url": "https://www.president.gov.ua/documents/5492015-19437"
+    },
+    {
+     "titlu": "OpenSanctions",
+     "url": "https://www.opensanctions.org/entities/ua-nsdc-27409-gavrilov-pavlo/"
+    }
+   ]
   }
  ]
 }

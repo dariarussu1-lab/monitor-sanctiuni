@@ -339,7 +339,8 @@
   "04f06307a5386a",
   "5270f1f0cbb2a4",
   "a983b3cae80f49",
-  "c5b461e954b4f4"
+  "c5b461e954b4f4",
+  "6b927d53a701e9"
  ],
  "propuneri": {
   "p800001": {
@@ -8914,7 +8915,7 @@
    "cheie": "6b927d53a701e9",
    "msg": 824,
    "text": "🧩 <b>Date lipsă: propunere</b>\n<b>Pavel Gavrilov</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/51-pavel-gavrilov/\">51-pavel-gavrilov</a>\n\nRegim de sancțiuni lipsă: <b>16.09.2015</b> — Desemnare pe listele de sancțiuni: Ucraina (CNSA) (549/2015), 16.09.2015. Motivările aparțin autorităților care au sancționat.\n📎 Sursa: <a href=\"https://www.president.gov.ua/documents/5492015-19437\">Ucraina (CNSA) — lista oficială</a> · OpenSanctions · <a href=\"https://www.opensanctions.org/entities/ua-nsdc-27409-gavrilov-pavlo/\">OpenSanctions</a>\n\nLa „Aprob”, se adaugă pe site în insigna de pe profil + un eveniment în biografie.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-23T15:03+02:00",
    "rec": {
     "id": "51-pavel-gavrilov",
@@ -8933,7 +8934,9 @@
     "text": "Desemnare pe listele de sancțiuni: Ucraina (CNSA) (549/2015), 16.09.2015. Motivările aparțin autorităților care au sancționat.",
     "cheie": "6b927d53a701e9",
     "gasit": "2026-12-17"
-   }
+   },
+   "decis": "2026-12-24T08:36+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
