@@ -365,7 +365,8 @@
   "f7b92299df30c2",
   "93748af0544a08",
   "018f833011de11",
-  "84348c774f58b2"
+  "84348c774f58b2",
+  "5b9aad478773e2"
  ],
  "propuneri": {
   "p800001": {
@@ -9556,7 +9557,7 @@
    "cheie": "5b9aad478773e2",
    "msg": 863,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O32-societatea-pe-actiuni-de-tip-deschis-tir/\">O32-societatea-pe-actiuni-de-tip-deschis-tir</a>\n\nBiografie (eveniment nou): <b>1993</b> — Este creată Direcția Regională a Gazoductelor Magistrale „Tiraspoltransgaz” ca entitate distinctă de administrare a rețelelor de tranzit și distribuție din stânga Nistrului.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:43+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9571,7 +9572,9 @@
     "cheie": "5b9aad478773e2",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "858"
+   "raspuns_la": "858",
+   "decis": "2026-12-24T08:47+02:00",
+   "de": "Purple_venom"
   },
   "p70008585": {
    "cheie": "1b0c5073b43e41",
