@@ -9825,10 +9825,10 @@
    "web": "2026-12-09"
   },
   "18-chiril-guzun": {
-   "wikidata": "2026-12-19"
+   "wikidata": "2026-12-24"
   },
   "19-victor-petrov": {
-   "wikidata": "2026-12-19",
+   "wikidata": "2026-12-24",
    "web": "2026-12-11"
   },
   "20-grigore-caramalac": {
@@ -9856,7 +9856,7 @@
    "wikidata": "2026-12-21"
   },
   "33-ludmila-romanovscaia": {
-   "wikidata": "2026-12-19",
+   "wikidata": "2026-12-24",
    "web": "2026-12-12"
   },
   "40-iurie-ciofu": {
@@ -9884,7 +9884,7 @@
    "web": "2026-12-22"
   },
   "03-maria-albot": {
-   "wikidata": "2026-12-20",
+   "wikidata": "2026-12-24",
    "web": "2026-12-18"
   },
   "04-ilia-uzun": {
@@ -9991,28 +9991,28 @@
    "wikidata": "2026-12-23"
   },
   "O04-evrazia": {
-   "wikidata": "2026-12-19"
+   "wikidata": "2026-12-24"
   },
   "O05-blocul-victorie": {
-   "wikidata": "2026-12-19"
+   "wikidata": "2026-12-24"
   },
   "O06-partidul-sansa": {
-   "wikidata": "2026-12-19"
+   "wikidata": "2026-12-24"
   },
   "O07-partidul-renastere": {
-   "wikidata": "2026-12-19"
+   "wikidata": "2026-12-24"
   },
   "O08-partidul-moldova-mare": {
-   "wikidata": "2026-12-19"
+   "wikidata": "2026-12-24"
   },
   "O19-mrk-shipmanagement": {
-   "wikidata": "2026-12-19"
+   "wikidata": "2026-12-24"
   },
   "O21-asociatia-obsteasca-asociatia-oamenilor-": {
-   "wikidata": "2026-12-19"
+   "wikidata": "2026-12-24"
   },
   "46-alexandr-okulov": {
-   "wikidata": "2026-12-19",
+   "wikidata": "2026-12-24",
    "web": "2026-12-14"
   },
   "O31-evil-corp": {
@@ -10035,7 +10035,8 @@
    "wikidata": "2026-12-20"
   },
   "O35-novastal-prim-srl": {
-   "wikidata": "2026-12-20"
+   "wikidata": "2026-12-20",
+   "web": "2026-12-24"
   },
   "O36-okaf-trading-societatea-cu-raspundere-li": {
    "wikidata": "2026-12-20"
@@ -10142,11 +10143,16 @@
    "zi": "2026-12-23",
    "id": "O24-aerostage-services-s-r-l",
    "gasiri": 0
+  },
+  {
+   "zi": "2026-12-24",
+   "id": "O35-novastal-prim-srl",
+   "gasiri": 0
   }
  ],
  "n": 800086,
- "ultima_rulare": "2026-12-23T15:03+02:00",
- "nota_zi": "2026-12-23",
+ "ultima_rulare": "2026-12-24T15:03+02:00",
+ "nota_zi": "2026-12-24",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -10299,6 +10305,18 @@
   "827": {
    "id": "O32-societatea-pe-actiuni-de-tip-deschis-tir",
    "zi": "2026-12-23"
+  },
+  "877": {
+   "id": "O35-novastal-prim-srl",
+   "zi": "2026-12-24"
+  },
+  "878": {
+   "id": "O38-jet4u-s-r-l",
+   "zi": "2026-12-24"
+  },
+  "879": {
+   "id": "02-arina-corsicova",
+   "zi": "2026-12-24"
   }
  },
  "raspunsuri": [
