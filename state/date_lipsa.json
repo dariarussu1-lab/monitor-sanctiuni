@@ -371,7 +371,8 @@
   "ef573075ee43c0",
   "4a674a76dbcbac",
   "48d7878155609f",
-  "6c03c8776c5baf"
+  "6c03c8776c5baf",
+  "611da2ff113040"
  ],
  "propuneri": {
   "p800001": {
@@ -9700,7 +9701,7 @@
    "cheie": "611da2ff113040",
    "msg": 870,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O32-societatea-pe-actiuni-de-tip-deschis-tir/\">O32-societatea-pe-actiuni-de-tip-deschis-tir</a>\n\nSursă nouă: <a href=\"https://slobodzeya.org/1497-martynov-aleksandr-vladimirovich.html\">https://slobodzeya.org/1497-martynov-aleksandr-vladimirovich.html</a>\n📎 Sursa: <a href=\"https://slobodzeya.org/1497-martynov-aleksandr-vladimirovich.html\">slobodzeya.org</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:43+02:00",
    "rec": {
     "camp": "sursa",
@@ -9713,7 +9714,9 @@
     "cheie": "611da2ff113040",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "864"
+   "raspuns_la": "864",
+   "decis": "2026-12-24T08:49+02:00",
+   "de": "Purple_venom"
   },
   "p70008710": {
    "cheie": "72074c316edba3",
