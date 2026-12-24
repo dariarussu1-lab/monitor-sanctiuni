@@ -352,7 +352,8 @@
   "f792a2a3e6b53d",
   "bcff0b4dc2a11d",
   "75420539eca4e1",
-  "6c2563d469cd4c"
+  "6c2563d469cd4c",
+  "06019274287e84"
  ],
  "propuneri": {
   "p800001": {
@@ -9267,7 +9268,7 @@
    "cheie": "06019274287e84",
    "msg": 848,
    "text": "📥 <b>Am primit de la tine</b>\n<b>RTR Moldova</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O30-rtr-moldova/\">O30-rtr-moldova</a>\n\nBiografie (eveniment nou): <b>28.12.2023</b> — Consiliul Audiovizualului aprobă în unanimitate retragerea licenței de emisie a „RTR Moldova”.\n📎 Sursa: <a href=\"https://undalibera.md/pagina-principala/consiliul-audiovizualului-posturile-de-televiziune-rtr-moldova-si-bravo-tv-renunta-la-licentele-de-emisie/\">undalibera.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:40+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9282,7 +9283,9 @@
     "cheie": "06019274287e84",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "841"
+   "raspuns_la": "841",
+   "decis": "2026-12-24T08:46+02:00",
+   "de": "Purple_venom"
   },
   "p70008490": {
    "cheie": "bd919332dca089",
