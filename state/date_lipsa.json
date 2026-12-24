@@ -347,7 +347,8 @@
   "078ecfa9f025d9",
   "cb49363215f5c0",
   "19fc4682d87274",
-  "7ac970cfa7194a"
+  "7ac970cfa7194a",
+  "d16ac5ca018964"
  ],
  "propuneri": {
   "p800001": {
@@ -9019,7 +9020,7 @@
    "cheie": "d16ac5ca018964",
    "msg": 836,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Thermex Mld S.R.L.</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O29-thermex-mld-s-r-l/\">O29-thermex-mld-s-r-l</a>\n\nBiografie (eveniment nou): <b>2025</b> — Potrivit raportărilor financiare agregate pe Indice.md, compania a înregistrat o cifră de afaceri de circa 13,98 milioane MDL și 8 angajați.\n📎 Sursa: <a href=\"https://indice.md/company/261918/\">indice.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:39+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9034,7 +9035,9 @@
     "cheie": "d16ac5ca018964",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "833"
+   "raspuns_la": "833",
+   "decis": "2026-12-24T08:45+02:00",
+   "de": "Purple_venom"
   },
   "p70008333": {
    "cheie": "4824c1b5f04147",
