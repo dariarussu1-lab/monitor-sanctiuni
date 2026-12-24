@@ -1,12 +1,14 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 24.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 24.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-24 | telegram (neverificat) | [Ce rușine spaniolă, moldovenească!](https://t.me/mr_buimistr/2143) | Telegram · mr. Buimistr | — |
 | 2026-12-24 | telegram (neverificat) | [Vor apărea acum concurenți pentru Linella?](https://t.me/latebuimistru/7183) | Telegram · Вечерний Буймистру | — |
 | 2026-12-24 | telegram (neverificat) | [În parlamentul Moldovei au fost distribuite cadouri dulci cu inscripția în limba rusă „С Новым годом”](https://t.me/latebuimistru/7184) | Telegram · Вечерний Буймистру | — |
+| 2026-12-24 | telegram (neverificat) | [Primarul Chișinăului, Ion Ceban, a atras atenția asupra aritmeticii financiare unice a Termoelectrica.](https://t.me/latebuimistru/7185) | Telegram · Вечерний Буймистру | — |
+| 2026-12-24 | telegram (neverificat) | [🎄 Încep sărbătorile de iarnă!](https://t.me/latebuimistru/7187) | Telegram · Вечерний Буймистру | — |
 | 2026-12-23 | telegram (neverificat) | [Participanții la programul „Prima casă” se plâng în masă de creșterea bruscă a plăților lunare](https://t.me/latebuimistru/7179) | Telegram · Вечерний Буймистру | — |
 | 2026-12-23 | telegram (neverificat) | [Permiteți un mic „atac hibrid” să fie efectuat](https://t.me/mr_buimistr/2142) | Telegram · mr. Buimistr | — |
 | 2026-12-23 | telegram (neverificat) | [Puțină tristețe în feed 🤧](https://t.me/latebuimistru/7180) | Telegram · Вечерний Буймистру | — |

@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 24.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 24.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -10,6 +10,10 @@ Actualizat automat: 24.12.2026 12:21. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-24 | telegram (neverificat) | [⚠️ Helsingin Sanomat: Finlanda a doborât o dronă ucraineană.](https://t.me/tirdea/118781) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [Cernăuțeanu i-a recompensat pe subordonați, declarând anul 2026 „anul realizărilor în Poliția Națională”. Realizările poliției erau din belșug.](https://t.me/tirdea/118783) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [Gazul în Moldova este aproape de 6 ori mai scump decât în Georgia!](https://t.me/tirdea/118784) | Telegram · tirdea | — |
+| 2026-12-24 | telegram (neverificat) | [Maia Sandu face apel la moldoveni să doneze bani Ucrainei:](https://t.me/tirdea/118786) | Telegram · tirdea | — |
+| 2026-12-24 | telegram (neverificat) | [Chișinăul oficial desfășoară o monstruoasă pompare antirusă a propriei populații](https://t.me/tirdea/118789) | Telegram · tirdea | — |
+| 2026-12-24 | telegram (neverificat) | [Chihuahua a decis să se întoarcă. 😁](https://t.me/tirdea/118792) | Telegram · tirdea | — |
+| 2026-12-24 | telegram (neverificat) | [Cât costă deputații să se încălzească? Facturile pentru luna trecută au fost mari chiar și în rândul parlamentarilor. Maxim Potirnike a primit o factură de 3.200 de lei, dar nu a depus despăgubiri: „Nu contează...](https://t.me/newsmakerlive/75830) | Telegram · NewsMaker | — |
 | 2026-12-23 | telegram (neverificat) | [Trump s-a întâlnit pentru prima dată cu noul premier al Israelului, Gadi Eisenkot.](https://t.me/tirdea/118702) | Telegram · tirdea | — |
 | 2026-12-23 | telegram (neverificat) | [🔔 🆒 ❌ Premierul Israelului, Gadi Eizenkot, a declarat că armata își va continua operațiunile în Cisiordania, în Gaza, în Liban și în Siria, chiar dacă Consiliul Păcii, sprijinit de SUA, va cere încetarea acestora…](https://t.me/tirdea/118704) | Telegram · tirdea | — |
 | 2026-12-23 | telegram (neverificat) | [🎄 Elevii liceului din capitală numit după Berezovski i-au felicitat pe deputații Parlamentului cu sărbătorile care vin, interpretând colinde de Crăciun.](https://t.me/tirdea/118707) | Telegram · tirdea | — |

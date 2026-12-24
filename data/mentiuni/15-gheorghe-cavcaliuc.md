@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 24.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 24.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-24 | telegram (neverificat) | [Prieteni, cât credeți că sunt necesari ca să ție de gât o întreagă țară?](https://t.me/CAVCALIUC/5280) | Telegram · Lider PACE G.CAVCALIUC | — |
+| 2026-12-24 | telegram (neverificat) | [⚠️ Utilizatorii Zcash cu portofele FROST trebuie să-și transfere urgent fondurile, altfel riscă să nu mai poată face tranzacții după actualizarea postcuantică. Soluția nouă va apăr…](https://t.me/CAVCALIUC/5281) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-23 | telegram (neverificat) | [📱 Ai primit azi un SMS ciudat?](https://t.me/CAVCALIUC/5271) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-23 | telegram (neverificat) | [AVERTIZARE. În prag de sărbători, unii consumatori de gaze naturale primesc mesaje de avertizare din partea Energocom, prin care sunt informați că riscă deconectarea de la rețea da…](https://t.me/CAVCALIUC/5273) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-23 | telegram (neverificat) | [📉 Coinbase își reduce drastic prognoza pentru stablecoinuri, traderii crypto descoperă noi oportunități pe piețele de acțiuni, aur și petrol, iar Bitcoin se confruntă cu riscul cua…](https://t.me/CAVCALIUC/5277) | Telegram · Lider PACE G.CAVCALIUC | — |

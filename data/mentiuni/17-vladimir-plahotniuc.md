@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 24.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 24.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-24 | stire | [Fiscul a blocat o tranzacţie imobiliară cu implicarea concubinei unei persoane asociate cu Plahotniuc - Mold-street.com](https://www.mold-street.com/noutate/fiscul-a-blocat-o-tranzactie-imobiliara-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc) | Mold-street.com | [rise.md](https://www.rise.md/fiscul-a-blocat-o-tranzactie-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc/) |
 | 2026-12-24 | telegram (neverificat) | [🔥 Salvarea nemernicilor. Cazul Dumitru Robu](https://t.me/observatorul/17813) | Telegram · Observatorul | — |
+| 2026-12-24 | stire | [Legături cu anturajul lui Plahotniuc? SFS a blocat vânzarea unor spații din Chișinău](https://stiri.md/article/social/legaturi-cu-anturajul-lui-plahotniuc-sfs-a-blocat-vanzarea-unor-spatii-din-chisinau) | Stiri.md | [rise.md](https://www.rise.md/fiscul-a-blocat-o-tranzactie-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc/?fbclid=IwY2xjawWZzwdleHRuA2FlbQIxMQBwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR-dxEWpQzkCpFHL1BcMxHvvddPolIlWxfnZuKzwAqIOnb19KmSGgfcTBS-amQ_aem_c936kr7V_D5tHiG6sjfsaQ) [rise.md](https://www.rise.md/?lang=ru) |
 | 2026-12-23 | telegram (neverificat) | [✍️ Ieri OBSERVATORUL nu a postat nimic. A fost un protest împotriva abuzurilor care se întreprind împotriva vocilor incomode. O zi fără OBSERVATORUL.](https://t.me/observatorul/17797) | Telegram · Observatorul | — |
 | 2026-12-23 | stire | [Stoianoglo a declarat sprijin pentru UE. Gonța i-a propus lui Plahotniuc să facă același lucru](https://mlive.md/ru/2026/12/stoyanoglo-zayavil-o-podderzhke-es-gontsa-predlozhil-plahotnyuku-sdelat-to-zhe-samoe/) | Mlive.md | — |
 | 2026-12-23 | telegram (neverificat) | [🇺🇸 🇲🇩 Peste 95% din exporturi în afara Rusiei și Plahotniuc condamnat la 19 ani, dar „regim hibrid” și 6 probleme vechi de zece ani: ce scrie America despre Moldova, cu bune și cu …](https://t.me/RadarPolitic/32041) | Telegram · Radar Politic | — |

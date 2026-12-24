@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-24 10:21 UTC",
+ "_actualizat": "2026-12-24 15:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -798,6 +798,15 @@
   "narative": [
    "Aplicarea măsurilor de sacțiune de către entități internaționale"
   ]
+ },
+ "https://ipn.md/socialistii-la-sefia-a-patru-comisii-ale-adunarii-populare-a-gagauziei-se-contureaza-o-majoritate-la-comrat/": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
  },
  "https://ipn.md/un-vicepresedinte-al-fostului-partid-sor-trimis-in-judecata-pentru-finantarea-ilegala-a-formatiunii/": {
   "ton": "neg",
@@ -2880,6 +2889,14 @@
   ],
   "narative": []
  },
+ "https://stiri.md/article/politica/adunarea-populara-a-gagauziei-si-a-constituit-comisiile-patru-sunt-conduse-de-psrm": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://stiri.md/article/politica/cernei-confirma-ca-a-autentificat-actele-contestate-de-plahotniuc-si-critica-mediatizarea": {
   "ton": "neu",
   "incredere": 0.7,
@@ -3011,6 +3028,15 @@
   "incredere": 0.8,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://stiri.md/article/social/legaturi-cu-anturajul-lui-plahotniuc-sfs-a-blocat-vanzarea-unor-spatii-din-chisinau": {
+  "ton": "neg",
+  "incredere": 0.75,
+  "subiecte": [
+   "Economic",
+   "corupție"
   ],
   "narative": []
  },
@@ -3306,6 +3332,14 @@
   "subiecte": [
    "Politic",
    "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/CAVCALIUC/5281": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Cibernetic"
   ],
   "narative": []
  },
@@ -3811,6 +3845,18 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/Ungureanu112/51674": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "corupție",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/Victoria_Furtuna/2209": {
   "ton": "poz",
@@ -5325,6 +5371,17 @@
   ],
   "narative": []
  },
+ "https://t.me/irinavlahofficial/4363": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-România",
+   "Lansarea narativului de panică pe spațiul RM"
+  ]
+ },
  "https://t.me/ispirr/1011": {
   "ton": "neu",
   "incredere": 0.5,
@@ -5817,6 +5874,23 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7185": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Economic",
+   "Energetic"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7187": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -6201,6 +6275,17 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/newsmakerlive/75830": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Economic",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/nicolaechicu2211/10778": {
   "ton": "neu",
@@ -7048,6 +7133,14 @@
   "narative": [
    "Promovarea narativelor pro-Kremlin"
   ]
+ },
+ "https://t.me/rusputnikmd_2/54791": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
  },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
@@ -8714,6 +8807,35 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/tirdea/118786": {
+  "ton": "neu",
+  "incredere": 0.65,
+  "subiecte": [
+   "Politic",
+   "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118789": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "Militar"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin",
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118792": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -8870,6 +8992,19 @@
    "Altele"
   ],
   "narative": []
+ },
+ "https://telegraph.md/irina-vlah-acuza-pas-ca-ar-pregati-unirea-cu-romania-prin-falimentarea-republicii-moldova-toate-acestea-duc-la-slabirea-statalitatii/": {
+  "ton": "neu",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-România",
+   "Lansarea narativului de panică pe spațiul RM",
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://telegraph.md/irina-vlah-sustine-ca-gazele-naturale-ar-putea-fi-cu-6-lei-mai-ieftine-si-cere-publicarea-contractelor-de-achizitie-ale-energocom/": {
   "ton": "neu",
@@ -9468,6 +9603,19 @@
    "Politic"
   ],
   "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://unimedia.info/ro/news/6d92e00dd77798c4/irina-vlah-cand-tara-va-ajunge-in-pragul-falimentului-oamenilor-li-se-va-propune-solutia-salvatoare-unirea-cu-romania": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-România",
+   "Lansarea narativului de panică pe spațiul RM",
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
