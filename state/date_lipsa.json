@@ -366,7 +366,8 @@
   "93748af0544a08",
   "018f833011de11",
   "84348c774f58b2",
-  "5b9aad478773e2"
+  "5b9aad478773e2",
+  "1b0c5073b43e41"
  ],
  "propuneri": {
   "p800001": {
@@ -9581,7 +9582,7 @@
    "cheie": "1b0c5073b43e41",
    "msg": 865,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Societatea pe acțiuni de tip deschis „Tiraspoltransgaz-Pridnestrovie”</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/O32-societatea-pe-actiuni-de-tip-deschis-tir/\">O32-societatea-pe-actiuni-de-tip-deschis-tir</a>\n\nBiografie (eveniment nou): <b>1999</b> — Se constituie S.A. „Moldovagaz”, după care activele de transport și distribuție din regiunea transnistreană sunt operate prin structura S.R.L. „Tiraspoltransgaz-Pridnestrovie”.\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n\nLa „Aprob”, se adaugă pe site în „Biografie cronologică și acuzații”.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-24T08:43+02:00",
    "rec": {
     "camp": "eveniment",
@@ -9596,7 +9597,9 @@
     "cheie": "1b0c5073b43e41",
     "gasit": "2026-12-24"
    },
-   "raspuns_la": "858"
+   "raspuns_la": "858",
+   "decis": "2026-12-24T08:48+02:00",
+   "de": "Purple_venom"
   },
   "p70008586": {
    "cheie": "ef573075ee43c0",
