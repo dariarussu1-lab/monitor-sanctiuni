@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 24.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 25.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-25 | stire | [Galbur: Cavcaliuc ar fi păstrat 11 arme de foc după plecarea din funcție](https://ea.md/galbur-cavcaliuc-ar-fi-pastrat-11-arme-de-foc-dupa-plecarea-din-functie/) | EA.md | — |
 | 2026-12-24 | telegram (neverificat) | [Prieteni, cât credeți că sunt necesari ca să ție de gât o întreagă țară?](https://t.me/CAVCALIUC/5280) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-24 | telegram (neverificat) | [⚠️ Utilizatorii Zcash cu portofele FROST trebuie să-și transfere urgent fondurile, altfel riscă să nu mai poată face tranzacții după actualizarea postcuantică. Soluția nouă va apăr…](https://t.me/CAVCALIUC/5281) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-23 | telegram (neverificat) | [📱 Ai primit azi un SMS ciudat?](https://t.me/CAVCALIUC/5271) | Telegram · Lider PACE G.CAVCALIUC | — |

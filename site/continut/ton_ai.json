@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-24 20:20 UTC",
+ "_actualizat": "2026-12-25 10:19 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -354,6 +354,15 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://ea.md/galbur-cavcaliuc-ar-fi-pastrat-11-arme-de-foc-dupa-plecarea-din-functie/": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": []
  },
  "https://ea.md/imobilele-lui-ilan-sor-scoase-la-licitatie-cel-mai-scump-lot-depaseste-177-milioane-de-lei/": {
   "ton": "poz",
@@ -3351,6 +3360,18 @@
   ],
   "narative": []
  },
+ "https://t.me/Kalinin_PRM/13638": {
+  "ton": "poz",
+  "incredere": 0.75,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin",
+   "Narativ anti-Ucraina"
+  ]
+ },
  "https://t.me/LeoAnalitics/1260": {
   "ton": "neu",
   "incredere": 0.6,
@@ -4069,6 +4090,14 @@
   ],
   "narative": []
  },
+ "https://t.me/Victoria_Furtuna/2241": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Cultural"
+  ],
+  "narative": []
+ },
  "https://t.me/agoramd/42870": {
   "ton": "neg",
   "incredere": 0.6,
@@ -4354,6 +4383,14 @@
   ],
   "narative": []
  },
+ "https://t.me/blocul_victoriei/10974": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Cultural"
+  ],
+  "narative": []
+ },
  "https://t.me/bloggermd/594": {
   "ton": "neu",
   "incredere": 0.6,
@@ -4586,6 +4623,15 @@
   "incredere": 0.8,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/canal5_md/64908": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Economic",
+   "Alimentație"
   ],
   "narative": []
  },
@@ -5942,6 +5988,25 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7188": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Energetic",
+   "Alimentație"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/latebuimistru/7189": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -7211,6 +7276,15 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/rusputnikmd_2/54853": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Altele"
+  ],
+  "narative": []
  },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
@@ -8938,6 +9012,50 @@
   "incredere": 0.8,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118809": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118813": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Energetic",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118819": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118823": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118824": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Social"
   ],
   "narative": []
  },

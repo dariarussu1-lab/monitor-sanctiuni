@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 24.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 25.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-25 | telegram (neverificat) | [În urma „independenței” energetice vom avea și mâncare](https://t.me/latebuimistru/7188) | Telegram · Вечерний Буймистру | — |
+| 2026-12-25 | telegram (neverificat) | [Sfatul zilei: Investește în spațiu de locuit 💪](https://t.me/latebuimistru/7189) | Telegram · Вечерний Буймистру | — |
 | 2026-12-24 | telegram (neverificat) | [Ce rușine spaniolă, moldovenească!](https://t.me/mr_buimistr/2143) | Telegram · mr. Buimistr | — |
 | 2026-12-24 | telegram (neverificat) | [Vor apărea acum concurenți pentru Linella?](https://t.me/latebuimistru/7183) | Telegram · Вечерний Буймистру | — |
 | 2026-12-24 | telegram (neverificat) | [În parlamentul Moldovei au fost distribuite cadouri dulci cu inscripția în limba rusă „С Новым годом”](https://t.me/latebuimistru/7184) | Telegram · Вечерний Буймистру | — |

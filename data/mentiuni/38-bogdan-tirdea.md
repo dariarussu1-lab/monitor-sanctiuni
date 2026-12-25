@@ -1,9 +1,15 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 25.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 25.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-25 | telegram (neverificat) | [Odată ce mă îmbogățesc, economisesc niște bani și îmi cumpăr același. 😊](https://t.me/tirdea/118809) | Telegram · tirdea | — |
+| 2026-12-25 | telegram (neverificat) | [„Pur și simplu am uitat că vântul nu bate întotdeauna și soarele nu strălucește întotdeauna”, așa a explicat ministrul german al Economiei despre criza energetică din țară. 😊](https://t.me/tirdea/118813) | Telegram · tirdea | — |
+| 2026-12-25 | telegram (neverificat) | [Türkiye va transfera S-400 rusești în Indonezia de dragul F-35-urilor americane.](https://t.me/tirdea/118819) | Telegram · tirdea | — |
+| 2026-12-25 | telegram (neverificat) | [🙈 Doliu pentru moartea lui Anatoli Nosatiy continuă](https://t.me/tirdea/118823) | Telegram · tirdea | — |
+| 2026-12-25 | telegram (neverificat) | [Necazul este de nesuportat.](https://t.me/tirdea/118824) | Telegram · tirdea | — |
+| 2026-12-25 | telegram (neverificat) | [‼️ Un român a cumpărat salam de la Kaufland. Deoarece nu toată lumea își permite să cumpere un baton întreg de salam, magazinul îl vinde și la felie.](https://t.me/canal5_md/64908) | Telegram · Canal5 | — |
 | 2026-12-24 | telegram (neverificat) | [O poză frumoasă, vei fi de acord. ☺️](https://t.me/tirdea/118772) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [Și de ce atâția bani pentru paradele gay? 😃](https://t.me/tirdea/118773) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [Spectacol de Crăciun, în „biserica” unită a orașului canadian Grosvenor.](https://t.me/tirdea/118778) | Telegram · tirdea | — |
@@ -14,7 +20,7 @@ Actualizat automat: 25.12.2026 07:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-24 | telegram (neverificat) | [Chișinăul oficial desfășoară o monstruoasă pompare antirusă a propriei populații](https://t.me/tirdea/118789) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [Chihuahua a decis să se întoarcă. 😁](https://t.me/tirdea/118792) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [Cât costă deputații să se încălzească? Facturile pentru luna trecută au fost mari chiar și în rândul parlamentarilor. Maxim Potirnike a primit o factură de 3.200 de lei, dar nu a depus despăgubiri: „Nu contează...](https://t.me/newsmakerlive/75830) | Telegram · NewsMaker | — |
-| 2026-12-24 | telegram (neverificat) | [Санду ответили из Украины.](https://t.me/tirdea/118796) | Telegram · tirdea | — |
+| 2026-12-24 | telegram (neverificat) | [Sandu a răspuns din Ucraina.](https://t.me/tirdea/118796) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [Este de ajuns să privești scenele rușinoase ale reînhumării colaboratorilor lui Hitler ca eroi în Ucraina, pentru a înțelege că în această țară există nazism, a declarat Putin.](https://t.me/tirdea/118797) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [Pe 24 decembrie, la Comitetul Executiv al Găgăuziei a avut loc întâlnirea Bașcanului Alexandr Stoianoglo cu Ambasadorul Federației Ruse în Republica Moldova, Oleg Ozerov.](https://t.me/tirdea/118800) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [Trenurile din Moldova circulă pe unele porțiuni ale căii ferate cu o viteză de doar 25 km/h.](https://t.me/tirdea/118805) | Telegram · tirdea | — |

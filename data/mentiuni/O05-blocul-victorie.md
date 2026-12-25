@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Blocul Victorie
 
-Actualizat automat: 18.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 25.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-25 | telegram (neverificat) | [Blocul „Victorie” îi felicită pe toți cei care sărbătoresc astăzi Crăciunul!](https://t.me/blocul_victoriei/10974) | Telegram · Blocul Politic „Victorie“ Политический… | — |
 | 2026-12-16 | telegram (neverificat) | [Curtea Supremă de Justiție a declarat inadmisibil recursul depus de Partidul „Șansă” și de alte trei formațiuni politice care fac parte din blocul „Victorie”.](https://t.me/alexeilungu/7684) | Telegram · Alexei Lungu | — |
 | 2026-12-16 | telegram (neverificat) | [💥 Declarația partidului Chance: Statul capturat de puterea PAS este incapabil să asigure aplicarea imparțială a legii](https://t.me/gagauzreal/46383) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-16 | telegram (neverificat) | [Decizia de a dizolva patru partide incluse în blocul Victoriei va fi contestată în CEDO.](https://t.me/rusputnikmd_2/54040) | Telegram · Sputnik Moldova 2.0 | — |

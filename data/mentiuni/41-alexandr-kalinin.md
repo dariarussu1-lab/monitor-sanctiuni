@@ -1,7 +1,8 @@
 # Mențiuni monitorizate: Alexandr Kalinin
 
-Actualizat automat: 17.12.2026 22:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 25.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-25 | telegram (neverificat) | [‼️ 🇷🇺 Rusia aderă la acordurile de încetare a focului, în ciuda încălcărilor de la Kiev](https://t.me/Kalinin_PRM/13638) | Telegram · Александр Калинин (Kalinin_PRM) | — |
 | 2026-12-17 | telegram (neverificat) | [Prezentat experiența Mytișciului în Camera Publică a Regiunii Moscova](https://t.me/Kalinin_PRM/13634) | Telegram · Александр Калинин (Kalinin_PRM) | — |

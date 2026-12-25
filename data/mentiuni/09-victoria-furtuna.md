@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 23.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 25.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-25 | telegram (neverificat) | [DRAGI CREȘTINI!](https://t.me/Victoria_Furtuna/2241) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-23 | telegram (neverificat) | [❌ Sandu retrage cetățenia pentru „nerecunoașterea Moldovei”. Oponenții cer aplicarea acelorași criterii și în cazul președintei](https://t.me/canal5_md/64733) | Telegram · Canal5 | — |
 | 2026-12-23 | telegram (neverificat) | [🕊️ 🇲🇩 Dragi frați găgăuzi!](https://t.me/Victoria_Furtuna/2239) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-23 | telegram (neverificat) | [⬜️ ⬜️ ⬜️ ⬜️ Cu ocazia împlinirii a 32 de ani de la adoptarea Legii „Cu privire la statutul juridic special al Găgăuziei”, formațiunea politică „MOLDOVA MARE” îi felicită cordial pe toți locuitorii autonomiei.](https://t.me/Victoria_Furtuna/2240) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
