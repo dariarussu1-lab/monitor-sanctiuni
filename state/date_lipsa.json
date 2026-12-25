@@ -9832,19 +9832,19 @@
    "web": "2026-12-11"
   },
   "20-grigore-caramalac": {
-   "wikidata": "2026-12-20"
+   "wikidata": "2026-12-25"
   },
   "21-anatoli-prizenko": {
-   "wikidata": "2026-12-20"
+   "wikidata": "2026-12-25"
   },
   "23-vadim-grozavu": {
    "wikidata": "2026-12-21"
   },
   "26-iurie-neculiti": {
-   "wikidata": "2026-12-20"
+   "wikidata": "2026-12-25"
   },
   "27-ivan-neculiti": {
-   "wikidata": "2026-12-20"
+   "wikidata": "2026-12-25"
   },
   "28-alina-juc": {
    "wikidata": "2026-12-21"
@@ -9919,7 +9919,7 @@
    "wikidata": "2026-12-11"
   },
   "32-alina-samson": {
-   "wikidata": "2026-12-21",
+   "wikidata": "2026-12-25",
    "web": "2026-12-19"
   },
   "34-viktor-baranskyi": {
@@ -10016,30 +10016,30 @@
    "web": "2026-12-14"
   },
   "O31-evil-corp": {
-   "wikidata": "2026-12-20"
+   "wikidata": "2026-12-25"
   },
   "45-vladimir-antiufeev": {
-   "wikidata": "2026-12-20"
+   "wikidata": "2026-12-25"
   },
   "47-mihail-kusakov": {
-   "wikidata": "2026-12-20",
+   "wikidata": "2026-12-25",
    "web": "2026-12-15"
   },
   "O32-societatea-pe-actiuni-de-tip-deschis-tir": {
    "wikidata": "2026-12-19"
   },
   "O33-agent-de-asigurare-lider-asig-societate-": {
-   "wikidata": "2026-12-20"
+   "wikidata": "2026-12-25"
   },
   "O34-organizatia-de-creditare-nebancara-lider": {
-   "wikidata": "2026-12-20"
+   "wikidata": "2026-12-25"
   },
   "O35-novastal-prim-srl": {
-   "wikidata": "2026-12-20",
+   "wikidata": "2026-12-25",
    "web": "2026-12-24"
   },
   "O36-okaf-trading-societatea-cu-raspundere-li": {
-   "wikidata": "2026-12-20"
+   "wikidata": "2026-12-25"
   },
   "O37-societatea-cu-raspundere-limitata-projec": {
    "wikidata": "2026-12-21"
@@ -10062,7 +10062,8 @@
    "wikidata": "2026-12-17"
   },
   "O38-jet4u-s-r-l": {
-   "wikidata": "2026-12-22"
+   "wikidata": "2026-12-22",
+   "web": "2026-12-25"
   }
  },
  "cost": {
@@ -10148,11 +10149,16 @@
    "zi": "2026-12-24",
    "id": "O35-novastal-prim-srl",
    "gasiri": 0
+  },
+  {
+   "zi": "2026-12-25",
+   "id": "O38-jet4u-s-r-l",
+   "gasiri": 0
   }
  ],
  "n": 800086,
- "ultima_rulare": "2026-12-24T15:03+02:00",
- "nota_zi": "2026-12-24",
+ "ultima_rulare": "2026-12-25T15:03+02:00",
+ "nota_zi": "2026-12-25",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -10317,6 +10323,18 @@
   "879": {
    "id": "02-arina-corsicova",
    "zi": "2026-12-24"
+  },
+  "889": {
+   "id": "04-ilia-uzun",
+   "zi": "2026-12-25"
+  },
+  "890": {
+   "id": "08-mihail-vlah",
+   "zi": "2026-12-25"
+  },
+  "891": {
+   "id": "13-iurii-cuznetov",
+   "zi": "2026-12-25"
   }
  },
  "raspunsuri": [
