@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 25.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 25.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -10,6 +10,10 @@ Actualizat automat: 25.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-25 | telegram (neverificat) | [🙈 Doliu pentru moartea lui Anatoli Nosatiy continuă](https://t.me/tirdea/118823) | Telegram · tirdea | — |
 | 2026-12-25 | telegram (neverificat) | [Necazul este de nesuportat.](https://t.me/tirdea/118824) | Telegram · tirdea | — |
 | 2026-12-25 | telegram (neverificat) | [‼️ Un român a cumpărat salam de la Kaufland. Deoarece nu toată lumea își permite să cumpere un baton întreg de salam, magazinul îl vinde și la felie.](https://t.me/canal5_md/64908) | Telegram · Canal5 | — |
+| 2026-12-25 | telegram (neverificat) | [Doi prizonieri au murit în închisorile din Moldova într-o singură zi, relatează online.](https://t.me/tirdea/118825) | Telegram · tirdea | — |
+| 2026-12-25 | telegram (neverificat) | [Dacă nu poți dona bani, vinde-ți casa.](https://t.me/tirdea/118827) | Telegram · tirdea | — |
+| 2026-12-25 | telegram (neverificat) | [Trump se îndoia că Rusia se află în spatele exploziei unei uzine militare din Serbia.](https://t.me/tirdea/118828) | Telegram · tirdea | — |
+| 2026-12-25 | telegram (neverificat) | [Eșecul PAS în Adunarea Populară a Găgăuziei.](https://t.me/tirdea/118832) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [O poză frumoasă, vei fi de acord. ☺️](https://t.me/tirdea/118772) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [Și de ce atâția bani pentru paradele gay? 😃](https://t.me/tirdea/118773) | Telegram · tirdea | — |
 | 2026-12-24 | telegram (neverificat) | [Spectacol de Crăciun, în „biserica” unită a orașului canadian Grosvenor.](https://t.me/tirdea/118778) | Telegram · tirdea | — |

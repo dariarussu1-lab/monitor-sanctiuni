@@ -1,10 +1,12 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 25.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 25.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-25 | telegram (neverificat) | [Administrația Națională a Autostrăzilor a promis că va planta steagul găgăuziei la intrarea în Vulcănești.](https://t.me/rusputnikmd_2/54853) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-25 | telegram (neverificat) | [Eșecul PAS în Adunarea Populară a Găgăuziei.](https://t.me/tirdea/118832) | Telegram · tirdea | — |
+| 2026-12-25 | telegram (neverificat) | [Steaguri ale Moldovei și ale UE în Găgăuzia. De ce sunt indignați politicienii găgăuzi?](https://t.me/nokta_live/58001) | Telegram · Nokta | — |
 | 2026-12-24 | telegram (neverificat) | [Găgăuzia intenționează să dezvolte relațiile cu Rusia, în ciuda schimbărilor în situația politică](https://t.me/rusputnikmd_2/54760) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-24 | stire | [Socialiștii, la șefia a patru comisii ale Adunării Populare a Găgăuziei. Se conturează o majoritate la Comrat?](https://ipn.md/socialistii-la-sefia-a-patru-comisii-ale-adunarii-populare-a-gagauziei-se-contureaza-o-majoritate-la-comrat/) | ipn.md | — |
 | 2026-12-24 | stire | [Adunarea Populară a Găgăuziei și-a constituit comisiile: Patru sunt conduse de PSRM](https://stiri.md/article/politica/adunarea-populara-a-gagauziei-si-a-constituit-comisiile-patru-sunt-conduse-de-psrm) | Stiri.md | — |
