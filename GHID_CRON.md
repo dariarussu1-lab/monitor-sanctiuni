@@ -20,7 +20,7 @@ Cheia îi permite lui cron-job.org **doar** să pornească rulările din acest r
 
 ---
 
-## Partea B: rularea de 4 ori pe zi (5 minute)
+## Partea B: rularea o dată pe zi, la 6:30 (din 26.12.2026; înainte: de 4 ori)
 
 8. Intrați pe [console.cron-job.org/signup](https://console.cron-job.org/signup), faceți-vă cont gratuit și confirmați emailul.
 9. Apăsați **Create cronjob**.
@@ -31,8 +31,8 @@ Cheia îi permite lui cron-job.org **doar** să pornească rulările din acest r
       https://api.github.com/repos/dariarussu1-lab/monitor-sanctiuni/actions/workflows/monitor.yml/dispatches
       ```
     - **Execution schedule**: alegeți **Custom**
-      - **Hours**: bifați **7**, **12**, **17**, **22**
-      - **Minutes**: bifați **15**
+      - **Hours**: bifați doar **6**
+      - **Minutes**: bifați **30**
       - zilele, lunile și zilele săptămânii rămân pe „Every”
 11. În fila **Advanced** completați:
     - **Time zone**: `Europe/Chisinau`
