@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 28.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -122,12 +122,12 @@ Actualizat automat: 28.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-07 | stire | [Plahotniuc rupe tăcerea în instanță. Ce acuzații aduce procurorului de caz la Curtea de Apel, în prima sa intervenție - VIDEO](https://protv.md/politic/plahotniuc-rupe-tacerea-in-instanta-ce-acuzatii-aduce-procurorului-de-caz-la-curtea-de-apel-in-prima-sa-interventie-video---2773663.html) | PRO TV Chișinău | — |
 | 2026-12-07 | stire | [O nouă ședință în dosarul „Frauda Bancară”. Vlad Plahotniuc, prezent prin videoconferință](https://protv.md/politic/o-noua-sedinta-in-dosarul-frauda-bancara-vlad-plahotniuc-prezent-prin-videoconferinta---2773643.html) | PRO TV Chișinău | — |
 | 2026-12-07 | stire | [ULTIMA ORĂ Vladimir Plahotniuc a prezentat în instanță probe care ar demonstra că procurorul Alexandru Cernei a certificat ca fiind conforme cu originalele copiile unor documente falsificate, utilizate de acuzare pentru a obține condamnarea sa în primă in](https://telegraph.md/ultima-ora-vladimir-plahotniuc-a-prezentat-in-instanta-probe-care-ar-demonstra-ca-procurorul-cernei-a-certificat-ca-fiind-conforme-cu-originalele-copiile-unor-documente-falsificate-utilizate-de-ac/) | Telegraph.md | — |
-| 2026-12-07 | stire | [Чего требует прокурор, ведущий дело Владимира Плахотнюка](https://noi.md/ru/obshhestvo/chego-trebuet-prokuror-vedushhij-delo-vladimira-plahotnyuka) | noi.md | — |
-| 2026-12-07 | stire | [Плахотнюк обвинил прокуроров в фальсификации документов по делу о банковском мошенничестве](https://moldova1.md/p/92110) | Moldova 1 | — |
-| 2026-12-07 | stire | [Защита Плахотнюка обвинила прокуроров в подделке документов по делу о краже миллиарда](https://nokta.md/zashhita-plahotnjuka-obvinila-prokurorov-v-poddelke-dokumentov-po-delu-o-krazhe-milliarda/) | Nokta.md | — |
-| 2026-12-07 | stire | [Защита Плахотнюка обвиняет прокуроров в использовании поддельных банковских документов. Прокуроры отвергают обвинения](https://ipn.md/ru/zashhita-plahotnyuka-obvinyaet-prokurorov-v-ispolzovanii-poddelnyh-bankovskih-dokumentov-prokurory-otvergayut-obvineniya/) | ipn.md | — |
-| 2026-12-07 | stire | [В Апелляционной палате сегодня состоится новое заседание по делу Влада Плахотнюка](https://noi.md/ru/amp/politika/v-apellyacionnoj-palate-segodnya-sostoitsya-novoe-zasedanie-po-delu-vlada-plahotnyuka?prev) | noi.md | — |
-| 2026-12-07 | stire | [Доказательства, на основании которых был осужден Плахотнюк, могли быть сфальсифицированы. Экс-лидер ДПМ требует проведения экспертизы](https://mlive.md/ru/2026/12/dokazatelstva-na-osnovanii-kotoryh-byl-osuzhden-plahotnyuk-mogli-byt-sfalsifitsirovany-eks-lider-dpm-trebuet-provedeniya-ekspertizy/) | Mlive.md | — |
+| 2026-12-07 | stire | [Ce cere procurorul care conduce dosarul lui Vladimir Plahotniuc](https://noi.md/ru/obshhestvo/chego-trebuet-prokuror-vedushhij-delo-vladimira-plahotnyuka) | noi.md | — |
+| 2026-12-07 | stire | [Plahotniuc i-a acuzat pe procurori de falsificarea documentelor în dosarul fraudei bancare](https://moldova1.md/p/92110) | Moldova 1 | — |
+| 2026-12-07 | stire | [Apărarea lui Plahotniuc i-a acuzat pe procurori de falsificarea documentelor în dosarul furtului miliardului](https://nokta.md/zashhita-plahotnjuka-obvinila-prokurorov-v-poddelke-dokumentov-po-delu-o-krazhe-milliarda/) | Nokta.md | — |
+| 2026-12-07 | stire | [Apărarea lui Plahotniuc acuză procurorii de folosirea unor documente bancare false. Procurorii resping acuzațiile](https://ipn.md/ru/zashhita-plahotnyuka-obvinyaet-prokurorov-v-ispolzovanii-poddelnyh-bankovskih-dokumentov-prokurory-otvergayut-obvineniya/) | ipn.md | — |
+| 2026-12-07 | stire | [În Camera de Apel are loc astăzi o nouă ședință în dosarul lui Vlad Plahotniuc](https://noi.md/ru/amp/politika/v-apellyacionnoj-palate-segodnya-sostoitsya-novoe-zasedanie-po-delu-vlada-plahotnyuka?prev) | noi.md | — |
+| 2026-12-07 | stire | [Dovezile pe baza cărora a fost condamnat Plahotniuc ar fi putut fi falsificate. Fostul lider al PDM cere efectuarea unei expertize](https://mlive.md/ru/2026/12/dokazatelstva-na-osnovanii-kotoryh-byl-osuzhden-plahotnyuk-mogli-byt-sfalsifitsirovany-eks-lider-dpm-trebuet-provedeniya-ekspertizy/) | Mlive.md | — |
 | 2026-12-06 | telegram (neverificat) | [„Când Sandu protesta împotriva lui Plahotniuc, gazul era ieftin. Și acum ce fac ei? Tot ce fac ei este împotriva poporului. Mafia!”](https://t.me/realmorarinews/29027) | Telegram · Morari.news | — |
 | 2026-12-04 | telegram (neverificat) | [🖥 Parcul IT, lansat de guvernarea PDM/Plahotniuc, este lăudat prin intermediul unui proiect finanțat de Fundația Soros.](https://t.me/moldovatelegraph/188147) | Telegram · Telegraph Moldova | — |
 | 2026-12-04 | telegram (neverificat) | [😁 Ce făcea Plahotniuc atunci când ceva nu i se primea? Cerea declarații din teritoriu.](https://t.me/moldovatelegraph/188155) | Telegram · Telegraph Moldova | — |

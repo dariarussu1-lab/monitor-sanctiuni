@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 28.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -126,7 +126,7 @@ Actualizat automat: 28.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-05 | stire | [Irina Vlah: „Moldova apreciază sprijinul acordat de Turcia”](https://noi.md/md/politica/irina-vlah-moldova-apreciaza-sprijinul-acordat-de-turcia?prev) | noi.md | — |
 | 2026-12-05 | telegram (neverificat) | [❗️ Vlah dezvăluie culisele prezidențialelor din 2024: Filat a propus candidatura ei, Dodon s-a opus categoric](https://t.me/Omniapres/32706) | Telegram · Omniapres.md | — |
 | 2026-12-05 | stire | [(foto/video) Irina Vlah, către colegii de partid: „Direct în inimă” e dedicată echipei noastre, fiecăruia dintre voi](https://unimedia.info/ro/news/0df6851d8b2278e0/foto-video-irina-vlah-catre-colegii-de-partid-direct-in-inima-e-dedicata-echipei-noastre-fiecaruia-dintre-voi.html) | Unimedia | — |
-| 2026-12-05 | stire | [Ирина Влах: Трогательный момент — услышать впечатления о книге «Прямо в сердце» от самих её героев](https://www.md.kp.media/daily/277839.5/5338188/) | MD.KP.MEDIA | — |
+| 2026-12-05 | stire | [Irina Vlah: Este un moment emoționant să auzi impresii despre cartea „Chiar în inimă” de la eroii ei înșiși](https://www.md.kp.media/daily/277839.5/5338188/) | MD.KP.MEDIA | — |
 | 2026-12-04 | stire | [(video) Irina Vlah: Guvernarea PAS are susținerea europenilor, dar de ce oamenii trăiesc mai rău?](https://unimedia.info/ro/news/1196e990370dd885/video-irina-vlah-guvernarea-pas-are-sustinerea-europenilor-dar-de-ce-oamenii-traiesc-mai-rau) | Unimedia | — |
 | 2026-12-04 | stire | [VIDEO / Irina Vlah despre cum se aștepta la percheziții acasă: revelații din cartea „Direct în inimă”](https://bloknot-moldova.ru/news/video-irina-vlakh-o-tom-kak-ozhidala-obyskov-u-seb-2031754) | Блокнот Молдова | — |
 | 2026-12-04 | telegram (neverificat) | [Dreptul la cetățenia Republicii Moldova trebuie stabilit conform prevederilor legii, nu în funcție de convingerile personale ale președintei despre cine merită să fie cetățean al ț…](https://t.me/irinavlahofficial/4180) | Telegram · Irina Vlah | — |

@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-28 15:23 UTC",
+ "_actualizat": "2026-12-28 20:20 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -4571,6 +4571,15 @@
   ],
   "narative": []
  },
+ "https://realitatea.md/tentativa-de-deturnare-a-protestului-fermierilor-de-catre-oamenii-lui-sor-unul-dintre-cei-activi-instigator-la-miting/": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Agricultura"
+  ],
+  "narative": []
+ },
  "https://realitatea.md/ultimele-22-de-mandate-din-adunarea-populara-a-gagauziei-validate-cand-va-avea-loc-prima-sedinta/": {
   "ton": "neu",
   "incredere": 0.9,
@@ -5298,6 +5307,18 @@
   ],
   "narative": []
  },
+ "https://t.me/CAVCALIUC/5292": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Economic",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/Kalinin_PRM/13634": {
   "ton": "neu",
   "incredere": 0.6,
@@ -5698,6 +5719,14 @@
   "subiecte": [
    "Politic",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://t.me/RadarPolitic/32064": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -6240,6 +6269,15 @@
   "narative": [
    "Promovarea narativelor pro-Kremlin"
   ]
+ },
+ "https://t.me/alenaarshinova/14068": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele",
+   "Cultural"
+  ],
+  "narative": []
  },
  "https://t.me/alexeilungu/7613": {
   "ton": "poz",
@@ -7032,6 +7070,17 @@
   ],
   "narative": [
    "Promovarea narativelor anti-UE"
+  ]
+ },
+ "https://t.me/gagauzreal/46837": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://t.me/gontagheorghe/4632": {
@@ -8312,6 +8361,19 @@
   ],
   "narative": []
  },
+ "https://t.me/mirgagauzia/24012": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Tactică de apărare bazată pe victimizare"
+  ]
+ },
  "https://t.me/moldovatelegraph/188147": {
   "ton": "poz",
   "incredere": 0.65,
@@ -8774,6 +8836,15 @@
   ],
   "narative": []
  },
+ "https://t.me/nokta_live/58059": {
+  "ton": "neg",
+  "incredere": 0.75,
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
  "https://t.me/observatorul/17459": {
   "ton": "neu",
   "incredere": 0.8,
@@ -9111,6 +9182,15 @@
   "incredere": 0.7,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/ro_newsmakerlive/70681": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Economic"
   ],
   "narative": []
  },
@@ -9576,6 +9656,27 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/rusputnikmd_2/55103": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Agricultura",
+   "Economic",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/rusputnikmd_2/55105": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": []
  },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
@@ -11486,6 +11587,51 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/tirdea/118945": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Social",
+   "Cultural"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118947": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Social",
+   "Economic",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118951": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118954": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118956": {
+  "ton": "neg",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-UE"
+  ]
  },
  "https://t.me/tv8md/31214": {
   "ton": "neu",

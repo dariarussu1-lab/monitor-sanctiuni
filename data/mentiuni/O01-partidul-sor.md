@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Partidul Șor
 
-Actualizat automat: 28.12.2026 12:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ Actualizat automat: 28.12.2026 12:22. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-04 | sanctiune | [SUA · OFAC SDN: adăugare (SHOR PARTY)](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=39599) | SUA · OFAC SDN | [sanctionssearch.ofac.treas.gov](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=39599) |
 | 2026-12-04 | telegram (neverificat) | [❗️ Este Bașcanul nostru! Apelul surorii lui Guțul către Sandu a stârnit reacții în rețele](https://t.me/canal5_md/63367) | Telegram · Canal5 | — |
 | 2026-12-04 | stire | [Șefa organizației Telenești a fostului Partid „Șor”, condamnată la închisoare; Peste 2,5 milioane de lei vor fi confiscate](https://www.jurnal.md/ro/news/036ce3a3b8c99803/sefa-organizatiei-telenesti-a-fostului-partid-sor-condamnata-la-inchisoare-peste-2-5-milioane-de-lei-vor-fi-confiscati.html) | Jurnal.md | — |
-| 2026-12-04 | stire | [Экс-главу территориальной организации партии «Шор» в Теленештах приговорили к тюремному заключению](https://noi.md/ru/politika/jeks-glavu-territorialinoj-organizacii-partii-shor-v-teleneshtah-prigovorili-k-tyuremnomu-zaklyucheniyu?prev) | noi.md | — |
-| 2026-12-04 | stire | [Председатель территориальной организации бывшей партии «Шор» в Теленештах приговорена к 4 годам лишения свободы. Показания в суде, конфликт с Мариной Таубер и взаимодействие с ZdG в 2022 году](https://www.zdg.md/ru/predsedatel-territorialnoj-organizaczii-byvshej-partii-shor-v-teleneshtah-prigovorena-k-4-godam-lisheniya-svobody-pokazaniya-v-sude-konflikt-s-marinoj-tauber-i/) | Ziarul de Gardă | — |
+| 2026-12-04 | stire | [Fostul șef al organizației teritoriale a partidului „Șor” din Telenești a fost condamnat la închisoare](https://noi.md/ru/politika/jeks-glavu-territorialinoj-organizacii-partii-shor-v-teleneshtah-prigovorili-k-tyuremnomu-zaklyucheniyu?prev) | noi.md | — |
+| 2026-12-04 | stire | [Președinta organizației teritoriale a fostului partid „Șor” din Telenești a fost condamnată la 4 ani de închisoare. Declarații în instanță, conflictul cu Marina Tauber și colaborarea cu ZdG în 2022](https://www.zdg.md/ru/predsedatel-territorialnoj-organizaczii-byvshej-partii-shor-v-teleneshtah-prigovorena-k-4-godam-lisheniya-svobody-pokazaniya-v-sude-konflikt-s-marinoj-tauber-i/) | Ziarul de Gardă | — |
 | 2025-06-05 | stire | [Secretara fostului partid Șor, Svetlana Popan, rămâne sub control judiciar](https://realitatea.md/secretara-fostului-partid-sor-svetlana-popan-ramane-sub-control-judiciar/?utm_source) | realitatea.md | — |
 | 2022-12-16 | stire | [Partidul Șor „dat pe mâna” Procuraturii Anticorupție de către CEC. Încălcările admise de formațiune](https://realitatea.md/partidul-sor-dat-pe-mana-procuraturii-anticoruptie-de-catre-cec-incalcarile-admise-de-formatiune/?utm_source) | realitatea.md | — |
