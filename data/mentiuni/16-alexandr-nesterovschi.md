@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Alexandr Nesterovschi
 
-Actualizat automat: 28.12.2026 11:11. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -13,6 +13,4 @@ Actualizat automat: 28.12.2026 11:11. Mențiunea într-o sursă nu înseamnă co
 | 2026-11-30 | stire | [Lozovan, Nesterovschi și Pînzari s-ar afla în continuare în regiunea transnistreană, afirmă ministra Afacerilor Interne](https://realitatea.md/lozovan-nesterovschi-si-pinzari-s-ar-afla-in-continuare-in-regiunea-transnistreana-afirma-ministra-afacerilor-interne/) | Realitatea.md | — |
 | 2026-11-30 | stire | [Lozovan, Nesterovski și Pânzar se află pe malul stâng al Nistrului: explicațiile ministrului de interne](https://noi.md/ru/politika/lozovan-nesterovskij-i-pynzari-nahodyatsya-na-levom-beregu-dnestra-raziyasneniya-ministra-vnutrennih-del) | noi.md | — |
 | 2026-11-30 | stire | [Nesterovski, Lozovan și Pînzari rămân în Transnistria — ministrul de Interne al Moldovei](https://bloknot-moldova.ru/news/nesterovskiy-lozovan-i-pynzar-ostayutsya-v-pridnes-2030589) | Блокнот Молдова | — |
-| 2026-11-30 | stire | [Нестеровский, Лозован и Пынзарь остаются в Приднестровье — глава МВД Молдовы](https://bloknot-moldova.ru/news/nesterovskiy-lozovan-i-pynzar-ostayutsya-v-pridnes-2030589) | Блокнот Молдова | — |
-| 2026-11-30 | stire | [Лозован, Нестеровский и Пынзарь находятся на левом берегу Днестра: разъяснения министра внутренних дел](https://news.google.com/rss/articles/CBMiywFBVV95cUxPNGxmeHdWeFNVQlhhQTRscHA4TUhIdEEtSGVvYjF0VnRELXFRTmNoUlhHd3Q2VDg5dmpYMENwN0F6bGhxUFpiZjJtcWh1dUx1SFBqVTlZOFlJVkdrUFN6LTNfdGpIZDFnTndaRmVRVVpIcGh3Y2tHcGJTSks2aDByaUxXOEsxTlVHMkRpbGtrWFJzTXZOdXA5aXNJTm5PYjhQSEFISXpuTEFBYkh6WUJPM0J3YTlCbEQyZm5GWWRzLUp3c25vWkVqWjF6cw?oc=5) | noi.md | — |
 | 2026-11-29 | stire | [Nesterovski, Lozovan și Pînzari rămân în Transnistria — ministrul de Interne al Moldovei](https://bloknot-moldova.ru/news/nesterovskiy-lozovan-i-pynzar-ostayutsya-v-pridnes-2030589) | Блокнот Молдова | — |

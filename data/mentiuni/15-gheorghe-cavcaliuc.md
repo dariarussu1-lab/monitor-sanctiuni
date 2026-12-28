@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 28.12.2026 11:11. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-28 | telegram (neverificat) | [SCANDAL. Un veteran al războiului de pe Nistru acuză ministrul Sănătății că refuză să-l primească în audiență. Bărbatul și-a exprimat revolta în timpul unui eveniment public, recla…](https://t.me/CAVCALIUC/5288) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-26 | telegram (neverificat) | [FRUMOS 11 copii s-au născut de Crăciun, la maternitatea Spitalului Clinic Municipal "Gheorghe Paladi" din Chișinău. Cinci băieței și șase fetițe.](https://t.me/CAVCALIUC/5287) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-25 | stire | [Galbur: Cavcaliuc ar fi păstrat 11 arme de foc după plecarea din funcție](https://ea.md/galbur-cavcaliuc-ar-fi-pastrat-11-arme-de-foc-dupa-plecarea-din-functie/) | EA.md | — |
 | 2026-12-25 | telegram (neverificat) | [🎄 Crăciun fericit!](https://t.me/CAVCALIUC/5283) | Telegram · Lider PACE G.CAVCALIUC | — |
@@ -37,7 +38,7 @@ Actualizat automat: 28.12.2026 11:11. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-11 | stire | [Fostul polițist Gheorghe Cavcaliuc și-a găsit un nou domeniu de activitate în Marea Britanie](https://noi.md/md/societate/fostul-politist-gheorghe-cavcaliuc-si-a-gasit-un-nou-domeniu-de-activitate-in-marea-britanie) | noi.md | — |
 | 2026-12-11 | telegram (neverificat) | [Asta-i ediția emisiunii Gonța Media, Ora Diasporei, SUA, 11.XII.2026](https://t.me/CAVCALIUC/5233) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-11 | telegram (neverificat) | [⚡️ ⚡️ ⚡️ Sancțiunile UE împotriva politicienilor moldoveni au fost introduse la cererea verbală a Chișinăului](https://t.me/gagauzreal/46142) | Telegram · Gagauz Real (ГРТ) | — |
-| 2026-12-11 | stire | [Бывший полицейский Георгий Кавкалюк нашёл новую сферу деятельности в Великобритании](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRkhiOTNjSDFiWl81ajY3Zk91dEFYZGpJU0ZrMXhUUkFoOGFnVFdjWUNyX3lJQTAyUnFyMVV4TklvMzM0SEYzOTRTQjU4RlFJWWE2UHFHY3J4VGd4eTk1UXRBNkZZem95SUU5MWQ3TWltQktVNnlUR3ZFSHRMMU1sWUJLV1o0aGl0b0hXMl9KeVpHWFpBM3VjdW9nTEU0cGEzTTNhamxYZW40blNkT255RWFnR0doWUFjcDJjdW0zejZYZjhYNURfWUJ1NkZWN0tUUDFHVjJwclF2YUJzSkJUbnZmWThyaGlyU0dF?oc=5) | noi.md | — |
+| 2026-12-11 | stire | [Бывший полицейский Георгий Кавкалюк нашёл новую сферу деятельности в Великобритании](https://noi.md/ru/obshhestvo/byvshij-policejskij-georgij-kavkalyuk-nashyol-novuyu-sferu-deyatelinosti-v-velikobritanii?prev) | noi.md | — |
 | 2026-12-10 | stire | [Gheorghe Cavcaliuc, angajat într-o firmă din elita juridică britanică](https://stiri.md/article/social/gheorghe-cavcaliuc-angajat-intr-o-firma-din-elita-juridica-britanica) | Stiri.md | — |
 | 2026-12-10 | stire | [Gheorghe Cavcaliuc, consultant într-o firmă de avocatură din Londra. Cu ce se ocupă fostul șef adjunct al IGP](https://www.independent.md/gheorghe-cavcaliuc-consultant-intr-o-firma-de-avocatura-din-londra-cu-ce-se-ocupa-fostul-sef-adjunct-al-igp/) | Independent | — |
 | 2026-12-10 | stire | [Gheorghe Cavcaliuc, cooptat în echipa unei firme britanice de avocatură incluse în clasamentul internațional The Legal 500](https://telegraph.md/gheorghe-cavcaliuc-cooptat-in-echipa-unei-firme-britanice-de-avocatura-incluse-in-clasamentul-international-the-legal-500/) | Telegraph.md | — |

@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Rețeaua A7
 
-Actualizat automat: 28.12.2026 11:07. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-28 | telegram (neverificat) | [„Sentimentul este copleșitor că o astfel de magie s-a întâmplat înainte de Anul Nou, iar sărbătorile au început mai devreme!”, tinerii noștri oaspeți își împărtășesc impresiile despre sărbătoarea de caritate „N...](https://t.me/lantratovaDOBRO/16408) | Telegram · Яна Лантратова | — |
 | 2026-12-23 | stire | [Alternativa SWIFT: compania A7 formează o nouă arhitectură financiară](https://www.forbes.ru/club/575094-al-ternativa-swift-kompania-a7-formiruet-novuu-finansovuu-arhitekturu) | Forbes.ru | — |
 | 2026-12-23 | stire | [Альтернатива SWIFT: компания А7 формирует новую финансовую архитектуру](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFZ4c2txQ0lHWklKNXJxVnI3ZE95MmRPV0x3Z01tOXBVMVkzY0Y2NW1TTHFwM3dWM29LcE9fVkMzMWlfOGEzLWpudmNnblV0cWhIMHZmUlVjdF92ajBnZ090UEpyUkdmYnF2UHplbzBnaDY5T3RKcjhTSzNjVXd0S0dVREU1RW1UVUctTFRWLWU5aVhPQUxuRXJxOXpWd3h5T3pwSzBB?oc=5) | Forbes.ru | — |
 | 2026-12-23 | stire | [Ирина Акопян, компания А7: «В международных расчетах важна устойчивость»](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSWFNMGdwemJTeXBRRk5WcFNqVlUwelRUVnhHU0JERTFBcVVGaXBsSWR0cC1aODF1bTlOSHlSX2pNdjZhUHF4YnVPRlhvcFFWdU9oV3FIeTBRcFhDSFB0VXgydlk2VHZIN0psbURsSzR2M3hjUlZ0YWVlVDYxSjJfdGcxOVNoeUZ5NWVFeXI2SXlFRENlWG8zX1RSLXdtbXc1QkFN?oc=5) | Forbes.ru | — |

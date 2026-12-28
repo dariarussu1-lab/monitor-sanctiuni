@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 28.12.2026 11:11. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -141,7 +141,7 @@ Actualizat automat: 28.12.2026 11:11. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-02 | stire | [Irina Vlah și-a lansat cartea "Direct în inimă”, despre activitatea sa politică](https://noi.md/md/amp/politica/irina-vlah-si-a-lansat-cartea-direct-in-inima-despre-activitatea-sa-politica?prev) | noi.md | — |
 | 2026-12-02 | stire | [Conferință de presă / Irina Vlah](https://ipn.md/conferinta-de-presa-irina-vlah-2/) | ipn.md | — |
 | 2026-12-02 | stire | [Ирина Влах представила свою книгу «Прямо в сердце», посвящённую её политической деятельности](https://noi.md/ru/politika/irina-vlah-predstavila-svoyu-knigu-pryamo-v-serdce-posvyashhyonnuyu-eyo-politicheskoj-deyatelinosti?prev) | noi.md | — |
-| 2026-12-02 | stire | [Ирина Влах представит в населённых пунктах страны книгу о своей политической деятельности](https://news.google.com/rss/articles/CBMirwFBVV95cUxQNzJHS0tuMVk3UGtDLWMtWDQ4MGNmcFZTR19hMWM3RGR3Y2F2Wi1rZ3huWHdLdzZWLVFPT0hseHdYMXFLMVVpSUxlRUwzamYyVFpXYXI3R0xuT3BPdkd0VE1ncWJVendVa1BPQ1owZlFaS0Zodnl2c3hfREVjLWxjN0ZEN1JJbmZEMGJCY3p4TkZzblcwak5ucWVLMFNtTm1WUGppb1lIQTQwN21EalJF?oc=5) | ipn.md | — |
+| 2026-12-02 | stire | [Ирина Влах представит в населённых пунктах страны книгу о своей политической деятельности](https://ipn.md/ru/irina-vlah-predstavit-v-naselyonnyh-punktah-strany-knigu-o-svoej-politicheskoj-deyatelnosti/) | ipn.md | — |
 | 2026-12-02 | stire | [«Прямо в сердце» Ирины Влах. Экс-башкан рассказала в книге о закулисье политической жизни](https://newsmaker.md/ru/pryamo-v-serdcze-iriny-vlah-eks-bashkan-rasskazala-v-knige-o-zakulise-politicheskoi-jizni) | NewsMaker.md | — |
 | 2026-12-02 | stire | [Пресс-конференция / Ирина Влах](https://ipn.md/ru/press-konferencziya-irina-vlah/) | ipn.md | — |
 | 2026-12-01 | stire | [Conferință de presă / Irina Vlah](https://ipn.md/conferinta-de-presa-irina-vlah-2/) | ipn.md | — |

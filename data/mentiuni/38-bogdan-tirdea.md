@@ -1,11 +1,13 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 28.12.2026 11:12. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-28 | telegram (neverificat) | [SUA au lansat lovituri asupra Cubei.](https://t.me/tirdea/118918) | Telegram · tirdea | — |
 | 2026-12-28 | telegram (neverificat) | [SUA au lovit Cuba. Trump amenință cu un nou atac.](https://t.me/tirdea/118923) | Telegram · tirdea | — |
+| 2026-12-28 | telegram (neverificat) | [Patrie sau moarte, vom învinge](https://t.me/tirdea/118928) | Telegram · tirdea | — |
+| 2026-12-28 | telegram (neverificat) | [Deci deputatul socialist Bogdat Țîrdea, nefiind mandatat de nimeni, a mers la Moscova să reprezinte Republica Moldova la consiliul de securitate al CSI, prezidat de criminalul de r…](https://t.me/dragosgalbur/4753) | Telegram · Dragoș Galbur | PNM | — |
 | 2026-12-27 | telegram (neverificat) | [Ucraina a devenit centrul mondial al fraudei telefonice.](https://t.me/tirdea/118908) | Telegram · tirdea | — |
 | 2026-12-27 | telegram (neverificat) | [Marin Andoni a recunoscut că, nu demult, a fost bătut de-a dreptul de răzbunătorii populari.](https://t.me/tirdea/118909) | Telegram · tirdea | — |
 | 2026-12-27 | telegram (neverificat) | [Într-un oraș din Liov a fost instalat un presepiu de Crăciun cu rachete, drone și cu Trump în chip de măgar. 😳](https://t.me/tirdea/118912) | Telegram · tirdea | — |
