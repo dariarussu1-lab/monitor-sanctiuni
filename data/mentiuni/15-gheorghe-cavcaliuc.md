@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 25.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 11:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-26 | telegram (neverificat) | [FRUMOS 11 copii s-au născut de Crăciun, la maternitatea Spitalului Clinic Municipal "Gheorghe Paladi" din Chișinău. Cinci băieței și șase fetițe.](https://t.me/CAVCALIUC/5287) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-25 | stire | [Galbur: Cavcaliuc ar fi păstrat 11 arme de foc după plecarea din funcție](https://ea.md/galbur-cavcaliuc-ar-fi-pastrat-11-arme-de-foc-dupa-plecarea-din-functie/) | EA.md | — |
 | 2026-12-25 | telegram (neverificat) | [🎄 Crăciun fericit!](https://t.me/CAVCALIUC/5283) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-24 | telegram (neverificat) | [Prieteni, cât credeți că sunt necesari ca să ție de gât o întreagă țară?](https://t.me/CAVCALIUC/5280) | Telegram · Lider PACE G.CAVCALIUC | — |

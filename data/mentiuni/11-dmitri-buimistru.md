@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 25.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 11:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,6 +8,8 @@ Actualizat automat: 25.12.2026 17:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-25 | telegram (neverificat) | [Sfatul zilei: Investește în spațiu de locuit 💪](https://t.me/latebuimistru/7189) | Telegram · Вечерний Буймистру | — |
 | 2026-12-25 | telegram (neverificat) | [Ce cadouri ai ales pentru tine de Anul Nou?) 🎄 🎅](https://t.me/mr_buimistr/2144) | Telegram · mr. Buimistr | — |
 | 2026-12-25 | telegram (neverificat) | [Facturile la utilități au crescut cu 56% și salariile](https://t.me/latebuimistru/7190) | Telegram · Вечерний Буймистру | — |
+| 2026-12-25 | telegram (neverificat) | [Igor Grosu despre bilanțul anului: În general a fost bine](https://t.me/mr_buimistr/2145) | Telegram · mr. Buimistr | — |
+| 2026-12-25 | telegram (neverificat) | [Cum a fost petrecerea dumneavoastră de firmă?](https://t.me/latebuimistru/7191) | Telegram · Вечерний Буймистру | — |
 | 2026-12-24 | telegram (neverificat) | [Ce rușine spaniolă, moldovenească!](https://t.me/mr_buimistr/2143) | Telegram · mr. Buimistr | — |
 | 2026-12-24 | telegram (neverificat) | [Vor apărea acum concurenți pentru Linella?](https://t.me/latebuimistru/7183) | Telegram · Вечерний Буймистру | — |
 | 2026-12-24 | telegram (neverificat) | [În parlamentul Moldovei au fost distribuite cadouri dulci cu inscripția în limba rusă „С Новым годом”](https://t.me/latebuimistru/7184) | Telegram · Вечерний Буймистру | — |

@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Alexei Lungu
 
-Actualizat automat: 19.12.2026 17:32. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 11:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-27 | telegram (neverificat) | [La mulți ani, Irina Lozovan!](https://t.me/alexeilungu/7693) | Telegram · Alexei Lungu | — |
+| 2026-12-26 | telegram (neverificat) | [Alexei Lungu: Nicio unire nu va fi! Moldova are nevoie de UE pentru experimente militare](https://t.me/alexeilungu/7692) | Telegram · Alexei Lungu | — |
 | 2026-12-19 | telegram (neverificat) | [Dragi prieteni!](https://t.me/alexeilungu/7690) | Telegram · Alexei Lungu | — |
 | 2026-12-18 | telegram (neverificat) | [PAS a demonstrat încă o dată cum se comportă cu oamenii de serviciile cărora nu mai are nevoie.](https://t.me/alexeilungu/7685) | Telegram · Alexei Lungu | — |
 | 2026-12-16 | telegram (neverificat) | [Curtea Supremă de Justiție a declarat inadmisibil recursul depus de Partidul „Șansă” și de alte trei formațiuni politice care fac parte din blocul „Victorie”.](https://t.me/alexeilungu/7684) | Telegram · Alexei Lungu | — |

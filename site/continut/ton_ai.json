@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-25 15:19 UTC",
+ "_actualizat": "2026-12-28 09:01 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1267,6 +1267,16 @@
    "corupție",
    "procesual-penal",
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://moldova1.md/p/93565/de-ce-nu-este-extradat-ilan-sor-si-unde-s-ar-ascunde-nesterovschi-si-lozovan-explicatiile-sefului-igp": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Infracțiuni",
+   "procesual-penal",
+   "Politic"
   ],
   "narative": []
  },
@@ -3360,6 +3370,15 @@
   ],
   "narative": []
  },
+ "https://t.me/CAVCALIUC/5287": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Sănătate",
+   "Social"
+  ],
+  "narative": []
+ },
  "https://t.me/Kalinin_PRM/13634": {
   "ton": "neu",
   "incredere": 0.6,
@@ -3389,6 +3408,18 @@
   ],
   "narative": [
    "Promovarea narativelor pro-Kremlin"
+  ]
+ },
+ "https://t.me/Kalinin_PRM/13644": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Militar"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin",
+   "Lansarea narativului de panică pe spațiul RM"
   ]
  },
  "https://t.me/LeoAnalitics/1260": {
@@ -3492,6 +3523,17 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/Mishavlah1978/9654": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/Omniapres/32687": {
   "ton": "neu",
   "incredere": 0.9,
@@ -3568,6 +3610,26 @@
   "incredere": 0.7,
   "subiecte": [
    "Militar",
+   "corupție",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/Omniapres/33196": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/Omniapres/33197": {
+  "ton": "neg",
+  "incredere": 0.75,
+  "subiecte": [
+   "procesual-penal",
    "corupție",
    "Politic"
   ],
@@ -4117,6 +4179,25 @@
   ],
   "narative": []
  },
+ "https://t.me/Victoria_Furtuna/2242": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Altele",
+   "Educație"
+  ],
+  "narative": []
+ },
+ "https://t.me/Victoria_Furtuna/2243": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/agoramd/42870": {
   "ton": "neg",
   "incredere": 0.6,
@@ -4202,6 +4283,14 @@
   "subiecte": [
    "Social",
    "Cultural"
+  ],
+  "narative": []
+ },
+ "https://t.me/alenaarshinova/14057": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -4363,6 +4452,26 @@
  "https://t.me/alexeilungu/7690": {
   "ton": "neu",
   "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/alexeilungu/7692": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Militar"
+  ],
+  "narative": [
+   "Promovarea narativelor anti-UE",
+   "Promovarea narativelor anti-România"
+  ]
+ },
+ "https://t.me/alexeilungu/7693": {
+  "ton": "poz",
+  "incredere": 0.6,
   "subiecte": [
    "Altele"
   ],
@@ -5508,6 +5617,45 @@
   ],
   "narative": []
  },
+ "https://t.me/irinavlahofficial/4377": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4387": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/irinavlahofficial/4388": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4398": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Servicii comunale"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/ispirr/1011": {
   "ton": "neu",
   "incredere": 0.5,
@@ -6047,6 +6195,14 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/latebuimistru/7191": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -6361,6 +6517,14 @@
   "incredere": 0.9,
   "subiecte": [
    "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/mr_buimistr/2145": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -9152,6 +9316,63 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/tirdea/118908": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Infracțiuni",
+   "Cibernetic"
+  ],
+  "narative": [
+   "Narativ anti-Ucraina"
+  ]
+ },
+ "https://t.me/tirdea/118909": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118912": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele",
+   "Militar"
+  ],
+  "narative": [
+   "Narativ anti-Ucraina"
+  ]
+ },
+ "https://t.me/tirdea/118914": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118918": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118923": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -10338,6 +10559,16 @@
   "incredere": 0.8,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://www.independent.md/video-in-antalya-a-fost-retinut-serghei-maghin-cautat-de-rusia-pentru-spalarea-a-126-de-miliarde-de-ruble-in-complicitate-cu-platon-si-plahotniuc/": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Infracțiuni",
+   "corupție",
+   "procesual-penal"
   ],
   "narative": []
  },

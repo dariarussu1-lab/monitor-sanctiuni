@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 25.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 11:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-27 | telegram (neverificat) | [❗ 🇲🇩 Reforma administrativ-teritorială promovată de PAS este grăbită, lipsită de un consens real și ridică serioase semne de întrebare privind constituționalitatea sa.](https://t.me/Victoria_Furtuna/2243) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
+| 2026-12-26 | telegram (neverificat) | [🏅 🇲🇩 Ce poate fi mai frumos la sfîrșit de an decît să te bucuri de rezultatele și reușitele copilului tău?](https://t.me/Victoria_Furtuna/2242) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-25 | telegram (neverificat) | [DRAGI CREȘTINI!](https://t.me/Victoria_Furtuna/2241) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-23 | telegram (neverificat) | [❌ Sandu retrage cetățenia pentru „nerecunoașterea Moldovei”. Oponenții cer aplicarea acelorași criterii și în cazul președintei](https://t.me/canal5_md/64733) | Telegram · Canal5 | — |
 | 2026-12-23 | telegram (neverificat) | [🕊️ 🇲🇩 Dragi frați găgăuzi!](https://t.me/Victoria_Furtuna/2239) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |

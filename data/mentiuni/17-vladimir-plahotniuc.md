@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 25.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 11:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-27 | stire | [VIDEO. În Antalya a fost reținut Serghei Maghin, căutat de Rusia pentru spălarea a 126 de miliarde de ruble, în complicitate cu Platon și Plahotniuc](https://www.independent.md/video-in-antalya-a-fost-retinut-serghei-maghin-cautat-de-rusia-pentru-spalarea-a-126-de-miliarde-de-ruble-in-complicitate-cu-platon-si-plahotniuc/) | Independent | — |
 | 2026-12-24 | stire | [Fiscul a blocat o tranzacţie imobiliară cu implicarea concubinei unei persoane asociate cu Plahotniuc - Mold-street.com](https://www.mold-street.com/noutate/fiscul-a-blocat-o-tranzactie-imobiliara-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc) | Mold-street.com | [rise.md](https://www.rise.md/fiscul-a-blocat-o-tranzactie-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc/) |
 | 2026-12-24 | telegram (neverificat) | [🔥 Salvarea nemernicilor. Cazul Dumitru Robu](https://t.me/observatorul/17813) | Telegram · Observatorul | — |
 | 2026-12-24 | stire | [Legături cu anturajul lui Plahotniuc? SFS a blocat vânzarea unor spații din Chișinău](https://stiri.md/article/social/legaturi-cu-anturajul-lui-plahotniuc-sfs-a-blocat-vanzarea-unor-spatii-din-chisinau) | Stiri.md | [rise.md](https://www.rise.md/fiscul-a-blocat-o-tranzactie-cu-implicarea-concubinei-unei-persoane-asociate-cu-plahotniuc/?fbclid=IwY2xjawWZzwdleHRuA2FlbQIxMQBwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR-dxEWpQzkCpFHL1BcMxHvvddPolIlWxfnZuKzwAqIOnb19KmSGgfcTBS-amQ_aem_c936kr7V_D5tHiG6sjfsaQ) [rise.md](https://www.rise.md/?lang=ru) |

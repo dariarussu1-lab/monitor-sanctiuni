@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 23.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 11:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-28 | telegram (neverificat) | [Anul 2026 se încheie, și câteva cuvinte despre represiunile împotriva Bașcanei populare Evghenia Guțul și despre situația în ansamblu](https://t.me/Mishavlah1978/9654) | Telegram · Михаил Влах | — |
 | 2026-12-23 | telegram (neverificat) | [Dragi locuitori ai Găgăuziei!](https://t.me/Mishavlah1978/9651) | Telegram · Михаил Влах | — |
 | 2026-12-23 | stire | [Găgăuzia marchează 32 de ani de autonomie: concert festiv și felicitări din partea lui Stoianoglo, Kiseleva și Guțul](https://nokta.md/gagauziya-otmechaet-32-god-avtonomii-prazdnichnyj-kontsert-i-pozdravleniya-stoyanoglo-kiseeva-i-gutsul/) | Nokta.md | — |
 | 2026-12-23 | telegram (neverificat) | [❤️ Evghenia Guțul: „Vom depăși încercările și vom apăra drepturile Gagauz Yeri”](https://t.me/mirgagauzia/23771) | Telegram · Мир Гагаузии | — |

@@ -1,9 +1,13 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 24.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 11:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-28 | telegram (neverificat) | [Locuitorii raionului Dondușeni au primit cu îngrijorare reforma administrației publice locale. Doar în acest raion, 18 sate vor rămâne fără propriile primării. INIMA MOLDOVEI va ur…](https://t.me/irinavlahofficial/4398) | Telegram · Irina Vlah | — |
+| 2026-12-27 | telegram (neverificat) | [Alături de echipa INIMA MOLDOVEI, am discutat la Rîșcani despre problemele raionului, inițiativele partidului și planurile pentru anul 2027. Vă mulțumesc pentru susținere!](https://t.me/irinavlahofficial/4377) | Telegram · Irina Vlah | — |
+| 2026-12-27 | telegram (neverificat) | [Raionul Rîșcani are un potențial economic considerabil. Însă, la tarifele actuale, întreprinderile sunt nevoite să se gândească nu la dezvoltare, ci la supraviețuire. INIMA MOLDOVE…](https://t.me/irinavlahofficial/4387) | Telegram · Irina Vlah | — |
+| 2026-12-27 | telegram (neverificat) | [Forța INIMA MOLDOVEI stă în oamenii cărora le pasă de soarta orașelor, satelor și a întregii noastre țări. Mulțumesc echipei noastre din Dondușeni!](https://t.me/irinavlahofficial/4388) | Telegram · Irina Vlah | — |
 | 2026-12-24 | telegram (neverificat) | [Întâlnire la Comrat cu oameni dragi mie. Ne leagă ani de muncă în comun, realizări comune și relații umane sincere. Prețuiesc foarte mult încrederea voastră!](https://t.me/irinavlahofficial/4352) | Telegram · Irina Vlah | — |
 | 2026-12-24 | telegram (neverificat) | [Discuție sinceră cu comrățenii – despre ce ne unește, despre grijile și speranțele oamenilor, despre viitorul Găgăuziei și al Moldovei. Mulțumesc fiecăruia pentru sprijin și încredere!](https://t.me/irinavlahofficial/4362) | Telegram · Irina Vlah | — |
 | 2026-12-24 | stire | [Irina Vlah: Când țara va ajunge în pragul falimentului, oamenilor li se va propune „soluția salvatoare” – unirea cu România?!](https://unimedia.info/ro/news/6d92e00dd77798c4/irina-vlah-cand-tara-va-ajunge-in-pragul-falimentului-oamenilor-li-se-va-propune-solutia-salvatoare-unirea-cu-romania) | Unimedia | — |
