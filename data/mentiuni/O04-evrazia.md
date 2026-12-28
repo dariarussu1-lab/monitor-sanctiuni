@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Organizația Evrazia
 
-Actualizat automat: 28.12.2026 11:07. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 17:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-28 | telegram (neverificat) | [Legăturile dintre oameni sunt mai importante decât politica](https://t.me/alenaarshinova/14067) | Telegram · Алёна Аршинова Z | — |
 | 2026-12-27 | telegram (neverificat) | [❤️ Prieteni, uitați-vă cât de frumos este în Grădina Orașului nostru de iarnă! 🎄](https://t.me/alenaarshinova/14057) | Telegram · Алёна Аршинова Z | — |
 | 2026-12-22 | telegram (neverificat) | [Întâmpinăm în Grădina noastră de iarnă pe copiii din raioanele regiunii Tver! 🎄](https://t.me/alenaarshinova/14041) | Telegram · Алёна Аршинова Z | — |
 | 2026-12-19 | telegram (neverificat) | [❤️ Stimați locuitori, astăzi deschidem Grădina noastră orășenească de iarnă!](https://t.me/alenaarshinova/14018) | Telegram · Алёна Аршинова Z | — |
@@ -14,4 +15,4 @@ Actualizat automat: 28.12.2026 11:07. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-15 | telegram (neverificat) | [Peste un milion de oameni s-au unit pentru a păstra memoria Marii Victorii ❤️](https://t.me/alenaarshinova/14007) | Telegram · Алёна Аршинова Z | — |
 | 2026-12-06 | telegram (neverificat) | [Limba rusă ca valoare de bază a Eurasiei](https://t.me/ncmuvalues/79) | Telegram · НЦМУ «Ценностный суверенитет» | — |
 | 2026-12-04 | stire | [ANO „Eurasia” plănuiește să deschidă Centre de limbă și cultură rusă la Osh și Karakol](https://kg.akipress.org/news:2577004/?from) | АКИpress | — |
-| 2026-12-04 | stire | [АНО «Евразия» планирует открыть Центры русского языка и культуры в Оше и Караколе](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fVS1aRlYzUW9IMVJ6MFByUW5KMzZ2bk0xZVJ1RlNvdlhyOWRBMmstaTdzVUk1cDNnNERLMUtkTmppTjhBS05TLXVCLW8?oc=5) | АКИpress | — |
+| 2026-12-04 | stire | [АНО «Евразия» планирует открыть Центры русского языка и культуры в Оше и Караколе](https://kg.akipress.org/news:2577004) | АКИpress | — |

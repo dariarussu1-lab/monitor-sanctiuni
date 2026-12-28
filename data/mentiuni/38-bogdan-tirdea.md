@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 28.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,10 +8,15 @@ Actualizat automat: 28.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-28 | telegram (neverificat) | [SUA au lovit Cuba. Trump amenință cu un nou atac.](https://t.me/tirdea/118923) | Telegram · tirdea | — |
 | 2026-12-28 | telegram (neverificat) | [Patrie sau moarte, vom învinge](https://t.me/tirdea/118928) | Telegram · tirdea | — |
 | 2026-12-28 | telegram (neverificat) | [Deci deputatul socialist Bogdat Țîrdea, nefiind mandatat de nimeni, a mers la Moscova să reprezinte Republica Moldova la consiliul de securitate al CSI, prezidat de criminalul de r…](https://t.me/dragosgalbur/4753) | Telegram · Dragoș Galbur | PNM | — |
+| 2026-12-28 | telegram (neverificat) | [Fermierii care protestau au cerut demisia ministrului Agriculturii Eugen Osmokescu.](https://t.me/tirdea/118930) | Telegram · tirdea | — |
+| 2026-12-28 | telegram (neverificat) | [‼️ Ministrul a ieșit la fermierii care protestau și a auzit cereri de demisie](https://t.me/tirdea/118934) | Telegram · tirdea | — |
+| 2026-12-28 | telegram (neverificat) | [🔥 🔥 🆒 PCCOCS nu a găsit temeiuri pentru a porni un dosar penal împotriva lui Bogdan Tsirdi în baza denunțului lui Dragoș Galbur.](https://t.me/tirdea/118939) | Telegram · tirdea | — |
+| 2026-12-28 | telegram (neverificat) | [Cuba a rupt relațiile diplomatice cu Statele Unite.](https://t.me/tirdea/118941) | Telegram · tirdea | — |
 | 2026-12-27 | telegram (neverificat) | [Ucraina a devenit centrul mondial al fraudei telefonice.](https://t.me/tirdea/118908) | Telegram · tirdea | — |
 | 2026-12-27 | telegram (neverificat) | [Marin Andoni a recunoscut că, nu demult, a fost bătut de-a dreptul de răzbunătorii populari.](https://t.me/tirdea/118909) | Telegram · tirdea | — |
 | 2026-12-27 | telegram (neverificat) | [Într-un oraș din Liov a fost instalat un presepiu de Crăciun cu rachete, drone și cu Trump în chip de măgar. 😳](https://t.me/tirdea/118912) | Telegram · tirdea | — |
 | 2026-12-27 | telegram (neverificat) | [Paginile anonime de pe Facebook, în spatele cărora, bănuiesc, stă SIB, continuă să se înmulțească, încercând să îl intimideze și să îl defăimeze pe umilul vostru slujitor.](https://t.me/tirdea/118914) | Telegram · tirdea | — |
+| 2026-12-27 | telegram (neverificat) | [Tsyrdya: autoritățile au pierdut legătura cu realitatea](https://t.me/govoritmd/12098) | Telegram · GovoritMD.com | новости Молдовы | — |
 | 2026-12-25 | telegram (neverificat) | [Odată ce mă îmbogățesc, economisesc niște bani și îmi cumpăr același. 😊](https://t.me/tirdea/118809) | Telegram · tirdea | — |
 | 2026-12-25 | telegram (neverificat) | [„Pur și simplu am uitat că vântul nu bate întotdeauna și soarele nu strălucește întotdeauna”, așa a explicat ministrul german al Economiei despre criza energetică din țară. 😊](https://t.me/tirdea/118813) | Telegram · tirdea | — |
 | 2026-12-25 | telegram (neverificat) | [Türkiye va transfera S-400 rusești în Indonezia de dragul F-35-urilor americane.](https://t.me/tirdea/118819) | Telegram · tirdea | — |

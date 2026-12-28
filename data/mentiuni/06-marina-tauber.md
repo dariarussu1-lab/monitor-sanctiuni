@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 28.12.2026 11:09. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-28 | stire | [Ce blochează extrădarea lui Șor și a lui Tauber](https://noi.md/md/societate/ce-blocheaza-extradarea-lui-sor-si-a-lui-tauber) | noi.md | — |
 | 2026-12-24 | telegram (neverificat) | [🍵 Ceaiul, cafeaua, compotul și limonada nu vor fi accizate. Guvernul susține aplicarea TVA de 12% pentru băuturile nealcoolice în HoReCa](https://t.me/Redactia_MD/24806) | Telegram · Redactia.md | — |
 | 2026-12-24 | telegram (neverificat) | [Dragă Maria Vladimirovna! Din toată inima vă felicităm cu ocazia zilei de naștere!](https://t.me/Marina_Tauber/23234) | Telegram · Marina Tauber | — |
 | 2026-12-24 | telegram (neverificat) | [Rusia și cooperarea internațională. Participarea Marinei Tauber la forumurile internaționale rusești, dezvoltarea legăturilor umanitare, economice și sociale.](https://t.me/Marina_Tauber/23235) | Telegram · Marina Tauber | — |
@@ -35,12 +36,11 @@ Actualizat automat: 28.12.2026 11:09. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-07 | sanctiune | [UE · Lista consolidată (FSF): modificare (Marina Tauberová)]() | UE · Lista consolidată (FSF) | — |
 | 2026-12-07 | telegram (neverificat) | [Marina Tauber, fosta deputată a parlamentului:](https://t.me/canal5_md/63567) | Telegram · Canal5 | — |
 | 2026-12-06 | stire | [Alegerile din Moldova din 2025 au fost organizate de Bruxelles, a spus Tauber](https://worldinform.ru/articles/id-vyborami-v-moldavii-v-2025-godu-dirizhiroval-bryussel-zajavila-tauber.html) | The World Inform | — |
-| 2026-12-04 | stire | [Председатель территориальной организации бывшей партии «Шор» в Теленештах приговорена к 4 годам лишения свободы. Показания в суде, конфликт с Мариной Таубер и взаимодействие с ZdG в 2022 году](https://www.zdg.md/ru/predsedatel-territorialnoj-organizaczii-byvshej-partii-shor-v-teleneshtah-prigovorena-k-4-godam-lisheniya-svobody-pokazaniya-v-sude-konflikt-s-marinoj-tauber-i/) | Ziarul de Gardă | — |
+| 2026-12-04 | stire | [Președinta organizației teritoriale a fostului partid „Șor” din Telenești a fost condamnată la 4 ani de închisoare. Declarații în instanță, conflictul cu Marina Tauber și colaborarea cu ZdG în 2022](https://www.zdg.md/ru/predsedatel-territorialnoj-organizaczii-byvshej-partii-shor-v-teleneshtah-prigovorena-k-4-godam-lisheniya-svobody-pokazaniya-v-sude-konflikt-s-marinoj-tauber-i/) | Ziarul de Gardă | — |
 | 2026-12-03 | stire | [Moldova îi învață pe cetățeni să renunțe la statutul de stat, a spus Tauber](https://www.ritmeurasia.ru/news--2026-12-03--moldavija-priuchaet-grazhdan-k-otkazu-ot-gosudarstvennosti-zajavila-tauber-92053) | Ритм Евразии | — |
 | 2026-12-03 | telegram (neverificat) | [Marina Tauber a acuzat-o pe Sandu și pe Grosu de încercări de subminare a statalității moldovenești](https://t.me/canal5ru/77844) | Telegram · Канал5 | — |
 | 2026-12-03 | telegram (neverificat) | [⚡️ Marina Tauber îi acuză pe Sandu și Grosu că subminează statalitatea Republicii Moldova](https://t.me/canal5_md/63236) | Telegram · Canal5 | — |
 | 2026-12-03 | telegram (neverificat) | [Fosta deputată a cerut consolidarea sprijinului pentru persoanele cu dizabilități din Moldova](https://t.me/beltskienovosti/23461) | Telegram · Бельцы Сегодня | — |
-| 2026-12-03 | stire | [Молдавия приучает граждан к отказу от государственности, заявила Таубер](https://www.ritmeurasia.ru/news--2026-12-03--moldavija-priuchaet-grazhdan-k-otkazu-ot-gosudarstvennosti-zajavila-tauber-92053) | Ритм Евразии | — |
 | 2026-12-02 | telegram (neverificat) | [Nimeni nu trebuie să sune un judecător. Ajunge ca acesta să aștepte un verdict despre propria avere sau o semnătură pentru propria carieră.](https://t.me/bloggermd/594) | Telegram · BLOGGER.MD | Opinii | — |
 | 2026-11-25 | stire | [Tauber critică premiul NATO acordat Maiei Sandu, dar închide ochii la dronele rusești peste Moldova](https://tvrmoldova.md/article/882cd715412578ad/tauber-critica-premiul-nato-acordat-maiei-sandu-dar-inchide-ochii-la-dronele-rusesti-peste-moldova.html) | TVR MOLDOVA | — |
 | 2026-11-24 | stire | [Judecătoarea din dosarul Tauber mai câștigă timp. CSM a amânat examinarea raportului de evaluare](https://tvrmoldova.md/article/63ac7c83d7b49829/judecatoarea-din-dosarul-tauber-mai-castiga-timp-csm-a-amanat-examinarea-raportului-de-evaluare.html) | TVR MOLDOVA | — |

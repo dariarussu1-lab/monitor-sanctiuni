@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 28.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-28 | stire | [TOP TRM / Evenimentele anului 2026: Plahotniuc la închisoare, Leancă în căutare - dosarele de rezonanță în care au fost pronunțate sentințe](https://moldova1.md/p/93616/top-trm--evenimentele-anului-2026-plahotniuc-la-inchisoare-leanca-in-cautare--dosarele-de-rezonanta-in-care-au-fost-pronuntate-sentinte) | Moldova 1 | — |
 | 2026-12-27 | stire | [VIDEO. În Antalya a fost reținut Serghei Maghin, căutat de Rusia pentru spălarea a 126 de miliarde de ruble, în complicitate cu Platon și Plahotniuc](https://www.independent.md/video-in-antalya-a-fost-retinut-serghei-maghin-cautat-de-rusia-pentru-spalarea-a-126-de-miliarde-de-ruble-in-complicitate-cu-platon-si-plahotniuc/) | Independent | — |
 | 2026-12-26 | stire | [Apărarea lui Vladimir Plahotniuc a сerut înlocuirea procurorului de caz](https://noi.md/md/societate/apararea-lui-vladimir-plahotniuc-a-serut-inlocuirea-procurorului-de-caz?prev) | noi.md | [zdg.md](https://www.zdg.md/stiri/apararea-lui-vladimir-plahotniuc-a-solicitat-inlocuirea-procurorului-de-caz-in-dosarul-ajuns-la-apel/) |
 | 2026-12-26 | stire | [Dodon susține că Plahotniuc ar fi angajat asasini din Odesa pentru a se menține la putere în 2019](https://noi.md/md/politica/dodon-sustine-ca-plahotniuc-ar-fi-angajat-asasini-din-odesa-pentru-a-se-mentine-la-putere-in-2019?prev) | noi.md | — |

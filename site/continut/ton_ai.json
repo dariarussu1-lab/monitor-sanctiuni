@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-28 10:24 UTC",
+ "_actualizat": "2026-12-28 15:23 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -286,6 +286,14 @@
   ],
   "narative": []
  },
+ "https://cotidianul.md/43722/noua-componenta-a-adunarii-populare-a-gagauziei-26-de-independenti-opt-socialisti-si-un-reprezentant-al-man/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://cotidianul.md/43761/ion-sturza-dupa-condamnarile-in-dosarul-concesionarii-aeroportului-dezvaluie-discutiile-pe-care-le-ar-fi-avut-cu-iurie-leanca-inaintea-tranzactiei-fostul-premier-sustine-ca-filat-sor-si-plahotniuc/": {
   "ton": "neg",
   "incredere": 0.8,
@@ -351,6 +359,15 @@
   ],
   "narative": []
  },
+ "https://cotidianul.md/45322/protestul-fermierilor-din-fata-guvernului-in-atentia-gruparii-sor-un-presupus-membru-al-retelei-semnalat-printre-manifestanti-agricultorii-cer-prelungirea-licentierii-importurilor-din-ucraina/": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Agricultura"
+  ],
+  "narative": []
+ },
  "https://cotidianul.md/ru/41856/%D0%9F%D0%BE-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D0%9A%D0%B0%D1%80%D0%B0%D0%BC%D0%B0%D0%BB%D0%B0%D0%BA%D0%B0--%D0%BF%D0%BE%D0%B4%D0%B6%D0%BE%D0%B3-%D0%B4%D0%B2%D1%83%D1%85-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B9-%D0%BD%D0%B0-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B5--%D1%81%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BF%D0%BE-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D1%8E-%D0%A4%D0%A1%D0%91-%D0%B4%D0%B2%D1%83%D0%BC%D1%8F-%D0%BF%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8-%D0%B8%D0%B7-%D0%93%D0%B0%D0%B3%D0%B0%D1%83%D0%B7%D0%B8%D0%B8--%D0%B1/": {
   "ton": "neg",
   "incredere": 0.8,
@@ -405,6 +422,15 @@
   "narative": [
    "Acțiuni procesual-penale de documentare a infracțiunilor"
   ]
+ },
+ "https://cotidianul.md/ru/43722/%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9-%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2-%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE-%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D1%8F-%D0%93%D0%B0%D0%B3%D0%B0%D1%83%D0%B7%D0%B8%D0%B8%3A-26-%D0%BD%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D1%8B%D1%85-%D0%B4%D0%B5%D0%BF%D1%83%D1%82%D0%B0%D1%82%D0%BE%D0%B2--%D0%B2%D0%BE%D1%81%D0%B5%D0%BC%D1%8C-%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2-%D0%B8-%D0%BE%D0%B4%D0%B8%D0%BD-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D0%BE%D1%82-%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D0%B8-%C2%AB%D0%9C%D0%B0%D0%BD%C2%BB./": {
+  "ton": "neu",
+  "incredere": 0.95,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
  },
  "https://cotidianul.md/ru/43761/%D0%98%D0%BE%D0%BD-%D0%A1%D1%82%D1%83%D1%80%D1%86%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5-%D0%B2%D1%8B%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B0-%D0%BF%D0%BE-%D0%B4%D0%B5%D0%BB%D1%83-%D0%BE-%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%81%D1%81%D0%B8%D0%B8-%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D0%B0-%D1%80%D0%B0%D1%81%D0%BA%D1%80%D1%8B%D0%BB-%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D1%81%D0%B2%D0%BE%D0%B8%D1%85-%D1%8F%D0%BA%D0%BE%D0%B1%D1%8B-%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%B2%D1%88%D0%B8%D1%85%D1%81%D1%8F-%D0%BE%D0%B1%D1%81/": {
   "ton": "neg",
@@ -589,6 +615,15 @@
   "subiecte": [
    "Politic",
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://echofm.online/news/cherez-kriptokoshelki-rossijskoj-platyozhnoj-kompanii-a7-za-polgoda-proshlo-bolshe-10-mlrd-vyyasnila-ft": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "corupție"
   ],
   "narative": []
  },
@@ -1027,6 +1062,14 @@
   ],
   "narative": []
  },
+ "https://ipn.md/partidul-inima-moldovei-va-sesiza-consiliului-europei-in-legatura-cu-reforma-administratiei-locale/": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://ipn.md/ru/%D0%B0%D0%B4%D0%B2%D0%BE%D0%BA%D0%B0%D1%82-%D0%BF%D0%BB%D0%B0%D1%85%D0%BE%D1%82%D0%BD%D1%8E%D0%BA%D0%B0-%D0%B7%D0%B0%D1%8F%D0%B2%D0%BB%D1%8F%D0%B5%D1%82-%D0%BE-%D1%80%D0%B8%D1%81%D0%BA%D0%B5/": {
   "ton": "neu",
   "incredere": 0.7,
@@ -1090,6 +1133,14 @@
   ],
   "narative": []
  },
+ "https://ipn.md/ru/czik-ustanovil-limity-finansirovaniya-dlya-vyborov-v-narodnoe-sobranie-gagauzii/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://ipn.md/ru/eks-premer-yurie-lyanke-osuzhden-po-delu-o-konczessii-aeroporta-prokuror-on-pokinul-stranu-19-noyabrya/": {
   "ton": "neg",
   "incredere": 0.9,
@@ -1126,11 +1177,71 @@
   ],
   "narative": []
  },
+ "https://ipn.md/ru/kakovy-usloviya-dlya-kandidatov-na-dolzhnost-deputata-narodnogo-sobraniya-gagauzii/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://ipn.md/ru/mandaty-13-deputatov-narodnogo-sobraniya-gagauzii-podtverzhdeny-posle-pervogo-tura-vyborov/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://ipn.md/ru/narodnoe-sobranie-gagauzii-naznachilo-datu-inauguraczii-aleksandra-stoyanoglo/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://ipn.md/ru/narodnoe-sobranie-gagauzii-prinyalo-deklaracziyu-osparivayushhuyu-reshenie-konstituczionnogo-suda/": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://ipn.md/ru/narodnoe-sobranie-gagauzii-priznalo-vakantnoj-dolzhnost-bashkana/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://ipn.md/ru/predsedatel-narodnogo-sobraniya-gagauzii-prizval-kishinev-k-dialogu-i-primireniyu/": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://ipn.md/ru/press-konferencziya-irina-vlah/": {
   "ton": "neu",
   "incredere": 0.8,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://ipn.md/ru/soczialisty-vozglavili-chetyre-komissii-narodnogo-sobraniya-gagauzii-formiruetsya-li-bolshinstvo-v-komrate/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
@@ -1145,6 +1256,14 @@
   "narative": [
    "Aplicarea măsurilor de sacțiune de către entități internaționale"
   ]
+ },
+ "https://ipn.md/ru/utverzhdeny-poslednie-22-mandata-deputatov-narodnogo-sobraniya-gagauzii/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Alegeri"
+  ],
+  "narative": []
  },
  "https://ipn.md/ru/vasile-tofan-my-dolzhny-ostavit-pozadi-etap-gagauzii-shora-i-vystroit-otnosheniya-zanovo/": {
   "ton": "neu",
@@ -1173,6 +1292,23 @@
    "Politic",
    "corupție",
    "procesual-penal"
+  ],
+  "narative": []
+ },
+ "https://ipn.md/ru/vtoroj-tur-vyborov-bashkana-i-deputatov-narodnogo-sobraniya-gagauzii-sostoitsya-29-noyabrya/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://ipn.md/ru/vybory-v-narodnoe-sobranie-gagauzii-26-nezavisimyh-kandidatov-vosem-soczialistov-i-odin-predstavitel-man/": {
+  "ton": "neu",
+  "incredere": 0.95,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
@@ -1289,6 +1425,16 @@
    "Strategia procesuală de apărare"
   ]
  },
+ "https://kg.akipress.org/news:2577004": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Cultural"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
+ },
  "https://kg.akipress.org/news:2577004/?from": {
   "ton": "neu",
   "incredere": 0.6,
@@ -1349,6 +1495,17 @@
   ],
   "narative": []
  },
+ "https://logos-pres.md/noutati/leanca-sunt-condamnat-pentru-o-hotarare-colectiva-a-guvernului/": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "procesual-penal",
+   "corupție"
+  ],
+  "narative": [
+   "Strategia procesuală de apărare"
+  ]
+ },
  "https://logos-pres.md/ru/novosti/delo-ilana-shora-o-nezakonnom-finansirovanii-partiy-peredali-v-sud/": {
   "ton": "neu",
   "incredere": 0.85,
@@ -1392,6 +1549,14 @@
   "subiecte": [
    "procesual-penal",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://m.radiochisinau.md/adunarea-populara-a-gagauziei-a-stabilit-data-investirii-lui-alexandr-stoianoglo---231861.html": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -1848,11 +2013,29 @@
   ],
   "narative": []
  },
+ "https://moldova1.md/p/93616/top-trm--evenimentele-anului-2026-plahotniuc-la-inchisoare-leanca-in-cautare--dosarele-de-rezonanta-in-care-au-fost-pronuntate-sentinte": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Politic",
+   "procesual-penal"
+  ],
+  "narative": []
+ },
  "https://moldova1.md/p/93651/%D0%B3%D0%BB%D0%B0%D0%B2%D0%B0-%D0%B3%D0%B8%D0%BF-%D0%BE-%D1%82%D0%BE%D0%BC-%D0%BF%D0%BE%D1%87%D0%B5%D0%BC%D1%83-%D0%B8%D0%BB%D0%B0%D0%BD%D0%B0-%D1%88%D0%BE%D1%80%D0%B0-%D0%BD%D0%B5-%D1%8D%D0%BA%D1%81%D1%82%D1%80%D0%B0%D0%B4%D0%B8%D1%80%D1%83%D1%8E%D1%82-%D0%B2-%D0%BC%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D1%83-%D0%B8-%D0%B3%D0%B4%D0%B5-%D0%BC%D0%BE%D0%B3%D1%83%D1%82-%D1%81%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B5%D1%81%D1%82%D0%B5%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9-%D0%B8-%D0%BB%D0%BE%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD": {
   "ton": "neg",
   "incredere": 0.8,
   "subiecte": [
    "Infracțiuni",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://moldovainform.md/ru/news/20261220/70255.html": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
    "Politic"
   ],
   "narative": []
@@ -2344,6 +2527,14 @@
   ],
   "narative": []
  },
+ "https://newsmaker.md/ro/adunarea-popular%C4%83-a-g%C4%83g%C4%83uziei-a-decis-c%C3%A2nd-va-depune-stoianoglo-jur%C4%83m%C3%A2ntul-de-%C3%AEnvestire-%C3%AEn-func%C8%9Bia-de-ba%C8%99can": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://newsmaker.md/ro/avoca%C8%9Bii-lui-plahotniuc-insist%C4%83-pe-audierea-lui-andronachi-poate-acesta-influen%C8%9Ba-sentin%C8%9Ba": {
   "ton": "neu",
   "incredere": 0.8,
@@ -2606,6 +2797,15 @@
    "Lansarea narativului de panică pe spațiul RM"
   ]
  },
+ "https://newsmaker.md/ru/okolo-23-tys-izbiratelei-progolosovali-na-vyborah-bashkana-i-narodnogo-sobraniya-gagauzii-kto-golosuet-aktivnee-vsego": {
+  "ton": "neu",
+  "incredere": 0.95,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://newsmaker.md/ru/predstavitelnicza-moldovy-stala-miss-international-2026-pri-chem-tut-plahotnyuk": {
   "ton": "neg",
   "incredere": 0.7,
@@ -2703,6 +2903,15 @@
   "incredere": 0.8,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://newsmaker.md/ru/v-narodnom-sobranii-gagauzii-bolshinstvo-mest-zaimut-nezavisimye-kandidaty-u-psrm-8-mandatov-u-man-odin": {
+  "ton": "neu",
+  "incredere": 0.95,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
@@ -3155,6 +3364,15 @@
   "narative": [
    "Strategia procesuală de apărare"
   ]
+ },
+ "https://noi.md/md/societate/ce-blocheaza-extradarea-lui-sor-si-a-lui-tauber": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "procesual-penal",
+   "Politic"
+  ],
+  "narative": []
  },
  "https://noi.md/md/societate/ce-cere-procurorul-care-instrumenteaza-dosarul-lui-vladimir-plahotniuc": {
   "ton": "neu",
@@ -3626,6 +3844,14 @@
    "Măsuri insuficiente din partea statului privind candidații la alegeri"
   ]
  },
+ "https://nokta.md/cis-gagauzii-podtverdil-mandaty-vseh-35-deputatov-narodnogo-sobraniya-kogda-sostoitsya-pervoe-zasedanie/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://nokta.md/delo-o-nezakonnom-finansirovanii-shorom-partii-alde-doshlo-do-suda/": {
   "ton": "neu",
   "incredere": 0.85,
@@ -3633,6 +3859,14 @@
    "procesual-penal",
    "Politic",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://nokta.md/dmitrij-kiseev-vozglavil-narodnoe-sobranie-gagauzii/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -3790,6 +4024,15 @@
   ],
   "narative": []
  },
+ "https://nokta.md/opredelilis-vse-35-deputatov-novogo-narodnogo-sobraniya-gagauzii-spisok/": {
+  "ton": "neu",
+  "incredere": 0.95,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://nokta.md/prezidentura-otkazalas-rassmatrivat-prosbu-dodona-o-pomilovanii-gutsul/": {
   "ton": "neu",
   "incredere": 0.8,
@@ -3825,6 +4068,23 @@
   "subiecte": [
    "Politic",
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://nokta.md/program/zapis-pryamogo-efira-itogi-vtorogo-tura-vyborov-bashkana-i-vyborov-v-narodnoe-sobranie-gagauzii/": {
+  "ton": "neu",
+  "incredere": 0.95,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://nokta.md/stoianoglo-consultatii-deputati-nsg-majoritate/": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },
@@ -4148,6 +4408,14 @@
   ],
   "narative": []
  },
+ "https://radiomoldova.md/p/92386/dmitri-chiseev-noul-presedinte-al-adunarii-populare-de-la-comrat": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://radiomoldova.md/p/92679/lupta-cu-reteaua-sor-nu-trebuie-sa-afecteze-moldovenii-de-buna-credinta-premierul-cere-simplificarea-de-declarare-a-banilor": {
   "ton": "neu",
   "incredere": 0.85,
@@ -4163,6 +4431,14 @@
   "incredere": 0.75,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://realitatea.md/candidatii-independentii-si-socialistii-vor-imparti-mandatele-in-adunarea-populara-a-gagauziei-rezultatele-turului-doi/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Alegeri"
   ],
   "narative": []
  },
@@ -4375,6 +4651,14 @@
   ],
   "narative": []
  },
+ "https://ru.beincrypto.com/czb-nazval-usloviya-dopuska-stejblkoina-a7a5-k-torgam/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://rumafia.io/news/110805-sekretnyj_dhet_za_515_milliona_dollarov_iz_parka_ilana_shora_roman_abramovich_letaet_na_samolete_sozdatelja_sistemy_obhoda_sanktsij_na_tajnye_peregovory": {
   "ton": "neg",
   "incredere": 0.9,
@@ -4566,6 +4850,15 @@
   "narative": [
    "Strategia procesuală de apărare"
   ]
+ },
+ "https://stiri.md/article/politica/sunt-colonel-in-rezerva-valeriu-lazar-a-recunoscut-ca-este-ofiter-sis": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "procesual-penal"
+  ],
+  "narative": []
  },
  "https://stiri.md/article/politica/tauber-despre-sanctiunile-ue-solicitarea-chisinaului-a-fost-formulata-verbal": {
   "ton": "neu",
@@ -4974,6 +5267,34 @@
   "subiecte": [
    "Sănătate",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/CAVCALIUC/5289": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Agricultura",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/CAVCALIUC/5290": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/CAVCALIUC/5291": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Infracțiuni"
   ],
   "narative": []
  },
@@ -5804,6 +6125,15 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/Victoria_Furtuna/2244": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Agricultura",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/agoramd/42870": {
   "ton": "neg",
   "incredere": 0.6,
@@ -5899,6 +6229,17 @@
    "Altele"
   ],
   "narative": []
+ },
+ "https://t.me/alenaarshinova/14067": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Cultural"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
  },
  "https://t.me/alexeilungu/7613": {
   "ton": "poz",
@@ -6704,6 +7045,16 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/govoritmd/12098": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/irinavlahofficial/4177": {
   "ton": "neu",
   "incredere": 0.75,
@@ -7270,6 +7621,26 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/irinavlahofficial/4399": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4409": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Agricultura",
+   "Economic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/ispirr/1011": {
   "ton": "neu",
   "incredere": 0.5,
@@ -7285,6 +7656,17 @@
    "Social"
   ],
   "narative": []
+ },
+ "https://t.me/lantratovaDOBRO/16409": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
  },
  "https://t.me/latebuimistru/7114": {
   "ton": "neu",
@@ -7833,6 +8215,14 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7193": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -8155,6 +8545,14 @@
   "incredere": 0.8,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/mr_buimistr/2146": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Alimentație"
   ],
   "narative": []
  },
@@ -8668,6 +9066,17 @@
    "procesual-penal"
   ],
   "narative": []
+ },
+ "https://t.me/realmorarinews/30075": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "procesual-penal",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://t.me/risemoldova/688": {
   "ton": "neg",
@@ -11042,6 +11451,42 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118930": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Agricultura",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118934": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Agricultura",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118939": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "procesual-penal",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118941": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -11154,11 +11599,28 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/wtfmoldova/97282": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/zdgmd/25514": {
   "ton": "neu",
   "incredere": 0.9,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/zdgmd/25624": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "procesual-penal"
   ],
   "narative": []
  },
@@ -11478,6 +11940,15 @@
   ],
   "narative": []
  },
+ "https://tv8.md/2026/11/30/turul-doi-pentru-adunarea-populara-a-gagauziei-independentii-au-castigat-in-16-circumscriptii/313525": {
+  "ton": "neu",
+  "incredere": 0.95,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://tv8.md/2026/11/30/video-prima-reactie-a-lui-iurie-leanca-dupa-condamnarea-la-6-ani-de-inchisoare-am-trait-s-o-vad-si-pe-asta/313551": {
   "ton": "neg",
   "incredere": 0.75,
@@ -11563,6 +12034,15 @@
   ],
   "narative": []
  },
+ "https://tv8.md/2026/12/18/video-alerta-cu-bomba-la-comrat-sedinta-adunarii-populare-a-gagauziei-reluata-dupa-circa-cinci-ore/314700": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Altele",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://tv8.md/ru/2026/11/02/ocherednoe-zasedanie-po-delu-plakhotnyuka-advokati-potrebovali-snyat-arest-s-chasti-aktivov-i-otstranit-prokurora/311889": {
   "ton": "neu",
   "incredere": 0.8,
@@ -11642,6 +12122,15 @@
    "Alegeri",
    "Politic",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://tv8.md/ru/2026/11/30/vtoroi-tur-viborov-v-narodnoe-sobranie-gagauzii-izbrani-22-deputata-nezavisimie-kandidati-pobedili-v-16-okrugakh/313530": {
+  "ton": "neu",
+  "incredere": 0.95,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
@@ -12182,6 +12671,15 @@
   ],
   "narative": []
  },
+ "https://unimedia.info/ro/news/d614f352922a4a4f/igor-dodon-dupa-scrutinul-din-gagauzia-psrm-va-forma-cea-mai-numeroasa-fractiune-din-adunarea-populara-felicit-toti-deputatii-si-pe-bascanul-ales.html": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://unimedia.info/ro/news/d6527d6a20951829/mai-avem-in-discutie-doi-candidati-tinteste-sau-nu-irina-vlah-fotoliul-de-primar-al-chisinaului.html?utm_source": {
   "ton": "neu",
   "incredere": 0.8,
@@ -12344,6 +12842,14 @@
   "incredere": 0.9,
   "subiecte": [
    "Alegeri",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.anticoruptie.md/ro/post_show/stiri/demisia-presedintelui-interimar-al-adunarii-populare-a-utag-legala-dar-paralizanta": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
    "Politic"
   ],
   "narative": []
@@ -13417,6 +13923,15 @@
   ],
   "narative": []
  },
+ "https://www.zdg.md/ru/kto-eti-35-deputatov-voshedshih-v-novyj-sostav-narodnogo-sobraniya-gagauzii-v-spiske-tolko-dve-zhenshhiny/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://www.zdg.md/ru/kto-vozglavit-narodnoe-sobranie-gagauzii-novyj-predsedatel-ranee-byl-oshtrafovan-za-elektoralnuyu-korrupcziyu-odnako-sud-otmenil-administrativnoe-nakazanie/": {
   "ton": "neg",
   "incredere": 0.6,
@@ -13511,6 +14026,15 @@
    "Strategia procesuală de apărare"
   ]
  },
+ "https://www.zdg.md/ru/zhitelej-gagauzii-priglashayut-v-voskresene-na-izbiratelnye-uchastki-dlya-uchastiya-vo-vtorom-ture-vyborov-na-dolzhnost-bashkana-i-deputatov-narodnogo-sobraniya-gagauzii/": {
+  "ton": "neu",
+  "incredere": 0.95,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
+ },
  "https://www.zdg.md/stiri/a-acceptat-interpol-cererea-de-dare-in-cautare-internationala-a-fostului-premier-iurie-leanca-raspunsul-lui-viorel-cernauteanu/": {
   "ton": "neu",
   "incredere": 0.8,
@@ -13544,6 +14068,15 @@
   "narative": [
    "Strategia procesuală de apărare"
   ]
+ },
+ "https://www.zdg.md/stiri/politic/cine-sunt-cei-35-de-deputati-ai-adunarii-populare-a-gagauziei-doar-doua-femei-au-obtinut-mandate/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
+  ],
+  "narative": []
  },
  "https://www.zdg.md/stiri/politic/drum-incheiat-pentru-partidul-sansa-csj-a-lasat-in-vigoare-decizia-de-dizolvare-a-formatiunii-politice-dupa-nereguli-de-raportare-financiara/": {
   "ton": "neg",
@@ -13611,6 +14144,14 @@
    "Politic",
    "corupție",
    "procesual-penal"
+  ],
+  "narative": []
+ },
+ "https://www.ziarulnational.md/independentii-domina-adunarea-populara-a-gagauziei-doar-noua-deputati-provin-din-partide/": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Alegeri"
   ],
   "narative": []
  },
@@ -13692,6 +14233,14 @@
   "subiecte": [
    "Politic",
    "procesual-penal"
+  ],
+  "narative": []
+ },
+ "https://zugo.md/politica/a-fost-ales-presedintele-adunarii-populare-a-gagauziei/256792/politica": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  }

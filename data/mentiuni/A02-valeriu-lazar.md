@@ -1,11 +1,13 @@
 # Mențiuni monitorizate: Valeriu Lazăr
 
-Actualizat automat: 28.12.2026 12:22. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-28 | telegram (neverificat) | [❗️ Valeriu Lazăr dezvăluie că a fost ofițer de securitate: „Am combinat munca la Guvern cu activitatea operativă”](https://t.me/Omniapres/33196) | Telegram · Omniapres.md | — |
 | 2026-12-28 | telegram (neverificat) | [Fostul vicepremier și ministru al Economiei, Valeriu Lazăr, a dezvăluit , într-un interviu pentru CU SENS, că a activat în cadrul Serviciului de Informații și Securitate și că deți…](https://t.me/rodicacravcenco7zile/5622) | Telegram · Rodica Cravcenco (7zile) | — |
+| 2026-12-28 | stire | [„Sunt colonel în rezervă”: Valeriu Lazăr a recunoscut că este ofițer SIS](https://stiri.md/article/politica/sunt-colonel-in-rezerva-valeriu-lazar-a-recunoscut-ca-este-ofiter-sis) | Stiri.md | — |
+| 2026-12-28 | telegram (neverificat) | [🗣️ „Ei erau siguri că eu n-am să vin”: fostul ministru Lazăr crede că sentința i-a fost schimbată în ultimul moment](https://t.me/realmorarinews/30075) | Telegram · Morari.news | — |
 | 2026-12-27 | stire | [Valeriu Lazăr, despre dosarul concesionării Aeroportului: „Am impresia că există o înțelegere între procurori și judecători”](https://t.me/Omniapres/33197) | Telegram · Omniapres.md | — |
 | 2026-12-27 | stire | [«Молдова исчерпала свою модель». Экс-министр экономики Валериу Лазэр объяснил, почему не растет экономика и при чем здесь дело о концессии аэропорта](https://newsmaker.md/ru/moldova-ischerpala-svoyu-model-eks-ministr-ekonomiki-valeriu-lazer-obyasnil-pochemu-ne-rastet-ekonomika-i-pri-chem-zdes-delo-o-konczessii-aeroporta) | NewsMaker.md | — |
 | 2026-12-15 | telegram (neverificat) | [😡 „Pur și simplu prim-ministrul” Lianca e gata să-i dea pe toți de gol: „De ce Sandu, Rechan și Lazăr sunt liberi, iar mie, pentru ceea ce au făcut și ei, mi-au dat pedeapsă reală?”](https://t.me/gagauzreal/46310) | Telegram · Gagauz Real (ГРТ) | — |

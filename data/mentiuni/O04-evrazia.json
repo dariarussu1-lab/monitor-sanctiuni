@@ -1,5 +1,25 @@
 [
  {
+  "data": "2026-12-28",
+  "tip": "telegram",
+  "titlu": "Legăturile dintre oameni sunt mai importante decât politica",
+  "link": "https://t.me/alenaarshinova/14067",
+  "publicatie": "Telegram · Алёна Аршинова Z",
+  "sursa_primara": [],
+  "alte_publicatii": [],
+  "persoane": [
+   "Organizația Evrazia"
+  ],
+  "title": "Legăturile dintre oameni sunt mai importante decât politica",
+  "neverificat": true,
+  "interes_national": [
+   "aliniere la Rusia",
+   "statalitate și identitate",
+   "asociere cu motivul sancțiunii"
+  ],
+  "titlu_original": "Связи между людьми важнее политики"
+ },
+ {
   "data": "2026-12-27",
   "tip": "telegram",
   "titlu": "❤️ Prieteni, uitați-vă cât de frumos este în Grădina Orașului nostru de iarnă! 🎄",
@@ -188,13 +208,14 @@
   "data": "2026-12-04",
   "tip": "stire",
   "titlu": "АНО «Евразия» планирует открыть Центры русского языка и культуры в Оше и Караколе",
-  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fVS1aRlYzUW9IMVJ6MFByUW5KMzZ2bk0xZVJ1RlNvdlhyOWRBMmstaTdzVUk1cDNnNERLMUtkTmppTjhBS05TLXVCLW8?oc=5",
+  "link": "https://kg.akipress.org/news:2577004",
   "publicatie": "АКИpress",
   "sursa_primara": [],
   "alte_publicatii": [],
   "persoane": [
    "Organizația Evrazia"
   ],
-  "title": "АНО «Евразия» планирует открыть Центры русского языка и культуры в Оше и Караколе - АКИpress"
+  "title": "АНО «Евразия» планирует открыть Центры русского языка и культуры в Оше и Караколе - АКИpress",
+  "link_google": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fVS1aRlYzUW9IMVJ6MFByUW5KMzZ2bk0xZVJ1RlNvdlhyOWRBMmstaTdzVUk1cDNnNERLMUtkTmppTjhBS05TLXVCLW8?oc=5"
  }
 ]

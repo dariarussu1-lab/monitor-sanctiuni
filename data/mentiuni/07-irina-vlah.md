@@ -1,10 +1,12 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 28.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-28 | telegram (neverificat) | [Locuitorii raionului Dondușeni au primit cu îngrijorare reforma administrației publice locale. Doar în acest raion, 18 sate vor rămâne fără propriile primării. INIMA MOLDOVEI va ur…](https://t.me/irinavlahofficial/4398) | Telegram · Irina Vlah | — |
+| 2026-12-28 | telegram (neverificat) | [În fiecare raion al Republicii Moldova ni se alătură oameni care sunt gata să contribuie împreună la schimbarea țării în bine. Mă bucur că tot mai mulți oameni care împărtășesc ace…](https://t.me/irinavlahofficial/4399) | Telegram · Irina Vlah | — |
+| 2026-12-28 | telegram (neverificat) | [Nu putem construi o economie puternică ruinându-i pe cei care muncesc pământul. Sprijinirea agricultorilor autohtoni este una dintre prioritățile INIMA MOLDOVEI.](https://t.me/irinavlahofficial/4409) | Telegram · Irina Vlah | — |
 | 2026-12-27 | telegram (neverificat) | [Alături de echipa INIMA MOLDOVEI, am discutat la Rîșcani despre problemele raionului, inițiativele partidului și planurile pentru anul 2027. Vă mulțumesc pentru susținere!](https://t.me/irinavlahofficial/4377) | Telegram · Irina Vlah | — |
 | 2026-12-27 | telegram (neverificat) | [Raionul Rîșcani are un potențial economic considerabil. Însă, la tarifele actuale, întreprinderile sunt nevoite să se gândească nu la dezvoltare, ci la supraviețuire. INIMA MOLDOVE…](https://t.me/irinavlahofficial/4387) | Telegram · Irina Vlah | — |
 | 2026-12-27 | telegram (neverificat) | [Forța INIMA MOLDOVEI stă în oamenii cărora le pasă de soarta orașelor, satelor și a întregii noastre țări. Mulțumesc echipei noastre din Dondușeni!](https://t.me/irinavlahofficial/4388) | Telegram · Irina Vlah | — |
@@ -132,18 +134,15 @@ Actualizat automat: 28.12.2026 12:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-04 | telegram (neverificat) | [Această noapte o țin minte în cele mai mici detalii. Atunci nu știam încă ce încercare va fi 26 septembrie 2025.](https://t.me/irinavlahofficial/4179) | Telegram · Irina Vlah | — |
 | 2026-12-04 | telegram (neverificat) | [Prima prezentare a cărții „Direct în inimă” — pentru protagoniștii ei, echipa INIMA MOLDOVEI. Chiar și după încercările dramatice prin care am trecut, ne-am păstrat încrederea în n…](https://t.me/irinavlahofficial/4182) | Telegram · Irina Vlah | — |
 | 2026-12-04 | telegram (neverificat) | [Irina Vlah: Nu am avut niciodată conflicte cu Maia Sandu](https://t.me/Omniapres/32687) | Telegram · Omniapres.md | — |
-| 2026-12-04 | stire | [ВИДЕО / Ирина Влах о том, как ожидала обысков у себя дома: откровения из книги «Прямо в сердце»](https://bloknot-moldova.ru/news/video-irina-vlakh-o-tom-kak-ozhidala-obyskov-u-seb-2031754) | Блокнот Молдова | — |
-| 2026-12-04 | stire | [Ирина Влах об итогах власти PAS: «Преуспели только в поиске оправданий собственных провалов](https://www.md.kp.media/daily/277839.5/5337737/) | MD.KP.MEDIA | — |
+| 2026-12-04 | stire | [Irina Vlah despre bilanțul guvernării PAS: „Au reușit doar să găsească justificări pentru propriile eșecuri”](https://www.md.kp.media/daily/277839.5/5337737/) | MD.KP.MEDIA | — |
 | 2026-12-03 | telegram (neverificat) | [Din 2021, PAS deține întreaga putere, însă singurul lucru la care s-a priceput este să găsească scuze pentru propriile eșecuri. INIMA MOLDOVEI propune o altă abordare a guvernării …](https://t.me/irinavlahofficial/4177) | Telegram · Irina Vlah | — |
 | 2026-12-02 | stire | [Irina Vlah își va prezenta în localitățile din țară cartea despre activitatea sa politică](https://ipn.md/irina-vlah-isi-va-prezenta-in-localitatile-din-tara-cartea-despre-activitatea-sa-politica/) | ipn.md | — |
 | 2026-12-02 | stire | [(video) Irina Vlah, lidera Partidului Republican „Inima Moldovei”, a lansat cartea „Direct în Inimă”: A venit timpul să vă povestesc totul](https://unimedia.info/ro/news/075672d2afb8f802/video-irina-vlah-lidera-partidului-republican-inima-moldovei-a-lansat-cartea-direct-in-inima-a-venit-timpul-sa-va-povestesc-totul.html) | Unimedia | — |
 | 2026-12-02 | stire | [Irina Vlah va prezenta în localitățile țării cartea despre activitatea sa politică](https://ipn.md/ru/irina-vlah-predstavit-v-naselyonnyh-punktah-strany-knigu-o-svoej-politicheskoj-deyatelnosti/) | ipn.md | — |
 | 2026-12-02 | stire | [Irina Vlah și-a lansat cartea "Direct în inimă”, despre activitatea sa politică](https://noi.md/md/amp/politica/irina-vlah-si-a-lansat-cartea-direct-in-inima-despre-activitatea-sa-politica?prev) | noi.md | — |
 | 2026-12-02 | stire | [Conferință de presă / Irina Vlah](https://ipn.md/conferinta-de-presa-irina-vlah-2/) | ipn.md | — |
-| 2026-12-02 | stire | [Ирина Влах представила свою книгу «Прямо в сердце», посвящённую её политической деятельности](https://noi.md/ru/politika/irina-vlah-predstavila-svoyu-knigu-pryamo-v-serdce-posvyashhyonnuyu-eyo-politicheskoj-deyatelinosti?prev) | noi.md | — |
-| 2026-12-02 | stire | [Ирина Влах представит в населённых пунктах страны книгу о своей политической деятельности](https://ipn.md/ru/irina-vlah-predstavit-v-naselyonnyh-punktah-strany-knigu-o-svoej-politicheskoj-deyatelnosti/) | ipn.md | — |
-| 2026-12-02 | stire | [«Прямо в сердце» Ирины Влах. Экс-башкан рассказала в книге о закулисье политической жизни](https://newsmaker.md/ru/pryamo-v-serdcze-iriny-vlah-eks-bashkan-rasskazala-v-knige-o-zakulise-politicheskoi-jizni) | NewsMaker.md | — |
-| 2026-12-02 | stire | [Пресс-конференция / Ирина Влах](https://ipn.md/ru/press-konferencziya-irina-vlah/) | ipn.md | — |
+| 2026-12-02 | stire | [Irina Vlah și-a prezentat cartea „Dreptul la inimă”, dedicată activităților sale politice](https://noi.md/ru/politika/irina-vlah-predstavila-svoyu-knigu-pryamo-v-serdce-posvyashhyonnuyu-eyo-politicheskoj-deyatelinosti?prev) | noi.md | — |
+| 2026-12-02 | stire | [„Chiar în inimă” de Irina Vlah. Fostul bașkan a vorbit într-o carte despre culisele vieții politice](https://newsmaker.md/ru/pryamo-v-serdcze-iriny-vlah-eks-bashkan-rasskazala-v-knige-o-zakulise-politicheskoi-jizni) | NewsMaker.md | — |
 | 2026-12-01 | stire | [Conferință de presă / Irina Vlah](https://ipn.md/conferinta-de-presa-irina-vlah-2/) | ipn.md | — |
 | 2026-12-01 | stire | [Irina Vlah: Restricţiile de activitate impuse Partidului ”Inima Moldovei” vor expira pe data de 25 septembrie](http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source) | realitatea.md | — |
 | 2026-12-01 | stire | [Irina Vlah și-a prezentat noua carte „Direct în inimă”](http://www.infotag.md/press_release-ro/335634/) | Infotag | [trade.gov.md](https://trade.gov.md/) |
