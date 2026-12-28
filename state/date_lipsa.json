@@ -9821,7 +9821,7 @@
  },
  "verificat_la": {
   "22-alexandru-beschieru": {
-   "wikidata": "2026-12-21",
+   "wikidata": "2026-12-28",
    "web": "2026-12-09"
   },
   "18-chiril-guzun": {
@@ -9838,7 +9838,7 @@
    "wikidata": "2026-12-25"
   },
   "23-vadim-grozavu": {
-   "wikidata": "2026-12-21"
+   "wikidata": "2026-12-28"
   },
   "26-iurie-neculiti": {
    "wikidata": "2026-12-25"
@@ -9847,13 +9847,13 @@
    "wikidata": "2026-12-25"
   },
   "28-alina-juc": {
-   "wikidata": "2026-12-21"
+   "wikidata": "2026-12-28"
   },
   "30-ruslan-garbali": {
-   "wikidata": "2026-12-21"
+   "wikidata": "2026-12-28"
   },
   "31-veaceslav-valico": {
-   "wikidata": "2026-12-21"
+   "wikidata": "2026-12-28"
   },
   "33-ludmila-romanovscaia": {
    "wikidata": "2026-12-24",
@@ -9870,7 +9870,7 @@
    "wikidata": "2026-12-10"
   },
   "O12-uniunea-populara-gagauziei": {
-   "wikidata": "2026-12-21",
+   "wikidata": "2026-12-28",
    "web": "2026-12-13"
   },
   "O14-fundatia-ifavis": {
@@ -9880,7 +9880,7 @@
    "wikidata": "2026-12-10"
   },
   "O22-best-way-tanker-corp": {
-   "wikidata": "2026-12-21",
+   "wikidata": "2026-12-28",
    "web": "2026-12-22"
   },
   "03-maria-albot": {
@@ -9888,19 +9888,19 @@
    "web": "2026-12-18"
   },
   "04-ilia-uzun": {
-   "wikidata": "2026-12-21"
+   "wikidata": "2026-12-28"
   },
   "10-nelli-parutenco": {
    "wikidata": "2026-12-15"
   },
   "12-dumitru-chitoroaga": {
-   "wikidata": "2026-12-21"
+   "wikidata": "2026-12-28"
   },
   "13-iurii-cuznetov": {
    "wikidata": "2026-12-22"
   },
   "O24-aerostage-services-s-r-l": {
-   "wikidata": "2026-12-22",
+   "wikidata": "2026-12-28",
    "web": "2026-12-23"
   },
   "O25-max-jet-service-srl": {
@@ -9967,7 +9967,8 @@
    "wikidata": "2026-12-23"
   },
   "02-arina-corsicova": {
-   "wikidata": "2026-12-23"
+   "wikidata": "2026-12-23",
+   "web": "2026-12-28"
   },
   "08-mihail-vlah": {
    "wikidata": "2026-12-23"
@@ -10042,7 +10043,7 @@
    "wikidata": "2026-12-25"
   },
   "O37-societatea-cu-raspundere-limitata-projec": {
-   "wikidata": "2026-12-21"
+   "wikidata": "2026-12-28"
   },
   "49-ion-gusan": {
    "wikidata": "2026-12-22",
@@ -10062,7 +10063,7 @@
    "wikidata": "2026-12-17"
   },
   "O38-jet4u-s-r-l": {
-   "wikidata": "2026-12-22",
+   "wikidata": "2026-12-28",
    "web": "2026-12-25"
   }
  },
@@ -10154,11 +10155,16 @@
    "zi": "2026-12-25",
    "id": "O38-jet4u-s-r-l",
    "gasiri": 0
+  },
+  {
+   "zi": "2026-12-28",
+   "id": "02-arina-corsicova",
+   "gasiri": 0
   }
  ],
  "n": 800086,
- "ultima_rulare": "2026-12-25T15:03+02:00",
- "nota_zi": "2026-12-25",
+ "ultima_rulare": "2026-12-28T15:03+02:00",
+ "nota_zi": "2026-12-28",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -10335,6 +10341,18 @@
   "891": {
    "id": "13-iurii-cuznetov",
    "zi": "2026-12-25"
+  },
+  "907": {
+   "id": "18-chiril-guzun",
+   "zi": "2026-12-28"
+  },
+  "908": {
+   "id": "21-anatoli-prizenko",
+   "zi": "2026-12-28"
+  },
+  "909": {
+   "id": "23-vadim-grozavu",
+   "zi": "2026-12-28"
   }
  },
  "raspunsuri": [
