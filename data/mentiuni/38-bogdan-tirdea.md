@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 28.12.2026 11:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 11:12. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -223,3 +223,4 @@ Actualizat automat: 28.12.2026 11:01. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-09 | telegram (neverificat) | [În raionul Edineț au fost descoperite resturile unei drone.](https://t.me/tirdea/118144) | Telegram · tirdea | — |
 | 2026-12-09 | telegram (neverificat) | [Trebuie redusă dependența de îngrășămintele ieftine și crescută dependența de cele scumpe.](https://t.me/tirdea/118147) | Telegram · tirdea | — |
 | 2026-12-09 | telegram (neverificat) | [În Europa prețurile la gaze scad, însă pentru locuitorii Moldovei acest lucru nu se reflectă încă în facturi, scrie deputatul socialist Bogdan Cîrdea.](https://t.me/rusputnikmd_2/53244) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-01 | stire | [Inteligența artificială, folosită de politicieni ca instrument de dezinformare. Cazul deputatului Bogdan Țîrdea](https://www.deschide.md/inteligenta-artificiala-folosita-de-politicieni-ca-instrument-de-dezinformare-cazul-deputatului-bogdan-tirdea) | Deschide.md | [ec.europa.eu](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-21102026-bp) [eeas.europa.eu](https://www.eeas.europa.eu/delegations/moldova/eu-disburses-%E2%82%AC75-million-moldova-support-societal-and-state-resilience_en) [enlargement.ec.europa.eu](https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en) |

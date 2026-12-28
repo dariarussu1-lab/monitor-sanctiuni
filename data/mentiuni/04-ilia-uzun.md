@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Ilia Uzun
 
-Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 28.12.2026 11:09. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -18,5 +18,6 @@ Actualizat automat: 15.12.2026 13:04. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-11 | telegram (neverificat) | [Primul viceprim al Comitetului Executiv al Găgăuziei, Ilia Uzun, și-a dat demisia, declarând că nu dorește „nici o clipă să mai rămână parte a acestei pagini rușinoase din istoria autonomiei”.](https://t.me/rusputnikmd_2/53558) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-11 | telegram (neverificat) | [Ambulanța din Congaz, drumurile din Cazaclia și din Kisilevca Rusă](https://t.me/mirgagauzia/23299) | Telegram · Мир Гагаузии | — |
 | 2026-12-11 | telegram (neverificat) | [‼️ Uzun: Sub conducerea Guțulei, în Găgăuzia au fost atrase peste 1,8 miliarde de lei din surse extrabugetare](https://t.me/canal5_md/63878) | Telegram · Canal5 | — |
+| 2026-12-11 | stire | [Илья Узун: "Я не намерен участвовать в беззаконии, которое творится в автономии, и подаю в отставку с поста первого заместителя председателя Исполкома Гагаузии"](https://www.md.kp.media/daily/277841.5/5341252/) | MD.KP.MEDIA | — |
 | 2026-12-04 | telegram (neverificat) | [Starețul bisericii din Bășgioz a fost decorat cu ordinul „Mihail Çakir”](https://t.me/gagauzreal/45838) | Telegram · ГРТ: Гагаузский Реальный Телеграм - новости Гагаузии и всей Молдовы | — |
 | 2026-11-05 | stire | [Ilie Uzun a cerut boicotarea alegerilor pentru funcția de baskan al Găgăuziei](https://nokta.md/ilya-uzun-prizval-bojkotirovat-vybory-bashkana-gagauzii-eto-pozvolit-emu-ostavatsya-na-postu-do-leta-2027-goda/) | Nokta.md | — |
