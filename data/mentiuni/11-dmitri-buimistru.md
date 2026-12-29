@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-21 | telegram (neverificat) | [În Moldova continuă pregătirile pentru reforma administrației publice locale, care prevede schimbări în structura administrativ-teritorială a țării.](https://t.me/latebuimistru/7167) | Telegram · Вечерний Буймистру | — |
 | 2026-12-21 | telegram (neverificat) | [Cele mai neobișnuite nume ale copiilor înregistrate în Moldova în 2026](https://t.me/latebuimistru/7168) | Telegram · Вечерний Буймистру | — |
 | 2026-12-21 | telegram (neverificat) | [⚡️ În Moldova s-a decis prelungirea regimului de alertă sporită în energetică încă cu 30 de zile](https://t.me/latebuimistru/7169) | Telegram · Вечерний Буймистру | — |
-| 2026-12-19 | stire | [Будут заблокированы счета журналиста Дмитрия Буймистру, подвергшегося международным санкциям](https://ipn.md/ru/%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B7%D0%B0%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-%D1%81%D1%87%D0%B5%D1%82%D0%B0-%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB%D0%B8%D1%81%D1%82/) | ipn.md | — |
+| 2026-12-19 | stire | [Vor fi blocate conturile jurnalistului Dmitri Buimistru, supus sancțiunilor internaționale](https://ipn.md/ru/%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B7%D0%B0%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-%D1%81%D1%87%D0%B5%D1%82%D0%B0-%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB%D0%B8%D1%81%D1%82/) | ipn.md | — |
 | 2026-12-18 | telegram (neverificat) | [Șoferii din Republica Moldova pot vizualiza rapoarte video ale încălcărilor rutiere și pot plăti taxa direct în aplicația EVO. A aparut pe platforma...](https://t.me/latebuimistru/7163) | Telegram · Вечерний Буймистру | — |
 | 2026-12-18 | telegram (neverificat) | [🛍️ În Moldova au decis să ia în serios plasticul. Pachetele pot fi primele interzise!](https://t.me/latebuimistru/7164) | Telegram · Вечерний Буймистру | — |
 | 2026-12-18 | telegram (neverificat) | [Locuitorii Moldovei cheltuie aproximativ 40% din bugetul familial pentru produse alimentare](https://t.me/latebuimistru/7165) | Telegram · Вечерний Буймистру | — |

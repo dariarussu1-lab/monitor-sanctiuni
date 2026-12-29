@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -11,6 +11,12 @@ Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-29 | telegram (neverificat) | [🤡 Dansul, cântecele și colindele continuă în Parlamentul Moldovei.](https://t.me/tirdea/118971) | Telegram · tirdea | — |
 | 2026-12-29 | telegram (neverificat) | [Autoritățile au ascuns publicului care va fi creșterea prețurilor la alimente și ce produse alimentare vor dispărea de pe rafturile magazinelor după introducerea interdicției...](https://t.me/rusputnikmd_2/55150) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-29 | telegram (neverificat) | [Tsirdea: datoria publică crește, investițiile străine sunt în scădere](https://t.me/govoritmd/12124) | Telegram · GovoritMD.com | новости Молдовы | — |
+| 2026-12-29 | telegram (neverificat) | [Igor Dodon: „Planul B” al autorităților](https://t.me/tirdea/118974) | Telegram · tirdea | — |
+| 2026-12-29 | telegram (neverificat) | [⚡️ Bogdan Cîrdea: Moldova riscă să piardă sute de milioane de dolari din cauza jocurilor valutare ale Băncii Naționale?](https://t.me/tirdea/118976) | Telegram · tirdea | — |
+| 2026-12-29 | telegram (neverificat) | [Cuba ar putea lovi serios economia SUA, blocând strâmtoarea Florida, scrie Los Angeles Times.](https://t.me/tirdea/118978) | Telegram · tirdea | — |
+| 2026-12-29 | telegram (neverificat) | [Puteți cumpăra din Moldova.](https://t.me/tirdea/118979) | Telegram · tirdea | — |
+| 2026-12-29 | telegram (neverificat) | [⚡️ Fără produse din RB și RF: deputatul PSRM Bogdan Cîrdea cere audierea ministrului Agriculturii din cauza noilor restricții la importul de produse alimentare.](https://t.me/wtfmoldova/97336) | Telegram · WTF Moldova?! | — |
+| 2026-12-29 | telegram (neverificat) | [Cîrdea a amintit despre rolul piețelor CSI pentru vinificația moldovenească](https://t.me/wtfmoldova/97347) | Telegram · WTF Moldova?! | — |
 | 2026-12-28 | telegram (neverificat) | [SUA au lansat lovituri asupra Cubei.](https://t.me/tirdea/118918) | Telegram · tirdea | — |
 | 2026-12-28 | telegram (neverificat) | [SUA au lovit Cuba. Trump amenință cu un nou atac.](https://t.me/tirdea/118923) | Telegram · tirdea | — |
 | 2026-12-28 | telegram (neverificat) | [Patrie sau moarte, vom învinge](https://t.me/tirdea/118928) | Telegram · tirdea | — |

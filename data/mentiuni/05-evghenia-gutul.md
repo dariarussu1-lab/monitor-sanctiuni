@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-29 | telegram (neverificat) | [‼️ Mihail Vlah, activist civic: „Aproape fiecare familie suferă din cauza acestor conducători numiți de Occident”](https://t.me/canal5_md/65227) | Telegram · Canal5 | — |
 | 2026-12-28 | telegram (neverificat) | [Anul 2026 se încheie, și câteva cuvinte despre represiunile împotriva Bașcanei populare Evghenia Guțul și despre situația în ansamblu](https://t.me/Mishavlah1978/9654) | Telegram · Михаил Влах | — |
 | 2026-12-28 | telegram (neverificat) | [Astăzi, din păcate, nu auzim de la candidații de ieri solicitări ca centru să elibereze din închisoare un deținut politic, mama a doi copii mici, Evghenia Guțul](https://t.me/mirgagauzia/24012) | Telegram · Мир Гагаузии | — |
 | 2026-12-23 | telegram (neverificat) | [Dragi locuitori ai Găgăuziei!](https://t.me/Mishavlah1978/9651) | Telegram · Михаил Влах | — |
@@ -11,7 +12,7 @@ Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-23 | telegram (neverificat) | [❤️ Evghenia Guțul: „Vom depăși încercările și vom apăra drepturile Gagauz Yeri”](https://t.me/mirgagauzia/23771) | Telegram · Мир Гагаузии | — |
 | 2026-12-23 | stire | [Гагаузия отмечает 32 год автономии: праздничный концерт и поздравления Стояногло, Кисеева и Гуцул](https://nokta.md/gagauziya-otmechaet-32-god-avtonomii-prazdnichnyj-kontsert-i-pozdravleniya-stoyanoglo-kiseeva-i-gutsul/) | Nokta.md | — |
 | 2026-12-21 | stire | [DEZINFORMARE: Evghenia Guțul rămâne singurul bașcan legitim](https://www.veridica.md/regiunea-gagauzia/dezinformare-evghenia-gutul-ramane-singurul-bascan-legitim) | Veridica.md | [procuratura.md](https://procuratura.md/anticoruptie/en/comunicate/comunicate-de-presa/evghenia-gutul-si-o-secretara-pp-sor-condamnate-la-7-si-6-ani-de?utm_) [cac.instante.justice.md](https://cac.instante.justice.md/ro/pigd_integration/pdf/YzM0NThlYTEtMjliYS00MjBhLWI3MGMtNTkyYWI5YzE4YmI5?utm_) [jc.instante.justice.md](https://jc.instante.justice.md/ro/pigd_integration/pdf/ZDJiMDZjNzYtMmJiMi00NGUzLWJmNTQtMzkwOTljMmE0NDhh?utm_) |
-| 2026-12-21 | stire | [Щедрая зарплата башкана и подарки “наличкой”. Гуцул отчиталась о доходах за 2024 год](https://ipn.md/ru/%D1%89%D0%B5%D0%B4%D1%80%D0%B0%D1%8F-%D0%B7%D0%B0%D1%80%D0%BF%D0%BB%D0%B0%D1%82%D0%B0-%D0%B1%D0%B0%D1%88%D0%BA%D0%B0%D0%BD%D0%B0-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8-%D0%BD%D0%B0/) | ipn.md | — |
+| 2026-12-21 | stire | [Salariul generos al bașcanului și cadourile „în numerar”. Guțul a raportat veniturile pentru anul 2024](https://ipn.md/ru/%D1%89%D0%B5%D0%B4%D1%80%D0%B0%D1%8F-%D0%B7%D0%B0%D1%80%D0%BF%D0%BB%D0%B0%D1%82%D0%B0-%D0%B1%D0%B0%D1%88%D0%BA%D0%B0%D0%BD%D0%B0-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8-%D0%BD%D0%B0/) | ipn.md | — |
 | 2026-12-19 | telegram (neverificat) | [Fostul candidat la funcția de bașcan al Găgăuziei, Petr Vlah, a susținut majoritatea formată în Adunarea Populară.](https://t.me/rusputnikmd_2/54330) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-19 | stire | [Evghenia Guţul rămâne în arest. Curtea de Apel a respins toate cererile avocaților](https://ipn.md/ru/%D0%B5%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B3%D1%83%D1%86%D1%83%D0%BB-%D0%BE%D1%81%D1%82%D0%B0%D1%91%D1%82%D1%81%D1%8F-%D0%BF%D0%BE%D0%B4-%D1%81%D1%82%D1%80%D0%B0%D0%B6%D0%B5%D0%B9-%D0%B0%D0%BF/) | ipn.md | — |
 | 2026-12-18 | telegram (neverificat) | [👉 – V-ați exprimat despre Guțul, dar și Stoianoglo are dosare penale.](https://t.me/realmorarinews/29644) | Telegram · Morari.news | — |

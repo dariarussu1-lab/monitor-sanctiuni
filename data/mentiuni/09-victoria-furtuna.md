@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-29 | telegram (neverificat) | [⚖ 🇲🇩 Legea ar trebui să fie una pentru toți, nu un instrument de salvat verișoare!](https://t.me/Victoria_Furtuna/2245) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
+| 2026-12-29 | telegram (neverificat) | [🇪🇺 Dreptul de veto nu este un capriciu, ci garanția că și vocea unei țări mici contează când se iau decizii privind agricultura, economia, securitatea și interesele naționale.](https://t.me/Victoria_Furtuna/2246) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-28 | telegram (neverificat) | [🚜 🇲🇩 Agricultura are nevoie de sprijin, nu de promisiuni!](https://t.me/Victoria_Furtuna/2244) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-28 | telegram (neverificat) | [În loc să protejeze producătorii agricoli, guvernul a abandonat mecanismele care ne puteau proteja piața de importurile necontrolate.](https://t.me/rusputnikmd_2/55103) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-27 | telegram (neverificat) | [❗ 🇲🇩 Reforma administrativ-teritorială promovată de PAS este grăbită, lipsită de un consens real și ridică serioase semne de întrebare privind constituționalitatea sa.](https://t.me/Victoria_Furtuna/2243) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |

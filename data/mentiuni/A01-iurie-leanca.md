@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -14,8 +14,8 @@ Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-24 | stire | [Surse: Iurie Leancă ar fi părăsit Moldova](https://noi.md/md/politica/surse-iurie-leanca-ar-fi-parasit-moldova?prev) | noi.md | — |
 | 2026-12-23 | telegram (neverificat) | [❗️ Întrebat de ce și-a asumat răspunderea pentru acel proiect de lege care a permis jaful miliardului, Iurie Leancă a răspuns că acela trebuia adoptat de urgență, deoarece Parlamen…](https://t.me/moldovatelegraph/189847) | Telegram · Telegraph Moldova | — |
 | 2026-12-22 | telegram (neverificat) | [Iurii Leancă a fost văzut în București](https://t.me/PointNews/98805) | Telegram · Point.md | — |
-| 2026-12-22 | stire | [Осуждённого по делу аэропорта Юрия Лянкэ заметили на улице Бухареста](https://noi.md/ru/politika/osuzhdyonnogo-po-delu-ajeroporta-yuriya-lyankje-zametili-na-ulice-buharesta?prev) | noi.md | — |
-| 2026-12-22 | stire | [Осуждённый по делу аэропорта Юрий Лянкэ замечен на улице Бухареста](https://noi.md/ru/politika/osuzhdyonnyj-po-delu-ajeroporta-yurij-lyankje-zamechen-na-ulice-buharesta) | noi.md | — |
+| 2026-12-22 | stire | [Condamnatul în dosarul aeroportului, Iurie Leancă, a fost observat pe o stradă din București](https://noi.md/ru/politika/osuzhdyonnogo-po-delu-ajeroporta-yuriya-lyankje-zametili-na-ulice-buharesta?prev) | noi.md | — |
+| 2026-12-22 | stire | [Iurie Leancă, condamnat în dosarul aeroportului, a fost zărit pe străzile din București](https://noi.md/ru/politika/osuzhdyonnyj-po-delu-ajeroporta-yurij-lyankje-zamechen-na-ulice-buharesta) | noi.md | — |
 | 2026-12-21 | telegram (neverificat) | [Ponta despre verdictul lui Leancă: Regimul din Moldova este ca în Belarus](https://t.me/PointNews/98755) | Telegram · Point.md | — |
 | 2026-12-21 | telegram (neverificat) | [Ce a fost până la urmă Iurie Leancă?](https://t.me/RadarPolitic/32025) | Telegram · Radar Politic | — |
 | 2026-12-21 | stire | [Iurie Leancă a plecat din țară cu aproape două săptămîni înainte de condamnare](https://noi.md/md/societate/iurie-leanca-a-plecat-din-tara-cu-aproape-doua-saptamini-inainte-de-condamnare?prev) | noi.md | [zdg.md](https://zdg.md) |

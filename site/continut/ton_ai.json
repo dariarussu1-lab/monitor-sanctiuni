@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-29 10:20 UTC",
+ "_actualizat": "2026-12-29 15:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1626,6 +1626,16 @@
    "Energetic"
   ],
   "narative": []
+ },
+ "https://mlive.md/2026/12/adunarea-populara-a-gagauziei-cere-sa-se-afle-cine-nu-i-a-lasat-pe-deputati-sa-intre-in-cladire-dupa-alerta-falsa-cu-bomba/": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
  },
  "https://mlive.md/2026/12/asa-se-formeaza-majoritatea-in-adunarea-populara-a-gagauziei-dudnic-nu-a-reusit-sa-plece-din-chisinau-dupa-un-control-suplimentar-la-aeroport/": {
   "ton": "neg",
@@ -5499,6 +5509,15 @@
   ],
   "narative": []
  },
+ "https://t.me/Mishavlah1978/9658": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Cultural"
+  ],
+  "narative": []
+ },
  "https://t.me/Omniapres/32687": {
   "ton": "neu",
   "incredere": 0.9,
@@ -6214,6 +6233,23 @@
   ],
   "narative": []
  },
+ "https://t.me/Victoria_Furtuna/2245": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
+ "https://t.me/Victoria_Furtuna/2246": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/agoramd/42870": {
   "ton": "neg",
   "incredere": 0.6,
@@ -6799,6 +6835,18 @@
   ],
   "narative": []
  },
+ "https://t.me/canal5_md/65227": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Social"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Promovarea narativelor pro-Kremlin"
+  ]
+ },
  "https://t.me/canal5ru/77844": {
   "ton": "neu",
   "incredere": 0.75,
@@ -7133,6 +7181,15 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://t.me/gagauzreal/46863": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Cultural",
+   "Politic"
+  ],
+  "narative": []
  },
  "https://t.me/gontagheorghe/4632": {
   "ton": "neu",
@@ -9773,6 +9830,15 @@
    "Lansarea narativului de panică pe spațiul RM"
   ]
  },
+ "https://t.me/rusputnikmd_2/55182": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Cultural",
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
   "incredere": 0.8,
@@ -11775,6 +11841,43 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/tirdea/118974": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118976": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Economic",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118978": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118979": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -11894,6 +11997,29 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/wtfmoldova/97336": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic",
+   "Agricultura",
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin",
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/wtfmoldova/97347": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
  },
  "https://t.me/zdgmd/25514": {
   "ton": "neu",
@@ -13534,6 +13660,14 @@
   "subiecte": [
    "corupție",
    "Infracțiuni"
+  ],
+  "narative": []
+ },
+ "https://www.jurnaltv.md/news/3c5f673693767bdd/chetyre-politicheskie-partii-priznannye-pree": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
   ],
   "narative": []
  },

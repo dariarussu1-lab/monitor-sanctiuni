@@ -1,12 +1,13 @@
 # Mențiuni monitorizate: Partidul Șor
 
-Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-28 | stire | [Patru partide politice recunoscute drept succesoare ale fostului partid „Șor” rămân dizolvate](https://www.jurnaltv.md/news/3c5f673693767bdd/chetyre-politicheskie-partii-priznannye-pree) | JurnalTV | — |
 | 2026-12-23 | stire | [Zeci de simpatizanți ai Partidului Șor protestează în fața Curții de Apel Chișinău împotriva cercetării penale a două deputate](https://www.europalibera.md/a/30183234.html) | Europa Liberă Moldova | [ms.gov.md](https://ms.gov.md/comunicare/pacientii-care-supravietuiesc-unei-stari-critice-nu-mai-sunt-lasati-fara-ingrijire-intre-terapia-intensiva-si-recuperare/) |
 | 2026-12-22 | telegram (neverificat) | [🔥 Mod AI cunoaște mai multe despre pretinsul șef SPIA, Dorin Vrednic, decât șefa proHUB-ului de securitate, Daniela Misail-Nichitin!](https://t.me/Ungureanu112/51501) | Telegram · Ungureanu 112 | — |
-| 2026-12-22 | stire | [Вице-председатель бывшей партии «Шор» привлечён к суду за незаконное финансирование партии](https://ipn.md/ru/vicze-predsedatel-byvshej-partii-shor-privlechyon-k-sudu-za-nezakonnoe-finansirovanie-partii/) | ipn.md | — |
+| 2026-12-22 | stire | [Vicepreședintele fostului partid „Șor” a fost trimis în judecată pentru finanțarea ilegală a partidului](https://ipn.md/ru/vicze-predsedatel-byvshej-partii-shor-privlechyon-k-sudu-za-nezakonnoe-finansirovanie-partii/) | ipn.md | — |
 | 2026-12-17 | telegram (neverificat) | [⚖️ Patru partide au fost dizolvate definitiv . Așa că acest precedent va rămâne la îndemâna oricărei guvernari.](https://t.me/observatorul/17734) | Telegram · Observatorul | — |
 | 2026-12-15 | stire | [Cele patru partide recunoscute drept succesori ai Partidului Șor rămân dizolvate. Soluție VSP](https://newsmaker.md/ru/chetyre-partii-priznannye-preemnikami-partii-shor-ostayutsya-raspushennymi-reshenie-vsp) | NewsMaker.md | — |
 | 2026-12-15 | telegram (neverificat) | [Înalta Curte de Justiție a confirmat definitiv lichidarea a patru partide ale lui Ilan Șor](https://t.me/nokta_live/57729) | Telegram · Nokta | — |
