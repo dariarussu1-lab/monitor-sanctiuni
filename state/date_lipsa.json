@@ -9874,7 +9874,7 @@
    "web": "2026-12-13"
   },
   "O14-fundatia-ifavis": {
-   "wikidata": "2026-12-22"
+   "wikidata": "2026-12-29"
   },
   "O15-miscarea-uniunea-vamala": {
    "wikidata": "2026-12-10"
@@ -9888,7 +9888,8 @@
    "web": "2026-12-18"
   },
   "04-ilia-uzun": {
-   "wikidata": "2026-12-28"
+   "wikidata": "2026-12-28",
+   "web": "2026-12-29"
   },
   "10-nelli-parutenco": {
    "wikidata": "2026-12-15"
@@ -9897,7 +9898,7 @@
    "wikidata": "2026-12-28"
   },
   "13-iurii-cuznetov": {
-   "wikidata": "2026-12-22"
+   "wikidata": "2026-12-29"
   },
   "O24-aerostage-services-s-r-l": {
    "wikidata": "2026-12-28",
@@ -9923,13 +9924,13 @@
    "web": "2026-12-19"
   },
   "34-viktor-baranskyi": {
-   "wikidata": "2026-12-22"
+   "wikidata": "2026-12-29"
   },
   "A01-iurie-leanca": {
    "wikidata": "2026-12-11"
   },
   "A02-valeriu-lazar": {
-   "wikidata": "2026-12-22"
+   "wikidata": "2026-12-29"
   },
   "O09-partidul-inima-moldovei": {
    "wikidata": "2026-12-21",
@@ -9949,7 +9950,7 @@
    "wikidata": "2026-12-17"
   },
   "O16-media-resurse": {
-   "wikidata": "2026-12-22"
+   "wikidata": "2026-12-29"
   },
   "O20-sync-solution": {
    "wikidata": "2026-12-23"
@@ -9967,11 +9968,11 @@
    "wikidata": "2026-12-23"
   },
   "02-arina-corsicova": {
-   "wikidata": "2026-12-23",
+   "wikidata": "2026-12-29",
    "web": "2026-12-28"
   },
   "08-mihail-vlah": {
-   "wikidata": "2026-12-23"
+   "wikidata": "2026-12-29"
   },
   "11-dmitri-buimistru": {
    "wikidata": "2026-12-12"
@@ -9980,10 +9981,10 @@
    "wikidata": "2026-12-13"
   },
   "37-ion-mahu": {
-   "wikidata": "2026-12-23"
+   "wikidata": "2026-12-29"
   },
   "43-artem-kramarenko": {
-   "wikidata": "2026-12-23"
+   "wikidata": "2026-12-29"
   },
   "O01-partidul-sor": {
    "wikidata": "2026-12-23"
@@ -10046,17 +10047,17 @@
    "wikidata": "2026-12-28"
   },
   "49-ion-gusan": {
-   "wikidata": "2026-12-22",
+   "wikidata": "2026-12-29",
    "web": "2026-12-16"
   },
   "50-petr-galca": {
-   "wikidata": "2026-12-22"
+   "wikidata": "2026-12-29"
   },
   "48-vladimir-bucarski": {
    "wikidata": "2026-12-22"
   },
   "51-pavel-gavrilov": {
-   "wikidata": "2026-12-22",
+   "wikidata": "2026-12-29",
    "web": "2026-12-17"
   },
   "O39-uzina-metalurgica-moldoveneasca-sa": {
@@ -10160,11 +10161,16 @@
    "zi": "2026-12-28",
    "id": "02-arina-corsicova",
    "gasiri": 0
+  },
+  {
+   "zi": "2026-12-29",
+   "id": "04-ilia-uzun",
+   "gasiri": 0
   }
  ],
  "n": 800086,
- "ultima_rulare": "2026-12-28T15:03+02:00",
- "nota_zi": "2026-12-28",
+ "ultima_rulare": "2026-12-29T15:04+02:00",
+ "nota_zi": "2026-12-29",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -10353,6 +10359,18 @@
   "909": {
    "id": "23-vadim-grozavu",
    "zi": "2026-12-28"
+  },
+  "914": {
+   "id": "28-alina-juc",
+   "zi": "2026-12-29"
+  },
+  "915": {
+   "id": "30-ruslan-garbali",
+   "zi": "2026-12-29"
+  },
+  "916": {
+   "id": "31-veaceslav-valico",
+   "zi": "2026-12-29"
   }
  },
  "raspunsuri": [
