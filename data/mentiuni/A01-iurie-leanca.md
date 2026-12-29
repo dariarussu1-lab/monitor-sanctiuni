@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-29 | stire | [Iurie Leancă, pe cale să ajungă în căutare internațională? Interpol solicită clarificări](https://ea.md/iurie-leanca-pe-cale-sa-ajunga-in-cautare-internationala-interpol-solicita-clarificari/) | EA.md | — |
 | 2026-12-28 | stire | [Iurie Leancă, vizat de o procedură de căutare internațională. Ce spune șeful IGP](https://noi.md/md/societate/iurie-leanca-vizat-de-o-procedura-de-cautare-internationala-ce-spune-seful-igp) | noi.md | — |
 | 2026-12-28 | stire | [A acceptat Interpol cererea de dare în căutare internațională a fostului premier Iurie Leancă? Răspunsul lui Viorel Cernăuțeanu](https://www.zdg.md/stiri/a-acceptat-interpol-cererea-de-dare-in-cautare-internationala-a-fostului-premier-iurie-leanca-raspunsul-lui-viorel-cernauteanu/) | Ziarul de Gardă | — |
 | 2026-12-28 | telegram (neverificat) | [Unu, doi, trei, patru, cinci - Mă duc să mă uit!   Moldova l-a pus pe Iurie Leancă în urmărirea internațională, știind că se află la București. Documentele au fost transferate la Interpol ▪️ Se pare că aceasta este o asemenea pasiune...](https://t.me/rusputnikmd_2/55044) | Telegram · Sputnik Moldova 2.0 | — |
@@ -30,7 +31,7 @@ Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-09 | stire | [Iurie Leancă, fost premier și fost angajat al lui Ilan Șor?](https://www.veridica.md/opinii/iurie-leanca-fost-premier-si-fost-angajat-al-lui-ilan-sor) | Veridica.md | — |
 | 2026-12-08 | stire | [Iurie Leancă este la București. Îl poate aduce Chișinăul înapoi?](https://www.rfi.fr/ro/republica-moldova/20261208-iurie-leanc%C4%83-este-la-bucure%C8%99ti-%C3%AEl-poate-aduce-chi%C8%99in%C4%83ul-%C3%AEnapoi) | RFI | — |
 | 2026-12-08 | telegram (neverificat) | [🧐️ Despre cine a fost cu adevărat Iurie Leancă în aventurile sale politice.](https://t.me/observatorul/17529) | Telegram · Observatorul | — |
-| 2026-12-08 | stire | [Молдова попросила Интерпол объявить Юрия Лянкэ в международный розыск - СП](https://esp.md/ru/sobytiya/2026/12/08/moldova-poprosila-interpol-obyavit-yuriya-lyanke-v-mezhdunarodnyy-rozysk) | СП - Бельцкий независимый портал | [zdg.md](https://www.zdg.md/stiri/r-moldova-a-solicitat-interpol-urmarirea-internationala-a-fostului-premier-iurie-leanca-condamnat-la-sase-ani-de-inchisoare/) |
+| 2026-12-08 | stire | [Moldova a cerut Interpolului să emită un mandat internațional de arestare pentru Iurie Lianke - SP](https://esp.md/ru/sobytiya/2026/12/08/moldova-poprosila-interpol-obyavit-yuriya-lyanke-v-mezhdunarodnyy-rozysk) | СП - Бельцкий независимый портал | [zdg.md](https://www.zdg.md/stiri/r-moldova-a-solicitat-interpol-urmarirea-internationala-a-fostului-premier-iurie-leanca-condamnat-la-sase-ani-de-inchisoare/) |
 | 2026-12-07 | stire | [Chișinăul cere Interpolului să-l dea în căutare internațională pe Iurie Leancă](https://mlive.md/2026/12/chisinaul-cere-interpolului-sa-l-dea-in-cautare-internationala-pe-iurie-leanca/) | Mlive.md | — |
 | 2026-12-07 | stire | [Dosarul lui Iurie Leancă, transmis către Interpol pentru emiterea unei notificări roșii](https://ipn.md/dosarul-lui-iurie-leanca-transmis-catre-interpol-pentru-emiterea-unei-notificari-rosii/) | ipn.md | — |
 | 2026-12-07 | stire | [„Nu mă ascund nici acum”. Iurie Leancă dezvăluie unde se află](https://ea.md/nu-ma-ascund-nici-acum-iurie-leanca-dezvaluie-unde-se-afla/) | EA.md | — |

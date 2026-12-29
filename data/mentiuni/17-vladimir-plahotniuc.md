@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -92,10 +92,8 @@ Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-09 | stire | [(video) Nagacevschi: Lucrurile sunt tot mai interesante pe cazul Plahotniuc, cu multe defecțiuni, grabă, suspiciuni de fals - totul poate deveni un bumerang chiar împotriva guvernării](https://unimedia.info/ro/news/e3887c3d805a986b/video-nagacevschi-lucrurile-sunt-tot-mai-interesante-pe-cazul-plahotniuc-cu-multe-defectiuni-graba-suspiciuni-de-fals-totul-poate-deveni-un-bumerang-chiar-impotriva-guvernarii.html) | Unimedia | — |
 | 2026-12-09 | stire | [Avocatul lui Plahotniuc a declarat în Moldova că există falsificare a documentelor bancare în dosar](https://jurisora.ru/news/v-moldove-advokat-plakhotnyuka-zayavil-o-2026-12-09) | https://jurisora.ru/ | — |
 | 2026-12-09 | stire | [VIDEO Suspiciuni de fals în dosarul Plahotniuc, invocate de Fadei Nagacevschi. Instanța de apel poate ajunge într-o situație extrem de complicată](https://telegraph.md/video-suspiciuni-de-fals-in-dosarul-plahotniuc-invocate-de-fadei-nagacevschi-instanta-de-apel-poate-ajunge-intr-o-situatie-extrem-de-complicata/) | Telegraph.md | — |
-| 2026-12-09 | stire | [В Молдове адвокат Плахотнюка заявил о подделке банковских документов в деле](https://jurisora.ru/news/v-moldove-advokat-plakhotnyuka-zayavil-o-2026-12-09) | https://jurisora.ru/ | — |
 | 2026-12-08 | stire | [Cum o numire la Ministerul Culturii a inflamat rețelele de socializare și ce legătură are Plahotniuc / Nokta Live TEXT](https://nokta.md/kak-odno-naznachenie-v-minkulte-vzorvalo-sotsseti-i-pri-chem-tut-plahotnjuk-nokta-live-text/) | Nokta.md | — |
 | 2026-12-08 | stire | [Noi acuzații în dosarul „Frauda bancară”: Plahotniuc pune la îndoială autenticitatea a două documente](https://ea.md/noi-acuzatii-in-dosarul-frauda-bancara-plahotniuc-pune-la-indoiala-autenticitatea-a-doua-documente/) | EA.md | — |
-| 2026-12-08 | stire | [Как одно назначение в Минкульте взорвало соцсети и при чем тут Плахотнюк / Nokta Live TEXT](https://nokta.md/kak-odno-naznachenie-v-minkulte-vzorvalo-sotsseti-i-pri-chem-tut-plahotnjuk-nokta-live-text/) | Nokta.md | — |
 | 2026-12-07 | stire | [Probe care au stat la baza condamnării lui Plahotniuc, suspectate de falsificare. Fostul lider PD cere efectuarea unei expertize](https://mlive.md/2026/12/probe-care-au-stat-la-baza-condamnarii-lui-plahotniuc-suspectate-de-falsificare-fostul-lider-pd-cere-efectuarea-unei-expertize/) | Mlive.md | — |
 | 2026-12-07 | stire | [VIDEO: Plahotniuc, prezent prin videoconferință la ședința de judecată; Acuză procurorul că ar fi falsificat două declarații](https://www.jurnal.md/ro/news/1b29c74d16be59cc/video-plahotniuc-prezent-prin-videoconferinta-la-sedinta-de-judecata-acuza-procurorul-ca-ar-fi-falsificat-doua-declaratii.html) | Jurnal.md | — |
 | 2026-12-07 | stire | [(video) Vladimir Plahotniuc, în fața magistraților CA prin videoconferință: O nouă ședință are loc în dosarul ex-liderului PD](https://unimedia.info/ro/news/3af2b4afba3e9b75/video-vladimir-plahotniuc-in-fata-magistratilor-ca-prin-videoconferinta-o-noua-sedinta-are-loc-in-dosarul-ex-liderului-pd.html) | Unimedia | — |

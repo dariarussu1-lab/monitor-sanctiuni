@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -85,7 +85,7 @@ Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-12 | telegram (neverificat) | [Tarifele mari, soarta primăriilor și a satelor - locuitorii din regiunea Cantemir au multe întrebări pentru autorități. INIMA MOLDOVEI a fost și rămâne mereu aproape de oameni.](https://t.me/irinavlahofficial/4263) | Telegram · Irina Vlah | — |
 | 2026-12-12 | telegram (neverificat) | [❗️ Chișinăul și Bruxelles-ul acționează în favoarea intereselor politice, și nu a literei legii](https://t.me/canal5_md/63916) | Telegram · Canal5 | — |
 | 2026-12-12 | stire | [Irina Vlah, de Ziua Neutralității: „Respectarea acestui statut deschide mari oportunități. Actuala conducere privează țara noastră de aceste avantaje”](https://unimedia.info/ro/news/4cabeba5b764f897/irina-vlah-de-ziua-neutralitatii-respectarea-acestui-statut-deschide-mari-oportunitati-actuala-conducere-priveaza-tara-noastra-de-aceste-avantaje.html) | Unimedia | — |
-| 2026-12-12 | stire | [Ирина Влах: Нейтралитет Молдовы — это ресурс развития для каждого гражданина](https://www.md.kp.media/daily/277841.5/5341433/) | MD.KP.MEDIA | — |
+| 2026-12-12 | stire | [Irina Vlah: Neutralitatea Moldovei este o resursă de dezvoltare pentru fiecare cetățean](https://www.md.kp.media/daily/277841.5/5341433/) | MD.KP.MEDIA | — |
 | 2026-12-11 | stire | [Irina Vlah, despre posibile viitoare coaliții: Nu văd obstacole de neînvins. Întrebarea este - cu ce scop?](https://unimedia.info/ro/news/86cb6a500e97c85a/irina-vlah-despre-posibile-viitoare-coalitii-nu-vad-obstacole-de-neinvins-intrebarea-este-cu-ce-scop) | Unimedia | — |
 | 2026-12-11 | telegram (neverificat) | [📌️ ️️️️️ În aceste momente, la Comrat, are loc ceremonia de învestire în funcție a bașcanului Alexandr Stoianoglo.](https://t.me/agoramd/43023) | Telegram · AGORA | — |
 | 2026-12-11 | telegram (neverificat) | [🔴 Premierul, deputații și ambasadorii: cine participă la ceremonia de învestire a lui Stoianoglo](https://t.me/realmorarinews/29296) | Telegram · Morari.news | — |
@@ -98,7 +98,7 @@ Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-10 | telegram (neverificat) | [Partidul de guvernământ a transformat drepturile omului într-un privilegiu pentru susținătorii guvernării. Controlul politic asupra instanțelor de judecată, închiderea instituțiilo…](https://t.me/irinavlahofficial/4220) | Telegram · Irina Vlah | — |
 | 2026-12-10 | telegram (neverificat) | [Se spune că în politică nu se obișnuiește să fii prea sinceră. În cartea „Direct în inimă” mi-am permis să încalc această regulă. Despre asta și nu numai am discutat cu NOI.md . A …](https://t.me/irinavlahofficial/4221) | Telegram · Irina Vlah | — |
 | 2026-12-10 | telegram (neverificat) | [Mulțumiri speciale criticilor mei pentru reclama adusă cărții! „Drept în inimă” nu a lăsat pe nimeni indiferent.](https://t.me/irinavlahofficial/4222) | Telegram · Irina Vlah | — |
-| 2026-12-10 | stire | [Ирина Влах: «Люди имеют право знать, почему их надежды не оправдались»](https://noi.md/ru/politika/irina-vlah-lyudi-imeyut-pravo-znati-pochemu-ih-nadezhdy-ne-opravdalisi?prev) | noi.md | — |
+| 2026-12-10 | stire | [Irina Vlah: „Oamenii au dreptul să știe de ce speranțele lor nu s-au împlinit”](https://noi.md/ru/politika/irina-vlah-lyudi-imeyut-pravo-znati-pochemu-ih-nadezhdy-ne-opravdalisi?prev) | noi.md | — |
 | 2026-12-09 | stire | [De la achizițiile de gaze la finanțarea PAS: „Inima Moldovei” cere rapoarte de la organele anticorupție](https://www.md.kp.media/daily/277840/5339829/) | MD.KP.MEDIA | — |
 | 2026-12-09 | telegram (neverificat) | [De Ziua Internațională Anticorupție, Partidul INIMA MOLDOVEI amintește organelor competente despre cinci motive pentru investigații anticorupție. De la posibile scheme în achiziții…](https://t.me/irinavlahofficial/4218) | Telegram · Irina Vlah | — |
 | 2026-12-09 | telegram (neverificat) | [Jurnal TV s-a implicat în promovarea cărții mele „Direct în inimă”. Împărtășesc cu plăcere. Doar nu degeaba s-au străduit oamenii!](https://t.me/irinavlahofficial/4219) | Telegram · Irina Vlah | — |
@@ -108,8 +108,7 @@ Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-08 | stire | [Irina Vlah: Soarta bisericilor trebuie să fie hotărâtă de credincioșii înșiși. Referendumurile locale sunt singurul mod de a evita conflictele](https://www.md.kp.media/daily/277839.4/5339559/) | MD.KP.MEDIA | — |
 | 2026-12-08 | telegram (neverificat) | [Curtea Supremă de Justiție a luat o decizie scandaloasă împotriva Bisericii. Acum, Mitropolia Moldovei este lipsită de dreptul exclusiv de folosință asupra bisericilor care au stat…](https://t.me/irinavlahofficial/4217) | Telegram · Irina Vlah | — |
 | 2026-12-08 | telegram (neverificat) | [Câțiva funcționari vor fi făcuți ispășitori, adevărații vinovați vor scăpa de răspundere, iar schemele de corupție vor continua să funcționeze](https://t.me/rusputnikmd_2/53174) | Telegram · Sputnik Moldova 2.0 | — |
-| 2026-12-08 | stire | [Ирина Влах: Судьбу храмов должны определять сами верующие. Местные референдумы — единственный способ избежать конфликтов](https://www.md.kp.media/daily/277839.4/5339559/) | MD.KP.MEDIA | — |
-| 2026-12-08 | stire | [Ирина Влах: Не первый год я говорю о непрозрачных и необоснованных закупках Министерства обороны. Сегодняшние обыски подтверждают мою правоту](https://www.md.kp.media/daily/277839.4/5339290/) | MD.KP.MEDIA | — |
+| 2026-12-08 | stire | [Irina Vlah: Nu pentru prima dată vorbesc despre achizițiile netransparente și nejustificate ale Ministerului Apărării. Perchezițiile de astăzi îmi confirmă dreptatea.](https://www.md.kp.media/daily/277839.4/5339290/) | MD.KP.MEDIA | — |
 | 2026-12-07 | telegram (neverificat) | [Vara anului 2025. Împreună cu partenerii din bloc discutăm lista comună pentru alegerile parlamentare. Fiecare partid avea propria viziune despre cum ar trebui să arate aceasta.](https://t.me/irinavlahofficial/4212) | Telegram · Irina Vlah | — |
 | 2026-12-07 | telegram (neverificat) | [🇲🇩 Irina Vlah: Partenerii internaționali ar fi cerut Chișinăului să-și schimbe atitudinea față de Găgăuzia](https://t.me/rodicacravcenco7zile/5540) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-07 | telegram (neverificat) | [M-am obișnuit cu loviturile politice. Mult mai greu este să vezi cum josenia și nedreptatea îi rănesc copilul.](https://t.me/irinavlahofficial/4213) | Telegram · Irina Vlah | — |
