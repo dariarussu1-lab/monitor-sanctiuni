@@ -1,9 +1,16 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-29 | telegram (neverificat) | [🇨🇺 🇺🇸 Președintele cubanez Miguel Diaz-Canel, împreună cu soția sa Liz Cuesta, au participat la un marș de protest la Havana, condamnând atacurile americane de astăzi asupra Cuba.](https://t.me/tirdea/118960) | Telegram · tirdea | — |
+| 2026-12-29 | telegram (neverificat) | [🆒 🔔 ❌ CNN: Dronele cubaneze nu au reprezentat o amenințare directă dovedită pentru Statele Unite.](https://t.me/tirdea/118965) | Telegram · tirdea | — |
+| 2026-12-29 | telegram (neverificat) | [✔️ Locuitorii capitalei germane, Berlin, s-au deplasat în piața orașului cu steaguri RDG pentru a protesta împotriva agresiunii SUA împotriva Cubei.](https://t.me/tirdea/118966) | Telegram · tirdea | — |
+| 2026-12-29 | telegram (neverificat) | [🤡 Bufonul de la tribunal Emilian Kretz, care îi critică periodic pe PASdyuk de dragul aparențelor, a primit un apel de la escrocii telefonici](https://t.me/tirdea/118969) | Telegram · tirdea | — |
+| 2026-12-29 | telegram (neverificat) | [🤡 Dansul, cântecele și colindele continuă în Parlamentul Moldovei.](https://t.me/tirdea/118971) | Telegram · tirdea | — |
+| 2026-12-29 | telegram (neverificat) | [Autoritățile au ascuns publicului care va fi creșterea prețurilor la alimente și ce produse alimentare vor dispărea de pe rafturile magazinelor după introducerea interdicției...](https://t.me/rusputnikmd_2/55150) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-29 | telegram (neverificat) | [Tsirdea: datoria publică crește, investițiile străine sunt în scădere](https://t.me/govoritmd/12124) | Telegram · GovoritMD.com | новости Молдовы | — |
 | 2026-12-28 | telegram (neverificat) | [SUA au lansat lovituri asupra Cubei.](https://t.me/tirdea/118918) | Telegram · tirdea | — |
 | 2026-12-28 | telegram (neverificat) | [SUA au lovit Cuba. Trump amenință cu un nou atac.](https://t.me/tirdea/118923) | Telegram · tirdea | — |
 | 2026-12-28 | telegram (neverificat) | [Patrie sau moarte, vom învinge](https://t.me/tirdea/118928) | Telegram · tirdea | — |

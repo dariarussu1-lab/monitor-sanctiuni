@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Valeriu Lazăr
 
-Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-29 | telegram (neverificat) | [Valeriu Lazăr: Urmau să mă aresteze chiar în sala de judecată](https://t.me/PointNews/99133) | Telegram · Point.md | — |
+| 2026-12-29 | telegram (neverificat) | [❗️ Lazăr: „Din lista probelor a dispărut înregistrarea video a ședinței de Guvern”. În imagini, Sandu votează pentru concesionarea aeroportului](https://t.me/realmorarinews/30105) | Telegram · Morari.news | — |
 | 2026-12-28 | telegram (neverificat) | [❗️ Valeriu Lazăr dezvăluie că a fost ofițer de securitate: „Am combinat munca la Guvern cu activitatea operativă”](https://t.me/Omniapres/33196) | Telegram · Omniapres.md | — |
 | 2026-12-28 | telegram (neverificat) | [Fostul vicepremier și ministru al Economiei, Valeriu Lazăr, a dezvăluit , într-un interviu pentru CU SENS, că a activat în cadrul Serviciului de Informații și Securitate și că deți…](https://t.me/rodicacravcenco7zile/5622) | Telegram · Rodica Cravcenco (7zile) | — |
 | 2026-12-28 | stire | [„Sunt colonel în rezervă”: Valeriu Lazăr a recunoscut că este ofițer SIS](https://stiri.md/article/politica/sunt-colonel-in-rezerva-valeriu-lazar-a-recunoscut-ca-este-ofiter-sis) | Stiri.md | — |

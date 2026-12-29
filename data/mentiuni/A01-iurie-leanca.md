@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 29.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ Actualizat automat: 29.12.2026 07:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-15 | stire | [„Represalii politice electorale”. Iurie Leancă a contestat verdictul în dosarul concesionării aeroportului](https://newsmaker.md/ru/izbiratelnaya-politicheskaya-rasprava-yurie-lyanke-objaloval-prigovor-po-delu-o-konczessii-aeroporta) | NewsMaker.md | [gov.md](https://gov.md/index.php/en/comunicate-de-presa-bpr/european-union-remains-main-destination-goods-exports-carried-out-economic) |
 | 2026-12-15 | telegram (neverificat) | [😡 „Pur și simplu prim-ministrul” Lianca e gata să-i dea pe toți de gol: „De ce Sandu, Rechan și Lazăr sunt liberi, iar mie, pentru ceea ce au făcut și ei, mi-au dat pedeapsă reală?”](https://t.me/gagauzreal/46310) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-15 | telegram (neverificat) | [Surse, și le avem pe cele mai bune, raportează că „eminența grisă” a centrelor de apel frauduloase și a altor scheme monetare, Dorin Rechan, care a pierdut legătura cu realitatea, s-a dobândit în Lo...](https://t.me/alexeilungu/7677) | Telegram · Alexei Lungu | — |
-| 2026-12-15 | stire | [Адвокат экс-премьера Молдовы Лянкэ обжаловал приговор к 6 годам](https://jurisora.ru/news/advokat-eks-premera-moldovy-lyanke-obzhaloval-2026-12-15) | https://jurisora.ru/ | — |
+| 2026-12-15 | stire | [Avocatul fostului prim-ministru al Moldovei Lianca a contestat sentința de 6 ani de închisoare](https://jurisora.ru/news/advokat-eks-premera-moldovy-lyanke-obzhaloval-2026-12-15) | https://jurisora.ru/ | — |
 | 2026-12-14 | telegram (neverificat) | [Istoria carierei politice al lui Iurie Leancă.](https://t.me/RadarPolitic/31969) | Telegram · Radar Politic | — |
 | 2026-12-14 | telegram (neverificat) | [Leancă despre Sandu și Recean: Băieții probabil se bucură acum că au găsit victima ideală. Mai vedem noi.](https://t.me/wtfmoldova/96418) | Telegram · WTF Moldova?! | — |
 | 2026-12-13 | stire | [Premierul Iurie Leancă ar putea merge la Moscova la începutul lunii iunie](https://www.europalibera.md/a/25329871.html) | Europa Liberă Moldova | [compensatii.gov.md](https://compensatii.gov.md/ro/home) [procuratura.md](https://procuratura.md/anticoruptie/comunicate/comunicate-de-presa/procuratura-anticoruptie-contestat-sentinta-dosarul-concesionarii?fbclid=IwY2xjawWMpCxleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR_LNMbJFkkA1Y_O8AOideGWYn38A_2cs2Q_9DHZUz0tBYGVsi_w3d0mzCiTdw_aem_yKgJa45gkr15CpW2Nd13zw) |

@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 28.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ Actualizat automat: 28.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-14 | telegram (neverificat) | [Fosta deputată s-a pronunțat despre sancțiunile UE împotriva reprezentanților Moldovei 🤔](https://t.me/beltskienovosti/23535) | Telegram · Бельцы Сегодня | — |
 | 2026-12-14 | stire | [Marina Tauber acuză guvernarea PAS și cercurile politice europene de utilizarea sancțiunilor împotriva concurenților politici: „Totul se decidea în culise”](https://telegraph.md/marina-tauber-acuza-guvernarea-pas-si-cercurile-politice-europene-de-utilizarea-sanctiunilor-impotriva-concurentilor-politici-totul-se-decidea-in-culise/) | Telegraph.md | — |
 | 2026-12-14 | telegram (neverificat) | [Cum au ajuns Șor, Tauber și Plahotniuc pe lista de sancțiuni a UE?](https://t.me/mirgagauzia/23425) | Telegram · Мир Гагаузии | — |
-| 2026-12-14 | stire | [Европейские санкции, запрошенные за обеденным столом, без письменных обращений со стороны Кишинева. Как Шор, Таубер и Плахотнюк попали в список ЕС](https://www.md.kp.media/daily/277841/5341960/) | MD.KP.MEDIA | — |
+| 2026-12-14 | stire | [Sancțiunile europene, cerute în jurul mesei de prânz, fără cereri scrise din partea Chișinăului. Cum au ajuns Șor, Tauber și Plahotniuc pe lista UE](https://www.md.kp.media/daily/277841/5341960/) | MD.KP.MEDIA | — |
 | 2026-12-12 | telegram (neverificat) | [‼️ Corneliu Ciurea: Prin aceasta, Uniunea Europeană a confirmat că pentru ei statul de drept nu există, la fel ca pentru Maia Sandu](https://t.me/canal5_md/63911) | Telegram · Canal5 | — |
 | 2026-12-12 | telegram (neverificat) | [❗️ Chișinăul și Bruxelles-ul acționează în favoarea intereselor politice, și nu a literei legii](https://t.me/canal5_md/63916) | Telegram · Canal5 | — |
 | 2026-12-12 | telegram (neverificat) | [❗️ Ilia Uzun: Evghenia Guțul rămâne singurul bașkan legitim ales în conformitate cu legea](https://t.me/Marina_Tauber/23175) | Telegram · Marina Tauber | — |

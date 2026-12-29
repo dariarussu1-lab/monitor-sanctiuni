@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Partidul Șor
 
-Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -13,7 +13,6 @@ Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-15 | telegram (neverificat) | [‼️ Alexei Lungu: Constituția este violată zilnic de către gruparea criminală PAS, nu așteptam surprize](https://t.me/canal5_md/64153) | Telegram · Canal5 | — |
 | 2026-12-15 | stire | [Cele patru formațiuni politice, declarate succesoare ale fostului Partid Șor, rămân dizolvate](https://www.jurnaltv.md/news/646b6f07325ae918/cele-patru-formatiuni-politice-declarate-succesoare-ale-fostului-partid-sor-raman-dizolvate.html) | JurnalTV | — |
 | 2026-12-15 | stire | [CSJ a menținut dizolvarea celor patru partide succesoare ale fostului Partid „Șor”](https://voceabasarabiei.md/csj-a-mentinut-dizolvarea-celor-patru-partide-succesoare-ale-fostului-partid-sor/) | Vocea Basarabiei | — |
-| 2026-12-15 | stire | [Четыре партии, признанные преемниками партии «Шор», остаются распущенными. Решение ВСП](https://newsmaker.md/ru/chetyre-partii-priznannye-preemnikami-partii-shor-ostayutsya-raspushennymi-reshenie-vsp) | NewsMaker.md | — |
 | 2026-12-14 | telegram (neverificat) | [Decizia Curții de Justiție a Uniunii Europene din 9 decembrie a scos la iveală un adevăr cinic – sancțiunile UE împotriva noastră au fost introduse fără niciun document oficial din…](https://t.me/alexeilungu/7674) | Telegram · Alexei Lungu | — |
 | 2026-12-14 | telegram (neverificat) | [⚡️ Dizolvarea celor patru partide afiliate lui Ilan Șor rămâne în vigoare.](https://t.me/canal5_md/64072) | Telegram · Canal5 | — |
 | 2026-12-14 | telegram (neverificat) | [Curtea Supremă de Justiție a menținut decizia de dizolvare a partidelor „Renaștere”, „Șansă”, „Victorie” și „Forța de Alternativă și de Salvare a Moldovei”, după ce a declarat inad…](https://t.me/Ungureanu112/51183) | Telegram · Ungureanu 112 | — |

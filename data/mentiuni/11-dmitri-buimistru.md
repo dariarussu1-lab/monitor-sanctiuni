@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 28.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-29 | telegram (neverificat) | [Deficitul bugetului de stat a crescut la 12,49 miliarde lei față de 9,98 miliarde lei cu un an mai devreme](https://t.me/latebuimistru/7194) | Telegram · Вечерний Буймистру | — |
 | 2026-12-28 | telegram (neverificat) | [Un videoclip despre cum să te uiți la facturile de utilități a devenit viral în urmă cu un an](https://t.me/latebuimistru/7192) | Telegram · Вечерний Буймистру | — |
 | 2026-12-28 | telegram (neverificat) | [4 zile și în salate!](https://t.me/mr_buimistr/2146) | Telegram · mr. Buimistr | — |
 | 2026-12-28 | telegram (neverificat) | [Domnica Manole a obținut o victorie în instanță: CSM îi va plăti peste 585 de mii de lei](https://t.me/latebuimistru/7193) | Telegram · Вечерний Буймистру | — |

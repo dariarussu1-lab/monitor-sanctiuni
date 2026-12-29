@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Organizația Evrazia
 
-Actualizat automat: 28.12.2026 22:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-29 | telegram (neverificat) | [„Străbunicul meu nu a fost amiral sau general, dar aș vrea să vorbesc despre el”: cum s-a născut mișcarea „Victoria 9/45”](https://t.me/Pobeda_9_45/2644) | Telegram · Победа 9/45 | — |
 | 2026-12-28 | telegram (neverificat) | [Legăturile dintre oameni sunt mai importante decât politica](https://t.me/alenaarshinova/14067) | Telegram · Алёна Аршинова Z | — |
 | 2026-12-28 | telegram (neverificat) | [Misiunea ANO „Eurasia”. Dezvoltarea cooperării umanitare internaționale, consolidarea legăturilor de prietenie între popoare și crearea spațiului pentru dialogul intercultural deschis.](https://t.me/alenaarshinova/14068) | Telegram · Алёна Аршинова Z | — |
 | 2026-12-27 | telegram (neverificat) | [❤️ Prieteni, uitați-vă cât de frumos este în Grădina Orașului nostru de iarnă! 🎄](https://t.me/alenaarshinova/14057) | Telegram · Алёна Аршинова Z | — |

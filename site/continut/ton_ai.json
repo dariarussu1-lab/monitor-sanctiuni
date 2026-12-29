@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-29 05:19 UTC",
+ "_actualizat": "2026-12-29 10:20 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -5371,6 +5371,14 @@
    "Lansarea narativului de panică pe spațiul RM"
   ]
  },
+ "https://t.me/Kalinin_PRM/13645": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://t.me/LeoAnalitics/1260": {
   "ton": "neu",
   "incredere": 0.6,
@@ -5604,6 +5612,17 @@
    "Promovarea narativelor pro-Kremlin"
   ]
  },
+ "https://t.me/Pobeda_9_45/2644": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Cultural"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
+ },
  "https://t.me/PointNews/98174": {
   "ton": "neg",
   "incredere": 0.85,
@@ -5660,6 +5679,18 @@
    "Politic"
   ],
   "narative": []
+ },
+ "https://t.me/PointNews/99133": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Tactică de apărare bazată pe victimizare"
+  ]
  },
  "https://t.me/RadarPolitic/31906": {
   "ton": "neu",
@@ -5961,6 +5992,17 @@
   "subiecte": [
    "Politic",
    "corupție",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/Ungureanu112/51836": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
    "procesual-penal"
   ],
   "narative": [
@@ -7107,6 +7149,17 @@
   "ton": "neg",
   "incredere": 0.8,
   "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/govoritmd/12124": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
    "Politic"
   ],
   "narative": [
@@ -8281,6 +8334,14 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7194": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -9158,6 +9219,18 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/realmorarinews/30105": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "Economic",
+   "procesual-penal"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/risemoldova/688": {
   "ton": "neg",
   "incredere": 0.8,
@@ -9686,6 +9759,19 @@
    "Economic"
   ],
   "narative": []
+ },
+ "https://t.me/rusputnikmd_2/55150": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "Alimentație",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Lansarea narativului de panică pe spațiul RM"
+  ]
  },
  "https://t.me/salutmd/39493": {
   "ton": "neg",
@@ -11640,6 +11726,53 @@
   ],
   "narative": [
    "Promovarea narativelor anti-UE"
+  ]
+ },
+ "https://t.me/tirdea/118960": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118965": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118966": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/118969": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Infracțiuni"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/118971": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
  "https://t.me/tv8md/31214": {

@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 29.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Actualizat automat: 29.12.2026 07:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-18 | telegram (neverificat) | [Deputații Adunării Populare din Găgăuzia (PAG) aproape au încheiat formarea organelor de lucru.](https://t.me/rusputnikmd_2/54304) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-18 | stire | [Adunarea Populară de la Comrat și-a ales spicher. Pe contrasens cu bașcanul?](https://www.europalibera.md/a/adunarea-populara-de-la-comrat-si-a-ales-spicher-pe-contrasens-cu-bascanul/33923682.html) | Europa Liberă Moldova | [zdg.md](https://www.zdg.md/investigatii/ancheta/cati-deputati-care-au-colaborat-cu-reteaua-sor-au-ajuns-in-adunarea-populara-a-gagauziei-daca-nu-mi-ati-fi-amintit-eu-nici-nu-mi-as-fi-adus-aminte/) |
 | 2026-12-18 | stire | [/VIDEO/ Alertă cu bombă la Comrat: ședința Adunării Populare a Găgăuziei, reluată după circa cinci ore](https://tv8.md/2026/12/18/video-alerta-cu-bomba-la-comrat-sedinta-adunarii-populare-a-gagauziei-reluata-dupa-circa-cinci-ore/314700) | TV8.md | — |
-| 2026-12-18 | stire | [Дмитрий Кисеев возглавил Народное собрание Гагаузии](https://nokta.md/dmitrij-kiseev-vozglavil-narodnoe-sobranie-gagauzii/) | Nokta.md | — |
+| 2026-12-18 | stire | [Dmitri Kiseev a condus Adunarea Populară a Găgăuziei](https://nokta.md/dmitrij-kiseev-vozglavil-narodnoe-sobranie-gagauzii/) | Nokta.md | — |
 | 2026-12-17 | stire | [Igor Grosu anunță reluarea cooperării dintre Parlament și Adunarea Populară a Găgăuziei după alegerea noului bașcan](https://www.moldpres.md/rom/politica/igor-grosu-anunta-reluarea-cooperarii-dintre-parlament-si-adunarea-populara-a-gagauziei-dupa-alegerea-noului-bascan) | Moldpres | [monitorul.gov.md](https://monitorul.gov.md/) [monitorul.gov.md](https://monitorul.gov.md/ro/subscriptions?subscription=premium) |
 | 2026-12-17 | stire | [💬 Grigori Dulgher, deputat în Adunarea Populară a Găgăuziei, despre prioritățile noului mandat al legislativului autonomiei](https://t.me/realmorarinews/29716) | Telegram · Morari.news | — |
 | 2026-12-16 | telegram (neverificat) | [Stoianoglo: „Factorul rusesc există în Găgăuzia. Pe de altă parte, avem și rezerve în relația cu Rusia”](https://t.me/ro_newsmakerlive/70464) | Telegram · NewsMaker (RO) | — |
