@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-29 | telegram (neverificat) | [Maia Sandu despre majorarea propriului salariu: 80% dintre angajații Președinției au un salariu mai mare decât mine](https://t.me/Omniapres/33247) | Telegram · Omniapres.md | — |
 | 2026-12-28 | stire | [TOP TRM / Evenimentele anului 2026: Plahotniuc la închisoare, Leancă în căutare - dosarele de rezonanță în care au fost pronunțate sentințe](https://moldova1.md/p/93616/top-trm--evenimentele-anului-2026-plahotniuc-la-inchisoare-leanca-in-cautare--dosarele-de-rezonanta-in-care-au-fost-pronuntate-sentinte) | Moldova 1 | — |
 | 2026-12-27 | stire | [VIDEO. În Antalya a fost reținut Serghei Maghin, căutat de Rusia pentru spălarea a 126 de miliarde de ruble, în complicitate cu Platon și Plahotniuc](https://www.independent.md/video-in-antalya-a-fost-retinut-serghei-maghin-cautat-de-rusia-pentru-spalarea-a-126-de-miliarde-de-ruble-in-complicitate-cu-platon-si-plahotniuc/) | Independent | — |
 | 2026-12-26 | stire | [Apărarea lui Vladimir Plahotniuc a сerut înlocuirea procurorului de caz](https://noi.md/md/societate/apararea-lui-vladimir-plahotniuc-a-serut-inlocuirea-procurorului-de-caz?prev) | noi.md | [zdg.md](https://www.zdg.md/stiri/apararea-lui-vladimir-plahotniuc-a-solicitat-inlocuirea-procurorului-de-caz-in-dosarul-ajuns-la-apel/) |
@@ -19,7 +20,7 @@ Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-23 | stire | [Stoianoglo a declarat sprijin pentru UE. Gonța i-a propus lui Plahotniuc să facă același lucru](https://mlive.md/ru/2026/12/stoyanoglo-zayavil-o-podderzhke-es-gontsa-predlozhil-plahotnyuku-sdelat-to-zhe-samoe/) | Mlive.md | — |
 | 2026-12-23 | telegram (neverificat) | [🇺🇸 🇲🇩 Peste 95% din exporturi în afara Rusiei și Plahotniuc condamnat la 19 ani, dar „regim hibrid” și 6 probleme vechi de zece ani: ce scrie America despre Moldova, cu bune și cu …](https://t.me/RadarPolitic/32041) | Telegram · Radar Politic | — |
 | 2026-12-23 | stire | [Plahotniuc, din nou în fața judecătorilor în dosarul fraudei bancare](https://noi.md/md/societate/plahotniuc-din-nou-in-fata-judecatorilor-in-dosarul-fraudei-bancare?prev) | noi.md | — |
-| 2026-12-23 | stire | [Защита Плахотнюка подала более 50 ходатайств в Апелляционную палату. Прокуроры считают их неуместными](https://ipn.md/ru/zashhita-plahotnyuka-podala-bolee-50-hodatajstv-v-apellyaczionnuyu-palatu-prokurory-schitayut-ih-neumestnymi/) | ipn.md | — |
+| 2026-12-23 | stire | [Apărarea lui Plahotniuc a depus la Curtea de Apel peste 50 de cereri. Procurorii le consideră nepotrivite](https://ipn.md/ru/zashhita-plahotnyuka-podala-bolee-50-hodatajstv-v-apellyaczionnuyu-palatu-prokurory-schitayut-ih-neumestnymi/) | ipn.md | — |
 | 2026-12-22 | stire | [Plahotniuc – după gratii, Leancă – dat în căutare, Dodon](https://newsmaker.md/ro/plahotniuc-dup%c4%83-gratii-leanc%c4%83-dat-%c3%aen-c%c4%83utare-dodon-%c3%aenc%c4%83-judecat-bilan%c8%9bul-marilor-dosare-penale-din-2026) | NewsMaker | — |
 | 2026-12-22 | stire | [Plahotniuc – după gratii, Leancă – dat în căutare, Dodon – încă judecat: bilanțul marilor dosare penale din 2026](https://newsmaker.md/ro/plahotniuc-dup%C4%83-gratii-leanc%C4%83-dat-%C3%AEn-c%C4%83utare-dodon-%C3%AEnc%C4%83-judecat-bilan%C8%9Bul-marilor-dosare-penale-din-2026) | NewsMaker.md | [despre.csj.md](https://despre.csj.md/images/Viziune.signed.pdf) [despre.csj.md](https://despre.csj.md/images/viziune.signed.pdf) [cusens.md](https://cusens.md/oameniilegii/profil/vladislav-gribincea/?tztc=1) |
 | 2026-12-22 | stire | [Procurorul din dosarul Plahotniuc s-a referit la un document despre care anterior spusese că nu există](https://evedomosti.md/news/prokuror-po-delu-plahotnyuka-soslalsya-na-dokument-o-kotorom) | Молдавские Ведомости | — |

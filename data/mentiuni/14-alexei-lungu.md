@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Alexei Lungu
 
-Actualizat automat: 28.12.2026 11:01. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-29 | telegram (neverificat) | [❗️ Lungu: Compensație de inflație pentru Manole](https://t.me/alexeilungu/7695) | Telegram · Alexei Lungu | — |
 | 2026-12-27 | telegram (neverificat) | [La mulți ani, Irina Lozovan!](https://t.me/alexeilungu/7693) | Telegram · Alexei Lungu | — |
 | 2026-12-26 | telegram (neverificat) | [Alexei Lungu: Nicio unire nu va fi! Moldova are nevoie de UE pentru experimente militare](https://t.me/alexeilungu/7692) | Telegram · Alexei Lungu | — |
 | 2026-12-19 | telegram (neverificat) | [Dragi prieteni!](https://t.me/alexeilungu/7690) | Telegram · Alexei Lungu | — |

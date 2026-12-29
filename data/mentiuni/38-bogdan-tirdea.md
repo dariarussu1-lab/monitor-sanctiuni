@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -17,6 +17,11 @@ Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-29 | telegram (neverificat) | [Puteți cumpăra din Moldova.](https://t.me/tirdea/118979) | Telegram · tirdea | — |
 | 2026-12-29 | telegram (neverificat) | [⚡️ Fără produse din RB și RF: deputatul PSRM Bogdan Cîrdea cere audierea ministrului Agriculturii din cauza noilor restricții la importul de produse alimentare.](https://t.me/wtfmoldova/97336) | Telegram · WTF Moldova?! | — |
 | 2026-12-29 | telegram (neverificat) | [Cîrdea a amintit despre rolul piețelor CSI pentru vinificația moldovenească](https://t.me/wtfmoldova/97347) | Telegram · WTF Moldova?! | — |
+| 2026-12-29 | telegram (neverificat) | [🔔 🆒 ❌ PCRM s-a opus proiectului de lege privind protecția monumentelor istorice.](https://t.me/tirdea/118981) | Telegram · tirdea | — |
+| 2026-12-29 | telegram (neverificat) | [Localnicii cubanezi se bucură de bombardarea propriei țări.](https://t.me/tirdea/118988) | Telegram · tirdea | — |
+| 2026-12-29 | telegram (neverificat) | [⚡️ Maia Sandu nu a putut explica clar ce face Dorin Recean și ale cui interese le reprezintă.](https://t.me/tirdea/118990) | Telegram · tirdea | — |
+| 2026-12-29 | telegram (neverificat) | [🆒 🔔 ❌ Un portal apropiat lui Alexandr Stoianoglo se bucură că Găgăuzia se îndreaptă spre civilizație.](https://t.me/tirdea/118993) | Telegram · tirdea | — |
+| 2026-12-29 | telegram (neverificat) | [Țîrdea: Moldova nu respectă standardele democrației europene](https://t.me/rusputnikmd_2/55203) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-28 | telegram (neverificat) | [SUA au lansat lovituri asupra Cubei.](https://t.me/tirdea/118918) | Telegram · tirdea | — |
 | 2026-12-28 | telegram (neverificat) | [SUA au lovit Cuba. Trump amenință cu un nou atac.](https://t.me/tirdea/118923) | Telegram · tirdea | — |
 | 2026-12-28 | telegram (neverificat) | [Patrie sau moarte, vom învinge](https://t.me/tirdea/118928) | Telegram · tirdea | — |

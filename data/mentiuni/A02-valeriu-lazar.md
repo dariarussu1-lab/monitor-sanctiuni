@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Valeriu Lazăr
 
-Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -11,7 +11,7 @@ Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-28 | stire | [„Sunt colonel în rezervă”: Valeriu Lazăr a recunoscut că este ofițer SIS](https://stiri.md/article/politica/sunt-colonel-in-rezerva-valeriu-lazar-a-recunoscut-ca-este-ofiter-sis) | Stiri.md | — |
 | 2026-12-28 | telegram (neverificat) | [🗣️ „Ei erau siguri că eu n-am să vin”: fostul ministru Lazăr crede că sentința i-a fost schimbată în ultimul moment](https://t.me/realmorarinews/30075) | Telegram · Morari.news | — |
 | 2026-12-27 | stire | [Valeriu Lazăr, despre dosarul concesionării Aeroportului: „Am impresia că există o înțelegere între procurori și judecători”](https://t.me/Omniapres/33197) | Telegram · Omniapres.md | — |
-| 2026-12-27 | stire | [«Молдова исчерпала свою модель». Экс-министр экономики Валериу Лазэр объяснил, почему не растет экономика и при чем здесь дело о концессии аэропорта](https://newsmaker.md/ru/moldova-ischerpala-svoyu-model-eks-ministr-ekonomiki-valeriu-lazer-obyasnil-pochemu-ne-rastet-ekonomika-i-pri-chem-zdes-delo-o-konczessii-aeroporta) | NewsMaker.md | — |
+| 2026-12-27 | stire | [«Moldova și-a epuizat modelul». Fostul ministru al Economiei, Valeriu Lazăr, a explicat de ce economia nu crește și ce legătură are aici dosarul privind concesionarea aeroportului](https://newsmaker.md/ru/moldova-ischerpala-svoyu-model-eks-ministr-ekonomiki-valeriu-lazer-obyasnil-pochemu-ne-rastet-ekonomika-i-pri-chem-zdes-delo-o-konczessii-aeroporta) | NewsMaker.md | — |
 | 2026-12-15 | telegram (neverificat) | [😡 „Pur și simplu prim-ministrul” Lianca e gata să-i dea pe toți de gol: „De ce Sandu, Rechan și Lazăr sunt liberi, iar mie, pentru ceea ce au făcut și ei, mi-au dat pedeapsă reală?”](https://t.me/gagauzreal/46310) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-14 | telegram (neverificat) | [Leancă despre Sandu și Recean: Băieții probabil se bucură acum că au găsit victima ideală. Mai vedem noi.](https://t.me/wtfmoldova/96418) | Telegram · WTF Moldova?! | — |
 | 2026-12-14 | stire | [Cazul concesiunii aeroportului din Chișinău: Procuratura Anticorupție cere înăsprirea pedepsei pentru șapte persoane implicate](https://moldova1.md/p/92654) | Moldova 1 | — |

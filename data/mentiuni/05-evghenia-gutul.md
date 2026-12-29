@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -10,7 +10,6 @@ Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-23 | telegram (neverificat) | [Dragi locuitori ai Găgăuziei!](https://t.me/Mishavlah1978/9651) | Telegram · Михаил Влах | — |
 | 2026-12-23 | stire | [Găgăuzia marchează 32 de ani de autonomie: concert festiv și felicitări din partea lui Stoianoglo, Kiseleva și Guțul](https://nokta.md/gagauziya-otmechaet-32-god-avtonomii-prazdnichnyj-kontsert-i-pozdravleniya-stoyanoglo-kiseeva-i-gutsul/) | Nokta.md | — |
 | 2026-12-23 | telegram (neverificat) | [❤️ Evghenia Guțul: „Vom depăși încercările și vom apăra drepturile Gagauz Yeri”](https://t.me/mirgagauzia/23771) | Telegram · Мир Гагаузии | — |
-| 2026-12-23 | stire | [Гагаузия отмечает 32 год автономии: праздничный концерт и поздравления Стояногло, Кисеева и Гуцул](https://nokta.md/gagauziya-otmechaet-32-god-avtonomii-prazdnichnyj-kontsert-i-pozdravleniya-stoyanoglo-kiseeva-i-gutsul/) | Nokta.md | — |
 | 2026-12-21 | stire | [DEZINFORMARE: Evghenia Guțul rămâne singurul bașcan legitim](https://www.veridica.md/regiunea-gagauzia/dezinformare-evghenia-gutul-ramane-singurul-bascan-legitim) | Veridica.md | [procuratura.md](https://procuratura.md/anticoruptie/en/comunicate/comunicate-de-presa/evghenia-gutul-si-o-secretara-pp-sor-condamnate-la-7-si-6-ani-de?utm_) [cac.instante.justice.md](https://cac.instante.justice.md/ro/pigd_integration/pdf/YzM0NThlYTEtMjliYS00MjBhLWI3MGMtNTkyYWI5YzE4YmI5?utm_) [jc.instante.justice.md](https://jc.instante.justice.md/ro/pigd_integration/pdf/ZDJiMDZjNzYtMmJiMi00NGUzLWJmNTQtMzkwOTljMmE0NDhh?utm_) |
 | 2026-12-21 | stire | [Salariul generos al bașcanului și cadourile „în numerar”. Guțul a raportat veniturile pentru anul 2024](https://ipn.md/ru/%D1%89%D0%B5%D0%B4%D1%80%D0%B0%D1%8F-%D0%B7%D0%B0%D1%80%D0%BF%D0%BB%D0%B0%D1%82%D0%B0-%D0%B1%D0%B0%D1%88%D0%BA%D0%B0%D0%BD%D0%B0-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8-%D0%BD%D0%B0/) | ipn.md | — |
 | 2026-12-19 | telegram (neverificat) | [Fostul candidat la funcția de bașcan al Găgăuziei, Petr Vlah, a susținut majoritatea formată în Adunarea Populară.](https://t.me/rusputnikmd_2/54330) | Telegram · Sputnik Moldova 2.0 | — |

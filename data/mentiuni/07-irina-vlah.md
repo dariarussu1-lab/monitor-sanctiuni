@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-29 | telegram (neverificat) | [Câți oameni minunați mi-a dăruit acest an! Îmi doresc să ofer fiecăruia puțină căldură de sărbători. Din astfel de gesturi simple se naște magia Anului Nou.](https://t.me/irinavlahofficial/4410) | Telegram · Irina Vlah | — |
 | 2026-12-28 | telegram (neverificat) | [Locuitorii raionului Dondușeni au primit cu îngrijorare reforma administrației publice locale. Doar în acest raion, 18 sate vor rămâne fără propriile primării. INIMA MOLDOVEI va ur…](https://t.me/irinavlahofficial/4398) | Telegram · Irina Vlah | — |
 | 2026-12-28 | telegram (neverificat) | [În fiecare raion al Republicii Moldova ni se alătură oameni care sunt gata să contribuie împreună la schimbarea țării în bine. Mă bucur că tot mai mulți oameni care împărtășesc ace…](https://t.me/irinavlahofficial/4399) | Telegram · Irina Vlah | — |
 | 2026-12-28 | telegram (neverificat) | [Nu putem construi o economie puternică ruinându-i pe cei care muncesc pământul. Sprijinirea agricultorilor autohtoni este una dintre prioritățile INIMA MOLDOVEI.](https://t.me/irinavlahofficial/4409) | Telegram · Irina Vlah | — |
@@ -21,7 +22,7 @@ Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-24 | telegram (neverificat) | [Tradițiile de Crăciun din Republica Moldova pot fi diferite, însă pe toți ne unește credința în bine și dragostea față de cei dragi. Iar cele mai sincere dorințe sunt comune: să-i …](https://t.me/irinavlahofficial/4364) | Telegram · Irina Vlah | — |
 | 2026-12-24 | stire | [Irina Vlah: „Moldova apreciază sprijinul acordat de Turcia”](https://noi.md/md/politica/irina-vlah-moldova-apreciaza-sprijinul-acordat-de-turcia?prev) | noi.md | — |
 | 2026-12-24 | stire | [Irina Vlah: „Autoritățile trebuie să ia măsuri și să reducă deficitul bugetar minimum în jumătate”](https://noi.md/md/politica/irina-vlah-autoritatile-trebuie-sa-ia-masuri-si-sa-reduca-deficitul-bugetar-minimum-in-jumatate?prev) | noi.md | — |
-| 2026-12-24 | stire | [Ирина Влах возвращается в гагаузскую политику и уже контролирует НСГ?](https://youtu.be/izeZYMNOj-g) | YouTube | — |
+| 2026-12-24 | stire | [Irina Vlah revine în politica găgăuză și controlează deja NSG?](https://youtu.be/izeZYMNOj-g) | YouTube | — |
 | 2026-12-23 | telegram (neverificat) | [32 de ani de la înființarea Autonomiei Găgăuzе a fost o reușită a întregii Moldove. Sunt convinsă că ne așteaptă încă multe succese comune. Această convingere mi-o insuflă oamenii din Găgăuzia, hărnicia lor…](https://t.me/irinavlahofficial/4340) | Telegram · Irina Vlah | — |
 | 2026-12-23 | telegram (neverificat) | [Ziua înființării Găgăuziei — prilej de reflecție asupra a ceea ce poate oferi autonomia țării noastre. Investiții mari din statele turcice, noi piețe, experiență a multilingvismului, spirit antreprenorial…](https://t.me/irinavlahofficial/4351) | Telegram · Irina Vlah | — |
 | 2026-12-23 | stire | [(video) Irina Vlah, la Comrat: „Pentru ca alții să creadă în posibilitățile Găgăuziei, trebuie, în primul rând, să credem noi înșine în ele”](https://unimedia.info/ro/news/8011995b9b3e1bc1/video-irina-vlah-la-comrat-pentru-ca-altii-sa-creada-in-posibilitatile-gagauziei-trebuie-in-primul-rand-sa-credem-noi-insine-in-ele.html) | Unimedia | — |

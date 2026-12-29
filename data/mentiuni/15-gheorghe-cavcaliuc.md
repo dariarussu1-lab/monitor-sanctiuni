@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 29.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-29 | telegram (neverificat) | [D.Galbur, este un oportunist politic neînsemnat, un mincinos demonstrat încă anul trecut, acum recidivează, fiind folosit pentru discreditarea persoanelor incomode, tirajând falsur…](https://t.me/CAVCALIUC/5293) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-28 | telegram (neverificat) | [SCANDAL. Un veteran al războiului de pe Nistru acuză ministrul Sănătății că refuză să-l primească în audiență. Bărbatul și-a exprimat revolta în timpul unui eveniment public, recla…](https://t.me/CAVCALIUC/5288) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-28 | telegram (neverificat) | [🤑 După dosarul de €560 de mii, pierdut de Moldova la CtEDO, statul îi va compensa Domnicăi Manole inflația](https://t.me/CAVCALIUC/5290) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-28 | telegram (neverificat) | [ESCROCHERII. Poliția a înregistrat trei cazuri de escrocherie telefonică. Două dintre acestea au fost comise anterior, însă victimele au sesizat oamenii legii abia acum. Prejudiciu…](https://t.me/CAVCALIUC/5291) | Telegram · Lider PACE G.CAVCALIUC | — |

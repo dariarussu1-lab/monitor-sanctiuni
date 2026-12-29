@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-29 | stire | [Iurie Leancă, pe cale să ajungă în căutare internațională? Interpol solicită clarificări](https://ea.md/iurie-leanca-pe-cale-sa-ajunga-in-cautare-internationala-interpol-solicita-clarificari/) | EA.md | — |
+| 2026-12-29 | telegram (neverificat) | [Președintele Maia Sandu a declarat că nu a votat pentru concesionarea aeroportului din Chișinău către Avia Invest în 2013.](https://t.me/newsmakerlive/75915) | Telegram · NewsMaker | — |
 | 2026-12-28 | stire | [Iurie Leancă, vizat de o procedură de căutare internațională. Ce spune șeful IGP](https://noi.md/md/societate/iurie-leanca-vizat-de-o-procedura-de-cautare-internationala-ce-spune-seful-igp) | noi.md | — |
 | 2026-12-28 | stire | [A acceptat Interpol cererea de dare în căutare internațională a fostului premier Iurie Leancă? Răspunsul lui Viorel Cernăuțeanu](https://www.zdg.md/stiri/a-acceptat-interpol-cererea-de-dare-in-cautare-internationala-a-fostului-premier-iurie-leanca-raspunsul-lui-viorel-cernauteanu/) | Ziarul de Gardă | — |
 | 2026-12-28 | telegram (neverificat) | [Unu, doi, trei, patru, cinci - Mă duc să mă uit!   Moldova l-a pus pe Iurie Leancă în urmărirea internațională, știind că se află la București. Documentele au fost transferate la Interpol ▪️ Se pare că aceasta este o asemenea pasiune...](https://t.me/rusputnikmd_2/55044) | Telegram · Sputnik Moldova 2.0 | — |

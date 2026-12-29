@@ -1,13 +1,12 @@
 # Mențiuni monitorizate: Rețeaua A7
 
-Actualizat automat: 29.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-28 | telegram (neverificat) | [„Sentimentul este copleșitor că o astfel de magie s-a întâmplat înainte de Anul Nou, iar sărbătorile au început mai devreme!”, tinerii noștri oaspeți își împărtășesc impresiile despre sărbătoarea de caritate „N...](https://t.me/lantratovaDOBRO/16408) | Telegram · Яна Лантратова | — |
 | 2026-12-23 | stire | [Alternativa SWIFT: compania A7 formează o nouă arhitectură financiară](https://www.forbes.ru/club/575094-al-ternativa-swift-kompania-a7-formiruet-novuu-finansovuu-arhitekturu) | Forbes.ru | — |
-| 2026-12-23 | stire | [Альтернатива SWIFT: компания А7 формирует новую финансовую архитектуру](https://www.forbes.ru/club/575094-al-ternativa-swift-kompania-a7-formiruet-novuu-finansovuu-arhitekturu) | Forbes.ru | — |
-| 2026-12-23 | stire | [Ирина Акопян, компания А7: «В международных расчетах важна устойчивость»](https://www.forbes.ru/club/574888-irina-akopan-kompania-a7-v-mezdunarodnyh-rascetah-vazna-ustojcivost) | Forbes.ru | — |
+| 2026-12-23 | stire | [Irina Akopyan, compania A7: „În decontările internaționale, stabilitatea este importantă”](https://www.forbes.ru/club/574888-irina-akopan-kompania-a7-v-mezdunarodnyh-rascetah-vazna-ustojcivost) | Forbes.ru | — |
 | 2026-12-22 | telegram (neverificat) | [🇲🇩 🇷🇴 Președinta Maia Sandu a dezvăluit că a discutat cu Nicușor Dan despre posibilitatea unirii Republicii Moldova cu România după ce subiectul a fost reflectat în presa internați…](https://t.me/RadarPolitic/32038) | Telegram · Radar Politic | — |
 | 2026-12-21 | stire | [Financial Times: Roman Abramovici ar fi garantat funcționarea rețelei A7, creată de Ilan Șor](https://realitatea.md/financial-times-roman-abramovici-ar-fi-garantat-functionarea-retelei-a7-creata-de-ilan-sor/) | Realitatea.md | — |
 | 2026-12-21 | telegram (neverificat) | [🔴 Licitații trucate la Ministerul Apărării: Șefa ANSC, Angela Munteanu, plasată în arest la domiciliu pentru 30 de zile](https://t.me/Redactia_MD/24791) | Telegram · Redactia.md | — |
