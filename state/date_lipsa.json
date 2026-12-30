@@ -9825,10 +9825,10 @@
    "web": "2026-12-09"
   },
   "18-chiril-guzun": {
-   "wikidata": "2026-12-24"
+   "wikidata": "2026-12-30"
   },
   "19-victor-petrov": {
-   "wikidata": "2026-12-24",
+   "wikidata": "2026-12-30",
    "web": "2026-12-11"
   },
   "20-grigore-caramalac": {
@@ -9856,7 +9856,7 @@
    "wikidata": "2026-12-28"
   },
   "33-ludmila-romanovscaia": {
-   "wikidata": "2026-12-24",
+   "wikidata": "2026-12-30",
    "web": "2026-12-12"
   },
   "40-iurie-ciofu": {
@@ -9884,7 +9884,7 @@
    "web": "2026-12-22"
   },
   "03-maria-albot": {
-   "wikidata": "2026-12-24",
+   "wikidata": "2026-12-30",
    "web": "2026-12-18"
   },
   "04-ilia-uzun": {
@@ -9905,7 +9905,7 @@
    "web": "2026-12-23"
   },
   "O25-max-jet-service-srl": {
-   "wikidata": "2026-12-23"
+   "wikidata": "2026-12-30"
   },
   "O26-airrock-solutions-srl": {
    "wikidata": "2026-12-22"
@@ -9953,13 +9953,13 @@
    "wikidata": "2026-12-29"
   },
   "O20-sync-solution": {
-   "wikidata": "2026-12-23"
+   "wikidata": "2026-12-30"
   },
   "O23-organizatia-autonoma-necomerciala-centru": {
-   "wikidata": "2026-12-23"
+   "wikidata": "2026-12-30"
   },
   "O27-partidul-regiunilor-din-moldova": {
-   "wikidata": "2026-12-23"
+   "wikidata": "2026-12-30"
   },
   "O28-intreprinderea-mixta-uzina-topaz-s-a": {
    "wikidata": "2026-12-18"
@@ -9972,7 +9972,8 @@
    "web": "2026-12-28"
   },
   "08-mihail-vlah": {
-   "wikidata": "2026-12-29"
+   "wikidata": "2026-12-29",
+   "web": "2026-12-30"
   },
   "11-dmitri-buimistru": {
    "wikidata": "2026-12-12"
@@ -9987,13 +9988,13 @@
    "wikidata": "2026-12-29"
   },
   "O01-partidul-sor": {
-   "wikidata": "2026-12-23"
+   "wikidata": "2026-12-30"
   },
   "O02-adunarea-populara-gagauzia": {
-   "wikidata": "2026-12-23"
+   "wikidata": "2026-12-30"
   },
   "O04-evrazia": {
-   "wikidata": "2026-12-24"
+   "wikidata": "2026-12-30"
   },
   "O05-blocul-victorie": {
    "wikidata": "2026-12-24"
@@ -10014,7 +10015,7 @@
    "wikidata": "2026-12-24"
   },
   "46-alexandr-okulov": {
-   "wikidata": "2026-12-24",
+   "wikidata": "2026-12-30",
    "web": "2026-12-14"
   },
   "O31-evil-corp": {
@@ -10166,11 +10167,16 @@
    "zi": "2026-12-29",
    "id": "04-ilia-uzun",
    "gasiri": 0
+  },
+  {
+   "zi": "2026-12-30",
+   "id": "08-mihail-vlah",
+   "gasiri": 0
   }
  ],
  "n": 800086,
- "ultima_rulare": "2026-12-29T15:04+02:00",
- "nota_zi": "2026-12-29",
+ "ultima_rulare": "2026-12-30T15:03+02:00",
+ "nota_zi": "2026-12-30",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -10371,6 +10377,18 @@
   "916": {
    "id": "31-veaceslav-valico",
    "zi": "2026-12-29"
+  },
+  "921": {
+   "id": "34-viktor-baranskyi",
+   "zi": "2026-12-30"
+  },
+  "922": {
+   "id": "37-ion-mahu",
+   "zi": "2026-12-30"
+  },
+  "923": {
+   "id": "43-artem-kramarenko",
+   "zi": "2026-12-30"
   }
  },
  "raspunsuri": [
