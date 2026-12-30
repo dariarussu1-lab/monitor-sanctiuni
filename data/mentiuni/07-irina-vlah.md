@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 30.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-30 | telegram (neverificat) | [Oho, ce am mai făcut! Va urma…](https://t.me/irinavlahofficial/4411) | Telegram · Irina Vlah | — |
 | 2026-12-29 | telegram (neverificat) | [Câți oameni minunați mi-a dăruit acest an! Îmi doresc să ofer fiecăruia puțină căldură de sărbători. Din astfel de gesturi simple se naște magia Anului Nou.](https://t.me/irinavlahofficial/4410) | Telegram · Irina Vlah | — |
 | 2026-12-28 | telegram (neverificat) | [Locuitorii raionului Dondușeni au primit cu îngrijorare reforma administrației publice locale. Doar în acest raion, 18 sate vor rămâne fără propriile primării. INIMA MOLDOVEI va ur…](https://t.me/irinavlahofficial/4398) | Telegram · Irina Vlah | — |
 | 2026-12-28 | telegram (neverificat) | [În fiecare raion al Republicii Moldova ni se alătură oameni care sunt gata să contribuie împreună la schimbarea țării în bine. Mă bucur că tot mai mulți oameni care împărtășesc ace…](https://t.me/irinavlahofficial/4399) | Telegram · Irina Vlah | — |

@@ -1,9 +1,13 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 30.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-30 | telegram (neverificat) | [Când gândacii au plecat după ce au aflat despre veniturile tale... 😢](https://t.me/tirdea/118996) | Telegram · tirdea | — |
+| 2026-12-30 | telegram (neverificat) | [🇺🇦 Mergeți la toaletă în saci sau cumpărați apă de la vecini pentru a spăla toaleta - astfel de sfaturi au fost date locuitorilor Ucrainei care au rămas fără alimentare cu apă de experta în locuințe și servicii comunale Christina...](https://t.me/tirdea/119004) | Telegram · tirdea | — |
+| 2026-12-30 | telegram (neverificat) | [🚜 Fermierii din sudul Moldovei au ieșit la proteste. Filmări din satul Abaklia, regiunea Basarabia.](https://t.me/tirdea/119007) | Telegram · tirdea | — |
+| 2026-12-30 | telegram (neverificat) | [⚡️ Tsyrdya: cooperarea în cadrul CSI nu se limitează la comerț](https://t.me/wtfmoldova/97385) | Telegram · WTF Moldova?! | — |
 | 2026-12-29 | telegram (neverificat) | [🇨🇺 🇺🇸 Președintele cubanez Miguel Diaz-Canel, împreună cu soția sa Liz Cuesta, au participat la un marș de protest la Havana, condamnând atacurile americane de astăzi asupra Cuba.](https://t.me/tirdea/118960) | Telegram · tirdea | — |
 | 2026-12-29 | telegram (neverificat) | [🆒 🔔 ❌ CNN: Dronele cubaneze nu au reprezentat o amenințare directă dovedită pentru Statele Unite.](https://t.me/tirdea/118965) | Telegram · tirdea | — |
 | 2026-12-29 | telegram (neverificat) | [✔️ Locuitorii capitalei germane, Berlin, s-au deplasat în piața orașului cu steaguri RDG pentru a protesta împotriva agresiunii SUA împotriva Cubei.](https://t.me/tirdea/118966) | Telegram · tirdea | — |

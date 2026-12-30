@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-29 20:20 UTC",
+ "_actualizat": "2026-12-30 10:20 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -3216,6 +3216,14 @@
   ],
   "narative": []
  },
+ "https://noi.md/md/politica/iurie-leanca-vine-cu-precizari-privind-votul-maiei-sandu-in-dosarul-aeroportului": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
  "https://noi.md/md/politica/ivan-diacov-stoianoglo-a-refuzat-sa-urmeze-indicatiile-politice-ale-lui-plahotniuc": {
   "ton": "neg",
   "incredere": 0.7,
@@ -6054,6 +6062,25 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/Ungureanu112/51892": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/Ungureanu112/51894": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Infracțiuni",
+   "procesual-penal"
+  ],
+  "narative": []
+ },
  "https://t.me/Victoria_Furtuna/2209": {
   "ton": "poz",
   "incredere": 0.7,
@@ -7868,6 +7895,14 @@
   ],
   "narative": []
  },
+ "https://t.me/irinavlahofficial/4411": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/ispirr/1011": {
   "ton": "neu",
   "incredere": 0.5,
@@ -8455,6 +8490,14 @@
   "incredere": 0.9,
   "subiecte": [
    "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/latebuimistru/7195": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Social"
   ],
   "narative": []
  },
@@ -9207,6 +9250,16 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/observatorul/17875": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/orhoresistanse/72198": {
   "ton": "neg",
   "incredere": 0.6,
@@ -9416,6 +9469,15 @@
   "subiecte": [
    "Politic",
    "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/ro_newsmakerlive/70718": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "Alegeri"
   ],
   "narative": []
  },
@@ -12018,6 +12080,31 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/118996": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119004": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Servicii comunale"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119007": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Agricultura",
+   "Social"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -12156,6 +12243,17 @@
   "incredere": 0.7,
   "subiecte": [
    "Economic"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
+ },
+ "https://t.me/wtfmoldova/97385": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Economic",
+   "Politic"
   ],
   "narative": [
    "Promovarea narativelor pro-Kremlin"
@@ -13791,6 +13889,15 @@
   "incredere": 0.85,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://www.jurnaltv.md/news/36521a2c926dc9b3/ilan-sor": {
+  "ton": "neg",
+  "incredere": 0.9,
+  "subiecte": [
+   "corupție",
+   "Infracțiuni"
   ],
   "narative": []
  },

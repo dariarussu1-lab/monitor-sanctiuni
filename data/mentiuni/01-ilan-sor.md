@@ -1,12 +1,15 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 30.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-30 | telegram (neverificat) | [Sandu, întrebată dacă îl mai consideră pe Stoianoglo „omul Moscovei”: „E devreme să discutăm”](https://t.me/ro_newsmakerlive/70718) | Telegram · NewsMaker (RO) | — |
+| 2026-12-30 | telegram (neverificat) | [Securitatea statului, sacrificată pentru menținerea puterii](https://t.me/Ungureanu112/51892) | Telegram · Ungureanu 112 | — |
 | 2026-12-29 | telegram (neverificat) | [😎 Cel mai incompetent fost șef al Direcției investigații criminale (Poliția Criminală) din cadrul INI, Tudor Gobjila, după ce s-a pensionat luna trecută, încearcă să revină în rând…](https://t.me/Ungureanu112/51836) | Telegram · Ungureanu 112 | — |
 | 2026-12-29 | stire | [Sandu spune că s-a abținut de la votul privind concesionarea Aeroportului pentru că „a simțit” că nu are suficiente informații. „Nu știam că Șor este în spatele tranzacției”](https://radiomoldova.md/p/93119/sandu-spune-ca-s-a-abtinut-de-la-votul-privind-concesionarea-aeroportului-pentru-ca-a-simtit-ca-nu-are-suficiente-informatii--nu-stiam-ca-sor-este-) | Radio Moldova | — |
 | 2026-12-29 | telegram (neverificat) | [Maia Sandu despre majorarea propriului salariu: 80% dintre angajații Președinției au un salariu mai mare decât mine](https://t.me/Omniapres/33247) | Telegram · Omniapres.md | — |
+| 2026-12-29 | stire | [Ilan Șor a fost desemnat omul anului în domeniul corupției și crimei organizate](https://www.jurnaltv.md/news/36521a2c926dc9b3/ilan-sor) | JurnalTV | — |
 | 2026-12-28 | stire | [Protestul fermierilor din fața Guvernului, în atenția grupării Șor. Un presupus membru al rețelei, semnalat printre manifestanți. Agricultorii cer prelungirea licențierii importurilor din Ucraina](https://cotidianul.md/45322/protestul-fermierilor-din-fata-guvernului-in-atentia-gruparii-sor-un-presupus-membru-al-retelei-semnalat-printre-manifestanti-agricultorii-cer-prelungirea-licentierii-importurilor-din-ucraina/) | cotidianul.md | — |
 | 2026-12-28 | stire | [Ce blochează extrădarea lui Șor și a lui Tauber](https://noi.md/md/societate/ce-blocheaza-extradarea-lui-sor-si-a-lui-tauber) | noi.md | — |
 | 2026-12-28 | telegram (neverificat) | [⚡️ Propaganda guvernamentală Alina Radu a spus că partidele de opoziție din Republica Moldova au legătură cu Rusia](https://t.me/wtfmoldova/97282) | Telegram · WTF Moldova?! | — |
