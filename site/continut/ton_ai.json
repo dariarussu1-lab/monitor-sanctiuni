@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-30 15:20 UTC",
+ "_actualizat": "2026-12-30 23:44 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -5394,6 +5394,42 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
  },
+ "https://t.me/CAVCALIUC/5296": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/CAVCALIUC/5297": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/CAVCALIUC/5298": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Droguri"
+  ],
+  "narative": []
+ },
+ "https://t.me/CAVCALIUC/5299": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/Kalinin_PRM/13634": {
   "ton": "neu",
   "incredere": 0.6,
@@ -5774,6 +5810,15 @@
    "Discreditarea autorităților/instituțiilor de la Chișinău",
    "Tactică de apărare bazată pe victimizare"
   ]
+ },
+ "https://t.me/PointNews/99226": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "procesual-penal"
+  ],
+  "narative": []
  },
  "https://t.me/RadarPolitic/31906": {
   "ton": "neu",
@@ -8926,6 +8971,15 @@
   ],
   "narative": []
  },
+ "https://t.me/mr_buimistr/2147": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele",
+   "Cultural"
+  ],
+  "narative": []
+ },
  "https://t.me/nataliaparasca/1334": {
   "ton": "poz",
   "incredere": 0.5,
@@ -9566,6 +9620,15 @@
   "subiecte": [
    "Politic",
    "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://t.me/ro_newsmakerlive/70743": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "Social"
   ],
   "narative": []
  },
@@ -12237,6 +12300,59 @@
   "subiecte": [
    "Politic",
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119018": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119023": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Agricultura",
+   "Economic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău",
+   "Lansarea narativului de panică pe spațiul RM"
+  ]
+ },
+ "https://t.me/tirdea/119024": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Social",
+   "Sănătate"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119027": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Accidente/contravenții"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119030": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119031": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Militar"
   ],
   "narative": []
  },

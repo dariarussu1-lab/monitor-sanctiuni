@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 30.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 31.12.2026 01:44. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-30 | telegram (neverificat) | [Bașcanul Găgăuziei, Alexandr Stoianoglo, intenționează să oprească practica Adunării Populare din Găgăuzia (NAG) de distribuire a banilor în autonomie. Stoyanoglo a fost difuzat pe GRT pe 30 decembrie...](https://t.me/newsmakerlive/75934) | Telegram · NewsMaker | — |
 | 2026-12-30 | telegram (neverificat) | [Stoianoglo dorea să controleze însuși fluxurile financiare din Găgăuzia](https://t.me/govoritmd/12142) | Telegram · GovoritMD.com | новости Молдовы | — |
+| 2026-12-30 | telegram (neverificat) | [Ce se întâmplă în Găgăuzia, cu ce probleme se confruntă locuitorii autonomiei și ce soluții propun autoritățile locale și centrale?](https://t.me/ro_newsmakerlive/70743) | Telegram · NewsMaker (RO) | — |
 | 2026-12-29 | stire | [Adunarea Populară a Găgăuziei cere să se afle cine nu i-a lăsat pe deputați să intre în clădire după alerta falsă cu bombă](https://mlive.md/2026/12/adunarea-populara-a-gagauziei-cere-sa-se-afle-cine-nu-i-a-lasat-pe-deputati-sa-intre-in-cladire-dupa-alerta-falsa-cu-bomba/) | Mlive.md | — |
 | 2026-12-29 | telegram (neverificat) | [Adunarea Populară a Găgăuziei intenționează să elaboreze un mecanism care să permită protejarea bisericilor de o eventuală trecere în altă proprietate fără acordul localnicilor și al comunităților bisericești...](https://t.me/rusputnikmd_2/55182) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-29 | telegram (neverificat) | [Adunarea Populară a Găgăuziei (PAG) a făcut apel la Parchetul General și la Ministerul Afacerilor Interne (Ministerul Afacerilor Interne) cu cererea de investigare a împrejurărilor în care s-a desfășurat raportul de minerit din 18 decembrie...](https://t.me/newsmakerlive/75914) | Telegram · NewsMaker | — |

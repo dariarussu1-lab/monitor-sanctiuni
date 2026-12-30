@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 30.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 31.12.2026 01:44. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -13,6 +13,12 @@ Actualizat automat: 30.12.2026 17:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-30 | telegram (neverificat) | [🔥 🔥 🔥 Moldova va dezvolta industria militară: Guvernul a aprobat proiectul de lege.](https://t.me/tirdea/119012) | Telegram · tirdea | — |
 | 2026-12-30 | telegram (neverificat) | [😳 Doar dezgustător! Pe balconul lui, unul dintre locuitorii casei de pe stradă. Cuza Vodă a înființat literalmente o porci la Botanica din Chișinău](https://t.me/tirdea/119015) | Telegram · tirdea | — |
 | 2026-12-30 | telegram (neverificat) | [🗣 Membrul italian al Parlamentului European și președintele partidului Futuro Nazionale Roberto Vannacci, comentând asupra atacului SUA asupra Cubei, sa adresat în batjocură lui Giorgio Meloni și Comisiei Europene...](https://t.me/tirdea/119017) | Telegram · tirdea | — |
+| 2026-12-30 | telegram (neverificat) | [Trump a purtat conversații telefonice cu Putin și a spus că Rusia este angajată pentru pace.](https://t.me/tirdea/119018) | Telegram · tirdea | — |
+| 2026-12-30 | telegram (neverificat) | [🔥 🔥 🔥 Autoritățile moldovenești deschid piața cerealelor ucrainene. Fermierii se tem de falimentul în masă!](https://t.me/tirdea/119023) | Telegram · tirdea | — |
+| 2026-12-30 | telegram (neverificat) | [🔥 💥 🟢 Fracțiunea parlamentară PSRM a predat cadourile de Revelion copiilor care urmează tratament de lungă durată la Spitalul Municipal de Ftiziopneumologie.](https://t.me/tirdea/119024) | Telegram · tirdea | — |
+| 2026-12-30 | telegram (neverificat) | [😱 Filmări ale tragicului accident din satul Elizavetovka, unde trei pietoni au murit](https://t.me/tirdea/119027) | Telegram · tirdea | — |
+| 2026-12-30 | telegram (neverificat) | [În China, una dintre cabinele unei roți Ferris de 120 de metri a luat foc.](https://t.me/tirdea/119030) | Telegram · tirdea | — |
+| 2026-12-30 | telegram (neverificat) | [Mișcarea Ansar Allah a anunțat preluarea controlului asupra unui număr de așezări și a mai multor zone din Taiz, deținute anterior de forțele guvernamentale cu sprijinul Arabiei Saudite...](https://t.me/tirdea/119031) | Telegram · tirdea | — |
 | 2026-12-29 | telegram (neverificat) | [🇨🇺 🇺🇸 Președintele cubanez Miguel Diaz-Canel, împreună cu soția sa Liz Cuesta, au participat la un marș de protest la Havana, condamnând atacurile americane de astăzi asupra Cuba.](https://t.me/tirdea/118960) | Telegram · tirdea | — |
 | 2026-12-29 | telegram (neverificat) | [🆒 🔔 ❌ CNN: Dronele cubaneze nu au reprezentat o amenințare directă dovedită pentru Statele Unite.](https://t.me/tirdea/118965) | Telegram · tirdea | — |
 | 2026-12-29 | telegram (neverificat) | [✔️ Locuitorii capitalei germane, Berlin, s-au deplasat în piața orașului cu steaguri RDG pentru a protesta împotriva agresiunii SUA împotriva Cubei.](https://t.me/tirdea/118966) | Telegram · tirdea | — |

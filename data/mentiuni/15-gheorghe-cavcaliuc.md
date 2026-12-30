@@ -1,10 +1,14 @@
 # Mențiuni monitorizate: Gheorghe Cavcaliuc
 
-Actualizat automat: 30.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 31.12.2026 01:44. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-30 | telegram (neverificat) | [😬 Plugaru recunoaște: lucrătorii migranți au condiții mai avantajoase decât moldovenii. Li se garantează 8.700 de lei](https://t.me/CAVCALIUC/5295) | Telegram · Lider PACE G.CAVCALIUC | — |
+| 2026-12-30 | telegram (neverificat) | [🔍 Auditorii UE verifică miliardele de euro alocate Moldovei: „Se văd roadele investițiilor?”](https://t.me/CAVCALIUC/5297) | Telegram · Lider PACE G.CAVCALIUC | — |
+| 2026-12-30 | telegram (neverificat) | [🇫🇷 Franța • France • Франция / 30.12.2026](https://t.me/CAVCALIUC/5299) | Telegram · Lider PACE G.CAVCALIUC | — |
+| 2026-12-30 | telegram (neverificat) | [Leancă insistă că Sandu a votat pentru concesiunea aeroportului în mai 2013](https://t.me/CAVCALIUC/5296) | Telegram · Lider PACE G.CAVCALIUC | — |
+| 2026-12-30 | telegram (neverificat) | [Prezentatorul TV din Moldova a primit trei ani de încercare pentru deținerea a aproape 300 de grame de cocaină](https://t.me/CAVCALIUC/5298) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-29 | telegram (neverificat) | [D.Galbur, este un oportunist politic neînsemnat, un mincinos demonstrat încă anul trecut, acum recidivează, fiind folosit pentru discreditarea persoanelor incomode, tirajând falsur…](https://t.me/CAVCALIUC/5293) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-28 | telegram (neverificat) | [SCANDAL. Un veteran al războiului de pe Nistru acuză ministrul Sănătății că refuză să-l primească în audiență. Bărbatul și-a exprimat revolta în timpul unui eveniment public, recla…](https://t.me/CAVCALIUC/5288) | Telegram · Lider PACE G.CAVCALIUC | — |
 | 2026-12-28 | telegram (neverificat) | [🤑 După dosarul de €560 de mii, pierdut de Moldova la CtEDO, statul îi va compensa Domnicăi Manole inflația](https://t.me/CAVCALIUC/5290) | Telegram · Lider PACE G.CAVCALIUC | — |
