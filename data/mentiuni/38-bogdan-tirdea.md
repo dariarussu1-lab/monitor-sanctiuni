@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 30.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 30.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -8,6 +8,11 @@ Actualizat automat: 30.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-30 | telegram (neverificat) | [🇺🇦 Mergeți la toaletă în saci sau cumpărați apă de la vecini pentru a spăla toaleta - astfel de sfaturi au fost date locuitorilor Ucrainei care au rămas fără alimentare cu apă de experta în locuințe și servicii comunale Christina...](https://t.me/tirdea/119004) | Telegram · tirdea | — |
 | 2026-12-30 | telegram (neverificat) | [🚜 Fermierii din sudul Moldovei au ieșit la proteste. Filmări din satul Abaklia, regiunea Basarabia.](https://t.me/tirdea/119007) | Telegram · tirdea | — |
 | 2026-12-30 | telegram (neverificat) | [⚡️ Tsyrdya: cooperarea în cadrul CSI nu se limitează la comerț](https://t.me/wtfmoldova/97385) | Telegram · WTF Moldova?! | — |
+| 2026-12-30 | telegram (neverificat) | [🆒 ❌ 🔥 Leancă l-a acuzat pe Sandu că a mințit și a publicat procesul-verbal al ședinței de guvern privind concesiunea aeroportului!](https://t.me/tirdea/119009) | Telegram · tirdea | — |
+| 2026-12-30 | telegram (neverificat) | [⚡️ Moldova a pierdut ocazia de a importa energie electrică din Ucraina.](https://t.me/tirdea/119011) | Telegram · tirdea | — |
+| 2026-12-30 | telegram (neverificat) | [🔥 🔥 🔥 Moldova va dezvolta industria militară: Guvernul a aprobat proiectul de lege.](https://t.me/tirdea/119012) | Telegram · tirdea | — |
+| 2026-12-30 | telegram (neverificat) | [😳 Doar dezgustător! Pe balconul lui, unul dintre locuitorii casei de pe stradă. Cuza Vodă a înființat literalmente o porci la Botanica din Chișinău](https://t.me/tirdea/119015) | Telegram · tirdea | — |
+| 2026-12-30 | telegram (neverificat) | [🗣 Membrul italian al Parlamentului European și președintele partidului Futuro Nazionale Roberto Vannacci, comentând asupra atacului SUA asupra Cubei, sa adresat în batjocură lui Giorgio Meloni și Comisiei Europene...](https://t.me/tirdea/119017) | Telegram · tirdea | — |
 | 2026-12-29 | telegram (neverificat) | [🇨🇺 🇺🇸 Președintele cubanez Miguel Diaz-Canel, împreună cu soția sa Liz Cuesta, au participat la un marș de protest la Havana, condamnând atacurile americane de astăzi asupra Cuba.](https://t.me/tirdea/118960) | Telegram · tirdea | — |
 | 2026-12-29 | telegram (neverificat) | [🆒 🔔 ❌ CNN: Dronele cubaneze nu au reprezentat o amenințare directă dovedită pentru Statele Unite.](https://t.me/tirdea/118965) | Telegram · tirdea | — |
 | 2026-12-29 | telegram (neverificat) | [✔️ Locuitorii capitalei germane, Berlin, s-au deplasat în piața orașului cu steaguri RDG pentru a protesta împotriva agresiunii SUA împotriva Cubei.](https://t.me/tirdea/118966) | Telegram · tirdea | — |

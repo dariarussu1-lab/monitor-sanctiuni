@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 30.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 30.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-30 | telegram (neverificat) | [Sandu, întrebată dacă îl mai consideră pe Stoianoglo „omul Moscovei”: „E devreme să discutăm”](https://t.me/ro_newsmakerlive/70718) | Telegram · NewsMaker (RO) | — |
 | 2026-12-30 | telegram (neverificat) | [Securitatea statului, sacrificată pentru menținerea puterii](https://t.me/Ungureanu112/51892) | Telegram · Ungureanu 112 | — |
+| 2026-12-30 | stire | [Cum a ajuns Ilan Șor, fugar din Moldova, în centrul mașinăriei de război a Rusiei. Banca centrală a Rusiei avea semne de întrebare, dar Putin a ținut partea firmei oligarhului](https://adevarul.ro/stiri-externe/rusia/cum-a-ajuns-ilan-sor-fugar-din-moldova-in-2582849.html) | Adevarul.ro | — |
 | 2026-12-29 | telegram (neverificat) | [😎 Cel mai incompetent fost șef al Direcției investigații criminale (Poliția Criminală) din cadrul INI, Tudor Gobjila, după ce s-a pensionat luna trecută, încearcă să revină în rând…](https://t.me/Ungureanu112/51836) | Telegram · Ungureanu 112 | — |
 | 2026-12-29 | stire | [Sandu spune că s-a abținut de la votul privind concesionarea Aeroportului pentru că „a simțit” că nu are suficiente informații. „Nu știam că Șor este în spatele tranzacției”](https://radiomoldova.md/p/93119/sandu-spune-ca-s-a-abtinut-de-la-votul-privind-concesionarea-aeroportului-pentru-ca-a-simtit-ca-nu-are-suficiente-informatii--nu-stiam-ca-sor-este-) | Radio Moldova | — |
 | 2026-12-29 | telegram (neverificat) | [Maia Sandu despre majorarea propriului salariu: 80% dintre angajații Președinției au un salariu mai mare decât mine](https://t.me/Omniapres/33247) | Telegram · Omniapres.md | — |

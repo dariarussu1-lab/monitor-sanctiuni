@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 30.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-30 | telegram (neverificat) | [La intersecția dintre ani, întoarcerea la Coșnița a devenit o tradiție dragă sufletului meu. Aici vin mereu ca acasă, pentru că în ochii oamenilor regăsesc căldură, sinceritate, cr…](https://t.me/Victoria_Furtuna/2248) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
+| 2026-12-30 | telegram (neverificat) | [🎆 🇲🇩 În ajunul Anului Nou, am avut bucuria să primim în ospeție familia mare și frumoasă a copiilor din satul Ciorești, raionul Nisporeni.](https://t.me/Victoria_Furtuna/2249) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
+| 2026-12-30 | telegram (neverificat) | [Victoria Furtună: Creșterile salariale ar trebui să fie legate de eficiență](https://t.me/govoritmd/12145) | Telegram · GovoritMD.com | новости Молдовы | — |
 | 2026-12-29 | telegram (neverificat) | [⚖ 🇲🇩 Legea ar trebui să fie una pentru toți, nu un instrument de salvat verișoare!](https://t.me/Victoria_Furtuna/2245) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-29 | telegram (neverificat) | [🇪🇺 Dreptul de veto nu este un capriciu, ci garanția că și vocea unei țări mici contează când se iau decizii privind agricultura, economia, securitatea și interesele naționale.](https://t.me/Victoria_Furtuna/2246) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-28 | telegram (neverificat) | [🚜 🇲🇩 Agricultura are nevoie de sprijin, nu de promisiuni!](https://t.me/Victoria_Furtuna/2244) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |

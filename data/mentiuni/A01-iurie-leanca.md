@@ -1,12 +1,14 @@
 # Mențiuni monitorizate: Iurie Leancă
 
-Actualizat automat: 30.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 30.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-30 | stire | [Iurie Leancă vine cu precizări privind votul Maiei Sandu în dosarul Aeroportului](https://noi.md/md/politica/iurie-leanca-vine-cu-precizari-privind-votul-maiei-sandu-in-dosarul-aeroportului) | noi.md | — |
 | 2026-12-30 | telegram (neverificat) | [Fostul premier al Moldovei Iurie Leancă, care nu mai are nimic de pierdut, i-a dat un pumn pe Maia Sandu în fața ei obrăzătoare și înșelătoare.](https://t.me/observatorul/17875) | Telegram · Observatorul | — |
 | 2026-12-30 | telegram (neverificat) | [EXTRĂDARE :Procedura privind extrădarea fostului premier Iurie Leancă rămâne în examinare la nivelul Interpol, după ce Oficiul Central al organizației a solicitat informații suplim…](https://t.me/Ungureanu112/51894) | Telegram · Ungureanu 112 | — |
+| 2026-12-30 | stire | [De ce nu este încă Iurie Leancă în căutare internațională? Explicația ministrei de Interne](https://realitatea.md/de-ce-nu-este-inca-iurie-leanca-in-cautare-internationala-explicatia-ministrei-de-interne/) | Realitatea.md | — |
+| 2026-12-30 | telegram (neverificat) | [🆒 ❌ 🔥 Leancă l-a acuzat pe Sandu că a mințit și a publicat procesul-verbal al ședinței de guvern privind concesiunea aeroportului!](https://t.me/tirdea/119009) | Telegram · tirdea | — |
 | 2026-12-29 | stire | [Iurie Leancă, pe cale să ajungă în căutare internațională? Interpol solicită clarificări](https://ea.md/iurie-leanca-pe-cale-sa-ajunga-in-cautare-internationala-interpol-solicita-clarificari/) | EA.md | — |
 | 2026-12-29 | telegram (neverificat) | [Președintele Maia Sandu a declarat că nu a votat pentru concesionarea aeroportului din Chișinău către Avia Invest în 2013.](https://t.me/newsmakerlive/75915) | Telegram · NewsMaker | — |
 | 2026-12-28 | stire | [Iurie Leancă, vizat de o procedură de căutare internațională. Ce spune șeful IGP](https://noi.md/md/societate/iurie-leanca-vizat-de-o-procedura-de-cautare-internationala-ce-spune-seful-igp) | noi.md | — |
