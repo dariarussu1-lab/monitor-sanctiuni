@@ -835,6 +835,20 @@
       "url": "https://www.facebook.com/veaceslav.valico.5/"
      }
     ]
+   },
+   {
+    "platforma": "t.me",
+    "nume": "valkomd",
+    "url": "https://t.me/s/valkomd",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "dovada": "Indicat de t.me; aprobat de utilizatoare la 31.12.2026.",
+    "surse": [
+     {
+      "titlu": "t.me",
+      "url": "https://t.me/s/valkomd"
+     }
+    ]
    }
   ]
  },
