@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Irina Vlah
 
-Actualizat automat: 31.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 31.12.2026 12:21. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-31 | stire | [Mesajul de Anul Nou al Irinei Vlah: Știu sigur](https://www.md.kp.media/daily/277847.5/5349509/) | MD.KP.MEDIA | — |
+| 2026-12-31 | telegram (neverificat) | [Ce sentiment minunat este să te oprești pentru un minut și să simți cu adevărat magia sărbătorilor! În față ne așteaptă un an întreg, plin de noi oportunități. Fie ca fiecare dintr…](https://t.me/irinavlahofficial/4422) | Telegram · Irina Vlah | — |
+| 2026-12-31 | telegram (neverificat) | [Anul Nou bate deja la ușă și știu sigur: că ne va aduce adevărate minuni. Să fiți fericiți, dragii mei!](https://t.me/irinavlahofficial/4432) | Telegram · Irina Vlah | — |
 | 2026-12-30 | telegram (neverificat) | [Oho, ce am mai făcut! Va urma…](https://t.me/irinavlahofficial/4411) | Telegram · Irina Vlah | — |
 | 2026-12-30 | telegram (neverificat) | [Împreună cu prietenii mei, Adeli și Vova, am pregătit desertul moldovenesc preferat — „Cușma lui Guguță”. Clătite, vișine, cremă fină de smântână și ciocolată rasă](https://t.me/irinavlahofficial/4412) | Telegram · Irina Vlah | — |
 | 2026-12-30 | telegram (neverificat) | [Sindromul Stockholm](https://t.me/moldovatelegraph/190325) | Telegram · Telegraph Moldova | — |

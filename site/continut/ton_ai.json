@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-31 05:19 UTC",
+ "_actualizat": "2026-12-31 10:21 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -8029,6 +8029,22 @@
   ],
   "narative": []
  },
+ "https://t.me/irinavlahofficial/4422": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/irinavlahofficial/4432": {
+  "ton": "poz",
+  "incredere": 0.7,
+  "subiecte": [
+   "Social"
+  ],
+  "narative": []
+ },
  "https://t.me/ispirr/1011": {
   "ton": "neu",
   "incredere": 0.5,
@@ -12366,6 +12382,48 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/119035": {
+  "ton": "neg",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119041": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119045": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Economic",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119048": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Accidente/contravenții",
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119053": {
+  "ton": "neu",
+  "incredere": 0.85,
+  "subiecte": [
+   "Economic"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -14483,6 +14541,14 @@
   "narative": [
    "Discreditarea autorităților/instituțiilor de la Chișinău"
   ]
+ },
+ "https://www.md.kp.media/daily/277847.5/5349509/": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Social"
+  ],
+  "narative": []
  },
  "https://www.md.kp.media/online/news/7309429/": {
   "ton": "neg",
