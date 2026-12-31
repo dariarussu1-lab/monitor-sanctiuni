@@ -9928,6 +9928,124 @@
     "gasit": "2026-12-31"
    },
    "raspuns_la": "933"
+  },
+  "p70009380": {
+   "cheie": "34dad170b353c1",
+   "msg": 939,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Viktor Baranskyi</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-viktor-baranskyi/\">34-viktor-baranskyi</a>\n\nCont public (Telegram/rețele): facebook.com <a href=\"https://www.facebook.com/baranskyiviktor/\">https://www.facebook.com/baranskyiviktor/</a>\n📎 Sursa: <a href=\"https://www.facebook.com/baranskyiviktor/\">www.facebook.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:13+02:00",
+   "rec": {
+    "camp": "cont",
+    "valoare": "https://www.facebook.com/baranskyiviktor/",
+    "url": "https://www.facebook.com/baranskyiviktor/",
+    "titlu_sursa": "www.facebook.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "cont": {
+     "platforma": "facebook.com",
+     "nume": "baranskyiviktor"
+    },
+    "id": "34-viktor-baranskyi",
+    "cheie": "34dad170b353c1",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "938"
+  },
+  "p70009381": {
+   "cheie": "d8beb92614b784",
+   "msg": 940,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Viktor Baranskyi</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-viktor-baranskyi/\">34-viktor-baranskyi</a>\n\nSursă nouă: <a href=\"https://hromadske.ua/en/pivnichna-ameryka/275720-us-sanctions-former-ukrainian-regional-lawmaker-over-global-iranian-oil-network\">https://hromadske.ua/en/pivnichna-ameryka/275720-us-sanctions-former-ukrainian-regional-la</a>\n📎 Sursa: <a href=\"https://hromadske.ua/en/pivnichna-ameryka/275720-us-sanctions-former-ukrainian-regional-lawmaker-over-global-iranian-oil-network\">hromadske.ua</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:13+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://hromadske.ua/en/pivnichna-ameryka/275720-us-sanctions-former-ukrainian-regional-lawmaker-over-global-iranian-oil-network",
+    "url": "https://hromadske.ua/en/pivnichna-ameryka/275720-us-sanctions-former-ukrainian-regional-lawmaker-over-global-iranian-oil-network",
+    "titlu_sursa": "hromadske.ua",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "34-viktor-baranskyi",
+    "cheie": "d8beb92614b784",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "938"
+  },
+  "p70009382": {
+   "cheie": "8f32221cb0e69d",
+   "msg": 941,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Viktor Baranskyi</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-viktor-baranskyi/\">34-viktor-baranskyi</a>\n\nSursă nouă: <a href=\"https://expro.com.ua/en/tidings/us-sanctions-viktor-baranskyi-and-his-network-over-iranian-oil-shipments\">https://expro.com.ua/en/tidings/us-sanctions-viktor-baranskyi-and-his-network-over-iranian</a>\n📎 Sursa: <a href=\"https://expro.com.ua/en/tidings/us-sanctions-viktor-baranskyi-and-his-network-over-iranian-oil-shipments\">expro.com.ua</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:13+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://expro.com.ua/en/tidings/us-sanctions-viktor-baranskyi-and-his-network-over-iranian-oil-shipments",
+    "url": "https://expro.com.ua/en/tidings/us-sanctions-viktor-baranskyi-and-his-network-over-iranian-oil-shipments",
+    "titlu_sursa": "expro.com.ua",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "34-viktor-baranskyi",
+    "cheie": "8f32221cb0e69d",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "938"
+  },
+  "p70009383": {
+   "cheie": "15436170886b9d",
+   "msg": 942,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Viktor Baranskyi</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-viktor-baranskyi/\">34-viktor-baranskyi</a>\n\nSursă nouă: <a href=\"https://supplychain.economictimes.indiatimes.com/news/policy-and-trade/us-treasury-sanctions-viktor-baranskyis-shipping-network-over-iranian-oil-transport/136612276\">https://supplychain.economictimes.indiatimes.com/news/policy-and-trade/us-treasury-sanctio</a>\n📎 Sursa: <a href=\"https://supplychain.economictimes.indiatimes.com/news/policy-and-trade/us-treasury-sanctions-viktor-baranskyis-shipping-network-over-iranian-oil-transport/136612276\">supplychain.economictimes.indiatimes.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:13+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://supplychain.economictimes.indiatimes.com/news/policy-and-trade/us-treasury-sanctions-viktor-baranskyis-shipping-network-over-iranian-oil-transport/136612276",
+    "url": "https://supplychain.economictimes.indiatimes.com/news/policy-and-trade/us-treasury-sanctions-viktor-baranskyis-shipping-network-over-iranian-oil-transport/136612276",
+    "titlu_sursa": "supplychain.economictimes.indiatimes.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "34-viktor-baranskyi",
+    "cheie": "15436170886b9d",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "938"
+  },
+  "p70009384": {
+   "cheie": "fc890005337b2e",
+   "msg": 943,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Viktor Baranskyi</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-viktor-baranskyi/\">34-viktor-baranskyi</a>\n\nSursă nouă: <a href=\"https://unn.ua/en/news/the-united-states-imposed-sanctions-on-a-former-lawmaker-from-odesa-region-for-assisting-iran-details\">https://unn.ua/en/news/the-united-states-imposed-sanctions-on-a-former-lawmaker-from-odesa</a>\n📎 Sursa: <a href=\"https://unn.ua/en/news/the-united-states-imposed-sanctions-on-a-former-lawmaker-from-odesa-region-for-assisting-iran-details\">unn.ua</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:13+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://unn.ua/en/news/the-united-states-imposed-sanctions-on-a-former-lawmaker-from-odesa-region-for-assisting-iran-details",
+    "url": "https://unn.ua/en/news/the-united-states-imposed-sanctions-on-a-former-lawmaker-from-odesa-region-for-assisting-iran-details",
+    "titlu_sursa": "unn.ua",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "34-viktor-baranskyi",
+    "cheie": "fc890005337b2e",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "938"
+  },
+  "p70009385": {
+   "cheie": "bf5f1cb87433fa",
+   "msg": 944,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Viktor Baranskyi</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-viktor-baranskyi/\">34-viktor-baranskyi</a>\n\nSursă nouă: <a href=\"https://baransky.com.ua/\">https://baransky.com.ua/</a>\n📎 Sursa: <a href=\"https://baransky.com.ua/\">baransky.com.ua</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:13+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://baransky.com.ua/",
+    "url": "https://baransky.com.ua/",
+    "titlu_sursa": "baransky.com.ua",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "34-viktor-baranskyi",
+    "cheie": "bf5f1cb87433fa",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "938"
   }
  },
  "verificat_la": {
@@ -10181,7 +10299,7 @@
   }
  },
  "cost": {
-  "2026-12": 3.0877
+  "2026-12": 3.0993
  },
  "deep_jurnal": [
   {
@@ -10600,6 +10718,7 @@
   "864",
   "871",
   "931",
-  "933"
+  "933",
+  "938"
  ]
 }
