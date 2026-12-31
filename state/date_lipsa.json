@@ -385,7 +385,8 @@
   "8f32221cb0e69d",
   "34dad170b353c1",
   "fc890005337b2e",
-  "bf5f1cb87433fa"
+  "bf5f1cb87433fa",
+  "d8beb92614b784"
  ],
  "propuneri": {
   "p800001": {
@@ -9980,7 +9981,7 @@
    "cheie": "d8beb92614b784",
    "msg": 940,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Viktor Baranskyi</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-viktor-baranskyi/\">34-viktor-baranskyi</a>\n\nSursă nouă: <a href=\"https://hromadske.ua/en/pivnichna-ameryka/275720-us-sanctions-former-ukrainian-regional-lawmaker-over-global-iranian-oil-network\">https://hromadske.ua/en/pivnichna-ameryka/275720-us-sanctions-former-ukrainian-regional-la</a>\n📎 Sursa: <a href=\"https://hromadske.ua/en/pivnichna-ameryka/275720-us-sanctions-former-ukrainian-regional-lawmaker-over-global-iranian-oil-network\">hromadske.ua</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-31T08:13+02:00",
    "rec": {
     "camp": "sursa",
@@ -9993,7 +9994,9 @@
     "cheie": "d8beb92614b784",
     "gasit": "2026-12-31"
    },
-   "raspuns_la": "938"
+   "raspuns_la": "938",
+   "decis": "2026-12-31T08:17+02:00",
+   "de": "Purple_venom"
   },
   "p70009382": {
    "cheie": "8f32221cb0e69d",
