@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 31.12.2026 17:26. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 31.12.2026 22:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-31 | telegram (neverificat) | [Ei bine, haide încet, apucă-l de marginea de jos. Da, nu pentru blatul în sine, unde te duci! Deci, unul sau doi, au luat-o! L-au purtat. Ține-l pe acea parte, altfel se va deschide și îți va lovi picioarele...](https://t.me/mr_buimistr/2148) | Telegram · mr. Buimistr | — |
+| 2026-12-31 | telegram (neverificat) | [Cineva va primi acest cadou chel)](https://t.me/mr_buimistr/2149) | Telegram · mr. Buimistr | — |
 | 2026-12-30 | telegram (neverificat) | [Peste 864 de mii de cetățeni ai Moldovei, sau aproximativ 36% din populația țării, locuiesc în străinătate 😱](https://t.me/latebuimistru/7195) | Telegram · Вечерний Буймистру | — |
 | 2026-12-30 | telegram (neverificat) | [Este timpul pentru magia neagră în Harry Potter!](https://t.me/mr_buimistr/2147) | Telegram · mr. Buimistr | — |
 | 2026-12-29 | telegram (neverificat) | [Deficitul bugetului de stat a crescut la 12,49 miliarde lei față de 9,98 miliarde lei cu un an mai devreme](https://t.me/latebuimistru/7194) | Telegram · Вечерний Буймистру | — |

@@ -1,9 +1,14 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 30.12.2026 17:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 31.12.2026 22:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-31 | telegram (neverificat) | [✨ 🇲🇩 Dragi cetățeni ai Republicii Moldova!](https://t.me/Victoria_Furtuna/2284) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
+| 2026-12-31 | telegram (neverificat) | [🎄 Victoria Furtună, felicitare cu ocazia sărbătorilor de Anul Nou!](https://t.me/canal5_md/65373) | Telegram · Canal5 | — |
+| 2026-12-31 | telegram (neverificat) | [Furtună a cerut „readucerea țării voastre” și a spus că Moldova „merge pe o cale greșită”.](https://t.me/rusputnikmd_2/55362) | Telegram · Sputnik Moldova 2.0 | — |
+| 2026-12-31 | telegram (neverificat) | [Victoria Furtună, după un an al încercărilor: „Capul sus, Moldova! Viitorul nostru este în mâinile noastre”](https://t.me/Omniapres/33300) | Telegram · Omniapres.md | — |
+| 2026-12-31 | telegram (neverificat) | [Victoria Furtună: Mai rămâne un singur lucru pentru noi](https://t.me/govoritmd/12169) | Telegram · GovoritMD.com | новости Молдовы | — |
 | 2026-12-30 | telegram (neverificat) | [La intersecția dintre ani, întoarcerea la Coșnița a devenit o tradiție dragă sufletului meu. Aici vin mereu ca acasă, pentru că în ochii oamenilor regăsesc căldură, sinceritate, cr…](https://t.me/Victoria_Furtuna/2248) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-30 | telegram (neverificat) | [🎆 🇲🇩 În ajunul Anului Nou, am avut bucuria să primim în ospeție familia mare și frumoasă a copiilor din satul Ciorești, raionul Nisporeni.](https://t.me/Victoria_Furtuna/2249) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-30 | telegram (neverificat) | [Victoria Furtună: Creșterile salariale ar trebui să fie legate de eficiență](https://t.me/govoritmd/12145) | Telegram · GovoritMD.com | новости Молдовы | — |

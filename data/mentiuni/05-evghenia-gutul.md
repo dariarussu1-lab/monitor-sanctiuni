@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Evghenia Guțul
 
-Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 31.12.2026 22:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-31 | telegram (neverificat) | [❤️ Evghenia Guțul i-a felicitat pe Găgăuzia pentru anul 2027](https://t.me/mirgagauzia/24147) | Telegram · Мир Гагаузии | — |
 | 2026-12-29 | telegram (neverificat) | [‼️ Mihail Vlah, activist civic: „Aproape fiecare familie suferă din cauza acestor conducători numiți de Occident”](https://t.me/canal5_md/65227) | Telegram · Canal5 | — |
 | 2026-12-28 | telegram (neverificat) | [Anul 2026 se încheie, și câteva cuvinte despre represiunile împotriva Bașcanei populare Evghenia Guțul și despre situația în ansamblu](https://t.me/Mishavlah1978/9654) | Telegram · Михаил Влах | — |
 | 2026-12-28 | telegram (neverificat) | [Astăzi, din păcate, nu auzim de la candidații de ieri solicitări ca centru să elibereze din închisoare un deținut politic, mama a doi copii mici, Evghenia Guțul](https://t.me/mirgagauzia/24012) | Telegram · Мир Гагаузии | — |
