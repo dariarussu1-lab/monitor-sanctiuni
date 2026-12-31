@@ -9840,6 +9840,94 @@
     "gasit": "2026-12-31"
    },
    "raspuns_la": "931"
+  },
+  "p70009330": {
+   "cheie": "55c5fcfb4839b6",
+   "msg": 934,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Veaceslav Valico</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/31-veaceslav-valico/\">31-veaceslav-valico</a>\n\nCont public (Telegram/rețele): facebook.com <a href=\"https://www.facebook.com/valico.v.i/\">https://www.facebook.com/valico.v.i/</a>\n📎 Sursa: <a href=\"https://www.facebook.com/valico.v.i/\">www.facebook.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:10+02:00",
+   "rec": {
+    "camp": "cont",
+    "valoare": "https://www.facebook.com/valico.v.i/",
+    "url": "https://www.facebook.com/valico.v.i/",
+    "titlu_sursa": "www.facebook.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "cont": {
+     "platforma": "facebook.com",
+     "nume": "valico.v.i"
+    },
+    "id": "31-veaceslav-valico",
+    "cheie": "55c5fcfb4839b6",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "933"
+  },
+  "p70009331": {
+   "cheie": "014cd0ecd42e95",
+   "msg": 935,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Veaceslav Valico</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/31-veaceslav-valico/\">31-veaceslav-valico</a>\n\nCont public (Telegram/rețele): facebook.com <a href=\"https://www.facebook.com/veaceslav.valico.5/\">https://www.facebook.com/veaceslav.valico.5/</a>\n📎 Sursa: <a href=\"https://www.facebook.com/veaceslav.valico.5/\">www.facebook.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:10+02:00",
+   "rec": {
+    "camp": "cont",
+    "valoare": "https://www.facebook.com/veaceslav.valico.5/",
+    "url": "https://www.facebook.com/veaceslav.valico.5/",
+    "titlu_sursa": "www.facebook.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "cont": {
+     "platforma": "facebook.com",
+     "nume": "veaceslav.valico.5"
+    },
+    "id": "31-veaceslav-valico",
+    "cheie": "014cd0ecd42e95",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "933"
+  },
+  "p70009332": {
+   "cheie": "c298970490d390",
+   "msg": 936,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Veaceslav Valico</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/31-veaceslav-valico/\">31-veaceslav-valico</a>\n\nCont public (Telegram/rețele): t.me <a href=\"https://t.me/s/valkomd\">https://t.me/s/valkomd</a>\n📎 Sursa: <a href=\"https://t.me/s/valkomd\">t.me</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:10+02:00",
+   "rec": {
+    "camp": "cont",
+    "valoare": "https://t.me/s/valkomd",
+    "url": "https://t.me/s/valkomd",
+    "titlu_sursa": "t.me",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "cont": {
+     "platforma": "t.me",
+     "nume": "valkomd"
+    },
+    "id": "31-veaceslav-valico",
+    "cheie": "c298970490d390",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "933"
+  },
+  "p70009333": {
+   "cheie": "7d6370d9c1058c",
+   "msg": 937,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Veaceslav Valico</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/31-veaceslav-valico/\">31-veaceslav-valico</a>\n\nSursă nouă: <a href=\"https://stopfals.md/ro/article/profil-propagandista-vyacheslav-valko-eks-politik-grazhdanskii-aktivist-i-rasprostranitel-prokremlyovskoi-propagandy-180992\">https://stopfals.md/ro/article/profil-propagandista-vyacheslav-valko-eks-politik-grazhdans</a>\n📎 Sursa: <a href=\"https://stopfals.md/ro/article/profil-propagandista-vyacheslav-valko-eks-politik-grazhdanskii-aktivist-i-rasprostranitel-prokremlyovskoi-propagandy-180992\">stopfals.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:10+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://stopfals.md/ro/article/profil-propagandista-vyacheslav-valko-eks-politik-grazhdanskii-aktivist-i-rasprostranitel-prokremlyovskoi-propagandy-180992",
+    "url": "https://stopfals.md/ro/article/profil-propagandista-vyacheslav-valko-eks-politik-grazhdanskii-aktivist-i-rasprostranitel-prokremlyovskoi-propagandy-180992",
+    "titlu_sursa": "stopfals.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "31-veaceslav-valico",
+    "cheie": "7d6370d9c1058c",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "933"
   }
  },
  "verificat_la": {
@@ -10093,7 +10181,7 @@
   }
  },
  "cost": {
-  "2026-12": 3.0801
+  "2026-12": 3.0877
  },
  "deep_jurnal": [
   {
@@ -10511,6 +10599,7 @@
   "858",
   "864",
   "871",
-  "931"
+  "931",
+  "933"
  ]
 }
