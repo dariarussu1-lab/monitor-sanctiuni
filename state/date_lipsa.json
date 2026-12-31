@@ -381,7 +381,8 @@
   "55c5fcfb4839b6",
   "014cd0ecd42e95",
   "7d6370d9c1058c",
-  "c298970490d390"
+  "c298970490d390",
+  "8f32221cb0e69d"
  ],
  "propuneri": {
   "p800001": {
@@ -9993,7 +9994,7 @@
    "cheie": "8f32221cb0e69d",
    "msg": 941,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Viktor Baranskyi</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-viktor-baranskyi/\">34-viktor-baranskyi</a>\n\nSursă nouă: <a href=\"https://expro.com.ua/en/tidings/us-sanctions-viktor-baranskyi-and-his-network-over-iranian-oil-shipments\">https://expro.com.ua/en/tidings/us-sanctions-viktor-baranskyi-and-his-network-over-iranian</a>\n📎 Sursa: <a href=\"https://expro.com.ua/en/tidings/us-sanctions-viktor-baranskyi-and-his-network-over-iranian-oil-shipments\">expro.com.ua</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-31T08:13+02:00",
    "rec": {
     "camp": "sursa",
@@ -10006,7 +10007,9 @@
     "cheie": "8f32221cb0e69d",
     "gasit": "2026-12-31"
    },
-   "raspuns_la": "938"
+   "raspuns_la": "938",
+   "decis": "2026-12-31T08:16+02:00",
+   "de": "Purple_venom"
   },
   "p70009383": {
    "cheie": "15436170886b9d",
