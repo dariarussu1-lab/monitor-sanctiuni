@@ -10090,6 +10090,67 @@
     "gasit": "2026-12-31"
    },
    "raspuns_la": "947"
+  },
+  "p70009490": {
+   "cheie": "f32d34f06c2a8e",
+   "msg": 950,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Mahu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/37-ion-mahu/\">37-ion-mahu</a>\n\nCont public (Telegram/rețele): youtube.com <a href=\"https://www.youtube.com/@salvammoldova6298\">https://www.youtube.com/@salvammoldova6298</a>\n📎 Sursa: <a href=\"https://www.youtube.com/@salvammoldova6298\">www.youtube.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:16+02:00",
+   "rec": {
+    "camp": "cont",
+    "valoare": "https://www.youtube.com/@salvammoldova6298",
+    "url": "https://www.youtube.com/@salvammoldova6298",
+    "titlu_sursa": "www.youtube.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "cont": {
+     "platforma": "youtube.com",
+     "nume": "@salvammoldova6298"
+    },
+    "id": "37-ion-mahu",
+    "cheie": "f32d34f06c2a8e",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "949"
+  },
+  "p70009491": {
+   "cheie": "b4053ab387c526",
+   "msg": 951,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Mahu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/37-ion-mahu/\">37-ion-mahu</a>\n\nSursă nouă: <a href=\"https://noi.md/md/politica/mahu-scopul-nostru-este-sa-cultivam-in-oameni-mindria-de-patrie\">https://noi.md/md/politica/mahu-scopul-nostru-este-sa-cultivam-in-oameni-mindria-de-patrie</a>\n📎 Sursa: <a href=\"https://noi.md/md/politica/mahu-scopul-nostru-este-sa-cultivam-in-oameni-mindria-de-patrie\">noi.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:16+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://noi.md/md/politica/mahu-scopul-nostru-este-sa-cultivam-in-oameni-mindria-de-patrie",
+    "url": "https://noi.md/md/politica/mahu-scopul-nostru-este-sa-cultivam-in-oameni-mindria-de-patrie",
+    "titlu_sursa": "noi.md",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "37-ion-mahu",
+    "cheie": "b4053ab387c526",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "949"
+  },
+  "p70009492": {
+   "cheie": "9e9073e8b34f89",
+   "msg": 952,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Mahu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/37-ion-mahu/\">37-ion-mahu</a>\n\nSursă nouă: <a href=\"https://www.digi24.ro/stiri/externe/ue/ucraina-sanctioneaza-11-politicieni-si-activisti-din-republica-moldova-victoria-furtuna-si-evghenia-gutul-pe-lista-neagra-a-kievului-3422093\">https://www.digi24.ro/stiri/externe/ue/ucraina-sanctioneaza-11-politicieni-si-activisti-di</a>\n📎 Sursa: <a href=\"https://www.digi24.ro/stiri/externe/ue/ucraina-sanctioneaza-11-politicieni-si-activisti-din-republica-moldova-victoria-furtuna-si-evghenia-gutul-pe-lista-neagra-a-kievului-3422093\">www.digi24.ro</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:16+02:00",
+   "rec": {
+    "camp": "sursa",
+    "valoare": "https://www.digi24.ro/stiri/externe/ue/ucraina-sanctioneaza-11-politicieni-si-activisti-din-republica-moldova-victoria-furtuna-si-evghenia-gutul-pe-lista-neagra-a-kievului-3422093",
+    "url": "https://www.digi24.ro/stiri/externe/ue/ucraina-sanctioneaza-11-politicieni-si-activisti-din-republica-moldova-victoria-furtuna-si-evghenia-gutul-pe-lista-neagra-a-kievului-3422093",
+    "titlu_sursa": "www.digi24.ro",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "id": "37-ion-mahu",
+    "cheie": "9e9073e8b34f89",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "949"
   }
  },
  "verificat_la": {
@@ -10343,7 +10404,7 @@
   }
  },
  "cost": {
-  "2026-12": 3.1027
+  "2026-12": 3.1108
  },
  "deep_jurnal": [
   {
@@ -10765,6 +10826,7 @@
   "933",
   "938",
   "945",
-  "947"
+  "947",
+  "949"
  ]
 }
