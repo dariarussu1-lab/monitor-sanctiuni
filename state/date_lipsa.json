@@ -10163,7 +10163,7 @@
    "cheie": "b4053ab387c526",
    "msg": 951,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Mahu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/37-ion-mahu/\">37-ion-mahu</a>\n\nSursă nouă: <a href=\"https://noi.md/md/politica/mahu-scopul-nostru-este-sa-cultivam-in-oameni-mindria-de-patrie\">https://noi.md/md/politica/mahu-scopul-nostru-este-sa-cultivam-in-oameni-mindria-de-patrie</a>\n📎 Sursa: <a href=\"https://noi.md/md/politica/mahu-scopul-nostru-este-sa-cultivam-in-oameni-mindria-de-patrie\">noi.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-31T08:16+02:00",
    "rec": {
     "camp": "sursa",
@@ -10176,7 +10176,10 @@
     "cheie": "b4053ab387c526",
     "gasit": "2026-12-31"
    },
-   "raspuns_la": "949"
+   "raspuns_la": "949",
+   "decis": "2026-12-31T08:17+02:00",
+   "de": "Purple_venom",
+   "nota": "sursa era deja în fișă"
   },
   "p70009492": {
    "cheie": "9e9073e8b34f89",
