@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Rețeaua A7
 
-Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 31.12.2026 17:26. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-31 | stire | [Rețeaua A7 a devenit spălatorul de bani favorit al Kremlinului, dar a căzut în disgrație față de șeful Băncii Centrale din Moscova, Nabiullina.](https://enovosty.com/service/topnews/full/set-a7-stala-lyubimoj-kremlevskoj-mojkoj-deneg-no-vpala-v-nemilost-glavy-moskovskogo-centrobanka-nabiullinoj) | Enovosty | — |
 | 2026-12-28 | telegram (neverificat) | [„Sentimentul este copleșitor că o astfel de magie s-a întâmplat înainte de Anul Nou, iar sărbătorile au început mai devreme!”, tinerii noștri oaspeți își împărtășesc impresiile despre sărbătoarea de caritate „N...](https://t.me/lantratovaDOBRO/16408) | Telegram · Яна Лантратова | — |
 | 2026-12-23 | stire | [Alternativa SWIFT: compania A7 formează o nouă arhitectură financiară](https://www.forbes.ru/club/575094-al-ternativa-swift-kompania-a7-formiruet-novuu-finansovuu-arhitekturu) | Forbes.ru | — |
 | 2026-12-23 | stire | [Irina Akopyan, compania A7: „În decontările internaționale, stabilitatea este importantă”](https://www.forbes.ru/club/574888-irina-akopan-kompania-a7-v-mezdunarodnyh-rascetah-vazna-ustojcivost) | Forbes.ru | — |

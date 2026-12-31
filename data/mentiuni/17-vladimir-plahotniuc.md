@@ -1,9 +1,13 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 31.12.2026 12:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 31.12.2026 17:26. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2026-12-31 | stire | [Milioane de lei și tranzacții cu Plahotniuc. Un fost președinte al Parlamentului ajunge în judecată pentru îmbogățire ilicită](https://ziar.md/milioane-de-lei-si-tranzactii-cu-plahotniuc-un-fost-presedinte-al-parlamentului-ajunge-in-judecata-pentru-imbogatire-ilicita/) | Ziar.MD | — |
+| 2026-12-31 | stire | [Finul lui Plahotniuc, Andrian Candu, trimis pe banca acuzaților pentru îmbogățire ilicită: Riscă până la 15 ani de închisoare](https://cotidianul.md/45460/finul-lui-plahotniuc-andrian-candu-trimis-pe-banca-acuzatilor-pentru-imbogatire-ilicita-risca-pana-la-15-ani-de-inchisoare/) | cotidianul.md | — |
+| 2026-12-31 | stire | [Canda este acuzata de imbogatire ilegala in valoare de 7,7 milioane de lei: dosarul este achizitionarea de imobile de la Plahotniuc](https://tv8.md/ru/2026/12/31/kandu-obvinyayut-v-nezakonnom-obogashchenii-na-7-7-mln-leev-v-dele-figuriruet-pokupka-nedvizhimosti-u-plakhotnyuka/315454) | TV8.md | — |
+| 2026-12-31 | telegram (neverificat) | [⚖️ ❌ O altă persoană implicată în anturajul lui Plahotniuc va merge la doc](https://t.me/gagauzreal/46943) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-29 | telegram (neverificat) | [Maia Sandu despre majorarea propriului salariu: 80% dintre angajații Președinției au un salariu mai mare decât mine](https://t.me/Omniapres/33247) | Telegram · Omniapres.md | — |
 | 2026-12-28 | stire | [TOP TRM / Evenimentele anului 2026: Plahotniuc la închisoare, Leancă în căutare - dosarele de rezonanță în care au fost pronunțate sentințe](https://moldova1.md/p/93616/top-trm--evenimentele-anului-2026-plahotniuc-la-inchisoare-leanca-in-cautare--dosarele-de-rezonanta-in-care-au-fost-pronuntate-sentinte) | Moldova 1 | — |
 | 2026-12-27 | stire | [VIDEO. În Antalya a fost reținut Serghei Maghin, căutat de Rusia pentru spălarea a 126 de miliarde de ruble, în complicitate cu Platon și Plahotniuc](https://www.independent.md/video-in-antalya-a-fost-retinut-serghei-maghin-cautat-de-rusia-pentru-spalarea-a-126-de-miliarde-de-ruble-in-complicitate-cu-platon-si-plahotniuc/) | Independent | — |

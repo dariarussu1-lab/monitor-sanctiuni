@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-31 10:21 UTC",
+ "_actualizat": "2026-12-31 15:26 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -378,6 +378,16 @@
   ],
   "narative": []
  },
+ "https://cotidianul.md/45460/finul-lui-plahotniuc-andrian-candu-trimis-pe-banca-acuzatilor-pentru-imbogatire-ilicita-risca-pana-la-15-ani-de-inchisoare/": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "corupție",
+   "procesual-penal"
+  ],
+  "narative": []
+ },
  "https://cotidianul.md/ru/41856/%D0%9F%D0%BE-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D0%9A%D0%B0%D1%80%D0%B0%D0%BC%D0%B0%D0%BB%D0%B0%D0%BA%D0%B0--%D0%BF%D0%BE%D0%B4%D0%B6%D0%BE%D0%B3-%D0%B4%D0%B2%D1%83%D1%85-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B9-%D0%BD%D0%B0-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B5--%D1%81%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BF%D0%BE-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D1%8E-%D0%A4%D0%A1%D0%91-%D0%B4%D0%B2%D1%83%D0%BC%D1%8F-%D0%BF%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8-%D0%B8%D0%B7-%D0%93%D0%B0%D0%B3%D0%B0%D1%83%D0%B7%D0%B8%D0%B8--%D0%B1/": {
   "ton": "neg",
   "incredere": 0.8,
@@ -643,6 +653,16 @@
   "subiecte": [
    "Economic",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://enovosty.com/service/topnews/full/set-a7-stala-lyubimoj-kremlevskoj-mojkoj-deneg-no-vpala-v-nemilost-glavy-moskovskogo-centrobanka-nabiullinoj": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic",
+   "corupție",
+   "Politic"
   ],
   "narative": []
  },
@@ -5752,6 +5772,14 @@
    "Promovarea narativelor pro-Kremlin"
   ]
  },
+ "https://t.me/Pobeda_9_45/2653": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/PointNews/98174": {
   "ton": "neg",
   "incredere": 0.85,
@@ -6728,6 +6756,18 @@
   ],
   "narative": []
  },
+ "https://t.me/alexeilungu/7696": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "procesual-penal",
+   "Politic",
+   "corupție"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/beltskienovosti/23461": {
   "ton": "poz",
   "incredere": 0.7,
@@ -7366,6 +7406,16 @@
   "incredere": 0.8,
   "subiecte": [
    "Cultural",
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/gagauzreal/46943": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "corupție",
+   "procesual-penal",
    "Politic"
   ],
   "narative": []
@@ -9003,6 +9053,14 @@
   "subiecte": [
    "Altele",
    "Cultural"
+  ],
+  "narative": []
+ },
+ "https://t.me/mr_buimistr/2148": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
   ],
   "narative": []
  },
@@ -12424,6 +12482,44 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/119055": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic",
+   "Economic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119057": {
+  "ton": "neg",
+  "incredere": 0.6,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
+ "https://t.me/tirdea/119058": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119062": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "corupție",
+   "Politic"
+  ],
+  "narative": [
+   "Discreditarea autorităților/instituțiilor de la Chișinău"
+  ]
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -13145,6 +13241,16 @@
    "Politic",
    "Alegeri",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://tv8.md/ru/2026/12/31/kandu-obvinyayut-v-nezakonnom-obogashchenii-na-7-7-mln-leev-v-dele-figuriruet-pokupka-nedvizhimosti-u-plakhotnyuka/315454": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Politic",
+   "corupție",
+   "procesual-penal"
   ],
   "narative": []
  },
@@ -15212,6 +15318,16 @@
   "subiecte": [
    "procesual-penal",
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://ziar.md/milioane-de-lei-si-tranzactii-cu-plahotniuc-un-fost-presedinte-al-parlamentului-ajunge-in-judecata-pentru-imbogatire-ilicita/": {
+  "ton": "neg",
+  "incredere": 0.8,
+  "subiecte": [
+   "Politic",
+   "corupție",
+   "procesual-penal"
   ],
   "narative": []
  },
