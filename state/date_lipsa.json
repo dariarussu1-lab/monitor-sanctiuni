@@ -379,7 +379,8 @@
   "d8ec9f4212729a",
   "53d0b9bcc91ef4",
   "55c5fcfb4839b6",
-  "014cd0ecd42e95"
+  "014cd0ecd42e95",
+  "7d6370d9c1058c"
  ],
  "propuneri": {
   "p800001": {
@@ -9925,7 +9926,7 @@
    "cheie": "7d6370d9c1058c",
    "msg": 937,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Veaceslav Valico</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/31-veaceslav-valico/\">31-veaceslav-valico</a>\n\nSursă nouă: <a href=\"https://stopfals.md/ro/article/profil-propagandista-vyacheslav-valko-eks-politik-grazhdanskii-aktivist-i-rasprostranitel-prokremlyovskoi-propagandy-180992\">https://stopfals.md/ro/article/profil-propagandista-vyacheslav-valko-eks-politik-grazhdans</a>\n📎 Sursa: <a href=\"https://stopfals.md/ro/article/profil-propagandista-vyacheslav-valko-eks-politik-grazhdanskii-aktivist-i-rasprostranitel-prokremlyovskoi-propagandy-180992\">stopfals.md</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-31T08:10+02:00",
    "rec": {
     "camp": "sursa",
@@ -9938,7 +9939,9 @@
     "cheie": "7d6370d9c1058c",
     "gasit": "2026-12-31"
    },
-   "raspuns_la": "933"
+   "raspuns_la": "933",
+   "decis": "2026-12-31T08:16+02:00",
+   "de": "Purple_venom"
   },
   "p70009380": {
    "cheie": "34dad170b353c1",
