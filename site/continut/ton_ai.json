@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-30 23:44 UTC",
+ "_actualizat": "2026-12-31 05:19 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -1621,6 +1621,16 @@
  "https://m.rumafia.io/news/109674-zoloto_v_obmen_na_neftj_na_5_milliardov_dollarov_moskva_cherez_kompaniju_a7_ilana_shora_predlohila_gane_shemu_obhoda_sanktsij": {
   "ton": "neg",
   "incredere": 0.9,
+  "subiecte": [
+   "Economic",
+   "Politic",
+   "corupție"
+  ],
+  "narative": []
+ },
+ "https://m.rumafia.io/news/112274-monopolija_na_obhod_sanktsij_kak_ilan_shor_i_glava_promsvjazjbanka_vybili_podderhku_kremlja_dlja_a7_vopreki_auditu_tsb": {
+  "ton": "neg",
+  "incredere": 0.85,
   "subiecte": [
    "Economic",
    "Politic",
