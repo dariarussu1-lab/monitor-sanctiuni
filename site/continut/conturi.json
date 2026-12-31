@@ -788,7 +788,22 @@
  },
  "30-ruslan-garbali": {
   "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
-  "conturi": []
+  "conturi": [
+   {
+    "platforma": "facebook.com",
+    "nume": "ruslan.garbali",
+    "url": "https://www.facebook.com/ruslan.garbali/",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "dovada": "Indicat de www.facebook.com; aprobat de utilizatoare la 31.12.2026.",
+    "surse": [
+     {
+      "titlu": "www.facebook.com",
+      "url": "https://www.facebook.com/ruslan.garbali/"
+     }
+    ]
+   }
+  ]
  },
  "31-veaceslav-valico": {
   "nota": "Nu au fost identificate conturi proprii publice care să poată fi atribuite verificabil acestei persoane (verificat la 03.12.2026: căutare în catalogul Telegram Telemetrio, presă, rapoarte de monitorizare). Lipsa din registru nu înseamnă că nu există conturi.",
