@@ -378,7 +378,8 @@
   "d3425f6e239754",
   "d8ec9f4212729a",
   "53d0b9bcc91ef4",
-  "55c5fcfb4839b6"
+  "55c5fcfb4839b6",
+  "014cd0ecd42e95"
  ],
  "propuneri": {
   "p800001": {
@@ -9876,7 +9877,7 @@
    "cheie": "014cd0ecd42e95",
    "msg": 935,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Veaceslav Valico</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/31-veaceslav-valico/\">31-veaceslav-valico</a>\n\nCont public (Telegram/rețele): facebook.com <a href=\"https://www.facebook.com/veaceslav.valico.5/\">https://www.facebook.com/veaceslav.valico.5/</a>\n📎 Sursa: <a href=\"https://www.facebook.com/veaceslav.valico.5/\">www.facebook.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-31T08:10+02:00",
    "rec": {
     "camp": "cont",
@@ -9893,7 +9894,9 @@
     "cheie": "014cd0ecd42e95",
     "gasit": "2026-12-31"
    },
-   "raspuns_la": "933"
+   "raspuns_la": "933",
+   "decis": "2026-12-31T08:16+02:00",
+   "de": "Purple_venom"
   },
   "p70009332": {
    "cheie": "c298970490d390",
