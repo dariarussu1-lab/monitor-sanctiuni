@@ -388,7 +388,8 @@
   "bf5f1cb87433fa",
   "d8beb92614b784",
   "15436170886b9d",
-  "f32d34f06c2a8e"
+  "f32d34f06c2a8e",
+  "9e9073e8b34f89"
  ],
  "propuneri": {
   "p800001": {
@@ -10178,7 +10179,7 @@
    "cheie": "9e9073e8b34f89",
    "msg": 952,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Mahu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/37-ion-mahu/\">37-ion-mahu</a>\n\nSursă nouă: <a href=\"https://www.digi24.ro/stiri/externe/ue/ucraina-sanctioneaza-11-politicieni-si-activisti-din-republica-moldova-victoria-furtuna-si-evghenia-gutul-pe-lista-neagra-a-kievului-3422093\">https://www.digi24.ro/stiri/externe/ue/ucraina-sanctioneaza-11-politicieni-si-activisti-di</a>\n📎 Sursa: <a href=\"https://www.digi24.ro/stiri/externe/ue/ucraina-sanctioneaza-11-politicieni-si-activisti-din-republica-moldova-victoria-furtuna-si-evghenia-gutul-pe-lista-neagra-a-kievului-3422093\">www.digi24.ro</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în lista de surse a fișei.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-31T08:16+02:00",
    "rec": {
     "camp": "sursa",
@@ -10191,7 +10192,9 @@
     "cheie": "9e9073e8b34f89",
     "gasit": "2026-12-31"
    },
-   "raspuns_la": "949"
+   "raspuns_la": "949",
+   "decis": "2026-12-31T08:17+02:00",
+   "de": "Purple_venom"
   }
  },
  "verificat_la": {
