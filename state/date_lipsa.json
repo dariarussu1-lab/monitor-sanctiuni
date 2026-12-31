@@ -9817,6 +9817,29 @@
    "raspuns_la": "871",
    "decis": "2026-12-24T08:49+02:00",
    "de": "Purple_venom"
+  },
+  "p70009310": {
+   "cheie": "53d0b9bcc91ef4",
+   "msg": 932,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Ruslan Garbalî</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/30-ruslan-garbali/\">30-ruslan-garbali</a>\n\nCont public (Telegram/rețele): facebook.com <a href=\"https://www.facebook.com/ruslan.garbali/\">https://www.facebook.com/ruslan.garbali/</a>\n📎 Sursa: <a href=\"https://www.facebook.com/ruslan.garbali/\">www.facebook.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:09+02:00",
+   "rec": {
+    "camp": "cont",
+    "valoare": "https://www.facebook.com/ruslan.garbali/",
+    "url": "https://www.facebook.com/ruslan.garbali/",
+    "titlu_sursa": "www.facebook.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "cont": {
+     "platforma": "facebook.com",
+     "nume": "ruslan.garbali"
+    },
+    "id": "30-ruslan-garbali",
+    "cheie": "53d0b9bcc91ef4",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "931"
   }
  },
  "verificat_la": {
@@ -10070,7 +10093,7 @@
   }
  },
  "cost": {
-  "2026-12": 3.0768
+  "2026-12": 3.0801
  },
  "deep_jurnal": [
   {
@@ -10487,6 +10510,7 @@
   "856",
   "858",
   "864",
-  "871"
+  "871",
+  "931"
  ]
 }
