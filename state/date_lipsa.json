@@ -10067,6 +10067,29 @@
     "gasit": "2026-12-31"
    },
    "raspuns_la": "945"
+  },
+  "p70009470": {
+   "cheie": "11d8d7bda48ffa",
+   "msg": 948,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Viktor Baranskyi</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-viktor-baranskyi/\">34-viktor-baranskyi</a>\n\nCont public (Telegram/rețele): facebook.com <a href=\"https://www.facebook.com/viktorbaranskyi/\">https://www.facebook.com/viktorbaranskyi/</a>\n📎 Sursa: <a href=\"https://www.facebook.com/viktorbaranskyi/\">www.facebook.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:14+02:00",
+   "rec": {
+    "camp": "cont",
+    "valoare": "https://www.facebook.com/viktorbaranskyi/",
+    "url": "https://www.facebook.com/viktorbaranskyi/",
+    "titlu_sursa": "www.facebook.com",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "cont": {
+     "platforma": "facebook.com",
+     "nume": "viktorbaranskyi"
+    },
+    "id": "34-viktor-baranskyi",
+    "cheie": "11d8d7bda48ffa",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "947"
   }
  },
  "verificat_la": {
@@ -10320,7 +10343,7 @@
   }
  },
  "cost": {
-  "2026-12": 3.0993
+  "2026-12": 3.1027
  },
  "deep_jurnal": [
   {
@@ -10741,6 +10764,7 @@
   "931",
   "933",
   "938",
-  "945"
+  "945",
+  "947"
  ]
 }
