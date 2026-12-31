@@ -1195,5 +1195,23 @@
     ]
    }
   ]
+ },
+ "37-ion-mahu": {
+  "conturi": [
+   {
+    "platforma": "youtube.com",
+    "nume": "@salvammoldova6298",
+    "url": "https://www.youtube.com/@salvammoldova6298",
+    "rol": "personal",
+    "verificare": "confirmat",
+    "dovada": "Indicat de www.youtube.com; aprobat de utilizatoare la 31.12.2026.",
+    "surse": [
+     {
+      "titlu": "www.youtube.com",
+      "url": "https://www.youtube.com/@salvammoldova6298"
+     }
+    ]
+   }
+  ]
  }
 }

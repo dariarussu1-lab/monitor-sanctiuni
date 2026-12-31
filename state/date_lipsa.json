@@ -387,7 +387,8 @@
   "fc890005337b2e",
   "bf5f1cb87433fa",
   "d8beb92614b784",
-  "15436170886b9d"
+  "15436170886b9d",
+  "f32d34f06c2a8e"
  ],
  "propuneri": {
   "p800001": {
@@ -10132,7 +10133,7 @@
    "cheie": "f32d34f06c2a8e",
    "msg": 950,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Ion Mahu</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/37-ion-mahu/\">37-ion-mahu</a>\n\nCont public (Telegram/rețele): youtube.com <a href=\"https://www.youtube.com/@salvammoldova6298\">https://www.youtube.com/@salvammoldova6298</a>\n📎 Sursa: <a href=\"https://www.youtube.com/@salvammoldova6298\">www.youtube.com</a> · Trimis de utilizatoare\n\nLa „Aprob”, se adaugă pe site în „Conturi” pe profil.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-31T08:16+02:00",
    "rec": {
     "camp": "cont",
@@ -10149,7 +10150,9 @@
     "cheie": "f32d34f06c2a8e",
     "gasit": "2026-12-31"
    },
-   "raspuns_la": "949"
+   "raspuns_la": "949",
+   "decis": "2026-12-31T08:17+02:00",
+   "de": "Purple_venom"
   },
   "p70009491": {
    "cheie": "b4053ab387c526",
