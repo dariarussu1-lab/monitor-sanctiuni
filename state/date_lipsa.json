@@ -10046,6 +10046,27 @@
     "gasit": "2026-12-31"
    },
    "raspuns_la": "938"
+  },
+  "p70009450": {
+   "cheie": "13d4a020c5e0cc",
+   "msg": 946,
+   "text": "📥 <b>Am primit de la tine</b>\n<b>Viktor Baranskyi</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-viktor-baranskyi/\">34-viktor-baranskyi</a>\n\nPortret: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: portretul de acum\n\nLa „Aprob”, se adaugă pe site în portretul de pe site.",
+   "stare": "asteapta",
+   "trimis": "2026-12-31T08:13+02:00",
+   "rec": {
+    "camp": "portret",
+    "valoare": "fotografie trimisă",
+    "fisier": "state/primite/34-viktor-baranskyi-945.jpg",
+    "url": "",
+    "titlu_sursa": "",
+    "sursa_tip": "Trimis de utilizatoare",
+    "verificat": true,
+    "vechi_val": "portretul de acum",
+    "id": "34-viktor-baranskyi",
+    "cheie": "13d4a020c5e0cc",
+    "gasit": "2026-12-31"
+   },
+   "raspuns_la": "945"
   }
  },
  "verificat_la": {
@@ -10719,6 +10740,7 @@
   "871",
   "931",
   "933",
-  "938"
+  "938",
+  "945"
  ]
 }
