@@ -389,7 +389,8 @@
   "d8beb92614b784",
   "15436170886b9d",
   "f32d34f06c2a8e",
-  "9e9073e8b34f89"
+  "9e9073e8b34f89",
+  "13d4a020c5e0cc"
  ],
  "propuneri": {
   "p800001": {
@@ -10090,7 +10091,7 @@
    "cheie": "13d4a020c5e0cc",
    "msg": 946,
    "text": "📥 <b>Am primit de la tine</b>\n<b>Viktor Baranskyi</b> · <a href=\"https://monitor-sanctiuni.pages.dev/persoane/34-viktor-baranskyi/\">34-viktor-baranskyi</a>\n\nPortret: fotografia trimisă de tine (mesajul la care răspund)\n📎 Sursa: trimisă de tine, fără link (poți răspunde din nou cu linkul sursei)\n♻️ Înlocuiește ce e acum pe site: portretul de acum\n\nLa „Aprob”, se adaugă pe site în portretul de pe site.",
-   "stare": "asteapta",
+   "stare": "a",
    "trimis": "2026-12-31T08:13+02:00",
    "rec": {
     "camp": "portret",
@@ -10105,7 +10106,9 @@
     "cheie": "13d4a020c5e0cc",
     "gasit": "2026-12-31"
    },
-   "raspuns_la": "945"
+   "raspuns_la": "945",
+   "decis": "2026-12-31T08:17+02:00",
+   "de": "Purple_venom"
   },
   "p70009470": {
    "cheie": "11d8d7bda48ffa",
