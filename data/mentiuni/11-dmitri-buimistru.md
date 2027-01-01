@@ -1,9 +1,11 @@
 # Mențiuni monitorizate: Dmitri Buimistru
 
-Actualizat automat: 01.01.2027 07:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.01.2027 17:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2027-01-01 | telegram (neverificat) | [Păi ce? Cum e 2027?](https://t.me/mr_buimistr/2153) | Telegram · mr. Buimistr | — |
+| 2027-01-01 | telegram (neverificat) | [Hai să-ți terminăm salatele](https://t.me/mr_buimistr/2154) | Telegram · mr. Buimistr | — |
 | 2026-12-31 | telegram (neverificat) | [Ei bine, haide încet, apucă-l de marginea de jos. Da, nu pentru blatul în sine, unde te duci! Deci, unul sau doi, au luat-o! L-au purtat. Ține-l pe acea parte, altfel se va deschide și îți va lovi picioarele...](https://t.me/mr_buimistr/2148) | Telegram · mr. Buimistr | — |
 | 2026-12-31 | telegram (neverificat) | [Cineva va primi acest cadou chel)](https://t.me/mr_buimistr/2149) | Telegram · mr. Buimistr | — |
 | 2026-12-31 | telegram (neverificat) | [Să trăiască Moldova și să supraviețuiască poporul!](https://t.me/mr_buimistr/2152) | Telegram · mr. Buimistr | — |

@@ -1570,30 +1570,6 @@
    "auto": false,
    "since": "2026-12-16",
    "aprobat": true
-  }
- ],
- "propuse": [
-  {
-   "name": "Maia Sandu",
-   "variants": [
-    "Maia Sandu"
-   ],
-   "propus": "2026-12-04",
-   "linked_to": [
-    "Iurie Leancă",
-    "Ilan Șor"
-   ],
-   "motiv": [
-    "Iurie Leancă, primul anunț după ce a fost condamnat la închisoare în dosarul concesionării Aeroportului Chișinău: Hotărârea privind condițiile concesionării, votată și de Maia Sandu",
-    "VIDEO Maia Sandu face dezvăluiri scandaloase despre ancheta în dosarul ȘOR",
-    "Plus 20,6 miliarde lei creștere a datoriei de stat doar în 10 luni ale acestui an. Reamintesc, până la Maia Sandu, în toți 30 de ani de independență, țara a acumulat în total 53 mi…"
-   ],
-   "articole": [
-    "https://news.google.com/rss/articles/CBMipwJBVV95cUxONFpjYzlOXzRKSmwtQ2t4M1paWFdTOEo1eGdmX0FyTmpVX3hXLWd3X1FDX3pFa0NkVVpxQ1FDNnJlcjQ1M1lwSmZMcW1oQmp5RENZUUZvTm1kWll4UlFXRXQ2cUlYYnBUaWx3R3lrTm5oMUx3My1jWEpPRXlwekpEY05wM29jNVVRblIyS1JUZVVKV3p1eXFlTmxFQS1sQm9yZFl6em5UQU8xMUc1ZW9ERmVaYTFOazJVUzl6WkRDR1BuRFJmbWtVbWhnVnIzdjk3aWVPajUzYlhhdFFXTjkwMU1NdVJYMm1nYV9GM29OcHkzR2FmWGw3eHlaWHliOF95V0NfenI3U3Y5M3JBVTdQTmRBaFZxVk03VEpHQkZyNnh5RUFzVUs0?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85Ym8tMGpSM0pGd0xHbFN2Wkxlczh4ZnJVcktPeHIwNGhiWjlyODBCWnBmdEtYX3pYdExFcXVQMEN1VU1BUEhibGJJTTM0VmxQOVNwUXJ3?oc=5",
-    "https://t.me/gontagheorghe/4488"
-   ],
-   "context_required": []
   },
   {
    "name": "Cornelia Cozonac",
@@ -1614,7 +1590,12 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMDJZTkNWQWF0SnpnaFVDRUVia0dUUzhrZnNtWG1WVTNhMkc1SWdBUzJpdGFlQ3Bzb2w5aFNFT01OMEpPQVdqNWo3QkxvSlBEMWRabDFqOWdQTGxRdmRfZms5R2Z6MVdtN3NxRFFweXpxX19IcTQyU2cyRG1oU0I2enZ4NFdiNkIzRTBHUUJRaE50UEFNRXY1eU1oeWF2RE9hNm9sTmZLX2hwanpPSU1uNm5TTlg?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPamwzR0h2SVA0U1A3OW5kWUg5UXNhTElPa001cGgtVEdYdVF5VVhzaTZ3SVdlVXgzSmJSLVFaYjZ3Ym5FeUV0eEtub1NUWnJGS1VVNE5vcGVrRl9Jd1dtamFvZlRPTF94aEdoZDdqUTJRd3NtOU5FbEV2VHFGUTVQTmJRVjVRMkZZMGdrYUlxSFNnRTIxYVE?oc=5"
    ],
-   "context_required": []
+   "context_required": [],
+   "n": "A03",
+   "id": "A03-cornelia-cozonac",
+   "auto": true,
+   "since": "2027-01-01",
+   "aprobat": true
   },
   {
    "name": "Aeroportului Internațional",
@@ -1638,79 +1619,93 @@
     "https://t.me/agoramd/43529",
     "https://t.me/canal5_md/65308"
    ],
-   "context_required": []
-  },
+   "context_required": [],
+   "n": "A04",
+   "id": "A04-aeroportului-international",
+   "auto": true,
+   "since": "2027-01-01",
+   "aprobat": true
+  }
+ ],
+ "propuse": [
   {
-   "name": "Ziua Internațională",
+   "name": "Alexandr Stoianoglo",
    "variants": [
-    "Ziua Internațională"
+    "Alexandr Stoianoglo"
    ],
    "propus": "2027-01-01",
    "linked_to": [
     "Ilan Șor",
-    "Partidul Inima Moldovei"
-   ],
-   "motiv": [
-    "De Ziua Internațională Anticorupție, Partidul INIMA MOLDOVEI amintește organelor competente despre cinci motive pentru investigații anticorupție. De la posibile scheme în achiziții…",
-    "Ilan Șor, Omul Anului 2026 în Crima Organizată și Corupție.",
-    "35 de ani de corupție: deznădejde sau un nou proiect de țară"
-   ],
-   "articole": [
-    "https://t.me/irinavlahofficial/4218",
-    "https://t.me/risemoldova/687",
-    "https://www.zdg.md/blog/editoriale/35-de-ani-de-coruptie-deznadejde-sau-un-nou-proiect-de-tara/"
-   ],
-   "context_required": []
-  },
-  {
-   "name": "Igor Grosu",
-   "variants": [
-    "Igor Grosu"
-   ],
-   "propus": "2027-01-01",
-   "linked_to": [
-    "Ilan Șor",
+    "Vladimir Plahotniuc",
+    "Ilia Uzun",
+    "Evghenia Guțul",
     "Adunarea Populară a Găgăuziei"
    ],
    "motiv": [
-    "Igor Grosu, despre membrii Ansamblului Joc care au dansat pentru Șor: Cred că trebuie mai mult discernământ și mândrie",
-    "💵 Salarii mai mari pentru bugetari de la 1 ianuarie 2027: Parlamentul a dat undă verde majorărilor. Peste 172.000 de angajați din sectorul public vor beneficia de o creștere medie …",
-    "🚂 Premieră pentru Moldova, prima porțiune de cale ferată va fi electrificată pe tronsonul Iași–Ungheni"
+    "Găgăuzia începe anul 2027 fără un buget aprobat. Salariile și prestațiile sociale vor fi achitate în baza unui buget provizoriu",
+    "Președinta Maia Sandu spune că este gata să colaboreze cu noua conducere a Găgăuziei, chiar dacă în trecut l-a acuzat pe Alexandr Stoianoglo că ar fi omul Moscovei.",
+    "Sandu, întrebată dacă îl mai consideră pe Stoianoglo „omul Moscovei”: „E devreme să discutăm”"
    ],
    "articole": [
-    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdUh0TThqYmZxSC1oWjA0LTVvVEZyZUs1SzlCb2dfbE9FYTBqZExtbDN4aEVuT0tBNFFSTFlOVWl2NGFndWdnbG43aDczYzFIZjBmODJiM1ktdkJ3LS00TU5fZXhEU2l0aVFZWnVXcE4wR0tvdl9sZlV4Skh0QWU3Z3A5dWM4MUNfdGFOYlVLYXJVOWE4MjRYcVBwVGdFYlVnd1pPQWRGRFBvWDlFM0hBTC13LS1rbFhwYlRzcnh5U0FCc0M5MEE1UXhtVGFjS1lHcjUzMnB6TThfLXVqUlFWWmQ4SHVGZzRFU3ZHSDFNRWE?oc=5",
-    "https://t.me/Redactia_MD/24716",
-    "https://t.me/Redactia_MD/24781"
+    "https://t.me/ro_newsmakerlive/70681",
+    "https://t.me/agoramd/43525",
+    "https://t.me/ro_newsmakerlive/70718"
    ],
    "context_required": []
   },
   {
-   "name": "Vasile Tofan",
+   "name": "Maiei Sandu",
    "variants": [
-    "Vasile Tofan"
+    "Maiei Sandu"
+   ],
+   "propus": "2027-01-01",
+   "linked_to": [
+    "Evghenia Guțul",
+    "Ilan Șor",
+    "Partidul Șor",
+    "Marina Tauber",
+    "Victoria Furtună",
+    "Constantin Starîș",
+    "Iurie Leancă",
+    "Valeriu Lazăr"
+   ],
+   "motiv": [
+    "Iurie Leancă vine cu precizări privind votul Maiei Sandu în dosarul Aeroportului",
+    "❗️ Sandu a simțit ceva și nu a votat concesionarea aeroportului. Leancă: Este o minciună!",
+    "Iurie Leancă vine cu precizări privind votul Maiei Sandu în dosarul Aeroportului"
+   ],
+   "articole": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLU5JRVhOTkJHX2hwd2ZSdU9oMmVaY3hBcHJDVG9HMk9zc0prRDBQZ3RlVGhmZTBvaDdsc1lPVC11aExfMGJpdnFxQW1qWWN2TGpaOHc1R0l0OG5OcTBEVVRRZTdvd1NGaTVWcFAwUUE1TTNzSnBBc1VwSHJYTXd0YVk1TEZJUmVkTVdCQktXZ3VIZzNzQ0M3OWV0OUJCWTBDZ0xWSFVuZ05UYm8?oc=5",
+    "https://t.me/canal5_md/65308",
+    "https://news.google.com/rss/articles/CBMilgJBVV95cUxOalVYYXdadDZCY1hNVGszNFVXN1o2NXA0NDZtWTctY2Z1Y0drN2l6R0Fyb1dlTUNvS3QyR29IWnlXVnM5bkVkQ0Zud2ZmOHV4X0JleWFBRV9qNjlWY05CR1FSMlRBUjhjeGVvb296cWRuSkRWRDRiY19PWmFOOUM5czg5UnpmV3FKa1JCUVI2WnRLXzkxYm1ERGRCX1dfb2FzSHFRQ0pSYWp2RHhzV0Y0YVlXN3pnTzJNcS1vYmszZ0Z6eUNiSjlnZ1JBaXJoYTBmRzgzbkNUXzBDZ3pQWE4tOFAwbHhRY196dGdOcHdNdFoyT0d2b0dHalpBR29OMVJzcEdpaFM3MjJWR3VCN0hxTEtDTlJ0d9IBlgJBVV95cUxOalVYYXdadDZCY1hNVGszNFVXN1o2NXA0NDZtWTctY2Z1Y0drN2l6R0Fyb1dlTUNvS3QyR29IWnlXVnM5bkVkQ0Zud2ZmOHV4X0JleWFBRV9qNjlWY05CR1FSMlRBUjhjeGVvb296cWRuSkRWRDRiY19PWmFOOUM5czg5UnpmV3FKa1JCUVI2WnRLXzkxYm1ERGRCX1dfb2FzSHFRQ0pSYWp2RHhzV0Y0YVlXN3pnTzJNcS1vYmszZ0Z6eUNiSjlnZ1JBaXJoYTBmRzgzbkNUXzBDZ3pQWE4tOFAwbHhRY196dGdOcHdNdFoyT0d2b0dHalpBR29OMVJzcEdpaFM3MjJWR3VCN0hxTEtDTlJ0dw?oc=5"
+   ],
+   "context_required": []
+  },
+  {
+   "name": "Europa Liberă",
+   "variants": [
+    "Europa Liberă"
    ],
    "propus": "2027-01-01",
    "linked_to": [
     "Ilan Șor",
-    "Rețeaua A7"
+    "Iurie Leancă",
+    "Vladimir Plahotniuc"
    ],
    "motiv": [
-    "Vasile Tofan: Trebuie să depășim episodul Găgăuziei lui Șor și să reluăm relațiile de la zero",
-    "🚔 Poliția Națională marchează 36 de ani de la fondare. Viorel Cernăuțeanu: „Suntem acolo unde cetățenii au nevoie de noi. Și așa trebuie să fie”",
-    "Vasile Tofan: Rețelele lui Șor încă există în Găgăuzia"
+    "Noile sancțiuni ale UE scot la iveală rețeaua cripto prin care Rusia ocolește restricțiile occidentale. Legăturile cu Ilan Șor",
+    "Avioane private, un oligarh rus și o schemă de eludare a sancțiunilor susținută de Kremlin",
+    "Andrian Candu, trimis în judecată pentru îmbogățire ilicită. În dosar, patru imobile cumpărate de la Plahotniuc"
    ],
    "articole": [
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTXU5VDRJQ0o2ZTZJR0NZa0NUZ0NrQWVxX0RVZ3VSYWNwcmduZ3pGX2VFZHc5ZW5kckdqazZ5SzNrdWdGaWZHemJsc0F4dloxRmIxM3J5b2RfRjJEX2NMalowTkM3MW55MnhVSF96cTRhRFdrMDlBajRIZlpfcjhqTV9sZ2NPekluX21mQlJhWkU2N2VIYUJlZ2x2RWcyeE5mY2V6elUtSWphbFlfamRYNEZsRk9NdXM?oc=5",
-    "https://t.me/RadarPolitic/32011",
-    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUXZjLWtWSkVuYkZGTHlIQWpPcE9ZQnJSR0tiOGpUUXBrUGtZeExueGR0bWUwcEYzMjhzSGRoOTNPMjhpaWUzVmN0akc4bmxzbUk4bjVBOGNjX0I5Z0RkLVk5QndlaWltTTVMbVpFZEhMUUU0ZThOZW1nNnJHYnk2X0FROWZwUE9GRTA4b1JDZHBGaWFxampqWEMtZWZkY0xFM0FfRUZ3Nmg5T0MyZUVZa2NFM3dGYzVQaWdzbi1ZMTdzZ2NZdGI5TTB6TVlEWFctVThnb2pMYzdoalZIRkFhODB0blZ0MThhSFVvNVpTel8?oc=5"
+    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNkpMRW1fRmJ1elFvVUtNS0tZR2haMmVkUHVWd3p4dlJOTXZWSlJQV1ctNmdZbmxoWFVKU0pjN2lNZnlNQndSUllBZ0lFX19KVEtMWTJJTjZnSm1Ia253S2RCa1hYbTJ0dWdIUWJuUnlxdFJ1b0xZYTV4WVRoUlU5d05zQml6bWRGVW1iZk1qMXNLU0FDRG52VDRWUHRmaG9OOS1QNXc1Sm1sNTNDY2g0a252UUl4WjNIZnVybWlOOEFDZGZHT1RmaUo2c3VSNWNDTWtRRDlZeDdkZnNfV3RKbDZpUDgzQkdQNGZ5WDJYTTBLMjdHXzBJeXVTQmFGd9IBgAJBVV95cUxPTlBQSXJWSWRTYzlaN2dNMTVwUm5PVElTOUpaR2pydkNBNG5mUTNIZmUzQU4wdm5WTXliQm9IZ0VwSEtwT3hFM2lEdmFHMW51b0FoYkRybWFIbmd4azU0WEotYVhyNGJNZ3U1dTJiRGtsMmJyWDNJUzU4RlJ4SXY5X05PSEtrbV9WRmJfTUxYai1XYlRiRHBqMUhKcmMwVWJob0JySEFhaF9fcWpyNms5ZWdFSXl0bmVQNFFlOVBJYVRKRldSbm12VTFmSnp4T2hXdFVOVjJLdm11dWdERnZXWW9kZHNqY3pYSll4VURKekZIU2dtYWlXRjJRblJlUURj?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa0dQVVJzd3dZUTdjdUs5QmdMcXJxenZNMWVLd0lQdnk2TUt0RDNfS0p5bGlmaXV2MGt0V0cwX3pRRVlIOHhkWXJrRDBtT1BzY1pZOEJBbjRCWHZtNlcxLXVTWk5mcVNDS1k0ZUZQZ2JoTF9FMmFaMDI2eG0tUFhsWXVJQk1FcERvOENCemQ5YzkxSUFNWFhHOTBTVUNCallXTHB3bFZyLWVlU2hPR0FqbUJxOExoc1lvRGNMQjNxdkJFNE1rTGUzZE5sTm5JUdIB0AFBVV95cUxOR0Z6NlZWamxTX1lmYWlPcHo3ZEtMOG90SEk3MEFwYzVYN3BwVVY2UmpQcld1YzM3cjA3WjA2SjJSeDFzQm9iVFkteHRRSnNKNldZVkdLUFdvbkNORmkydVgzQ3dXeUt2MHV1ZG1aNDVGZFdzeFRMU2pGRW9pY1FOMGhnYUZfcUE2Q216QzFma0ZDRVNNRHR3SXgtWHROcE5UVUhGbnZURDlKYWlrNkR1MmpncWRiODBFNUVleHliZ0VKWUwzRzVYenlCSG5TYU4w?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYlhBNXlVekpmRDBvT1hWUF9Uemc3ZXo0RVUwMnhDLVZ4UDlYb09qQUNsOGRwc2NsZXZVVjk4OFVPOTY0ZFdhOTF0LVJiOXkzd1pRa0hJZkJlSjlnZDJNanBhUWZXcnlyMEd1YnFmSHNlZHJZV1o2T0twV0x6ZUd0U1BZMXlxU1VyOThuYXQ2OUpySG9zMEFpVEhybW9fLWNLTEtTTWNBdXVLVHBRVEVzMW95NTRPRVdMWkZsQUtmdFQ1WWtLb0JWNVBKWncyTndiZnJjV1FpYlU3bC0zMEFHVDZHQjA5WHfSAeoBQVVfeXFMT3p3MGN0MTRXaXRmMGM1TG1HRWhRTk4tSzZIYUltb0N3M2pEVlI5UklNNm5sV2RxT3hHSkdiS1lpNEhNMXU3bnRXVF92QWF2VnNRa1RKZmlKNzYxa0xkUEliaWZFVndQVm56UjQwT3lhNmppVjM1Sk5zeS1xWVEtaW9ONUVSLXU5YXR4SEF2SDlsYTluMDMwejNFU2FxLTlvcHNpbndEeFZLZnFFLVI2Rk92Q0FGQWlwNlRFMmVBdHZ4ZHAxemxsVlRDbmNfN1BTRFdjTEhacTBmWTdsXy1uN1VzZ0N5Wmp5a19R?oc=5"
    ],
    "context_required": []
   }
  ],
- "aprobate": [
-  "Cornelia Cozonac",
-  "Aeroportului Internațional"
- ],
+ "aprobate": [],
  "excluse": [
   "Partid Politic",
   "Adunarea Populară",

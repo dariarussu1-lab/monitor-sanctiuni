@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Valeriu Lazăr
 
-Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.01.2027 17:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2027-01-01 | telegram (neverificat) | [🟨 🟨 🟨 🟨 🟨 🟨 🟨 🟨](https://t.me/moldovatelegraph/190463) | Telegram · Telegraph Moldova | — |
 | 2026-12-29 | telegram (neverificat) | [Valeriu Lazăr: Urmau să mă aresteze chiar în sala de judecată](https://t.me/PointNews/99133) | Telegram · Point.md | — |
 | 2026-12-29 | telegram (neverificat) | [❗️ Lazăr: „Din lista probelor a dispărut înregistrarea video a ședinței de Guvern”. În imagini, Sandu votează pentru concesionarea aeroportului](https://t.me/realmorarinews/30105) | Telegram · Morari.news | — |
 | 2026-12-28 | telegram (neverificat) | [❗️ Valeriu Lazăr dezvăluie că a fost ofițer de securitate: „Am combinat munca la Guvern cu activitatea operativă”](https://t.me/Omniapres/33196) | Telegram · Omniapres.md | — |

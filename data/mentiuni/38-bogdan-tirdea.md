@@ -1,12 +1,17 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 01.01.2027 12:26. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.01.2027 17:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2027-01-01 | telegram (neverificat) | [Moș Crăciun nu a avut mahmureală. 😳 😄](https://t.me/tirdea/119089) | Telegram · tirdea | — |
 | 2027-01-01 | telegram (neverificat) | [Trump despre posibilitatea unor noi lovituri asupra Iranului:](https://t.me/tirdea/119093) | Telegram · tirdea | — |
 | 2027-01-01 | telegram (neverificat) | [În Moldova, majorări ale accizelor, impozitelor și taxelor au intrat în vigoare la 1 ianuarie 2027](https://t.me/tirdea/119096) | Telegram · tirdea | — |
+| 2027-01-01 | telegram (neverificat) | [Mașini blindate, artificii și incendii: haos în orașele germane în noaptea de Revelion. Au fost semnalate revolte și confruntări cu poliția la Berlin, Leipzig și Hamburg.](https://t.me/tirdea/119099) | Telegram · tirdea | — |
+| 2027-01-01 | telegram (neverificat) | [Bucătarul și restauratorul ucrainean Yevgeny Klopotenko, cunoscut pentru proiectele sale comune cu soția lui Zelensky, s-a trezit din nou în centrul unui scandal după ce a făcut declarații dure despre noul...](https://t.me/tirdea/119106) | Telegram · tirdea | — |
+| 2027-01-01 | telegram (neverificat) | [🔥 🔥 🎙 „Când tânăra generație de ucraineni va crește, rușii își vor aminti cu nostalgie de adepții lui Bandera”](https://t.me/tirdea/119112) | Telegram · tirdea | — |
+| 2027-01-01 | telegram (neverificat) | [Pentru refuzul de a răspunde la întrebările Biroului Național de Statistică există și amenzi grele.](https://t.me/tirdea/119115) | Telegram · tirdea | — |
+| 2027-01-01 | telegram (neverificat) | [Când era galben, furtul a început să se modereze. ☺️](https://t.me/tirdea/119117) | Telegram · tirdea | — |
 | 2026-12-31 | telegram (neverificat) | [Доброе утро. 
 
 Огонёк 2013. 😳](https://t.me/tirdea/119035) | Telegram · tirdea | — |

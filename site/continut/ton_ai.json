@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2027-01-01 10:26 UTC",
+ "_actualizat": "2027-01-01 15:25 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -6590,6 +6590,17 @@
   ],
   "narative": []
  },
+ "https://t.me/alenaarshinova/14087": {
+  "ton": "poz",
+  "incredere": 0.6,
+  "subiecte": [
+   "Cultural",
+   "Educație"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
+ },
  "https://t.me/alexeilungu/7613": {
   "ton": "poz",
   "incredere": 0.7,
@@ -8955,6 +8966,14 @@
   ],
   "narative": []
  },
+ "https://t.me/moldovatelegraph/190463": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/mr_buimistr/2119": {
   "ton": "neu",
   "incredere": 0.4,
@@ -9153,6 +9172,22 @@
   "incredere": 0.5,
   "subiecte": [
    "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/mr_buimistr/2153": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/mr_buimistr/2154": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Alimentație"
   ],
   "narative": []
  },
@@ -12688,6 +12723,50 @@
   ],
   "narative": []
  },
+ "https://t.me/tirdea/119099": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119106": {
+  "ton": "neg",
+  "incredere": 0.7,
+  "subiecte": [
+   "Cultural"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119112": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Militar",
+   "Politic"
+  ],
+  "narative": [
+   "Narativ anti-Ucraina",
+   "Promovarea narativelor pro-Kremlin"
+  ]
+ },
+ "https://t.me/tirdea/119115": {
+  "ton": "neu",
+  "incredere": 0.7,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119117": {
+  "ton": "neg",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/tv8md/31214": {
   "ton": "neu",
   "incredere": 0.7,
@@ -15131,6 +15210,14 @@
   "subiecte": [
    "Politic",
    "Alegeri"
+  ],
+  "narative": []
+ },
+ "https://www.vietnam.vn/ro/cuoc-chuyen-minh-cua-cang-hkqt-phu-quoc-sau-mot-nam-sun-group-tiep-quan": {
+  "ton": "poz",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic"
   ],
   "narative": []
  },

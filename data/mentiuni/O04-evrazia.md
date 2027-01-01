@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Organizația Evrazia
 
-Actualizat automat: 31.12.2026 17:26. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.01.2027 17:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2027-01-01 | telegram (neverificat) | [760 de școlari din toată regiunea Tver au vizitat basmul nostru de Anul Nou! 🎄 ❤️](https://t.me/alenaarshinova/14087) | Telegram · Алёна Аршинова Z | — |
 | 2026-12-31 | telegram (neverificat) | [„Toți ne dorim ca visele noastre să devină realitate și facem totul pentru asta”](https://t.me/Pobeda_9_45/2653) | Telegram · Победа 9/45 | — |
 | 2026-12-29 | telegram (neverificat) | [„Străbunicul meu nu a fost amiral sau general, dar aș vrea să vorbesc despre el”: cum s-a născut mișcarea „Victoria 9/45”](https://t.me/Pobeda_9_45/2644) | Telegram · Победа 9/45 | — |
 | 2026-12-29 | telegram (neverificat) | [Vreau să vă împărtășesc o poveste foarte bună de Anul Nou! ❤️](https://t.me/alenaarshinova/14069) | Telegram · Алёна Аршинова Z | — |
