@@ -10210,7 +10210,7 @@
  },
  "verificat_la": {
   "22-alexandru-beschieru": {
-   "wikidata": "2026-12-28",
+   "wikidata": "2027-01-01",
    "web": "2026-12-09"
   },
   "18-chiril-guzun": {
@@ -10259,7 +10259,7 @@
    "wikidata": "2026-12-10"
   },
   "O12-uniunea-populara-gagauziei": {
-   "wikidata": "2026-12-28",
+   "wikidata": "2027-01-01",
    "web": "2026-12-13"
   },
   "O14-fundatia-ifavis": {
@@ -10277,21 +10277,22 @@
    "web": "2026-12-18"
   },
   "04-ilia-uzun": {
-   "wikidata": "2026-12-28",
+   "wikidata": "2027-01-01",
    "web": "2026-12-29"
   },
   "10-nelli-parutenco": {
    "wikidata": "2026-12-15"
   },
   "12-dumitru-chitoroaga": {
-   "wikidata": "2026-12-28",
+   "wikidata": "2027-01-01",
    "web": "2026-12-31"
   },
   "13-iurii-cuznetov": {
-   "wikidata": "2026-12-29"
+   "wikidata": "2026-12-29",
+   "web": "2027-01-01"
   },
   "O24-aerostage-services-s-r-l": {
-   "wikidata": "2026-12-28",
+   "wikidata": "2027-01-01",
    "web": "2026-12-23"
   },
   "O25-max-jet-service-srl": {
@@ -10409,30 +10410,30 @@
    "web": "2026-12-14"
   },
   "O31-evil-corp": {
-   "wikidata": "2026-12-25"
+   "wikidata": "2027-01-01"
   },
   "45-vladimir-antiufeev": {
-   "wikidata": "2026-12-25"
+   "wikidata": "2027-01-01"
   },
   "47-mihail-kusakov": {
-   "wikidata": "2026-12-25",
+   "wikidata": "2027-01-01",
    "web": "2026-12-15"
   },
   "O32-societatea-pe-actiuni-de-tip-deschis-tir": {
    "wikidata": "2026-12-19"
   },
   "O33-agent-de-asigurare-lider-asig-societate-": {
-   "wikidata": "2026-12-25"
+   "wikidata": "2027-01-01"
   },
   "O34-organizatia-de-creditare-nebancara-lider": {
-   "wikidata": "2026-12-25"
+   "wikidata": "2027-01-01"
   },
   "O35-novastal-prim-srl": {
    "wikidata": "2026-12-31",
    "web": "2026-12-24"
   },
   "O36-okaf-trading-societatea-cu-raspundere-li": {
-   "wikidata": "2026-12-25"
+   "wikidata": "2027-01-01"
   },
   "O37-societatea-cu-raspundere-limitata-projec": {
    "wikidata": "2026-12-28"
@@ -10455,12 +10456,13 @@
    "wikidata": "2026-12-17"
   },
   "O38-jet4u-s-r-l": {
-   "wikidata": "2026-12-28",
+   "wikidata": "2027-01-01",
    "web": "2026-12-25"
   }
  },
  "cost": {
-  "2026-12": 3.1108
+  "2026-12": 3.1108,
+  "2027-01": 0.0621
  },
  "deep_jurnal": [
   {
@@ -10567,11 +10569,16 @@
    "zi": "2026-12-31",
    "id": "12-dumitru-chitoroaga",
    "gasiri": 0
+  },
+  {
+   "zi": "2027-01-01",
+   "id": "13-iurii-cuznetov",
+   "gasiri": 0
   }
  ],
  "n": 800086,
- "ultima_rulare": "2026-12-31T15:04+02:00",
- "nota_zi": "2026-12-31",
+ "ultima_rulare": "2027-01-01T15:03+02:00",
+ "nota_zi": "2027-01-01",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -10796,6 +10803,18 @@
   "957": {
    "id": "O02-adunarea-populara-gagauzia",
    "zi": "2026-12-31"
+  },
+  "978": {
+   "id": "O04-evrazia",
+   "zi": "2027-01-01"
+  },
+  "979": {
+   "id": "O05-blocul-victorie",
+   "zi": "2027-01-01"
+  },
+  "980": {
+   "id": "O06-partidul-sansa",
+   "zi": "2027-01-01"
   }
  },
  "raspunsuri": [
