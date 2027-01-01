@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 31.12.2026 22:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.01.2027 07:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -18,6 +18,8 @@ Actualizat automat: 31.12.2026 22:25. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-31 | telegram (neverificat) | [Companie bună General Asigurări. Și angajații sunt cultivați și sensibili](https://t.me/tirdea/119067) | Telegram · tirdea | — |
 | 2026-12-31 | telegram (neverificat) | [🚔 „Războaiele polițiștilor”: petrecerea corporativă de Anul Nou a Ministerului Afacerilor Interne s-a încheiat într-o luptă.](https://t.me/tirdea/119074) | Telegram · tirdea | — |
 | 2026-12-31 | telegram (neverificat) | [Președintele chinez Xi Jinping, în discursul său de Anul Nou, a cerut oamenilor din Taiwan să promoveze reunificarea Chinei.](https://t.me/tirdea/119077) | Telegram · tirdea | — |
+| 2026-12-31 | telegram (neverificat) | [🌟 Un bărbat neidentificat a fost reținut după ce a strigat „Allahu Akbar” în catedrala din Strasbourg, Franța, provocând panică.](https://t.me/tirdea/119082) | Telegram · tirdea | — |
+| 2026-12-31 | telegram (neverificat) | [🌲 Discursul de Anul Nou din partea celui de-al cincilea Președinte al Moldovei Igor Dodon:](https://t.me/tirdea/119084) | Telegram · tirdea | — |
 | 2026-12-30 | telegram (neverificat) | [Când gândacii au plecat după ce au aflat despre veniturile tale... 😢](https://t.me/tirdea/118996) | Telegram · tirdea | — |
 | 2026-12-30 | telegram (neverificat) | [🇺🇦 Mergeți la toaletă în saci sau cumpărați apă de la vecini pentru a spăla toaleta - astfel de sfaturi au fost date locuitorilor Ucrainei care au rămas fără alimentare cu apă de experta în locuințe și servicii comunale Christina...](https://t.me/tirdea/119004) | Telegram · tirdea | — |
 | 2026-12-30 | telegram (neverificat) | [🚜 Fermierii din sudul Moldovei au ieșit la proteste. Filmări din satul Abaklia, regiunea Basarabia.](https://t.me/tirdea/119007) | Telegram · tirdea | — |

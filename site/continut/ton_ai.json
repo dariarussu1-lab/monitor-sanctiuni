@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2026-12-31 20:25 UTC",
+ "_actualizat": "2027-01-01 05:25 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -135,6 +135,15 @@
   "subiecte": [
    "Politic",
    "corupție"
+  ],
+  "narative": []
+ },
+ "https://anticoruptie.md/ro/post_show/stiri/financiar-times-sor-cere-monopolul-platilor-externe-pentru-exportatorii-de-stat-si-industria-de-aparare-a-rusiei": {
+  "ton": "neg",
+  "incredere": 0.85,
+  "subiecte": [
+   "Economic",
+   "Politic"
   ],
   "narative": []
  },
@@ -8726,6 +8735,14 @@
   ],
   "narative": []
  },
+ "https://t.me/latebuimistru/7197": {
+  "ton": "neu",
+  "incredere": 0.4,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/mirgagauzia/22965": {
   "ton": "neu",
   "incredere": 0.8,
@@ -8930,6 +8947,14 @@
   ],
   "narative": []
  },
+ "https://t.me/moldovatelegraph/190435": {
+  "ton": "neu",
+  "incredere": 0.9,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
  "https://t.me/mr_buimistr/2119": {
   "ton": "neu",
   "incredere": 0.4,
@@ -9106,6 +9131,24 @@
   "narative": []
  },
  "https://t.me/mr_buimistr/2149": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/mr_buimistr/2150": {
+  "ton": "poz",
+  "incredere": 0.5,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": [
+   "Promovarea narativelor pro-Kremlin"
+  ]
+ },
+ "https://t.me/mr_buimistr/2152": {
   "ton": "neu",
   "incredere": 0.5,
   "subiecte": [
@@ -12599,6 +12642,23 @@
  "https://t.me/tirdea/119077": {
   "ton": "neu",
   "incredere": 0.8,
+  "subiecte": [
+   "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119082": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Infracțiuni",
+   "Social"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119084": {
+  "ton": "neu",
+  "incredere": 0.85,
   "subiecte": [
    "Politic"
   ],

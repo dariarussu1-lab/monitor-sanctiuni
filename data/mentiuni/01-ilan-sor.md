@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Ilan Șor
 
-Actualizat automat: 31.12.2026 07:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.01.2027 07:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2027-01-01 | stire | [Financial Times: Șor cere monopolul plăților externe pentru exportatorii de stat și industria de apărare a Rusiei](https://anticoruptie.md/ro/post_show/stiri/financiar-times-sor-cere-monopolul-platilor-externe-pentru-exportatorii-de-stat-si-industria-de-aparare-a-rusiei) | ANTICORUPTIE.MD | — |
 | 2026-12-30 | telegram (neverificat) | [Sandu, întrebată dacă îl mai consideră pe Stoianoglo „omul Moscovei”: „E devreme să discutăm”](https://t.me/ro_newsmakerlive/70718) | Telegram · NewsMaker (RO) | — |
 | 2026-12-30 | telegram (neverificat) | [Securitatea statului, sacrificată pentru menținerea puterii](https://t.me/Ungureanu112/51892) | Telegram · Ungureanu 112 | — |
 | 2026-12-30 | stire | [Cum a ajuns Ilan Șor, fugar din Moldova, în centrul mașinăriei de război a Rusiei. Banca centrală a Rusiei avea semne de întrebare, dar Putin a ținut partea firmei oligarhului](https://adevarul.ro/stiri-externe/rusia/cum-a-ajuns-ilan-sor-fugar-din-moldova-in-2582849.html) | Adevarul.ro | — |
