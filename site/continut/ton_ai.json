@@ -2,7 +2,7 @@
  "_cum": "Tonul, subiectele și narativele date de Claude Haiku cu corectările tale ca exemple (scris automat de site/ton_invata.py). Corectările tale din ton_manual.json au prioritate.",
  "_exemple": "433b9e6aa3ff",
  "_model": "claude-haiku-5-5",
- "_actualizat": "2027-01-01 05:25 UTC",
+ "_actualizat": "2027-01-01 10:26 UTC",
  "http://realitatea.md/irina-vlah-restrictiile-de-activitate-impuse-partidului-inima-moldovei-vor-expira-pe-data-de-25-septembrie?utm_source": {
   "ton": "neu",
   "incredere": 0.9,
@@ -12661,6 +12661,30 @@
   "incredere": 0.85,
   "subiecte": [
    "Politic"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119089": {
+  "ton": "neu",
+  "incredere": 0.5,
+  "subiecte": [
+   "Altele"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119093": {
+  "ton": "neu",
+  "incredere": 0.6,
+  "subiecte": [
+   "Militar"
+  ],
+  "narative": []
+ },
+ "https://t.me/tirdea/119096": {
+  "ton": "neu",
+  "incredere": 0.8,
+  "subiecte": [
+   "Economic"
   ],
   "narative": []
  },

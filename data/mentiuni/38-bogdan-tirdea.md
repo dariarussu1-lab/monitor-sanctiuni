@@ -1,9 +1,12 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 01.01.2027 07:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.01.2027 12:26. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2027-01-01 | telegram (neverificat) | [Moș Crăciun nu a avut mahmureală. 😳 😄](https://t.me/tirdea/119089) | Telegram · tirdea | — |
+| 2027-01-01 | telegram (neverificat) | [Trump despre posibilitatea unor noi lovituri asupra Iranului:](https://t.me/tirdea/119093) | Telegram · tirdea | — |
+| 2027-01-01 | telegram (neverificat) | [În Moldova, majorări ale accizelor, impozitelor și taxelor au intrat în vigoare la 1 ianuarie 2027](https://t.me/tirdea/119096) | Telegram · tirdea | — |
 | 2026-12-31 | telegram (neverificat) | [Доброе утро. 
 
 Огонёк 2013. 😳](https://t.me/tirdea/119035) | Telegram · tirdea | — |
