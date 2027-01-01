@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Partidul Șor
 
-Actualizat automat: 29.12.2026 17:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.01.2027 22:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2027-01-01 | stire | [Comisia de lichidare a Partidului Șor: Lista membrilor, publicată în Monitorul Oficial. Cât va plăti statul?](https://realitatea.md/comisia-de-lichidare-a-partidului-sor-lista-membrilor-publicata-in-monitorul-oficial-cat-va-plati-statul/?utm_source) | realitatea.md | — |
 | 2026-12-28 | stire | [Patru partide politice recunoscute drept succesoare ale fostului partid „Șor” rămân dizolvate](https://www.jurnaltv.md/news/3c5f673693767bdd/chetyre-politicheskie-partii-priznannye-pree) | JurnalTV | — |
 | 2026-12-23 | stire | [Zeci de simpatizanți ai Partidului Șor protestează în fața Curții de Apel Chișinău împotriva cercetării penale a două deputate](https://www.europalibera.md/a/30183234.html) | Europa Liberă Moldova | [ms.gov.md](https://ms.gov.md/comunicare/pacientii-care-supravietuiesc-unei-stari-critice-nu-mai-sunt-lasati-fara-ingrijire-intre-terapia-intensiva-si-recuperare/) |
 | 2026-12-22 | telegram (neverificat) | [🔥 Mod AI cunoaște mai multe despre pretinsul șef SPIA, Dorin Vrednic, decât șefa proHUB-ului de securitate, Daniela Misail-Nichitin!](https://t.me/Ungureanu112/51501) | Telegram · Ungureanu 112 | — |

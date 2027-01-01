@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Adunarea Populară a Găgăuziei
 
-Actualizat automat: 31.12.2026 01:44. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.01.2027 22:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2027-01-01 | telegram (neverificat) | [Stoyanoglo, la fel ca PAS, vrea să priveze Adunarea Populară de unele din puterile sale?](https://t.me/tirdea/119133) | Telegram · tirdea | — |
 | 2026-12-30 | telegram (neverificat) | [Bașcanul Găgăuziei, Alexandr Stoianoglo, intenționează să oprească practica Adunării Populare din Găgăuzia (NAG) de distribuire a banilor în autonomie. Stoyanoglo a fost difuzat pe GRT pe 30 decembrie...](https://t.me/newsmakerlive/75934) | Telegram · NewsMaker | — |
 | 2026-12-30 | telegram (neverificat) | [Stoianoglo dorea să controleze însuși fluxurile financiare din Găgăuzia](https://t.me/govoritmd/12142) | Telegram · GovoritMD.com | новости Молдовы | — |
 | 2026-12-30 | telegram (neverificat) | [Ce se întâmplă în Găgăuzia, cu ce probleme se confruntă locuitorii autonomiei și ce soluții propun autoritățile locale și centrale?](https://t.me/ro_newsmakerlive/70743) | Telegram · NewsMaker (RO) | — |

@@ -1,9 +1,10 @@
 # Mențiuni monitorizate: Vladimir Plahotniuc
 
-Actualizat automat: 01.01.2027 07:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.01.2027 22:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
+| 2027-01-01 | stire | [Vladimir Plahotniuc, omagiat astăzi: Fostul lider democrat împlinește 61 de ani](https://unimedia.info/ro/news/0d17cdf4d3c0889b/vladimir-plahotniuc-omagiat-astazi-fostul-lider-democrat-implineste-61-de-ani.html/amp) | Unimedia | — |
 | 2026-12-31 | stire | [Milioane de lei și tranzacții cu Plahotniuc. Un fost președinte al Parlamentului ajunge în judecată pentru îmbogățire ilicită](https://ziar.md/milioane-de-lei-si-tranzactii-cu-plahotniuc-un-fost-presedinte-al-parlamentului-ajunge-in-judecata-pentru-imbogatire-ilicita/) | Ziar.MD | — |
 | 2026-12-31 | stire | [Finul lui Plahotniuc, Andrian Candu, trimis pe banca acuzaților pentru îmbogățire ilicită: Riscă până la 15 ani de închisoare](https://cotidianul.md/45460/finul-lui-plahotniuc-andrian-candu-trimis-pe-banca-acuzatilor-pentru-imbogatire-ilicita-risca-pana-la-15-ani-de-inchisoare/) | cotidianul.md | — |
 | 2026-12-31 | stire | [Canda este acuzata de imbogatire ilegala in valoare de 7,7 milioane de lei: dosarul este achizitionarea de imobile de la Plahotniuc](https://tv8.md/ru/2026/12/31/kandu-obvinyayut-v-nezakonnom-obogashchenii-na-7-7-mln-leev-v-dele-figuriruet-pokupka-nedvizhimosti-u-plakhotnyuka/315454) | TV8.md | — |

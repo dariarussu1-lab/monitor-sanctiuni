@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Bogdan Țîrdea
 
-Actualizat automat: 01.01.2027 17:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 01.01.2027 22:24. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -12,6 +12,10 @@ Actualizat automat: 01.01.2027 17:25. Mențiunea într-o sursă nu înseamnă co
 | 2027-01-01 | telegram (neverificat) | [🔥 🔥 🎙 „Când tânăra generație de ucraineni va crește, rușii își vor aminti cu nostalgie de adepții lui Bandera”](https://t.me/tirdea/119112) | Telegram · tirdea | — |
 | 2027-01-01 | telegram (neverificat) | [Pentru refuzul de a răspunde la întrebările Biroului Național de Statistică există și amenzi grele.](https://t.me/tirdea/119115) | Telegram · tirdea | — |
 | 2027-01-01 | telegram (neverificat) | [Când era galben, furtul a început să se modereze. ☺️](https://t.me/tirdea/119117) | Telegram · tirdea | — |
+| 2027-01-01 | telegram (neverificat) | [Trump a precizat că nu exclude trimiterea de trupe în Cuba.](https://t.me/tirdea/119120) | Telegram · tirdea | — |
+| 2027-01-01 | telegram (neverificat) | [🤚 Judecând după reacția de pe rețelele de socializare, nu toți cetățenii au fost încântați de urările de revelion ale Maiei Sandu.](https://t.me/tirdea/119124) | Telegram · tirdea | — |
+| 2027-01-01 | telegram (neverificat) | [O procesiune cu torțe a avut loc la Lviv cu ocazia zilei de naștere a lui Stepan Bandera. S-a încheiat în Piața Pieței, scrie publicul.](https://t.me/tirdea/119130) | Telegram · tirdea | — |
+| 2027-01-01 | telegram (neverificat) | [Stoyanoglo, la fel ca PAS, vrea să priveze Adunarea Populară de unele din puterile sale?](https://t.me/tirdea/119133) | Telegram · tirdea | — |
 | 2026-12-31 | telegram (neverificat) | [Доброе утро. 
 
 Огонёк 2013. 😳](https://t.me/tirdea/119035) | Telegram · tirdea | — |
