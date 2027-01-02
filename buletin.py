@@ -60,6 +60,7 @@ FORMULĂRI OBLIGATORII:
 - Fără condamnare definitivă: „este acuzat”, „potrivit acuzării”, „potrivit sursei”. „Condamnat” DOAR dacă materialul citat spune explicit condamnare; precizează instanța și dacă e în primă instanță sau definitivă exact ca în material.
 - Desemnarea într-o listă de sancțiuni nu este o condamnare. Nu califica persoanele (fără „infractor”, „trădător”, „criminal”, „vinovat”).
 - La dizolvarea sau declararea neconstituțională a partidelor NU scrie nimic despre căi de atac sau caracterul definitiv/irevocabil al hotărârii (nici „rămâne în vigoare”, „a fost menținută”, „CSJ a lăsat în vigoare”).
+- Română literară corectă: fără dublă atenuare („ar fi avut, probabil,”), fără construcții calchiate („sunt relatați în căutare”, „potrivit declarațiilor relatate”), ortografie consecventă (bașcan, nu bașkan); verifică acordul și diacriticele.
 - FIECARE propoziție din "puncte" are propria trimitere {{n}}, inclusiv prima propoziție a paragrafului (nu doar cea următoare).
 - Nu scrie observații despre materiale sau despre monitorizare: fără „Materialul este asociat ...”, „în monitorizare”, „materialul menționează”, „conținutul ... nu este redat în materialele disponibile”, „sursele nu precizează”. Ce nu se știe se scrie doar la "puncte_deschise".
 - Numește persoanele direct („Ilan Șor”), niciodată „o persoană din registru”.
@@ -348,7 +349,32 @@ def curata(a):
             if out:
                 noi.append(" ".join(out))
         s["puncte"] = noi
+    # aceleași observații despre materiale nu rămân nici în sinteză, „Pe scurt”, evaluare sau punctele deschise
+    def fara_meta(text):
+        out = []
+        for prop in fraze(text or ""):
+            if META.search(prop):
+                scoase.append(prop)
+            else:
+                out.append(prop)
+        return " ".join(out)
+    if a.get("sinteza"):
+        a["sinteza"] = fara_meta(a["sinteza"])
+    for blk in a.get("pe_scurt", []) + a.get("evaluare", []):
+        blk["text"] = fara_meta(blk.get("text", ""))
+    a["puncte_deschise"] = [x for x in a.get("puncte_deschise", []) if not META.search(x)]
     return scoase
+
+
+def fara_refs(text):
+    """Textul fără trimiterile {n}, fără spațiul rămas înaintea punctuației („britanic .” → „britanic.”)."""
+    return re.sub(r"\s+([.,;:!?)])", r"\1", REFS.sub("", text or ""))
+
+
+def cap(titlu, nr):
+    """Titlul capitolului cu numărul lui în ordinea din document (fără goluri, ex. V → VII)."""
+    rom = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
+    return f"{rom[nr - 1]}. " + re.sub(r"^[IVX]+\.\s*", "", titlu)
 
 
 def verifica(a, uniq, end):
@@ -471,7 +497,8 @@ h1 { font-size: 17pt; margin: 6pt 0 2pt; color: #0f2747; }
 .risc { background: #1d4ed8; } .amenintare { background: #b91c1c; } .vulnerabilitate { background: #a16207; }
 .ev { border: 0.8pt solid #c9b8ee; background: #faf8fe; padding: 4pt 8pt; margin-top: 6pt; }
 .ev h3 { margin: 2pt 0 4pt; font-size: 9.5pt; color: #4c1d95; }
-.st { margin: 9pt 0 3pt; font-weight: 700; color: #0f2747; page-break-after: avoid; }
+.st { margin: 9pt 0 3pt; font-weight: 700; color: #0f2747; page-break-after: avoid; display: flex; align-items: flex-start; gap: 3pt; }
+.st .tt { flex: 1; } .st .tg { white-space: nowrap; flex: none; }
 .nr { display: inline-block; background: #1d4ed8; color: #fff; font-size: 8pt; padding: 0 4pt; border-radius: 2pt; margin-right: 4pt; }
 .lvl { font-size: 7pt; font-weight: 700; border-radius: 6pt; padding: 0 4pt; margin-left: 3pt; color: #fff; }
 .A1 { background: #15803d; } .A2 { background: #1d4ed8; } .A3 { background: #64748b; } .A4 { background: #b45309; } .A5 { background: #7c3aed; }
@@ -517,32 +544,33 @@ def render(a, uniq, reg, cfg, start, end, label, state, probleme):
          f'{end.strftime("%d.%m.%Y")}, 23:59 (ora Chișinăului) · {surse_txt} surse · {len(uniq)} subiecte de presă unice · '
          f'generat {m.local().strftime("%d.%m.%Y, %H:%M")}</div>']
     if a.get("sinteza"):
-        h.append(f'<div class="bluf"><b>Pe scurt, luna:</b> {doc.persoane(md(REFS.sub("", a["sinteza"])))}</div>')
+        h.append(f'<div class="bluf"><b>Pe scurt, luna:</b> {doc.persoane(md(fara_refs(a["sinteza"])))}</div>')
     h.append('<div class="bar">Pe scurt</div>')
     for p in a.get("pe_scurt", []):
         h.append(f'<div class="row"><span class="tag {E(p["eticheta"])}">{E(p["eticheta"])}</span>'
-                 f'<div>{doc.persoane(md(REFS.sub("", p["text"])))}{subref(p.get("subiecte", []))}</div></div>')
+                 f'<div>{doc.persoane(md(fara_refs(p["text"])))}{subref(p.get("subiecte", []))}</div></div>')
     if a.get("evaluare"):
         h.append('<div class="ev"><h3>[EVALUARE] Riscuri, amenințări, vulnerabilități</h3>')
         nume = {"risc": "risc", "amenintare": "amenințare", "vulnerabilitate": "vulnerabilitate"}
         for e in a["evaluare"]:
             pr = e["probabilitate"]
             h.append(f'<div class="row"><span class="tag {E(e["tip"])}">{nume[e["tip"]]}</span><div><b>{E(e["domeniu"])}.</b> '
-                     f'{doc.persoane(md(REFS.sub("", e["text"])))} <b>Probabilitate: {E(pr)} ({PROB[pr]}).</b> '
+                     f'{doc.persoane(md(fara_refs(e["text"])))} <b>Probabilitate: {E(pr)} ({PROB[pr]}).</b> '
                      f'Încredere: <b>{E(e["incredere"])}</b>. {E(e["tendinta"])}.{subref(e.get("subiecte", []))}</div></div>')
         h.append("</div>")
 
-    cur, k = None, 0
+    cur, k, ncap = None, 0, 0
     for old in order:
         s = a["subiecte"][old]
         k += 1
         if s["sectiune"] != cur:
             cur = s["sectiune"]
-            h.append(f'<div class="bar">{dict(SECTIUNI)[cur]}</div>')
+            ncap += 1
+            h.append(f'<div class="bar">{cap(dict(SECTIUNI)[cur], ncap)}</div>')
             if cur == "liste":
                 h += tabel_liste(state, uniq, doc, start, end)
             if cur == "informational":
-                h += tabel_informational(uniq, doc)
+                h += tabel_informational(uniq, doc, state)
         ids = [i for i in s.get("surse", []) if 1 <= i <= len(uniq)]
         for p in s.get("puncte", []):
             ids += [int(n) for g in REFS.findall(p) for n in re.findall(r"\d+", g) if 1 <= int(n) <= len(uniq)]
@@ -552,18 +580,19 @@ def render(a, uniq, reg, cfg, start, end, label, state, probleme):
         badge = f'<span class="lvl {lv[0]}">{lv[0]}</span>' if lv else ""
         if src and all(x["nivel"] in ("A4", "A5") for x in src):
             badge += '<span class="lvl nes">neverificat</span>'
-        h.append(f'<div class="subiect"><div class="st"><span class="nr">{k}</span>{doc.persoane(E(s["titlu"]))} '
-                 f'<span class="tag {E(s["eticheta"])}">{E(s["eticheta"])}</span>{badge}</div>')
+        h.append(f'<div class="subiect"><div class="st"><span class="nr">{k}</span><span class="tt">{doc.persoane(E(s["titlu"]))}</span>'
+                 f'<span class="tg"><span class="tag {E(s["eticheta"])}">{E(s["eticheta"])}</span>{badge}</span></div>')
         if s.get("context") and s["eticheta"] == "Actualizare":
-            h.append(f'<div class="ctx">Context: {doc.persoane(md(REFS.sub("", s["context"])))}</div>')
+            h.append(f'<div class="ctx">Context: {doc.persoane(md(fara_refs(s["context"])))}</div>')
         h.append('<ul class="pt">' + "".join(f"<li>{doc.refs(p)}</li>" for p in s.get("puncte", [])) + "</ul>")
         h.append(f'<div class="src"><b>Surse:</b> {"; ".join(doc.sursa(x) for x in src)}</div></div>')
     if "liste" not in {s["sectiune"] for s in a["subiecte"]} and liste_oficiale(state):
-        h.append(f'<div class="bar">{dict(SECTIUNI)["liste"]}</div>')
+        ncap += 1
+        h.append(f'<div class="bar">{cap(dict(SECTIUNI)["liste"], ncap)}</div>')
         h.append('<p class="note">Nicio decizie de sancționare nouă nu a fost reținută ca subiect în această lună.</p>')
         h += tabel_liste(state, uniq, doc, start, end)
 
-    h.append('<div class="bar">VII. CALENDAR ȘI PUNCTE DESCHISE</div>')
+    h.append(f'<div class="bar">{cap("CALENDAR ȘI PUNCTE DESCHISE", ncap + 1)}</div>')
     cal = []
     for c in a.get("calendar", []):
         try:
@@ -610,7 +639,17 @@ def tabel_liste(state, uniq, doc, start, end):
     return h
 
 
-def tabel_informational(uniq, doc):
+def titlu_lista(x, state):
+    """Titlul pentru listele din buletin: în română (cel rămas în rusă se traduce, ca în canal) și cu „…” dacă e tăiat."""
+    t = m.clean_title(x["titlu"])
+    if re.search(r"[А-Яа-яЁё]{3}", t):
+        t = m.to_ro(state, t) or t
+    if x.get("tg") and len(t) >= 90 and not re.search(r"[.!?…»”\")]$", t):  # postările Telegram vin tăiate
+        t = re.sub(r"\s+\S*$", "", t) + "…"
+    return t
+
+
+def tabel_informational(uniq, doc, state=None):
     h = []
     tgs = [x for x in uniq if x["tg"]]
     if tgs:
@@ -633,7 +672,7 @@ def tabel_informational(uniq, doc):
     sr = [x for x in uniq if x["stat_rus"]]
     if sr:
         h.append(f'<div class="sec">Presa de stat rusă despre persoanele monitorizate ({len(sr)} materiale)</div><ul class="pt">'
-                 + "".join(f'<li>{x["data"][8:10]}.{x["data"][5:7]} · {doc.persoane(E(m.clean_title(x["titlu"])))} — {doc.sursa(x)}</li>'
+                 + "".join(f'<li>{x["data"][8:10]}.{x["data"][5:7]} · {doc.persoane(E(titlu_lista(x, state if state is not None else {})))} — {doc.sursa(x)}</li>'
                            for x in sr[:12]) + "</ul>")
     return h
 
