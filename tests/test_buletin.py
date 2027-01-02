@@ -38,4 +38,21 @@ check("calificare interzisă", any("calificare" in p for p in probleme(["Șor es
 check("organizație criminală nu e calificare", not probleme(["SUA au declarat rețeaua organizație criminală transnațională {1}."]))
 check("citat cu punct rămâne o frază", not probleme(["El a spus: „Nu cer privilegii. Cer verificare” {1}."]))
 check("calendar trecut scos", any("Calendar" in p for p in probleme([], [{"data": "2026-12-09", "eveniment": "x", "surse": []}])))
+# 02.01.2027: erorile din buletinul pe decembrie nu se mai admit
+A = {"subiecte": [{"titlu": "t", "puncte": [
+    "Afacerea de familie a intrat sub sancțiuni {1}. Materialul este asociat în monitorizare Alinei Samson.",
+    "Fosta lideră a fost condamnată la închisoare. Potrivit acuzării, banii au fost confiscați {2}.",
+    "Decizia de dizolvare a Partidului «Șansă» rămâne în vigoare. Materialul menționează nereguli {3}.",
+    "Lungu invocă o decizie a Curții {1}. Conținutul hotărârii nu este redat în materialele disponibile.",
+    "Ilan Șor controlează toată rețeaua din umbră."]}]}
+scoase = b.curata(A)
+P = A["subiecte"][0]["puncte"]
+check("observația „asociat în monitorizare” e scoasă", not any("monitorizare" in p for p in P))
+check("„nu este redat în materialele disponibile” e scos", not any("materialele disponibile" in p for p in P))
+check("statutul dizolvării („rămâne în vigoare”) e scos", not any("în vigoare" in p for p in P))
+check("„Materialul menționează” devine „Presa semnalează”", any(p.startswith("Presa semnalează nereguli {3}") for p in P))
+check("prima propoziție primește trimiterea următoarei", "Fosta lideră a fost condamnată la închisoare {2}." in P[1])
+check("propoziția fără nicio trimitere e scoasă", not any("din umbră" in p for p in P))
+check("după curățare nu mai rămân fraze fără sursă sau observații",
+      not any("fără sursă" in x or "observație" in x for x in b.verifica(A, uniq, dt.date(2026, 12, 31))))
 sys.exit(1 if fail else 0)
