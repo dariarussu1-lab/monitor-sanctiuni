@@ -82,7 +82,7 @@
   {
    "tip": "amenintare",
    "domeniu": "Securitate informațională",
-   "text": "Narativul potrivit căruia sancțiunile UE sunt politice și au fost introduse la o cerere «verbală» a Chișinăului va continua foarte probabil să fie amplificat de persoanele sancționate și de canalele afiliate. Concluzia se bazează pe: declarațiile Marinei Tauber și ale lui Alexei Lungu, pe invocarea unei decizii a CJUE din 9 decembrie și pe preluarea tezei de canale Telegram neverificate și de presa de stat rusă. Alternativa luată în calcul: publicarea integrală a hotărârii CJUE ar putea limita narativul. Până la acel moment, conținutul hotărârii nu este confirmat în materialele disponibile.",
+   "text": "Narativul potrivit căruia sancțiunile UE sunt politice și au fost introduse la o cerere «verbală» a Chișinăului va continua foarte probabil să fie amplificat de persoanele sancționate și de canalele afiliate. Concluzia se bazează pe: declarațiile Marinei Tauber și ale lui Alexei Lungu, pe invocarea unei decizii a CJUE din 9 decembrie și pe preluarea tezei de canale Telegram neverificate și de presa de stat rusă. Alternativa luată în calcul: publicarea integrală a hotărârii CJUE ar putea limita narativul.",
    "probabilitate": "foarte probabil",
    "incredere": "moderată",
    "tendinta": "În creștere",
@@ -213,9 +213,9 @@
    "sectiune": "justitie",
    "titlu": "Căutare și extrădare: Nesterovschi și Lozovan, probabil în Transnistria; obstacolele în cazurile Șor și Tauber",
    "eticheta": "Actualizare",
-   "context": "Alexandr Nesterovschi și Irina Lozovan sunt relatați în căutare după condamnare, statut nereconfirmat oficial în noiembrie 2026.",
+   "context": "Potrivit presei, Alexandr Nesterovschi și Irina Lozovan sunt căutați după condamnare; statutul lor nu a fost reconfirmat oficial în noiembrie 2026.",
    "puncte": [
-    "Șeful IGP a explicat de ce Ilan Șor nu este extrădat și unde s-ar putea ascunde Alexandr Nesterovschi și Irina Lozovan {534}. Potrivit declarațiilor relatate, cei doi se află cel mai probabil în **Transnistria** {561}.",
+    "Șeful IGP a explicat de ce Ilan Șor nu este extrădat și unde s-ar putea ascunde Alexandr Nesterovschi și Irina Lozovan {534}. Potrivit acestuia, cei doi se află cel mai probabil în **Transnistria** {561}.",
     "Ministra de Interne a făcut precizări privind prezența lui Lozovan, Nesterovschi și Pînzari în stânga Nistrului {400}.",
     "Presa a analizat obstacolele din calea **extrădării** lui Ilan Șor și a Marinei Tauber {550}."
    ],
@@ -264,7 +264,7 @@
     "Alexandr Stoianoglo a depus jurământul și a preluat funcția de bașcan al Găgăuziei la 11 decembrie {170}.",
     "Guvernul s-a declarat deschis dialogului cu noua conducere, afirmând că «trebuie să întoarcem pagina perioadei Șor» {25}. Igor Grosu a anunțat reluarea cooperării dintre Parlament și Adunarea Populară a Găgăuziei {339}.",
     "Maia Sandu a declarat că «ar fi dramatic» ca autonomia să ajungă iarăși în mâinile lui Șor {428}.",
-    "Ilia Uzun a declarat că Evghenia Guțul rămâne «singurul bașkan legitim» (poziție atribuită) {205}. Igor Dodon i-a cerut Maiei Sandu **grațierea** Evgheniei Guțul {18}."
+    "Ilia Uzun a declarat că Evghenia Guțul rămâne «singurul bașcan legitim» (poziție atribuită) {205}. Igor Dodon i-a cerut Maiei Sandu **grațierea** Evgheniei Guțul {18}."
    ],
    "surse": [
     170,
@@ -286,7 +286,7 @@
    "eticheta": "Nou",
    "context": "",
    "puncte": [
-    "O anchetă jurnalistică arată că cel puțin 15 din cei 35 de deputați aleși în Adunarea Populară ar fi avut, probabil, **legături cu rețeaua** lui Ilan Șor, inclusiv reprezentanți ai MAN și PSRM {42}.",
+    "O anchetă jurnalistică arată că cel puțin 15 din cei 35 de deputați aleși în Adunarea Populară ar fi avut **legături cu rețeaua** lui Ilan Șor, inclusiv reprezentanți ai MAN și PSRM {42}.",
     "Alegerile pentru Adunarea Populară au fost validate, iar noul legislativ urma să se întrunească până la 29 decembrie {149}. Dmitri Chiseev a fost ales președinte al Adunării Populare {388}. În spațiul public, el este asociat cu oamenii lui Șor {389}.",
     "Analistul Mihail Sirkeli consideră că noua majoritate de la Comrat consolidează influența rețelei Șor (poziție atribuită) {429}. Găgăuzia începe anul 2027 fără un buget aprobat {556}."
    ],

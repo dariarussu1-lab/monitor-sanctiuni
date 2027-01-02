@@ -55,4 +55,14 @@ check("prima propoziție primește trimiterea următoarei", "Fosta lideră a fos
 check("propoziția fără nicio trimitere e scoasă", not any("din umbră" in p for p in P))
 check("după curățare nu mai rămân fraze fără sursă sau observații",
       not any("fără sursă" in x or "observație" in x for x in b.verifica(A, uniq, dt.date(2026, 12, 31))))
+# 02.01.2027: gramatică și aspect
+check("fără spațiu înaintea punctului după scoaterea trimiterilor", b.fara_refs("pachet britanic {3}. Apoi {1, 2}, restul.") == "pachet britanic. Apoi, restul.")
+check("capitolele se numerotează fără goluri", b.cap("VII. CALENDAR ȘI PUNCTE DESCHISE", 6) == "VI. CALENDAR ȘI PUNCTE DESCHISE")
+B = {"sinteza": "Ceva s-a întâmplat {1}. Conținutul hotărârii nu este confirmat în materialele disponibile.",
+     "evaluare": [{"text": "Judecata. Până la acel moment, conținutul nu este redat în materialele disponibile."}],
+     "pe_scurt": [], "subiecte": [], "puncte_deschise": ["Ce urmează?"]}
+b.curata(B)
+check("observațiile despre materiale ies și din sinteză și evaluare",
+      "materialele" not in B["sinteza"] and "materialele" not in B["evaluare"][0]["text"])
+check("titlu Telegram tăiat primește „…”", b.titlu_lista({"titlu": "Ei bine, și cu fostul bașcan Evghenia Guțul autoritățile centrale au colaborat destul de const", "tg": True}, {}).endswith("destul de…"))
 sys.exit(1 if fail else 0)
