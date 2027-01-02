@@ -10214,7 +10214,8 @@
    "web": "2026-12-09"
   },
   "18-chiril-guzun": {
-   "wikidata": "2026-12-30"
+   "wikidata": "2026-12-30",
+   "web": "2027-01-02"
   },
   "19-victor-petrov": {
    "wikidata": "2026-12-30",
@@ -10227,7 +10228,7 @@
    "wikidata": "2026-12-31"
   },
   "23-vadim-grozavu": {
-   "wikidata": "2026-12-28"
+   "wikidata": "2027-01-02"
   },
   "26-iurie-neculiti": {
    "wikidata": "2026-12-31"
@@ -10236,7 +10237,7 @@
    "wikidata": "2026-12-31"
   },
   "28-alina-juc": {
-   "wikidata": "2026-12-28"
+   "wikidata": "2027-01-02"
   },
   "30-ruslan-garbali": {
    "wikidata": "2026-12-28"
@@ -10269,7 +10270,7 @@
    "wikidata": "2026-12-10"
   },
   "O22-best-way-tanker-corp": {
-   "wikidata": "2026-12-28",
+   "wikidata": "2027-01-02",
    "web": "2026-12-22"
   },
   "03-maria-albot": {
@@ -10288,7 +10289,7 @@
    "web": "2026-12-31"
   },
   "13-iurii-cuznetov": {
-   "wikidata": "2026-12-29",
+   "wikidata": "2027-01-02",
    "web": "2027-01-01"
   },
   "O24-aerostage-services-s-r-l": {
@@ -10321,7 +10322,7 @@
    "wikidata": "2026-12-11"
   },
   "A02-valeriu-lazar": {
-   "wikidata": "2026-12-29"
+   "wikidata": "2027-01-02"
   },
   "O09-partidul-inima-moldovei": {
    "wikidata": "2026-12-21",
@@ -10359,11 +10360,11 @@
    "wikidata": "2026-12-23"
   },
   "02-arina-corsicova": {
-   "wikidata": "2026-12-29",
+   "wikidata": "2027-01-02",
    "web": "2026-12-28"
   },
   "08-mihail-vlah": {
-   "wikidata": "2026-12-29",
+   "wikidata": "2027-01-02",
    "web": "2026-12-30"
   },
   "11-dmitri-buimistru": {
@@ -10376,7 +10377,7 @@
    "wikidata": "2026-12-29"
   },
   "43-artem-kramarenko": {
-   "wikidata": "2026-12-29"
+   "wikidata": "2027-01-02"
   },
   "O01-partidul-sor": {
    "wikidata": "2026-12-30"
@@ -10436,20 +10437,20 @@
    "wikidata": "2027-01-01"
   },
   "O37-societatea-cu-raspundere-limitata-projec": {
-   "wikidata": "2026-12-28"
+   "wikidata": "2027-01-02"
   },
   "49-ion-gusan": {
-   "wikidata": "2026-12-29",
+   "wikidata": "2027-01-02",
    "web": "2026-12-16"
   },
   "50-petr-galca": {
-   "wikidata": "2026-12-29"
+   "wikidata": "2027-01-02"
   },
   "48-vladimir-bucarski": {
    "wikidata": "2026-12-22"
   },
   "51-pavel-gavrilov": {
-   "wikidata": "2026-12-29",
+   "wikidata": "2027-01-02",
    "web": "2026-12-17"
   },
   "O39-uzina-metalurgica-moldoveneasca-sa": {
@@ -10462,7 +10463,7 @@
  },
  "cost": {
   "2026-12": 3.1108,
-  "2027-01": 0.0621
+  "2027-01": 0.1822
  },
  "deep_jurnal": [
   {
@@ -10574,11 +10575,16 @@
    "zi": "2027-01-01",
    "id": "13-iurii-cuznetov",
    "gasiri": 0
+  },
+  {
+   "zi": "2027-01-02",
+   "id": "18-chiril-guzun",
+   "gasiri": 0
   }
  ],
  "n": 800086,
- "ultima_rulare": "2027-01-01T15:03+02:00",
- "nota_zi": "2027-01-01",
+ "ultima_rulare": "2027-01-02T15:03+02:00",
+ "nota_zi": "2027-01-02",
  "cereri": {
   "194": {
    "id": "19-victor-petrov",
@@ -10815,6 +10821,18 @@
   "980": {
    "id": "O06-partidul-sansa",
    "zi": "2027-01-01"
+  },
+  "997": {
+   "id": "O07-partidul-renastere",
+   "zi": "2027-01-02"
+  },
+  "998": {
+   "id": "O08-partidul-moldova-mare",
+   "zi": "2027-01-02"
+  },
+  "999": {
+   "id": "O19-mrk-shipmanagement",
+   "zi": "2027-01-02"
   }
  },
  "raspunsuri": [
