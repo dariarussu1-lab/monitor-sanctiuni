@@ -1,5 +1,5 @@
 # Monitorizare sancțiuni RM → Telegram 
-# - o singură dată pe zi: liste de sancțiuni, acte UE, presă din ultimele 24 h (06:30 ora Chișinăului, iarna și vara; 26.12.2026, ca să nu se epuizeze minutele gratuite)
+# - o singură dată pe zi: liste de sancțiuni, acte UE, presă din ultimele 24 h (08:00 ora Chișinăului, iarna și vara; cerut 02.01.2027)
 #   GitHub programează în ora UTC; pornim la ambele ore posibile și rulăm doar pe cea care e corectă la Chișinău.
 # - pe 1 ale lunii, 08:00: sumar lunar cu evaluare RAV (completează singur știrile lipsă din lună)
 # - manual: sumar-lunar (luna trecută) sau sumar-30-zile (ultimele 30 de zile, inclusiv azi)
@@ -15,7 +15,7 @@
 name: monitor-sanctiuni
 on:
   schedule:
-    - cron: "30 3,4 * * *"
+    - cron: "0 5,6 * * *"
     - cron: "0 5,6 1 * *"
   workflow_dispatch:
     inputs:
@@ -42,15 +42,22 @@ jobs:
           # ora programată (GitHub poate porni cu până la ~1 oră întârziere): ora de acum, minus minutele din cron
           HM=$(TZ=Europe/Chisinau date -d '-30 min' +%H)
           HS=$(TZ=Europe/Chisinau date +%H)
-          # rularea programată merge doar la 06 (monitorizare) sau 08 (sumar), ora Chișinăului
+          # rularea programată merge doar la 08 (monitorizare, acceptă întârzieri până la 11:59) sau 08 pe 1 (sumar)
           if [ "${{ github.event_name }}" = "schedule" ]; then
             case "${{ github.event.schedule }}:$HM:$HS" in
-              "30 3,4 * * *:06:"*) echo "RUN=monitorizare" >> "$GITHUB_ENV" ;;
+              "0 5,6 * * *:"*":08"|"0 5,6 * * *:"*":09"|"0 5,6 * * *:"*":10"|"0 5,6 * * *:"*":11") echo "RUN=monitorizare" >> "$GITHUB_ENV" ;;
               "0 5,6 1 * *:"*":08") echo "RUN=sumar" >> "$GITHUB_ENV" ;;
               *) echo "RUN=nimic" >> "$GITHUB_ENV"; echo "Nu e ora potrivită la Chișinău ($HM), nu rulez." ;;
             esac
           else
             echo "RUN=${{ inputs.actiune }}" >> "$GITHUB_ENV"
+          fi
+          # monitorizarea: o singură dată pe zi, de la 08:00 (și pentru pornirile de pe cron-job.org)
+          if grep -q "^RUN=monitorizare$" "$GITHUB_ENV"; then
+            AZI=$(TZ=Europe/Chisinau date +%F)
+            ULT=$(python3 -c "import json,datetime as d,zoneinfo as z;v=json.load(open('state/state.json')).get('last_run','');print(d.datetime.fromisoformat(v).astimezone(z.ZoneInfo('Europe/Chisinau')).date() if v else '')" 2>/dev/null || true)
+            if [ "$HS" -lt 8 ]; then echo "RUN=nimic" >> "$GITHUB_ENV"; echo "Monitorizarea se publică de la 08:00, nu rulez."
+            elif [ "$ULT" = "$AZI" ]; then echo "RUN=nimic" >> "$GITHUB_ENV"; echo "Monitorizarea de azi a rulat deja ($ULT), nu rulez a doua oară."; fi
           fi
       - name: Test offline (dacă pică, se folosește ultima versiune stabilă; dacă pică și aceea, nu se publică nimic)
         if: ${{ env.RUN != 'test-telegram' && env.RUN != 'nimic' && env.RUN != 'verifica-linkuri' }}
