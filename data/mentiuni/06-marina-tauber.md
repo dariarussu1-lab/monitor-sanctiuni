@@ -1,10 +1,12 @@
 # Mențiuni monitorizate: Marina Tauber
 
-Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 02.01.2027 09:51. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-28 | stire | [Ce blochează extrădarea lui Șor și a lui Tauber](https://noi.md/md/societate/ce-blocheaza-extradarea-lui-sor-si-a-lui-tauber) | noi.md | — |
+| 2026-12-28 | stire | [Что препятствует экстрадиции Шора и Таубер](https://noi.md/ru/obshhestvo/chto-prepyatstvuet-jekstradicii-shora-i-tauber) | noi.md | — |
+| 2026-12-28 | stire | [Депутат Таубер приговорена к семи годам и шести месяцам тюремного заключения](https://ipn.md/ru/%D0%B4%D0%B5%D0%BF%D1%83%D1%82%D0%B0%D1%82-%D1%82%D0%B0%D1%83%D0%B1%D0%B5%D1%80-%D0%BF%D1%80%D0%B8%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B0-%D0%BA-%D1%81%D0%B5%D0%BC%D0%B8-%D0%B3%D0%BE%D0%B4/) | ipn.md | — |
 | 2026-12-24 | telegram (neverificat) | [🍵 Ceaiul, cafeaua, compotul și limonada nu vor fi accizate. Guvernul susține aplicarea TVA de 12% pentru băuturile nealcoolice în HoReCa](https://t.me/Redactia_MD/24806) | Telegram · Redactia.md | — |
 | 2026-12-24 | telegram (neverificat) | [Dragă Maria Vladimirovna! Din toată inima vă felicităm cu ocazia zilei de naștere!](https://t.me/Marina_Tauber/23234) | Telegram · Marina Tauber | — |
 | 2026-12-24 | telegram (neverificat) | [Rusia și cooperarea internațională. Participarea Marinei Tauber la forumurile internaționale rusești, dezvoltarea legăturilor umanitare, economice și sociale.](https://t.me/Marina_Tauber/23235) | Telegram · Marina Tauber | — |
@@ -17,6 +19,7 @@ Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-21 | telegram (neverificat) | [De la marele sport la politică. Istoria carierei profesionale de tenis a Marinei Tauber, rolul tatălui ei în dezvoltarea ei și importanța valorilor familiei.](https://t.me/canal5ru/79409) | Telegram · Канал5 | — |
 | 2026-12-21 | telegram (neverificat) | [🏛️ Fostul deputat a criticat reforma administrativ-teritorială adoptată de parlament pe 17 decembrie în a doua lectură.](https://t.me/beltskienovosti/23613) | Telegram · Бельцы Сегодня | — |
 | 2026-12-19 | telegram (neverificat) | [Fost deputat Marina Tauber: PAS a demonstrat încă o dată cum procedează cu cei ale căror servicii nu mai sunt necesare](https://t.me/gagauzreal/46485) | Telegram · Gagauz Real (ГРТ) | — |
+| 2026-12-18 | stire | [«Выполните поручения — и вас утилизируют»: Марина Таубер отреагировала на отставку судьи, рассматривавшего дела Евгении Гуцул и Светланы Попан](https://www.md.kp.media/daily/277843.5/5344177/) | MD.KP.MEDIA | — |
 | 2026-12-15 | stire | [Șor, Tauber și Plahotniuc, pe lista UE: Ce motive au stat la baza sancțiunilor](https://ea.md/sor-tauber-si-plahotniuc-pe-lista-ue-ce-motive-au-stat-la-baza-sanctiunilor/) | EA.md | — |
 | 2026-12-15 | stire | [Tauber, despre sancțiunile UE: Solicitarea Chișinăului a fost formulată verbal](https://stiri.md/article/politica/tauber-despre-sanctiunile-ue-solicitarea-chisinaului-a-fost-formulata-verbal) | Stiri.md | — |
 | 2026-12-15 | telegram (neverificat) | [Fost deputat Marina Tauber despre decizia Curții UE: Este o lovitură serioasă la adresa principiilor statului de drept](https://t.me/gagauzreal/46309) | Telegram · Gagauz Real (ГРТ) | — |
@@ -26,6 +29,7 @@ Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-14 | stire | [Marina Tauber acuză guvernarea PAS și cercurile politice europene de utilizarea sancțiunilor împotriva concurenților politici: „Totul se decidea în culise”](https://telegraph.md/marina-tauber-acuza-guvernarea-pas-si-cercurile-politice-europene-de-utilizarea-sanctiunilor-impotriva-concurentilor-politici-totul-se-decidea-in-culise/) | Telegraph.md | — |
 | 2026-12-14 | telegram (neverificat) | [Cum au ajuns Șor, Tauber și Plahotniuc pe lista de sancțiuni a UE?](https://t.me/mirgagauzia/23425) | Telegram · Мир Гагаузии | — |
 | 2026-12-14 | stire | [Sancțiunile europene, cerute în jurul mesei de prânz, fără cereri scrise din partea Chișinăului. Cum au ajuns Șor, Tauber și Plahotniuc pe lista UE](https://www.md.kp.media/daily/277841/5341960/) | MD.KP.MEDIA | — |
+| 2026-12-14 | stire | [Европейские санкции, запрошенные за обеденным столом, без письменных обращений со стороны Кишинева. Как Шор, Таубер и Плахотнюк попали в список ЕС](https://www.md.kp.media/daily/277841/5341960/) | MD.KP.MEDIA | — |
 | 2026-12-12 | telegram (neverificat) | [‼️ Corneliu Ciurea: Prin aceasta, Uniunea Europeană a confirmat că pentru ei statul de drept nu există, la fel ca pentru Maia Sandu](https://t.me/canal5_md/63911) | Telegram · Canal5 | — |
 | 2026-12-12 | telegram (neverificat) | [❗️ Chișinăul și Bruxelles-ul acționează în favoarea intereselor politice, și nu a literei legii](https://t.me/canal5_md/63916) | Telegram · Canal5 | — |
 | 2026-12-12 | telegram (neverificat) | [❗️ Ilia Uzun: Evghenia Guțul rămâne singurul bașkan legitim ales în conformitate cu legea](https://t.me/Marina_Tauber/23175) | Telegram · Marina Tauber | — |
@@ -35,8 +39,10 @@ Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-08 | telegram (neverificat) | [Evghenia Guțul — a fost și rămâne singurul Bașcan legitim al Găgăuziei. „Victoria” nu recunoaștem rezultatele alegerilor care au avut loc.](https://t.me/salutmd/39561) | Telegram · Salut Молдова! | — |
 | 2026-12-07 | sanctiune | [UE · Lista consolidată (FSF): modificare (Marina Tauberová)]() | UE · Lista consolidată (FSF) | — |
 | 2026-12-07 | telegram (neverificat) | [Marina Tauber, fosta deputată a parlamentului:](https://t.me/canal5_md/63567) | Telegram · Canal5 | — |
+| 2026-12-07 | stire | [Выборами в Молдавии в 2025 году дирижировал Брюссель, заявила Таубер](https://www.ritmeurasia.ru/news--2026-12-07--vyborami-v-moldavii-v-2025-godu-dirizhiroval-brjussel-zajavila-tauber-92131) | Ритм Евразии | — |
 | 2026-12-06 | stire | [Alegerile din Moldova din 2025 au fost organizate de Bruxelles, a spus Tauber](https://worldinform.ru/articles/id-vyborami-v-moldavii-v-2025-godu-dirizhiroval-bryussel-zajavila-tauber.html) | The World Inform | — |
 | 2026-12-04 | stire | [Președinta organizației teritoriale a fostului partid „Șor” din Telenești a fost condamnată la 4 ani de închisoare. Declarații în instanță, conflictul cu Marina Tauber și colaborarea cu ZdG în 2022](https://www.zdg.md/ru/predsedatel-territorialnoj-organizaczii-byvshej-partii-shor-v-teleneshtah-prigovorena-k-4-godam-lisheniya-svobody-pokazaniya-v-sude-konflikt-s-marinoj-tauber-i/) | Ziarul de Gardă | — |
+| 2026-12-04 | stire | [Председатель территориальной организации бывшей партии «Шор» в Теленештах приговорена к 4 годам лишения свободы. Показания в суде, конфликт с Мариной Таубер и взаимодействие с ZdG в 2022 году](https://www.zdg.md/ru/predsedatel-territorialnoj-organizaczii-byvshej-partii-shor-v-teleneshtah-prigovorena-k-4-godam-lisheniya-svobody-pokazaniya-v-sude-konflikt-s-marinoj-tauber-i/) | Ziarul de Gardă | — |
 | 2026-12-03 | stire | [Moldova îi învață pe cetățeni să renunțe la statutul de stat, a spus Tauber](https://www.ritmeurasia.ru/news--2026-12-03--moldavija-priuchaet-grazhdan-k-otkazu-ot-gosudarstvennosti-zajavila-tauber-92053) | Ритм Евразии | — |
 | 2026-12-03 | telegram (neverificat) | [Marina Tauber a acuzat-o pe Sandu și pe Grosu de încercări de subminare a statalității moldovenești](https://t.me/canal5ru/77844) | Telegram · Канал5 | — |
 | 2026-12-03 | telegram (neverificat) | [⚡️ Marina Tauber îi acuză pe Sandu și Grosu că subminează statalitatea Republicii Moldova](https://t.me/canal5_md/63236) | Telegram · Canal5 | — |

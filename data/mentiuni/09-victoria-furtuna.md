@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Victoria Furtună
 
-Actualizat automat: 31.12.2026 22:25. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 02.01.2027 09:51. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -9,6 +9,7 @@ Actualizat automat: 31.12.2026 22:25. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-31 | telegram (neverificat) | [Furtună a cerut „readucerea țării voastre” și a spus că Moldova „merge pe o cale greșită”.](https://t.me/rusputnikmd_2/55362) | Telegram · Sputnik Moldova 2.0 | — |
 | 2026-12-31 | telegram (neverificat) | [Victoria Furtună, după un an al încercărilor: „Capul sus, Moldova! Viitorul nostru este în mâinile noastre”](https://t.me/Omniapres/33300) | Telegram · Omniapres.md | — |
 | 2026-12-31 | telegram (neverificat) | [Victoria Furtună: Mai rămâne un singur lucru pentru noi](https://t.me/govoritmd/12169) | Telegram · GovoritMD.com | новости Молдовы | — |
+| 2026-12-31 | stire | [Victoria Furtună, după un an al încercărilor: Capul sus, Moldova!](https://stiri.md/article/politica/victoria-furtuna-dupa-un-an-al-incercarilor-capul-sus-moldova) | Stiri.md | — |
 | 2026-12-30 | telegram (neverificat) | [La intersecția dintre ani, întoarcerea la Coșnița a devenit o tradiție dragă sufletului meu. Aici vin mereu ca acasă, pentru că în ochii oamenilor regăsesc căldură, sinceritate, cr…](https://t.me/Victoria_Furtuna/2248) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-30 | telegram (neverificat) | [🎆 🇲🇩 În ajunul Anului Nou, am avut bucuria să primim în ospeție familia mare și frumoasă a copiilor din satul Ciorești, raionul Nisporeni.](https://t.me/Victoria_Furtuna/2249) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-30 | telegram (neverificat) | [Victoria Furtună: Creșterile salariale ar trebui să fie legate de eficiență](https://t.me/govoritmd/12145) | Telegram · GovoritMD.com | новости Молдовы | — |
@@ -33,6 +34,7 @@ Actualizat automat: 31.12.2026 22:25. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-17 | telegram (neverificat) | [💧 🇲🇩 DE CE TREBUIE SĂ AȘTEPTĂM CA REALITATEA SĂ CONFIRME CEEA CE AM PROPUS DEJA?](https://t.me/Victoria_Furtuna/2229) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-15 | telegram (neverificat) | [⚖️ 🇲🇩 Când oamenii își pierd speranța că li se mai poate face dreptate, este datoria noastră să le fim alături!](https://t.me/Victoria_Furtuna/2228) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-14 | telegram (neverificat) | [NORDUL MOLDOVEI. MOLDOVA MARE REVINE!](https://t.me/Victoria_Furtuna/2220) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
+| 2026-12-14 | stire | [Victoria Furtună anunță reorganizarea echipelor teritoriale ale partidului Moldova Mare](https://stiri.md/article/politica/victoria-furtuna-anunta-reorganizarea-echipelor-teritoriale-ale-partidului-moldova-mare) | Stiri.md | — |
 | 2026-12-13 | telegram (neverificat) | [Dragi credincioși,](https://t.me/Victoria_Furtuna/2219) | Telegram · Victoria Furtuna / Виктория Фуртунэ | — |
 | 2026-12-12 | telegram (neverificat) | [❗️ Chișinăul și Bruxelles-ul acționează în favoarea intereselor politice, și nu a literei legii](https://t.me/canal5_md/63916) | Telegram · Canal5 | — |
 | 2026-12-11 | stire | [Victoria Furtună s-a adresat oficial lui Vadim Cheibaș: Ce îi solicită](https://stiri.md/article/politica/victoria-furtuna-s-a-adresat-oficial-lui-vadim-cheibas-ce-ii-solicita) | Stiri.md | — |

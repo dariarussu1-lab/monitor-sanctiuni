@@ -1,0 +1,439 @@
+{
+ "sinteza": "În decembrie 2026, rețeaua A7 asociată lui Ilan Șor a fost vizată de al 22-lea pachet de sancțiuni al UE și de un nou pachet britanic {349, 19}. În paralel, investigațiile Financial Times au descris extinderea rețelei spre Africa și prin criptomonede {94, 213}. În Găgăuzia s-a instalat o nouă conducere, iar presa asociază o parte importantă a noii majorități din Adunarea Populară rețelei Șor {42, 388}. În justiție, cele patru partide declarate succesoare ale Partidului «Șor» rămân dizolvate, Iurie Leancă a rămas în afara țării după condamnarea în primă instanță, iar apelul lui Vladimir Plahotniuc a continuat cu contestări ale probelor {228, 68, 92}.",
+ "pe_scurt": [
+  {
+   "eticheta": "Actualizare",
+   "text": "Rețeaua A7, asociată lui Ilan Șor, este vizată de al 22-lea pachet de sancțiuni al UE. Regatul Unit a inclus într-un nou pachet o structură legată de A7.",
+   "subiecte": [
+    1,
+    9
+   ]
+  },
+  {
+   "eticheta": "Actualizare",
+   "text": "Investigațiile Financial Times relatează peste 10 miliarde de dolari tranzacționați prin portofelele cripto ale A7 în șase luni, o ofertă «aur contra petrol» către Ghana și rolul atribuit lui Roman Abramovici. OCCRP l-a desemnat pe Ilan Șor «Omul Anului 2026» în crimă organizată și corupție.",
+   "subiecte": [
+    9
+   ]
+  },
+  {
+   "eticheta": "Actualizare",
+   "text": "Cele patru partide declarate succesoare ale Partidului «Șor», între care «Șansă», rămân dizolvate după o decizie a Curții Supreme de Justiție.",
+   "subiecte": [
+    6
+   ]
+  },
+  {
+   "eticheta": "Actualizare",
+   "text": "Iurie Leancă, condamnat în primă instanță în dosarul Aeroportului, a fost semnalat la București. Interpolul a transmis întrebări autorităților după cererea de căutare internațională.",
+   "subiecte": [
+    2,
+    5
+   ]
+  },
+  {
+   "eticheta": "Nou",
+   "text": "Alexandr Stoianoglo a devenit bașcan al Găgăuziei. Dmitri Chiseev, asociat de presă cu oamenii lui Șor, a fost ales președinte al Adunării Populare, unde cel puțin 15 din 35 de deputați ar fi avut legături cu rețeaua Șor.",
+   "subiecte": [
+    7,
+    8
+   ]
+  },
+  {
+   "eticheta": "Nou",
+   "text": "Cinci imobile ale lui Ilan Șor au fost scoase la licitație. CSJ a respins recursul Evgheniei Guțul în dosarul averii nejustificate, iar Adrian Candu a fost trimis în judecată pentru îmbogățire ilicită legată de imobile cumpărate de la Plahotniuc.",
+   "subiecte": [
+    10
+   ]
+  },
+  {
+   "eticheta": "Nou",
+   "text": "Marina Tauber, Alexei Lungu și canale Telegram afiliate promovează teza că sancțiunile UE au fost introduse la o cerere «verbală» a Chișinăului.",
+   "subiecte": [
+    11
+   ]
+  }
+ ],
+ "evaluare": [
+  {
+   "tip": "amenintare",
+   "domeniu": "Eludarea sancțiunilor",
+   "text": "Rețeaua A7 va continua, foarte probabil, să-și extindă operațiunile spre jurisdicții terțe și să folosească active cripto, în pofida noilor desemnări ale UE și Regatului Unit. Concluzia se bazează pe: relatările Financial Times despre peste 10 miliarde de dolari tranzacționați în șase luni și despre oferta către Ghana, pe includerea A7 în pachetul 22 al UE și pe relatările despre sprijinul Kremlinului în pofida suspiciunilor Băncii Centrale a Rusiei. Alternativa luată în calcul: sancțiunile suplimentare și presiunea internă din Rusia ar putea restrânge activitatea. Relatările despre intervenția lui Putin în favoarea A7 fac însă această variantă mai puțin probabilă.",
+   "probabilitate": "foarte probabil",
+   "incredere": "moderată",
+   "tendinta": "În creștere",
+   "subiecte": [
+    1,
+    9
+   ]
+  },
+  {
+   "tip": "amenintare",
+   "domeniu": "Integritate instituțională în Găgăuzia",
+   "text": "Persoanele asociate public rețelei lui Ilan Șor își vor păstra probabil o influență semnificativă în Adunarea Populară a Găgăuziei în 2027. Concluzia se bazează pe: ancheta care indică legături probabile pentru cel puțin 15 din 35 de deputați, pe alegerea lui Dmitri Chiseev în fruntea APG, pe declarațiile Maiei Sandu și pe evaluarea analistului Mihail Sirkeli. Alternativa luată în calcul: reluarea cooperării Parlament–APG și poziționarea lui Stoianoglo ar putea reduce această influență. Începerea anului fără buget aprobat indică însă tensiuni instituționale.",
+   "probabilitate": "probabil",
+   "incredere": "moderată",
+   "tendinta": "Nou",
+   "subiecte": [
+    7,
+    8
+   ]
+  },
+  {
+   "tip": "amenintare",
+   "domeniu": "Securitate informațională",
+   "text": "Narativul potrivit căruia sancțiunile UE sunt politice și au fost introduse la o cerere «verbală» a Chișinăului va continua foarte probabil să fie amplificat de persoanele sancționate și de canalele afiliate. Concluzia se bazează pe: declarațiile Marinei Tauber și ale lui Alexei Lungu, pe invocarea unei decizii a CJUE din 9 decembrie și pe preluarea tezei de canale Telegram neverificate și de presa de stat rusă. Alternativa luată în calcul: publicarea integrală a hotărârii CJUE ar putea limita narativul. Până la acel moment, conținutul hotărârii nu este confirmat în materialele disponibile.",
+   "probabilitate": "foarte probabil",
+   "incredere": "moderată",
+   "tendinta": "În creștere",
+   "subiecte": [
+    11,
+    6,
+    12
+   ]
+  },
+  {
+   "tip": "vulnerabilitate",
+   "domeniu": "Executarea hotărârilor judecătorești",
+   "text": "Mai multe persoane condamnate sau urmărite, între care Ilan Șor, Marina Tauber, Alexandr Nesterovschi, Irina Lozovan și Iurie Leancă, rămân foarte probabil în afara jurisdicției efective a autorităților moldovene pe termen scurt. Concluzia se bazează pe: explicațiile șefului IGP privind lipsa extrădării lui Șor și prezența probabilă a lui Nesterovschi și Lozovan în Transnistria, precum și pe întrebările transmise de Interpol în cazul Leancă. Alternativa luată în calcul: acceptarea cererii Interpol ar putea facilita returnarea lui Leancă. Procedura nu era însă finalizată la sfârșitul lunii.",
+   "probabilitate": "foarte probabil",
+   "incredere": "moderată",
+   "tendinta": "Stabil",
+   "subiecte": [
+    2,
+    5
+   ]
+  },
+  {
+   "tip": "risc",
+   "domeniu": "Recuperarea bunurilor",
+   "text": "Valorificarea bunurilor legate de Ilan Șor și de anturajul lui Plahotniuc rămâne incertă, cu șanse egale ca licitațiile anunțate să se finalizeze rapid. Concluzia se bazează pe: relansarea licitației pentru «magazinele lui Șor» de la Aeroport, care indică încercări anterioare nereușite, și pe scoaterea la licitație a cinci imobile cu preț de pornire ridicat. Alternativa luată în calcul: blocările de tranzacții operate de Fisc și hotărârile în dosarele de avere nejustificată ar putea accelera recuperarea. Datele disponibile sunt însă în mare parte titluri.",
+   "probabilitate": "șanse egale",
+   "incredere": "scăzută",
+   "tendinta": "Stabil",
+   "subiecte": [
+    10
+   ]
+  }
+ ],
+ "subiecte": [
+  {
+   "sectiune": "liste",
+   "titlu": "Pachetul 22 al UE și un nou pachet britanic vizează rețeaua A7; conturile lui Dmitri Buimistru, blocate",
+   "eticheta": "Actualizare",
+   "context": "Rețeaua A7 este sancționată din 2025 de Regatul Unit, UE și SUA, iar la 01.10.2026 SUA au desemnat-o organizație criminală transnațională.",
+   "puncte": [
+    "Rețeaua financiară A7, asociată cu Ilan Șor, este vizată de al **22-lea pachet** de sancțiuni al UE {349}.",
+    "Regatul Unit a anunțat un nou pachet de sancțiuni împotriva Rusiei, în care a inclus o structură legată de compania A7 {19}.",
+    "Conturile jurnalistului Dmitri Buimistru, supus sancțiunilor internaționale, urmează să fie **blocate** {403}.",
+    "Afacerea de familie Baranschi a intrat sub sancțiuni, relatează presa {148}. Materialul este asociat în monitorizare Alinei Samson."
+   ],
+   "surse": [
+    349,
+    19,
+    403,
+    148
+   ],
+   "persoane": [
+    "Ilan Șor",
+    "Dmitri Buimistru",
+    "Alina Samson"
+   ]
+  },
+  {
+   "sectiune": "justitie",
+   "titlu": "Dosarul Aeroportului: Iurie Leancă în afara țării, cererea către Interpol și disputa privind votul din 2013",
+   "eticheta": "Actualizare",
+   "context": "La 30.11.2026, Iurie Leancă a fost condamnat în primă instanță, printr-o sentință nedefinitivă, la 6 ani de închisoare în dosarul concesionării Aeroportului Chișinău, pe care acuzarea îl leagă de Ilan Șor.",
+   "puncte": [
+    "Autoritățile au transmis Interpolului actele pentru **căutarea internațională** a lui Iurie Leancă {95}. La 28 decembrie, șeful IGP a declarat că de la Interpol «a fost recepționată o serie de întrebări» {576}.",
+    "Leancă a fost semnalat la **București** după condamnare {68}. El susține că sentința este politică și că o va contesta {397}.",
+    "Printre elementele reținute de instanță, potrivit presei, se află zboruri cu avioane, mașini de lux și aproape 41 de mii de dolari pentru studiile fiului lui Leancă, prezentate ca presupuse favoruri reciproce cu Ilan Șor {79}.",
+    "Maia Sandu a declarat că nu a votat în 2013 pentru concesionare și că nu știa că Șor se află în spatele tranzacției {589}."
+   ],
+   "surse": [
+    95,
+    576,
+    68,
+    397,
+    79,
+    589
+   ],
+   "persoane": [
+    "Ilan Șor",
+    "Iurie Leancă"
+   ]
+  },
+  {
+   "sectiune": "justitie",
+   "titlu": "Apelul lui Vladimir Plahotniuc: apărarea contestă autenticitatea probelor",
+   "eticheta": "Actualizare",
+   "context": "Vladimir Plahotniuc a fost condamnat la 22.04.2026 în primă instanță la 19 ani de închisoare, iar apelul este în curs.",
+   "puncte": [
+    "La Curtea de Apel, apărarea susține că unele documente din dosar ar fi **false** și cere o expertiză, iar procurorii resping acuzațiile {92}. Apărarea a reluat acuzația în privința unor documente bancare, respinsă din nou de procurori {533}.",
+    "Apărarea a cerut înlocuirea procurorului de caz {44} și a depus peste 50 de cereri, pe care procurorii le consideră nepotrivite {472}.",
+    "În dosarul «punga neagră», fostul consilier pentru comunicare al lui Plahotniuc, Adrian Radu, a fost audiat {6}. Potrivit unei relatări, înregistrările cu Dodon, Plahotniuc și Iaralov sunt copii, iar gradul de corespundere cu originalul nu poate fi stabilit {499}."
+   ],
+   "surse": [
+    92,
+    533,
+    44,
+    472,
+    6,
+    499
+   ],
+   "persoane": [
+    "Vladimir Plahotniuc"
+   ]
+  },
+  {
+   "sectiune": "justitie",
+   "titlu": "Dosarele de finanțare ilegală a Partidului «Șor» și un nou proces al lui Ilan Șor",
+   "eticheta": "Nou",
+   "context": "",
+   "puncte": [
+    "Fosta lideră a organizației teritoriale Telenești a Partidului «Șor» a fost condamnată la închisoare. Potrivit acuzării, ar fi acceptat finanțări ilegale de peste 2,5 mil. lei, iar banii au fost confiscați {47}. Sursele indică durate diferite ale pedepsei: doi ani cu executare {47}, respectiv patru ani {51}.",
+    "Vicepreședintele fostului partid «Șor» a fost **trimis în judecată** pentru finanțarea ilegală a partidului {457}.",
+    "Ilan Șor este din nou pe banca acuzaților într-o cauză în care, potrivit acuzării, ar fi încercat «să-și cumpere un aliat cu bani grei» {175}. După transmiterea cauzei în instanță, Arina Spătaru a declarat că a fost agent sub acoperire {526}.",
+    "Zeci de simpatizanți ai Partidului «Șor» au protestat în fața Curții de Apel Chișinău împotriva cercetării penale a două deputate {488}."
+   ],
+   "surse": [
+    175,
+    457,
+    47,
+    51,
+    526,
+    488
+   ],
+   "persoane": [
+    "Ilan Șor"
+   ]
+  },
+  {
+   "sectiune": "justitie",
+   "titlu": "Căutare și extrădare: Nesterovschi și Lozovan, probabil în Transnistria; obstacolele în cazurile Șor și Tauber",
+   "eticheta": "Actualizare",
+   "context": "Alexandr Nesterovschi și Irina Lozovan sunt relatați în căutare după condamnare, statut nereconfirmat oficial în noiembrie 2026.",
+   "puncte": [
+    "Șeful IGP a explicat de ce Ilan Șor nu este extrădat și unde s-ar putea ascunde Alexandr Nesterovschi și Irina Lozovan {534}. Potrivit declarațiilor relatate, cei doi se află cel mai probabil în **Transnistria** {561}.",
+    "Ministra de Interne a făcut precizări privind prezența lui Lozovan, Nesterovschi și Pînzari în stânga Nistrului {400}.",
+    "Presa a analizat obstacolele din calea **extrădării** lui Ilan Șor și a Marinei Tauber {550}."
+   ],
+   "surse": [
+    534,
+    561,
+    400,
+    550
+   ],
+   "persoane": [
+    "Ilan Șor",
+    "Alexandr Nesterovschi",
+    "Irina Lozovan",
+    "Marina Tauber"
+   ]
+  },
+  {
+   "sectiune": "politic",
+   "titlu": "Cele patru partide succesoare ale Partidului «Șor» rămân dizolvate",
+   "eticheta": "Actualizare",
+   "context": "La 22.07.2026, Curtea de Apel Centru a constatat că partidele membre ale blocului «Victorie» sunt succesoare ale Partidului «Șor» și a dispus dizolvarea lor.",
+   "puncte": [
+    "Cele patru partide declarate succesoare ale fostului Partid «Șor» rămân **dizolvate**, după o decizie a Curții Supreme de Justiție {228, 497, 563}.",
+    "Decizia de dizolvare a Partidului «Șansă», condus de Alexei Lungu, rămâne în vigoare. Materialul menționează nereguli de raportare financiară {391}.",
+    "Iurie Vitneanschi susține că justiția este «distrusă și controlată de putere» (poziție atribuită) {287}. Partidul «Șansă» afirmă că statul ar fi incapabil să asigure aplicarea imparțială a legii (poziție atribuită) {322}."
+   ],
+   "surse": [
+    228,
+    497,
+    563,
+    391,
+    287,
+    322
+   ],
+   "persoane": [
+    "Ilan Șor",
+    "Alexei Lungu"
+   ]
+  },
+  {
+   "sectiune": "politic",
+   "titlu": "Alexandr Stoianoglo, învestit bașcan; Chișinăul vorbește despre «întoarcerea paginii Șor»",
+   "eticheta": "Nou",
+   "context": "",
+   "puncte": [
+    "Alexandr Stoianoglo a depus jurământul și a preluat funcția de bașcan al Găgăuziei la 11 decembrie {170}.",
+    "Guvernul s-a declarat deschis dialogului cu noua conducere, afirmând că «trebuie să întoarcem pagina perioadei Șor» {25}. Igor Grosu a anunțat reluarea cooperării dintre Parlament și Adunarea Populară a Găgăuziei {339}.",
+    "Maia Sandu a declarat că «ar fi dramatic» ca autonomia să ajungă iarăși în mâinile lui Șor {428}.",
+    "Ilia Uzun a declarat că Evghenia Guțul rămâne «singurul bașkan legitim» (poziție atribuită) {205}. Igor Dodon i-a cerut Maiei Sandu **grațierea** Evgheniei Guțul {18}."
+   ],
+   "surse": [
+    170,
+    25,
+    339,
+    428,
+    205,
+    18
+   ],
+   "persoane": [
+    "Ilan Șor",
+    "Ilia Uzun",
+    "Evghenia Guțul"
+   ]
+  },
+  {
+   "sectiune": "politic",
+   "titlu": "Noua Adunare Populară a Găgăuziei: majoritate asociată de presă rețelei Șor, Dmitri Chiseev președinte",
+   "eticheta": "Nou",
+   "context": "",
+   "puncte": [
+    "O anchetă jurnalistică arată că cel puțin 15 din cei 35 de deputați aleși în Adunarea Populară ar fi avut, probabil, **legături cu rețeaua** lui Ilan Șor, inclusiv reprezentanți ai MAN și PSRM {42}.",
+    "Alegerile pentru Adunarea Populară au fost validate, iar noul legislativ urma să se întrunească până la 29 decembrie {149}. Dmitri Chiseev a fost ales președinte al Adunării Populare {388}. În spațiul public, el este asociat cu oamenii lui Șor {389}.",
+    "Analistul Mihail Sirkeli consideră că noua majoritate de la Comrat consolidează influența rețelei Șor (poziție atribuită) {429}. Găgăuzia începe anul 2027 fără un buget aprobat {556}."
+   ],
+   "surse": [
+    42,
+    149,
+    388,
+    389,
+    429,
+    556
+   ],
+   "persoane": [
+    "Ilan Șor"
+   ]
+  },
+  {
+   "sectiune": "financiar",
+   "titlu": "Investigațiile Financial Times despre A7: Ghana, criptomonede, Abramovici și Banca Centrală a Rusiei",
+   "eticheta": "Actualizare",
+   "context": "Potrivit Reuters, Ilan Șor este director executiv și coproprietar al A7, companie rusă de plăți creată de banca de stat PSB, care emite stablecoinul A7A5.",
+   "puncte": [
+    "Potrivit Financial Times, Ilan Șor intenționa să extindă sistemul de plăți A7 în **Ghana** {101}. Relatările descriu o schemă «aur contra petrol» de 5 miliarde de dolari, oferită Ghanei pentru eludarea sancțiunilor {94}.",
+    "O anchetă FT relatează că rețeaua A7 a derulat peste **10 miliarde de dolari** în criptomonede în șase luni {213}.",
+    "Potrivit FT, Roman Abramovici s-ar fi aflat în spatele rețelei A7 și i-ar fi propus-o lui Putin {439}. Tot potrivit FT, Banca Centrală a Rusiei a suspectat A7 de contrabandă, iar Putin i-a luat apărarea {612}.",
+    "Rețeaua OCCRP l-a desemnat pe Ilan Șor «Omul Anului 2026» în crimă organizată și corupție {139}."
+   ],
+   "surse": [
+    101,
+    94,
+    213,
+    439,
+    612,
+    139
+   ],
+   "persoane": [
+    "Ilan Șor"
+   ]
+  },
+  {
+   "sectiune": "financiar",
+   "titlu": "Bunuri: licitații pentru activele lui Șor, confiscări în dosarele Guțul și Tauber, anturajul lui Plahotniuc",
+   "eticheta": "Nou",
+   "context": "",
+   "puncte": [
+    "Cinci imobile ale lui Ilan Șor au fost scoase la **licitație**, cu un preț de pornire de peste 31 de milioane de lei {474}. Aeroportul Chișinău relansează licitația pentru «magazinele lui Șor» {344}.",
+    "CSJ a respins recursul Evgheniei Guțul în dosarul **averii nejustificate** {336}. Potrivit presei, Marina Tauber s-ar putea alege cu o parte din avere confiscată {481}.",
+    "Adrian Candu este acuzat de îmbogățire ilicită de 7,7 milioane de lei, iar dosarul vizează achiziția de imobile de la Plahotniuc {629}. Fiscul a blocat o tranzacție cu implicarea concubinei unei persoane asociate cu Plahotniuc {501}."
+   ],
+   "surse": [
+    474,
+    344,
+    336,
+    481,
+    629,
+    501
+   ],
+   "persoane": [
+    "Ilan Șor",
+    "Evghenia Guțul",
+    "Marina Tauber",
+    "Vladimir Plahotniuc"
+   ]
+  },
+  {
+   "sectiune": "informational",
+   "titlu": "Narativul «sancțiunilor la cerere verbală»: persoane sancționate contestă legitimitatea regimului UE",
+   "eticheta": "Nou",
+   "context": "",
+   "puncte": [
+    "Marina Tauber susține că solicitarea Chișinăului privind sancțiunile UE a fost formulată **verbal** {275} și că «totul se decidea în culise» (poziție atribuită) {240}.",
+    "Alexei Lungu invocă o decizie a Curții de Justiție a UE din 9 decembrie pentru a afirma că sancțiunile ar fi fost introduse fără documente oficiale (poziție atribuită) {232}. Conținutul hotărârii nu este redat în materialele disponibile.",
+    "Teza este preluată de canale Telegram neverificate, care afirmă că sancțiunile au fost introduse «la cererea verbală a Chișinăului» {192}. Gheorghe Cavcaliuc susține că sancțiunile sunt impuse la solicitarea adversarilor politici (poziție atribuită) {154}.",
+    "Comentatorul Corneliu Ciurea afirmă că UE ar fi confirmat că «statul de drept nu există» (poziție atribuită) {203}."
+   ],
+   "surse": [
+    275,
+    240,
+    232,
+    192,
+    154,
+    203
+   ],
+   "persoane": [
+    "Marina Tauber",
+    "Alexei Lungu",
+    "Gheorghe Cavcaliuc"
+   ]
+  },
+  {
+   "sectiune": "informational",
+   "titlu": "Victoria Furtună, Bogdan Țîrdea și Arina Corșicova: verificări factuale, sesizări și restricții electorale",
+   "eticheta": "Nou",
+   "context": "",
+   "puncte": [
+    "Afirmațiile Victoriei Furtună despre dronele Republicii Moldova au fost calificate drept **fals** într-o verificare factuală {34}.",
+    "Partidul «Moldova Mare» a anunțat înregistrarea unei plângeri împotriva Republicii Moldova la CEDO {38}. CNA va examina sesizarea Victoriei Furtună privind utilizarea fondurilor USAID {384}.",
+    "Cazul deputatului Bogdan Țîrdea este prezentat de presă ca exemplu de folosire a **inteligenței artificiale** pentru dezinformare {7}.",
+    "CSJ a menținut decizia privind excluderea Arinei Corșicova din cursa electorală pentru șefia municipiului Bălți {335}."
+   ],
+   "surse": [
+    34,
+    38,
+    384,
+    7,
+    335
+   ],
+   "persoane": [
+    "Victoria Furtună",
+    "Bogdan Țîrdea",
+    "Arina Corșicova"
+   ]
+  },
+  {
+   "sectiune": "informational",
+   "titlu": "Organizația Evrazia în Kârgâzstan și implicarea structurilor asociate lui Șor în «Casele rusești»",
+   "eticheta": "Nou",
+   "context": "",
+   "puncte": [
+    "ANO «Evrazia» plănuiește să deschidă centre de limbă și cultură rusă la Oș și Karakol {43}. La Bișkek s-a deschis, cu sprijinul organizației, un centru kârgâzo-rus de asistență juridică pentru compatrioți {190}.",
+    "Potrivit unei investigații de presă, organizații asociate FSB și lui Ilan Șor au fost implicate în extinderea rețelei **«Caselor rusești»**, pe fondul reformei anunțate de Rossotrudnichestvo {434}.",
+    "Cornelia Cozonac afirmă că «Șor cu toate schemele lui s-a mutat în Kârgâzstan» (poziție atribuită) {26}."
+   ],
+   "surse": [
+    434,
+    43,
+    190,
+    26
+   ],
+   "persoane": [
+    "Ilan Șor"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "data": "2027-01-01",
+   "eveniment": "Găgăuzia trece la un buget provizoriu, în lipsa unui buget aprobat pentru 2027",
+   "surse": [
+    556
+   ]
+  }
+ ],
+ "puncte_deschise": [
+  "Va accepta Interpolul cererea de căutare internațională a lui Iurie Leancă, după întrebările transmise autorităților moldovene?",
+  "Ce prevede efectiv decizia CJUE din 9 decembrie invocată de Alexei Lungu și ce efect are asupra desemnărilor UE privind Republica Moldova?",
+  "Ce entități concrete legate de A7 au fost incluse în pachetul 22 al UE și în noul pachet britanic?",
+  "Va păstra Alexandr Stoianoglo în Comitetul Executiv persoane asociate public rețelei Șor și cum va funcționa relația cu majoritatea din Adunarea Populară condusă de Dmitri Chiseev?",
+  "Cum se va pronunța Curtea de Apel asupra cererilor de expertiză și a celor peste 50 de cereri depuse de apărarea lui Vladimir Plahotniuc?"
+ ]
+}

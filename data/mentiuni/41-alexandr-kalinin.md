@@ -1,6 +1,6 @@
 # Mențiuni monitorizate: Alexandr Kalinin
 
-Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 02.01.2027 09:52. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
@@ -10,3 +10,4 @@ Actualizat automat: 29.12.2026 12:19. Mențiunea într-o sursă nu înseamnă co
 | 2026-12-25 | telegram (neverificat) | [🇷🇺 Continuăm seria de prelegeri „Operațiune militară specială prin ochii tinerilor” în școlile Mytishchi.](https://t.me/Kalinin_PRM/13639) | Telegram · Александр Калинин (Kalinin_PRM) | — |
 | 2026-12-17 | telegram (neverificat) | [Prezentat experiența Mytișciului în Camera Publică a Regiunii Moscova](https://t.me/Kalinin_PRM/13634) | Telegram · Александр Калинин (Kalinin_PRM) | — |
 | 2026-12-06 | stire | [Președintele OPORA RUSIA Alexandr Kalinin a fost reales în Consiliul General al partidului Rusia Unită](https://opora.ru/news/events/prezident-opory-rossii-aleksandr-kalinin-pereizbran-v-generalnyy-sovet-partii-edinaya-rossiya/) | Опора России | — |
+| 2026-12-06 | stire | [Президент «ОПОРЫ РОССИИ» Александр Калинин переизбран в Генеральный совет партии «Единая Россия»](https://opora.ru/news/events/prezident-opory-rossii-aleksandr-kalinin-pereizbran-v-generalnyy-sovet-partii-edinaya-rossiya/) | Опора России | — |

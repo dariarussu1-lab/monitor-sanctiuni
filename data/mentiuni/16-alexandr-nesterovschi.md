@@ -1,10 +1,11 @@
 # Mențiuni monitorizate: Alexandr Nesterovschi
 
-Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 02.01.2027 09:52. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-28 | stire | [Nesterovski și Lozovan, cel mai probabil, se află în Transnistria](https://moldova1.md/p/93651/%D0%B3%D0%BB%D0%B0%D0%B2%D0%B0-%D0%B3%D0%B8%D0%BF-%D0%BE-%D1%82%D0%BE%D0%BC-%D0%BF%D0%BE%D1%87%D0%B5%D0%BC%D1%83-%D0%B8%D0%BB%D0%B0%D0%BD%D0%B0-%D1%88%D0%BE%D1%80%D0%B0-%D0%BD%D0%B5-%D1%8D%D0%BA%D1%81%D1%82%D1%80%D0%B0%D0%B4%D0%B8%D1%80%D1%83%D1%8E%D1%82-%D0%B2-%D0%BC%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D1%83-%D0%B8-%D0%B3%D0%B4%D0%B5-%D0%BC%D0%BE%D0%B3%D1%83%D1%82-%D1%81%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B5%D1%81%D1%82%D0%B5%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9-%D0%B8-%D0%BB%D0%BE%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD) | Moldova 1 | — |
+| 2026-12-28 | stire | [Глава ГИП о том, почему Илана Шора не экстрадируют в Молдову и где могут скрываться Нестеровский и Лозован](https://moldova1.md/p/93651) | Moldova 1 | — |
 | 2026-12-27 | stire | [De ce Rusia nu îl extrădează pe Ilan Șor și unde s-ar putea ascunde Nesterovschi și Lozovan - SP](https://esp.md/ru/sobytiya/2026/12/27/pochemu-rossiya-ne-vydayot-ilana-shora-i-gde-mogut-skryvatsya-nesterovskiy-i) | СП - Бельцкий независимый портал | — |
 | 2026-12-26 | stire | [De ce nu este extrădat Ilan Șor și unde s-ar ascunde Nesterovschi și Lozovan. Explicațiile șefului IGP](https://moldova1.md/p/93565/de-ce-nu-este-extradat-ilan-sor-si-unde-s-ar-ascunde-nesterovschi-si-lozovan-explicatiile-sefului-igp) | Moldova 1 | — |
 | 2026-12-19 | stire | [Lozovan, Nesterovschi și Pînzari, în stînga Nistrului: Precizările ministrei de Interne](https://noi.md/md/politica/lozovan-nesterovschi-si-pinzari-in-stinga-nistrului-precizarile-ministrei-de-interne?prev) | noi.md | — |

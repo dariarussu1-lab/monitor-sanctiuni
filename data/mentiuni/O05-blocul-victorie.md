@@ -1,11 +1,12 @@
 # Mențiuni monitorizate: Blocul Victorie
 
-Actualizat automat: 29.12.2026 22:20. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
+Actualizat automat: 02.01.2027 09:48. Mențiunea într-o sursă nu înseamnă confirmare; persoanele fără condamnare definitivă sunt prezumate nevinovate.
 
 | Data | Tip | Titlu | Publicația | Sursa primară |
 |---|---|---|---|---|
 | 2026-12-29 | telegram (neverificat) | [❗️ Lungu: Compensație de inflație pentru Manole](https://t.me/alexeilungu/7695) | Telegram · Alexei Lungu | — |
 | 2026-12-25 | telegram (neverificat) | [Blocul „Victorie” îi felicită pe toți cei care sărbătoresc astăzi Crăciunul!](https://t.me/blocul_victoriei/10974) | Telegram · Blocul Politic „Victorie“ Политический… | — |
+| 2026-12-17 | stire | [Decizia privind dizolvarea celor patru partide din blocul „Victorie” va fi contestată la CEDO](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUnB5Vm5pc2ppS0dpejdHNzU2WDFrX3dZNTFTNlJiVXlfSFlCWko1T1Azb1hmVjZ3MXhveWdCNnZnb19KTEpScWdTT2pzM2NZWW1hY0xzVl9IT3N2Wmltam1BWHZkejEyUU5KWmNXd1RpZlpsS0wzemU4TGRZVWZSWUhaQkNJbk9ZdE94aDUyNFowVGNxMW1janJXUHNJVlIydFE3SHNCUWJkSkltUGNhWUUwZ0ktYzc0UEFPeEpmR0NDYVczRUxRbFc0ck5vQ1NWNW9uYg?oc=5) | Unimedia | — |
 | 2026-12-16 | telegram (neverificat) | [Curtea Supremă de Justiție a declarat inadmisibil recursul depus de Partidul „Șansă” și de alte trei formațiuni politice care fac parte din blocul „Victorie”.](https://t.me/alexeilungu/7684) | Telegram · Alexei Lungu | — |
 | 2026-12-16 | telegram (neverificat) | [💥 Declarația partidului Chance: Statul capturat de puterea PAS este incapabil să asigure aplicarea imparțială a legii](https://t.me/gagauzreal/46383) | Telegram · Gagauz Real (ГРТ) | — |
 | 2026-12-16 | telegram (neverificat) | [Decizia de a dizolva patru partide incluse în blocul Victoriei va fi contestată în CEDO.](https://t.me/rusputnikmd_2/54040) | Telegram · Sputnik Moldova 2.0 | — |
