@@ -50,7 +50,7 @@ sh tests/run_tests.sh                 # test offline (lucrează într-un folder 
 ```
 
 **Programare automată**, oricare dintre variante:
-- **GitHub Actions** (recomandat, gratuit pentru un repository privat în limitele planului): pune folderul într-un repository privat, adaugă secretele `TELEGRAM_BOT_TOKEN` și `ANTHROPIC_API_KEY` (ID-ul canalului e în `config.json`). Rulează la 07:15, 12:15, 17:15 și 22:15, ora Chișinăului.
+- **GitHub Actions** (recomandat, gratuit pentru un repository privat în limitele planului): pune folderul într-un repository privat, adaugă secretele `TELEGRAM_BOT_TOKEN` și `ANTHROPIC_API_KEY` (ID-ul canalului e în `config.json`). Rulează o dată pe zi, la 08:00, ora Chișinăului (din 02.01.2027).
 - **cron** pe un server sau calculator: `15 7,12,17,22 * * * cd /cale/monitor_sanctiuni && python3 monitor.py >> monitor.log 2>&1`
 
 ## Verificare umană (din 01.12.2026)
