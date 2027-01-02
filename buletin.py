@@ -59,7 +59,9 @@ TRIMITERI: orice propoziție cu un fapt din perioadă se încheie cu trimiterea 
 FORMULĂRI OBLIGATORII:
 - Fără condamnare definitivă: „este acuzat”, „potrivit acuzării”, „potrivit sursei”. „Condamnat” DOAR dacă materialul citat spune explicit condamnare; precizează instanța și dacă e în primă instanță sau definitivă exact ca în material.
 - Desemnarea într-o listă de sancțiuni nu este o condamnare. Nu califica persoanele (fără „infractor”, „trădător”, „criminal”, „vinovat”).
-- La dizolvarea sau declararea neconstituțională a partidelor NU scrie nimic despre căi de atac sau caracterul definitiv/irevocabil al hotărârii.
+- La dizolvarea sau declararea neconstituțională a partidelor NU scrie nimic despre căi de atac sau caracterul definitiv/irevocabil al hotărârii (nici „rămâne în vigoare”, „a fost menținută”, „CSJ a lăsat în vigoare”).
+- FIECARE propoziție din "puncte" are propria trimitere {{n}}, inclusiv prima propoziție a paragrafului (nu doar cea următoare).
+- Nu scrie observații despre materiale sau despre monitorizare: fără „Materialul este asociat ...”, „în monitorizare”, „materialul menționează”, „conținutul ... nu este redat în materialele disponibile”, „sursele nu precizează”. Ce nu se știe se scrie doar la "puncte_deschise".
 - Numește persoanele direct („Ilan Șor”), niciodată „o persoană din registru”.
 - Pozițiile părților le atribui: „a declarat”, „susține”, „(poziție atribuită)”. Presa de stat rusă și canalele Telegram neverificate le tratezi ca surse de narative, nu de fapte.
 - Ora, unde apare, este ora Chișinăului. Textele sunt sobre, neutre, fără emoji.
@@ -315,6 +317,40 @@ def fraze(p):
     return [x.replace("\x02", " ") for x in re.split(r"(?<=[.!?])\s+(?=[A-ZȘȚĂÂÎ„])", prot) if x.strip()]
 
 
+META = re.compile(r"\bîn monitorizare\b|materialele disponibile|\bnu (?:este|sunt) (?:redat|precizat|detaliat)|"
+                  r"\bmaterialul (?:este|a fost) asociat|\bsursele (?:citate )?nu (?:precizează|indică|redau)", re.I)
+DIZOLVARE_STATUT = re.compile(r"(?=.*\b(?:dizolv|neconstituțional))(?=.*\b(?:în vigoare|menținut|menține|definitiv|irevocabil|"
+                              r"cale[a]? de atac|căi de atac|contesta))", re.I | re.S)
+
+
+def curata(a):
+    """Înainte de randare (cerința din 02.01.2027: erorile de acest fel nu se mai admit): scoate propozițiile-observație
+    despre materiale sau monitorizare și pe cele despre statutul hotărârilor de dizolvare; o propoziție fără trimitere
+    primește trimiterea propoziției următoare din același paragraf, altfel e scoasă. Întoarce lista celor scoase."""
+    scoase = []
+    for s in a.get("subiecte", []):
+        noi = []
+        for p in s.get("puncte", []):
+            fr = fraze(p)
+            out = []
+            for i, prop in enumerate(fr):
+                prop = re.sub(r"^Materialul (?:menționează|semnalează|arată)\b", "Presa semnalează", prop)
+                if META.search(prop) or DIZOLVARE_STATUT.search(REFS.sub("", prop)):
+                    scoase.append(prop)
+                    continue
+                if not REFS.search(prop) and len(prop) > 25:
+                    urm = next((REFS.findall(x) for x in fr[i + 1:] if REFS.search(x)), None)
+                    if not urm:
+                        scoase.append(prop)
+                        continue
+                    prop = re.sub(r"\s*([.!?])$", lambda mt: " {" + ", ".join(urm) + "}" + mt.group(1), prop, count=1)
+                out.append(prop)
+            if out:
+                noi.append(" ".join(out))
+        s["puncte"] = noi
+    return scoase
+
+
 def verifica(a, uniq, end):
     """Problemele găsite automat; fiecare e un rând de text pentru fișa de verificare."""
     probleme = []
@@ -338,6 +374,8 @@ def verifica(a, uniq, end):
                 if re.search(r"dizolv|neconstituțional", prop, re.I) and re.search(
                         r"cale[a]? de atac|căi de atac|definitiv|irevocabil|contesta", prop, re.I):
                     probleme.append(f"„{tit}”: dizolvare + căi de atac/caracter definitiv (regula ta): „{scurt}”")
+                if META.search(prop):
+                    probleme.append(f"„{tit}”: observație despre materiale/monitorizare: „{scurt}”")
                 for rx, why in INTERZISE:
                     if re.search(rx, prop, re.I):
                         probleme.append(f"„{tit}”: {why}: „{scurt}”")
@@ -696,6 +734,9 @@ def main():
         analiza = analiza_claude(text, cfg, cfg["titlu"])
     else:
         sys.exit("Lipsește ANTHROPIC_API_KEY: buletinul are nevoie de analiza Claude.")
+    scoase = curata(analiza)
+    for prop in scoase:
+        print("  scos înainte de randare:", prop[:140])
     m.save_json(os.path.join(OUT, f"{fname}.json"), analiza)
 
     probleme = verifica(analiza, uniq, end)
